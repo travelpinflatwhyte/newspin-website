@@ -2,8 +2,12 @@
   "slug": "spain-election-2026",
   "short": "Spain election",
   "category": "World",
-  "regions": ["World"],
-  "people": ["Pedro Sánchez"],
+  "regions": [
+    "World"
+  ],
+  "people": [
+    "Pedro Sánchez"
+  ],
   "title": "Spain's snap election: from housing protests to the 29 November vote",
   "dek": "Pedro Sánchez called an early election after parliament rejected his housing plans. Polls put the conservative PP ahead, with the far-right Vox third.",
   "seoTitle": "Spain snap election 2026: timeline",
@@ -14,21 +18,42 @@
   "delta": "election day",
   "deltaTone": "neutral",
   "bigLabel": "Spain elects all 350 members of its lower house, the Congress of Deputies, on Sunday 29 November. A party or group of parties needs 176 seats for a majority.",
-  "updated": "2026-11-26",
+  "updated": "2026-11-29",
   "glance": {
     "what": "Spain votes on 29 November in a general election called early by Socialist (PSOE) prime minister Pedro Sánchez. He dissolved parliament on 5 October after it rejected two of his government's bills to protect renters from eviction, amid large protests over housing costs. Most polls put the conservative People's Party (PP), led by Alberto Núñez Feijóo, first and the far-right Vox, led by Santiago Abascal, third.",
     "why": "Spain is the European Union's fourth-largest economy. Some polls project that the PP and Vox together could win a majority, which could bring Vox into national government talks for the first time. Housing costs, corruption cases around the Socialists, and migration are the main campaign issues.",
-    "next": "Votes are counted on the night of 29 November. If no party wins 176 seats, parties must negotiate before parliament votes on a prime minister. About 163,000 overseas ballots are kept apart until Spain's Supreme Court rules on whether they count."
+    "next": "Polls are open from 9 am to 8 pm on 29 November, with first provisional results from 9 pm Spanish time (1:30 am IST on 30 November); the count of votes from abroad starts on 4 December. If no party wins 176 seats, parties must negotiate before parliament votes on a prime minister. About 163,000 overseas ballots are kept apart until Spain's Supreme Court rules on whether they count."
   },
   "keyNumbers": [
-    {"label": "Seats in Congress", "value": "350", "note": "176 for a majority", "hot": true},
-    {"label": "PP + Vox, 40dB projection", "value": "187 seats", "note": "El País / Cadena SER poll"},
-    {"label": "Overseas votes on hold", "value": "~163,000", "note": "Supreme Court suspension"},
-    {"label": "Eligible to vote from abroad", "value": "2.77 million", "note": "The Olive Press"}
+    {
+      "label": "Seats in Congress",
+      "value": "350",
+      "note": "176 for a majority",
+      "hot": true
+    },
+    {
+      "label": "PP + Vox, 40dB projection",
+      "value": "187 seats",
+      "note": "El País / Cadena SER poll"
+    },
+    {
+      "label": "Overseas votes on hold",
+      "value": "~163,000",
+      "note": "Supreme Court suspension"
+    },
+    {
+      "label": "Eligible to vote from abroad",
+      "value": "2.77 million",
+      "note": "The Olive Press"
+    }
   ],
   "forYou": "Nothing changes for travellers or Spanish residents on election day itself. Policies on housing and migration, the main campaign issues, would change only after a new government is formed and passes new laws.",
   "upcoming": [
-    {"date": "2026-11-29", "label": "29 Nov", "text": "Spain votes in its general election; counting that night"}
+    {
+      "date": "2026-11-29",
+      "label": "29 Nov",
+      "text": "Spain votes in its general election; counting that night"
+    }
   ],
   "next": "Who wins the most seats on 29 November, whether the PP and Vox together pass 176, and what the Supreme Court decides on the suspended overseas ballots.",
   "links": [],
@@ -43,9 +68,19 @@
       "status": "Confirmed · Spanish government",
       "differs": "The BBC says the election was called eight months early; RBC-Ukraine, citing El País, says parliament was dissolved nine months before its term ended.",
       "sources": [
-        {"name": "RBC-Ukraine (citing El País, Politico, Reuters)", "url": "https://newsukraine.rbc.ua/news/spain-heads-to-snap-election-amid-political-1791212815.html", "primary": true},
-        {"name": "Just the News", "url": "https://justthenews.com/world/europe/spain-calls-snap-election-sanchez-governments-agenda-stalls"},
-        {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/10/12/far-right-surges-as-crises-threaten-sanchez-could-vox-lead-spain"}
+        {
+          "name": "RBC-Ukraine (citing El País, Politico, Reuters)",
+          "url": "https://newsukraine.rbc.ua/news/spain-heads-to-snap-election-amid-political-1791212815.html",
+          "primary": true
+        },
+        {
+          "name": "Just the News",
+          "url": "https://justthenews.com/world/europe/spain-calls-snap-election-sanchez-governments-agenda-stalls"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/10/12/far-right-surges-as-crises-threaten-sanchez-could-vox-lead-spain"
+        }
       ],
       "added": "2026-11-26"
     },
@@ -57,11 +92,21 @@
       "summary": "Spain's Supreme Court refused to lift a suspension of voting rights for about 163,000 people who became Spanish citizens under the \"grandchildren's law\", which lets descendants of people who fled Spain apply for nationality. The court questioned a government instruction that widened who qualifies. Consulates are keeping these voters' ballots in separate boxes, and they will not be counted unless the court later allows it.",
       "status": "Reported",
       "numbers": [
-        {"k": "Voters affected", "v": "about 163,000"}
+        {
+          "k": "Voters affected",
+          "v": "about 163,000"
+        }
       ],
       "sources": [
-        {"name": "Russpain", "url": "https://russpain.com/news/supreme-court-keeps-163-020-grandchildren-s-votes-suspended-107153/", "primary": true},
-        {"name": "Demócrata", "url": "https://www.democrata.es/en/politics/what-happens-with-the-vote-on-the-grandchildren-s-law-in-the-elections-of-29n-and-why-are-there-separate-ballot-boxes/"}
+        {
+          "name": "Russpain",
+          "url": "https://russpain.com/news/supreme-court-keeps-163-020-grandchildren-s-votes-suspended-107153/",
+          "primary": true
+        },
+        {
+          "name": "Demócrata",
+          "url": "https://www.democrata.es/en/politics/what-happens-with-the-vote-on-the-grandchildren-s-law-in-the-elections-of-29n-and-why-are-there-separate-ballot-boxes/"
+        }
       ],
       "added": "2026-11-26"
     },
@@ -73,8 +118,15 @@
       "summary": "The two-week campaign began at midnight on 13 November. Sánchez opened in Seville, the PP's Alberto Núñez Feijóo near Barcelona, Vox's Santiago Abascal in Huesca and Ada Colau of the left-wing Frente Amplio in Madrid. Vox proposes giving Spaniards priority for housing; the PP has said it would repeal the new renter protections that parliament later passed. Feijóo has not ruled out a coalition with Vox under strict conditions, according to the BBC.",
       "status": "Reported",
       "sources": [
-        {"name": "Anadolu Agency", "url": "https://www.aa.com.tr/en/europe/spain-kicks-off-election-campaign-ahead-of-nov-29-vote/4124041", "primary": true},
-        {"name": "BBC (via Yahoo News)", "url": "https://www.yahoo.com/news/world/articles/watch-spains-election-race-181350087.html"}
+        {
+          "name": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/europe/spain-kicks-off-election-campaign-ahead-of-nov-29-vote/4124041",
+          "primary": true
+        },
+        {
+          "name": "BBC (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/world/articles/watch-spains-election-race-181350087.html"
+        }
       ],
       "added": "2026-11-26"
     },
@@ -86,13 +138,26 @@
       "summary": "The last tracking poll by 40dB for El País and Cadena SER put the PP on 31.8%, the Socialists on 30.9% and Vox on 17.3%. It projected that the PP and Vox together would win 187 seats, above the 176 needed for a majority. The government-run CIS pollster instead put the Socialists first on 34.4%; other pollsters have not shown the Socialists that high. Polls are estimates, and results may differ.",
       "status": "Reported",
       "numbers": [
-        {"k": "PP / PSOE / Vox (40dB)", "v": "31.8% / 30.9% / 17.3%"},
-        {"k": "PP + Vox projected seats (40dB)", "v": "187"}
+        {
+          "k": "PP / PSOE / Vox (40dB)",
+          "v": "31.8% / 30.9% / 17.3%"
+        },
+        {
+          "k": "PP + Vox projected seats (40dB)",
+          "v": "187"
+        }
       ],
       "differs": "The Local gives the 40dB seat projection as PP 130, PSOE 124 and Vox 57; The Olive Press gives PP 133, PSOE 125 and Vox 54. Both put PP and Vox together on 187.",
       "sources": [
-        {"name": "The Local Spain", "url": "https://www.thelocal.es/20261124/latest-who-do-polls-say-will-win-the-spanish-election", "primary": true},
-        {"name": "The Olive Press", "url": "https://www.theolivepress.es/spain-news/2026/11/25/spains-pp-raises-vote-rigging-fears-before-election/"}
+        {
+          "name": "The Local Spain",
+          "url": "https://www.thelocal.es/20261124/latest-who-do-polls-say-will-win-the-spanish-election",
+          "primary": true
+        },
+        {
+          "name": "The Olive Press",
+          "url": "https://www.theolivepress.es/spain-news/2026/11/25/spains-pp-raises-vote-rigging-fears-before-election/"
+        }
       ],
       "added": "2026-11-26"
     },
@@ -104,10 +169,52 @@
       "summary": "In a TV interview on 23 November, Feijóo said \"there has been electoral fraud\" linked to the grandchildren's law, accusing the government of setting a \"trap\" by widening who could become a citizen. On 25 November he said he was concerned about the fairness of overseas voting, and Madrid regional leader Isabel Díaz Ayuso said PP figures were worried about fraud. Sánchez said he was not sure the PP and Vox would accept the result if they fell short, and called the voting system \"absolutely guaranteed, clean and internationally recognised\".",
       "status": "Allegation · PP leader Feijóo",
       "sources": [
-        {"name": "The Olive Press", "url": "https://www.theolivepress.es/spain-news/2026/11/25/spains-pp-raises-vote-rigging-fears-before-election/", "primary": true},
-        {"name": "Demócrata (agencies)", "url": "https://www.democrata.es/en/politics/feijoo-accuses-sanchez-of-plotting-a-trap-with-the-grandkids-law-and-denounces-electoral-fraud/"}
+        {
+          "name": "The Olive Press",
+          "url": "https://www.theolivepress.es/spain-news/2026/11/25/spains-pp-raises-vote-rigging-fears-before-election/",
+          "primary": true
+        },
+        {
+          "name": "Demócrata (agencies)",
+          "url": "https://www.democrata.es/en/politics/feijoo-accuses-sanchez-of-plotting-a-trap-with-the-grandkids-law-and-denounces-electoral-fraud/"
+        }
       ],
       "added": "2026-11-26"
+    },
+    {
+      "date": "2026-11-27",
+      "dateLabel": "27 Nov 2026",
+      "phase": "world",
+      "title": "Campaign ends with rival rallies; Sánchez says he 'can't conceive' of losing",
+      "summary": "Spain's campaign closed on Friday, 27 November, with Pedro Sánchez rallying in Madrid, Alberto Núñez Feijóo in Seville and Vox's Santiago Abascal in Valencia, followed by a 'day of reflection' on Saturday. Sánchez told SER radio, \"I can't conceive of us losing,\" and set a target of 75% turnout and 176 seats for progressive parties. Before the ban on publishing polls, surveys had the PP at around 30–31% and Vox at around 17–18%, Reuters reports. In Thursday's debate Feijóo called Sumar's Ada Colau \"the little silent one\"; Sánchez and Colau called the remark sexist, and Feijóo withdrew it. Polls are open from 9 am to 8 pm, with first provisional results from 9 pm Spanish time; 38.6 million people are registered to vote.",
+      "status": "Confirmed",
+      "numbers": [
+        {
+          "k": "Registered voters",
+          "v": "38,616,949"
+        },
+        {
+          "k": "Postal votes admitted",
+          "v": "1,012,033"
+        },
+        {
+          "k": "Seats for a majority",
+          "v": "176 of 350"
+        }
+      ],
+      "differs": "El Constitucional puts registered voters abroad at about 2.66 million; an earlier report in this timeline gave 2.77 million eligible to vote from abroad.",
+      "sources": [
+        {
+          "name": "Reuters (via Irish Times)",
+          "url": "https://www.irishtimes.com/world/europe/2026/11/27/spains-sanchez-insists-he-will-defy-polls-as-election-campaign-wraps-up/",
+          "primary": true
+        },
+        {
+          "name": "El Constitucional",
+          "url": "https://www.elconstitucional.es/en/national/spain-enters-the-29n-reflection-day-after-the-last-rallies-of-sanchez-feijoo-abascal-colau-and-montero-to-mobilize-every-last-vote_10807_102.html"
+        }
+      ],
+      "added": "2026-11-29"
     }
   ]
 }

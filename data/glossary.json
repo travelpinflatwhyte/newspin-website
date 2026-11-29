@@ -60,6 +60,7 @@
     {"term": "H-1B", "also": ["H1B"], "case": true, "def": "The main US visa for skilled foreign workers, such as software engineers. An employer must sponsor it, and new visas each year are capped and given out by lottery."},
     {"term": "PERM", "case": true, "def": "The US Labor Department's labour certification, in which an employer shows that hiring a foreign worker will not hurt US workers. It is usually the first step in sponsoring someone for a green card."},
     {"term": "green card", "def": "US permanent residency. It lets a person live and work in the US without an employer's visa sponsorship."},
+    {"term": "delimitation", "def": "Redrawing the boundaries of election constituencies and deciding how many seats each state gets in the Lok Sabha and state assemblies."},
     {"term": "prevailing wage", "def": "The minimum pay the US government says an employer must offer a foreign worker for a given job and place, so that local wages are not undercut."}
   ]
 }

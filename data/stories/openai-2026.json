@@ -24,7 +24,7 @@
  "glance": {
   "what": "OpenAI moved from GPT-5 in August 2025 to the GPT-6 family in September 2026, releasing a new GPT-5.x version roughly every quarter in between. It filed confidentially for an IPO in June 2026, but Sam Altman later ruled out listing this year.",
   "why": "ChatGPT is the most widely used AI assistant, so OpenAI's choices on models, prices and safety set the pace for the whole industry.",
-  "next": "An IPO is expected in 2027. Lawsuits by California (16 November) and Oregon (17 November) are at an early stage. OpenAI's claimed AI-made proof on matrix multiplication (24 November) awaits checking by outside mathematicians."
+  "next": "An IPO is expected in 2027. Lawsuits by California (16 November) and Oregon (17 November) are at an early stage. OpenAI's claimed AI-made proof on matrix multiplication (24 November) awaits checking by outside mathematicians. OpenAI and Apple are suing each other over device trade secrets; a trial is set for July 2027."
  },
  "keyNumbers": [
   {
@@ -640,7 +640,34 @@
     }
    ],
    "added": "2026-11-26"
+  },
+  {
+   "date": "2026-11-27",
+   "dateLabel": "27 Nov 2026",
+   "phase": "law",
+   "title": "OpenAI countersues Apple, accusing it of taking trade secrets and pressuring suppliers",
+   "summary": "OpenAI filed counterclaims against Apple in a federal court in San Jose, California, on 27 November, accusing it of stealing trade secrets and \"coercing and threatening\" suppliers that work with OpenAI. The filing alleges Apple asked suppliers to name their OpenAI projects and that a former worker who returned to Apple took more than 100 files about an unreleased OpenAI device. Apple sued OpenAI and former Apple employees in July 2026, alleging theft of hardware secrets; OpenAI disputes that. Apple called the counterclaims \"a transparent attempt to distract from the substance of Apple's lawsuit\", 9to5Mac reports. A trial is set for 19 July 2027.",
+   "status": "Filed · not ruled on",
+   "numbers": [
+    {
+     "k": "Trial date",
+     "v": "19 Jul 2027"
+    }
+   ],
+   "link": "apple-story",
+   "sources": [
+    {
+     "name": "9to5Mac",
+     "url": "https://9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats/",
+     "primary": true
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/openai-countersues-apple-suppliers-pressure-devices"
+    }
+   ],
+   "added": "2026-11-29"
   }
  ],
- "updated": "2026-11-26"
+ "updated": "2026-11-29"
 }

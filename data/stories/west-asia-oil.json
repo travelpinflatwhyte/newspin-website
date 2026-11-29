@@ -13,22 +13,22 @@
   "dek": "How the US–Iran conflict disrupted the world’s most important oil route, and why it matters so much to India.",
   "seoTitle": "Strait of Hormuz crisis 2026: oil and India",
   "importance": 4,
-  "status": "US disables blockade runner; Brent near $97.50",
+  "status": "Brent ends week near $95; OPEC+ meets 29 Nov",
   "tone": "live",
-  "big": "$97.49",
-  "delta": "▲ 0.95% on 27 Nov",
-  "bigLabel": "Brent during Friday morning trading on 27 Nov (11:30 am UAE time), per The National; on track for a weekly gain of about 7%. Brent settled at $94.61 on 25 Nov and $89.37 on 23 Nov, a three-month low.",
-  "updated": "2026-11-28",
+  "big": "$95.44",
+  "delta": "▼ 1.2% on 27 Nov",
+  "bigLabel": "Brent's settlement price on 27 Nov (Reuters figures via IBTimes), up about 3% for the week. Brent settled at $94.61 on 25 Nov and $89.37 on 23 Nov, a three-month low.",
+  "updated": "2026-11-29",
   "glance": {
     "what": "Since the war began, shipping through the Strait of Hormuz has been disrupted. Brent peaked near $118 in late October, then fell sharply in November as Qatar mediated talks between Iran and the US, before rebounding on fresh attacks.",
     "why": "India imports most of its crude oil, and a large share of its oil, LNG and almost all its LPG has passed through Hormuz. The government says it absorbed ₹43 of a needed ₹50-a-litre diesel increase.",
-    "next": "Brent was near $97.50 on 27 November, on track for a weekly gain of about 7%. US forces disabled a ship that tried to breach the blockade of Iran, Central Command said, and Iran offered to help Kuwait and Italy investigate the drone attack that killed two Italian technicians, which it denies carrying out. Brent rose for a third day, to about $96, on 26 November. Saudi Arabia says a projectile hit its Jazan refinery, killing a worker and halting some operations; the Saudi-led coalition blames the Houthis, who also claim a strike on Ras Tanura. Iran's Revolutionary Guards say two tankers hit mines near Hormuz, which has not been confirmed. Qatar is trying to revive US–Iran talks. OPEC+ meets on 29 November. A drone attack on an air-defence site in Kuwait killed two Italian technicians on 26 November; Kuwait blames Iran, which denies it."
+    "next": "Brent settled at $95.44 on 27 November, up about 3% for the week. OPEC+ ministers meet online on 29 November and are expected, according to Reuters' sources, to keep first-quarter 2027 output targets unchanged. US forces disabled a ship that tried to breach the blockade of Iran, Central Command said, and Iran offered to help Kuwait and Italy investigate the drone attack that killed two Italian technicians, which it denies carrying out. Saudi Arabia says a projectile hit its Jazan refinery, killing a worker; the Saudi-led coalition blames the Houthis, who also claim a strike on Ras Tanura. Iran's Revolutionary Guards say two tankers hit mines near Hormuz, which has not been confirmed. Qatar is trying to revive US–Iran talks."
   },
   "keyNumbers": [
     {
       "label": "Brent, 27 Nov",
-      "value": "$97.49",
-      "note": "per barrel, intraday (The National)",
+      "value": "$95.44",
+      "note": "per barrel, settlement",
       "hot": true
     },
     {
@@ -52,7 +52,7 @@
     {
       "date": "2026-11-29",
       "label": "29 Nov",
-      "text": "OPEC+ ministers meet to set output for 2027"
+      "text": "OPEC+ ministers meet online; output targets for early 2027 expected to stay unchanged (Reuters sources)"
     }
   ],
   "next": "Whether Qatar can restart US–Iran talks; more attacks on Saudi oil sites and tankers in Hormuz; OPEC+ meets on 29 November to set 2027 output.",
@@ -1152,7 +1152,50 @@
         }
       ],
       "added": "2026-11-28"
+    },
+    {
+      "date": "2026-11-27",
+      "dateLabel": "27 Nov 2026",
+      "phase": "market",
+      "title": "Brent settles 1.2% lower at $95.44 but posts its first weekly gain of November; OPEC+ meets on 29 November",
+      "summary": "Brent crude fell $1.13, or 1.2%, to settle at $95.44 a barrel on Friday, 27 November, per Reuters figures reported by IBTimes, but rose about 3% over the week, its first weekly gain in November after three weekly falls. US crude (WTI) settled at $83.08, down 60 cents from Wednesday. The National reports that oil traffic through the Strait of Hormuz averaged 9.25 million barrels a day in the week to 24 November, about 54% of the pre-war level. OPEC+ ministers meet online on Sunday, 29 November; Reuters cites sources who say there is agreement in principle to keep output targets unchanged for the first quarter of 2027, while a review of members' production capacity is holding up targets for later in 2027.",
+      "status": "Market data",
+      "numbers": [
+        {
+          "k": "Brent settle, 27 Nov",
+          "v": "$95.44"
+        },
+        {
+          "k": "WTI settle, 27 Nov",
+          "v": "$83.08"
+        },
+        {
+          "k": "Hormuz flows, week to 24 Nov",
+          "v": "9.25 mbpd"
+        }
+      ],
+      "differs": "Reports differ on WTI's weekly change (IBTimes: down 0.9%; The National: down 0.4%) and on the capacity review's figure for Iraq (Reuters: a preliminary 4.9 million barrels a day, which Iraq disputes; AFP: 5 million, against Iraq's claim of 5.2 million).",
+      "sources": [
+        {
+          "name": "IBTimes (Reuters figures)",
+          "url": "https://www.ibtimes.com.au/oil-prices-brent-weekly-gain-middle-east-attacks-opec-1879508",
+          "primary": true
+        },
+        {
+          "name": "The National",
+          "url": "https://thenationalnews.com/business/energy/2026/11/27/oil-set-to-post-weekly-gain-as-middle-east-attacks-stoke-supply-concerns"
+        },
+        {
+          "name": "Reuters (via Business Recorder)",
+          "url": "https://www.brecorder.com/news/40451105/opec-set-to-keep-oil-production-targets-steady"
+        },
+        {
+          "name": "AFP (via Kuwait Times)",
+          "url": "https://kuwaittimes.com/article/54523/business/opec-facing-tricky-talks-on-2027-output-capacity-targets/"
+        }
+      ],
+      "added": "2026-11-29"
     }
   ],
-  "deltaTone": "bad"
+  "deltaTone": "neutral"
 }

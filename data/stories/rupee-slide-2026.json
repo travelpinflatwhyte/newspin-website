@@ -15,7 +15,7 @@
  "delta": "▲ ≈ 4.0% off the low",
  "deltaTone": "good",
  "bigLabel": "Rupees per US dollar at the close on 27 Nov (PTI, provisional). Eight-month high of 92.20 on 25 Nov; record closing low 96.88 on 8 Oct.",
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "glance": {
   "what": "The rupee hit a string of record lows in 2026, with a record closing low of 96.88 per dollar on 8 October. It strengthened for most of November. On 25 November it closed at 92.20, per PTI's revised figure: an eight-month high that erased its losses since April. It then slipped for two days, closing at 92.98 (provisional) on 27 November, down 60 paise, as oil prices rose and the dollar firmed.",
   "why": "A weaker rupee makes imports like oil, electronics and foreign travel or education more expensive, and adds to inflation.",
@@ -594,6 +594,40 @@
     }
    ],
    "added": "2026-11-28"
+  },
+  {
+   "date": "2026-11-27",
+   "dateLabel": "27 Nov 2026",
+   "phase": "data",
+   "title": "Forex reserves fall $4.44 billion to $700.90 billion, mainly on lower gold values",
+   "summary": "India's foreign exchange reserves fell $4.44 billion to $700.90 billion in the week to 20 November, RBI data released on Friday, 27 November, show. Most of the fall came from gold, whose value dropped $4.10 billion to $94.52 billion. Foreign currency assets slipped $266 million to $583.19 billion. The Tribune (ANI) calls it a 16-week low. Reserves are the RBI's buffer for selling dollars to steady the rupee.",
+   "status": "Official data · RBI",
+   "numbers": [
+    {
+     "k": "Reserves, 20 Nov week",
+     "v": "$700.90 bn"
+    },
+    {
+     "k": "Weekly change",
+     "v": "−$4.44 bn"
+    },
+    {
+     "k": "Gold",
+     "v": "$94.52 bn"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/finance/news/india-s-forex-reserves-fall-4-44-billion-to-700-90-billion-on-gold-losses-126112700994_1.html",
+     "primary": true
+    },
+    {
+     "name": "The Tribune (ANI)",
+     "url": "https://www.tribuneindia.com/news/central-bank/indias-forex-reserves-fall-to-16-week-low-of-usd-700-90-billion-as-gold-reserves-decline"
+    }
+   ],
+   "added": "2026-11-29"
   }
  ]
 }

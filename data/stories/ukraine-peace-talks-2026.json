@@ -14,16 +14,16 @@
   "dek": "US-brokered talks restarted in November after nine months and agreed a big prisoner swap. Then Ukraine hit the Crimean bridge, Putin hardened his line and Russia struck Kyiv's bridges.",
   "seoTitle": "Russia–Ukraine peace talks 2026: timeline",
   "importance": 4,
-  "status": "Zelenskyy urges US pressure on Putin; swap still being prepared",
+  "status": "Drones hit Kyiv infrastructure; swap still being prepared",
   "tone": "live",
   "big": "1,000+",
   "delta": "prisoners per side",
   "bigLabel": "Size of the prisoner exchange agreed in Abu Dhabi on 11 Nov, per a Russian general quoted by TASS. Kyiv says the first prisoners could return in late November or early December; the final number is not set.",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "glance": {
     "what": "The US brokered three-way talks with Russia and Ukraine in Abu Dhabi in January and February 2026, then they stalled for nine months. They resumed on 10–11 November and agreed a large prisoner exchange, but not the main dispute: Russia wants all of Ukraine's Donbas region. In the week after, Ukraine struck the bridge linking Russia to occupied Crimea three times. On 20 November Russia hit three bridges in Kyiv; Ukraine said eight people were killed.",
     "why": "It is Europe's largest war since 1945. Its course affects energy and food prices, sanctions on Russia (including on the oil India buys) and European security.",
-    "next": "No date is set for the next round. The Kremlin says lists for a \"truly large-scale\" prisoner exchange are being drawn up with mediators, and Zelenskyy says Ukraine is preparing it; Kyiv expects the first stage in late November or early December. The Kremlin says the peace process \"isn't going along smoothly\" and blames Europe. Russian missiles and drones hit Kyiv, Kharkiv and Kryvyi Rih on 25–26 November. Trump says he asked Putin to pull back military aggression across Europe; the Kremlin has not said whether Putin will attend the G20 summit in Florida on 14–15 December. On 27 November Zelenskyy urged the US to put more pressure on Putin and called Trump's 'my friend' remark about him strange; the Kremlin said he was insulting Trump."
+    "next": "No date is set for the next round. The Kremlin says lists for a \"truly large-scale\" prisoner exchange are being drawn up with mediators, and Zelenskyy says Ukraine is preparing it; Kyiv expects the first stage in late November or early December. The Kremlin says the peace process \"isn't going along smoothly\" and blames Europe. Russian missiles and drones hit Kyiv, Kharkiv and Kryvyi Rih on 25–26 November. Trump says he asked Putin to pull back military aggression across Europe; the Kremlin has not said whether Putin will attend the G20 summit in Florida on 14–15 December. On 27 November Zelenskyy urged the US to put more pressure on Putin and called Trump's 'my friend' remark about him strange; the Kremlin said he was insulting Trump. On 28 November Russian drones hit a critical infrastructure site in Kyiv, and Ukraine stopped exporting electricity because of grid damage."
   },
   "keyNumbers": [
     {
@@ -669,6 +669,41 @@
         }
       ],
       "added": "2026-11-28"
+    },
+    {
+      "date": "2026-11-28",
+      "dateLabel": "28 Nov 2026",
+      "phase": "world",
+      "title": "Russian drones hit a Kyiv infrastructure site; at least nine people reported killed across Ukraine",
+      "summary": "Russia struck a critical infrastructure facility in Kyiv on Saturday, 28 November, Mayor Vitali Klitschko said, warning that some areas could lose electricity and water. In Kharkiv a drone hit a nine-storey block of flats, and in Nizhyn, in the Chernihiv region, seven people were killed in an attack on a business the day before, the emergency service said. Ukraine's air force said it downed or jammed 141 of 162 Russian drones overnight. Russia's defence ministry said it shot down 1,246 Ukrainian drones overnight. Ukraine has halted electricity exports because of damage to its grid, the Kyiv Independent reports.",
+      "status": "Confirmed · Ukrainian officials",
+      "numbers": [
+        {
+          "k": "Russian drones launched",
+          "v": "162"
+        },
+        {
+          "k": "Downed or jammed",
+          "v": "141"
+        },
+        {
+          "k": "Drones Russia says it downed",
+          "v": "1,246"
+        }
+      ],
+      "differs": "AP reports at least nine people killed across Ukraine; the Kyiv Independent reports 10 killed and 55 injured over the past day.",
+      "sources": [
+        {
+          "name": "AP (via ABC News)",
+          "url": "https://abcnews.com/International/wireStory/9-reported-killed-ukraine-russia-downs-record-number-138495462",
+          "primary": true
+        },
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russian-drones-target-critical-infrastructure-in-kyiv-residential-building-in-kharkiv/"
+        }
+      ],
+      "added": "2026-11-29"
     }
   ]
 }

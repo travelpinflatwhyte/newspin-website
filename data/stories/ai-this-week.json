@@ -15,7 +15,7 @@
   "big": "5",
   "delta": "AI firms sued",
   "bigLabel": "Companies named in a lawsuit filed on 12 Nov that asks a court to freeze advanced AI development",
-  "updated": "2026-11-27",
+  "updated": "2026-11-29",
   "glance": {
     "what": "In the past two weeks OpenAI, Google, Meta, Anthropic, Alibaba, Zhipu and Microsoft released new models. Nvidia forced out its founder, reported doubled sales, then brought Jensen Huang back, and the US blacklisted Megaspeed, the firm at the centre of the reports. Anthropic listed on Nasdaq and has traded just below its IPO price since 24 November. Nonprofits asked a court to freeze frontier AI, and California sued OpenAI over AI safety. Anthropic and OpenAI have both posted AI-made maths proofs that outside mathematicians have not yet checked. Axios reported that some staff at both firms doubt some unreleased models can be released safely; Dario Amodei called a related Axios claim about him \"absurd\". The FCC approved SpaceX's plan for up to a million AI computing satellites, and Reuters reported that US limits are delaying Chinese models.",
     "why": "AI is now in phones, offices and government services. Who builds it, who pays for it and what rules apply decide what you can use, what it costs and how safe it is.",
@@ -894,6 +894,30 @@
       ],
       "link": "anthropic-2026",
       "added": "2026-11-27"
+    },
+    {
+      "date": "2026-11-28",
+      "dateLabel": "28 Nov 2026",
+      "phase": "tech",
+      "title": "OpenAI countersues Apple; Nvidia halts server shipments to four Southeast Asian countries; report says Iran used Starlink",
+      "summary": "OpenAI filed counterclaims against Apple on 27 November, accusing it of taking trade secrets and pressuring suppliers not to work with OpenAI; Apple called them a distraction from its own lawsuit. The Financial Times reported, via Reuters, that Nvidia told partners to stop shipping AI servers to Malaysia, Singapore, Thailand and Indonesia while it works through a new US licence rule. The Washington Post reported that a classified report says Iran used Starlink during the war; the Pentagon says it is not aware of such a report.",
+      "status": "Reported",
+      "sources": [
+        {
+          "name": "9to5Mac",
+          "url": "https://9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats/",
+          "primary": true
+        },
+        {
+          "name": "Reuters (via Business Standard)",
+          "url": "https://www.business-standard.com/world-news/nvidia-halts-shipments-of-ai-servers-to-four-southeast-asian-countries-126112601562_1.html"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+        }
+      ],
+      "added": "2026-11-29"
     }
   ]
 }

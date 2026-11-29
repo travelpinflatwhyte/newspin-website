@@ -27,10 +27,10 @@
   "delta": "approved 25 Nov",
   "deltaTone": "neutral",
   "bigLabel": "Data-centre satellites the FCC has allowed SpaceX to launch, by 2040",
-  "updated": "2026-11-27",
-  "heroTitle": "US clears SpaceX to launch up to a million data-centre satellites",
-  "heroDek": "The FCC approved the Starmind network on 25 November over objections from astronomers and Amazon. In India, Starlink is licensed but still waiting for spectrum and security clearance.",
-  "heroAsOf": "2026-11-27",
+  "updated": "2026-11-29",
+  "heroTitle": "Report says Iran used Starlink in the war; the Pentagon says it knows of no such report",
+  "heroDek": "The Washington Post cites a classified report; the Pentagon disputes it. The FCC approved SpaceX's million-satellite Starmind network on 25 November. In India, Starlink is licensed but still waiting for spectrum and security clearance.",
+  "heroAsOf": "2026-11-29",
   "glance": {
     "what": "Starlink is SpaceX's satellite internet service, with over 11,100 satellites in low Earth orbit and 13.6 million home subscribers. On 25 November the US Federal Communications Commission (FCC) approved a separate SpaceX plan for up to 1,000,000 satellites that would work as data centres for AI in orbit. In India, Starlink got its licence in June 2025 but has not launched.",
     "why": "Starlink can bring internet to villages and remote areas that cables and towers do not reach. A million more satellites would crowd orbit; astronomers say they would spoil the night sky and telescope images. In Ukraine, the army relies on the service for drones and communications.",
@@ -679,6 +679,28 @@
         }
       ],
       "added": "2026-11-27"
+    },
+    {
+      "date": "2026-11-28",
+      "dateLabel": "28 Nov 2026",
+      "phase": "world",
+      "title": "Washington Post: classified report says Iran used Starlink in the war; Pentagon says it is not aware of such a report",
+      "summary": "The Washington Post reported that a classified report shared with Defense Secretary Pete Hegseth says Iran used Starlink as a backup communications channel early in the US war on Iran, including to oversee drone attacks, after the US targeted its usual systems, according to TechCrunch and The Brief. A Pentagon spokesperson said the department is \"not aware of the existence\" of such a report. According to the Post, Elon Musk was angered when he learned of the use in March, and SpaceX then tightened its Starlink sales rules. SpaceX has not commented publicly.",
+      "status": "Reported · Washington Post",
+      "link": "west-asia-oil",
+      "differs": "The Post describes a classified report; the Pentagon says it is not aware that such a report exists.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+          "primary": true
+        },
+        {
+          "name": "The Brief",
+          "url": "https://www.thebrief.news/en/standard/article/48257/iran-reportedly-used-starlink-internet-in-military-operations-against-the-us"
+        }
+      ],
+      "added": "2026-11-29"
     }
   ]
 }

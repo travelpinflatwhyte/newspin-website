@@ -1,0 +1,165 @@
+{
+  "slug": "delimitation-lok-sabha-bills",
+  "short": "Delimitation bills",
+  "category": "Policy",
+  "regions": [
+    "India"
+  ],
+  "people": [
+    "Narendra Modi",
+    "M.K. Stalin",
+    "Arjun Ram Meghwal"
+  ],
+  "title": "More Lok Sabha seats and a women's quota: the delimitation bills, from defeat to a second try",
+  "dek": "A plan to enlarge the Lok Sabha and state assemblies by half and bring in seats reserved for women failed in April. A revised version goes to Parliament on 30 November.",
+  "seoTitle": "Delimitation bill 2026: Lok Sabha seats explained",
+  "importance": 4,
+  "status": "Bills to be introduced on 30 Nov",
+  "tone": "hot",
+  "big": "850",
+  "delta": "proposed Lok Sabha maximum",
+  "deltaTone": "neutral",
+  "bigLabel": "Proposed maximum size of the Lok Sabha under the Constitution (132nd Amendment) Bill, up from the current limit of 550 (The Wire). The Lok Sabha has 543 seats now.",
+  "updated": "2026-11-29",
+  "glance": {
+    "what": "On 27 November the Union Cabinet approved two bills that would raise every state's number of Lok Sabha and assembly seats by 50% and bring in seats reserved for women. They replace a similar package that the Lok Sabha defeated on 17 April 2026, when it fell short of the two-thirds majority needed to change the Constitution. The DMK, which opposed the April bill, now backs the new one; the Congress-led INDIA bloc opposes it.",
+    "why": "Delimitation decides how many MPs and MLAs each state gets and where constituency lines fall. Since 1976 each state's share of Lok Sabha seats has been frozen on 1971 population figures. Southern states, whose populations grew more slowly, have feared losing seats to northern states if seats were redrawn by today's population. Raising every state's seats by the same proportion keeps each state's share as it is. The bills would also bring in the one-third quota for women passed in 2023.",
+    "next": "Law minister Arjun Ram Meghwal is due to introduce the bills in the Lok Sabha on 30 November, the first day of a special sitting; the Rajya Sabha sits from 2 December. A constitutional amendment needs the support of two-thirds of members present and voting. The government wants the women's quota in place before the 2029 Lok Sabha election."
+  },
+  "keyNumbers": [
+    {
+      "label": "Proposed Lok Sabha maximum",
+      "value": "850",
+      "note": "now 550; 543 seats filled by election",
+      "hot": true
+    },
+    {
+      "label": "Seat increase per state",
+      "value": "50%",
+      "note": "Lok Sabha and assemblies"
+    },
+    {
+      "label": "Women's quota",
+      "value": "one-third",
+      "note": "of seats"
+    },
+    {
+      "label": "April vote",
+      "value": "298–230",
+      "note": "352 needed; bill defeated"
+    }
+  ],
+  "forYou": "If the bills pass, your state would get more MPs and MLAs, and constituency boundaries would be redrawn, so your constituency may change. One in three seats would be reserved for women. Nothing changes for voters until a delimitation commission redraws the map.",
+  "upcoming": [
+    {
+      "date": "2026-11-30",
+      "label": "30 Nov",
+      "text": "Bills due to be introduced in the Lok Sabha"
+    },
+    {
+      "date": "2026-12-02",
+      "label": "2 Dec",
+      "text": "Rajya Sabha special sitting begins"
+    }
+  ],
+  "next": "Introduction in the Lok Sabha on 30 November; whether the government can find a two-thirds majority this time.",
+  "links": [],
+  "events": [
+    {
+      "date": "2026-04-17",
+      "dateLabel": "17 Apr 2026",
+      "phase": "law",
+      "key": true,
+      "title": "Lok Sabha defeats the first delimitation bill; it falls 54 votes short",
+      "summary": "During a special session from 16 to 18 April, the Lok Sabha voted on the Constitution (131st Amendment) Bill, 2026, which would have expanded the house from 543 seats to as many as 850 and was linked to bringing in the women's quota. Of 528 members present, 298 voted for it and 230 against. A constitutional amendment needs two-thirds of those present and voting, which was 352, so it failed. The government then withdrew the linked Delimitation Bill and a bill on union territories. Opposition parties, including the DMK, had opposed the package.",
+      "status": "Confirmed",
+      "numbers": [
+        {
+          "k": "For",
+          "v": "298"
+        },
+        {
+          "k": "Against",
+          "v": "230"
+        },
+        {
+          "k": "Needed",
+          "v": "352"
+        }
+      ],
+      "sources": [
+        {
+          "name": "LawStreet",
+          "url": "https://lawstreet.co/executive/lok-sabha-rejects-constitution-131st-amendment-bill-2026-delimitation-package-falls-short-of-two-thirds-majority",
+          "primary": true
+        },
+        {
+          "name": "ISAS, National University of Singapore",
+          "url": "https://www.isas.nus.edu.sg/papers/womens-quota-bill-defeated-in-india-amid-row-over-delimitation/"
+        }
+      ],
+      "added": "2026-11-29"
+    },
+    {
+      "date": "2026-11-27",
+      "dateLabel": "27 Nov 2026",
+      "phase": "law",
+      "key": true,
+      "title": "Cabinet approves a new bill to raise every state's seats by 50% and freeze shares until 2051",
+      "summary": "The Union Cabinet, chaired by Prime Minister Narendra Modi, approved the Constitution (132nd Amendment) Bill, 2026 and the Delimitation (Second) Bill, 2026 on 27 November. The amendment would give every state and union territory 50% more Lok Sabha and assembly seats, raise the Lok Sabha's maximum size from 550 to 850 and the limit for state assemblies from 500 to 650, and extend the freeze on each state's share of Lok Sabha seats by 25 years, to 2051, The Wire reports. A three-member commission would redraw constituencies. The bills also bring in seats reserved for women. The earlier bills are to be formally withdrawn first, IANS reports.",
+      "status": "Confirmed · Union Cabinet",
+      "numbers": [
+        {
+          "k": "Lok Sabha maximum",
+          "v": "550 → 850"
+        },
+        {
+          "k": "Assembly maximum",
+          "v": "500 → 650"
+        },
+        {
+          "k": "Seat shares frozen until",
+          "v": "2051"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Wire",
+          "url": "https://m.thewire.in/article/politics/new-delimitation-linked-lok-sabha-expansion-bill-50-pc-increase-freeze-proportions",
+          "primary": true
+        },
+        {
+          "name": "The Hans India (IANS)",
+          "url": "https://www.thehansindia.com/news/cities/new-delhi/arjun-ram-meghwal-to-introduce-delimitation-bill-in-lok-sabha-on-monday-1146682"
+        }
+      ],
+      "added": "2026-11-29"
+    },
+    {
+      "date": "2026-11-28",
+      "dateLabel": "28 Nov 2026",
+      "phase": "policy",
+      "title": "DMK switches to support the bill; the INDIA bloc opposes it",
+      "summary": "The DMK, which has 22 Lok Sabha MPs and voted against the April bill, said it would support the new one. DMK leader M.K. Stalin wrote on X on 28 November that it gives \"a 50 per cent increase in constituencies for all states based on the 1971 population.\" The Congress-led INDIA bloc opposes the bill: Congress wants the Lok Sabha kept at its present size, with the women's quota applied within it, Outlook reports. Trinamool Congress MP Saket Gokhale called it \"an eyewash\". The JMM had not decided its position.",
+      "status": "Stated · DMK, opposition parties",
+      "numbers": [
+        {
+          "k": "DMK Lok Sabha MPs",
+          "v": "22"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Outlook",
+          "url": "https://www.outlookindia.com/national/breaking-news-india-world-live-updates-parliament-session-delimitation-thiruparankundram-deepam-pm-modi-up-election-november-28",
+          "primary": true
+        },
+        {
+          "name": "Daily Jagran",
+          "url": "https://www.thedailyjagran.com/india/news/delimitation-bill-congress-gains-tamil-nadu-power-loses-crucial-lok-sabha-backing-as-dmk-supports-centre-10338018"
+        }
+      ],
+      "added": "2026-11-29"
+    }
+  ]
+}

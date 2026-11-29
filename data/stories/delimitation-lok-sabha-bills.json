@@ -22,7 +22,7 @@
   "bigLabel": "Proposed maximum size of the Lok Sabha under the Constitution (132nd Amendment) Bill, up from the current limit of 550 (The Wire). The Lok Sabha has 543 seats now.",
   "updated": "2026-11-29",
   "glance": {
-    "what": "On 27 November the Union Cabinet approved two bills that would raise every state's number of Lok Sabha and assembly seats by 50% and bring in seats reserved for women. They replace a similar package that the Lok Sabha defeated on 17 April 2026, when it fell short of the two-thirds majority needed to change the Constitution. The DMK, which opposed the April bill, now backs the new one; the Congress-led INDIA bloc opposes it.",
+    "what": "On 27 November the Union Cabinet approved two bills that would raise every state's number of Lok Sabha and assembly seats by 50% and bring in seats reserved for women. They replace a similar package that the Lok Sabha defeated on 17 April 2026, when it fell short of the two-thirds majority needed to change the Constitution. The DMK, which opposed the April bill, now backs the new one; the Congress-led INDIA bloc opposes it. The NCP (SP), part of that bloc, says it will state its position in the Lok Sabha.",
     "why": "Delimitation decides how many MPs and MLAs each state gets and where constituency lines fall. Since 1976 each state's share of Lok Sabha seats has been frozen on 1971 population figures. Southern states, whose populations grew more slowly, have feared losing seats to northern states if seats were redrawn by today's population. Raising every state's seats by the same proportion keeps each state's share as it is. The bills would also bring in the one-third quota for women passed in 2023.",
     "next": "Law minister Arjun Ram Meghwal is due to introduce the bills in the Lok Sabha on 30 November, the first day of a special sitting; the Rajya Sabha sits from 2 December. A constitutional amendment needs the support of two-thirds of members present and voting. The government wants the women's quota in place before the 2029 Lok Sabha election."
   },
@@ -62,7 +62,7 @@
       "text": "Rajya Sabha special sitting begins"
     }
   ],
-  "next": "Introduction in the Lok Sabha on 30 November; whether the government can find a two-thirds majority this time.",
+  "next": "Introduction in the Lok Sabha on 30 November; where the NCP (SP) and other undecided parties stand; whether the government can find a two-thirds majority this time.",
   "links": [],
   "events": [
     {
@@ -136,6 +136,37 @@
       "added": "2026-11-29"
     },
     {
+      "date": "2026-11-27",
+      "dateLabel": "27 Nov 2026",
+      "phase": "policy",
+      "title": "NCP (SP) gives mixed signals: one leader says it will back the bill, Supriya Sule says no decision yet",
+      "summary": "After meeting party chief Sharad Pawar on 27 November, NCP (SP) MLA Jitendra Awhad said the party would support the delimitation bill. Working president Supriya Sule called this a \"miscommunication\", Deccan Chronicle reports, and said no decision would be taken without reading the draft bill; she said the party would state its stand in the Lok Sabha on 30 November. Chief whip Amol Kolhe also said no decision had been taken. Sule had earlier set three conditions: the women's quota, the same 50% increase for every state, and enough opposition members on the delimitation commission. The party has issued a whip telling its eight Lok Sabha MPs to be present from 30 November.",
+      "status": "Stated · NCP (SP) leaders",
+      "numbers": [
+        {
+          "k": "NCP (SP) Lok Sabha MPs",
+          "v": "8"
+        }
+      ],
+      "differs": "The Week reported that NCP (SP) had announced its support, without Sule's statement; Outlook and Deccan Chronicle report that the party has not decided.",
+      "sources": [
+        {
+          "name": "Outlook",
+          "url": "https://www.outlookindia.com/national/sharad-pawars-ncpsp-to-support-delimitation-bill",
+          "primary": true
+        },
+        {
+          "name": "Deccan Chronicle",
+          "url": "https://www.deccanchronicle.com/nation/ncp-sp-divided-over-delimitation-bill-2008650"
+        },
+        {
+          "name": "The Week",
+          "url": "https://www.theweek.in/news/india/2026/11/27/opposition-unity-under-strain-ncpsp-backs-delimitation-ahead-of-special-parliament-session.html"
+        }
+      ],
+      "added": "2026-11-29"
+    },
+    {
       "date": "2026-11-28",
       "dateLabel": "28 Nov 2026",
       "phase": "policy",
@@ -157,6 +188,26 @@
         {
           "name": "Daily Jagran",
           "url": "https://www.thedailyjagran.com/india/news/delimitation-bill-congress-gains-tamil-nadu-power-loses-crucial-lok-sabha-backing-as-dmk-supports-centre-10338018"
+        }
+      ],
+      "added": "2026-11-29"
+    },
+    {
+      "date": "2026-11-29",
+      "dateLabel": "29 Nov 2026",
+      "phase": "law",
+      "title": "Lok Sabha business list puts the bills on Monday's agenda",
+      "summary": "The Lok Sabha's list of business for 30 November, circulated to MPs, shows law minister Arjun Ram Meghwal introducing the Constitution (132nd Amendment) Bill and the Delimitation (Second) Bill on the first day of the special sitting, IBTimes reports. Home minister Amit Shah is to introduce a bill bringing the laws for Delhi, Jammu and Kashmir and Puducherry into line with the amendment. The earlier bills, which did not pass in April, are to be withdrawn first. Parliamentary affairs minister Kiren Rijiju had also said the bills would come on Monday, the Free Press Journal reports.",
+      "status": "Confirmed · Lok Sabha list of business (via IBTimes)",
+      "sources": [
+        {
+          "name": "IBTimes India",
+          "url": "https://www.ibtimes.co.in/arjun-ram-meghwal-introduce-delimitation-bill-lok-sabha-monday-908767",
+          "primary": true
+        },
+        {
+          "name": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/delimitation-bill-all-eyes-on-ncp-sp-as-india-bloc-unity-faces-test"
         }
       ],
       "added": "2026-11-29"

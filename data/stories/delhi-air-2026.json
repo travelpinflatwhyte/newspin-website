@@ -9,32 +9,32 @@
   "dek": "From a clean October day to Diwali smog, Stage III curbs and their lifting. How Delhi's air turned this season, and what the rules mean for you.",
   "seoTitle": "Delhi AQI and GRAP 2026: winter pollution timeline",
   "importance": 4,
-  "status": "Poor, near very poor · Stage II",
+  "status": "Very poor · Stage II",
   "tone": "hot",
-  "big": "293",
-  "delta": "poor",
-  "bigLabel": "Delhi's daily AQI for 28 Nov (The Patriot, The Pioneer), the highest since 14 Nov; it was 403 ('severe') on the morning of 13 Nov",
+  "big": "329",
+  "delta": "very poor",
+  "bigLabel": "Delhi's AQI at 8 am on 29 Nov (Delhi Department of Environment, via NationPress and IBTimes); the daily AQI for 28 Nov was 293. It was 403 ('severe') on the morning of 13 Nov",
   "updated": "2026-11-29",
   "glance": {
-    "what": "Delhi's air turned 'severe' on 13 November, with AQI at 403, then eased into the 'poor' band: 214 at 7 am on 18 November, 289 at 8:30 am on 19 November, 269 at 8 am on 20 November, the season's coldest morning so far, 278 on 21 November, with 25 of 57 stations 'very poor', 237 at 9 am on 22 November, a daily average of 227 on 24 November, 220 on 25 November, 224 on 26 November, 226 on 27 November and 293 for 28 November as a whole, the highest since 14 November, with 29 of 59 stations 'very poor'. Curbs moved from Stage I on 21 October to Stage III on 6 November; the air commission lifted Stage III on 17 November, leaving Stage I and II in force. Diwali brought the worst festival-day air since 2021.",
+    "what": "Delhi's air turned 'severe' on 13 November, with AQI at 403, then eased into the 'poor' band: 214 at 7 am on 18 November, 289 at 8:30 am on 19 November, 269 at 8 am on 20 November, the season's coldest morning so far, 278 on 21 November, with 25 of 57 stations 'very poor', 237 at 9 am on 22 November, a daily average of 227 on 24 November, 220 on 25 November, 224 on 26 November, 226 on 27 November and 293 for 28 November as a whole, the highest since 14 November, with 29 of 59 stations 'very poor'. On the morning of 29 November it reached 329 ('very poor'), with Chandni Chowk 'severe' at 428. Curbs moved from Stage I on 21 October to Stage III on 6 November; the air commission lifted Stage III on 17 November, leaving Stage I and II in force. Diwali brought the worst festival-day air since 2021.",
     "why": "Air in the 'very poor' and 'severe' bands harms everyone's lungs, especially children, older people and anyone with asthma or heart disease. Each GRAP stage adds limits on construction, vehicles and burning.",
-    "next": "Saturday's AQI was 293 ('poor'), just below the 'very poor' band, with half the stations 'very poor'. The official forecast expects 'very poor' air on 29 and 30 November and 'poor' on 1 December. Stage I and II curbs stay. The air commission wants Delhi and nearby states to cut pollution by 15–20% in 2027. Out-of-state vehicles that are not BS-VI are barred from Delhi until 31 January 2027."
+    "next": "Delhi's air turned 'very poor' on Sunday morning, 29 November, at 329, as the official forecast expected; it forecasts 'very poor' air on 30 November and 'poor' on 1 December. Stage I and II curbs stay. The air commission wants Delhi and nearby states to cut pollution by 15–20% in 2027. Out-of-state vehicles that are not BS-VI are barred from Delhi until 31 January 2027."
   },
   "keyNumbers": [
+    {
+      "label": "AQI, 29 Nov 8 am",
+      "value": "329",
+      "note": "very poor; Chandni Chowk severe at 428",
+      "hot": true
+    },
     {
       "label": "AQI, 28 Nov",
       "value": "293",
       "note": "poor; 29 of 59 stations very poor",
-      "hot": true
-    },
-    {
-      "label": "AQI, 27 Nov",
-      "value": "226",
-      "note": "poor",
       "hot": false
     },
     {
-      "label": "Forecast, 29–30 Nov",
+      "label": "Forecast, 30 Nov",
       "value": "very poor",
       "note": "official early warning",
       "hot": false
@@ -68,7 +68,7 @@
       "text": "Entry curbs on non-BS-VI outside vehicles end"
     }
   ],
-  "next": "Stage I and II curbs stay; the official forecast expected 'very poor' air on 28 and 29 November.",
+  "next": "Stage I and II curbs stay; the official forecast expects 'very poor' air on 30 November and 'poor' on 1 December. Whether the air commission tightens curbs if readings reach 'severe'.",
   "links": [
     "west-asia-oil"
   ],
@@ -935,6 +935,37 @@
         {
           "name": "The Pioneer",
           "url": "https://dailypioneer.com/delhi/capitals-air-quality-deteriorates-sharply-to-settle-in-poor-category"
+        }
+      ],
+      "added": "2026-11-29"
+    },
+    {
+      "date": "2026-11-29",
+      "dateLabel": "29 Nov 2026",
+      "phase": "data",
+      "title": "AQI turns 'very poor' at 329 on Sunday morning; Chandni Chowk 'severe' at 428",
+      "summary": "Delhi's overall AQI was 329 ('very poor') at 8 am on Sunday, 29 November, according to Delhi government Department of Environment data reported by NationPress and IBTimes. Chandni Chowk was in the 'severe' band at 428, followed by Sirifort (405), North Campus (400), DTU (395) and CRRI Mathura Road (394). Fine particles (PM2.5) were the main pollutant at 49 of 58 reporting stations. IBTimes says calm winds slowed the spread of pollutants and that Stage II of GRAP stays in force. The official forecast had expected 'very poor' air on 29 and 30 November.",
+      "status": "Official data · Delhi Department of Environment (via NationPress, IBTimes)",
+      "numbers": [
+        {
+          "k": "AQI, 29 Nov 8 am",
+          "v": "329 (very poor)"
+        },
+        {
+          "k": "Chandni Chowk",
+          "v": "428 (severe)"
+        }
+      ],
+      "differs": "These are 8 am readings from the Delhi government's network. NationPress and IBTimes give Saturday's figure as 279, a morning reading; the CPCB daily figure for Saturday was 293. IBTimes's page summary gives Chandni Chowk as 427 and Sirifort as 404, against 428 and 405 in its article text.",
+      "sources": [
+        {
+          "name": "NationPress",
+          "url": "https://www.nationpress.com/national/delhi-aqi-slips-to-very-poor-329",
+          "primary": true
+        },
+        {
+          "name": "IBTimes India",
+          "url": "https://www.ibtimes.co.in/delhi-air-quality-remains-very-poor-aqi-329-check-city-wise-pollution-levels-across-india-908776"
         }
       ],
       "added": "2026-11-29"

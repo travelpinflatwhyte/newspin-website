@@ -15,11 +15,11 @@
  "delta": "▲ 25 bps",
  "deltaTone": "neutral",
  "bigLabel": "Repo rate after the 7 Oct hike",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "glance": {
   "what": "On 7 Oct 2026 the RBI raised its key rate to 5.50%, its first increase since February 2023, after cutting it five times in 2025.",
   "why": "Inflation picked up sharply through mid-2026. Borrowers with repo-linked floating loans may see higher EMIs at their next reset.",
-  "next": "The next policy meeting is 2–4 Dec 2026, with the decision on 4 December. With October inflation at 6.09%, 56 of 61 economists in a Reuters poll and all 14 in a Moneycontrol poll expect a rise to 5.75%; Nomura now expects a bigger rise, to 6%. GDP figures for July–September are due on 30 November."
+  "next": "The next policy meeting is 2–4 Dec 2026, with the decision on 4 December. With October inflation at 6.09%, 56 of 61 economists in a Reuters poll and all 14 in a Moneycontrol poll expect a rise to 5.75%; Nomura now expects a bigger rise, to 6%. GDP grew 7.9% in July–September, above the RBI's 7.2% projection."
  },
  "keyNumbers": [
   {
@@ -46,11 +46,6 @@
  ],
  "forYou": "Home and car loans linked to the repo rate may cost more at their next reset, depending on your loan terms. Fixed-rate loans you already have are not affected.",
  "upcoming": [
-  {
-   "date": "2026-11-30",
-   "label": "30 Nov",
-   "text": "July–September GDP growth figures (MoSPI)"
-  },
   {
    "date": "2026-12-02",
    "label": "2–4 Dec",
@@ -505,6 +500,49 @@
     }
    ],
    "added": "2026-11-29"
+  },
+  {
+   "date": "2026-11-30",
+   "dateLabel": "30 Nov 2026",
+   "phase": "data",
+   "title": "Economy grew 7.9% in July–September, faster than forecast",
+   "summary": "India's GDP (the value of everything the economy produces) grew 7.9% in July–September from a year earlier, government figures released on 30 November show, per Scroll and Investing.com. Growth was 7.8% in April–June. Economists polled by Reuters had expected 7.6%, Marketcalls reports, and the RBI's October projection for the quarter was 7.2%. Manufacturing grew 9.3% and construction 9.8%, while farm output grew 2.1% and mining shrank 5.2%, per Investing.com. Prime Minister Narendra Modi called the figure \"MOMENTOUS\" in a post on X. Faster growth gives the RBI less reason to hold off on raising rates to fight inflation, Marketcalls notes; the RBI announces its decision on 4 December.",
+   "status": "Official data · MoSPI, via Scroll and Investing.com",
+   "differs": "Scroll puts manufacturing growth at 12%; Investing.com, Marketcalls and Gujarat Samachar give 9.3%.",
+   "numbers": [
+    {
+     "k": "GDP growth, Jul–Sep",
+     "v": "7.9%"
+    },
+    {
+     "k": "Apr–Jun",
+     "v": "7.8%"
+    },
+    {
+     "k": "Reuters poll",
+     "v": "7.6%"
+    },
+    {
+     "k": "RBI projection",
+     "v": "7.2%"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Scroll",
+     "url": "https://scroll.in/latest/1097435/indias-gdp-grew-at-7-9-in-july-september-quarter-says-centre",
+     "primary": true
+    },
+    {
+     "name": "Investing.com",
+     "url": "https://www.investing.com/news/economic-indicators/indias-gdp-grows-79-in-q2-led-by-industry-93CH-5055343"
+    },
+    {
+     "name": "Marketcalls",
+     "url": "https://www.marketcalls.in/economy/india-q2-gdp-growth-hits-7-9-four-days-before-the-rbi-decision.html"
+    }
+   ],
+   "added": "2026-11-30"
   }
  ],
  "chart": {

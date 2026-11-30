@@ -9,13 +9,13 @@
  "dek": "An Ebola strain with no approved vaccine has spread across eastern Congo and into four other countries, and fighting is slowing the response.",
  "seoTitle": "Ebola outbreak in Congo 2026: timeline",
  "importance": 4,
- "status": "Cases pass 12,000 as fighting hits response",
+ "status": "Deaths pass 6,000; vaccine trials begin",
  "tone": "live",
- "big": "12,021",
- "delta": "confirmed cases, 24 Nov",
+ "big": "6,025",
+ "delta": "deaths, 28 Nov",
  "deltaTone": "bad",
- "bigLabel": "Confirmed Ebola cases as of 24 November, per Congo's National Institute of Public Health, with 5,904 deaths. Counts may change.",
- "updated": "2026-11-27",
+ "bigLabel": "Ebola deaths in Congo in government data published on 28 November, with 12,254 confirmed cases (Reuters). Counts may change.",
+ "updated": "2026-11-30",
  "glance": {
   "what": "An outbreak of the Bundibugyo strain of Ebola, declared in May, has infected 12,021 confirmed people and killed 5,904 as of 24 November, per Congo's National Institute of Public Health. Almost all cases are in the Democratic Republic of the Congo, across 8 of its 26 provinces. Uganda, Kenya, Nigeria and France have also had cases. WHO has declared it a global health emergency.",
   "why": "Ebola spreads through contact with an infected person's body fluids and often kills. This strain has no approved vaccine or treatment. Fighting by armed groups in eastern Congo is hampering health workers, and travellers have carried the virus to other countries, which has led to airport screening and travel rules.",
@@ -23,15 +23,15 @@
  },
  "keyNumbers": [
   {
-   "label": "Confirmed cases, 24 Nov",
-   "value": "12,021",
-   "note": "Congo INSP",
+   "label": "Confirmed cases, 28 Nov",
+   "value": "12,254",
+   "note": "Congo government",
    "hot": true
   },
   {
-   "label": "Deaths",
-   "value": "5,904",
-   "note": "Congo INSP"
+   "label": "Deaths, 28 Nov",
+   "value": "6,025",
+   "note": "Congo government"
   },
   {
    "label": "Congo provinces affected",
@@ -51,7 +51,7 @@
    "text": "US rule on air passengers who have been in Congo is due to end unless extended"
   }
  ],
- "next": "Whether fighting in Ituri eases, the next case counts, and whether the US extends its travel rule beyond 18 December.",
+ "next": "Results of vaccine trials in Uganda and Congo; whether fighting in Ituri eases; whether the US extends its travel rule beyond 18 December.",
  "links": [],
  "events": [
   {
@@ -351,6 +351,44 @@
     }
    ],
    "added": "2026-11-27"
+  },
+  {
+   "date": "2026-11-28",
+   "dateLabel": "28 Nov 2026",
+   "phase": "data",
+   "title": "Ebola deaths in Congo pass 6,000; vaccine trials start in Uganda",
+   "summary": "Congo government data published on Saturday, 28 November, show 6,025 deaths and 12,254 confirmed cases across eight provinces, most in Ituri and North Kivu, Reuters reports, a fatality ratio of 49%. Reuters says official data show the outbreak spreading and killing about twice as fast as before, and its satellite-image analysis suggests deaths may be undercounted in two of the worst-hit areas. Uganda began trials of an experimental Moderna mRNA vaccine on 27 November, and an Oxford/Serum Institute vaccine is due to enter trials in Congo on 30 November, Al Jazeera reports. Gavi has committed to buy 1.5 million doses if the trials succeed.",
+   "status": "Official data · Congo government",
+   "numbers": [
+    {
+     "k": "Deaths",
+     "v": "6,025"
+    },
+    {
+     "k": "Confirmed cases",
+     "v": "12,254"
+    },
+    {
+     "k": "Provinces",
+     "v": "8"
+    },
+    {
+     "k": "Gavi dose commitment",
+     "v": "1.5 million"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Reuters (via Daily Maverick)",
+     "url": "https://www.dailymaverick.co.za/article/2026-11-29-ebola-deaths-in-congo-exceed-6000-government-data-show/",
+     "primary": true
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak"
+    }
+   ],
+   "added": "2026-11-30"
   }
  ]
 }

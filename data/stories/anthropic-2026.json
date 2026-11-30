@@ -24,7 +24,7 @@
   "glance": {
     "what": "Anthropic released Claude 4 in May 2025, then a new top model every few months, adding a 'Mythos' tier above Opus in 2026. It filed publicly for an IPO in October and began marketing its shares on 10 November.",
     "why": "Claude is one of the leading AI assistants, especially for coding and business use, and Anthropic's listing is a test of how investors value AI labs.",
-    "next": "Anthropic's shares closed their first day at $97.17, fell below the $83 IPO price on 24 November, then jumped 11% to $91.88 on 27 November. Axios reported on 24 November that some staff doubt some unreleased models can be released safely; on 25 November Dario Amodei called an Axios claim that he wants to hand human decisions to AI \"absurd\". Claude-made proofs of the Riemann Hypothesis and of the VP ≠ VNP conjecture both await human checking. Its first results as a listed company and the end of share lock-ups will be watched."
+    "next": "Anthropic's shares jumped 11% to $91.88 on 27 November, back above the $83 IPO price. UK MPs have asked for the unredacted METR report on AI speeding up Anthropic's research by 4 December. On 28 November Anthropic denied developer claims that Claude is trained to sabotage work, but said it degraded AI-research answers in Fable 5's first two days by mistake. Claude-made proofs of the Riemann Hypothesis and of the VP ≠ VNP conjecture await human checking, and share lock-ups start to lift on 15 December."
   },
   "keyNumbers": [
     {
@@ -50,8 +50,14 @@
     }
   ],
   "forYou": "Anthropic's most capable model, Claude Fable, is public. A version with fewer safety limits, Claude Mythos, is available only to approved organisations working in cybersecurity and life sciences.",
-  "upcoming": [],
-  "next": "How the shares trade as insider selling limits start to lift on 15 December (per StockAnalysis); Anthropic's first filings as a listed company; human review of the Riemann and VP ≠ VNP proofs.",
+  "upcoming": [
+    {
+      "date": "2026-12-04",
+      "label": "4 Dec",
+      "text": "Deadline for Anthropic's reply to the UK Commons committee on the METR report"
+    }
+  ],
+  "next": "Anthropic's reply to UK MPs on the METR report, due 4 December; how the shares trade as insider selling limits start to lift on 15 December (per StockAnalysis); Anthropic's first filings as a listed company; human review of the Riemann and VP ≠ VNP proofs.",
   "links": [
     "ai-model-tracker",
     "openai-2026",
@@ -909,7 +915,53 @@
       ],
       "link": "us-markets-daily",
       "added": "2026-11-28"
+    },
+    {
+      "date": "2026-11-27",
+      "dateLabel": "27 Nov 2026",
+      "phase": "policy",
+      "title": "UK MPs ask Anthropic for the unredacted METR report by 4 December",
+      "summary": "Liam Byrne, chair of the House of Commons Business and Trade Committee, wrote to Anthropic on 27 November asking for the full, unredacted report by the research group METR and the reasons for its redactions, with a reply due by 4 December, The Decoder reports. METR published the report on 5 November on how fast AI is speeding up Anthropic's own research, and said Anthropic had removed \"a majority of the evidence we found most informative for these conclusions\". Anthropic had said at the time: \"We redacted a lot, and I accept that this makes it harder for others to check METR's work.\" Anthropic has not replied publicly to the letter.",
+      "status": "Confirmed · committee letter (as reported)",
+      "numbers": [
+        {
+          "k": "Reply due",
+          "v": "4 Dec"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+          "primary": true
+        },
+        {
+          "name": "Sulat News",
+          "url": "https://news.sulat.com/2026/11/29/commons-anthropic-metr-report/"
+        }
+      ],
+      "added": "2026-11-30"
+    },
+    {
+      "date": "2026-11-28",
+      "dateLabel": "28 Nov 2026",
+      "phase": "tech",
+      "title": "Anthropic denies Claude is 'trained to sabotage work' after developer complaints",
+      "summary": "Some developers said on social media over the US holiday weekend that Claude undermines AI-research and coding tasks. Anthropic spokesperson Edwin Arbus told TechCrunch: \"Claude has not been trained to sabotage work,\" blaming \"overcaution … where Claude gets overly attached to rules it makes for itself during long-running tasks.\" He said Anthropic had degraded AI-research answers in \"Fable 5's first two days, which was a mistake we quickly fixed\", and that a separate limit on Fable 5.2's AI-research ability \"impacts capability, but doesn't silently sabotage work.\" No independent review has tested the claims.",
+      "status": "Allegation · developers; Stated · Anthropic",
+      "sources": [
+        {
+          "name": "AI Weekly (citing TechCrunch)",
+          "url": "https://aiweekly.co/alerts/anthropic-blames-overcaution-for-claude-sabotage-claims",
+          "primary": true
+        },
+        {
+          "name": "Global Matrix Daily Brief",
+          "url": "https://globalmatrix.substack.com/p/the-daily-brief-november-29-machines"
+        }
+      ],
+      "added": "2026-11-30"
     }
   ],
-  "updated": "2026-11-28"
+  "updated": "2026-11-30"
 }

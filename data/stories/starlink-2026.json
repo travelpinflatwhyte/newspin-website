@@ -21,16 +21,16 @@
   "dek": "SpaceX won US approval for up to a million data-centre satellites, while Starlink still waits to launch in India and faces disputes in Ukraine and South Africa.",
   "seoTitle": "Starlink 2026: million satellites, India launch",
   "importance": 4,
-  "status": "FCC approves 1 million satellites",
+  "status": "SpaceX denies Iran used Starlink",
   "tone": "hot",
   "big": "1 million",
   "delta": "approved 25 Nov",
   "deltaTone": "neutral",
   "bigLabel": "Data-centre satellites the FCC has allowed SpaceX to launch, by 2040",
-  "updated": "2026-11-29",
-  "heroTitle": "Report says Iran used Starlink in the war; the Pentagon says it knows of no such report",
-  "heroDek": "The Washington Post cites a classified report; the Pentagon disputes it. The FCC approved SpaceX's million-satellite Starmind network on 25 November. In India, Starlink is licensed but still waiting for spectrum and security clearance.",
-  "heroAsOf": "2026-11-29",
+  "updated": "2026-11-30",
+  "heroTitle": "SpaceX calls report that Iran used Starlink \"patently false\" and asks for a retraction",
+  "heroDek": "The Washington Post cited a classified report; the Pentagon says it knows of no such report. The FCC approved SpaceX's million-satellite Starmind network on 25 November. In India, Starlink is licensed but still waiting for spectrum and security clearance.",
+  "heroAsOf": "2026-11-30",
   "glance": {
     "what": "Starlink is SpaceX's satellite internet service, with over 11,100 satellites in low Earth orbit and 13.6 million home subscribers. On 25 November the US Federal Communications Commission (FCC) approved a separate SpaceX plan for up to 1,000,000 satellites that would work as data centres for AI in orbit. In India, Starlink got its licence in June 2025 but has not launched.",
     "why": "Starlink can bring internet to villages and remote areas that cables and towers do not reach. A million more satellites would crowd orbit; astronomers say they would spoil the night sky and telescope images. In Ukraine, the army relies on the service for drones and communications.",
@@ -701,6 +701,26 @@
         }
       ],
       "added": "2026-11-29"
+    },
+    {
+      "date": "2026-11-29",
+      "dateLabel": "29 Nov 2026",
+      "phase": "tech",
+      "title": "SpaceX denies the Washington Post report that Iran used Starlink and demands a retraction",
+      "summary": "In a post on X on 29 November, SpaceX called the Washington Post's report \"patently false and grossly inaccurate\", saying: \"we have no evidence either internally or from the Pentagon that Starlink was used by Iranian forces\" and asking the Post to retract the story and apologise. The Pentagon had earlier said it was \"not aware of the existence\" of the classified report the Post cited. Representative Jim Himes said Starlink's role was \"on the list of things that SpaceX needs to answer for\", while adding he had only just read the story. No response from the Post was reported.",
+      "status": "Stated · SpaceX; the original claim is Reported · Washington Post",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+          "primary": true
+        },
+        {
+          "name": "Political Wire (citing CNBC)",
+          "url": "https://politicalwire.com/2026/11/29/spacex-denies-iran-used-starlink-against-u-s-forces/"
+        }
+      ],
+      "added": "2026-11-30"
     }
   ]
 }

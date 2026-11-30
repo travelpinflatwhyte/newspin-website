@@ -15,7 +15,7 @@
   "big": "5",
   "delta": "AI firms sued",
   "bigLabel": "Companies named in a lawsuit filed on 12 Nov that asks a court to freeze advanced AI development",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "glance": {
     "what": "In the past two weeks OpenAI, Google, Meta, Anthropic, Alibaba, Zhipu and Microsoft released new models. Nvidia forced out its founder, reported doubled sales, then brought Jensen Huang back, and the US blacklisted Megaspeed, the firm at the centre of the reports. Anthropic listed on Nasdaq and has traded just below its IPO price since 24 November. Nonprofits asked a court to freeze frontier AI, and California sued OpenAI over AI safety. Anthropic and OpenAI have both posted AI-made maths proofs that outside mathematicians have not yet checked. Axios reported that some staff at both firms doubt some unreleased models can be released safely; Dario Amodei called a related Axios claim about him \"absurd\". The FCC approved SpaceX's plan for up to a million AI computing satellites, and Reuters reported that US limits are delaying Chinese models.",
     "why": "AI is now in phones, offices and government services. Who builds it, who pays for it and what rules apply decide what you can use, what it costs and how safe it is.",
@@ -918,6 +918,49 @@
         }
       ],
       "added": "2026-11-29"
+    },
+    {
+      "date": "2026-11-29",
+      "dateLabel": "29 Nov 2026",
+      "phase": "tech",
+      "title": "Anthropic denies Claude sabotages work; UK MPs seek the unredacted METR report; Musk says Google wants more SpaceX computing",
+      "summary": "Anthropic told TechCrunch that \"Claude has not been trained to sabotage work\" after developers complained online, but said it degraded AI-research answers in Fable 5's first two days by mistake. A UK Commons committee asked Anthropic for the unredacted METR report on how fast AI is speeding up its research, with a reply due by 4 December. Elon Musk posted that \"Google has expressed interest in renting more compute from us\"; Google has not confirmed this, and its existing deal pays SpaceX $920 million a month for about 110,000 Nvidia chips. Data from the fraud-prevention firm Forter showed Meta's Muse placed 53% of AI-agent shopping orders on its merchant network in the week to 28 November, Grok 19% and ChatGPT's checkout 18%.",
+      "status": "Stated · Anthropic, Musk; Reported (Forter data)",
+      "numbers": [
+        {
+          "k": "Google–SpaceX deal",
+          "v": "$920M a month"
+        },
+        {
+          "k": "Muse share of agent orders",
+          "v": "53% (Forter, 7 days)"
+        }
+      ],
+      "differs": "Some reports gave Grok 20% of AI-agent orders; i10X says Forter's page now shows 19%. Forter's figures cover only its own merchant network.",
+      "sources": [
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/anthropic-blames-overcaution-for-claude-sabotage-claims",
+          "primary": true
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/"
+        },
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/google-wants-more-spacex-compute/"
+        },
+        {
+          "name": "i10X (Forter data)",
+          "url": "https://i10x.ai/news/forter-cyber-week-agent-orders-grok-chatgpt-meta-muse-data"
+        },
+        {
+          "name": "Wisevoter",
+          "url": "https://wisevoter.com/world/2026/11/29/ai-agents-drive-cyber-week-order-surge"
+        }
+      ],
+      "added": "2026-11-30"
     }
   ]
 }

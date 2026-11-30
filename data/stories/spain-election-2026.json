@@ -12,50 +12,55 @@
   "dek": "Pedro Sánchez called an early election after parliament rejected his housing plans. Polls put the conservative PP ahead, with the far-right Vox third.",
   "seoTitle": "Spain snap election 2026: timeline",
   "importance": 3,
-  "status": "Votes cast on 29 Nov",
-  "tone": "live",
-  "big": "29 Nov",
-  "delta": "election day",
+  "status": "PP first; PP and Vox pass 176 seats",
+  "tone": "hot",
+  "big": "187",
+  "delta": "PP + Vox seats",
   "deltaTone": "neutral",
-  "bigLabel": "Spain elects all 350 members of its lower house, the Congress of Deputies, on Sunday 29 November. A party or group of parties needs 176 seats for a majority.",
-  "updated": "2026-11-29",
+  "bigLabel": "Seats for the PP (135) and Vox (52) together with 99% counted on election night, per the provisional Interior Ministry count reported by Reuters. 176 of 350 is a majority. Figures are provisional and differ slightly between outlets.",
+  "updated": "2026-11-30",
   "glance": {
     "what": "Spain votes on 29 November in a general election called early by Socialist (PSOE) prime minister Pedro Sánchez. He dissolved parliament on 5 October after it rejected two of his government's bills to protect renters from eviction, amid large protests over housing costs. Most polls put the conservative People's Party (PP), led by Alberto Núñez Feijóo, first and the far-right Vox, led by Santiago Abascal, third.",
     "why": "Spain is the European Union's fourth-largest economy. Some polls project that the PP and Vox together could win a majority, which could bring Vox into national government talks for the first time. Housing costs, corruption cases around the Socialists, and migration are the main campaign issues.",
-    "next": "Polls are open from 9 am to 8 pm on 29 November, with first provisional results from 9 pm Spanish time (1:30 am IST on 30 November); the count of votes from abroad starts on 4 December. If no party wins 176 seats, parties must negotiate before parliament votes on a prime minister. About 163,000 overseas ballots are kept apart until Spain's Supreme Court rules on whether they count."
+    "next": "Provisional results put the PP first and give the PP and Vox together more than the 176 seats needed for a majority; Sánchez has conceded. Votes from abroad are added from 4 December, and close seats may change. The new parliament is due to meet on 23 December. After the King consults the parties, a candidate needs 176 votes in a first investiture vote, or more yes than no votes 48 hours later. Feijóo and Abascal must decide between a coalition and a support deal."
   },
   "keyNumbers": [
     {
-      "label": "Seats in Congress",
-      "value": "350",
-      "note": "176 for a majority",
+      "label": "PP + Vox seats",
+      "value": "187",
+      "note": "99% counted, provisional (Reuters)",
       "hot": true
     },
     {
-      "label": "PP + Vox, 40dB projection",
-      "value": "187 seats",
-      "note": "El País / Cadena SER poll"
+      "label": "PP / PSOE / Vox",
+      "value": "135 / 115 / 52",
+      "note": "seats, provisional"
+    },
+    {
+      "label": "Turnout",
+      "value": "≈ 79.6%",
+      "note": "highest since 1982 (Reuters)"
     },
     {
       "label": "Overseas votes on hold",
       "value": "~163,000",
       "note": "Supreme Court suspension"
-    },
-    {
-      "label": "Eligible to vote from abroad",
-      "value": "2.77 million",
-      "note": "The Olive Press"
     }
   ],
   "forYou": "Nothing changes for travellers or Spanish residents on election day itself. Policies on housing and migration, the main campaign issues, would change only after a new government is formed and passes new laws.",
   "upcoming": [
     {
-      "date": "2026-11-29",
-      "label": "29 Nov",
-      "text": "Spain votes in its general election; counting that night"
+      "date": "2026-12-04",
+      "label": "4 Dec",
+      "text": "Official count by provincial boards begins, adding votes cast abroad"
+    },
+    {
+      "date": "2026-12-23",
+      "label": "23 Dec",
+      "text": "New Cortes due to convene (reported)"
     }
   ],
-  "next": "Who wins the most seats on 29 November, whether the PP and Vox together pass 176, and what the Supreme Court decides on the suspended overseas ballots.",
+  "next": "The official count with votes from abroad from 4 December; whether the PP and Vox form a coalition or a support deal; the new parliament meets on 23 December, then an investiture vote on a prime minister.",
   "links": [],
   "events": [
     {
@@ -215,6 +220,70 @@
         }
       ],
       "added": "2026-11-29"
+    },
+    {
+      "date": "2026-11-29",
+      "dateLabel": "29 Nov 2026",
+      "phase": "world",
+      "key": true,
+      "title": "PP comes first and, with Vox, passes the 176 seats needed for a majority; Sánchez concedes",
+      "summary": "With 99% of votes counted on election night, the provisional Interior Ministry count reported by Reuters gave the conservative PP 135 seats, Pedro Sánchez's PSOE 115 and the far-right Vox 52. That puts PP and Vox together at 187 seats, above the 176 needed for a majority in the 350-seat Congress; every partial count reported put the pair above 176. Turnout was about 79.6%, which Reuters calls the highest since 1982. Sánchez conceded, saying \"We recognize and accept the result\" and that the PSOE would lead the opposition. PP leader Alberto Núñez Feijóo said, \"With a great victory comes a great responsibility\" (AP), and Vox's Santiago Abascal said, \"Mission complete!\" The figures are provisional: votes from Spaniards registered abroad are added in the official count from 4 December, and close seats can change.",
+      "status": "Official data · Interior Ministry provisional count",
+      "numbers": [
+        {
+          "k": "PP",
+          "v": "135 seats"
+        },
+        {
+          "k": "PSOE",
+          "v": "115 seats"
+        },
+        {
+          "k": "Vox",
+          "v": "52 seats"
+        },
+        {
+          "k": "PP + Vox",
+          "v": "187 of 350"
+        },
+        {
+          "k": "Turnout",
+          "v": "≈ 79.6%"
+        },
+        {
+          "k": "Counted",
+          "v": "99% (election night)"
+        }
+      ],
+      "differs": "Seat counts differ by count stage and outlet: Reuters (99%) PP 135, PSOE 115, Vox 52; Spain in English (99%) PP 132, PSOE 116, Vox 52; dpa (98%) PP 134, PSOE 117, Vox 53. Some outlets add two seats from the joint UPN–PP list in Navarra to the right-wing total. Turnout is given as 79.54% to 79.6%.",
+      "sources": [
+        {
+          "name": "Reuters (via Jerusalem Post)",
+          "url": "https://www.jpost.com/international/article-916528",
+          "primary": true
+        },
+        {
+          "name": "AP (via PBS)",
+          "url": "https://www.pbs.org/newshour/world/spain-votes-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains"
+        },
+        {
+          "name": "Spain in English",
+          "url": "https://www.spainenglish.com/2026/11/30/pp-wins-spains-general-election-as-vox-surge-gives-right-an-absolute-majority/"
+        },
+        {
+          "name": "dpa (via Yahoo)",
+          "url": "https://www.yahoo.com/news/politics/articles/nchez-concedes-defeat-spain-poised-000330432.html"
+        },
+        {
+          "name": "Demócrata",
+          "url": "https://www.democrata.es/en/general-elections-spain/sanchez-recognizes-feijoo-s-victory-and-appeals-to-the-resistance-of-the-left-we-are-not-going-to-let-them-pass-even-one/"
+        },
+        {
+          "name": "3News",
+          "url": "https://3news.com/news/world/spain-election-results"
+        }
+      ],
+      "added": "2026-11-30"
     }
   ]
 }

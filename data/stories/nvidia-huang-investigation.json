@@ -22,7 +22,7 @@
  "big": "$150.49",
  "delta": "▲ 0.80% on 27 Nov",
  "bigLabel": "Nvidia share price at the close on 27 November, a half-day session (BigGo Finance, Motley Fool), after falls on 24 and 25 November that followed the 31% jump on Huang's return",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "glance": {
   "what": "Nvidia's board unanimously reinstated Jensen Huang as CEO on 23 November, 11 days after he resigned. He left after The New York Times reported that US intelligence found he had a close relationship with a Megaspeed executive they concluded was working for Beijing, and a second relationship, with a senior Nvidia executive, was reported. Since then California's attorney general has subpoenaed Nvidia, Reuters and the Times have reported an SEC inquiry into its accounting, and the US has put Megaspeed and six other companies on its trade blacklist. Reuters reported on 25 November that the Justice Department never opened a formal investigation into Huang himself. The Washington Post reported that Pentagon leaders discussed using a wartime law as leverage on Nvidia's board; the Pentagon denies it. On 27 November Bloomberg reported that Nvidia Blackwell servers had turned up at a Shanghai data centre linked to Megaspeed; how they got there is not clear.",
   "why": "Nvidia makes the chips behind most of the world's AI and is one of the most valuable companies on earth. The board says senior US officials told it Huang's return poses no national security risk, but it has not named them, and several investigations are still open.",
@@ -1200,10 +1200,36 @@
     }
    ],
    "added": "2026-11-28"
+  },
+  {
+   "date": "2026-11-29",
+   "dateLabel": "29 Nov 2026",
+   "phase": "policy",
+   "title": "White House adviser plays down the security risk as Huang heads to Congress; senators split",
+   "summary": "White House economic adviser Kevin Hassett told CNN that chips reaching \"bad hands\" \"has to be tightened up if that's true\" and that the US \"could still win the race\", AP reports. Defending Trump's role in Huang's return, he told CBS: \"you don't want the government telling everybody who should be CEO.\" Republican Senator Pete Ricketts said Huang \"has no credibility\" and should have been fired permanently, while Representative Jim Himes, the incoming House Intelligence chair, said: \"We do not have all the facts.\" Huang has closed-door interviews with three House committees on Tuesday and a public Senate Banking hearing on Thursday. Nvidia did not immediately comment.",
+   "status": "Stated",
+   "numbers": [
+    {
+     "k": "House committees",
+     "v": "3"
+    }
+   ],
+   "sources": [
+    {
+     "name": "AP (via MPR News)",
+     "url": "https://www.mprnews.org/story/2026/11/29/jensen-huang-affair-nvidia-white-house-downplays-security-risk",
+     "primary": true
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/top-trump-economic-adviser-downplays-security-risk-of-huang-affair-as-nvidia-ceo-heads-to-d-c"
+    }
+   ],
+   "added": "2026-11-30"
   }
  ],
- "heroTitle": "Huang heads to Capitol Hill as Nvidia halts server shipments to Southeast Asia",
- "heroDek": "Huang faces closed-door questions from House committees on 1 December and a Senate hearing on 3 December. The FT reports Nvidia told partners to stop shipping AI servers to four Southeast Asian countries under a new US licence rule.",
- "heroAsOf": "2026-11-29",
+ "heroTitle": "Huang heads to Capitol Hill this week as the White House plays down the security risk",
+ "heroDek": "Huang faces closed-door questions from three House committees on 1 December and a public Senate hearing on 3 December. White House adviser Kevin Hassett says any leak of chips to \"bad hands\" must be tightened up; some senators say Huang should not have returned.",
+ "heroAsOf": "2026-11-30",
  "deltaTone": "neutral"
 }

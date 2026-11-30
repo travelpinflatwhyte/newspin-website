@@ -13,16 +13,16 @@
   "dek": "How the US–Iran conflict disrupted the world’s most important oil route, and why it matters so much to India.",
   "seoTitle": "Strait of Hormuz crisis 2026: oil and India",
   "importance": 4,
-  "status": "Brent ends week near $95; OPEC+ meets 29 Nov",
+  "status": "OPEC+ holds output; Iran ties Hormuz to US terms",
   "tone": "live",
   "big": "$95.44",
   "delta": "▼ 1.2% on 27 Nov",
   "bigLabel": "Brent's settlement price on 27 Nov (Reuters figures via IBTimes), up about 3% for the week. Brent settled at $94.61 on 25 Nov and $89.37 on 23 Nov, a three-month low.",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "glance": {
     "what": "Since the war began, shipping through the Strait of Hormuz has been disrupted. Brent peaked near $118 in late October, then fell sharply in November as Qatar mediated talks between Iran and the US, before rebounding on fresh attacks.",
     "why": "India imports most of its crude oil, and a large share of its oil, LNG and almost all its LPG has passed through Hormuz. The government says it absorbed ₹43 of a needed ₹50-a-litre diesel increase.",
-    "next": "Brent settled at $95.44 on 27 November, up about 3% for the week. OPEC+ ministers meet online on 29 November and are expected, according to Reuters' sources, to keep first-quarter 2027 output targets unchanged. US forces disabled a ship that tried to breach the blockade of Iran, Central Command said, and Iran offered to help Kuwait and Italy investigate the drone attack that killed two Italian technicians, which it denies carrying out. Saudi Arabia says a projectile hit its Jazan refinery, killing a worker; the Saudi-led coalition blames the Houthis, who also claim a strike on Ras Tanura. Iran's Revolutionary Guards say two tankers hit mines near Hormuz, which has not been confirmed. Qatar is trying to revive US–Iran talks."
+    "next": "OPEC+ kept first-quarter 2027 output targets unchanged on 29 November and put off decisions on later 2027 quotas to a meeting on 6 June 2027. Iran says it will keep restricting Hormuz until the US accepts its terms, and its Revolutionary Guards claim two more tankers hit mines, which is unconfirmed. Saudi forces struck Yemen's Ras Isa port after warning civilians to leave, and Pakistan says it is sending troops to Saudi Arabia. Brent last settled at $95.44 on 27 November."
   },
   "keyNumbers": [
     {
@@ -48,14 +48,8 @@
     }
   ],
   "forYou": "Higher oil prices feed into petrol, diesel, cooking gas and airfares, and weaken the rupee.",
-  "upcoming": [
-    {
-      "date": "2026-11-29",
-      "label": "29 Nov",
-      "text": "OPEC+ ministers meet online; output targets for early 2027 expected to stay unchanged (Reuters sources)"
-    }
-  ],
-  "next": "Whether Qatar can restart US–Iran talks; more attacks on Saudi oil sites and tankers in Hormuz; OPEC+ meets on 29 November to set 2027 output.",
+  "upcoming": [],
+  "next": "Whether Iran eases Hormuz restrictions or the US–Iran talks restart; more attacks on tankers and on Saudi and Yemeni ports; oil prices when markets reopen on 30 November.",
   "links": [
     "rupee-slide-2026",
     "russian-oil",
@@ -1195,6 +1189,73 @@
         }
       ],
       "added": "2026-11-29"
+    },
+    {
+      "date": "2026-11-29",
+      "dateLabel": "29 Nov 2026",
+      "phase": "policy",
+      "title": "OPEC+ keeps output targets unchanged and puts off 2027 quotas to a June meeting",
+      "summary": "OPEC+ ministers, meeting online on Sunday, 29 November, kept oil output targets unchanged for the first quarter of 2027, Reuters reports. The group endorsed its first review of each member's maximum production capacity as the reference for 2027 baselines, but some countries asked for more talks with the independent consultants, to end by late March 2027. Production levels for later in 2027 will be set at the next ministerial meeting on 6 June 2027, or earlier if market conditions call for it, according to the group's statement. Reuters says Iraq and Kazakhstan have challenged their capacity figures as too low.",
+      "status": "Confirmed · OPEC+ statement",
+      "numbers": [
+        {
+          "k": "Q1 2027 targets",
+          "v": "unchanged"
+        },
+        {
+          "k": "Capacity talks end",
+          "v": "late March 2027"
+        },
+        {
+          "k": "Next ministerial meeting",
+          "v": "6 June 2027"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters (via Internazionale)",
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/29/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist",
+          "primary": true
+        },
+        {
+          "name": "Sputnik (quoting OPEC statement)",
+          "url": "https://sputnikglobe.com/20261129/several-opec-states-to-hold-extra-consultations-to-assess-output-capacity-by-april---opec-1125162081.html"
+        },
+        {
+          "name": "IndexBox (statement summary)",
+          "url": "https://www.indexbox.io/blog/opec-and-non-opec-participants-reaffirm-cooperation-framework-and-set-2027-production-timeline/"
+        }
+      ],
+      "added": "2026-11-30"
+    },
+    {
+      "date": "2026-11-29",
+      "dateLabel": "29 Nov 2026",
+      "phase": "world",
+      "title": "Iran ties reopening Hormuz to US terms; Revolutionary Guards claim two more tankers hit mines; Saudi forces strike Yemen's Ras Isa port",
+      "summary": "Iran's army chief said on 28 November that Tehran will keep restricting shipping through the Strait of Hormuz until the US accepts its conditions for a peace deal, and Iranian state media said on 29 November the strait could open within two days if Washington accepted demands including lifting the blockade (ABC, CBS). Iran's Revolutionary Guards navy claimed that two oil tankers hit mines on the southern Hormuz route and caught fire; no ships were named and the claim has not been independently confirmed. Iran's rial hit a record low of about 3 million to the dollar at exchange shops, CBS reports. The Saudi-led coalition told civilians to leave Ras Isa, the Houthis' main fuel-import port in Yemen, and Saudi forces struck it, Reuters reports via the Critical Threats project; the Houthis claimed strikes on Saudi sites, which are unconfirmed. Pakistan's military said it is sending troops to Saudi Arabia under the two countries' defence pact, without giving numbers.",
+      "status": "Stated · Iran's army chief; Allegation · Revolutionary Guards (mines); Confirmed · Saudi-led coalition (Ras Isa warning)",
+      "differs": "An ABC News page summary says US officials reported Iran hitting multiple ships in Hormuz on 29 November; other outlets attribute the tanker claims only to the Revolutionary Guards. US Central Command has called earlier mine claims false.",
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
+          "primary": true
+        },
+        {
+          "name": "ABC News (Good Morning America)",
+          "url": "https://www.goodmorningamerica.com/news/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands-138369648"
+        },
+        {
+          "name": "Critical Threats",
+          "url": "https://www.criticalthreats.org/analysis/iran-update-november-29-2026-6b0ca2631b7ab"
+        },
+        {
+          "name": "GlobalEye24",
+          "url": "https://globaleye24.com/news/irgc-navy-says-two-more-tankers-hit-mines-in-hormuz-and-warns-shippers-3842"
+        }
+      ],
+      "added": "2026-11-30"
     }
   ],
   "deltaTone": "neutral"

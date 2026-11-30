@@ -20,7 +20,7 @@
   "delta": "proposed Lok Sabha maximum",
   "deltaTone": "neutral",
   "bigLabel": "Proposed maximum size of the Lok Sabha under the Constitution (132nd Amendment) Bill, up from the current limit of 550 (The Wire). The Lok Sabha has 543 seats now.",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "glance": {
     "what": "On 27 November the Union Cabinet approved two bills that would raise every state's number of Lok Sabha and assembly seats by 50% and bring in seats reserved for women. They replace a similar package that the Lok Sabha defeated on 17 April 2026, when it fell short of the two-thirds majority needed to change the Constitution. The DMK, which opposed the April bill, now backs the new one; the Congress-led INDIA bloc opposes it. The NCP (SP), part of that bloc, says it will state its position in the Lok Sabha.",
     "why": "Delimitation decides how many MPs and MLAs each state gets and where constituency lines fall. Since 1976 each state's share of Lok Sabha seats has been frozen on 1971 population figures. Southern states, whose populations grew more slowly, have feared losing seats to northern states if seats were redrawn by today's population. Raising every state's seats by the same proportion keeps each state's share as it is. The bills would also bring in the one-third quota for women passed in 2023.",
@@ -211,6 +211,36 @@
         }
       ],
       "added": "2026-11-29"
+    },
+    {
+      "date": "2026-11-29",
+      "dateLabel": "29 Nov 2026",
+      "phase": "policy",
+      "title": "NCP (SP) MPs say the party has not decided its stand and will meet Supriya Sule before the bills are introduced",
+      "summary": "The NCP (SP)'s eight Lok Sabha MPs planned to meet working president Supriya Sule in Delhi on Monday morning, before the bills are introduced. MP Dhairyashil Mohite Patil said: \"No stand of the NCP has been decided yet.\" MP Amol Kolhe said the draft reached MPs on Friday night: \"Whatever our decision is, we will place it on the floor of Parliament.\" Sule had earlier set three conditions: women's reservation, a uniform 50% rise in seats for every state, and adequate opposition representation on the Delimitation Commission. Shiv Sena (UBT) MP Sanjay Raut alleged that MPs were offered money to back the bill; an NCP (SP) MP called the claim unfounded.",
+      "status": "Stated; Allegation · Sanjay Raut",
+      "numbers": [
+        {
+          "k": "NCP (SP) Lok Sabha MPs",
+          "v": "8"
+        }
+      ],
+      "sources": [
+        {
+          "name": "NewsBytes",
+          "url": "https://www.newsbytesapp.com/news/politics/ncp-sp-mps-to-discuss-delimitation-bill/story",
+          "primary": true
+        },
+        {
+          "name": "The CSR Journal",
+          "url": "https://thecsrjournal.in/ncp-sp-mps-deny-decision-delimitation-bill-meet-sule-monday"
+        },
+        {
+          "name": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/delimitation-bill-all-eyes-on-ncp-sp-as-india-bloc-unity-faces-test"
+        }
+      ],
+      "added": "2026-11-30"
     }
   ]
 }

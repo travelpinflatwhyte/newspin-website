@@ -9,16 +9,16 @@
   "dek": "Smog and fog delays at Delhi, a six-hour shutdown at Mumbai on 19 November, and the refund rules every flyer should know.",
   "seoTitle": "Flying in India winter 2026: fog delays, Mumbai closure",
   "importance": 3,
-  "status": "Fog season under way",
+  "status": "Saudi flights suspended; fog season under way",
   "tone": "live",
   "big": "6 hrs",
   "delta": "Mumbai shut 19 Nov",
   "bigLabel": "Both runways at Mumbai airport close from 11 am to 5 pm on Thursday 19 November for annual maintenance, says the airport operator",
-  "updated": "2026-11-24",
+  "updated": "2026-11-30",
   "glance": {
     "what": "Winter is the hardest season for flying in north India. Smog and fog cut visibility, and airports switch to slower low-visibility procedures. Delhi's airport used them for the first time this season on Diwali night, and close to half of its departures were delayed the next day.",
     "why": "Delays at Delhi spread across the country because so many flights pass through it. Mumbai, India's second-busiest airport, will also stop all flights for six hours on 19 November for runway repairs after the monsoon.",
-    "next": "Dense fog usually peaks in December and January."
+    "next": "Air India has suspended flights to Jeddah, Riyadh and Dammam until 31 December after attacks on Saudi airports and energy sites; affected passengers can change dates free or get a refund. Dense fog usually peaks in December and January."
   },
   "keyNumbers": [
     {
@@ -43,8 +43,19 @@
     }
   ],
   "forYou": "Flying on 19 November via Mumbai? Check with your airline whether your flight has moved. In fog season, check flight status before leaving home, especially for early-morning flights in north India. Under DGCA rules in force since 26 March 2026, you can cancel or change a ticket within 48 hours of booking without a cancellation charge (conditions apply); after that, normal charges apply. If the airline cancels your flight, you can ask for a refund or another flight.",
-  "upcoming": [],
-  "next": "Fog-season delays at Delhi; dense fog usually peaks in December and January.",
+  "upcoming": [
+    {
+      "date": "2026-12-07",
+      "label": "7 Dec",
+      "text": "IndiGo Riyadh and Dammam cancellations due to end"
+    },
+    {
+      "date": "2026-12-31",
+      "label": "31 Dec",
+      "text": "Air India Saudi Arabia suspension due to end"
+    }
+  ],
+  "next": "Air India's Saudi suspension runs to 31 December and IndiGo's Riyadh and Dammam cancellations to 7 December; fog-season delays at Delhi, which usually peak in December and January.",
   "links": [
     "us-flights-ground-stop",
     "delhi-air-2026",
@@ -200,6 +211,44 @@
       ],
       "link": "spicejet-crisis-2026",
       "added": "2026-11-24"
+    },
+    {
+      "date": "2026-11-29",
+      "dateLabel": "29 Nov 2026",
+      "phase": "world",
+      "title": "Air India keeps Saudi Arabia flights suspended to 31 December; IndiGo resumes some Jeddah and Madinah flights",
+      "summary": "Air India said its flights to and from Jeddah, Riyadh and Dammam \"will remain suspended until 31 December 2026\", citing the situation in the region. Air India Express restarts Jeddah flights from 2 December with three a week to Mangaluru, while its Riyadh and Dammam flights stay suspended to 31 December. IndiGo said it had resumed some Jeddah and Madinah flights, with Riyadh and Dammam cancelled through 7 December, and Siasat reports Akasa Air has extended its Saudi suspensions into January. The suspensions follow Houthi missile and drone attacks on Saudi airports and energy sites. Air India passengers with tickets issued on or before 27 November for travel up to 31 December can make one free date change or get a full refund, Siasat reports.",
+      "status": "Confirmed · Air India, IndiGo",
+      "numbers": [
+        {
+          "k": "Air India Saudi suspension",
+          "v": "to 31 Dec"
+        },
+        {
+          "k": "AI Express Jeddah restart",
+          "v": "2 Dec"
+        },
+        {
+          "k": "IndiGo Riyadh, Dammam",
+          "v": "cancelled to 7 Dec"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Bernama (via The Star)",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/29/air-india-extends-suspension-of-saudi-flights-until-year-end",
+          "primary": true
+        },
+        {
+          "name": "The Siasat Daily",
+          "url": "https://www.siasat.com/air-india-halts-saudi-flights-ai-express-resumes-jeddah-routes-3589735/"
+        },
+        {
+          "name": "NonRev Travel News",
+          "url": "https://nonrevtravelnews.com/2026/11/29/indigo-keeps-riyadh-and-dammam-flights-halted-to-dec-7-as-it-confirms-exit-from-10-international-markets/"
+        }
+      ],
+      "added": "2026-11-30"
     }
   ]
 }

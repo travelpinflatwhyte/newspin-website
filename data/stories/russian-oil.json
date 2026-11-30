@@ -11,28 +11,28 @@
  "dek": "India promised Washington it would stop buying Russian oil. Then war closed the Gulf. Now the Gulf is back on top and the US tariff threat is on hold.",
  "seoTitle": "India's Russian oil imports 2026: timeline",
  "importance": 3,
- "status": "Tariff threat waived",
+ "status": "Russian imports fall about 20% in November",
  "tone": "live",
- "big": "2.1 vs 1.8",
- "delta": "mbpd, Gulf vs Russia",
- "bigLabel": "India's crude imports so far in November: Persian Gulf vs Russia, per Kpler",
- "updated": "2026-11-26",
+ "big": "1.65",
+ "delta": "mbpd from Russia, Nov",
+ "bigLabel": "India's Russian crude imports in November, per Kpler data reported by PTI, down from 2.05 mbpd in October. Saudi Arabia and Iraq together supplied about 1.61 mbpd.",
+ "updated": "2026-11-30",
  "glance": {
   "what": "Russian crude filled the gap when Hormuz was disrupted. In October the US waived its threatened tariffs on big buyers of Russian oil, and in November India's imports from the Gulf overtook Russia's for the first time since the Iran war began.",
   "why": "Cheap Russian oil cushions India's import bill; being punished for it would raise costs and strain relations with the US.",
-  "next": "The US waiver is temporary. India is on course for record Russian oil imports in 2026, Reuters reports, but refiners expect to buy less in 2027 if Gulf supplies return to normal."
+  "next": "Kpler data show India's Russian oil imports fell to about 1.65 million barrels a day in November, and it expects 1.5–1.7 million in December. The US waiver is temporary. Refiners expect to buy less Russian oil in 2027 if Gulf supplies return to normal."
  },
  "keyNumbers": [
   {
-   "label": "Gulf crude, Nov",
-   "value": "2.1 mbpd",
-   "note": "Kpler, so far",
+   "label": "Russian crude, Nov",
+   "value": "1.65 mbpd",
+   "note": "Kpler, vs 2.05 in Oct",
    "hot": true
   },
   {
-   "label": "Russian crude, Nov",
-   "value": "1.8 mbpd",
-   "note": "Kpler, so far"
+   "label": "Saudi + Iraq, Nov",
+   "value": "1.61 mbpd",
+   "note": "Kpler, vs 1.03 in Oct"
   },
   {
    "label": "US tariff threat",
@@ -290,6 +290,46 @@
     }
    ],
    "added": "2026-11-26"
+  },
+  {
+   "date": "2026-11-29",
+   "dateLabel": "29 Nov 2026",
+   "phase": "data",
+   "title": "India's Russian oil imports fall about 20% in November as Saudi and Iraqi barrels return, Kpler data show",
+   "summary": "India imported about 1.65 million barrels a day of Russian crude in November, down from 2.05 million in October, according to Kpler data reported by PTI. Combined imports from Saudi Arabia and Iraq rose to about 1.61 million barrels a day from about 1.03 million. Russia is still India's largest single supplier. Kpler expects 1.5–1.7 million barrels a day from Russia in December; its analyst Sumit Ritolia said: \"Overall, we do not see India moving away from Russian crude entirely.\"",
+   "status": "Market data · Kpler (via PTI)",
+   "numbers": [
+    {
+     "k": "Russian crude, Nov",
+     "v": "1.65 mbpd"
+    },
+    {
+     "k": "Russian crude, Oct",
+     "v": "2.05 mbpd"
+    },
+    {
+     "k": "Saudi + Iraq, Nov",
+     "v": "1.61 mbpd"
+    },
+    {
+     "k": "Kpler Dec estimate",
+     "v": "1.5–1.7 mbpd"
+    }
+   ],
+   "differs": "Both reports carry the same PTI story. An earlier Kpler figure in this timeline (1.8 mbpd from Russia) covered only part of November.",
+   "sources": [
+    {
+     "name": "PTI (via Business Standard)",
+     "url": "https://www.business-standard.com/economy/news/india-cuts-russian-oil-imports-as-refiners-diversify-crude-oil-sourcing-126112900130_1.html",
+     "primary": true
+    },
+    {
+     "name": "Millennium Post (PTI)",
+     "url": "https://www.millenniumpost.in/business/indias-imports-of-russian-oil-slide-in-nov-as-middle-east-supplies-recover-685058"
+    }
+   ],
+   "added": "2026-11-30"
   }
- ]
+ ],
+ "deltaTone": "neutral"
 }

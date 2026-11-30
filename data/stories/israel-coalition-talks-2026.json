@@ -1,0 +1,184 @@
+{
+  "slug": "israel-coalition-talks-2026",
+  "short": "Israel coalition",
+  "category": "World",
+  "regions": [
+    "World"
+  ],
+  "people": [
+    "Benjamin Netanyahu",
+    "Gadi Eisenkot"
+  ],
+  "title": "Israel after the 2026 election: can Eisenkot form a government without Netanyahu?",
+  "dek": "Netanyahu's bloc lost its majority on 27 October. His rival Gadi Eisenkot has until early December to build a coalition, and talks on a unity deal have failed.",
+  "seoTitle": "Israel coalition talks 2026: Eisenkot vs Netanyahu",
+  "importance": 3,
+  "status": "Unity talks end without a deal",
+  "tone": "hot",
+  "big": "67",
+  "delta": "MKs backed Eisenkot",
+  "deltaTone": "neutral",
+  "bigLabel": "Members of the 120-seat Knesset who recommended Gadi Eisenkot for prime minister, against 48 for Netanyahu (Times of Israel). Recommending a candidate is not the same as joining his government; 61 seats are needed to govern.",
+  "updated": "2026-11-30",
+  "glance": {
+    "what": "Israel voted on 27 October. Neither Benjamin Netanyahu's bloc nor that of his rival Gadi Eisenkot won the 61 seats needed for a majority. On 8 November President Herzog asked Eisenkot to form a government. Netanyahu offered a unity government with Eisenkot as prime minister first, but their talks on 29 November ended without a deal.",
+    "why": "Israel and the US attacked Iran on 28 February (AP), starting the war that has disrupted oil shipping and pushed up fuel prices worldwide. A change of prime minister after Netanyahu's long time in office could shift Israel's approach to Iran, Gaza and the US.",
+    "next": "Eisenkot is trying to form a government without Likud. His mandate ends in early December unless extended by 14 days. If he fails, the president can give another member, including Netanyahu, 28 days; if that fails too, Israel holds a new election."
+  },
+  "keyNumbers": [
+    {
+      "label": "Seats needed",
+      "value": "61",
+      "note": "of 120 in the Knesset",
+      "hot": true
+    },
+    {
+      "label": "Likud",
+      "value": "27",
+      "note": "seats (Netanyahu)"
+    },
+    {
+      "label": "Yashar",
+      "value": "21",
+      "note": "seats (Eisenkot)"
+    },
+    {
+      "label": "Extension allowed",
+      "value": "14 days",
+      "note": "on Eisenkot's mandate"
+    }
+  ],
+  "forYou": "Who governs Israel affects the course of the war with Iran, and so oil prices, fuel costs and flights over West Asia, including for Indian travellers and workers in the Gulf.",
+  "upcoming": [
+    {
+      "date": "2026-12-04",
+      "label": "4–6 Dec",
+      "text": "Eisenkot's mandate ends unless extended (AP says 4 Dec; Al Jazeera 6 Dec)"
+    }
+  ],
+  "next": "Whether Eisenkot forms a government without Likud or asks for a 14-day extension; which parties join him; whether Netanyahu gets a turn if Eisenkot fails.",
+  "links": [
+    "west-asia-oil"
+  ],
+  "events": [
+    {
+      "date": "2026-10-27",
+      "dateLabel": "27 Oct 2026",
+      "phase": "world",
+      "key": true,
+      "title": "Israel votes; neither Netanyahu's bloc nor his rivals' bloc wins a majority",
+      "summary": "Israel held a general election on 27 October. Benjamin Netanyahu's Likud won 27 of the Knesset's 120 seats and Gadi Eisenkot's Yashar 21, according to the Times of Israel. Neither Netanyahu's bloc nor Eisenkot's bloc reached the 61 seats needed for a majority, AP reports, and Arab-led parties made big gains. Netanyahu stayed on as caretaker prime minister.",
+      "status": "Official result (as reported)",
+      "numbers": [
+        {
+          "k": "Likud",
+          "v": "27 seats"
+        },
+        {
+          "k": "Yashar",
+          "v": "21 seats"
+        },
+        {
+          "k": "Majority",
+          "v": "61 of 120"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-says-hell-let-eisenkot-serve-as-first-prime-minister-in-rotation-deal-for-unity-government/",
+          "primary": true
+        },
+        {
+          "name": "AP (via ABC News)",
+          "url": "https://abcnews.com/International/wireStory/israel-unity-government-prospect-fizzles-netanyahu-eisenkot-talks-138511807"
+        }
+      ],
+      "added": "2026-11-30"
+    },
+    {
+      "date": "2026-11-08",
+      "dateLabel": "8 Nov 2026",
+      "phase": "policy",
+      "key": true,
+      "title": "President Herzog asks Eisenkot to form a government",
+      "summary": "President Isaac Herzog gave Eisenkot 28 days to form a government on 8 November, after 67 members of the Knesset recommended him and 48 recommended Netanyahu, the Times of Israel reports; the ultra-Orthodox UTJ party (7 seats) recommended no one. The mandate can be extended by 14 days. If Eisenkot fails, the president can give another member, including Netanyahu, 28 days with no extension; if that also fails, a new election follows, Al Jazeera reports.",
+      "status": "Confirmed · President of Israel (as reported)",
+      "numbers": [
+        {
+          "k": "Recommended Eisenkot",
+          "v": "67 MKs"
+        },
+        {
+          "k": "Recommended Netanyahu",
+          "v": "48 MKs"
+        },
+        {
+          "k": "Mandate",
+          "v": "28 days + 14 optional"
+        }
+      ],
+      "differs": "The Times of Israel says 48 members recommended Netanyahu; Al Jazeera says 46.",
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-says-hell-let-eisenkot-serve-as-first-prime-minister-in-rotation-deal-for-unity-government/",
+          "primary": true
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now"
+        }
+      ],
+      "added": "2026-11-30"
+    },
+    {
+      "date": "2026-11-28",
+      "dateLabel": "28 Nov 2026",
+      "phase": "world",
+      "key": true,
+      "title": "Netanyahu offers a rotation deal with Eisenkot as prime minister first",
+      "summary": "Netanyahu said on 28 November he would accept a rotation in a unity government, with Eisenkot serving first as prime minister and himself as alternate, dropping his earlier position that the largest party should lead, the Times of Israel reports. Eisenkot said: \"If Likud is genuinely committed to unity, I am prepared to assess its seriousness over the next 24 hours.\" Eisenkot has accused Netanyahu of trying to \"run down the clock until the mandate expires\", Al Jazeera reports. Yisrael Beytenu leader Avigdor Liberman called the offer \"merely a ploy\", while Naftali Bennett said Netanyahu \"made the right decision\". Yashar has signed coalition agreements with Yisrael Beytenu and the Democrats, the Jerusalem Post reports.",
+      "status": "Stated · Netanyahu, Eisenkot",
+      "differs": "Al Jazeera reports that the Democrats suspended talks with Eisenkot over Likud's possible inclusion; the Jerusalem Post says Yashar has signed a coalition deal with them. Israel's public broadcaster Kan reported the offer was unofficial.",
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-says-hell-let-eisenkot-serve-as-first-prime-minister-in-rotation-deal-for-unity-government/",
+          "primary": true
+        },
+        {
+          "name": "Jerusalem Post (via Yahoo)",
+          "url": "https://www.yahoo.com/news/politics/articles/netanyahu-agrees-serve-under-eisenkot-182320142.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now"
+        }
+      ],
+      "added": "2026-11-30"
+    },
+    {
+      "date": "2026-11-29",
+      "dateLabel": "29 Nov 2026",
+      "phase": "world",
+      "key": true,
+      "title": "Netanyahu–Eisenkot talks end without a deal; Eisenkot to try to form a government without Likud",
+      "summary": "Netanyahu and Eisenkot met for about two hours at the military headquarters in Tel Aviv on 29 November without reaching agreement, and no further meeting is planned, AP and the Jerusalem Post report. A joint statement said both sides sought \"to bridge the significant gaps between them.\" Likud sources said it had \"become clear that Eisenkot is not interested in a national unity government.\" AP says Eisenkot will keep trying to form a government without Netanyahu, possibly as early as this week, though parties in his bloc disagree on including Arab-led or ultra-Orthodox parties. Accounts of the rotation terms discussed differ and none is confirmed.",
+      "status": "Reported",
+      "differs": "AP says Eisenkot must form a government by Friday (4 December) or ask for an extension to 20 December; Al Jazeera gives the deadline as 6 December, extendable by 14 days. Reports on the rotation terms offered conflict: the Jerusalem Post cites sources saying any rotation would start only after several months, then run one year each.",
+      "sources": [
+        {
+          "name": "AP (via ABC News)",
+          "url": "https://abcnews.com/International/wireStory/israel-unity-government-prospect-fizzles-netanyahu-eisenkot-talks-138511807",
+          "primary": true
+        },
+        {
+          "name": "Jerusalem Post (via Yahoo)",
+          "url": "https://www.yahoo.com/news/politics/articles/eisenkot-netanyahu-meet-idfs-kirya-100238080.html"
+        }
+      ],
+      "added": "2026-11-30"
+    }
+  ]
+}

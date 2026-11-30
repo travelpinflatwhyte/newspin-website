@@ -11,10 +11,10 @@
   "importance": 4,
   "status": "Very poor · Stage II",
   "tone": "hot",
-  "big": "329",
+  "big": "311",
   "delta": "very poor",
-  "bigLabel": "Delhi's AQI at 8 am on 29 Nov (Delhi Department of Environment, via NationPress and IBTimes); the daily AQI for 28 Nov was 293. It was 403 ('severe') on the morning of 13 Nov",
-  "updated": "2026-11-29",
+  "bigLabel": "Delhi's 24-hour average AQI at 4 pm on 29 Nov (CPCB), the first 'very poor' day since 14 Nov; it was 293 on 28 Nov. It was 403 ('severe') on the morning of 13 Nov",
+  "updated": "2026-11-30",
   "glance": {
     "what": "Delhi's air turned 'severe' on 13 November, with AQI at 403, then eased into the 'poor' band: 214 at 7 am on 18 November, 289 at 8:30 am on 19 November, 269 at 8 am on 20 November, the season's coldest morning so far, 278 on 21 November, with 25 of 57 stations 'very poor', 237 at 9 am on 22 November, a daily average of 227 on 24 November, 220 on 25 November, 224 on 26 November, 226 on 27 November and 293 for 28 November as a whole, the highest since 14 November, with 29 of 59 stations 'very poor'. On the morning of 29 November it reached 329 ('very poor'), with Chandni Chowk 'severe' at 428. Curbs moved from Stage I on 21 October to Stage III on 6 November; the air commission lifted Stage III on 17 November, leaving Stage I and II in force. Diwali brought the worst festival-day air since 2021.",
     "why": "Air in the 'very poor' and 'severe' bands harms everyone's lungs, especially children, older people and anyone with asthma or heart disease. Each GRAP stage adds limits on construction, vehicles and burning.",
@@ -22,10 +22,15 @@
   },
   "keyNumbers": [
     {
+      "label": "Daily AQI, 29 Nov",
+      "value": "311",
+      "note": "very poor; first since 14 Nov (CPCB)",
+      "hot": true
+    },
+    {
       "label": "AQI, 29 Nov 8 am",
       "value": "329",
-      "note": "very poor; Chandni Chowk severe at 428",
-      "hot": true
+      "note": "Chandni Chowk severe at 428"
     },
     {
       "label": "AQI, 28 Nov",
@@ -68,7 +73,7 @@
       "text": "Entry curbs on non-BS-VI outside vehicles end"
     }
   ],
-  "next": "Stage I and II curbs stay; the official forecast expects 'very poor' air on 30 November and 'poor' on 1 December. Whether the air commission tightens curbs if readings reach 'severe'.",
+  "next": "IMD expects 'very poor' air on 30 November and 'poor' on 1–2 December; whether GRAP restrictions change; the fog season.",
   "links": [
     "west-asia-oil"
   ],
@@ -969,6 +974,45 @@
         }
       ],
       "added": "2026-11-29"
+    },
+    {
+      "date": "2026-11-29",
+      "dateLabel": "29 Nov 2026",
+      "phase": "data",
+      "title": "Sunday's daily AQI is 311, the first 'very poor' day since 14 November",
+      "summary": "The CPCB's 24-hour average AQI for Delhi was 311 ('very poor') at 4 pm on Sunday, 29 November, up from 293 on Saturday; the last 'very poor' day was 14 November, at 367. Of 59 monitoring stations, 25 were 'very poor' and one 'severe'; Chandni Chowk was the worst at 410. Experts blamed lower wind speeds. The IMD forecasts 'very poor' air on 30 November and 'poor' on 1–2 December, with moderate fog on Monday.",
+      "status": "Official data · CPCB, IMD (via PTI)",
+      "numbers": [
+        {
+          "k": "Daily AQI, 29 Nov",
+          "v": "311 (very poor)"
+        },
+        {
+          "k": "Chandni Chowk",
+          "v": "410"
+        },
+        {
+          "k": "Previous very poor day",
+          "v": "14 Nov (367)"
+        }
+      ],
+      "differs": "The 8 am reading from the Delhi government's network was 329; the CPCB 24-hour average at 4 pm was 311.",
+      "sources": [
+        {
+          "name": "PTI (via The Week)",
+          "url": "https://www.theweek.in/wire-updates/national/2026/11/29/delhi-s-air-quality-slips-into-very-poor-category-after-nearly-two-weeks.html",
+          "primary": true
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/india-news/delhi-s-air-quality-turns-very-poor-experts-blame-reduced-wind-speed-126112900499_1.html"
+        },
+        {
+          "name": "Daily Pioneer",
+          "url": "https://dailypioneer.com/delhi/capitals-air-slips-back-to-very-poor-as-aqi-hits-311"
+        }
+      ],
+      "added": "2026-11-30"
     }
   ]
 }

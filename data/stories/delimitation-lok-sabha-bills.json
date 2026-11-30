@@ -11,10 +11,10 @@
     "Arjun Ram Meghwal"
   ],
   "title": "More Lok Sabha seats and a women's quota: the delimitation bills, from defeat to a second try",
-  "dek": "A plan to enlarge the Lok Sabha and state assemblies by half and bring in seats reserved for women failed in April. A revised version goes to Parliament on 30 November.",
+  "dek": "A plan to enlarge the Lok Sabha and assemblies by half and add seats for women failed in April. A revised version was introduced on 30 November.",
   "seoTitle": "Delimitation bill 2026: Lok Sabha seats explained",
   "importance": 4,
-  "status": "Bills to be introduced on 30 Nov",
+  "status": "Introduced; Lok Sabha vote reported for 1 Dec",
   "tone": "hot",
   "big": "850",
   "delta": "proposed Lok Sabha maximum",
@@ -24,7 +24,7 @@
   "glance": {
     "what": "On 27 November the Union Cabinet approved two bills that would raise every state's number of Lok Sabha and assembly seats by 50% and bring in seats reserved for women. They replace a similar package that the Lok Sabha defeated on 17 April 2026, when it fell short of the two-thirds majority needed to change the Constitution. The DMK, which opposed the April bill, now backs the new one; the Congress-led INDIA bloc opposes it. The NCP (SP), part of that bloc, says it will state its position in the Lok Sabha.",
     "why": "Delimitation decides how many MPs and MLAs each state gets and where constituency lines fall. Since 1976 each state's share of Lok Sabha seats has been frozen on 1971 population figures. Southern states, whose populations grew more slowly, have feared losing seats to northern states if seats were redrawn by today's population. Raising every state's seats by the same proportion keeps each state's share as it is. The bills would also bring in the one-third quota for women passed in 2023.",
-    "next": "Law minister Arjun Ram Meghwal is due to introduce the bills in the Lok Sabha on 30 November, the first day of a special sitting; the Rajya Sabha sits from 2 December. A constitutional amendment needs the support of two-thirds of members present and voting. The government wants the women's quota in place before the 2029 Lok Sabha election."
+    "next": "The bills were introduced on 30 November. ETV Bharat reports the Lok Sabha vote is set for Tuesday, 1 December, at 4 pm; the Rajya Sabha sits from 2 December and the special sitting is due to end on 3 December. A constitutional amendment needs the support of two-thirds of members present and voting in each House. The government wants the women's quota in place before the 2029 Lok Sabha election."
   },
   "keyNumbers": [
     {
@@ -52,9 +52,9 @@
   "forYou": "If the bills pass, your state would get more MPs and MLAs, and constituency boundaries would be redrawn, so your constituency may change. One in three seats would be reserved for women. Nothing changes for voters until a delimitation commission redraws the map.",
   "upcoming": [
     {
-      "date": "2026-11-30",
-      "label": "30 Nov",
-      "text": "Bills due to be introduced in the Lok Sabha"
+      "date": "2026-12-01",
+      "label": "1 Dec",
+      "text": "Lok Sabha vote reported for 4 pm (ETV Bharat)"
     },
     {
       "date": "2026-12-02",
@@ -62,7 +62,7 @@
       "text": "Rajya Sabha special sitting begins"
     }
   ],
-  "next": "Introduction in the Lok Sabha on 30 November; where the NCP (SP) and other undecided parties stand; whether the government can find a two-thirds majority this time.",
+  "next": "The Lok Sabha debate and the vote reported for 1 December; where the NCP (SP) and other undecided parties land; whether the government reaches a two-thirds majority this time.",
   "links": [],
   "events": [
     {
@@ -238,6 +238,42 @@
         {
           "name": "Free Press Journal",
           "url": "https://www.freepressjournal.in/mumbai/delimitation-bill-all-eyes-on-ncp-sp-as-india-bloc-unity-faces-test"
+        }
+      ],
+      "added": "2026-11-30"
+    },
+    {
+      "date": "2026-11-30",
+      "dateLabel": "30 Nov 2026",
+      "phase": "law",
+      "key": true,
+      "title": "Revised bills introduced in the Lok Sabha; vote reported for Tuesday",
+      "summary": "Law minister Arjun Ram Meghwal moved the Constitution (132nd Amendment) Bill and the Delimitation (Second) Bill in the Lok Sabha on 30 November, Business Today reports; the earlier bills were withdrawn by voice vote. The bills would raise the Lok Sabha's maximum to 850 seats (up to 815 from states and 35 from Union Territories). The House was adjourned until noon amid opposition protests over the revision of electoral rolls, and resumed shortly after 12. ETV Bharat reports that voting is set for Tuesday, 1 December, at 4 pm. Congress MP Priyanka Gandhi Vadra called it a \"bill for the destruction of democracy\". Samajwadi Party chief Akhilesh Yadav said: \"We support women's reservation, but oppose delimitation.\" Home minister Amit Shah thanked Sharad Pawar's NCP for its support, but Dynamite News reports that the NCP (SP) is divided and working president Supriya Sule held talks with seven party MPs.",
+      "status": "Reported; Stated · party leaders",
+      "differs": "ETV Bharat reports 16 hours set aside for the Lok Sabha debate; Telangana Today (IANS) reports 14 hours.",
+      "numbers": [
+        {
+          "k": "Proposed Lok Sabha maximum",
+          "v": "850"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/india/story/delimitation-bill-2026-tabled-in-lok-sabha-house-adjourned-till-noon-amid-opposition-uproar-570217-2026-11-30",
+          "primary": true
+        },
+        {
+          "name": "ETV Bharat",
+          "url": "https://www.etvbharat.com/en/bharat/live-blog--parliament-special-session-2026-live-lok-sabha-rajya-sabha-constitution-amendment-bill-delimitation-womens-reservation-bjp-congress-nda-opposition-india-bloc-enn26113000607"
+        },
+        {
+          "name": "Dynamite News",
+          "url": "https://www.dynamitenews.com/national/parliament-special-session-2026-live-centre-plans-major-lok-sabha-expansion-to-850-seats-3-key-bills-on-agenda"
+        },
+        {
+          "name": "Telangana Today (IANS)",
+          "url": "https://telanganatoday.com/parliament-s-special-sitting-begins-14-hours-debate-likely"
         }
       ],
       "added": "2026-11-30"

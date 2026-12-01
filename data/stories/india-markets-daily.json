@@ -9,43 +9,43 @@
   "dek": "How the Nifty 50 and Sensex opened and closed each trading day, the overnight gap, and the reasons reporters gave.",
   "seoTitle": "Sensex and Nifty today: open, close and gap, day by day",
   "importance": 4,
-  "status": "Nifty rises 2.12% as bank shares lead",
+  "status": "Nifty falls 0.98% as the November rally pauses",
   "tone": "live",
-  "big": "26,150.55",
-  "delta": "▲ 543.35 (2.12%)",
-  "bigLabel": "Nifty 50 close on 30 Nov",
-  "updated": "2026-11-30",
+  "big": "25,893.25",
+  "delta": "▼ 257.30 (0.98%)",
+  "bigLabel": "Nifty 50 close on 1 Dec",
+  "updated": "2026-12-01",
   "market": {
     "index": "Nifty 50",
     "second": "Sensex",
     "tz": "IST, closes 3:30 pm"
   },
   "glance": {
-    "what": "The Nifty 50 closed at 26,150.55 on 30 November, up 543.35 points (2.12%), after a higher open. The Sensex rose 1,681.76 points to 85,021.02.",
-    "why": "Bank shares led, with Nifty Bank up 2.77%. Reporters point to buying linked to MSCI index changes, foreign fund inflows, a stronger rupee and lower oil prices. Business Today says both indices gained about 12% in November.",
-    "next": "July–September GDP growth of 7.9% came out after the close. The RBI's policy meeting runs 2 to 4 December."
+    "what": "The Nifty 50 closed at 25,893.25 on 1 December, down 257.30 points (0.98%), after a lower open. The Sensex fell 537.94 points to 84,483.08.",
+    "why": "Reporters point to profit-taking after November's rally, selling in bank, financial and IT shares, and higher crude oil prices. Auto and realty shares fell the most.",
+    "next": "The RBI's policy meeting runs 2 to 4 December."
   },
   "keyNumbers": [
     {
-      "label": "Nifty 50, 30 Nov",
-      "value": "26,150.55",
-      "note": "+543.35 (2.12%)",
+      "label": "Nifty 50, 1 Dec",
+      "value": "25,893.25",
+      "note": "−257.30 (0.98%)",
       "hot": true
     },
     {
-      "label": "Sensex, 30 Nov",
-      "value": "85,021.02",
-      "note": "+1,681.76 (2.02%)"
+      "label": "Sensex, 1 Dec",
+      "value": "84,483.08",
+      "note": "−537.94 (0.63%)"
     },
     {
-      "label": "Nifty Bank, 30 Nov",
-      "value": "+2.77%",
-      "note": "led the gains"
+      "label": "Nifty Auto, 1 Dec",
+      "value": "−1.96%",
+      "note": "weakest sector"
     },
     {
-      "label": "Nifty Midcap 100, 30 Nov",
-      "value": "+1.83%",
-      "note": ""
+      "label": "Nifty Midcap 100, 1 Dec",
+      "value": "−0.40%",
+      "note": "Smallcap 100 +0.79%"
     }
   ],
   "forYou": "If you own an index fund or ETF that tracks the Nifty 50 or Sensex, its value moves roughly in step with these numbers. A gap at the open usually reflects news that broke while Indian markets were shut, such as overnight moves on Wall Street. This is information, not investment advice.",
@@ -757,6 +757,62 @@
         }
       ],
       "added": "2026-11-30"
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "1 Dec 2026",
+      "phase": "market",
+      "title": "Nifty falls 0.98% to 25,893 as the November rally pauses",
+      "summary": "The Nifty opened lower, about 181 points down at 25,969, according to Business Today. It closed down 257.30 points (0.98%) at 25,893.25, according to Business Standard, Kotak Neo and ETV Bharat. The Sensex fell 537.94 points (0.63%) to 84,483.08. Nifty Auto fell 1.96%, per ETV Bharat, and Nifty Realty 1.67%, Nifty Bank 0.96% and Nifty IT 0.45%, per Kotak Neo. The Nifty Midcap 100 fell 0.40% while the Smallcap 100 rose 0.79%. Kotak Neo and ETV Bharat put the fall down to profit-taking after the November rally, with selling in bank, financial and IT shares; Kotak Neo also points to higher crude oil prices. Vinod Nair of Geojit Investments said markets \"entered December on a cautious note\", with attention turning to the RBI's policy meeting and global interest rates. Bajaj Auto, Power Grid and Grasim were among the Nifty's biggest losers, and Tata Motors Passenger Vehicles, Bharat Electronics and Kotak Mahindra Bank among the gainers.",
+      "status": "Market data · Business Standard, Kotak Neo, ETV Bharat",
+      "differs": "Business Standard gives the Sensex fall as 537.94 points; ETV Bharat gives 537.95. Only Business Today gives an opening level, and it does not say whether 25,969 was the first print at 9:15 am.",
+      "numbers": [
+        {
+          "k": "Sensex close",
+          "v": "84,483.08 (−537.94)"
+        },
+        {
+          "k": "Nifty Auto",
+          "v": "−1.96% (ETV Bharat)"
+        },
+        {
+          "k": "Nifty Realty",
+          "v": "−1.67%"
+        },
+        {
+          "k": "Nifty Bank",
+          "v": "−0.96%"
+        },
+        {
+          "k": "Nifty Smallcap 100",
+          "v": "+0.79%"
+        }
+      ],
+      "session": {
+        "prev": 26150.55,
+        "open": 25969,
+        "close": 25893.25
+      },
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html",
+          "primary": true
+        },
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/stock-market-falls-amid-domestic-and-global-headwinds/"
+        },
+        {
+          "name": "ETV Bharat",
+          "url": "https://www.etvbharat.com/en/business/stock-market-on-december-1-2026-bse-sensex-nifty-top-stocks-fii-buying-enn26120101098"
+        },
+        {
+          "name": "Business Today (opening)",
+          "url": "https://www.businesstoday.in/markets/stocks/story/bt-opening-bell-sensex-falls-392-pts-nifty-gives-up-26k-mark-it-shares-top-losers-570398-2026-12-01"
+        }
+      ],
+      "added": "2026-12-01"
     }
   ]
 }

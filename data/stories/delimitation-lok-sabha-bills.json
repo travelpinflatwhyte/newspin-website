@@ -305,6 +305,31 @@
         }
       ],
       "added": "2026-12-01"
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "1 Dec 2026",
+      "phase": "politics",
+      "title": "Amit Shah closes the Lok Sabha debate and asks Congress to vote for the bills",
+      "summary": "Home Minister Amit Shah replied to the debate on 1 December, ahead of a vote scheduled for 4 pm. Monday's sitting ran to about 1 am, per ANI. Shah said \"Not a single Dalit or Adivasi in this country will lose a seat\" and that the government would not interfere in how constituencies are redrawn. He said each state's share of seats stays based on the 1971 Census until 2051, and that the change also needs approval from at least half the state legislatures. He asked Congress MP KC Venugopal to vote for the bills and thanked MK Stalin, Sharad Pawar, YS Jagan Mohan Reddy and K Chandrashekar Rao for their support. Rahul Gandhi had argued that a bigger House would help the BJP redraw the map, per ANI. Minister Piyush Goyal said the government had about 20 more votes than it needed, per ANI. The result of the vote had not been reported when this was written.",
+      "status": "Stated · Amit Shah",
+      "differs": "Open Magazine (ANI) calls the main bill the Constitution (132nd Amendment) Bill; Wikipedia's page names the April bill the 131st Amendment Bill.",
+      "sources": [
+        {
+          "name": "IANS via Social News XYZ",
+          "url": "https://www.socialnews.xyz/2026/12/01/hm-shah-urges-cong-to-vote-in-favour-of-delimitation-bill-explains-in-detail/",
+          "primary": true
+        },
+        {
+          "name": "ANI via Open Magazine",
+          "url": "https://openthemagazine.com/politics/forget-2029-you-wont-win-in-2034-either-amit-shah-taunts-rahul-gandhi-over-delimitation"
+        },
+        {
+          "name": "NationPress",
+          "url": "https://www.nationpress.com/all/shah-no-govt-role-in-redrawing-constituencies"
+        }
+      ],
+      "added": "2026-12-01"
     }
   ]
 }

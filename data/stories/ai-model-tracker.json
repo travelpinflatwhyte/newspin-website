@@ -1,1000 +1,1035 @@
 {
- "slug": "ai-model-tracker",
- "short": "AI model tracker",
- "category": "AI",
- "regions": [
-  "World",
-  "US"
- ],
- "title": "Every major AI model release, 2025–2026",
- "dek": "OpenAI, Anthropic, Google, Meta, xAI and China's labs: which model came out when, in one timeline.",
- "seoTitle": "AI model release dates 2025–2026: full timeline",
- "importance": 4,
- "status": "Updated with each release",
- "tone": "live",
- "big": "43",
- "delta": "releases tracked",
- "bigLabel": "Major model launches from the leading AI companies since January 2025",
- "updated": "2026-11-25",
- "glance": {
-  "what": "Since January 2025, the leading labs have released a major model roughly every two weeks. OpenAI moved from GPT-4.5 to GPT-6, Anthropic from Claude 4 to Fable 5.2, Google from Gemini 3 to Gemini 4, Meta from Llama to Muse, and Chinese labs closed much of the gap with open models.",
-  "why": "Each release changes which AI tools are best and cheapest for writing, coding, search and work. Launches often land within days of each other as companies compete.",
-  "next": "Grok 5 and DeepSeek V4.1 Pro are both promised without dates."
- },
- "keyNumbers": [
-  {
-   "label": "OpenAI latest",
-   "value": "GPT-6.2 Astra",
-   "note": "Nov 2026",
-   "hot": true
+  "slug": "ai-model-tracker",
+  "short": "AI model tracker",
+  "category": "AI",
+  "regions": [
+    "World",
+    "US"
+  ],
+  "title": "Every major AI model release, 2025–2026",
+  "dek": "OpenAI, Anthropic, Google, Meta, xAI and China's labs: which model came out when, in one timeline.",
+  "seoTitle": "AI model release dates 2025–2026: full timeline",
+  "importance": 4,
+  "status": "Updated with each release",
+  "tone": "live",
+  "big": "44",
+  "delta": "releases tracked",
+  "bigLabel": "Major model launches from the leading AI companies since January 2025",
+  "updated": "2026-12-01",
+  "glance": {
+    "what": "Since January 2025, the leading labs have released a major model roughly every two weeks. OpenAI moved from GPT-4.5 to GPT-6, Anthropic from Claude 4 to Fable 5.2, Google from Gemini 3 to Gemini 4, Meta from Llama to Muse, and Chinese labs closed much of the gap with open models.",
+    "why": "Each release changes which AI tools are best and cheapest for writing, coding, search and work. Launches often land within days of each other as companies compete.",
+    "next": "Grok 5 and DeepSeek V4.1 Pro are both promised without dates."
   },
-  {
-   "label": "Anthropic latest",
-   "value": "Fable 5.2",
-   "note": "Nov 2026"
-  },
-  {
-   "label": "Google latest",
-   "value": "Gemini 4 Neon",
-   "note": "Nov 2026"
-  },
-  {
-   "label": "Meta latest",
-   "value": "Muse Ember",
-   "note": "Nov 2026"
-  }
- ],
- "forYou": "You do not need the newest model for most everyday tasks. Free tiers of ChatGPT, Gemini, Claude and Meta AI usually get a smaller version of each new model within weeks.",
- "upcoming": [
-  {
-   "date": "2026-12-31",
-   "label": "Undated",
-   "text": "Grok 5 and DeepSeek V4.1 Pro"
-  }
- ],
- "next": "Grok 5 and DeepSeek V4.1 Pro, both undated.",
- "links": [
-  "openai-2026",
-  "anthropic-2026",
-  "google-gemini-2026",
-  "meta-ai-2026",
-  "xai-grok-2026",
-  "china-ai-labs"
- ],
- "events": [
-  {
-   "date": "2025-01-10",
-   "dateLabel": "Jan 2025",
-   "phase": "ai",
-   "title": "DeepSeek: R1 app",
-   "summary": "A low-cost Chinese reasoning model that matched far bigger US rivals.",
-   "status": "Released",
-   "numbers": [],
-   "sources": [
+  "keyNumbers": [
     {
-     "name": "Wikipedia: DeepSeek",
-     "url": "https://en.wikipedia.org/wiki/DeepSeek_(chatbot)",
-     "primary": true
-    }
-   ],
-   "added": "2026-11-13",
-   "key": true,
-   "link": "china-ai-labs"
-  },
-  {
-   "date": "2025-02-17",
-   "dateLabel": "17 Feb 2025",
-   "phase": "ai",
-   "title": "xAI: Grok 3",
-   "summary": "Trained with about ten times Grok 2's computing power, per xAI.",
-   "status": "Released",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "Presenc",
-     "url": "https://presenc.ai/research/xai-grok-model-lineage-2026",
-     "primary": true
+      "label": "OpenAI latest",
+      "value": "GPT-6.2 Astra",
+      "note": "Nov 2026",
+      "hot": true
     },
     {
-     "name": "The AI Rankings (CNBC figures)",
-     "url": "https://theairankings.com/xai/"
-    }
-   ],
-   "added": "2026-11-13",
-   "link": "xai-grok-2026"
-  },
-  {
-   "date": "2025-02-27",
-   "dateLabel": "27 Feb 2025",
-   "phase": "ai",
-   "title": "OpenAI: GPT-4.5",
-   "summary": "OpenAI's largest model at the time, soon phased out.",
-   "status": "Released",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "Wikipedia: GPT-4.5",
-     "url": "https://en.wikipedia.org/wiki/GPT-4.5",
-     "primary": true
-    }
-   ],
-   "added": "2026-11-13",
-   "link": "openai-2026"
-  },
-  {
-   "date": "2025-04-05",
-   "dateLabel": "5 Apr 2025",
-   "phase": "ai",
-   "title": "Meta: Llama 4",
-   "summary": "Scout and Maverick; Meta's last Llama release so far.",
-   "status": "Released",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "Wikipedia: Llama",
-     "url": "https://en.wikipedia.org/wiki/Llama_(language_model)",
-     "primary": true
-    }
-   ],
-   "added": "2026-11-13",
-   "link": "meta-ai-2026"
-  },
-  {
-   "date": "2025-05-22",
-   "dateLabel": "22 May 2025",
-   "phase": "ai",
-   "title": "Anthropic: Claude Opus 4 and Sonnet 4",
-   "summary": "The start of the Claude 4 generation.",
-   "status": "Released",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "Wikipedia: Claude (AI)",
-     "url": "https://en.wikipedia.org/wiki/Claude_(AI)",
-     "primary": true
+      "label": "Anthropic latest",
+      "value": "Fable 5.2",
+      "note": "Nov 2026"
     },
     {
-     "name": "Techiefied",
-     "url": "https://techiefied.com/claude-version-history/"
-    }
-   ],
-   "added": "2026-11-13",
-   "link": "anthropic-2026"
-  },
-  {
-   "date": "2025-07-10",
-   "dateLabel": "Jul 2025",
-   "phase": "ai",
-   "title": "xAI: Grok 4",
-   "summary": "Always-on reasoning, with a 'Heavy' version.",
-   "status": "Released",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "The AI Rankings (CNBC figures)",
-     "url": "https://theairankings.com/xai/",
-     "primary": true
+      "label": "Google latest",
+      "value": "Gemini 4 Neon",
+      "note": "Nov 2026"
     },
     {
-     "name": "Sumus",
-     "url": "https://sumus.im/blog/grok-5-release-date"
+      "label": "Meta latest",
+      "value": "Muse Ember",
+      "note": "Nov 2026"
     }
-   ],
-   "added": "2026-11-13",
-   "link": "xai-grok-2026"
-  },
-  {
-   "date": "2025-08-07",
-   "dateLabel": "7 Aug 2025",
-   "phase": "ai",
-   "title": "OpenAI: GPT-5",
-   "summary": "One system combining fast and 'thinking' models with an automatic router.",
-   "status": "Released",
-   "numbers": [],
-   "sources": [
+  ],
+  "forYou": "You do not need the newest model for most everyday tasks. Free tiers of ChatGPT, Gemini, Claude and Meta AI usually get a smaller version of each new model within weeks.",
+  "upcoming": [
     {
-     "name": "Hidekazu Konishi",
-     "url": "https://hidekazu-konishi.com/entry/openai_gpt_model_release_timeline.html",
-     "primary": true
+      "date": "2026-12-31",
+      "label": "Undated",
+      "text": "Grok 5 and DeepSeek V4.1 Pro"
+    }
+  ],
+  "next": "Grok 5 and DeepSeek V4.1 Pro, both undated.",
+  "links": [
+    "openai-2026",
+    "anthropic-2026",
+    "google-gemini-2026",
+    "meta-ai-2026",
+    "xai-grok-2026",
+    "china-ai-labs"
+  ],
+  "events": [
+    {
+      "date": "2025-01-10",
+      "dateLabel": "Jan 2025",
+      "phase": "ai",
+      "title": "DeepSeek: R1 app",
+      "summary": "A low-cost Chinese reasoning model that matched far bigger US rivals.",
+      "status": "Released",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Wikipedia: DeepSeek",
+          "url": "https://en.wikipedia.org/wiki/DeepSeek_(chatbot)",
+          "primary": true
+        }
+      ],
+      "added": "2026-11-13",
+      "key": true,
+      "link": "china-ai-labs"
     },
     {
-     "name": "Whizi",
-     "url": "https://whizi.io/resources/ai-model-timeline/"
-    }
-   ],
-   "added": "2026-11-13",
-   "key": true,
-   "link": "openai-2026"
-  },
-  {
-   "date": "2025-09-29",
-   "dateLabel": "29 Sep 2025",
-   "phase": "ai",
-   "title": "Anthropic: Claude Sonnet 4.5",
-   "summary": "Mid-priced model for coding and agents.",
-   "status": "Released",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "Wikipedia: Claude (AI)",
-     "url": "https://en.wikipedia.org/wiki/Claude_(AI)",
-     "primary": true
-    }
-   ],
-   "added": "2026-11-13",
-   "link": "anthropic-2026"
-  },
-  {
-   "date": "2025-11-12",
-   "dateLabel": "12 Nov 2025",
-   "phase": "ai",
-   "title": "OpenAI: GPT-5.1",
-   "summary": "Opened four frontier launches in under two weeks.",
-   "status": "Released",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "Whizi",
-     "url": "https://whizi.io/resources/ai-model-timeline/",
-     "primary": true
-    }
-   ],
-   "added": "2026-11-13",
-   "link": "openai-2026"
-  },
-  {
-   "date": "2025-11-17",
-   "dateLabel": "Nov 2025",
-   "phase": "ai",
-   "title": "xAI: Grok 4.1",
-   "summary": "Fewer factual errors, per xAI.",
-   "status": "Released",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "Presenc",
-     "url": "https://presenc.ai/research/xai-grok-model-lineage-2026",
-     "primary": true
+      "date": "2025-02-17",
+      "dateLabel": "17 Feb 2025",
+      "phase": "ai",
+      "title": "xAI: Grok 3",
+      "summary": "Trained with about ten times Grok 2's computing power, per xAI.",
+      "status": "Released",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Presenc",
+          "url": "https://presenc.ai/research/xai-grok-model-lineage-2026",
+          "primary": true
+        },
+        {
+          "name": "The AI Rankings (CNBC figures)",
+          "url": "https://theairankings.com/xai/"
+        }
+      ],
+      "added": "2026-11-13",
+      "link": "xai-grok-2026"
     },
     {
-     "name": "Wikipedia: Grok",
-     "url": "https://en.wikipedia.org/wiki/Grok_(chatbot)"
-    }
-   ],
-   "added": "2026-11-13",
-   "link": "xai-grok-2026"
-  },
-  {
-   "date": "2025-11-18",
-   "dateLabel": "18 Nov 2025",
-   "phase": "ai",
-   "title": "Google: Gemini 3",
-   "summary": "Gemini 3 Pro and Deep Think with a 1-million-token context.",
-   "status": "Released",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "Wikipedia: Gemini 3",
-     "url": "https://en.wikipedia.org/wiki/Gemini_3_(AI)",
-     "primary": true
+      "date": "2025-02-27",
+      "dateLabel": "27 Feb 2025",
+      "phase": "ai",
+      "title": "OpenAI: GPT-4.5",
+      "summary": "OpenAI's largest model at the time, soon phased out.",
+      "status": "Released",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Wikipedia: GPT-4.5",
+          "url": "https://en.wikipedia.org/wiki/GPT-4.5",
+          "primary": true
+        }
+      ],
+      "added": "2026-11-13",
+      "link": "openai-2026"
     },
     {
-     "name": "BenchLM",
-     "url": "https://benchlm.ai/model-updates/providers/google"
-    }
-   ],
-   "added": "2026-11-13",
-   "key": true,
-   "link": "google-gemini-2026"
-  },
-  {
-   "date": "2025-11-24",
-   "dateLabel": "24 Nov 2025",
-   "phase": "ai",
-   "title": "Anthropic: Claude Opus 4.5",
-   "summary": "Anthropic's new top model, six days after Gemini 3.",
-   "status": "Released",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "Wikipedia: Claude (AI)",
-     "url": "https://en.wikipedia.org/wiki/Claude_(AI)",
-     "primary": true
-    }
-   ],
-   "added": "2026-11-13",
-   "link": "anthropic-2026"
-  },
-  {
-   "date": "2025-12-11",
-   "dateLabel": "11 Dec 2025",
-   "phase": "ai",
-   "title": "OpenAI: GPT-5.2",
-   "summary": "December refresh with an extra-high reasoning setting.",
-   "status": "Released",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "Taskade",
-     "url": "https://www.taskade.com/blog/chatgpt-models",
-     "primary": true
+      "date": "2025-04-05",
+      "dateLabel": "5 Apr 2025",
+      "phase": "ai",
+      "title": "Meta: Llama 4",
+      "summary": "Scout and Maverick; Meta's last Llama release so far.",
+      "status": "Released",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Wikipedia: Llama",
+          "url": "https://en.wikipedia.org/wiki/Llama_(language_model)",
+          "primary": true
+        }
+      ],
+      "added": "2026-11-13",
+      "link": "meta-ai-2026"
     },
     {
-     "name": "Whizi",
-     "url": "https://whizi.io/resources/ai-model-timeline/"
-    }
-   ],
-   "added": "2026-11-13",
-   "link": "openai-2026"
-  },
-  {
-   "date": "2025-12-17",
-   "dateLabel": "17 Dec 2025",
-   "phase": "ai",
-   "title": "Google: Gemini 3 Flash",
-   "summary": "Becomes the default in the Gemini app.",
-   "status": "Released",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "Wikipedia: Gemini 3",
-     "url": "https://en.wikipedia.org/wiki/Gemini_3_(AI)",
-     "primary": true
+      "date": "2025-05-22",
+      "dateLabel": "22 May 2025",
+      "phase": "ai",
+      "title": "Anthropic: Claude Opus 4 and Sonnet 4",
+      "summary": "The start of the Claude 4 generation.",
+      "status": "Released",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Wikipedia: Claude (AI)",
+          "url": "https://en.wikipedia.org/wiki/Claude_(AI)",
+          "primary": true
+        },
+        {
+          "name": "Techiefied",
+          "url": "https://techiefied.com/claude-version-history/"
+        }
+      ],
+      "added": "2026-11-13",
+      "link": "anthropic-2026"
     },
     {
-     "name": "TechCrunch",
-     "url": "https://techcrunch.com/2025/12/17/google-launches-gemini-3-flash-makes-it-the-default-model-in-the-gemini-app/"
-    }
-   ],
-   "added": "2026-11-13",
-   "link": "google-gemini-2026"
-  },
-  {
-   "date": "2026-02-05",
-   "dateLabel": "5 Feb 2026",
-   "phase": "ai",
-   "title": "Anthropic · OpenAI: Claude Opus 4.6 and GPT-5.3-Codex",
-   "summary": "Two launches on the same day; Sonnet 4.6 follows on 17 February.",
-   "status": "Released",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "Wikipedia: Claude (AI)",
-     "url": "https://en.wikipedia.org/wiki/Claude_(AI)",
-     "primary": true
+      "date": "2025-07-10",
+      "dateLabel": "Jul 2025",
+      "phase": "ai",
+      "title": "xAI: Grok 4",
+      "summary": "Always-on reasoning, with a 'Heavy' version.",
+      "status": "Released",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "The AI Rankings (CNBC figures)",
+          "url": "https://theairankings.com/xai/",
+          "primary": true
+        },
+        {
+          "name": "Sumus",
+          "url": "https://sumus.im/blog/grok-5-release-date"
+        }
+      ],
+      "added": "2026-11-13",
+      "link": "xai-grok-2026"
     },
     {
-     "name": "Whizi",
-     "url": "https://whizi.io/resources/ai-model-timeline/"
-    }
-   ],
-   "added": "2026-11-13"
-  },
-  {
-   "date": "2026-02-12",
-   "dateLabel": "12 Feb 2026",
-   "phase": "ai",
-   "title": "Google: Gemini 3 Deep Think update",
-   "summary": "An updated deep-reasoning model.",
-   "status": "Released",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "Wikipedia: Google Gemini",
-     "url": "https://en.wikipedia.org/wiki/Google_Gemini",
-     "primary": true
+      "date": "2025-08-07",
+      "dateLabel": "7 Aug 2025",
+      "phase": "ai",
+      "title": "OpenAI: GPT-5",
+      "summary": "One system combining fast and 'thinking' models with an automatic router.",
+      "status": "Released",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Hidekazu Konishi",
+          "url": "https://hidekazu-konishi.com/entry/openai_gpt_model_release_timeline.html",
+          "primary": true
+        },
+        {
+          "name": "Whizi",
+          "url": "https://whizi.io/resources/ai-model-timeline/"
+        }
+      ],
+      "added": "2026-11-13",
+      "key": true,
+      "link": "openai-2026"
     },
     {
-     "name": "BenchLM",
-     "url": "https://benchlm.ai/model-updates/providers/google"
-    }
-   ],
-   "added": "2026-11-13",
-   "link": "google-gemini-2026"
-  },
-  {
-   "date": "2026-03-05",
-   "dateLabel": "5 Mar 2026",
-   "phase": "ai",
-   "title": "OpenAI: GPT-5.4",
-   "summary": "First mainline OpenAI model that can operate a computer.",
-   "status": "Released",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "Wikipedia: GPT-5.4",
-     "url": "https://en.wikipedia.org/wiki/GPT-5.4",
-     "primary": true
+      "date": "2025-09-29",
+      "dateLabel": "29 Sep 2025",
+      "phase": "ai",
+      "title": "Anthropic: Claude Sonnet 4.5",
+      "summary": "Mid-priced model for coding and agents.",
+      "status": "Released",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Wikipedia: Claude (AI)",
+          "url": "https://en.wikipedia.org/wiki/Claude_(AI)",
+          "primary": true
+        }
+      ],
+      "added": "2026-11-13",
+      "link": "anthropic-2026"
     },
     {
-     "name": "TechCrunch",
-     "url": "https://techcrunch.com/2026/03/05/openai-launches-gpt-5-4-with-pro-and-thinking-versions/"
-    }
-   ],
-   "added": "2026-11-13",
-   "link": "openai-2026"
-  },
-  {
-   "date": "2026-04-07",
-   "dateLabel": "7 Apr 2026",
-   "phase": "ai",
-   "title": "Anthropic: Claude Mythos Preview",
-   "summary": "A new tier above Opus, for a handful of organisations.",
-   "status": "Released",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "Wikipedia: Claude (AI)",
-     "url": "https://en.wikipedia.org/wiki/Claude_(AI)",
-     "primary": true
+      "date": "2025-11-12",
+      "dateLabel": "12 Nov 2025",
+      "phase": "ai",
+      "title": "OpenAI: GPT-5.1",
+      "summary": "Opened four frontier launches in under two weeks.",
+      "status": "Released",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Whizi",
+          "url": "https://whizi.io/resources/ai-model-timeline/",
+          "primary": true
+        }
+      ],
+      "added": "2026-11-13",
+      "link": "openai-2026"
     },
     {
-     "name": "Tech Jack Solutions",
-     "url": "https://techjacksolutions.com/ai-tools/anthropic-claude/claude-model-lineage-2026/"
-    }
-   ],
-   "added": "2026-11-13",
-   "link": "anthropic-2026"
-  },
-  {
-   "date": "2026-04-08",
-   "dateLabel": "8 Apr 2026",
-   "phase": "ai",
-   "title": "Meta: Muse Spark",
-   "summary": "Meta's first model from its superintelligence lab, and closed.",
-   "status": "Released",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "FutureAGI",
-     "url": "https://futureagi.com/blog/llama-traditional-ai-models-2025/",
-     "primary": true
+      "date": "2025-11-17",
+      "dateLabel": "Nov 2025",
+      "phase": "ai",
+      "title": "xAI: Grok 4.1",
+      "summary": "Fewer factual errors, per xAI.",
+      "status": "Released",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Presenc",
+          "url": "https://presenc.ai/research/xai-grok-model-lineage-2026",
+          "primary": true
+        },
+        {
+          "name": "Wikipedia: Grok",
+          "url": "https://en.wikipedia.org/wiki/Grok_(chatbot)"
+        }
+      ],
+      "added": "2026-11-13",
+      "link": "xai-grok-2026"
     },
     {
-     "name": "BuysiDomains",
-     "url": "https://www.buysidomains.si/meta-superintelligence-labs/"
-    }
-   ],
-   "added": "2026-11-13",
-   "link": "meta-ai-2026"
-  },
-  {
-   "date": "2026-04-16",
-   "dateLabel": "16 Apr 2026",
-   "phase": "ai",
-   "title": "Anthropic: Claude Opus 4.7",
-   "summary": "Followed by Opus 4.8 on 28 May.",
-   "status": "Released",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "Tech Jack Solutions",
-     "url": "https://techjacksolutions.com/ai-tools/anthropic-claude/claude-model-lineage-2026/",
-     "primary": true
-    }
-   ],
-   "added": "2026-11-13",
-   "link": "anthropic-2026"
-  },
-  {
-   "date": "2026-04-23",
-   "dateLabel": "23 Apr 2026",
-   "phase": "ai",
-   "title": "OpenAI: GPT-5.5",
-   "summary": "Codenamed 'Spud'; its Instant version reaches free users in May.",
-   "status": "Released",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "Wikipedia: GPT-5.5",
-     "url": "https://en.wikipedia.org/wiki/GPT-5.5",
-     "primary": true
+      "date": "2025-11-18",
+      "dateLabel": "18 Nov 2025",
+      "phase": "ai",
+      "title": "Google: Gemini 3",
+      "summary": "Gemini 3 Pro and Deep Think with a 1-million-token context.",
+      "status": "Released",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Wikipedia: Gemini 3",
+          "url": "https://en.wikipedia.org/wiki/Gemini_3_(AI)",
+          "primary": true
+        },
+        {
+          "name": "BenchLM",
+          "url": "https://benchlm.ai/model-updates/providers/google"
+        }
+      ],
+      "added": "2026-11-13",
+      "key": true,
+      "link": "google-gemini-2026"
     },
     {
-     "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/04/23/openai-announces-latest-artificial-intelligence-model.html"
-    }
-   ],
-   "added": "2026-11-13",
-   "key": true,
-   "link": "openai-2026"
-  },
-  {
-   "date": "2026-04-24",
-   "dateLabel": "24 Apr 2026",
-   "phase": "ai",
-   "title": "DeepSeek: V4",
-   "summary": "A 1.6-trillion-parameter open model, a day after GPT-5.5.",
-   "status": "Released",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "Wikipedia: DeepSeek",
-     "url": "https://en.wikipedia.org/wiki/DeepSeek_(chatbot)",
-     "primary": true
+      "date": "2025-11-24",
+      "dateLabel": "24 Nov 2025",
+      "phase": "ai",
+      "title": "Anthropic: Claude Opus 4.5",
+      "summary": "Anthropic's new top model, six days after Gemini 3.",
+      "status": "Released",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Wikipedia: Claude (AI)",
+          "url": "https://en.wikipedia.org/wiki/Claude_(AI)",
+          "primary": true
+        }
+      ],
+      "added": "2026-11-13",
+      "link": "anthropic-2026"
     },
     {
-     "name": "RenovateQR",
-     "url": "https://renovateqr.com/blog/chinese-ai-models-april-2026"
-    }
-   ],
-   "added": "2026-11-13",
-   "link": "china-ai-labs"
-  },
-  {
-   "date": "2026-06-09",
-   "dateLabel": "9 Jun 2026",
-   "phase": "ai",
-   "title": "Anthropic: Claude Fable 5 and Mythos 5",
-   "summary": "The first Mythos-class models; Fable is public.",
-   "status": "Released",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "Wikipedia: Claude (AI)",
-     "url": "https://en.wikipedia.org/wiki/Claude_(AI)",
-     "primary": true
+      "date": "2025-12-11",
+      "dateLabel": "11 Dec 2025",
+      "phase": "ai",
+      "title": "OpenAI: GPT-5.2",
+      "summary": "December refresh with an extra-high reasoning setting.",
+      "status": "Released",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Taskade",
+          "url": "https://www.taskade.com/blog/chatgpt-models",
+          "primary": true
+        },
+        {
+          "name": "Whizi",
+          "url": "https://whizi.io/resources/ai-model-timeline/"
+        }
+      ],
+      "added": "2026-11-13",
+      "link": "openai-2026"
     },
     {
-     "name": "Techiefied",
-     "url": "https://techiefied.com/claude-version-history/"
-    }
-   ],
-   "added": "2026-11-13",
-   "key": true,
-   "link": "anthropic-2026"
-  },
-  {
-   "date": "2026-06-16",
-   "dateLabel": "16 Jun 2026",
-   "phase": "ai",
-   "title": "Zhipu: GLM-5.2",
-   "summary": "Briefly the top open-weight model.",
-   "status": "Released",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "State Street Global Advisors",
-     "url": "https://www.ssga.com/us/en/intermediary/insights/beyond-deepseek-chinas-2026-model-wave-and-the-repricing-of-the-ai-stack",
-     "primary": true
-    }
-   ],
-   "added": "2026-11-13",
-   "link": "china-ai-labs"
-  },
-  {
-   "date": "2026-07-09",
-   "dateLabel": "9 Jul 2026",
-   "phase": "ai",
-   "title": "OpenAI: GPT-5.6 Sol, Terra and Luna",
-   "summary": "Three named tiers replace a single flagship.",
-   "status": "Released",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "Whizi",
-     "url": "https://whizi.io/resources/ai-model-timeline/",
-     "primary": true
+      "date": "2025-12-17",
+      "dateLabel": "17 Dec 2025",
+      "phase": "ai",
+      "title": "Google: Gemini 3 Flash",
+      "summary": "Becomes the default in the Gemini app.",
+      "status": "Released",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Wikipedia: Gemini 3",
+          "url": "https://en.wikipedia.org/wiki/Gemini_3_(AI)",
+          "primary": true
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2025/12/17/google-launches-gemini-3-flash-makes-it-the-default-model-in-the-gemini-app/"
+        }
+      ],
+      "added": "2026-11-13",
+      "link": "google-gemini-2026"
     },
     {
-     "name": "ReHack",
-     "url": "https://rehack.com/ai/the-complete-ai-timeline/"
-    }
-   ],
-   "added": "2026-11-13",
-   "link": "openai-2026"
-  },
-  {
-   "date": "2026-07-16",
-   "dateLabel": "16 Jul 2026",
-   "phase": "ai",
-   "title": "Moonshot · xAI: Kimi K3 and Grok 4.5",
-   "summary": "Moonshot's open Kimi K3 and xAI's coding-focused Grok 4.5.",
-   "status": "Released",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "State Street Global Advisors",
-     "url": "https://www.ssga.com/us/en/intermediary/insights/beyond-deepseek-chinas-2026-model-wave-and-the-repricing-of-the-ai-stack",
-     "primary": true
+      "date": "2026-02-05",
+      "dateLabel": "5 Feb 2026",
+      "phase": "ai",
+      "title": "Anthropic · OpenAI: Claude Opus 4.6 and GPT-5.3-Codex",
+      "summary": "Two launches on the same day; Sonnet 4.6 follows on 17 February.",
+      "status": "Released",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Wikipedia: Claude (AI)",
+          "url": "https://en.wikipedia.org/wiki/Claude_(AI)",
+          "primary": true
+        },
+        {
+          "name": "Whizi",
+          "url": "https://whizi.io/resources/ai-model-timeline/"
+        }
+      ],
+      "added": "2026-11-13"
     },
     {
-     "name": "Kingy AI (from xAI's pages)",
-     "url": "https://kingy.ai/blog/grok-5/"
-    }
-   ],
-   "added": "2026-11-13"
-  },
-  {
-   "date": "2026-07-24",
-   "dateLabel": "24 Jul 2026",
-   "phase": "ai",
-   "title": "Anthropic: Claude Opus 5",
-   "summary": "After Sonnet 5 on 30 June.",
-   "status": "Released",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "Tech Jack Solutions",
-     "url": "https://techjacksolutions.com/ai-tools/anthropic-claude/claude-model-lineage-2026/",
-     "primary": true
+      "date": "2026-02-12",
+      "dateLabel": "12 Feb 2026",
+      "phase": "ai",
+      "title": "Google: Gemini 3 Deep Think update",
+      "summary": "An updated deep-reasoning model.",
+      "status": "Released",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Wikipedia: Google Gemini",
+          "url": "https://en.wikipedia.org/wiki/Google_Gemini",
+          "primary": true
+        },
+        {
+          "name": "BenchLM",
+          "url": "https://benchlm.ai/model-updates/providers/google"
+        }
+      ],
+      "added": "2026-11-13",
+      "link": "google-gemini-2026"
     },
     {
-     "name": "Techiefied",
-     "url": "https://techiefied.com/claude-version-history/"
-    }
-   ],
-   "added": "2026-11-13",
-   "link": "anthropic-2026"
-  },
-  {
-   "date": "2026-08-03",
-   "dateLabel": "3 Aug 2026",
-   "phase": "ai",
-   "title": "Alibaba: Qwen3.8-Max",
-   "summary": "A 2.4-trillion-parameter model, cloud version first.",
-   "status": "Released",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "Wikipedia: Qwen",
-     "url": "https://en.wikipedia.org/wiki/Qwen",
-     "primary": true
+      "date": "2026-03-05",
+      "dateLabel": "5 Mar 2026",
+      "phase": "ai",
+      "title": "OpenAI: GPT-5.4",
+      "summary": "First mainline OpenAI model that can operate a computer.",
+      "status": "Released",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Wikipedia: GPT-5.4",
+          "url": "https://en.wikipedia.org/wiki/GPT-5.4",
+          "primary": true
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/03/05/openai-launches-gpt-5-4-with-pro-and-thinking-versions/"
+        }
+      ],
+      "added": "2026-11-13",
+      "link": "openai-2026"
     },
     {
-     "name": "AI in China",
-     "url": "https://www.ainchina.com/blog/china-open-weight-trinity-kimi-qwen-deepseek-global-ai-2026/"
-    }
-   ],
-   "added": "2026-11-13",
-   "link": "china-ai-labs"
-  },
-  {
-   "date": "2026-08-10",
-   "dateLabel": "10 Aug 2026",
-   "phase": "ai",
-   "title": "Meta: Muse Glimmer 30B",
-   "summary": "Meta's return to open weights, under Apache 2.0.",
-   "status": "Released",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "Wikipedia: Meta AI",
-     "url": "https://en.wikipedia.org/wiki/Meta_AI",
-     "primary": true
+      "date": "2026-04-07",
+      "dateLabel": "7 Apr 2026",
+      "phase": "ai",
+      "title": "Anthropic: Claude Mythos Preview",
+      "summary": "A new tier above Opus, for a handful of organisations.",
+      "status": "Released",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Wikipedia: Claude (AI)",
+          "url": "https://en.wikipedia.org/wiki/Claude_(AI)",
+          "primary": true
+        },
+        {
+          "name": "Tech Jack Solutions",
+          "url": "https://techjacksolutions.com/ai-tools/anthropic-claude/claude-model-lineage-2026/"
+        }
+      ],
+      "added": "2026-11-13",
+      "link": "anthropic-2026"
     },
     {
-     "name": "innFactory",
-     "url": "https://innfactory.ai/en/ai-models/meta-llama/"
-    }
-   ],
-   "added": "2026-11-13",
-   "link": "meta-ai-2026"
-  },
-  {
-   "date": "2026-09-02",
-   "dateLabel": "2 Sep 2026",
-   "phase": "ai",
-   "title": "Google: Gemini 3.8 Flash",
-   "summary": "Third Flash release in six weeks.",
-   "status": "Released",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "Hidekazu Konishi",
-     "url": "https://hidekazu-konishi.com/entry/google_gemini_model_release_timeline.html",
-     "primary": true
+      "date": "2026-04-08",
+      "dateLabel": "8 Apr 2026",
+      "phase": "ai",
+      "title": "Meta: Muse Spark",
+      "summary": "Meta's first model from its superintelligence lab, and closed.",
+      "status": "Released",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "FutureAGI",
+          "url": "https://futureagi.com/blog/llama-traditional-ai-models-2025/",
+          "primary": true
+        },
+        {
+          "name": "BuysiDomains",
+          "url": "https://www.buysidomains.si/meta-superintelligence-labs/"
+        }
+      ],
+      "added": "2026-11-13",
+      "link": "meta-ai-2026"
     },
     {
-     "name": "ScriptByAI",
-     "url": "https://www.scriptbyai.com/google-ai-timeline-biggest-moments/"
-    }
-   ],
-   "added": "2026-11-13",
-   "link": "google-gemini-2026"
-  },
-  {
-   "date": "2026-09-03",
-   "dateLabel": "3–4 Sep 2026",
-   "phase": "ai",
-   "title": "OpenAI: GPT-6 Astra",
-   "summary": "OpenAI's sixth generation, with tighter cyber safeguards.",
-   "status": "Released",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "AIToolsReview",
-     "url": "https://aitoolsreview.co.uk/insights/next-gpt-model",
-     "primary": true
+      "date": "2026-04-16",
+      "dateLabel": "16 Apr 2026",
+      "phase": "ai",
+      "title": "Anthropic: Claude Opus 4.7",
+      "summary": "Followed by Opus 4.8 on 28 May.",
+      "status": "Released",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Tech Jack Solutions",
+          "url": "https://techjacksolutions.com/ai-tools/anthropic-claude/claude-model-lineage-2026/",
+          "primary": true
+        }
+      ],
+      "added": "2026-11-13",
+      "link": "anthropic-2026"
     },
     {
-     "name": "Times of AI",
-     "url": "https://www.timesofai.com/industry-insights/gpt-version-timeline/"
-    }
-   ],
-   "added": "2026-11-13",
-   "key": true,
-   "link": "openai-2026"
-  },
-  {
-   "date": "2026-09-21",
-   "dateLabel": "21 Sep 2026",
-   "phase": "ai",
-   "title": "xAI: Grok 4.7",
-   "summary": "xAI's current flagship.",
-   "status": "Released",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "Presenc",
-     "url": "https://presenc.ai/research/xai-grok-model-lineage-2026",
-     "primary": true
+      "date": "2026-04-23",
+      "dateLabel": "23 Apr 2026",
+      "phase": "ai",
+      "title": "OpenAI: GPT-5.5",
+      "summary": "Codenamed 'Spud'; its Instant version reaches free users in May.",
+      "status": "Released",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Wikipedia: GPT-5.5",
+          "url": "https://en.wikipedia.org/wiki/GPT-5.5",
+          "primary": true
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/04/23/openai-announces-latest-artificial-intelligence-model.html"
+        }
+      ],
+      "added": "2026-11-13",
+      "key": true,
+      "link": "openai-2026"
     },
     {
-     "name": "Fello AI",
-     "url": "https://felloai.com/all-we-know-so-far-about-grok-5/"
-    }
-   ],
-   "added": "2026-11-13",
-   "link": "xai-grok-2026"
-  },
-  {
-   "date": "2026-09-22",
-   "dateLabel": "22 Sep 2026",
-   "phase": "ai",
-   "title": "Anthropic · OpenAI: Claude Opus 5.5 and GPT-6 Sol/Luna",
-   "summary": "Another same-day pair of launches.",
-   "status": "Released",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "ScriptByAI",
-     "url": "https://www.scriptbyai.com/anthropic-claude-timeline/",
-     "primary": true
+      "date": "2026-04-24",
+      "dateLabel": "24 Apr 2026",
+      "phase": "ai",
+      "title": "DeepSeek: V4",
+      "summary": "A 1.6-trillion-parameter open model, a day after GPT-5.5.",
+      "status": "Released",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Wikipedia: DeepSeek",
+          "url": "https://en.wikipedia.org/wiki/DeepSeek_(chatbot)",
+          "primary": true
+        },
+        {
+          "name": "RenovateQR",
+          "url": "https://renovateqr.com/blog/chinese-ai-models-april-2026"
+        }
+      ],
+      "added": "2026-11-13",
+      "link": "china-ai-labs"
     },
     {
-     "name": "Hidekazu Konishi",
-     "url": "https://hidekazu-konishi.com/entry/openai_gpt_model_release_timeline.html"
-    }
-   ],
-   "added": "2026-11-13"
-  },
-  {
-   "date": "2026-09-30",
-   "dateLabel": "30 Sep 2026",
-   "phase": "ai",
-   "title": "Google: Gemini 4 Argon",
-   "summary": "Google's new frontier model, widely available from 13 October.",
-   "status": "Released",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "Hidekazu Konishi",
-     "url": "https://hidekazu-konishi.com/entry/google_gemini_model_release_timeline.html",
-     "primary": true
+      "date": "2026-06-09",
+      "dateLabel": "9 Jun 2026",
+      "phase": "ai",
+      "title": "Anthropic: Claude Fable 5 and Mythos 5",
+      "summary": "The first Mythos-class models; Fable is public.",
+      "status": "Released",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Wikipedia: Claude (AI)",
+          "url": "https://en.wikipedia.org/wiki/Claude_(AI)",
+          "primary": true
+        },
+        {
+          "name": "Techiefied",
+          "url": "https://techiefied.com/claude-version-history/"
+        }
+      ],
+      "added": "2026-11-13",
+      "key": true,
+      "link": "anthropic-2026"
     },
     {
-     "name": "BenchLM",
-     "url": "https://benchlm.ai/model-updates/providers/google"
-    }
-   ],
-   "added": "2026-11-13",
-   "key": true,
-   "link": "google-gemini-2026"
-  },
-  {
-   "date": "2026-10-12",
-   "dateLabel": "12 Oct 2026",
-   "phase": "ai",
-   "title": "Meta: Muse Wonder",
-   "summary": "What Zuckerberg calls Meta's first frontier model.",
-   "status": "Released",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "Taskade",
-     "url": "https://www.taskade.com/blog/history-of-meta-muse",
-     "primary": true
+      "date": "2026-06-16",
+      "dateLabel": "16 Jun 2026",
+      "phase": "ai",
+      "title": "Zhipu: GLM-5.2",
+      "summary": "Briefly the top open-weight model.",
+      "status": "Released",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "State Street Global Advisors",
+          "url": "https://www.ssga.com/us/en/intermediary/insights/beyond-deepseek-chinas-2026-model-wave-and-the-repricing-of-the-ai-stack",
+          "primary": true
+        }
+      ],
+      "added": "2026-11-13",
+      "link": "china-ai-labs"
     },
     {
-     "name": "innFactory",
-     "url": "https://innfactory.ai/en/ai-models/meta-llama/"
-    }
-   ],
-   "added": "2026-11-13",
-   "link": "meta-ai-2026"
-  },
-  {
-   "date": "2026-10-28",
-   "dateLabel": "28 Oct 2026",
-   "phase": "ai",
-   "title": "Google: Gemini 4 Carbon",
-   "summary": "Announced; reaches Ultra subscribers and developers on 10 November.",
-   "status": "Released",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "BenchLM",
-     "url": "https://benchlm.ai/model-updates/providers/google",
-     "primary": true
+      "date": "2026-07-09",
+      "dateLabel": "9 Jul 2026",
+      "phase": "ai",
+      "title": "OpenAI: GPT-5.6 Sol, Terra and Luna",
+      "summary": "Three named tiers replace a single flagship.",
+      "status": "Released",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Whizi",
+          "url": "https://whizi.io/resources/ai-model-timeline/",
+          "primary": true
+        },
+        {
+          "name": "ReHack",
+          "url": "https://rehack.com/ai/the-complete-ai-timeline/"
+        }
+      ],
+      "added": "2026-11-13",
+      "link": "openai-2026"
     },
     {
-     "name": "IT Cares (from Google's and Anthropic's pages)",
-     "url": "https://itcares.ca/en/blog/ai-news-this-week-november-2026-for-regular-people.html"
-    }
-   ],
-   "added": "2026-11-13",
-   "link": "google-gemini-2026"
-  },
-  {
-   "date": "2026-11-09",
-   "dateLabel": "9 Nov 2026",
-   "phase": "ai",
-   "title": "Anthropic: Claude Fable 5.2 and Mythos 5.2",
-   "summary": "The newest Claude models.",
-   "status": "Released",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "Claude timeline (GitHub)",
-     "url": "https://github.com/jqueryscript/anthropic-claude-timeline",
-     "primary": true
+      "date": "2026-07-16",
+      "dateLabel": "16 Jul 2026",
+      "phase": "ai",
+      "title": "Moonshot · xAI: Kimi K3 and Grok 4.5",
+      "summary": "Moonshot's open Kimi K3 and xAI's coding-focused Grok 4.5.",
+      "status": "Released",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "State Street Global Advisors",
+          "url": "https://www.ssga.com/us/en/intermediary/insights/beyond-deepseek-chinas-2026-model-wave-and-the-repricing-of-the-ai-stack",
+          "primary": true
+        },
+        {
+          "name": "Kingy AI (from xAI's pages)",
+          "url": "https://kingy.ai/blog/grok-5/"
+        }
+      ],
+      "added": "2026-11-13"
     },
     {
-     "name": "ScriptByAI",
-     "url": "https://www.scriptbyai.com/anthropic-claude-timeline/"
-    }
-   ],
-   "added": "2026-11-13",
-   "link": "anthropic-2026"
-  },
-  {
-   "date": "2026-11-09",
-   "dateLabel": "9 Nov 2026",
-   "phase": "ai",
-   "title": "Meta: Muse Ember",
-   "summary": "A low-cost model for repetitive agent work, paired with Muse Wonder.",
-   "status": "Released",
-   "sources": [
-    {
-     "name": "Let's Data Science (TechCrunch)",
-     "url": "https://letsdatascience.com/news/meta-releases-muse-ember-a-low-cost-model-for-agent-executio-7b564cff",
-     "primary": true
-    }
-   ],
-   "link": "meta-ai-2026",
-   "numbers": [],
-   "added": "2026-11-14"
-  },
-  {
-   "date": "2026-11-12",
-   "dateLabel": "12 Nov 2026",
-   "phase": "ai",
-   "title": "Google: Gemini 4 Hydrogen",
-   "summary": "Google's fast everyday model, replacing Gemini 3.8 Flash; in Search, the Gemini app and the API.",
-   "status": "Released",
-   "sources": [
-    {
-     "name": "Google",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
-     "primary": true
+      "date": "2026-07-24",
+      "dateLabel": "24 Jul 2026",
+      "phase": "ai",
+      "title": "Anthropic: Claude Opus 5",
+      "summary": "After Sonnet 5 on 30 June.",
+      "status": "Released",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Tech Jack Solutions",
+          "url": "https://techjacksolutions.com/ai-tools/anthropic-claude/claude-model-lineage-2026/",
+          "primary": true
+        },
+        {
+          "name": "Techiefied",
+          "url": "https://techiefied.com/claude-version-history/"
+        }
+      ],
+      "added": "2026-11-13",
+      "link": "anthropic-2026"
     },
     {
-     "name": "Notebookcheck",
-     "url": "https://www.notebookcheck.net/Gemini-4-Hydrogen-What-free-users-and-Google-AI-Plus-get.1449493.0.html"
-    }
-   ],
-   "link": "google-gemini-2026",
-   "numbers": [],
-   "added": "2026-11-14"
-  },
-  {
-   "date": "2026-11-16",
-   "dateLabel": "16 Nov 2026",
-   "phase": "ai",
-   "title": "Alibaba: Qwen4-Max",
-   "summary": "Alibaba's new flagship: 2.4 trillion parameters, a one-million-token context window and closed weights. Alibaba claims it beats Claude Fable 5.1 and Kimi K3.1 Pro on some coding tests.",
-   "status": "Released",
-   "sources": [
-    {
-     "name": "The Next Web",
-     "url": "https://thenextweb.com/news/alibaba-launches-qwen4-max-flagship-ai-model-without-open-weights",
-     "primary": true
+      "date": "2026-08-03",
+      "dateLabel": "3 Aug 2026",
+      "phase": "ai",
+      "title": "Alibaba: Qwen3.8-Max",
+      "summary": "A 2.4-trillion-parameter model, cloud version first.",
+      "status": "Released",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Wikipedia: Qwen",
+          "url": "https://en.wikipedia.org/wiki/Qwen",
+          "primary": true
+        },
+        {
+          "name": "AI in China",
+          "url": "https://www.ainchina.com/blog/china-open-weight-trinity-kimi-qwen-deepseek-global-ai-2026/"
+        }
+      ],
+      "added": "2026-11-13",
+      "link": "china-ai-labs"
     },
     {
-     "name": "TechNode",
-     "url": "https://technode.com/2026/11/16/alibaba-launches-qwen4-max-with-lower-api-prices-and-a-million-token-context-window/"
-    }
-   ],
-   "link": "china-ai-labs",
-   "numbers": [],
-   "added": "2026-11-16"
-  },
-  {
-   "date": "2026-11-17",
-   "dateLabel": "17 Nov 2026",
-   "phase": "ai",
-   "title": "OpenAI: GPT-6.2 Astra and Sol",
-   "summary": "OpenAI's new top model, Astra, and a cheaper everyday model, Sol, in ChatGPT, Codex and the API. Astra costs $8/$40 per million input/output tokens. OpenAI reports gains on most of its tests; independent results are mixed, per VentureBeat.",
-   "status": "Released",
-   "numbers": [
-    {
-     "k": "Astra API price (in / out)",
-     "v": "$8 / $40 per m tokens"
+      "date": "2026-08-10",
+      "dateLabel": "10 Aug 2026",
+      "phase": "ai",
+      "title": "Meta: Muse Glimmer 30B",
+      "summary": "Meta's return to open weights, under Apache 2.0.",
+      "status": "Released",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Wikipedia: Meta AI",
+          "url": "https://en.wikipedia.org/wiki/Meta_AI",
+          "primary": true
+        },
+        {
+          "name": "innFactory",
+          "url": "https://innfactory.ai/en/ai-models/meta-llama/"
+        }
+      ],
+      "added": "2026-11-13",
+      "link": "meta-ai-2026"
     },
     {
-     "k": "Sol API price (in / out)",
-     "v": "$2 / $10 per m tokens"
-    }
-   ],
-   "sources": [
-    {
-     "name": "9to5Google",
-     "url": "https://9to5google.com/2026/11/17/openai-releases-gpt-6-2-astra-and-sol-for-complex-projects-a-week-after-claude-5-2",
-     "primary": true
+      "date": "2026-09-02",
+      "dateLabel": "2 Sep 2026",
+      "phase": "ai",
+      "title": "Google: Gemini 3.8 Flash",
+      "summary": "Third Flash release in six weeks.",
+      "status": "Released",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Hidekazu Konishi",
+          "url": "https://hidekazu-konishi.com/entry/google_gemini_model_release_timeline.html",
+          "primary": true
+        },
+        {
+          "name": "ScriptByAI",
+          "url": "https://www.scriptbyai.com/google-ai-timeline-biggest-moments/"
+        }
+      ],
+      "added": "2026-11-13",
+      "link": "google-gemini-2026"
     },
     {
-     "name": "VentureBeat",
-     "url": "https://venturebeat.com/technology/essentially-unusable-openai-launches-gpt-6-2-astra-and-sol-to-negative-reception-from-ai-power-users"
-    }
-   ],
-   "added": "2026-11-18",
-   "link": "openai-2026"
-  },
-  {
-   "date": "2026-11-18",
-   "dateLabel": "18 Nov 2026",
-   "phase": "ai",
-   "title": "Google: Gemini 4 Neon",
-   "summary": "A mid-priced Gemini 4 model between Carbon and Hydrogen, in the Gemini app for AI Pro and Ultra subscribers and in the paid API at $3/$15 per million input/output tokens. Google says it is close to Carbon's quality at lower cost; these are Google's own tests.",
-   "status": "Released",
-   "numbers": [
-    {
-     "k": "API price (in / out)",
-     "v": "$3 / $15 per m tokens"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Digital Trends",
-     "url": "https://www.digitaltrends.com/computing/google-says-gemini-4-neon-can-hang-with-claude-opus-5-5-and-gpt-6-2-sol-for-less",
-     "primary": true
+      "date": "2026-09-03",
+      "dateLabel": "3–4 Sep 2026",
+      "phase": "ai",
+      "title": "OpenAI: GPT-6 Astra",
+      "summary": "OpenAI's sixth generation, with tighter cyber safeguards.",
+      "status": "Released",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "AIToolsReview",
+          "url": "https://aitoolsreview.co.uk/insights/next-gpt-model",
+          "primary": true
+        },
+        {
+          "name": "Times of AI",
+          "url": "https://www.timesofai.com/industry-insights/gpt-version-timeline/"
+        }
+      ],
+      "added": "2026-11-13",
+      "key": true,
+      "link": "openai-2026"
     },
     {
-     "name": "PYMNTS",
-     "url": "https://pymnts.com/news/artificial-intelligence/2026/openai-unlocks-cyber-power-as-google-slashes-ai-costs"
-    }
-   ],
-   "link": "google-gemini-2026",
-   "added": "2026-11-20"
-  },
-  {
-   "date": "2026-11-23",
-   "dateLabel": "23 Nov 2026",
-   "phase": "ai",
-   "title": "Zhipu: GLM-5.4",
-   "summary": "Zhipu's new flagship runs its layers twice (a \"loop\" design). Zhipu says it matches 2–3 trillion-parameter models from a 750-billion-parameter base, with image input; no benchmark scores yet. In its coding plan and chat app; API and open weights later.",
-   "status": "Released",
-   "numbers": [
-    {
-     "k": "Base model",
-     "v": "750 bn parameters"
-    }
-   ],
-   "sources": [
-    {
-     "name": "TestingCatalog",
-     "url": "https://www.testingcatalog.com/z-ai-launches-glm-5-4-its-first-loop-transformer-model/",
-     "primary": true
+      "date": "2026-09-21",
+      "dateLabel": "21 Sep 2026",
+      "phase": "ai",
+      "title": "xAI: Grok 4.7",
+      "summary": "xAI's current flagship.",
+      "status": "Released",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Presenc",
+          "url": "https://presenc.ai/research/xai-grok-model-lineage-2026",
+          "primary": true
+        },
+        {
+          "name": "Fello AI",
+          "url": "https://felloai.com/all-we-know-so-far-about-grok-5/"
+        }
+      ],
+      "added": "2026-11-13",
+      "link": "xai-grok-2026"
     },
     {
-     "name": "BigGo Finance",
-     "url": "https://finance.biggo.com/news/3a5d7399-e85d-4822-b462-c0bf116ec1e6"
+      "date": "2026-09-22",
+      "dateLabel": "22 Sep 2026",
+      "phase": "ai",
+      "title": "Anthropic · OpenAI: Claude Opus 5.5 and GPT-6 Sol/Luna",
+      "summary": "Another same-day pair of launches.",
+      "status": "Released",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "ScriptByAI",
+          "url": "https://www.scriptbyai.com/anthropic-claude-timeline/",
+          "primary": true
+        },
+        {
+          "name": "Hidekazu Konishi",
+          "url": "https://hidekazu-konishi.com/entry/openai_gpt_model_release_timeline.html"
+        }
+      ],
+      "added": "2026-11-13"
+    },
+    {
+      "date": "2026-09-30",
+      "dateLabel": "30 Sep 2026",
+      "phase": "ai",
+      "title": "Google: Gemini 4 Argon",
+      "summary": "Google's new frontier model, widely available from 13 October.",
+      "status": "Released",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Hidekazu Konishi",
+          "url": "https://hidekazu-konishi.com/entry/google_gemini_model_release_timeline.html",
+          "primary": true
+        },
+        {
+          "name": "BenchLM",
+          "url": "https://benchlm.ai/model-updates/providers/google"
+        }
+      ],
+      "added": "2026-11-13",
+      "key": true,
+      "link": "google-gemini-2026"
+    },
+    {
+      "date": "2026-10-12",
+      "dateLabel": "12 Oct 2026",
+      "phase": "ai",
+      "title": "Meta: Muse Wonder",
+      "summary": "What Zuckerberg calls Meta's first frontier model.",
+      "status": "Released",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Taskade",
+          "url": "https://www.taskade.com/blog/history-of-meta-muse",
+          "primary": true
+        },
+        {
+          "name": "innFactory",
+          "url": "https://innfactory.ai/en/ai-models/meta-llama/"
+        }
+      ],
+      "added": "2026-11-13",
+      "link": "meta-ai-2026"
+    },
+    {
+      "date": "2026-10-28",
+      "dateLabel": "28 Oct 2026",
+      "phase": "ai",
+      "title": "Google: Gemini 4 Carbon",
+      "summary": "Announced; reaches Ultra subscribers and developers on 10 November.",
+      "status": "Released",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "BenchLM",
+          "url": "https://benchlm.ai/model-updates/providers/google",
+          "primary": true
+        },
+        {
+          "name": "IT Cares (from Google's and Anthropic's pages)",
+          "url": "https://itcares.ca/en/blog/ai-news-this-week-november-2026-for-regular-people.html"
+        }
+      ],
+      "added": "2026-11-13",
+      "link": "google-gemini-2026"
+    },
+    {
+      "date": "2026-11-09",
+      "dateLabel": "9 Nov 2026",
+      "phase": "ai",
+      "title": "Anthropic: Claude Fable 5.2 and Mythos 5.2",
+      "summary": "The newest Claude models.",
+      "status": "Released",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Claude timeline (GitHub)",
+          "url": "https://github.com/jqueryscript/anthropic-claude-timeline",
+          "primary": true
+        },
+        {
+          "name": "ScriptByAI",
+          "url": "https://www.scriptbyai.com/anthropic-claude-timeline/"
+        }
+      ],
+      "added": "2026-11-13",
+      "link": "anthropic-2026"
+    },
+    {
+      "date": "2026-11-09",
+      "dateLabel": "9 Nov 2026",
+      "phase": "ai",
+      "title": "Meta: Muse Ember",
+      "summary": "A low-cost model for repetitive agent work, paired with Muse Wonder.",
+      "status": "Released",
+      "sources": [
+        {
+          "name": "Let's Data Science (TechCrunch)",
+          "url": "https://letsdatascience.com/news/meta-releases-muse-ember-a-low-cost-model-for-agent-executio-7b564cff",
+          "primary": true
+        }
+      ],
+      "link": "meta-ai-2026",
+      "numbers": [],
+      "added": "2026-11-14"
+    },
+    {
+      "date": "2026-11-12",
+      "dateLabel": "12 Nov 2026",
+      "phase": "ai",
+      "title": "Google: Gemini 4 Hydrogen",
+      "summary": "Google's fast everyday model, replacing Gemini 3.8 Flash; in Search, the Gemini app and the API.",
+      "status": "Released",
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+          "primary": true
+        },
+        {
+          "name": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Gemini-4-Hydrogen-What-free-users-and-Google-AI-Plus-get.1449493.0.html"
+        }
+      ],
+      "link": "google-gemini-2026",
+      "numbers": [],
+      "added": "2026-11-14"
+    },
+    {
+      "date": "2026-11-16",
+      "dateLabel": "16 Nov 2026",
+      "phase": "ai",
+      "title": "Alibaba: Qwen4-Max",
+      "summary": "Alibaba's new flagship: 2.4 trillion parameters, a one-million-token context window and closed weights. Alibaba claims it beats Claude Fable 5.1 and Kimi K3.1 Pro on some coding tests.",
+      "status": "Released",
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/alibaba-launches-qwen4-max-flagship-ai-model-without-open-weights",
+          "primary": true
+        },
+        {
+          "name": "TechNode",
+          "url": "https://technode.com/2026/11/16/alibaba-launches-qwen4-max-with-lower-api-prices-and-a-million-token-context-window/"
+        }
+      ],
+      "link": "china-ai-labs",
+      "numbers": [],
+      "added": "2026-11-16"
+    },
+    {
+      "date": "2026-11-17",
+      "dateLabel": "17 Nov 2026",
+      "phase": "ai",
+      "title": "OpenAI: GPT-6.2 Astra and Sol",
+      "summary": "OpenAI's new top model, Astra, and a cheaper everyday model, Sol, in ChatGPT, Codex and the API. Astra costs $8/$40 per million input/output tokens. OpenAI reports gains on most of its tests; independent results are mixed, per VentureBeat.",
+      "status": "Released",
+      "numbers": [
+        {
+          "k": "Astra API price (in / out)",
+          "v": "$8 / $40 per m tokens"
+        },
+        {
+          "k": "Sol API price (in / out)",
+          "v": "$2 / $10 per m tokens"
+        }
+      ],
+      "sources": [
+        {
+          "name": "9to5Google",
+          "url": "https://9to5google.com/2026/11/17/openai-releases-gpt-6-2-astra-and-sol-for-complex-projects-a-week-after-claude-5-2",
+          "primary": true
+        },
+        {
+          "name": "VentureBeat",
+          "url": "https://venturebeat.com/technology/essentially-unusable-openai-launches-gpt-6-2-astra-and-sol-to-negative-reception-from-ai-power-users"
+        }
+      ],
+      "added": "2026-11-18",
+      "link": "openai-2026"
+    },
+    {
+      "date": "2026-11-18",
+      "dateLabel": "18 Nov 2026",
+      "phase": "ai",
+      "title": "Google: Gemini 4 Neon",
+      "summary": "A mid-priced Gemini 4 model between Carbon and Hydrogen, in the Gemini app for AI Pro and Ultra subscribers and in the paid API at $3/$15 per million input/output tokens. Google says it is close to Carbon's quality at lower cost; these are Google's own tests.",
+      "status": "Released",
+      "numbers": [
+        {
+          "k": "API price (in / out)",
+          "v": "$3 / $15 per m tokens"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Digital Trends",
+          "url": "https://www.digitaltrends.com/computing/google-says-gemini-4-neon-can-hang-with-claude-opus-5-5-and-gpt-6-2-sol-for-less",
+          "primary": true
+        },
+        {
+          "name": "PYMNTS",
+          "url": "https://pymnts.com/news/artificial-intelligence/2026/openai-unlocks-cyber-power-as-google-slashes-ai-costs"
+        }
+      ],
+      "link": "google-gemini-2026",
+      "added": "2026-11-20"
+    },
+    {
+      "date": "2026-11-23",
+      "dateLabel": "23 Nov 2026",
+      "phase": "ai",
+      "title": "Zhipu: GLM-5.4",
+      "summary": "Zhipu's new flagship runs its layers twice (a \"loop\" design). Zhipu says it matches 2–3 trillion-parameter models from a 750-billion-parameter base, with image input; no benchmark scores yet. In its coding plan and chat app; API and open weights later.",
+      "status": "Released",
+      "numbers": [
+        {
+          "k": "Base model",
+          "v": "750 bn parameters"
+        }
+      ],
+      "sources": [
+        {
+          "name": "TestingCatalog",
+          "url": "https://www.testingcatalog.com/z-ai-launches-glm-5-4-its-first-loop-transformer-model/",
+          "primary": true
+        },
+        {
+          "name": "BigGo Finance",
+          "url": "https://finance.biggo.com/news/3a5d7399-e85d-4822-b462-c0bf116ec1e6"
+        }
+      ],
+      "link": "china-ai-labs",
+      "added": "2026-11-25"
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "1 Dec 2026",
+      "phase": "ai",
+      "title": "StepFun: Step 5",
+      "summary": "StepFun's new flagship takes text, image and video input and can read about 1 million tokens at once. It has about 600 billion parameters, of which about 27 billion are used for each token. It scores 40 on Artificial Analysis's Intelligence Index, up from 29 for Step 5 Preview. StepFun says the average API cost per task is 36% lower, mainly because it writes fewer words. Available through StepFun's platform and services such as Alibaba Cloud and OpenRouter.",
+      "status": "Released",
+      "numbers": [
+        {
+          "k": "Parameters",
+          "v": "≈ 600 bn total, ≈ 27 bn active"
+        },
+        {
+          "k": "Intelligence Index",
+          "v": "40 (Artificial Analysis)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Dataconomy",
+          "url": "https://dataconomy.com/2026/12/01/stepfun-launches-step-5-with-36-lower-per-task-costs/",
+          "primary": true
+        },
+        {
+          "name": "Wallstreetcn via Longbridge",
+          "url": "https://longbridge.com/en/news/307310141"
+        },
+        {
+          "name": "TokenPost",
+          "url": "https://www.tokenpost.com/news/technology/65525"
+        }
+      ],
+      "link": "china-ai-labs",
+      "added": "2026-12-01"
     }
-   ],
-   "link": "china-ai-labs",
-   "added": "2026-11-25"
-  }
- ],
- "order": "desc"
+  ],
+  "order": "desc"
 }

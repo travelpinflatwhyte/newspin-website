@@ -1,445 +1,484 @@
 {
- "slug": "china-ai-labs",
- "short": "China's AI labs",
- "category": "AI",
- "flag": "cn",
- "regions": [
-  "World"
- ],
- "companies": [
-  "DeepSeek",
-  "Alibaba"
- ],
- "title": "China's AI labs: DeepSeek, Qwen, Kimi and the open-model race",
- "dek": "Cheap, open models from DeepSeek, Alibaba, Moonshot and Zhipu closed much of the gap with US labs, and sparked accusations of copying.",
- "seoTitle": "Chinese AI models 2025–2026: DeepSeek V4, Qwen, Kimi",
- "importance": 3,
- "status": "GLM-5.4 released",
- "tone": "live",
- "big": "6",
- "delta": "releases in ~2 months",
- "bigLabel": "Near-frontier releases from five Chinese firms between June and August 2026, per State Street Global Advisors",
- "glance": {
-  "what": "DeepSeek's R1 shook the industry in January 2025. In 2026 Chinese labs released a wave of large open-weight models, including DeepSeek V4, Moonshot's Kimi K3, Alibaba's Qwen3.8-Max and Zhipu's GLM-5.2, often far cheaper than US rivals. In November Alibaba released Qwen4-Max and Zhipu GLM-5.4.",
-  "why": "Open, cheap models let anyone build AI products without paying US companies, and they sit at the centre of the US–China technology contest.",
-  "next": "Alibaba plans open versions of smaller Qwen4 models, and DeepSeek has confirmed a V4.1 Pro; neither has a date. Reuters reports that US computing limits could delay Zhipu's GLM-5.5 to 2027 and Moonshot's Kimi K4 to around mid-2027."
- },
- "keyNumbers": [
-  {
-   "label": "Releases Jun–Aug 2026",
-   "value": "6",
-   "note": "five firms",
-   "hot": true
+  "slug": "china-ai-labs",
+  "short": "China's AI labs",
+  "category": "AI",
+  "flag": "cn",
+  "regions": [
+    "World"
+  ],
+  "companies": [
+    "DeepSeek",
+    "Alibaba"
+  ],
+  "title": "China's AI labs: DeepSeek, Qwen, Kimi and the open-model race",
+  "dek": "Cheap, open models from DeepSeek, Alibaba, Moonshot and Zhipu closed much of the gap with US labs, and sparked accusations of copying.",
+  "seoTitle": "Chinese AI models 2025–2026: DeepSeek V4, Qwen, Kimi",
+  "importance": 3,
+  "status": "StepFun releases Step 5",
+  "tone": "live",
+  "big": "6",
+  "delta": "releases in ~2 months",
+  "bigLabel": "Near-frontier releases from five Chinese firms between June and August 2026, per State Street Global Advisors",
+  "glance": {
+    "what": "DeepSeek's R1 shook the industry in January 2025. In 2026 Chinese labs released a wave of large open-weight models, including DeepSeek V4, Moonshot's Kimi K3, Alibaba's Qwen3.8-Max and Zhipu's GLM-5.2, often far cheaper than US rivals. In November Alibaba released Qwen4-Max and Zhipu GLM-5.4.",
+    "why": "Open, cheap models let anyone build AI products without paying US companies, and they sit at the centre of the US–China technology contest.",
+    "next": "Alibaba plans open versions of smaller Qwen4 models, and DeepSeek has confirmed a V4.1 Pro; neither has a date. Reuters reports that US computing limits could delay Zhipu's GLM-5.5 to 2027 and Moonshot's Kimi K4 to around mid-2027."
   },
-  {
-   "label": "DeepSeek V4 launch",
-   "value": "24 Apr 2026",
-   "note": "open weights"
-  },
-  {
-   "label": "Kimi K3",
-   "value": "16 Jul 2026",
-   "note": "Moonshot"
-  },
-  {
-   "label": "Claude responses alleged",
-   "value": "190 M",
-   "note": "Anthropic claim"
-  }
- ],
- "forYou": "Chinese models are free to download and run, and some apps you use may be built on them. Their chatbots follow Chinese content rules, which shape answers on some political topics.",
- "upcoming": [],
- "next": "Smaller open Qwen4 models and DeepSeek V4.1 Pro, both undated; GLM-5.5, reportedly delayed.",
- "links": [
-  "ai-model-tracker",
-  "anthropic-2026"
- ],
- "events": [
-  {
-   "date": "2025-01-10",
-   "dateLabel": "Jan 2025",
-   "phase": "ai",
-   "title": "DeepSeek's R1 shock",
-   "summary": "DeepSeek releases its chatbot built on the R1 reasoning model, matching larger US rivals at far lower cost and rattling markets.",
-   "status": "Confirmed",
-   "numbers": [],
-   "sources": [
+  "keyNumbers": [
     {
-     "name": "Wikipedia: DeepSeek",
-     "url": "https://en.wikipedia.org/wiki/DeepSeek_(chatbot)",
-     "primary": true
-    }
-   ],
-   "added": "2026-11-13",
-   "key": true
-  },
-  {
-   "date": "2026-04-20",
-   "dateLabel": "Apr 2026",
-   "phase": "ai",
-   "title": "Kimi K2.6 and Qwen 3.6",
-   "summary": "Moonshot releases Kimi K2.6 on 20 April, and Alibaba releases its Qwen 3.6 models under an open licence the same month.",
-   "status": "Confirmed",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "RenovateQR",
-     "url": "https://renovateqr.com/blog/chinese-ai-models-april-2026",
-     "primary": true
+      "label": "Releases Jun–Aug 2026",
+      "value": "6",
+      "note": "five firms",
+      "hot": true
     },
     {
-     "name": "Wikipedia: Qwen",
-     "url": "https://en.wikipedia.org/wiki/Qwen"
-    }
-   ],
-   "added": "2026-11-13"
-  },
-  {
-   "date": "2026-04-24",
-   "dateLabel": "24 Apr 2026",
-   "phase": "ai",
-   "title": "DeepSeek V4",
-   "summary": "After months of delays, DeepSeek launches V4 and V4 Pro, a 1.6-trillion-parameter open model, a day after OpenAI's GPT-5.5.",
-   "status": "Confirmed · DeepSeek",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "Wikipedia: DeepSeek",
-     "url": "https://en.wikipedia.org/wiki/DeepSeek_(chatbot)",
-     "primary": true
+      "label": "DeepSeek V4 launch",
+      "value": "24 Apr 2026",
+      "note": "open weights"
     },
     {
-     "name": "RenovateQR",
-     "url": "https://renovateqr.com/blog/chinese-ai-models-april-2026"
+      "label": "Kimi K3",
+      "value": "16 Jul 2026",
+      "note": "Moonshot"
     },
     {
-     "name": "36Kr",
-     "url": "https://eu.36kr.com/en/p/3784369980660996"
+      "label": "Claude responses alleged",
+      "value": "190 M",
+      "note": "Anthropic claim"
     }
-   ],
-   "added": "2026-11-13",
-   "key": true
-  },
-  {
-   "date": "2026-06-16",
-   "dateLabel": "16 Jun 2026",
-   "phase": "ai",
-   "title": "GLM-5.2 opens a summer wave",
-   "summary": "Zhipu's Z.ai releases GLM-5.2, briefly the top open model.",
-   "status": "Confirmed",
-   "numbers": [],
-   "sources": [
+  ],
+  "forYou": "Chinese models are free to download and run, and some apps you use may be built on them. Their chatbots follow Chinese content rules, which shape answers on some political topics.",
+  "upcoming": [],
+  "next": "Smaller open Qwen4 models and DeepSeek V4.1 Pro, both undated; GLM-5.5, reportedly delayed.",
+  "links": [
+    "ai-model-tracker",
+    "anthropic-2026"
+  ],
+  "events": [
     {
-     "name": "State Street Global Advisors",
-     "url": "https://www.ssga.com/us/en/intermediary/insights/beyond-deepseek-chinas-2026-model-wave-and-the-repricing-of-the-ai-stack",
-     "primary": true
-    }
-   ],
-   "added": "2026-11-13"
-  },
-  {
-   "date": "2026-07-16",
-   "dateLabel": "16 Jul 2026",
-   "phase": "ai",
-   "title": "Kimi K3",
-   "summary": "Moonshot's Kimi K3 becomes the leading open-weight model; sign-ups pause when it runs out of chips. Weights follow on 27 July.",
-   "status": "Confirmed",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "State Street Global Advisors",
-     "url": "https://www.ssga.com/us/en/intermediary/insights/beyond-deepseek-chinas-2026-model-wave-and-the-repricing-of-the-ai-stack",
-     "primary": true
+      "date": "2025-01-10",
+      "dateLabel": "Jan 2025",
+      "phase": "ai",
+      "title": "DeepSeek's R1 shock",
+      "summary": "DeepSeek releases its chatbot built on the R1 reasoning model, matching larger US rivals at far lower cost and rattling markets.",
+      "status": "Confirmed",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Wikipedia: DeepSeek",
+          "url": "https://en.wikipedia.org/wiki/DeepSeek_(chatbot)",
+          "primary": true
+        }
+      ],
+      "added": "2026-11-13",
+      "key": true
     },
     {
-     "name": "AI in China",
-     "url": "https://www.ainchina.com/blog/china-open-weight-trinity-kimi-qwen-deepseek-global-ai-2026/"
-    }
-   ],
-   "added": "2026-11-13"
-  },
-  {
-   "date": "2026-08-03",
-   "dateLabel": "3 Aug 2026",
-   "phase": "ai",
-   "title": "Qwen3.8-Max",
-   "summary": "Alibaba releases the cloud version of its 2.4-trillion-parameter Qwen3.8-Max, and says big commercial users of its next open model will need a revenue-sharing deal.",
-   "status": "Confirmed · Alibaba",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "Wikipedia: Qwen",
-     "url": "https://en.wikipedia.org/wiki/Qwen",
-     "primary": true
+      "date": "2026-04-20",
+      "dateLabel": "Apr 2026",
+      "phase": "ai",
+      "title": "Kimi K2.6 and Qwen 3.6",
+      "summary": "Moonshot releases Kimi K2.6 on 20 April, and Alibaba releases its Qwen 3.6 models under an open licence the same month.",
+      "status": "Confirmed",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "RenovateQR",
+          "url": "https://renovateqr.com/blog/chinese-ai-models-april-2026",
+          "primary": true
+        },
+        {
+          "name": "Wikipedia: Qwen",
+          "url": "https://en.wikipedia.org/wiki/Qwen"
+        }
+      ],
+      "added": "2026-11-13"
     },
     {
-     "name": "AI in China",
-     "url": "https://www.ainchina.com/blog/china-open-weight-trinity-kimi-qwen-deepseek-global-ai-2026/"
-    }
-   ],
-   "added": "2026-11-13"
-  },
-  {
-   "date": "2026-08-13",
-   "dateLabel": "13 Aug 2026",
-   "phase": "ai",
-   "title": "DeepSeek V4 Pro, and price rises",
-   "summary": "DeepSeek's V4 Pro becomes generally available, and it raises V4 API prices with peak and off-peak rates, Reuters reports.",
-   "status": "Confirmed · Reuters",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "State Street Global Advisors",
-     "url": "https://www.ssga.com/us/en/intermediary/insights/beyond-deepseek-chinas-2026-model-wave-and-the-repricing-of-the-ai-stack",
-     "primary": true
+      "date": "2026-04-24",
+      "dateLabel": "24 Apr 2026",
+      "phase": "ai",
+      "title": "DeepSeek V4",
+      "summary": "After months of delays, DeepSeek launches V4 and V4 Pro, a 1.6-trillion-parameter open model, a day after OpenAI's GPT-5.5.",
+      "status": "Confirmed · DeepSeek",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Wikipedia: DeepSeek",
+          "url": "https://en.wikipedia.org/wiki/DeepSeek_(chatbot)",
+          "primary": true
+        },
+        {
+          "name": "RenovateQR",
+          "url": "https://renovateqr.com/blog/chinese-ai-models-april-2026"
+        },
+        {
+          "name": "36Kr",
+          "url": "https://eu.36kr.com/en/p/3784369980660996"
+        }
+      ],
+      "added": "2026-11-13",
+      "key": true
     },
     {
-     "name": "Yotta Labs",
-     "url": "https://www.yottalabs.ai/post/best-chinese-llm-models-2026-deepseek-qwen-glm-kimi-compared"
-    }
-   ],
-   "added": "2026-11-13"
-  },
-  {
-   "date": "2026-09-10",
-   "dateLabel": "10 Sep 2026",
-   "phase": "ai",
-   "title": "Copying accusation; DeepSeek V4.1 Flash",
-   "summary": "Anthropic accuses seven Chinese labs of harvesting about 190 million Claude responses to train their models. The same day DeepSeek releases V4.1 Flash on a new design and cuts prices.",
-   "status": "Allegation · Anthropic",
-   "numbers": [
-    {
-     "k": "Alleged exchanges",
-     "v": "190 M"
-    }
-   ],
-   "sources": [
-    {
-     "name": "GrandLinux",
-     "url": "https://www.grandlinux.com/en/blogs/china-ai-update-september-2569.html",
-     "primary": true
+      "date": "2026-06-16",
+      "dateLabel": "16 Jun 2026",
+      "phase": "ai",
+      "title": "GLM-5.2 opens a summer wave",
+      "summary": "Zhipu's Z.ai releases GLM-5.2, briefly the top open model.",
+      "status": "Confirmed",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "State Street Global Advisors",
+          "url": "https://www.ssga.com/us/en/intermediary/insights/beyond-deepseek-chinas-2026-model-wave-and-the-repricing-of-the-ai-stack",
+          "primary": true
+        }
+      ],
+      "added": "2026-11-13"
     },
     {
-     "name": "Yotta Labs",
-     "url": "https://www.yottalabs.ai/post/best-chinese-llm-models-2026-deepseek-qwen-glm-kimi-compared"
-    }
-   ],
-   "added": "2026-11-13",
-   "link": "anthropic-2026"
-  },
-  {
-   "date": "2026-10-17",
-   "dateLabel": "17 Oct 2026",
-   "phase": "ai",
-   "title": "DeepSeek V4.1 Flash update",
-   "summary": "A checkpoint update with the same price and an improved coding score, per DeepSeek's own tests.",
-   "status": "Confirmed · DeepSeek",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "Yotta Labs",
-     "url": "https://www.yottalabs.ai/post/best-chinese-llm-models-2026-deepseek-qwen-glm-kimi-compared",
-     "primary": true
-    }
-   ],
-   "added": "2026-11-13"
-  },
-  {
-   "date": "2026-11-09",
-   "dateLabel": "9 Nov 2026",
-   "phase": "ai",
-   "title": "Meituan opens up LongCat-2.5, a 1.6-trillion-parameter agent model",
-   "summary": "Meituan, the Chinese food-delivery company, released the weights of LongCat-2.5 under the MIT licence, so anyone can download and use it. AI/TLDR, citing the model card, says it has 1.6 trillion parameters, of which about 48 billion are used for each word it produces, which keeps running costs down. It can read screenshots and video and is built for long, multi-step coding and agent tasks. Meituan's own test scores show large gains over the earlier LongCat-2.0; these are the company's measurements, not independent ones.",
-   "status": "Released · Meituan",
-   "differs": "Dates differ: AI/TLDR says the model was unveiled on 1 November; Let's Data Science, citing VentureBeat, says the weights were released on 9 November.",
-   "numbers": [
-    {
-     "k": "Parameters",
-     "v": "1.6 trillion"
+      "date": "2026-07-16",
+      "dateLabel": "16 Jul 2026",
+      "phase": "ai",
+      "title": "Kimi K3",
+      "summary": "Moonshot's Kimi K3 becomes the leading open-weight model; sign-ups pause when it runs out of chips. Weights follow on 27 July.",
+      "status": "Confirmed",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "State Street Global Advisors",
+          "url": "https://www.ssga.com/us/en/intermediary/insights/beyond-deepseek-chinas-2026-model-wave-and-the-repricing-of-the-ai-stack",
+          "primary": true
+        },
+        {
+          "name": "AI in China",
+          "url": "https://www.ainchina.com/blog/china-open-weight-trinity-kimi-qwen-deepseek-global-ai-2026/"
+        }
+      ],
+      "added": "2026-11-13"
     },
     {
-     "k": "Active per token",
-     "v": "≈ 48 billion"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Let's Data Science (citing VentureBeat)",
-     "url": "https://letsdatascience.com/news/meituan-releases-longcat-25-vision-model-weights-under-mit-l-7ce8142e",
-     "primary": true
+      "date": "2026-08-03",
+      "dateLabel": "3 Aug 2026",
+      "phase": "ai",
+      "title": "Qwen3.8-Max",
+      "summary": "Alibaba releases the cloud version of its 2.4-trillion-parameter Qwen3.8-Max, and says big commercial users of its next open model will need a revenue-sharing deal.",
+      "status": "Confirmed · Alibaba",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Wikipedia: Qwen",
+          "url": "https://en.wikipedia.org/wiki/Qwen",
+          "primary": true
+        },
+        {
+          "name": "AI in China",
+          "url": "https://www.ainchina.com/blog/china-open-weight-trinity-kimi-qwen-deepseek-global-ai-2026/"
+        }
+      ],
+      "added": "2026-11-13"
     },
     {
-     "name": "AI/TLDR",
-     "url": "https://ai-tldr.dev/releases/meituan-longcat-2-5/"
-    }
-   ],
-   "added": "2026-11-17"
-  },
-  {
-   "date": "2026-11-12",
-   "dateLabel": "12 Nov 2026",
-   "phase": "ai",
-   "title": "ByteDance: frontier parity by 2029–30",
-   "summary": "ByteDance plans a Meta Muse-style assistant within weeks, and co-founder Zhang Yiming tells staff catching OpenAI and Anthropic will not happen before 2029 or 2030, Bloomberg reports.",
-   "status": "Reported · Bloomberg",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "AI Weekly (Ars Technica / Reuters)",
-     "url": "https://aiweekly.co/ai-news-today/edition/2026-11-12",
-     "primary": true
-    }
-   ],
-   "added": "2026-11-13"
-  },
-  {
-   "date": "2026-11-16",
-   "dateLabel": "16 Nov 2026",
-   "phase": "ai",
-   "key": true,
-   "title": "Alibaba releases Qwen4-Max, its new flagship",
-   "summary": "Alibaba makes Qwen4-Max generally available after a preview that began on 11 November. It is a 2.4-trillion-parameter model that can read up to one million tokens at once. Unlike many Chinese models, its weights are closed, so it cannot be downloaded. Alibaba says it beats Anthropic's Claude Fable 5.1 and Moonshot's Kimi K3.1 Pro on some coding tests, and that smaller Qwen4 models will be released openly, with no date. API prices are $1.50 per million input tokens and $4.50 per million output tokens, per The Next Web.",
-   "status": "Released · Alibaba",
-   "numbers": [
-    {
-     "k": "Parameters",
-     "v": "2.4 trillion"
+      "date": "2026-08-13",
+      "dateLabel": "13 Aug 2026",
+      "phase": "ai",
+      "title": "DeepSeek V4 Pro, and price rises",
+      "summary": "DeepSeek's V4 Pro becomes generally available, and it raises V4 API prices with peak and off-peak rates, Reuters reports.",
+      "status": "Confirmed · Reuters",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "State Street Global Advisors",
+          "url": "https://www.ssga.com/us/en/intermediary/insights/beyond-deepseek-chinas-2026-model-wave-and-the-repricing-of-the-ai-stack",
+          "primary": true
+        },
+        {
+          "name": "Yotta Labs",
+          "url": "https://www.yottalabs.ai/post/best-chinese-llm-models-2026-deepseek-qwen-glm-kimi-compared"
+        }
+      ],
+      "added": "2026-11-13"
     },
     {
-     "k": "Context",
-     "v": "1M tokens"
-    }
-   ],
-   "differs": "Alibaba's cost-saving figures are reported differently: TechNode gives an average task cost falling from RMB 26.58 to RMB 11.16 (about 58%); The Next Web gives $4.43 to $1.67.",
-   "sources": [
-    {
-     "name": "The Next Web",
-     "url": "https://thenextweb.com/news/alibaba-launches-qwen4-max-flagship-ai-model-without-open-weights",
-     "primary": true
+      "date": "2026-09-10",
+      "dateLabel": "10 Sep 2026",
+      "phase": "ai",
+      "title": "Copying accusation; DeepSeek V4.1 Flash",
+      "summary": "Anthropic accuses seven Chinese labs of harvesting about 190 million Claude responses to train their models. The same day DeepSeek releases V4.1 Flash on a new design and cuts prices.",
+      "status": "Allegation · Anthropic",
+      "numbers": [
+        {
+          "k": "Alleged exchanges",
+          "v": "190 M"
+        }
+      ],
+      "sources": [
+        {
+          "name": "GrandLinux",
+          "url": "https://www.grandlinux.com/en/blogs/china-ai-update-september-2569.html",
+          "primary": true
+        },
+        {
+          "name": "Yotta Labs",
+          "url": "https://www.yottalabs.ai/post/best-chinese-llm-models-2026-deepseek-qwen-glm-kimi-compared"
+        }
+      ],
+      "added": "2026-11-13",
+      "link": "anthropic-2026"
     },
     {
-     "name": "TechNode",
-     "url": "https://technode.com/2026/11/16/alibaba-launches-qwen4-max-with-lower-api-prices-and-a-million-token-context-window/"
-    }
-   ],
-   "link": "ai-model-tracker",
-   "added": "2026-11-16"
-  },
-  {
-   "date": "2026-11-17",
-   "dateLabel": "17 Nov 2026 (US time)",
-   "phase": "trade",
-   "title": "Nvidia stops shipping US-approved H200 chips to China",
-   "summary": "Nvidia's interim CEO Colette Kress said on the company's earnings call that it is \"no longer shipping licensed Hopper data centre products to China\", which include the H200 chips Washington had approved for some Chinese buyers, Reuters reported. Nvidia sold $2.4 billion of these chips to China in the quarter to 25 October, and its forecast includes none. She did not say why or whether the halt is permanent. Beijing has also limited imports of the H200 to cut reliance on US technology. For Chinese AI labs, it means less new supply of the US chips used to train and run large models.",
-   "status": "Stated · Nvidia, via Reuters",
-   "numbers": [
-    {
-     "k": "H200-class sales to China, Aug–Oct quarter",
-     "v": "$2.4 bn"
-    }
-   ],
-   "sources": [
-    {
-     "name": "The Standard (Reuters)",
-     "url": "https://www.thestandard.com.hk/china/article/348898/Nvidia-stops-shipping-US-approved-AI-chips-to-China",
-     "primary": true
+      "date": "2026-10-17",
+      "dateLabel": "17 Oct 2026",
+      "phase": "ai",
+      "title": "DeepSeek V4.1 Flash update",
+      "summary": "A checkpoint update with the same price and an improved coding score, per DeepSeek's own tests.",
+      "status": "Confirmed · DeepSeek",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Yotta Labs",
+          "url": "https://www.yottalabs.ai/post/best-chinese-llm-models-2026-deepseek-qwen-glm-kimi-compared",
+          "primary": true
+        }
+      ],
+      "added": "2026-11-13"
     },
     {
-     "name": "TimesLIVE (Reuters)",
-     "url": "https://www.timeslive.co.za/news/sci-tech/2026-11-18-nvidia-stops-shipping-us-approved-ai-chips-to-china/"
-    }
-   ],
-   "added": "2026-11-21"
-  },
-  {
-   "date": "2026-11-23",
-   "dateLabel": "23 Nov 2026",
-   "phase": "ai",
-   "title": "Zhipu releases GLM-5.4, built by running its layers twice",
-   "summary": "Zhipu (Z.ai) released GLM-5.4, its new flagship. Instead of adding layers, it runs 28 layers of its GLM-5 base model twice, a \"loop\" design meant to improve reasoning without more parameters. Zhipu says it matches models of 2 to 3 trillion parameters, from a 750-billion-parameter base; it has not yet published benchmark scores. It adds image understanding and, per TechNode, a one-million-token context window. It is available in Zhipu's coding plan and chat app. The API and open weights will follow safety checks, with no date.",
-   "status": "Released · Zhipu",
-   "numbers": [
-    {
-     "k": "Base model",
-     "v": "750 bn parameters"
-    }
-   ],
-   "sources": [
-    {
-     "name": "TestingCatalog",
-     "url": "https://www.testingcatalog.com/z-ai-launches-glm-5-4-its-first-loop-transformer-model/",
-     "primary": true
+      "date": "2026-11-09",
+      "dateLabel": "9 Nov 2026",
+      "phase": "ai",
+      "title": "Meituan opens up LongCat-2.5, a 1.6-trillion-parameter agent model",
+      "summary": "Meituan, the Chinese food-delivery company, released the weights of LongCat-2.5 under the MIT licence, so anyone can download and use it. AI/TLDR, citing the model card, says it has 1.6 trillion parameters, of which about 48 billion are used for each word it produces, which keeps running costs down. It can read screenshots and video and is built for long, multi-step coding and agent tasks. Meituan's own test scores show large gains over the earlier LongCat-2.0; these are the company's measurements, not independent ones.",
+      "status": "Released · Meituan",
+      "differs": "Dates differ: AI/TLDR says the model was unveiled on 1 November; Let's Data Science, citing VentureBeat, says the weights were released on 9 November.",
+      "numbers": [
+        {
+          "k": "Parameters",
+          "v": "1.6 trillion"
+        },
+        {
+          "k": "Active per token",
+          "v": "≈ 48 billion"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Let's Data Science (citing VentureBeat)",
+          "url": "https://letsdatascience.com/news/meituan-releases-longcat-25-vision-model-weights-under-mit-l-7ce8142e",
+          "primary": true
+        },
+        {
+          "name": "AI/TLDR",
+          "url": "https://ai-tldr.dev/releases/meituan-longcat-2-5/"
+        }
+      ],
+      "added": "2026-11-17"
     },
     {
-     "name": "BigGo Finance",
-     "url": "https://finance.biggo.com/news/3a5d7399-e85d-4822-b462-c0bf116ec1e6"
-    }
-   ],
-   "link": "ai-model-tracker",
-   "added": "2026-11-25"
-  },
-  {
-   "date": "2026-11-23",
-   "dateLabel": "23 Nov 2026 (US time)",
-   "phase": "trade",
-   "title": "US blacklists an Alibaba unit and Megaspeed over chip diversion",
-   "summary": "The US Commerce Department put seven companies on its Entity List, including Megaspeed of Singapore and Apex Enterprise Solutions, Alibaba's Singapore unit. US firms now need a licence, normally refused, to sell them chips and other technology. Commerce says they pose a \"significant risk\" of passing advanced computing items to unauthorised users. Alibaba called the listing \"erroneous\", said the unit \"has never diverted\" restricted chips and plans legal action. Beijing called US claims of a Chinese intelligence operation \"groundless speculation\".",
-   "status": "Confirmed · US Commerce Department, via reports",
-   "numbers": [
-    {
-     "k": "Companies added",
-     "v": "7"
-    }
-   ],
-   "sources": [
-    {
-     "name": "ShiftDelete.Net",
-     "url": "https://shiftdelete.net/en/us-entity-list-megaspeed-alibaba-apex-nvidia",
-     "primary": true
+      "date": "2026-11-12",
+      "dateLabel": "12 Nov 2026",
+      "phase": "ai",
+      "title": "ByteDance: frontier parity by 2029–30",
+      "summary": "ByteDance plans a Meta Muse-style assistant within weeks, and co-founder Zhang Yiming tells staff catching OpenAI and Anthropic will not happen before 2029 or 2030, Bloomberg reports.",
+      "status": "Reported · Bloomberg",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "AI Weekly (Ars Technica / Reuters)",
+          "url": "https://aiweekly.co/ai-news-today/edition/2026-11-12",
+          "primary": true
+        }
+      ],
+      "added": "2026-11-13"
     },
     {
-     "name": "The Next Web",
-     "url": "https://thenextweb.com/news/us-blacklists-megaspeed-nvidia-scandal"
-    }
-   ],
-   "link": "nvidia-huang-investigation",
-   "added": "2026-11-25"
-  },
-  {
-   "date": "2026-11-26",
-   "dateLabel": "26 Nov 2026",
-   "phase": "tech",
-   "title": "Reuters: US chip rules and copying defences are delaying Zhipu's and Moonshot's next models",
-   "summary": "Zhipu (Z.AI) planned to release its flagship GLM-5.5, with about 3 trillion parameters (the internal settings a model learns), in November but has not, Reuters reported, citing two unnamed sources. New US limits on renting computing power abroad could push it to early 2027 or later. One source said better defences against 'distillation', training a model on a rival model's answers, are part of the delay. Moonshot's gap between major Kimi models could grow from about six months to a year or more if it loses overseas computing, and Kimi K4 could slip to around mid-2027, per one person. The US rule took effect on 19 November and requires licences for large amounts of computing power from advanced US chips in overseas data centres. Zhipu did not immediately comment to Reuters.",
-   "status": "Reported · Reuters (anonymous sources)",
-   "numbers": [
-    {
-     "k": "GLM-5.5 size",
-     "v": "≈ 3 trillion parameters (reported)"
+      "date": "2026-11-16",
+      "dateLabel": "16 Nov 2026",
+      "phase": "ai",
+      "key": true,
+      "title": "Alibaba releases Qwen4-Max, its new flagship",
+      "summary": "Alibaba makes Qwen4-Max generally available after a preview that began on 11 November. It is a 2.4-trillion-parameter model that can read up to one million tokens at once. Unlike many Chinese models, its weights are closed, so it cannot be downloaded. Alibaba says it beats Anthropic's Claude Fable 5.1 and Moonshot's Kimi K3.1 Pro on some coding tests, and that smaller Qwen4 models will be released openly, with no date. API prices are $1.50 per million input tokens and $4.50 per million output tokens, per The Next Web.",
+      "status": "Released · Alibaba",
+      "numbers": [
+        {
+          "k": "Parameters",
+          "v": "2.4 trillion"
+        },
+        {
+          "k": "Context",
+          "v": "1M tokens"
+        }
+      ],
+      "differs": "Alibaba's cost-saving figures are reported differently: TechNode gives an average task cost falling from RMB 26.58 to RMB 11.16 (about 58%); The Next Web gives $4.43 to $1.67.",
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/alibaba-launches-qwen4-max-flagship-ai-model-without-open-weights",
+          "primary": true
+        },
+        {
+          "name": "TechNode",
+          "url": "https://technode.com/2026/11/16/alibaba-launches-qwen4-max-with-lower-api-prices-and-a-million-token-context-window/"
+        }
+      ],
+      "link": "ai-model-tracker",
+      "added": "2026-11-16"
     },
     {
-     "k": "US licence threshold",
-     "v": "≈ 750 Nvidia H100s"
-    }
-   ],
-   "differs": "A Zhipu executive called the day's \"so-called leaks\" \"fake news\" in a private WeChat post, according to a screenshot reported by Chinese media; he did not name GLM-5.5 or give a release date.",
-   "sources": [
-    {
-     "name": "Reuters via Investing.com",
-     "url": "https://investing.com/news/stock-market-news/exclusiveus-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-sources-say-5052154",
-     "primary": true
+      "date": "2026-11-17",
+      "dateLabel": "17 Nov 2026 (US time)",
+      "phase": "trade",
+      "title": "Nvidia stops shipping US-approved H200 chips to China",
+      "summary": "Nvidia's interim CEO Colette Kress said on the company's earnings call that it is \"no longer shipping licensed Hopper data centre products to China\", which include the H200 chips Washington had approved for some Chinese buyers, Reuters reported. Nvidia sold $2.4 billion of these chips to China in the quarter to 25 October, and its forecast includes none. She did not say why or whether the halt is permanent. Beijing has also limited imports of the H200 to cut reliance on US technology. For Chinese AI labs, it means less new supply of the US chips used to train and run large models.",
+      "status": "Stated · Nvidia, via Reuters",
+      "numbers": [
+        {
+          "k": "H200-class sales to China, Aug–Oct quarter",
+          "v": "$2.4 bn"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Standard (Reuters)",
+          "url": "https://www.thestandard.com.hk/china/article/348898/Nvidia-stops-shipping-US-approved-AI-chips-to-China",
+          "primary": true
+        },
+        {
+          "name": "TimesLIVE (Reuters)",
+          "url": "https://www.timeslive.co.za/news/sci-tech/2026-11-18-nvidia-stops-shipping-us-approved-ai-chips-to-china/"
+        }
+      ],
+      "added": "2026-11-21"
     },
     {
-     "name": "Taipei Times (Reuters)",
-     "url": "https://www.taipeitimes.com/News/biz/archives/2026/11/27/2003868457"
+      "date": "2026-11-23",
+      "dateLabel": "23 Nov 2026",
+      "phase": "ai",
+      "title": "Zhipu releases GLM-5.4, built by running its layers twice",
+      "summary": "Zhipu (Z.ai) released GLM-5.4, its new flagship. Instead of adding layers, it runs 28 layers of its GLM-5 base model twice, a \"loop\" design meant to improve reasoning without more parameters. Zhipu says it matches models of 2 to 3 trillion parameters, from a 750-billion-parameter base; it has not yet published benchmark scores. It adds image understanding and, per TechNode, a one-million-token context window. It is available in Zhipu's coding plan and chat app. The API and open weights will follow safety checks, with no date.",
+      "status": "Released · Zhipu",
+      "numbers": [
+        {
+          "k": "Base model",
+          "v": "750 bn parameters"
+        }
+      ],
+      "sources": [
+        {
+          "name": "TestingCatalog",
+          "url": "https://www.testingcatalog.com/z-ai-launches-glm-5-4-its-first-loop-transformer-model/",
+          "primary": true
+        },
+        {
+          "name": "BigGo Finance",
+          "url": "https://finance.biggo.com/news/3a5d7399-e85d-4822-b462-c0bf116ec1e6"
+        }
+      ],
+      "link": "ai-model-tracker",
+      "added": "2026-11-25"
     },
     {
-     "name": "Pasquale Pillitteri",
-     "url": "https://pasqualepillitteri.it/en/news/36976/glm-5-5-delayed-to-2027-zhipu-executive-denies-it"
+      "date": "2026-11-23",
+      "dateLabel": "23 Nov 2026 (US time)",
+      "phase": "trade",
+      "title": "US blacklists an Alibaba unit and Megaspeed over chip diversion",
+      "summary": "The US Commerce Department put seven companies on its Entity List, including Megaspeed of Singapore and Apex Enterprise Solutions, Alibaba's Singapore unit. US firms now need a licence, normally refused, to sell them chips and other technology. Commerce says they pose a \"significant risk\" of passing advanced computing items to unauthorised users. Alibaba called the listing \"erroneous\", said the unit \"has never diverted\" restricted chips and plans legal action. Beijing called US claims of a Chinese intelligence operation \"groundless speculation\".",
+      "status": "Confirmed · US Commerce Department, via reports",
+      "numbers": [
+        {
+          "k": "Companies added",
+          "v": "7"
+        }
+      ],
+      "sources": [
+        {
+          "name": "ShiftDelete.Net",
+          "url": "https://shiftdelete.net/en/us-entity-list-megaspeed-alibaba-apex-nvidia",
+          "primary": true
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/us-blacklists-megaspeed-nvidia-scandal"
+        }
+      ],
+      "link": "nvidia-huang-investigation",
+      "added": "2026-11-25"
+    },
+    {
+      "date": "2026-11-26",
+      "dateLabel": "26 Nov 2026",
+      "phase": "tech",
+      "title": "Reuters: US chip rules and copying defences are delaying Zhipu's and Moonshot's next models",
+      "summary": "Zhipu (Z.AI) planned to release its flagship GLM-5.5, with about 3 trillion parameters (the internal settings a model learns), in November but has not, Reuters reported, citing two unnamed sources. New US limits on renting computing power abroad could push it to early 2027 or later. One source said better defences against 'distillation', training a model on a rival model's answers, are part of the delay. Moonshot's gap between major Kimi models could grow from about six months to a year or more if it loses overseas computing, and Kimi K4 could slip to around mid-2027, per one person. The US rule took effect on 19 November and requires licences for large amounts of computing power from advanced US chips in overseas data centres. Zhipu did not immediately comment to Reuters.",
+      "status": "Reported · Reuters (anonymous sources)",
+      "numbers": [
+        {
+          "k": "GLM-5.5 size",
+          "v": "≈ 3 trillion parameters (reported)"
+        },
+        {
+          "k": "US licence threshold",
+          "v": "≈ 750 Nvidia H100s"
+        }
+      ],
+      "differs": "A Zhipu executive called the day's \"so-called leaks\" \"fake news\" in a private WeChat post, according to a screenshot reported by Chinese media; he did not name GLM-5.5 or give a release date.",
+      "sources": [
+        {
+          "name": "Reuters via Investing.com",
+          "url": "https://investing.com/news/stock-market-news/exclusiveus-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-sources-say-5052154",
+          "primary": true
+        },
+        {
+          "name": "Taipei Times (Reuters)",
+          "url": "https://www.taipeitimes.com/News/biz/archives/2026/11/27/2003868457"
+        },
+        {
+          "name": "Pasquale Pillitteri",
+          "url": "https://pasqualepillitteri.it/en/news/36976/glm-5-5-delayed-to-2027-zhipu-executive-denies-it"
+        }
+      ],
+      "added": "2026-11-27"
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "1 Dec 2026",
+      "phase": "tech",
+      "title": "StepFun releases its Step 5 flagship model",
+      "summary": "Shanghai-based StepFun released Step 5, its new flagship model, on 1 December, per Dataconomy and Wallstreetcn. It is a 'mixture of experts' model: about 600 billion parameters (the internal settings a model learns) in total, with about 27 billion used for each token, so it is cheaper to run than its size suggests. It takes text, image and video and can handle about 1 million tokens of input. Artificial Analysis, an independent testing firm, gives it 40 on its Intelligence Index, up from 29 for the Step 5 Preview released in September. StepFun says the average API cost per task fell 36%, mainly because the model uses 53% fewer output tokens. Wallstreetcn lists it as available on StepFun's own platform, Alibaba Cloud Bailian, Tencent Cloud and OpenRouter, among others. None of the reports says whether the weights are public.",
+      "status": "Confirmed · StepFun; scores from Artificial Analysis",
+      "numbers": [
+        {
+          "k": "Parameters",
+          "v": "≈ 600 bn total, ≈ 27 bn active"
+        },
+        {
+          "k": "Intelligence Index",
+          "v": "40 (Preview: 29)"
+        },
+        {
+          "k": "Cost per task",
+          "v": "−36% (StepFun's figure)"
+        }
+      ],
+      "differs": "Dataconomy says Artificial Analysis was the only independent evaluation at launch. Wallstreetcn gives a 47% fall in tokens per task on one test, against the 53% average the other reports give.",
+      "sources": [
+        {
+          "name": "Dataconomy",
+          "url": "https://dataconomy.com/2026/12/01/stepfun-launches-step-5-with-36-lower-per-task-costs/",
+          "primary": true
+        },
+        {
+          "name": "Wallstreetcn via Longbridge",
+          "url": "https://longbridge.com/en/news/307310141"
+        },
+        {
+          "name": "TokenPost",
+          "url": "https://www.tokenpost.com/news/technology/65525"
+        }
+      ],
+      "added": "2026-12-01"
     }
-   ],
-   "added": "2026-11-27"
-  }
- ],
- "updated": "2026-11-27"
+  ],
+  "updated": "2026-12-01"
 }

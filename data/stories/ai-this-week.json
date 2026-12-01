@@ -15,7 +15,7 @@
   "big": "5",
   "delta": "AI firms sued",
   "bigLabel": "Companies named in a lawsuit filed on 12 Nov that asks a court to freeze advanced AI development",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "glance": {
     "what": "In the past two weeks OpenAI, Google, Meta, Anthropic, Alibaba, Zhipu and Microsoft released new models. Nvidia forced out its founder, reported doubled sales, then brought Jensen Huang back, and the US blacklisted Megaspeed, the firm at the centre of the reports. Anthropic listed on Nasdaq and has traded just below its IPO price since 24 November. Nonprofits asked a court to freeze frontier AI, and California sued OpenAI over AI safety. Anthropic and OpenAI have both posted AI-made maths proofs that outside mathematicians have not yet checked. Axios reported that some staff at both firms doubt some unreleased models can be released safely; Dario Amodei called a related Axios claim about him \"absurd\". The FCC approved SpaceX's plan for up to a million AI computing satellites, and Reuters reported that US limits are delaying Chinese models.",
     "why": "AI is now in phones, offices and government services. Who builds it, who pays for it and what rules apply decide what you can use, what it costs and how safe it is.",
@@ -29,9 +29,9 @@
       "hot": true
     },
     {
-      "label": "Anthropic close, 25 Nov",
-      "value": "$82.79",
-      "note": "just below $83 IPO price"
+      "label": "Anthropic close, 30 Nov",
+      "value": "$106.45",
+      "note": "record, +15.9%"
     },
     {
       "label": "Free Google Vids clips",
@@ -961,6 +961,45 @@
         }
       ],
       "added": "2026-11-30"
+    },
+    {
+      "date": "2026-11-30",
+      "dateLabel": "30 Nov 2026",
+      "phase": "tech",
+      "title": "Anthropic delays its next model for safety work; OpenAI calls for shared thresholds; Nvidia tightens export checks",
+      "summary": "Anthropic said it will delay pretraining its next model by at least six weeks, to January, to improve security and alignment, and its CEO called for laws to slow the AI frontier; its shares rose 15.9% to a record $106.45, per Forbes. OpenAI's Sam Altman and Greg Brockman called for common industry safety thresholds before more capable models are built, per Investing.com. Nvidia expanded its export-control compliance a day before Jensen Huang's questioning by House committees. Release trackers showed no major new model launches in the week.",
+      "status": "Stated · Anthropic, OpenAI, Nvidia; Market data",
+      "numbers": [
+        {
+          "k": "Anthropic close",
+          "v": "$106.45 (+15.9%)"
+        },
+        {
+          "k": "Model delay",
+          "v": "≥ 6 weeks"
+        }
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+          "primary": true
+        },
+        {
+          "name": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/openai-calls-for-shared-ai-safety-standards-as-anthropic-tightens-safeguards-5056617"
+        },
+        {
+          "name": "Forbes",
+          "url": "https://www.forbes.com/sites/zacharyfolk/2026/11/30/anthropic-soars-16-hitting-100-for-first-time-since-ipo/"
+        },
+        {
+          "name": "Nvidia",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+        }
+      ],
+      "link": "anthropic-2026",
+      "added": "2026-12-01"
     }
   ]
 }

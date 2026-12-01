@@ -19,16 +19,16 @@
  "dek": "Jobs, Schultz, Dell, Page, Schwab, Dorsey and Altman all left the top job and later returned. How each one left, how each came back, and Nvidia's open case.",
  "seoTitle": "Founders who came back as CEO: a timeline",
  "importance": 3,
- "status": "Nvidia: an open case",
+ "status": "Nvidia: Huang reinstated after 11 days",
  "tone": "quiet",
  "big": "7",
  "delta": "founders back as CEO",
  "bigLabel": "Founders on this timeline who returned to run the company they founded or built (Schultz did it twice)",
- "updated": "2026-11-21",
+ "updated": "2026-12-01",
  "glance": {
   "what": "Some founders leave the top job and later return. Steve Jobs was pushed out of Apple in 1985 and came back in 1997. Howard Schultz returned to Starbucks twice. Michael Dell, Larry Page, Charles Schwab and Jack Dorsey also came back. Sam Altman was removed by OpenAI's board, and four days later it agreed to bring him back.",
   "why": "The way a founder leaves matters. Some stepped down by choice; others were removed by their boards, and accounts sometimes differ on which it was. Nvidia's Jensen Huang resigned on 12 November 2026 and has said he would return if asked; Nvidia's board chair says the board does not intend to reinstate him.",
-  "next": "Whether Nvidia's board changes its position on Huang, and who it picks as permanent CEO."
+  "next": "Huang's questioning by US House committees on 1 December and a Senate hearing on 3 December; the Nvidia board committee's investigation continues."
  },
  "keyNumbers": [
   {
@@ -48,13 +48,13 @@
    "note": "Starbucks, 2008 and 2022"
   },
   {
-   "label": "Open case",
+   "label": "Latest return",
    "value": "Huang",
-   "note": "resigned 12 Nov 2026"
+   "note": "Nvidia, 23 Nov 2026"
   }
  ],
  "forYou": "Many of the products people use every day, from iPhones and Google search to Starbucks coffee and ChatGPT, were shaped by these leadership changes. This timeline records what happened; it does not judge whether a founder's return helped or hurt a company.",
- "next": "Nvidia's search for a permanent CEO, and whether its board changes its position on Huang.",
+ "next": "Huang's questioning by US House committees on 1 December and a Senate hearing on 3 December; the Nvidia board committee's investigation continues.",
  "links": [
   "nvidia-huang-investigation",
   "apple-story",
@@ -846,6 +846,32 @@
    ],
    "link": "nvidia-huang-investigation",
    "added": "2026-11-21"
+  },
+  {
+   "date": "2026-11-23",
+   "dateLabel": "23 Nov 2026",
+   "phase": "tech",
+   "key": true,
+   "title": "Nvidia's board reinstates Jensen Huang as CEO, 11 days after he resigned",
+   "summary": "Nvidia's board reinstated Jensen Huang as president, chief executive and director with immediate effect, saying it was \"satisfied\" with his \"candor and ability to lead\" and citing input from senior US government officials that his return poses no national security risk, per Nvidia's filing. Colette Kress returned to being chief financial officer only. The board's investigation committee continues its work.",
+   "status": "Confirmed · Nvidia",
+   "sources": [
+    {
+     "name": "Nvidia (SEC filing)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm",
+     "primary": true
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/woman-center-nvidia-scandal-touch-chinas-top-spy/story?id=138369034"
+    },
+    {
+     "name": "Reuters via Business Standard",
+     "url": "https://www.business-standard.com/amp/companies/news/nvidia-reinstates-jensen-huang-as-ceo-board-director-with-immediate-effect-126112301137_1.html"
+    }
+   ],
+   "link": "nvidia-huang-investigation",
+   "added": "2026-12-01"
   }
  ]
 }

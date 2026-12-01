@@ -13,13 +13,13 @@
   "dek": "Netanyahu's bloc lost its majority on 27 October. His rival Gadi Eisenkot has until early December to build a coalition, and talks on a unity deal have failed.",
   "seoTitle": "Israel coalition talks 2026: Eisenkot vs Netanyahu",
   "importance": 3,
-  "status": "Unity talks end without a deal",
+  "status": "Eisenkot talks hinge on conscription plan",
   "tone": "hot",
   "big": "67",
   "delta": "MKs backed Eisenkot",
   "deltaTone": "neutral",
   "bigLabel": "Members of the 120-seat Knesset who recommended Gadi Eisenkot for prime minister, against 48 for Netanyahu (Times of Israel). Recommending a candidate is not the same as joining his government; 61 seats are needed to govern.",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "glance": {
     "what": "Israel voted on 27 October. Neither Benjamin Netanyahu's bloc nor that of his rival Gadi Eisenkot won the 61 seats needed for a majority. On 8 November President Herzog asked Eisenkot to form a government. Netanyahu offered a unity government with Eisenkot as prime minister first, but their talks on 29 November ended without a deal.",
     "why": "Israel and the US attacked Iran on 28 February (AP), starting the war that has disrupted oil shipping and pushed up fuel prices worldwide. A change of prime minister after Netanyahu's long time in office could shift Israel's approach to Iran, Gaza and the US.",
@@ -179,6 +179,30 @@
         }
       ],
       "added": "2026-11-30"
+    },
+    {
+      "date": "2026-11-30",
+      "dateLabel": "30 Nov 2026",
+      "phase": "world",
+      "title": "Bennett says he agrees with Eisenkot on 90% of issues but waits for a conscription plan",
+      "summary": "Naftali Bennett said his party had reached agreement with Eisenkot's Yashar \"on 90 percent of the issues\" but would not sign until there was an agreed plan on military conscription, per the Times of Israel. Eisenkot said talks with Likud had reached \"an impasse\"; Likud's faction chair called him a liar. United Torah Judaism is waiting for a written draft plan before its rabbis decide, and the chair of the Joint List said his party would give an Eisenkot government a \"safety net\", per the Jerusalem Post. Netanyahu called for protests outside the Knesset.",
+      "status": "Stated · Bennett, Eisenkot, party leaders",
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/bennett-agree-with-yashar-on-90-of-issues-waiting-for-draft-plan-to-sign-coalition-deal/",
+          "primary": true
+        },
+        {
+          "name": "Israel National News",
+          "url": "https://www.israelnationalnews.com/news/437488"
+        },
+        {
+          "name": "Jerusalem Post",
+          "url": "https://jpost.com/israel-election-2026/2026-11-30/live-updates-916547"
+        }
+      ],
+      "added": "2026-12-01"
     }
   ]
 }

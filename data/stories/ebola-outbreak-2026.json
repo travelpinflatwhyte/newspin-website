@@ -9,13 +9,13 @@
  "dek": "An Ebola strain with no approved vaccine has spread across eastern Congo and into four other countries, and fighting is slowing the response.",
  "seoTitle": "Ebola outbreak in Congo 2026: timeline",
  "importance": 4,
- "status": "Deaths pass 6,000; vaccine trials begin",
+ "status": "Vaccine efficacy trial starts in Congo",
  "tone": "live",
  "big": "6,025",
  "delta": "deaths, 28 Nov",
  "deltaTone": "bad",
  "bigLabel": "Ebola deaths in Congo in government data published on 28 November, with 12,254 confirmed cases (Reuters). Counts may change.",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "glance": {
   "what": "An outbreak of the Bundibugyo strain of Ebola, declared in May, has infected 12,021 confirmed people and killed 5,904 as of 24 November, per Congo's National Institute of Public Health. Almost all cases are in the Democratic Republic of the Congo, across 8 of its 26 provinces. Uganda, Kenya, Nigeria and France have also had cases. WHO has declared it a global health emergency.",
   "why": "Ebola spreads through contact with an infected person's body fluids and often kills. This strain has no approved vaccine or treatment. Fighting by armed groups in eastern Congo is hampering health workers, and travellers have carried the virus to other countries, which has led to airport screening and travel rules.",
@@ -389,6 +389,35 @@
     }
    ],
    "added": "2026-11-30"
+  },
+  {
+   "date": "2026-11-30",
+   "dateLabel": "30 Nov 2026",
+   "phase": "world",
+   "key": true,
+   "title": "First efficacy trial of a vaccine for this Ebola strain starts in Congo; health centre attacked in Beni",
+   "summary": "The vaccine group CEPI said a mid-stage efficacy trial of the Oxford/Serum Institute vaccine against the Bundibugyo strain has begun in Congo, the first vaccine for this strain to reach efficacy testing, per Reuters and CIDRAP. Moderna's experimental vaccine is in Congo and expected to join the trial shortly. \"If either or both vaccines are safe and effective, they will help to bring this terrible epidemic under control,\" said CEPI chief Richard Hatchett. On 29 November a group attacked a health centre in Beni, North Kivu, after Ebola response staff visited; no casualties were reported, per AP. The WHO's emergency committee said insecurity makes \"every aspect of the response more difficult.\"",
+   "status": "Confirmed · CEPI; Reported (attack)",
+   "sources": [
+    {
+     "name": "Reuters via KELO",
+     "url": "https://kelo.com/2026/11/30/oxford-serum-ebola-vaccine-becomes-first-bundibugyo-shot-to-begin-efficacy-testing/",
+     "primary": true
+    },
+    {
+     "name": "CIDRAP",
+     "url": "https://www.cidrap.umn.edu/ebola/ebola-deaths-top-6000-dr-congo-vaccine-enters-new-phase-testing"
+    },
+    {
+     "name": "AP via PBS",
+     "url": "https://www.pbs.org/newshour/world/ebola-death-toll-in-congo-exceeds-6000-as-attacks-disrupt-health-response"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/11/30/ebola-outbreak-kills-more-than-6000-in-dr-congo-as-violence-slows-response"
+    }
+   ],
+   "added": "2026-12-01"
   }
  ]
 }

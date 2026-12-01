@@ -21,16 +21,16 @@
   "dek": "SpaceX won US approval for up to a million data-centre satellites, while Starlink still waits to launch in India and faces disputes in Ukraine and South Africa.",
   "seoTitle": "Starlink 2026: million satellites, India launch",
   "importance": 4,
-  "status": "SpaceX denies Iran used Starlink",
+  "status": "Iran calls seized Starlink kit \"spoils of war\"",
   "tone": "hot",
   "big": "1 million",
   "delta": "approved 25 Nov",
   "deltaTone": "neutral",
   "bigLabel": "Data-centre satellites the FCC has allowed SpaceX to launch, by 2040",
-  "updated": "2026-11-30",
-  "heroTitle": "SpaceX calls report that Iran used Starlink \"patently false\" and asks for a retraction",
-  "heroDek": "The Washington Post cited a classified report; the Pentagon says it knows of no such report. The FCC approved SpaceX's million-satellite Starmind network on 25 November. In India, Starlink is licensed but still waiting for spectrum and security clearance.",
-  "heroAsOf": "2026-11-30",
+  "updated": "2026-12-01",
+  "heroTitle": "Iran calls seized Starlink kit \"lawful spoils of war\" after SpaceX denies Iran used it",
+  "heroDek": "SpaceX has demanded a retraction of a Washington Post report that Iran used Starlink in the war; the Pentagon says it knows of no such report. In India, Starlink is licensed but still waiting for spectrum and security clearance.",
+  "heroAsOf": "2026-12-01",
   "glance": {
     "what": "Starlink is SpaceX's satellite internet service, with over 11,100 satellites in low Earth orbit and 13.6 million home subscribers. On 25 November the US Federal Communications Commission (FCC) approved a separate SpaceX plan for up to 1,000,000 satellites that would work as data centres for AI in orbit. In India, Starlink got its licence in June 2025 but has not launched.",
     "why": "Starlink can bring internet to villages and remote areas that cables and towers do not reach. A million more satellites would crowd orbit; astronomers say they would spoil the night sky and telescope images. In Ukraine, the army relies on the service for drones and communications.",
@@ -721,6 +721,26 @@
         }
       ],
       "added": "2026-11-30"
+    },
+    {
+      "date": "2026-11-30",
+      "dateLabel": "30 Nov 2026",
+      "phase": "world",
+      "title": "Iran calls seized Starlink equipment \"lawful spoils of war\"",
+      "summary": "Asked about the Washington Post report, Iran's foreign ministry spokesman Esmaeil Baqaei said Starlink equipment Iran had seized had \"turned into lawful spoils of war\" and that \"it is up to whoever captures the spoils to decide how to use them\", per CBS News and AFP. He did not confirm that Iran had used the service. President Trump said on 29 November it was \"possible\" Iran had access to Starlink, per CBS News.",
+      "status": "Stated · Iran foreign ministry",
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/iran-starlink-war-us-elon-musk-spacex-denies-trump-says-possible/",
+          "primary": true
+        },
+        {
+          "name": "AFP via Arab News",
+          "url": "https://www.arabnews.com/middle-east/iran-says-seized-starlink-devices-legitimate-spoils-3014574"
+        }
+      ],
+      "added": "2026-12-01"
     }
   ]
 }

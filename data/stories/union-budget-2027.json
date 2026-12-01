@@ -14,10 +14,10 @@
  "importance": 5,
  "status": "Budget due 1 Feb (likely)",
  "tone": "live",
- "big": "42.1%",
+ "big": "56.3%",
  "delta": "of deficit target used",
- "bigLabel": "Share of the 2026-27 fiscal deficit target used by September, vs 36.5% a year earlier",
- "updated": "2026-11-30",
+ "bigLabel": "Share of the 2026-27 fiscal deficit target used by October, vs 52.6% a year earlier (CGA data)",
+ "updated": "2026-12-01",
  "glance": {
   "what": "The last Budget, on 1 February 2026, aimed for a fiscal deficit of 4.3% of GDP and brought in a new Income Tax Act from April. Since then a ₹10-a-litre fuel tax cut and higher spending have pushed the deficit up faster than last year, and work on Budget 2027-28 began in August.",
   "why": "The Budget sets income tax, fuel duties, government spending and borrowing for the year. This one has to balance a bigger deficit, oil-price shocks and the coming 8th Pay Commission bill.",
@@ -30,9 +30,9 @@
    "note": "of GDP (was 4.4%)"
   },
   {
-   "label": "Deficit, Apr–Sep",
-   "value": "₹7.14 lakh cr",
-   "note": "42.1% of target",
+   "label": "Deficit, Apr–Oct",
+   "value": "₹9.54 lakh cr",
+   "note": "56.3% of target",
    "hot": true
   },
   {
@@ -447,6 +447,40 @@
     }
    ],
    "added": "2026-11-30"
+  },
+  {
+   "date": "2026-11-30",
+   "dateLabel": "30 Nov 2026",
+   "phase": "data",
+   "title": "Fiscal deficit reaches 56.3% of the year's target by October",
+   "summary": "The government's fiscal deficit for April–October was ₹9.54 lakh crore, 56.3% of the full-year target of ₹16.96 lakh crore, against 52.6% at the same point last year, per data from the Controller General of Accounts reported by Business Today and Millennium Post. Net tax revenue was ₹13.57 lakh crore, 47.3% of the Budget estimate. The fiscal deficit is the gap between what the government spends and what it earns, which it covers by borrowing.",
+   "status": "Official data · CGA",
+   "numbers": [
+    {
+     "k": "Deficit, Apr–Oct",
+     "v": "₹9.54 lakh cr"
+    },
+    {
+     "k": "Share of target",
+     "v": "56.3% (52.6% a year ago)"
+    },
+    {
+     "k": "Net tax revenue",
+     "v": "₹13.57 lakh cr (47.3%)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Business Today",
+     "url": "https://www.businesstoday.in/india/story/indias-fiscal-deficit-hits-56-3-of-full-year-target-by-october-end-govt-data-570322-2026-11-30",
+     "primary": true
+    },
+    {
+     "name": "Millennium Post",
+     "url": "https://www.millenniumpost.in/business/fiscal-deficit-touches-563-of-full-year-budget-target-in-october-685124"
+    }
+   ],
+   "added": "2026-12-01"
   }
  ]
 }

@@ -14,7 +14,7 @@
   "big": "6 hrs",
   "delta": "Mumbai shut 19 Nov",
   "bigLabel": "Both runways at Mumbai airport close from 11 am to 5 pm on Thursday 19 November for annual maintenance, says the airport operator",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "glance": {
     "what": "Winter is the hardest season for flying in north India. Smog and fog cut visibility, and airports switch to slower low-visibility procedures. Delhi's airport used them for the first time this season on Diwali night, and close to half of its departures were delayed the next day.",
     "why": "Delays at Delhi spread across the country because so many flights pass through it. Mumbai, India's second-busiest airport, will also stop all flights for six hours on 19 November for runway repairs after the monsoon.",
@@ -249,6 +249,37 @@
         }
       ],
       "added": "2026-11-30"
+    },
+    {
+      "date": "2026-11-30",
+      "dateLabel": "30 Nov 2026",
+      "phase": "world",
+      "title": "Srinagar runway shut for nearly five hours after a landing damages runway lights; flights cancelled",
+      "summary": "Srinagar airport's runway was closed from 10:14 am to 3 pm on 30 November for emergency repairs to runway lighting, per Kashmir Observer and UNI. UNI reports an IndiGo flight from Delhi damaged the lights while landing in poor visibility; IndiGo said all passengers and crew were safe and offered refunds or rebooking. Two inbound flights returned to Delhi, and bad weather kept many flights grounded after the runway reopened.",
+      "status": "Confirmed · IndiGo, airport officials",
+      "numbers": [
+        {
+          "k": "Runway closed",
+          "v": "10:14 am–3 pm"
+        }
+      ],
+      "differs": "Kashmir Observer says 11 of 50 scheduled flights were cancelled; UNI and Gadyal Kashmir say 40 of 50, including cancellations for bad weather after the runway reopened.",
+      "sources": [
+        {
+          "name": "Kashmir Observer",
+          "url": "https://kashmirobserver.net/2026/11/30/flight-operations-affected-at-srinagar-airport-due-to-runway-maintenance/",
+          "primary": true
+        },
+        {
+          "name": "UNI",
+          "url": "https://www.uniindia.com/north-india/aviation-jk-flight-evening-lead-distruption/262408"
+        },
+        {
+          "name": "Gadyal Kashmir",
+          "url": "https://gadyalkashmir.com/2026/11/30/40-flights-cancelled-at-srinagar-airport-amid-runway-closure-low-visibility-indigo-aircraft-suffers-minor-damage-during-landing/"
+        }
+      ],
+      "added": "2026-12-01"
     }
   ]
 }

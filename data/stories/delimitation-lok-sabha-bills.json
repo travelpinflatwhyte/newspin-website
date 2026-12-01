@@ -20,7 +20,7 @@
   "delta": "proposed Lok Sabha maximum",
   "deltaTone": "neutral",
   "bigLabel": "Proposed maximum size of the Lok Sabha under the Constitution (132nd Amendment) Bill, up from the current limit of 550 (The Wire). The Lok Sabha has 543 seats now.",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "glance": {
     "what": "On 27 November the Union Cabinet approved two bills that would raise every state's number of Lok Sabha and assembly seats by 50% and bring in seats reserved for women. They replace a similar package that the Lok Sabha defeated on 17 April 2026, when it fell short of the two-thirds majority needed to change the Constitution. The DMK, which opposed the April bill, now backs the new one; the Congress-led INDIA bloc opposes it. The NCP (SP), part of that bloc, says it will state its position in the Lok Sabha.",
     "why": "Delimitation decides how many MPs and MLAs each state gets and where constituency lines fall. Since 1976 each state's share of Lok Sabha seats has been frozen on 1971 population figures. Southern states, whose populations grew more slowly, have feared losing seats to northern states if seats were redrawn by today's population. Raising every state's seats by the same proportion keeps each state's share as it is. The bills would also bring in the one-third quota for women passed in 2023.",
@@ -277,6 +277,34 @@
         }
       ],
       "added": "2026-11-30"
+    },
+    {
+      "date": "2026-11-30",
+      "dateLabel": "30 Nov 2026",
+      "phase": "law",
+      "title": "Before the vote: DMK to back the bills, Samajwadi Party whips against, Trinamool issues rival whips",
+      "summary": "DMK leader M.K. Stalin said after an INDIA bloc meeting that there was \"no alternative\" but to support the bill, and the Samajwadi Party issued a whip to vote against it, per Outlook and The Wire. In the Trinamool Congress, Lok Sabha leader Abhishek Banerjee issued a whip telling MPs to follow the party line against the bills, while a group of 20 rebel MPs issued its own whip to vote for them, per BOOM and Daily Jagran; disqualification petitions against the 20 are pending with the Speaker. NCP (SP) leader Supriya Sule urged the party's MPs to back the bills, but no final stand was announced. In April the earlier bill got 298 votes, short of the two-thirds needed.",
+      "status": "Stated · party leaders; Reported",
+      "sources": [
+        {
+          "name": "Outlook",
+          "url": "https://www.outlookindia.com/national/delimitation-bill-2026-india-bloc-divided-dmk-ncp-sp-congress-opposition",
+          "primary": true
+        },
+        {
+          "name": "The Wire",
+          "url": "https://m.thewire.in/article/politics/india-bloc-outreach-dmk-ncp-sharad-pawar-rahul-gandhi-sonia-delimitation-bill"
+        },
+        {
+          "name": "BOOM",
+          "url": "https://www.boomlive.in/explainers/dastidar-vs-banerjee-what-we-know-about-tmcs-delimitation-bill-whips-32589"
+        },
+        {
+          "name": "Daily Jagran",
+          "url": "https://www.thedailyjagran.com/india/news/tmc-or-ncpi-double-whip-dilemma-deepens-crisis-as-20-mps-face-disqualification-threat-amid-delimitation-bid-10338207"
+        }
+      ],
+      "added": "2026-12-01"
     }
   ]
 }

@@ -12,17 +12,17 @@
   "dek": "Pedro Sánchez called an early election after parliament rejected his housing plans. Polls put the conservative PP ahead, with the far-right Vox third.",
   "seoTitle": "Spain snap election 2026: timeline",
   "importance": 3,
-  "status": "PP first; PP and Vox pass 176 seats",
+  "status": "Sánchez quits as party leader; PP and Vox begin talks",
   "tone": "hot",
   "big": "187",
   "delta": "PP + Vox seats",
   "deltaTone": "neutral",
-  "bigLabel": "Seats for the PP (135) and Vox (52) together with 99% counted on election night, per the provisional Interior Ministry count reported by Reuters. 176 of 350 is a majority. Figures are provisional and differ slightly between outlets.",
-  "updated": "2026-11-30",
+  "bigLabel": "Seats for the PP (135) and Vox (52) together with 99% counted on election night, per the provisional Interior Ministry count reported by Reuters. 176 of 350 is a majority. Figures are provisional and differ slightly between outlets. Xinhua, ANI and The Olive Press give 184 (PP 132).",
+  "updated": "2026-12-01",
   "glance": {
     "what": "Spain votes on 29 November in a general election called early by Socialist (PSOE) prime minister Pedro Sánchez. He dissolved parliament on 5 October after it rejected two of his government's bills to protect renters from eviction, amid large protests over housing costs. Most polls put the conservative People's Party (PP), led by Alberto Núñez Feijóo, first and the far-right Vox, led by Santiago Abascal, third.",
     "why": "Spain is the European Union's fourth-largest economy. Some polls project that the PP and Vox together could win a majority, which could bring Vox into national government talks for the first time. Housing costs, corruption cases around the Socialists, and migration are the main campaign issues.",
-    "next": "Provisional results put the PP first and give the PP and Vox together more than the 176 seats needed for a majority; Sánchez has conceded. Votes from abroad are added from 4 December, and close seats may change. The new parliament is due to meet on 23 December. After the King consults the parties, a candidate needs 176 votes in a first investiture vote, or more yes than no votes 48 hours later. Feijóo and Abascal must decide between a coalition and a support deal."
+    "next": "Sánchez resigned as Socialist leader on 30 November and stays caretaker prime minister until a successor is appointed. Feijóo and Abascal have begun contacts; Vox wants ministers, while Feijóo prefers its support from outside the cabinet, per The Olive Press. Votes from abroad are added from 4 December, and close seats may change. The new parliament is due to meet on 23 December, followed by an investiture vote, where a candidate needs 176 votes at first, or more yes than no votes 48 hours later."
   },
   "keyNumbers": [
     {
@@ -284,6 +284,36 @@
         }
       ],
       "added": "2026-11-30"
+    },
+    {
+      "date": "2026-11-30",
+      "dateLabel": "30 Nov 2026",
+      "phase": "world",
+      "key": true,
+      "title": "Sánchez resigns as Socialist leader and will not take his seat; Vox sets out demands",
+      "summary": "Pedro Sánchez resigned as secretary-general of the Socialist party (PSOE) a day after its election defeat, and said he would not take up his seat as an MP for Madrid, per ANI and Xinhua. \"The election result is unequivocal,\" he said. A caretaker committee will run the party, and he stays caretaker prime minister until a successor is appointed. PP leader Alberto Núñez Feijóo said \"respect is the only response.\" Vox leader Santiago Abascal said he and Feijóo had exchanged messages and would talk again; Euro Weekly News reports Vox wants \"national priority\" for Spanish citizens in housing and benefits, \"remigration\", tax cuts and deregulation, and The Olive Press says Vox wants ministers while Feijóo prefers support from outside the cabinet.",
+      "status": "Stated · Sánchez, Feijóo, Abascal; Reported (Vox demands)",
+      "differs": "Xinhua, ANI and The Olive Press give the PP 132 seats and PP plus Vox 184; Reuters' provisional count on election night gave the PP 135 and the two together 187. Both are above the 176 needed for a majority.",
+      "sources": [
+        {
+          "name": "ANI via The Tribune",
+          "url": "https://www.tribuneindia.com/news/conservative/pedro-sanchez-resigns-as-socialist-party-leader-after-massive-election-defeat-in-spain",
+          "primary": true
+        },
+        {
+          "name": "Xinhua",
+          "url": "https://english.news.cn/20261201/127c9ceb599640079a0e1087d70b7c1d/c.html"
+        },
+        {
+          "name": "Euro Weekly News",
+          "url": "https://euroweeklynews.com/2026/11/30/vox-demands-remigration-tax-cuts-and-deregulation-before-backing-spains-new-government/"
+        },
+        {
+          "name": "The Olive Press",
+          "url": "https://www.theolivepress.es/spain-news/2026/11/30/what-happens-next-after-spains-election/"
+        }
+      ],
+      "added": "2026-12-01"
     }
   ]
 }

@@ -13,22 +13,22 @@
   "dek": "How the US–Iran conflict disrupted the world’s most important oil route, and why it matters so much to India.",
   "seoTitle": "Strait of Hormuz crisis 2026: oil and India",
   "importance": 4,
-  "status": "OPEC+ holds output; Iran ties Hormuz to US terms",
+  "status": "Oil ends November down nearly 19%; US destroys mine-laying drone",
   "tone": "live",
-  "big": "$95.44",
-  "delta": "▼ 1.2% on 27 Nov",
-  "bigLabel": "Brent's settlement price on 27 Nov (Reuters figures via IBTimes), up about 3% for the week. Brent settled at $94.61 on 25 Nov and $89.37 on 23 Nov, a three-month low.",
-  "updated": "2026-11-30",
+  "big": "$95.66",
+  "delta": "▲ 0.2% on 30 Nov",
+  "bigLabel": "Settlement of the expiring January Brent contract on 30 Nov (Reuters). The more active February contract settled at $90.44. Brent fell just under 19% in November, its first monthly fall since June.",
+  "updated": "2026-12-01",
   "glance": {
     "what": "Since the war began, shipping through the Strait of Hormuz has been disrupted. Brent peaked near $118 in late October, then fell sharply in November as Qatar mediated talks between Iran and the US, before rebounding on fresh attacks.",
     "why": "India imports most of its crude oil, and a large share of its oil, LNG and almost all its LPG has passed through Hormuz. The government says it absorbed ₹43 of a needed ₹50-a-litre diesel increase.",
-    "next": "OPEC+ kept first-quarter 2027 output targets unchanged on 29 November and put off decisions on later 2027 quotas to a meeting on 6 June 2027. Iran says it will keep restricting Hormuz until the US accepts its terms, and its Revolutionary Guards claim two more tankers hit mines, which is unconfirmed. Saudi forces struck Yemen's Ras Isa port after warning civilians to leave, and Pakistan says it is sending troops to Saudi Arabia. Brent last settled at $95.44 on 27 November."
+    "next": "Brent fell just under 19% in November, its first monthly fall since June, as Gulf exports kept moving despite attacks (Reuters). The US says it destroyed an Iranian sea drone trying to lay mines in Hormuz on 29 November; Iran says it will keep restricting the strait until the US accepts its terms, and its Revolutionary Guards claim more tankers hit mines, which is unconfirmed. OPEC+ put off decisions on later 2027 quotas to 6 June 2027."
   },
   "keyNumbers": [
     {
-      "label": "Brent, 27 Nov",
-      "value": "$95.44",
-      "note": "per barrel, settlement",
+      "label": "Brent, 30 Nov",
+      "value": "$95.66",
+      "note": "expiring Jan contract; Feb $90.44",
       "hot": true
     },
     {
@@ -1256,6 +1256,75 @@
         }
       ],
       "added": "2026-11-30"
+    },
+    {
+      "date": "2026-11-29",
+      "dateLabel": "29 Nov 2026",
+      "phase": "world",
+      "title": "US says it destroyed an Iranian sea drone trying to lay mines in Hormuz",
+      "summary": "US Central Command said it saw Iran's Revolutionary Guards launch an unmanned boat that was trying to lay mines in the Strait of Hormuz, and a US aircraft destroyed it before any mines were laid. CENTCOM said the main shipping lanes \"remain clear of sea mines\" and more than 4,000 commercial vessels have crossed under US protection. On 30 November the Revolutionary Guards claimed a third tanker in three days had hit a mine; Maritime Executive notes many such Iranian claims are unconfirmed. The UK's maritime agency UKMTO said a tanker leaving Hormuz was hit by an unknown projectile off Oman on 27 November, with no injuries, per Gulf News.",
+      "status": "Stated · CENTCOM; Allegation · Revolutionary Guards (unconfirmed)",
+      "numbers": [
+        {
+          "k": "Ships escorted by US",
+          "v": "4,000+ (CENTCOM)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Maritime Executive",
+          "url": "https://maritime-executive.com/article/u-s-strikes-unmanned-vessel-laying-mines-in-the-strait-of-hormuz",
+          "primary": true
+        },
+        {
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596"
+        }
+      ],
+      "added": "2026-12-01"
+    },
+    {
+      "date": "2026-11-30",
+      "dateLabel": "30 Nov 2026",
+      "phase": "market",
+      "title": "Oil posts its first monthly fall since June; Brent down nearly 19% in November",
+      "summary": "The expiring January Brent contract settled at $95.66 a barrel on 30 November, up 22 cents, while the more active February contract settled at $90.44, per Reuters. US crude (WTI) settled at $82.40, down 68 cents. Over November Brent fell just under 19% and WTI just under 21%, their first monthly falls since June, after prices peaked above $110 in October, per Reuters. Reuters said Gulf exports kept flowing despite attacks, with Middle East supplies at 75–85% of pre-war levels in November.",
+      "status": "Market data · Reuters",
+      "numbers": [
+        {
+          "k": "Brent Jan (expiring)",
+          "v": "$95.66 (+$0.22)"
+        },
+        {
+          "k": "Brent Feb",
+          "v": "$90.44"
+        },
+        {
+          "k": "WTI",
+          "v": "$82.40 (−$0.68)"
+        },
+        {
+          "k": "Brent, November",
+          "v": "≈ −19%"
+        }
+      ],
+      "differs": "AP gave Brent as falling 0.9% to $90.84, apparently quoting the February contract; Reuters gives that contract's settlement as $90.44.",
+      "sources": [
+        {
+          "name": "Reuters via Business Recorder",
+          "url": "https://www.brecorder.com/news/40451494/oil-falls-and-marks-first-monthly-loss-since-june-on-middle-east-exports",
+          "primary": true
+        },
+        {
+          "name": "Oklahoma Energy Today",
+          "url": "https://okenergytoday.com/2026/11/oil-prices-suffer-first-monthly-losses-since-june/"
+        },
+        {
+          "name": "AP via Hays Post",
+          "url": "https://hayspost.com/posts/8e7198c9-0652-4209-980e-acfcf8c6a36a"
+        }
+      ],
+      "added": "2026-12-01"
     }
   ],
   "deltaTone": "neutral"

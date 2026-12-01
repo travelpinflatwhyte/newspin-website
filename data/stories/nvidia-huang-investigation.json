@@ -17,16 +17,16 @@
  "dek": "A report that Nvidia's founder was targeted by Chinese intelligence led to a board inquiry, his resignation, a share slide, regulator inquiries and, 11 days later, his reinstatement.",
  "seoTitle": "Jensen Huang reinstated as Nvidia CEO: timeline",
  "importance": 4,
- "status": "Blackwell servers found at Megaspeed-linked site, Bloomberg says",
+ "status": "Huang to be questioned under oath; Intelligence Committee drops out",
  "tone": "hot",
  "big": "$150.49",
  "delta": "▲ 0.80% on 27 Nov",
  "bigLabel": "Nvidia share price at the close on 27 November, a half-day session (BigGo Finance, Motley Fool), after falls on 24 and 25 November that followed the 31% jump on Huang's return",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "glance": {
   "what": "Nvidia's board unanimously reinstated Jensen Huang as CEO on 23 November, 11 days after he resigned. He left after The New York Times reported that US intelligence found he had a close relationship with a Megaspeed executive they concluded was working for Beijing, and a second relationship, with a senior Nvidia executive, was reported. Since then California's attorney general has subpoenaed Nvidia, Reuters and the Times have reported an SEC inquiry into its accounting, and the US has put Megaspeed and six other companies on its trade blacklist. Reuters reported on 25 November that the Justice Department never opened a formal investigation into Huang himself. The Washington Post reported that Pentagon leaders discussed using a wartime law as leverage on Nvidia's board; the Pentagon denies it. On 27 November Bloomberg reported that Nvidia Blackwell servers had turned up at a Shanghai data centre linked to Megaspeed; how they got there is not clear.",
   "why": "Nvidia makes the chips behind most of the world's AI and is one of the most valuable companies on earth. The board says senior US officials told it Huang's return poses no national security risk, but it has not named them, and several investigations are still open.",
-  "next": "Huang is due to be questioned behind closed doors by House committees on 1 December, and Nvidia's general counsel on 2 December. Senate Banking Committee chair Tim Scott wants public testimony; a hearing is reported for 3 December. The board's own investigation continues."
+  "next": "Huang is due to be questioned under oath behind closed doors by House committees on 1 December, without the Intelligence Committee, which pulled out. Nvidia's general counsel follows on 2 December and a public Senate Banking Committee hearing with Huang is set for 3 December. The board's own investigation continues."
  },
  "keyNumbers": [
   {
@@ -1226,10 +1226,49 @@
     }
    ],
    "added": "2026-11-30"
+  },
+  {
+   "date": "2026-11-30",
+   "dateLabel": "30 Nov 2026",
+   "phase": "policy",
+   "title": "House Intelligence Committee drops out of Huang interview; Nvidia expands its export-control compliance",
+   "summary": "The House Intelligence Committee will no longer join the closed-door interview with Jensen Huang on 1 December, per CBS News and HuffPost; its spokesperson said it would focus on matters that \"can only be addressed in a classified setting\". Ranking Democrat Jim Himes said the decision by chairman Rick Crawford \"may delay getting to the truth\". A House Foreign Affairs Committee spokesperson told Reuters the interview will be under oath. The same day Nvidia said it would require non-US cloud providers to use its location-checking tool for chips, apply new US remote-access rules worldwide and hire a Chief Compliance Officer reporting to the CEO and board. Nvidia shares closed up 1.4%, per AP.",
+   "status": "Confirmed · Nvidia; Stated · committee spokespeople",
+   "numbers": [
+    {
+     "k": "GPUs under location checks",
+     "v": "100,000+ (Nvidia)"
+    }
+   ],
+   "differs": "CBS says Huang agreed to answer questions under threat of a subpoena and does not mention an oath. Nvidia's gain on 30 Nov is 1.4% per AP and 0.72% to $152.55 per BigGo Finance.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/",
+     "primary": true
+    },
+    {
+     "name": "HuffPost via Yahoo",
+     "url": "https://www.yahoo.com/news/politics/articles/republicans-drop-intelligence-committee-jensen-185351402.html"
+    },
+    {
+     "name": "Reuters via Yahoo",
+     "url": "https://www.yahoo.com/news/politics/articles/nvidia-ceo-jensen-huangs-congressional-221618117.html"
+    },
+    {
+     "name": "Nvidia",
+     "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+    },
+    {
+     "name": "ANI via Tribune",
+     "url": "https://www.tribuneindia.com/news/ai-chip-export/nvidia-tightens-ai-chip-export-controls-a-day-before-huangs-congress-testimony"
+    }
+   ],
+   "added": "2026-12-01"
   }
  ],
- "heroTitle": "Huang heads to Capitol Hill this week as the White House plays down the security risk",
- "heroDek": "Huang faces closed-door questions from three House committees on 1 December and a public Senate hearing on 3 December. White House adviser Kevin Hassett says any leak of chips to \"bad hands\" must be tightened up; some senators say Huang should not have returned.",
- "heroAsOf": "2026-11-30",
+ "heroTitle": "Huang faces House questions under oath on 1 December, without the Intelligence Committee",
+ "heroDek": "The House Intelligence Committee pulled out of the closed-door session on 30 November, saying it will focus on classified matters. Nvidia announced tighter export-control checks the same day. A public Senate Banking hearing follows on 3 December.",
+ "heroAsOf": "2026-12-01",
  "deltaTone": "neutral"
 }

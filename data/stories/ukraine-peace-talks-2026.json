@@ -14,12 +14,12 @@
   "dek": "US-brokered talks restarted in November after nine months and agreed a big prisoner swap. Then Ukraine hit the Crimean bridge, Putin hardened his line and Russia struck Kyiv's bridges.",
   "seoTitle": "Russia–Ukraine peace talks 2026: timeline",
   "importance": 4,
-  "status": "Zelenskyy offers front-line ceasefire; next round planned",
+  "status": "Lavrov rules out pause in fighting during talks",
   "tone": "live",
   "big": "1,000+",
   "delta": "prisoners per side",
   "bigLabel": "Size of the prisoner exchange agreed in Abu Dhabi on 11 Nov, per a Russian general quoted by TASS. Kyiv says the first prisoners could return in late November or early December; the final number is not set.",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "glance": {
     "what": "The US brokered three-way talks with Russia and Ukraine in Abu Dhabi in January and February 2026, then they stalled for nine months. They resumed on 10–11 November and agreed a large prisoner exchange, but not the main dispute: Russia wants all of Ukraine's Donbas region. In the week after, Ukraine struck the bridge linking Russia to occupied Crimea three times. On 20 November Russia hit three bridges in Kyiv; Ukraine said eight people were killed.",
     "why": "It is Europe's largest war since 1945. Its course affects energy and food prices, sanctions on Russia (including on the oil India buys) and European security.",
@@ -734,6 +734,26 @@
         }
       ],
       "added": "2026-11-30"
+    },
+    {
+      "date": "2026-11-30",
+      "dateLabel": "30 Nov 2026",
+      "phase": "world",
+      "title": "Lavrov says Russia will not pause fighting during talks",
+      "summary": "Russian Foreign Minister Sergei Lavrov wrote in the daily Vedomosti that Russia \"will not pause the special military operation for the duration of negotiations in any format\", per bne IntelliNews and the Kyiv Post. The article came a day after Zelenskyy offered a ceasefire along the current front line; Lavrov did not refer to that offer directly. He offered to host European representatives in Moscow but said Europe must first explain its goals, and said the Abu Dhabi round on 10–11 November produced \"important agreements\", mainly on prisoner exchanges. Lavrov used the same line about not pausing in September.",
+      "status": "Stated · Lavrov",
+      "sources": [
+        {
+          "name": "bne IntelliNews via Yahoo",
+          "url": "https://www.yahoo.com/news/politics/articles/russias-lavrov-tells-europe-explain-092130150.html",
+          "primary": true
+        },
+        {
+          "name": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/91598"
+        }
+      ],
+      "added": "2026-12-01"
     }
   ]
 }

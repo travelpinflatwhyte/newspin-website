@@ -12,17 +12,17 @@
   "dek": "Russian missiles have landed in Poland, Estonia is closing its border, Denmark has expelled a Russian diplomat, and Ukraine's war is reaching ships far from the front.",
   "seoTitle": "Russia and NATO's eastern flank: timeline",
   "importance": 4,
-  "status": "Poland plans no-fly zone on its eastern border",
+  "status": "Estonia closes its road border with Russia",
   "tone": "live",
   "big": "3",
   "delta": "Russian missiles in Poland, 20 Nov",
   "deltaTone": "neutral",
   "bigLabel": "Kh-101 cruise missiles that came down in south-east Poland during a Russian attack on Ukraine on 20 November, per Polish prosecutors. No one was hurt.",
-  "updated": "2026-11-27",
+  "updated": "2026-12-01",
   "glance": {
     "what": "A run of incidents linked to Russia has hit NATO and EU countries. Russian missiles came down in Poland in July and again on 20 November. Estonia blames Russian military intelligence for an arson attempt and is closing its road border with Russia. Denmark expelled Russia's defence attaché over an alleged murder plot. Ukraine says it hit a Russian warship in a Libyan port.",
     "why": "NATO's 32 members have promised to treat an attack on one as an attack on all. Each incident tests how the alliance responds without being drawn into the war. Border closures, air-raid alerts and expulsions also affect travel and trade in the region.",
-    "next": "Estonia closes its three road crossings with Russia from 1 December. Poland plans a no-fly zone along its eastern border, hopefully by late December or early January, and wants NATO to do the same along the eastern flank. NATO has sent an early-warning radar plane (AWACS) to Poland. A Russian drone briefly entered Polish airspace on 23 November. Russia says Estonia is \"on the verge of triggering open war\"; Estonia denies Russia's claims. Britain has written to about 100,000 former service members to update their details in case they are needed."
+    "next": "Estonia closed its road crossings with Russia on 30 November for at least six months; its interior minister said they would reopen only if Russia ends its aggression. Poland plans a no-fly zone along its eastern border, hopefully by late December or early January, and wants NATO to do the same along the eastern flank. NATO has sent an early-warning radar plane (AWACS) to Poland."
   },
   "keyNumbers": [
     {
@@ -48,14 +48,8 @@
     }
   ],
   "forYou": "For most readers in India nothing changes directly. A wider conflict in Europe could push up oil and gas prices and disrupt flights over the region; Estonia's border closure affects travellers between the Baltics and Russia.",
-  "upcoming": [
-    {
-      "date": "2026-12-01",
-      "label": "1 Dec",
-      "text": "Estonia closes its road border crossings with Russia, for at least six months"
-    }
-  ],
-  "next": "Estonia's border closure on 1 December; Poland's planned no-fly zone and whether NATO backs it; Russia's response to Estonia.",
+  "upcoming": [],
+  "next": "Poland's planned no-fly zone and whether NATO backs it; Russia's response to Estonia's border closure.",
   "links": [
     "ukraine-peace-talks-2026",
     "west-asia-oil"
@@ -289,6 +283,37 @@
         }
       ],
       "added": "2026-11-27"
+    },
+    {
+      "date": "2026-11-30",
+      "dateLabel": "30 Nov 2026",
+      "phase": "world",
+      "key": true,
+      "title": "Estonia closes its road border with Russia for at least six months",
+      "summary": "Estonia closed its road and pedestrian crossings with Russia, including Narva–Ivangorod, at 7 pm local time on 30 November for at least six months; a freight-only rail link stays open, per Euronews. About 200 people crossed in the final hours, per AFP. Prime Minister Kristen Michal wrote that \"Russia steps up its attacks in Estonia and across Europe.\" The Kremlin said people on both sides would suffer, and Moscow denies the sabotage allegations behind the closure. Crossings had fallen from more than 4 million a year before 2022 to about 760,000 in 2026, per Estonian broadcaster ERR.",
+      "status": "Confirmed · Estonian government",
+      "numbers": [
+        {
+          "k": "Closure",
+          "v": "at least 6 months"
+        },
+        {
+          "k": "Crossings in 2026",
+          "v": "≈ 760,000 (ERR)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/11/30/last-people-cross-from-estonia-into-russia-ahead-of-border-closure-after-alleged-sabotage-",
+          "primary": true
+        },
+        {
+          "name": "AFP via RTÉ",
+          "url": "https://www.rte.ie/news/world/2026/1130/1601108-estonia-closes-border-last-people-cross/"
+        }
+      ],
+      "added": "2026-12-01"
     }
   ]
 }

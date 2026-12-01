@@ -9,40 +9,33 @@
   "dek": "From a clean October day to Diwali smog, Stage III curbs and their lifting. How Delhi's air turned this season, and what the rules mean for you.",
   "seoTitle": "Delhi AQI and GRAP 2026: winter pollution timeline",
   "importance": 4,
-  "status": "Very poor · Stage II",
+  "status": "Poor · Stage II; cleanest November since 2015",
   "tone": "hot",
-  "big": "311",
-  "delta": "very poor",
-  "bigLabel": "Delhi's 24-hour average AQI at 4 pm on 29 Nov (CPCB), the first 'very poor' day since 14 Nov; it was 293 on 28 Nov. It was 403 ('severe') on the morning of 13 Nov",
-  "updated": "2026-11-30",
+  "big": "285",
+  "delta": "poor",
+  "bigLabel": "Delhi's 24-hour average AQI on 30 Nov (CPCB, via PTI), down from 311 ('very poor') on 29 Nov. November's average of 299 was the lowest for the month since 2015.",
+  "updated": "2026-12-01",
   "glance": {
     "what": "Delhi's air turned 'severe' on 13 November, with AQI at 403, then eased into the 'poor' band: 214 at 7 am on 18 November, 289 at 8:30 am on 19 November, 269 at 8 am on 20 November, the season's coldest morning so far, 278 on 21 November, with 25 of 57 stations 'very poor', 237 at 9 am on 22 November, a daily average of 227 on 24 November, 220 on 25 November, 224 on 26 November, 226 on 27 November and 293 for 28 November as a whole, the highest since 14 November, with 29 of 59 stations 'very poor'. On the morning of 29 November it reached 329 ('very poor'), with Chandni Chowk 'severe' at 428. Curbs moved from Stage I on 21 October to Stage III on 6 November; the air commission lifted Stage III on 17 November, leaving Stage I and II in force. Diwali brought the worst festival-day air since 2021.",
     "why": "Air in the 'very poor' and 'severe' bands harms everyone's lungs, especially children, older people and anyone with asthma or heart disease. Each GRAP stage adds limits on construction, vehicles and burning.",
-    "next": "Delhi's air turned 'very poor' on Sunday morning, 29 November, at 329, as the official forecast expected; it forecasts 'very poor' air on 30 November and 'poor' on 1 December. Stage I and II curbs stay. The air commission wants Delhi and nearby states to cut pollution by 15–20% in 2027. Out-of-state vehicles that are not BS-VI are barred from Delhi until 31 January 2027."
+    "next": "Delhi's air eased to 'poor' (285) on 30 November, and November was the cleanest since daily bulletins began in 2015. The official forecast expects 'poor' air from 1 to 3 December. Stage I and II curbs stay. The air commission wants Delhi and nearby states to cut pollution by 15–20% in 2027."
   },
   "keyNumbers": [
     {
-      "label": "Daily AQI, 29 Nov",
-      "value": "311",
-      "note": "very poor; first since 14 Nov (CPCB)",
+      "label": "Daily AQI, 30 Nov",
+      "value": "285",
+      "note": "poor",
       "hot": true
     },
     {
-      "label": "AQI, 29 Nov 8 am",
-      "value": "329",
-      "note": "Chandni Chowk severe at 428"
+      "label": "Daily AQI, 29 Nov",
+      "value": "311",
+      "note": "very poor"
     },
     {
-      "label": "AQI, 28 Nov",
-      "value": "293",
-      "note": "poor; 29 of 59 stations very poor",
-      "hot": false
-    },
-    {
-      "label": "Forecast, 30 Nov",
-      "value": "very poor",
-      "note": "official early warning",
-      "hot": false
+      "label": "November average",
+      "value": "299",
+      "note": "lowest since 2015"
     },
     {
       "label": "AQI, 13 Nov 6 am",
@@ -1013,6 +1006,49 @@
         }
       ],
       "added": "2026-11-30"
+    },
+    {
+      "date": "2026-11-30",
+      "dateLabel": "30 Nov 2026",
+      "phase": "data",
+      "title": "Air eases to \"poor\" at 285; November was Delhi's cleanest since 2015",
+      "summary": "Delhi's 24-hour average AQI was 285 (\"poor\") on 30 November, down from 311 the day before, per PTI and Amar Ujala. Of 58 monitoring stations, 23 were \"very poor\". It was also the season's coldest day so far, with a maximum of 26.1°C at Safdarjung. November's average AQI was 299, the lowest for the month since daily bulletins began in 2015, against 354 in November 2025, per CPCB data reported by ETV Bharat and Outlook; there were no \"severe\" days. The official early-warning system expects \"poor\" air from 1 to 3 December.",
+      "status": "Official data · CPCB (via PTI, ETV Bharat)",
+      "numbers": [
+        {
+          "k": "Daily AQI, 30 Nov",
+          "v": "285 (poor)"
+        },
+        {
+          "k": "November average",
+          "v": "299"
+        },
+        {
+          "k": "November 2025 average",
+          "v": "354"
+        }
+      ],
+      "sources": [
+        {
+          "name": "PTI via ThePrint",
+          "url": "https://theprint.in/india/delhi-records-coldest-day-of-season-at-26-1-degrees-celsius-aqi-poor-at-285/3113432/",
+          "primary": true
+        },
+        {
+          "name": "Amar Ujala",
+          "url": "https://www.amarujala.com/delhi-ncr/slight-improvement-in-delhi-s-air-quality-aqi-stood-at-285-2026-11-30"
+        },
+        {
+          "name": "ETV Bharat",
+          "url": "https://www.etvbharat.com/en/bharat/delhi-breathes-easier-in-nov-for-the-first-time-in-11-years-waste-plants-regional-emissions-remain-a-concern-enn26113005744"
+        },
+        {
+          "name": "Outlook",
+          "url": "https://www.outlookindia.com/national/delhi-records-cleanest-november-since-2015-aqi-still-poor-at-286"
+        }
+      ],
+      "added": "2026-12-01"
     }
-  ]
+  ],
+  "deltaTone": "neutral"
 }

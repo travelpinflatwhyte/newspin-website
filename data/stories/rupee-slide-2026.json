@@ -9,23 +9,23 @@
  "dek": "From near 89 to the dollar in January to a record low near 96.90, then a rebound in November. What moved the rupee this year.",
  "seoTitle": "Rupee vs dollar 2026: record lows and the rebound",
  "importance": 4,
- "status": "Falls 60 paise on oil and a firmer dollar",
+ "status": "Rises 60 paise to 92.40 on foreign inflows",
  "tone": "live",
- "big": "92.98",
- "delta": "▲ ≈ 4.0% off the low",
+ "big": "92.40",
+ "delta": "▲ ≈ 4.6% off the low",
  "deltaTone": "good",
- "bigLabel": "Rupees per US dollar at the close on 27 Nov (PTI, provisional). Eight-month high of 92.20 on 25 Nov; record closing low 96.88 on 8 Oct.",
- "updated": "2026-11-29",
+ "bigLabel": "Rupees per US dollar at the close on 30 Nov (PTI). Eight-month high of 92.20 on 25 Nov; record closing low 96.88 on 8 Oct.",
+ "updated": "2026-12-01",
  "glance": {
-  "what": "The rupee hit a string of record lows in 2026, with a record closing low of 96.88 per dollar on 8 October. It strengthened for most of November. On 25 November it closed at 92.20, per PTI's revised figure: an eight-month high that erased its losses since April. It then slipped for two days, closing at 92.98 (provisional) on 27 November, down 60 paise, as oil prices rose and the dollar firmed.",
+  "what": "The rupee hit a string of record lows in 2026, with a record closing low of 96.88 per dollar on 8 October. It strengthened for most of November, closing at an eight-month high of 92.20 on 25 November. After slipping to 93.00 on 27 November, it rose 60 paise to 92.40 on 30 November on foreign inflows, per PTI.",
   "why": "A weaker rupee makes imports like oil, electronics and foreign travel or education more expensive, and adds to inflation.",
   "next": "Falling oil prices, foreign inflows and RBI dollar sales have helped. A stronger dollar on US rate-rise bets, or a renewed oil spike, would push the other way."
  },
  "keyNumbers": [
   {
-   "label": "Rupee per $, 27 Nov",
-   "value": "92.98",
-   "note": "close, provisional (PTI)",
+   "label": "Rupee per $, 30 Nov",
+   "value": "92.40",
+   "note": "close (PTI)",
    "hot": true
   },
   {
@@ -46,7 +46,7 @@
  ],
  "forYou": "Anything priced in dollars costs more: foreign trips, overseas tuition, imported gadgets. Families receiving money from abroad get more rupees per dollar or dirham.",
  "upcoming": [],
- "next": "Watch oil prices and foreign investor flows.",
+ "next": "Watch the RBI's decision on 4 December, oil prices and foreign investor flows.",
  "links": [
   "west-asia-oil",
   "rbi-rate-cycle"
@@ -628,6 +628,42 @@
     }
    ],
    "added": "2026-11-29"
+  },
+  {
+   "date": "2026-11-30",
+   "dateLabel": "30 Nov 2026",
+   "phase": "market",
+   "title": "Rupee rises 60 paise to 92.40 on foreign inflows",
+   "summary": "The rupee closed at 92.40 per dollar on 30 November, up 60 paise, per PTI. It opened at 92.91 and touched 92.30 during the day. Dealers cited foreign inflows of more than $16 billion in November, foreign investors' share buying and progress in India–US trade talks, while a firmer dollar and higher oil prices limited gains, per PTI. One analyst said investors were cautious before the RBI's decision on Friday, where a rate rise is widely expected.",
+   "status": "Market data · PTI",
+   "numbers": [
+    {
+     "k": "Close",
+     "v": "92.40 (+60 paise)"
+    },
+    {
+     "k": "Previous close",
+     "v": "93.00 (PTI, final)"
+    }
+   ],
+   "differs": "PTI's provisional report gave the close as 92.35, up 65 paise; Nation Press gave 92.30. PTI now gives the 27 Nov close as 93.00, not the provisional 92.98. Nation Press says November was the rupee's best month since 2018; this was not confirmed elsewhere.",
+   "sources": [
+    {
+     "name": "PTI via ThePrint",
+     "url": "https://theprint.in/economy/rupee-rebounds-60-paise-to-close-at-92-40-against-us-dollar-on-fii-inflows/3113576/",
+     "primary": true
+    },
+    {
+     "name": "PTI via Greater Kashmir",
+     "url": "https://www.greaterkashmir.com/national/rupee-rebounds-65-paise-to-close-at-9235-against-us-dollar-12853689"
+    },
+    {
+     "name": "Nation Press",
+     "url": "https://www.nationpress.com/national/rupee-posts-best-month-since-2018"
+    }
+   ],
+   "link": "rbi-rate-cycle",
+   "added": "2026-12-01"
   }
  ]
 }

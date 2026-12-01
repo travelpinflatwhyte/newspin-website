@@ -16,7 +16,7 @@
  "dek": "From GPT-4.5 to GPT-6 in 19 months, plus a confidential IPO filing, billions in losses and a race with Anthropic.",
  "seoTitle": "OpenAI timeline 2025–2026: GPT-5 to GPT-6, IPO",
  "importance": 4,
- "status": "GPT-6.2 out · IPO in 2027",
+ "status": "Calls for shared safety thresholds",
  "tone": "live",
  "big": "$6.7 bn",
  "delta": "Q2 2026 revenue",
@@ -667,7 +667,28 @@
     }
    ],
    "added": "2026-11-29"
+  },
+  {
+   "date": "2026-11-30",
+   "dateLabel": "30 Nov 2026",
+   "phase": "tech",
+   "title": "Altman and Brockman call for shared industry safety thresholds on the way to superintelligence",
+   "summary": "OpenAI's Sam Altman and Greg Brockman published a statement calling for common industry standards: evolving limits on how far AI may exceed human ability, and safety demonstrations before each capability threshold is passed, per Investing.com and PYMNTS. They wrote: \"We would rather never build superintelligence than build it in a way that surrenders humanity's control over its own future.\" Investing.com reports the statement says OpenAI paused training and evaluation of its most capable models in September for extra safety and security work.",
+   "status": "Stated · OpenAI",
+   "sources": [
+    {
+     "name": "Investing.com",
+     "url": "https://www.investing.com/news/stock-market-news/openai-calls-for-shared-ai-safety-standards-as-anthropic-tightens-safeguards-5056617",
+     "primary": true
+    },
+    {
+     "name": "PYMNTS",
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-warns-ai-giants-must-curb-superintelligence-power-now/"
+    }
+   ],
+   "link": "anthropic-2026",
+   "added": "2026-12-01"
   }
  ],
- "updated": "2026-11-29"
+ "updated": "2026-12-01"
 }

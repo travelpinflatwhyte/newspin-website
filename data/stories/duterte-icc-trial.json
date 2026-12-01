@@ -1,0 +1,198 @@
+{
+ "slug": "duterte-icc-trial",
+ "short": "Duterte ICC trial",
+ "category": "World",
+ "regions": [
+  "World"
+ ],
+ "people": [
+  "Rodrigo Duterte"
+ ],
+ "title": "Duterte on trial: the ICC case over the Philippines drug-war killings",
+ "dek": "The former Philippine president faces crimes-against-humanity charges over drug-war killings. His ICC trial opened on 30 November 2026.",
+ "seoTitle": "Duterte ICC trial: charges and timeline",
+ "importance": 3,
+ "status": "Trial opens; Duterte pleads not guilty",
+ "tone": "hot",
+ "big": "3",
+ "delta": "counts of crimes against humanity",
+ "deltaTone": "neutral",
+ "bigLabel": "Counts Duterte faces at the ICC: murder and attempted murder as crimes against humanity, covering 2011 to 2019 (Coalition for the ICC, Human Rights Watch). He pleaded not guilty on 30 November.",
+ "updated": "2026-12-01",
+ "glance": {
+  "what": "Rodrigo Duterte, president of the Philippines from 2016 to 2022, was arrested in Manila in March 2025 on an International Criminal Court warrant and taken to The Hague. Judges confirmed three counts of crimes against humanity in April 2026, covering killings during his time as Davao City mayor and as president. His trial opened on 30 November 2026 and he pleaded not guilty.",
+  "why": "Thousands of people were killed in his anti-drug campaign: more than 6,000 according to Philippine police, and up to 30,000 according to human rights groups (AP, Al Jazeera). It is the first ICC trial of a former Asian head of state, and a test of whether the court can try a former leader of a country that has left it.",
+  "next": "Prosecutors are due to start calling witnesses, and the first five are expected before the court's winter recess from 18 December, per GMA News. AP says the trial is expected to last many months."
+ },
+ "keyNumbers": [
+  {
+   "label": "Counts",
+   "value": "3",
+   "note": "crimes against humanity",
+   "hot": true
+  },
+  {
+   "label": "Victims in the charges",
+   "value": "78",
+   "note": "76 murders, 2 attempted"
+  },
+  {
+   "label": "Drug-war deaths",
+   "value": "6,000+ to 30,000",
+   "note": "police vs rights groups"
+  },
+  {
+   "label": "Planned witnesses",
+   "value": "70–100",
+   "note": "prosecution (AP)"
+  }
+ ],
+ "forYou": "The case is being watched by families of people killed in the Philippines' drug war, and by other countries weighing how far international courts can hold former leaders to account.",
+ "upcoming": [
+  {
+   "date": "2026-12-18",
+   "label": "18 Dec",
+   "text": "ICC winter recess begins; first prosecution witnesses expected before it (GMA News)"
+  }
+ ],
+ "next": "Prosecution witnesses through December and the months ahead; defence challenges over Duterte's health; any verdict is likely far off.",
+ "links": [],
+ "events": [
+  {
+   "date": "2025-03-11",
+   "dateLabel": "11 Mar 2025",
+   "phase": "law",
+   "key": true,
+   "title": "Duterte arrested in Manila on an ICC warrant and flown to The Hague",
+   "summary": "Police in Manila arrested former Philippine president Rodrigo Duterte on 11 March 2025 on an International Criminal Court (ICC) arrest warrant issued on 7 March, per Human Rights Watch and the Coalition for the ICC. He was handed over to the court on 12 March and first appeared before it on 14 March. The Philippines left the ICC in 2019, but the court keeps jurisdiction over crimes committed while the country was a member.",
+   "status": "Confirmed · ICC",
+   "sources": [
+    {
+     "name": "Coalition for the ICC",
+     "url": "https://www.coalitionfortheicc.org/news/philippines-icc-confirms-jurisdiction-and-charges-case-against-duterte",
+     "primary": true
+    },
+    {
+     "name": "Human Rights Watch",
+     "url": "https://www.hrw.org/news/2026/04/23/icc-court-sends-duterte-case-to-trial"
+    }
+   ],
+   "added": "2026-12-01"
+  },
+  {
+   "date": "2026-01-26",
+   "dateLabel": "26 Jan 2026",
+   "phase": "law",
+   "title": "Judges find Duterte fit to take part in proceedings",
+   "summary": "ICC judges rejected the defence argument that Duterte's health made him unfit to take part, relying on independent medical experts, per Al Jazeera and AP. His lawyer said the defence would seek to appeal. A hearing on whether to confirm the charges was held from 23 to 27 February; Duterte chose not to attend.",
+   "status": "Confirmed · ICC",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/1/26/icc-judges-find-former-philippine-president-duterte-fit-to-stand-trial",
+     "primary": true
+    },
+    {
+     "name": "AP via PBS",
+     "url": "https://www.pbs.org/newshour/world/icc-judges-say-former-philippine-president-rodrigo-duterte-is-fit-to-stand-trial"
+    }
+   ],
+   "added": "2026-12-01"
+  },
+  {
+   "date": "2026-04-23",
+   "dateLabel": "23 Apr 2026",
+   "phase": "law",
+   "key": true,
+   "title": "ICC confirms three counts of crimes against humanity and sends Duterte to trial",
+   "summary": "Pre-Trial Chamber I unanimously confirmed all three counts of crimes against humanity (murder and attempted murder) against Duterte, finding \"substantial grounds\" to believe he was responsible, per Al Jazeera and Human Rights Watch. The charges cover 1 November 2011 to 16 March 2019, when he was mayor of Davao City and then president, and involve 76 murders and 2 attempted murders. A day earlier the appeals judges upheld the court's jurisdiction. Duterte denies the charges and says he ordered police to kill only in self-defence, per Al Jazeera.",
+   "status": "Confirmed · ICC",
+   "numbers": [
+    {
+     "k": "Counts",
+     "v": "3"
+    },
+    {
+     "k": "Victims in the charges",
+     "v": "78 (76 murders, 2 attempted)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/4/23/icc-confirms-crimes-against-humanity-trial-of-ex-philippine-leader-duterte",
+     "primary": true
+    },
+    {
+     "name": "Human Rights Watch",
+     "url": "https://www.hrw.org/news/2026/04/23/icc-court-sends-duterte-case-to-trial"
+    },
+    {
+     "name": "Coalition for the ICC",
+     "url": "https://www.coalitionfortheicc.org/news/philippines-icc-confirms-jurisdiction-and-charges-case-against-duterte"
+    }
+   ],
+   "added": "2026-12-01"
+  },
+  {
+   "date": "2026-10-08",
+   "dateLabel": "8 Oct 2026",
+   "phase": "law",
+   "title": "Trial judges rule Duterte fit to stand trial and set 30 November start",
+   "summary": "Trial Chamber III ruled Duterte fit to stand trial, saying it was \"satisfied that the accused is able to effectively exercise his fair trial rights\", per Al Jazeera and Philstar. His defence had argued he suffered serious memory loss. The judges had refused his request for release in September.",
+   "status": "Confirmed · ICC",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/10/8/philippines-ex-president-duterte-fit-to-stand-trial-icc-rules",
+     "primary": true
+    },
+    {
+     "name": "Philstar",
+     "url": "https://www.philstar.com/headlines/2026/10/09/2562023/icc-rules-rodrigo-duterte-fit-stand-trial"
+    }
+   ],
+   "added": "2026-12-01"
+  },
+  {
+   "date": "2026-11-30",
+   "dateLabel": "30 Nov 2026",
+   "phase": "law",
+   "key": true,
+   "title": "Trial opens; Duterte pleads not guilty to all three counts",
+   "summary": "Duterte's trial opened at the ICC in The Hague on 30 November. \"I plead not guilty, your honor, to all the three charges,\" he said, per AP. Deputy prosecutor Nazhat Shameem Khan said he \"provided moral, logistical and financial support to the direct perpetrators\" and that the charges cover only a fraction of the deaths. The defence says the killings were not crimes against humanity. It is the first trial of a former Asian head of state at the ICC, per Democracy Now. The maximum sentence is life imprisonment. Prosecutors plan to call 70 to 100 witnesses, per AP, and 539 victims are taking part through lawyers, per GMA News.",
+   "status": "Confirmed · ICC (via AP)",
+   "numbers": [
+    {
+     "k": "Planned witnesses",
+     "v": "70–100 (AP)"
+    },
+    {
+     "k": "Victims taking part",
+     "v": "539 (GMA)"
+    },
+    {
+     "k": "Maximum sentence",
+     "v": "life"
+    }
+   ],
+   "differs": "GMA News says the prosecution is charging 56 incidents at trial; Human Rights Watch counted 49 incidents when the charges were confirmed. GMA put the planned witnesses at about 100, AP at 70 to 100.",
+   "sources": [
+    {
+     "name": "AP via Times of Israel",
+     "url": "https://www.timesofisrael.com/duterte-pleads-not-guilty-at-icc-as-crimes-against-humanity-trial-opens/",
+     "primary": true
+    },
+    {
+     "name": "GMA News",
+     "url": "https://www.gmanetwork.com/news/topstories/nation/1011161/live-updates-rodrigo-duterte-trial-at-icc-day-1-nov-30-2026/story/"
+    },
+    {
+     "name": "Democracy Now",
+     "url": "https://www.democracynow.org/2026/11/30/rodrigo_duterte_trial_icc"
+    }
+   ],
+   "added": "2026-12-01"
+  }
+ ]
+}

@@ -13,12 +13,12 @@
  "dek": "The results so far, the races still being counted, and what changes when the new Congress meets in January.",
  "seoTitle": "US midterm elections 2026: results timeline",
  "importance": 4,
- "status": "Counting continues",
+ "status": "Minnesota recount under way",
  "tone": "live",
  "big": "255",
  "delta": "House seats, Democrats",
  "bigLabel": "Democratic House seats won in AP's count as of 13 Nov, 1:16 pm IST, against 169 for Republicans. Counts may change.",
- "updated": "2026-11-25",
+ "updated": "2026-12-01",
  "glance": {
   "what": "Americans voted on 3 November for all 435 House seats and 35 Senate seats. As of 13 November, AP's count shows Democrats with 255 House seats won and Republicans with 169, and 55 Senate seats for Democrats (including 2 who caucus with them) against 44 for Republicans.",
   "why": "Congress writes US spending and trade laws and confirms judges and officials, so the result shapes the last two years of President Trump's term, including tariff fights that matter to Indian exporters.",
@@ -50,14 +50,14 @@
  "forYou": "For India, the result matters most through trade: tariffs, the unsigned India–US deal and sanctions on Russian oil all pass through Washington. Commerce ministry sources say the result will not affect the interim trade deal.",
  "upcoming": [
   {
-   "date": "2026-11-30",
-   "label": "30 Nov – 3 Dec",
-   "text": "Hand recount in Minnesota's 1st House district (dates per Yahoo News)"
-  },
-  {
    "date": "2026-12-01",
    "label": "1 Dec",
    "text": "Senate Democrats vote on their leader (secret ballot)"
+  },
+  {
+   "date": "2026-12-08",
+   "label": "8 Dec",
+   "text": "Minnesota canvassing board rules on challenged ballots and certifies the 1st district result (MPR News)"
   },
   {
    "date": "2026-12-12",
@@ -280,6 +280,36 @@
     }
    ],
    "added": "2026-11-25"
+  },
+  {
+   "date": "2026-11-30",
+   "dateLabel": "30 Nov 2026",
+   "phase": "world",
+   "title": "Hand recount begins in Minnesota's 1st House district",
+   "summary": "A hand recount of more than 326,000 ballots in 21 counties began on 30 November in Minnesota's 1st congressional district, where Democrat Jake Johnson led Republican Rep. Brad Finstad by 324 votes in the certified count, per MPR News. The recount is expected to run to Thursday, and the State Canvassing Board meets on 8 December to rule on challenged ballots and certify the result. Separately, Senate Democrats choose their leader by secret ballot on 1 December; Chuck Schumer is challenged by Chris Van Hollen, per The Washington Post.",
+   "status": "Confirmed · Minnesota election officials (via MPR News)",
+   "numbers": [
+    {
+     "k": "Ballots recounted",
+     "v": "326,000+"
+    },
+    {
+     "k": "Certified margin",
+     "v": "324 votes"
+    }
+   ],
+   "sources": [
+    {
+     "name": "MPR News",
+     "url": "https://www.mprnews.org/story/2026/11/30/recount-in-race-between-gop-rep-brad-finstad-and-democrat-jake-johnson-in-cd1",
+     "primary": true
+    },
+    {
+     "name": "Washington Post via Yahoo",
+     "url": "https://www.yahoo.com/news/politics/articles/schumer-van-hollen-face-off-163751912.html"
+    }
+   ],
+   "added": "2026-12-01"
   }
  ]
 }

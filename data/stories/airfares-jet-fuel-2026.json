@@ -9,29 +9,30 @@
   "Air India"
  ],
  "title": "Why flying costs more: jet fuel, surcharges and new fare rules",
- "dek": "Jet fuel has risen four months in a row, airlines have added fuel surcharges, and the government has given itself new powers over ticket prices from January.",
+ "dek": "Jet fuel rose four months in a row, then fell nearly 17% on 1 December. New rules let the government cap fares from January.",
  "seoTitle": "Airfares and jet fuel prices India 2026: timeline",
  "importance": 3,
- "status": "New fare rules from 1 Jan 2027",
+ "status": "Jet fuel cut 17% in December",
  "tone": "live",
- "big": "₹138.50",
- "delta": "per litre",
- "bigLabel": "Price of jet fuel (ATF) for domestic airlines in Delhi from 1 November 2026, after a fourth monthly rise in a row",
- "updated": "2026-11-14",
+ "big": "₹115.01",
+ "delta": "▼ ≈ ₹23.5/litre",
+ "bigLabel": "Price of jet fuel (ATF) for domestic airlines in Delhi from 1 December 2026, after a cut of nearly 17%, the first fall after four monthly rises",
+ "updated": "2026-12-01",
  "glance": {
-  "what": "Jet fuel, also called aviation turbine fuel or ATF, makes up roughly 35–40% of an airline's costs. Since the Strait of Hormuz closed, its price in India has kept climbing, and airlines have added fuel surcharges to tickets. On 2 November the government notified rules that let it cap fares in an \"extraordinary situation\".",
+  "what": "Jet fuel, also called aviation turbine fuel or ATF, makes up roughly 35–40% of an airline's costs. After the Strait of Hormuz closed, its price in India rose four months in a row and airlines added fuel surcharges to tickets. On 1 December it was cut by nearly 17%. On 2 November the government notified rules that let it cap fares in an \"extraordinary situation\".",
   "why": "Higher fuel costs mean higher fares and fewer flights. Airlines scheduled 2.6% fewer weekly flights in November than in October 2025, and domestic passenger numbers fell 6.5% year on year in September.",
-  "next": "Newspin has not yet found a report of the Supreme Court's 16 November hearing on high fares. Jet fuel prices are revised on the 1st of each month, and the new fare rules take effect on 1 January 2027."
+  "next": "Jet fuel prices are revised on the 1st of each month; whether airlines lower fuel surcharges after the December cut is not yet known. The new fare rules take effect on 1 January 2027. Newspin has not yet found a report of the Supreme Court's 16 November hearing on high fares."
  },
  "keyNumbers": [
   {
    "label": "Jet fuel, Delhi",
-   "value": "₹138.50/litre",
-   "note": "domestic airlines, from 1 Nov"
+   "value": "₹115.01/litre",
+   "note": "domestic airlines, from 1 Dec",
+   "hot": true
   },
   {
    "label": "Since April",
-   "value": "≈ +32%",
+   "value": "≈ +10%",
    "note": "from ₹104.93/litre on 1 Apr (our calculation)"
   },
   {
@@ -48,17 +49,12 @@
  "forYou": "Fuel surcharges are part of the ticket price, so compare the total fare, not the base fare. From 1 January 2027, airlines must show a full breakup: base fare, taxes, fees, cancellation charges and refund conditions. Booking early and avoiding festival dates is still the main way to pay less.",
  "upcoming": [
   {
-   "date": "2026-12-01",
-   "label": "1 Dec",
-   "text": "Monthly revision of jet fuel prices"
-  },
-  {
    "date": "2027-01-01",
    "label": "1 Jan 2027",
-   "text": "New airfare rules take effect"
+   "text": "New airfare rules take effect; monthly jet fuel price revision"
   }
  ],
- "next": "Jet fuel price revision on 1 December; new fare rules from 1 January 2027.",
+ "next": "New fare rules and the next jet fuel price revision, both on 1 January 2027.",
  "links": [
   "west-asia-oil",
   "rupee-slide-2026",
@@ -282,6 +278,47 @@
    ],
    "added": "2026-11-14",
    "key": true
+  },
+  {
+   "date": "2026-12-01",
+   "dateLabel": "1 Dec",
+   "phase": "travel",
+   "title": "Jet fuel cut by about ₹23.5 a litre, the first fall after four rises",
+   "summary": "Oil companies cut the price of jet fuel for domestic airlines in Delhi to ₹115.01 a litre from 1 December, down from ₹138.50, a fall of nearly 17%. It is the first cut after four monthly rises in a row. The price for international airlines also falls, to $1,030.10 per kilolitre (1,000 litres) from $1,217.58, Travel and Tour World reports. Cheaper fuel lowers airlines' costs; whether fares or fuel surcharges come down is up to the airlines.",
+   "status": "Official data · Oil companies",
+   "key": true,
+   "numbers": [
+    {
+     "k": "Delhi, domestic airlines",
+     "v": "₹115.01/litre"
+    },
+    {
+     "k": "Cut",
+     "v": "≈ ₹23.5/litre (≈ 17%)"
+    },
+    {
+     "k": "International airlines",
+     "v": "$1,030.10/kilolitre"
+    }
+   ],
+   "sources": [
+    {
+     "name": "PSU Watch",
+     "url": "https://psuwatch.com/newsupdates/atf-prices-cut-by-rs-235-per-litre-commercial-lpg-rates-hiked-by-rs-20",
+     "primary": true
+    },
+    {
+     "name": "Travel and Tour World",
+     "url": "https://www.travelandtourworld.com/news/article/indias-jet-fuel-price-reduction-raises-hopes-of-cheaper-flights-from-delhi-and-beyond/"
+    },
+    {
+     "name": "Earth News",
+     "url": "https://earthnews.in/atf-prices-slashed-by-rs-23-50-per-litre-commercial-lpg-cylinder-becomes-costlier-by-rs-20/"
+    }
+   ],
+   "differs": "PSU Watch and Earth News give the November price as ₹138.50 a litre and the cut as about ₹23.50; Travel and Tour World gives ₹1,38,588.06 per kilolitre (about ₹138.59 a litre) and a cut of ₹23.58.",
+   "added": "2026-12-01"
   }
- ]
+ ],
+ "deltaTone": "good"
 }

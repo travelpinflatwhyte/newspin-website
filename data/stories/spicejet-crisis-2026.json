@@ -12,12 +12,12 @@
  "dek": "How one of India's oldest budget airlines came to cancel one in five flights, what it owes, and how it plans to raise up to ₹5,500 crore.",
  "seoTitle": "SpiceJet crisis 2026: cancellations, dues, fundraising",
  "importance": 3,
- "status": "DGCA show-cause notice",
+ "status": "Cancellations continue",
  "tone": "hot",
  "big": "20.29%",
  "delta": "flights cancelled",
  "bigLabel": "Share of SpiceJet's scheduled domestic flights cancelled in September 2026, per DGCA data reported by Mint. The industry average was 1.15%.",
- "updated": "2026-11-26",
+ "updated": "2026-12-01",
  "glance": {
   "what": "SpiceJet has been cancelling about one in five of its flights since August, according to official data. No SpiceJet flight left Mumbai for more than 12 hours from the evening of 17 November, stranding hundreds of passengers. It is reported to be flying only six aircraft and just over 20 flights a day, and media reports say it is behind on payments to suppliers, aircraft lessors and staff. It has not published financial results since the December 2025 quarter.",
   "why": "Passengers face last-minute cancellations, long delays and slow refunds. The aviation minister said in September that the regulator was reviewing SpiceJet's operations and finances.",
@@ -536,6 +536,27 @@
     }
    ],
    "added": "2026-11-26"
+  },
+  {
+   "date": "2026-12-01",
+   "dateLabel": "1 Dec",
+   "phase": "policy",
+   "title": "Delhi Airport warns of SpiceJet cancellations",
+   "summary": "Delhi Airport said in a post on X on 1 December that some SpiceJet flights had been cancelled because of \"operational challenges\", IANS reports. It asked passengers to contact SpiceJet directly for the latest information. The advisory did not say how many flights or which routes were affected. One passenger told IANS his 5:40 am Delhi–Mumbai flight that day was cancelled. SpiceJet had not commented in the report.",
+   "status": "Stated · Delhi Airport",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "IANS via Punjab Kesari",
+     "url": "https://english.punjabkesari.com/business/delhi-airport-flags-spicejet-flight-cancellations-asks-flyers-to-check-status",
+     "primary": true
+    },
+    {
+     "name": "IANS via Social News XYZ",
+     "url": "https://www.socialnews.xyz/2026/12/01/delhi-airport-flags-spicejet-flight-cancellations-asks-flyers-to-check-status"
+    }
+   ],
+   "added": "2026-12-01"
   }
  ]
 }

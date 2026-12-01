@@ -10,11 +10,11 @@
     "M.K. Stalin",
     "Arjun Ram Meghwal"
   ],
-  "title": "More Lok Sabha seats and a women's quota: the delimitation bills, from defeat to a second try",
-  "dek": "A plan to enlarge the Lok Sabha and assemblies by half and add seats for women failed in April. A revised version was introduced on 30 November.",
+  "title": "More Lok Sabha seats and a women's quota: the delimitation bills, from defeat to Lok Sabha passage",
+  "dek": "A plan to enlarge the Lok Sabha and assemblies by half and add seats for women failed in April. A revised version passed the Lok Sabha on 1 December.",
   "seoTitle": "Delimitation bill 2026: Lok Sabha seats explained",
   "importance": 4,
-  "status": "Introduced; Lok Sabha vote reported for 1 Dec",
+  "status": "Passed by Lok Sabha 363–166; Rajya Sabha next",
   "tone": "hot",
   "big": "850",
   "delta": "proposed Lok Sabha maximum",
@@ -22,9 +22,9 @@
   "bigLabel": "Proposed maximum size of the Lok Sabha under the Constitution (132nd Amendment) Bill, up from the current limit of 550 (The Wire). The Lok Sabha has 543 seats now.",
   "updated": "2026-12-01",
   "glance": {
-    "what": "On 27 November the Union Cabinet approved two bills that would raise every state's number of Lok Sabha and assembly seats by 50% and bring in seats reserved for women. They replace a similar package that the Lok Sabha defeated on 17 April 2026, when it fell short of the two-thirds majority needed to change the Constitution. The DMK, which opposed the April bill, now backs the new one; the Congress-led INDIA bloc opposes it. The NCP (SP), part of that bloc, says it will state its position in the Lok Sabha.",
+    "what": "On 1 December the Lok Sabha passed revised bills that would raise every state's number of Lok Sabha and assembly seats by 50% and bring in seats reserved for women. The vote was 363 for and 166 against, above the two-thirds needed. A similar package failed on 17 April 2026, 298 to 230. The DMK and the NCP (SP), both in opposition, backed the new bills; Congress opposed them.",
     "why": "Delimitation decides how many MPs and MLAs each state gets and where constituency lines fall. Since 1976 each state's share of Lok Sabha seats has been frozen on 1971 population figures. Southern states, whose populations grew more slowly, have feared losing seats to northern states if seats were redrawn by today's population. Raising every state's seats by the same proportion keeps each state's share as it is. The bills would also bring in the one-third quota for women passed in 2023.",
-    "next": "The bills were introduced on 30 November. ETV Bharat reports the Lok Sabha vote is set for Tuesday, 1 December, at 4 pm; the Rajya Sabha sits from 2 December and the special sitting is due to end on 3 December. A constitutional amendment needs the support of two-thirds of members present and voting in each House. The government wants the women's quota in place before the 2029 Lok Sabha election."
+    "next": "The Rajya Sabha is due to take up the bills on 2 December; the special sitting is due to end on 3 December. There too the constitutional change needs two-thirds of members present and voting. It then needs approval from at least half the state legislatures. The government wants the women's quota in place before the 2029 Lok Sabha election."
   },
   "keyNumbers": [
     {
@@ -32,6 +32,11 @@
       "value": "850",
       "note": "now 550; 543 seats filled by election",
       "hot": true
+    },
+    {
+      "label": "Lok Sabha vote, 1 Dec",
+      "value": "363–166",
+      "note": "353 needed; passed"
     },
     {
       "label": "Seat increase per state",
@@ -46,23 +51,18 @@
     {
       "label": "April vote",
       "value": "298–230",
-      "note": "352 needed; bill defeated"
+      "note": "352 needed; failed"
     }
   ],
-  "forYou": "If the bills pass, your state would get more MPs and MLAs, and constituency boundaries would be redrawn, so your constituency may change. One in three seats would be reserved for women. Nothing changes for voters until a delimitation commission redraws the map.",
+  "forYou": "If the bills become law, your state would get more MPs and MLAs, and constituency boundaries would be redrawn, so your constituency may change. One in three seats would be reserved for women. Nothing changes for voters until a delimitation commission redraws the map.",
   "upcoming": [
-    {
-      "date": "2026-12-01",
-      "label": "1 Dec",
-      "text": "Lok Sabha vote reported for 4 pm (ETV Bharat)"
-    },
     {
       "date": "2026-12-02",
       "label": "2 Dec",
-      "text": "Rajya Sabha special sitting begins"
+      "text": "Rajya Sabha due to take up the bills"
     }
   ],
-  "next": "The Lok Sabha debate and the vote reported for 1 December; where the NCP (SP) and other undecided parties land; whether the government reaches a two-thirds majority this time.",
+  "next": "The Rajya Sabha vote, due from 2 December, where the government also needs two-thirds of members present and voting; then approval by at least half the state legislatures.",
   "links": [],
   "events": [
     {
@@ -311,7 +311,7 @@
       "dateLabel": "1 Dec 2026",
       "phase": "politics",
       "title": "Amit Shah closes the Lok Sabha debate and asks Congress to vote for the bills",
-      "summary": "Home Minister Amit Shah replied to the debate on 1 December, ahead of a vote scheduled for 4 pm. Monday's sitting ran to about 1 am, per ANI. Shah said \"Not a single Dalit or Adivasi in this country will lose a seat\" and that the government would not interfere in how constituencies are redrawn. He said each state's share of seats stays based on the 1971 Census until 2051, and that the change also needs approval from at least half the state legislatures. He asked Congress MP KC Venugopal to vote for the bills and thanked MK Stalin, Sharad Pawar, YS Jagan Mohan Reddy and K Chandrashekar Rao for their support. Rahul Gandhi had argued that a bigger House would help the BJP redraw the map, per ANI. Minister Piyush Goyal said the government had about 20 more votes than it needed, per ANI. The result of the vote had not been reported when this was written.",
+      "summary": "Home Minister Amit Shah replied to the debate on 1 December, ahead of a vote scheduled for 4 pm. Monday's sitting ran to about 1 am, per ANI. Shah said \"Not a single Dalit or Adivasi in this country will lose a seat\" and that the government would not interfere in how constituencies are redrawn. He said each state's share of seats stays based on the 1971 Census until 2051, and that the change also needs approval from at least half the state legislatures. He asked Congress MP KC Venugopal to vote for the bills and thanked MK Stalin, Sharad Pawar, YS Jagan Mohan Reddy and K Chandrashekar Rao for their support. Rahul Gandhi had argued that a bigger House would help the BJP redraw the map, per ANI. Minister Piyush Goyal said the government had about 20 more votes than it needed, per ANI.",
       "status": "Stated · Amit Shah",
       "differs": "Open Magazine (ANI) calls the main bill the Constitution (132nd Amendment) Bill; Wikipedia's page names the April bill the 131st Amendment Bill.",
       "sources": [
@@ -327,6 +327,58 @@
         {
           "name": "NationPress",
           "url": "https://www.nationpress.com/all/shah-no-govt-role-in-redrawing-constituencies"
+        }
+      ],
+      "added": "2026-12-01"
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "1 Dec 2026",
+      "phase": "politics",
+      "key": true,
+      "title": "Lok Sabha passes the delimitation bills, 363 to 166",
+      "summary": "The Lok Sabha passed the revised delimitation bills on the evening of 1 December, with 363 MPs voting for and 166 against, Speaker Om Birla announced, per ANI, Business Today and WION. Voting took place after 6 pm. Two-thirds of the 529 votes is 353, so the bills cleared the two-thirds mark that a change to the Constitution needs; Daily Jagran and Tupaki report the required majority was met. WION says the bills passed were the Constitution (132nd Amendment) Bill, the Delimitation (Second) Bill and a related bill for Union Territories. They would raise the Lok Sabha's maximum size to 850 and bring in one-third of seats for women. The DMK and the NCP (SP), both opposition parties, backed the bills; Congress voted against. In April a similar bill got 298 votes to 230 and failed. Before the vote, Rahul Gandhi said NCP (SP) MP Supriya Sule had told him she was being threatened; Sule replied, \"Rahul ji, That's not true,\" per Daily Excelsior. SP MP Dimple Yadav alleged that some opposition parties backed the bills under pressure from the CBI and ED; she gave no evidence in the reports. The bills now go to the Rajya Sabha, which is due to take them up on 2 December, and the constitutional change then needs approval from at least half the state legislatures.",
+      "status": "Confirmed · Lok Sabha (Speaker's announcement)",
+      "differs": "WION reports an electronic tally of 316 for and 148 against, with one abstention, before paper-slip votes were added; some headlines carried those figures. Daily Excelsior also reports one abstention; Business Today and The News Minute give 529 votes in total. Business Today and ANI name only the Delimitation (Second) Bill with the 363–166 count; WION and The News Minute say all three bills passed. No report read gives separate counts for each bill.",
+      "numbers": [
+        {
+          "k": "For",
+          "v": "363"
+        },
+        {
+          "k": "Against",
+          "v": "166"
+        },
+        {
+          "k": "Two-thirds of 529",
+          "v": "353"
+        },
+        {
+          "k": "April vote",
+          "v": "298–230 (failed)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/india/story/delimitation-bill-passed-in-lok-sabha-with-363-votes-in-favour-166-mps-vote-in-against-570585-2026-12-01",
+          "primary": true
+        },
+        {
+          "name": "WION",
+          "url": "https://www.wionews.com/india-news/lok-sabha-passes-3-key-bills-on-delimitation-women-s-quota-and-ut-amendments-1796129453414"
+        },
+        {
+          "name": "The News Minute",
+          "url": "https://www.thenewsminute.com/news/delimitation-bills-clear-lok-sabha-hurdle-head-to-rajya-sabha"
+        },
+        {
+          "name": "Daily Jagran (with ANI)",
+          "url": "https://www.thedailyjagran.com/india/news/delimitation-bill-passed-in-lok-sabha-voting-parliament-vote-count-bjp-congress-women-reservation-act-delimitation-commission-updates-10338346"
+        },
+        {
+          "name": "Daily Excelsior",
+          "url": "https://www.dailyexcelsior.com/constitution-132nd-amendment-bill-passed-with-363-votes-166-mps-voted-against-it"
         }
       ],
       "added": "2026-12-01"

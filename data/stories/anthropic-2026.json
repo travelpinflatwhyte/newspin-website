@@ -24,7 +24,7 @@
   "glance": {
     "what": "Anthropic released Claude 4 in May 2025, then a new top model every few months, adding a 'Mythos' tier above Opus in 2026. It filed publicly for an IPO in October and began marketing its shares on 10 November.",
     "why": "Claude is one of the leading AI assistants, especially for coding and business use, and Anthropic's listing is a test of how investors value AI labs.",
-    "next": "On 30 November Anthropic said it will delay pretraining its next model by at least six weeks, to January, for security and alignment work, and Amodei called for laws to slow the AI frontier. Its shares rose 15.9% that day and another 4% on 1 December, to a record $110.76. On 1 December AWS said businesses can now run Claude in their own data centres. UK MPs have asked for the unredacted METR report by 4 December, Claude-made proofs of the Riemann Hypothesis and of the VP ≠ VNP conjecture await human checking, and share lock-ups start to lift on 15 December."
+    "next": "On 30 November Anthropic said it will delay pretraining its next model by at least six weeks, to January, for security and alignment work, and Amodei called for laws to slow the AI frontier. The same day it published four papers on the maths behind post-quantum encryption, after online rumours that AI had broken RSA; the papers do not involve RSA, and cryptographers called the attack they describe far from practical. Its shares rose 15.9% that day and another 4% on 1 December, to a record $110.76. On 1 December AWS said businesses can now run Claude in their own data centres. UK MPs have asked for the unredacted METR report by 4 December, Claude-made proofs of the Riemann Hypothesis and of the VP ≠ VNP conjecture await human checking, and share lock-ups start to lift on 15 December."
   },
   "keyNumbers": [
     {
@@ -1033,6 +1033,33 @@
       ],
       "link": "us-markets-daily",
       "added": "2026-12-01"
+    },
+    {
+      "date": "2026-11-30",
+      "dateLabel": "30 Nov 2026",
+      "phase": "tech",
+      "title": "Anthropic publishes four maths papers on post-quantum encryption after rumours that AI had broken RSA",
+      "summary": "Anthropic published four research papers on lattice mathematics, which underpins the new 'post-quantum' encryption standards ML-KEM and ML-DSA that are meant to stay safe even against future quantum computers. The main paper, produced with an internal Claude model, describes a theoretical quantum attack that is faster than earlier methods only in certain cases; Anthropic said that for real-world key sizes it is 'still dramatically slower than the methods that already exist'. The papers do not involve RSA, the older encryption widely used online. They followed days of social-media speculation that an AI lab had broken RSA, which Elon Musk amplified by saying he had heard it 'from a few people'. A newly formed group of cryptographers, the Cryptography Incident Review Group, called the computing power the attack needs 'galactic' and advised organisations to keep moving to post-quantum encryption. Some researchers criticised how the release was communicated. For ordinary users, nothing changes: the reported findings do not affect the encryption used today.",
+      "status": "Confirmed · Anthropic (via BleepingComputer, SecurityWeek)",
+      "numbers": [
+        {
+          "k": "Papers",
+          "v": "4"
+        }
+      ],
+      "differs": "BleepingComputer says Anthropic shared its findings with independent cryptographers on 16 November and with the US government before release; SecurityWeek does not report the briefings.",
+      "sources": [
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc",
+          "primary": true
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/"
+        }
+      ],
+      "added": "2026-12-02"
     },
     {
       "date": "2026-12-01",

@@ -21,16 +21,16 @@
   "dek": "SpaceX won US approval for up to a million data-centre satellites, while Starlink still waits to launch in India and faces disputes in Ukraine and South Africa.",
   "seoTitle": "Starlink 2026: million satellites, India launch",
   "importance": 4,
-  "status": "Iran calls seized Starlink kit \"spoils of war\"",
+  "status": "No Falcon 9 Starlink launch in November, a first since 2022",
   "tone": "hot",
   "big": "1 million",
   "delta": "approved 25 Nov",
   "deltaTone": "neutral",
   "bigLabel": "Data-centre satellites the FCC has allowed SpaceX to launch, by 2040",
-  "updated": "2026-12-01",
-  "heroTitle": "Iran calls seized Starlink kit \"lawful spoils of war\" after SpaceX denies Iran used it",
-  "heroDek": "SpaceX has demanded a retraction of a Washington Post report that Iran used Starlink in the war; the Pentagon says it knows of no such report. In India, Starlink is licensed but still waiting for spectrum and security clearance.",
-  "heroAsOf": "2026-12-01",
+  "updated": "2026-12-02",
+  "heroTitle": "SpaceX goes a month without a Falcon 9 Starlink launch as it moves to Starship",
+  "heroDek": "No Starlink satellites flew on Falcon 9 in November, the first such month since 2022. SpaceX is still disputing a Washington Post report that Iran used Starlink in the war. In India, Starlink is licensed but still waiting for spectrum and security clearance.",
+  "heroAsOf": "2026-12-02",
   "glance": {
     "what": "Starlink is SpaceX's satellite internet service, with over 11,100 satellites in low Earth orbit and 13.6 million home subscribers. On 25 November the US Federal Communications Commission (FCC) approved a separate SpaceX plan for up to 1,000,000 satellites that would work as data centres for AI in orbit. In India, Starlink got its licence in June 2025 but has not launched.",
     "why": "Starlink can bring internet to villages and remote areas that cables and towers do not reach. A million more satellites would crowd orbit; astronomers say they would spoil the night sky and telescope images. In Ukraine, the army relies on the service for drones and communications.",
@@ -44,9 +44,9 @@
       "hot": true
     },
     {
-      "label": "Starlink satellites in orbit",
-      "value": "11,100+",
-      "note": "SpaceX, Oct 2026"
+      "label": "Working Starlink satellites",
+      "value": "~11,200",
+      "note": "Space.com, 1 Dec 2026"
     },
     {
       "label": "Home subscribers",
@@ -741,6 +741,37 @@
         }
       ],
       "added": "2026-12-01"
+    },
+    {
+      "date": "2026-11-30",
+      "dateLabel": "November 2026",
+      "phase": "tech",
+      "title": "SpaceX goes a month without a Falcon 9 Starlink launch for the first time since 2022",
+      "summary": "SpaceX did not launch any Starlink satellites on its Falcon 9 rocket in November, the first month without one since November 2022, per Space.com and Teslarati. Falcon 9 still flew six US national security missions and a cargo flight to the International Space Station. SpaceX stopped Falcon 9 Starlink launches from Florida in August and is moving its newer, larger V3 satellites to Starship, which has carried 52 of them so far. SpaceX has not commented on the gap. Starlink has nearly 11,200 working satellites, about 65% of the active satellites in orbit, from more than 13,000 launched.",
+      "status": "Reported · Space.com, Teslarati",
+      "numbers": [
+        {
+          "k": "Falcon 9 Starlink launches, 2026",
+          "v": "85 of 125 flights"
+        },
+        {
+          "k": "Working Starlink satellites",
+          "v": "nearly 11,200"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Space.com",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/a-vision-of-the-future-spacex-goes-a-full-month-without-a-falcon-9-starlink-launch",
+          "primary": true
+        },
+        {
+          "name": "Teslarati",
+          "url": "https://www.teslarati.com/spacex-first-month-without-falcon-9-starlink-launch-in-four-years/"
+        }
+      ],
+      "link": "spacex-starship",
+      "added": "2026-12-02"
     }
   ]
 }

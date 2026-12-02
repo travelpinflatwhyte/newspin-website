@@ -12,17 +12,17 @@
   "dek": "Russian missiles have landed in Poland, Estonia is closing its border, Denmark has expelled a Russian diplomat, and Ukraine's war is reaching ships far from the front.",
   "seoTitle": "Russia and NATO's eastern flank: timeline",
   "importance": 4,
-  "status": "Estonia closes its road border with Russia",
+  "status": "NATO split on downing missiles over Ukraine",
   "tone": "live",
   "big": "3",
   "delta": "Russian missiles in Poland, 20 Nov",
   "deltaTone": "neutral",
   "bigLabel": "Kh-101 cruise missiles that came down in south-east Poland during a Russian attack on Ukraine on 20 November, per Polish prosecutors. No one was hurt.",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "glance": {
     "what": "A run of incidents linked to Russia has hit NATO and EU countries. Russian missiles came down in Poland in July and again on 20 November. Estonia blames Russian military intelligence for an arson attempt and is closing its road border with Russia. Denmark expelled Russia's defence attaché over an alleged murder plot. Ukraine says it hit a Russian warship in a Libyan port.",
     "why": "NATO's 32 members have promised to treat an attack on one as an attack on all. Each incident tests how the alliance responds without being drawn into the war. Border closures, air-raid alerts and expulsions also affect travel and trade in the region.",
-    "next": "Estonia closed its road crossings with Russia on 30 November for at least six months; its interior minister said they would reopen only if Russia ends its aggression. Poland plans a no-fly zone along its eastern border, hopefully by late December or early January, and wants NATO to do the same along the eastern flank. NATO has sent an early-warning radar plane (AWACS) to Poland."
+    "next": "Estonia closed its road crossings with Russia on 30 November for at least six months; its interior minister said they would reopen only if Russia ends its aggression. Poland plans a no-fly zone along its eastern border, hopefully by late December or early January, and wants NATO to do the same along the eastern flank. NATO has sent an early-warning radar plane (AWACS) to Poland. On 1 December NATO chief Mark Rutte said allies have no consensus on shooting down Russian missiles over Ukraine, but more NATO assets for Poland are being examined."
   },
   "keyNumbers": [
     {
@@ -39,7 +39,7 @@
     {
       "label": "Estonia–Russia road crossings",
       "value": "3",
-      "note": "closing from 1 Dec"
+      "note": "closed 30 Nov, for 6+ months"
     },
     {
       "label": "Libya port strike",
@@ -49,7 +49,7 @@
   ],
   "forYou": "For most readers in India nothing changes directly. A wider conflict in Europe could push up oil and gas prices and disrupt flights over the region; Estonia's border closure affects travellers between the Baltics and Russia.",
   "upcoming": [],
-  "next": "Poland's planned no-fly zone and whether NATO backs it; Russia's response to Estonia's border closure.",
+  "next": "What NATO foreign ministers agree in Brussels; Poland's planned no-fly zone; any extra NATO deployments to Poland; Russia's response to Estonia's border closure.",
   "links": [
     "ukraine-peace-talks-2026",
     "west-asia-oil"
@@ -314,6 +314,34 @@
         }
       ],
       "added": "2026-12-01"
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "1 Dec 2026",
+      "phase": "world",
+      "title": "Rutte says NATO has no consensus on shooting down Russian missiles over Ukraine; Polish jets intercept a Russian spy plane",
+      "summary": "NATO Secretary-General Mark Rutte said \"there is no consensus\" in the alliance on Poland's idea of shooting down Russian missiles over Ukraine, per AP and TASS. NATO decides by unanimity, so joint action is unlikely, AP says. Rutte said NATO's top commander is \"examining the deployment of additional assets\" after the 20 November missile incident, and a senior US official said Washington is \"in discussion with the Poles\". NATO foreign ministers are meeting in Brussels. The same day two Polish jets intercepted a Russian Il-20 surveillance plane over the Baltic Sea, about 50 km north of Ustka, in international waters; it turned back without entering Polish airspace. Defence Minister Władysław Kosiniak-Kamysz said it had its transponder off and no flight plan and \"posed a threat to civil aviation safety\", per the Kyiv Independent and TVP World.",
+      "status": "Stated · Rutte; Stated · Polish defence minister",
+      "sources": [
+        {
+          "name": "AP via La Nación",
+          "url": "https://www.lanacion.com.ar/usa/russian-missile-incident-in-poland-poses-a-new-challenge-to-nato-as-allies-mull-how-to-respond-nid01122026/",
+          "primary": true
+        },
+        {
+          "name": "TASS",
+          "url": "https://tass.com/world/2227651"
+        },
+        {
+          "name": "Kyiv Independent via Yahoo News",
+          "url": "https://www.yahoo.com/news/world/articles/polish-jets-intercept-russian-plane-233924723.html"
+        },
+        {
+          "name": "TVP World",
+          "url": "https://tvpworld.com/96813684/polish-fighter-jets-intercept-russian-spy-plane-over-baltic-sea"
+        }
+      ],
+      "added": "2026-12-02"
     }
   ]
 }

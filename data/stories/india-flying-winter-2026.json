@@ -14,7 +14,7 @@
   "big": "6 hrs",
   "delta": "Mumbai shut 19 Nov",
   "bigLabel": "Both runways at Mumbai airport close from 11 am to 5 pm on Thursday 19 November for annual maintenance, says the airport operator",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "glance": {
     "what": "Winter is the hardest season for flying in north India. Smog and fog cut visibility, and airports switch to slower low-visibility procedures. Delhi's airport used them for the first time this season on Diwali night, and close to half of its departures were delayed the next day.",
     "why": "Delays at Delhi spread across the country because so many flights pass through it. Mumbai, India's second-busiest airport, will also stop all flights for six hours on 19 November for runway repairs after the monsoon.",
@@ -280,6 +280,40 @@
         }
       ],
       "added": "2026-12-01"
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "1 Dec 2026",
+      "phase": "world",
+      "title": "Low visibility cancels 22 flights at Srinagar a day after the runway closure",
+      "summary": "Srinagar airport cancelled 22 flights on Tuesday, 1 December, because of low visibility, a day after its runway was shut for repairs, Kashmir Observer and Kashmir Despatch report. An Airports Authority of India official told PTI that 39 flights operated, 19 arrivals and 20 departures, while 11 arrivals and 11 departures were cancelled and four incoming flights were diverted. The official said weather stayed below the standard needed for safe flying. Passengers flying to Srinagar in winter should check flight status before leaving for the airport.",
+      "status": "Stated · AAI official (via PTI)",
+      "numbers": [
+        {
+          "k": "Cancelled",
+          "v": "22"
+        },
+        {
+          "k": "Operated",
+          "v": "39"
+        },
+        {
+          "k": "Diverted",
+          "v": "4"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Kashmir Observer (PTI)",
+          "url": "https://kashmirobserver.net/2026/12/01/srinagar-airport-resumes-limited-ops-22-flights-cancelled/",
+          "primary": true
+        },
+        {
+          "name": "Kashmir Despatch",
+          "url": "https://kashmirdespatch.com/22-flights-cancelled-several-diverted-as-bad-weather-disrupts-srinagar-airport-operations/"
+        }
+      ],
+      "added": "2026-12-02"
     }
   ]
 }

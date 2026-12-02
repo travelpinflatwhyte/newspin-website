@@ -12,10 +12,10 @@
   "importance": 4,
   "status": "Updated with each release",
   "tone": "live",
-  "big": "44",
+  "big": "45",
   "delta": "releases tracked",
   "bigLabel": "Major model launches from the leading AI companies since January 2025",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "glance": {
     "what": "Since January 2025, the leading labs have released a major model roughly every two weeks. OpenAI moved from GPT-4.5 to GPT-6, Anthropic from Claude 4 to Fable 5.2, Google from Gemini 3 to Gemini 4, Meta from Llama to Muse, and Chinese labs closed much of the gap with open models.",
     "why": "Each release changes which AI tools are best and cheapest for writing, coding, search and work. Launches often land within days of each other as companies compete.",
@@ -1029,6 +1029,36 @@
       ],
       "link": "china-ai-labs",
       "added": "2026-12-01"
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "1 Dec 2026",
+      "phase": "ai",
+      "title": "Amazon: Ergo",
+      "summary": "Amazon's first open-weight model, built for coding and office tasks that AI agents carry out on their own. It has 1.1 trillion parameters, of which 55 billion are used at a time. Anyone can run, modify and share it free under Amazon's own licence; on Amazon's cloud it costs $1 per million input tokens and $3 per million output tokens. Amazon says it generates over 400 tokens a second on its new Trainium3 chips but gave no benchmark scores.",
+      "status": "Released",
+      "numbers": [
+        {
+          "k": "Parameters",
+          "v": "1.1 tn total, 55 bn active"
+        },
+        {
+          "k": "Price",
+          "v": "$1 / $3 per M tokens"
+        }
+      ],
+      "sources": [
+        {
+          "name": "ITPro",
+          "url": "https://www.itpro.com/artificial-intelligence/generative-ai/aws-unveils-amazon-ergo-a-new-open-weight-ai-model-for-agentic-coding-tasks",
+          "primary": true
+        },
+        {
+          "name": "Reuters via WTBX",
+          "url": "https://wtbx.com/2026/12/01/amazon-unveils-new-open-weight-ai-model-faster-chip-at-annual-conference/"
+        }
+      ],
+      "added": "2026-12-02"
     }
   ],
   "order": "desc"

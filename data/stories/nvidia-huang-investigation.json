@@ -14,31 +14,31 @@
   "Nvidia"
  ],
  "title": "Jensen Huang resigns, then returns: how the Nvidia espionage reports unfolded",
- "dek": "A report that Nvidia's founder was targeted by Chinese intelligence led to a board inquiry, his resignation, a share slide, regulator inquiries and, 11 days later, his reinstatement.",
+ "dek": "A report that Nvidia's founder was targeted by Chinese intelligence led to his resignation, a share slide, regulator inquiries and, 11 days later, his return.",
  "seoTitle": "Jensen Huang reinstated as Nvidia CEO: timeline",
  "importance": 4,
- "status": "Huang to be questioned under oath; Intelligence Committee drops out",
+ "status": "Huang questioned under oath; Senate hearing on 3 December",
  "tone": "hot",
- "big": "$150.49",
- "delta": "▲ 0.80% on 27 Nov",
- "bigLabel": "Nvidia share price at the close on 27 November, a half-day session (BigGo Finance, Motley Fool), after falls on 24 and 25 November that followed the 31% jump on Huang's return",
- "updated": "2026-12-01",
+ "big": "$156.67",
+ "delta": "▲ 2.70% on 1 Dec",
+ "bigLabel": "Nvidia share price at the close on 1 December, the day Huang was questioned by House committees (The Company Chronicle, The Motley Fool)",
+ "updated": "2026-12-02",
  "glance": {
-  "what": "Nvidia's board unanimously reinstated Jensen Huang as CEO on 23 November, 11 days after he resigned. He left after The New York Times reported that US intelligence found he had a close relationship with a Megaspeed executive they concluded was working for Beijing, and a second relationship, with a senior Nvidia executive, was reported. Since then California's attorney general has subpoenaed Nvidia, Reuters and the Times have reported an SEC inquiry into its accounting, and the US has put Megaspeed and six other companies on its trade blacklist. Reuters reported on 25 November that the Justice Department never opened a formal investigation into Huang himself. The Washington Post reported that Pentagon leaders discussed using a wartime law as leverage on Nvidia's board; the Pentagon denies it. On 27 November Bloomberg reported that Nvidia Blackwell servers had turned up at a Shanghai data centre linked to Megaspeed; how they got there is not clear.",
+  "what": "Nvidia's board unanimously reinstated Jensen Huang as CEO on 23 November, 11 days after he resigned. He left after The New York Times reported that US intelligence found he had a close relationship with a Megaspeed executive they concluded was working for Beijing, and a second relationship, with a senior Nvidia executive, was reported. Since then California's attorney general has subpoenaed Nvidia, Reuters and the Times have reported an SEC inquiry into its accounting, and the US has put Megaspeed and six other companies on its trade blacklist. Reuters reported on 25 November that the Justice Department never opened a formal investigation into Huang himself. The Washington Post reported that Pentagon leaders discussed using a wartime law as leverage on Nvidia's board; the Pentagon denies it. On 27 November Bloomberg reported that Nvidia Blackwell servers had turned up at a Shanghai data centre linked to Megaspeed; how they got there is not clear. On 1 December Huang told two House committees under oath that he did not believe he had passed on secrets, and Semafor reported that Trump is considering a government stake in Nvidia.",
   "why": "Nvidia makes the chips behind most of the world's AI and is one of the most valuable companies on earth. The board says senior US officials told it Huang's return poses no national security risk, but it has not named them, and several investigations are still open.",
-  "next": "Huang is due to be questioned under oath behind closed doors by House committees on 1 December, without the Intelligence Committee, which pulled out. Nvidia's general counsel follows on 2 December and a public Senate Banking Committee hearing with Huang is set for 3 December. The board's own investigation continues."
+  "next": "Nvidia's general counsel faces the same House committees on 2 December, and a transcript of Huang's interview may be released. A public Senate Banking Committee hearing with Huang is set for 3 December. The board's own investigation continues."
  },
  "keyNumbers": [
   {
-   "label": "Shares, 27 Nov",
-   "value": "$150.49",
-   "note": "+0.80%",
+   "label": "Shares, 1 Dec",
+   "value": "$156.67",
+   "note": "+2.70%",
    "hot": true
   },
   {
-   "label": "Shares, 25 Nov",
-   "value": "$149.30",
-   "note": "−3.91%"
+   "label": "Shares, 27 Nov",
+   "value": "$150.49",
+   "note": "+0.80%"
   },
   {
    "label": "Firms blacklisted",
@@ -59,11 +59,6 @@
  "forYou": "If you hold Nvidia shares or tech funds, expect sharp swings while the investigations continue. No outlet has reported that Huang broke any law or that Nvidia secrets were lost; the espionage claims are allegations that China denies, and the board has not published findings. This is information, not investment advice.",
  "upcoming": [
   {
-   "date": "2026-12-01",
-   "label": "1 Dec",
-   "text": "Huang's closed-door interview with three House committees (per Axios)"
-  },
-  {
    "date": "2026-12-02",
    "label": "2 Dec",
    "text": "Nvidia general counsel Tim Teter's interview"
@@ -74,7 +69,7 @@
    "text": "Senate Banking Committee public hearing with Huang (reported)"
   }
  ],
- "next": "Huang's closed-door interview with House committees on 1 December; general counsel Tim Teter's on 2 December; a Senate Banking Committee hearing reported for 3 December; the board committee's investigation; inquiries by the SEC (reported), California's attorney general and Congress.",
+ "next": "General counsel Tim Teter's closed-door interview on 2 December; the transcript of Huang's interview; a public Senate Banking Committee hearing with Huang on 3 December; the board committee's investigation; inquiries by the SEC (reported), California's attorney general and Congress.",
  "links": [
   "india-us-trade-deal",
   "apple-story"
@@ -1265,10 +1260,81 @@
     }
    ],
    "added": "2026-12-01"
+  },
+  {
+   "date": "2026-12-01",
+   "dateLabel": "1 Dec 2026",
+   "phase": "policy",
+   "key": true,
+   "title": "Under oath, Huang tells House panels he does not believe he passed on secrets",
+   "summary": "Jensen Huang sat for a closed-door, transcribed interview under oath with leaders of the House Foreign Affairs Committee and the House Select Committee on China, per Decrypt and AP. The House Intelligence Committee did not take part. In his opening statement Huang said Nvidia \"has complied with all applicable export control and national security laws\", per CBS News. He said he did not believe the Megaspeed executive he had a relationship with was a Chinese spy, that the US government never gave him a \"defensive briefing\" about her, and that he did not believe he gave her sensitive or confidential information. He said he made \"serious mistakes\" in his personal life and was \"deeply sorry\". Foreign Affairs chair Brian Mast said: \"if he's not truthful to us, then there will be repercussions for that.\" House Democratic leader Hakeem Jeffries called the closed-door format \"obstruction\". Mast said a transcript could be out about 24 hours after the interview ends. What Huang said under questioning had not been reported when this was written.",
+   "status": "Stated · Huang (opening statement, under oath)",
+   "numbers": [
+    {
+     "k": "House committees present",
+     "v": "2"
+    }
+   ],
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/",
+     "primary": true
+    },
+    {
+     "name": "AP via PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/nvidias-jensen-huang-appears-for-questioning-on-capitol-hill"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/384379/nvidia-jensen-huang-congress-didnt-believe-alice-huang-was-chinese-spy"
+    },
+    {
+     "name": "CBS News live updates",
+     "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/"
+    }
+   ],
+   "added": "2026-12-02"
+  },
+  {
+   "date": "2026-12-01",
+   "dateLabel": "1 Dec 2026",
+   "phase": "market",
+   "title": "Semafor: Trump is seriously considering a government stake in Nvidia; shares rise 2.7%",
+   "summary": "Semafor reported, citing senior White House officials and advisers, that President Trump is considering a US government stake in Nvidia, per CBS News and IBTimes. No size was reported, and the administration has not announced a plan. The White House pointed to a CNBC interview on 23 November in which Trump said he would have \"loved\" to take a stake but worried about legal problems, including insider-trading claims, per CBS News. Trump holds tens of millions of dollars in Nvidia shares, according to his financial disclosures; a White House spokesman said his investments are \"independently managed by third-party financial institutions\". Governance experts told CBS News a stake could raise conflict-of-interest concerns. Nvidia did not immediately comment. Nvidia shares closed up 2.70% at $156.67, per The Company Chronicle and The Motley Fool's price data.",
+   "status": "Reported · Semafor",
+   "numbers": [
+    {
+     "k": "Nvidia shares, 1 Dec",
+     "v": "$156.67 (+2.70%)"
+    }
+   ],
+   "differs": "Vista Partners said Nvidia rose \"more than 3%\" and linked the gain to Huang's testimony; IBTimes gave a rise of over 3% at 10:17 am, during trading.",
+   "sources": [
+    {
+     "name": "CBS News via AOL",
+     "url": "https://www.aol.com/articles/trump-eyes-nvidia-stake-amid-214949000.html",
+     "primary": true
+    },
+    {
+     "name": "IBTimes via Yahoo Finance",
+     "url": "https://sg.finance.yahoo.com/news/trump-admin-reportedly-considering-acquiring-152338962.html"
+    },
+    {
+     "name": "Semafor",
+     "url": "https://www.semafor.com/article/12/01/2026/trump-serious-about-nvidia-stake-as-white-house-monitors-huang"
+    },
+    {
+     "name": "The Company Chronicle (share price)",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-0-8-percent-nasdaq-1-3-percent-10-year-yield-tops-5-percent-december-1-2026"
+    }
+   ],
+   "link": "us-markets-daily",
+   "added": "2026-12-02"
   }
  ],
- "heroTitle": "Huang faces House questions under oath on 1 December, without the Intelligence Committee",
- "heroDek": "The House Intelligence Committee pulled out of the closed-door session on 30 November, saying it will focus on classified matters. Nvidia announced tighter export-control checks the same day. A public Senate Banking hearing follows on 3 December.",
- "heroAsOf": "2026-12-01",
+ "heroTitle": "Under oath, Huang tells House panels he does not believe he passed on secrets",
+ "heroDek": "In a closed-door interview on 1 December he said Nvidia has obeyed export laws and apologised for his personal conduct. Semafor reports Trump is weighing a government stake in Nvidia. A public Senate hearing follows on 3 December.",
+ "heroAsOf": "2026-12-02",
  "deltaTone": "neutral"
 }

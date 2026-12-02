@@ -10,48 +10,48 @@
   "dek": "How the S&P 500, Dow and Nasdaq opened and closed each trading day, the gap at the open, and the reasons reporters gave. Dates are US dates; the close comes at 2:30 am IST.",
   "seoTitle": "S&P 500, Dow and Nasdaq today: open, close and gap, day by day",
   "importance": 4,
-  "status": "Nasdaq up 1.4% on AI rebound; November still a losing month",
+  "status": "Chip shares lift the Nasdaq 1.3%; oil and bond yields jump",
   "tone": "live",
-  "big": "7,344.73",
-  "delta": "▲ 0.65%",
-  "bigLabel": "S&P 500 close on Monday 30 Nov (US time), per AP and Yahoo Finance",
-  "updated": "2026-12-01",
+  "big": "7,404.20",
+  "delta": "▲ 0.81%",
+  "bigLabel": "S&P 500 close on Tuesday 1 Dec (US time), per The Motley Fool and Vista Partners",
+  "updated": "2026-12-02",
   "market": {
     "index": "S&P 500",
     "second": "Dow and Nasdaq",
     "tz": "US time; closes 2:30 am IST"
   },
   "glance": {
-    "what": "The S&P 500 rose 0.65% to 7,344.73 on Monday 30 November as AI and chip shares extended their rebound; the Nasdaq gained 1.45% and the Dow 0.10% to 50,823.73. The week before, the S&P 500 rose 5.60%, its best week in 19 months per The Motley Fool. All three indexes still fell over November, per Yahoo Finance.",
+    "what": "The S&P 500 rose 0.81% to 7,404.20 on Tuesday 1 December as chip and AI shares rose again; the Nasdaq gained 1.31% and the Dow 0.22% to 50,935.33. Oil jumped about 4.6% and the 10-year Treasury yield rose back above 5%. All three indexes fell over November, per Yahoo Finance.",
     "why": "Doubts about AI spending, new US tariff proposals and expectations of a Fed rate rise in December are weighing on tech shares. Big US moves often set the tone for Indian markets the next trading day.",
-    "next": "November jobs data is due on Friday 4 December. Most of Wall Street expects the Fed to resume raising rates at its meeting next week, per AP."
+    "next": "November jobs data is due on Friday 4 December. Traders expect the Fed to raise rates at its meeting on 9 December."
   },
   "keyNumbers": [
     {
-      "label": "S&P 500, 30 Nov",
-      "value": "7,344.73",
-      "note": "+0.65%",
+      "label": "S&P 500, 1 Dec",
+      "value": "7,404.20",
+      "note": "+0.81%",
       "hot": true
     },
     {
       "label": "Dow",
-      "value": "50,823.73",
-      "note": "+0.10%"
+      "value": "50,935.33",
+      "note": "+0.22%"
     },
     {
       "label": "Nasdaq",
-      "value": "24,479.21",
-      "note": "+1.45%"
+      "value": "24,800.05",
+      "note": "+1.31%"
     },
     {
       "label": "10-year yield",
-      "value": "4.94%",
-      "note": "unchanged (AP)"
+      "value": "5.05%",
+      "note": "4.93% per Motley Fool"
     }
   ],
   "forYou": "Indian IT companies earn much of their money in the US, and foreign investors move money between the two markets, so a sharp Wall Street fall often shows up in Indian shares the next morning. This is information, not investment advice.",
   "upcoming": [],
-  "next": "Next session: Tuesday 1 December. US jobs data on Friday 4 December, then the Fed's December meeting, where most traders expect a rate rise.",
+  "next": "Next session: Wednesday 2 December. US jobs data on Friday 4 December, then the Fed's meeting on 9 December, where most traders expect a rate rise.",
   "links": [
     "india-markets-daily",
     "nvidia-huang-investigation",
@@ -752,6 +752,66 @@
       ],
       "link": "anthropic-2026",
       "added": "2026-12-01"
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "1 Dec 2026",
+      "phase": "market",
+      "title": "Chip shares lead a rise to start December; oil and the 10-year bond yield jump",
+      "summary": "The S&P 500 rose 0.81% to 7,404.20 on Tuesday, per The Motley Fool and Vista Partners. The Nasdaq gained 1.31% to 24,800.05 and the Dow 0.22% to 50,935.33. Chip and AI shares led: a fund that tracks chip stocks rose 3.99%, per The Company Chronicle. Nvidia rose 2.70% to $156.67 as its CEO Jensen Huang was questioned by House committees and Semafor reported that President Trump is considering a government stake in the company. Anthropic rose 4.05% to $110.76, per Vista Partners. US crude oil jumped 4.6% to $86.20 a barrel after Iran's parliament speaker threatened attacks on Gulf oil shipping, per The Company Chronicle citing OilPrice.com. The 10-year Treasury yield climbed back above 5%, which Vista Partners said held the rise back. New data showed US factories growing, with the ISM manufacturing index at 55.4 in November, and 7.74 million job openings in October, per The Motley Fool. Traders put the chance of a 0.25-point Fed rate rise at the 9 December meeting at 95%, per Robinhood prediction markets cited by The Company Chronicle. Reports did not give opening levels, so this day has no gap figure.",
+      "status": "Market data · The Motley Fool, Vista Partners, AP (via The Library)",
+      "numbers": [
+        {
+          "k": "S&P 500",
+          "v": "7,404.20 (+59.47, +0.81%)"
+        },
+        {
+          "k": "Dow",
+          "v": "50,935.33 (+111.60, +0.22%)"
+        },
+        {
+          "k": "Nasdaq",
+          "v": "24,800.05 (+320.84, +1.31%)"
+        },
+        {
+          "k": "10-year yield",
+          "v": "5.05%"
+        },
+        {
+          "k": "US crude",
+          "v": "$86.20 (+4.6%)"
+        },
+        {
+          "k": "Nvidia",
+          "v": "$156.67 (+2.70%)"
+        }
+      ],
+      "differs": "The Motley Fool gives the 10-year yield as 4.93%; Vista Partners and The Company Chronicle give 5.05%. The Motley Fool's text puts the S&P 500's rise at 0.83% and 247 Wall St gives its close as 7,402.42 (+0.79%); the closing level and points gain are the same in the other reports. US crude's close is $86.20 per The Company Chronicle, $86.30 per Vista Partners and $86.11 per Reuters as cited by The Library. Reports give different reasons for oil's jump: Iranian threats to Gulf shipping (The Company Chronicle), supply worries around the Strait of Hormuz (The Library) and Saudi–Houthi tensions (Vista Partners).",
+      "sources": [
+        {
+          "name": "The Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/",
+          "primary": true
+        },
+        {
+          "name": "Vista Partners",
+          "url": "https://vistapglobal.com/wall-street-opens-december-higher-as-ai-rebound-lifts-the-nasdaq-1-3-and-the-10-year-yield-tops-5-amd-ant-be-cbrs-eprx-hood-modd-nvda-pltr-ser-spcx-tsla/"
+        },
+        {
+          "name": "The Company Chronicle",
+          "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-0-8-percent-nasdaq-1-3-percent-10-year-yield-tops-5-percent-december-1-2026"
+        },
+        {
+          "name": "The Library (citing AP)",
+          "url": "https://thelibraryestate.com/united-states-markets-closing-report-nasdaq-leads-a-higher-close-as-chip-and-ai-names-surge-and-oil-jumps-dec-1-2026/"
+        },
+        {
+          "name": "247 Wall St",
+          "url": "https://247wallst.com/cards/money-went-back-into-tech-to-start-december-the-nasdaq-adde-gspc-market-bell-01m8spsa1jb0336mm5955st2tv"
+        }
+      ],
+      "link": "nvidia-huang-investigation",
+      "added": "2026-12-02"
     }
   ]
 }

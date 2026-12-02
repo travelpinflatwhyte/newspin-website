@@ -13,7 +13,7 @@
   "dek": "Google went from Gemini 3 to three Gemini 4 models in under a year, while pushing AI into Search, Android and free video tools.",
   "seoTitle": "Google Gemini timeline 2025–2026: Gemini 3 to 4",
   "importance": 4,
-  "status": "Gemini 4 Neon released",
+  "status": "New opt-out from AI training on search activity",
   "tone": "live",
   "big": "Gemini 4",
   "delta": "Argon, Carbon, Hydrogen, Neon",
@@ -21,7 +21,7 @@
   "glance": {
     "what": "Google launched Gemini 3 in November 2025, then a fast series of cheaper 'Flash' models, and in late 2026 the Gemini 4 family: Argon (30 September), Carbon (28 October), the faster, cheaper Hydrogen (12 November) and the mid-priced Neon (18 November).",
     "why": "Gemini sits inside Search, Android, Gmail and YouTube, so Google's models reach more people by default than any rival's.",
-    "next": "Wider rollout of Gemini 4 Neon in the API and Google products."
+    "next": "Wider rollout of Gemini 4 Neon in the API and Google products, and the new setting to keep search activity out of AI training, due to roll out worldwide over the coming months."
   },
   "keyNumbers": [
     {
@@ -48,7 +48,7 @@
   ],
   "forYou": "Many Gemini features arrive free on Android phones and in Google apps. The most capable models usually go first to paid Google AI Ultra subscribers and developers.",
   "upcoming": [],
-  "next": "Wider Gemini 4 rollout.",
+  "next": "Wider Gemini 4 rollout; the AI-training opt-out reaching users.",
   "links": [
     "ai-model-tracker",
     "ai-this-week"
@@ -375,7 +375,28 @@
         }
       ],
       "added": "2026-11-22"
+    },
+    {
+      "date": "2026-11-30",
+      "dateLabel": "30 Nov 2026",
+      "phase": "policy",
+      "title": "Google will let users keep search history but stop it training AI",
+      "summary": "Google said it will add a setting that lets signed-in users keep their Search Services History switched on while stopping their future activity in Search, Maps and Shopping from being used to train its generative AI models. Until now, the only way to keep that activity out of training was to switch history off entirely, which also removed saved searches and some personal features. The setting will roll out worldwide \"over the coming months\", Google said, without a country timetable. It covers only future activity, not data already used. Google's earlier approach was criticised as opt-out rather than opt-in, and a consumer law firm opened an investigation in August, per The Hacker News.",
+      "status": "Stated · Google",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "PPC Land",
+          "url": "https://ppc.land/google-lets-people-keep-search-history-but-opt-out-of-ai-training/",
+          "primary": true
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html"
+        }
+      ],
+      "added": "2026-12-02"
     }
   ],
-  "updated": "2026-11-22"
+  "updated": "2026-12-02"
 }

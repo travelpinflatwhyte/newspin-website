@@ -15,11 +15,11 @@
  "delta": "▲ 25 bps",
  "deltaTone": "neutral",
  "bigLabel": "Repo rate after the 7 Oct hike",
- "updated": "2026-11-30",
+ "updated": "2026-12-02",
  "glance": {
   "what": "On 7 Oct 2026 the RBI raised its key rate to 5.50%, its first increase since February 2023, after cutting it five times in 2025.",
   "why": "Inflation picked up sharply through mid-2026. Borrowers with repo-linked floating loans may see higher EMIs at their next reset.",
-  "next": "The next policy meeting is 2–4 Dec 2026, with the decision on 4 December. With October inflation at 6.09%, 56 of 61 economists in a Reuters poll and all 14 in a Moneycontrol poll expect a rise to 5.75%; Nomura now expects a bigger rise, to 6%. GDP grew 7.9% in July–September, above the RBI's 7.2% projection."
+  "next": "The next policy meeting is 2–4 Dec 2026, with the decision on 4 December. With October inflation at 6.09%, 56 of 61 economists in a Reuters poll, all 14 in a Moneycontrol poll and most of 17 in a PTI poll expect a rise to 5.75%; Nomura, SBI and HSBC expect a bigger rise, to 6%. GDP grew 7.9% in July–September, above the RBI's 7.2% projection."
  },
  "keyNumbers": [
   {
@@ -543,6 +543,45 @@
     }
    ],
    "added": "2026-11-30"
+  },
+  {
+   "date": "2026-12-01",
+   "dateLabel": "1 Dec 2026",
+   "phase": "forecast",
+   "title": "HSBC expects a half-point hike to 6%; most economists in a PTI poll still see a quarter point",
+   "summary": "HSBC economists expect the RBI to raise the repo rate by 0.50 percentage points to 6% on 4 December, per IANS and Nation Press. They also expect the RBI to raise its inflation and growth forecasts and keep its \"calibrated tightening\" stance. HSBC's other scenario is two quarter-point rises at back-to-back meetings. It notes that overnight call rates have been above the repo rate for about a month, which it calls \"tightening by stealth\". In a PTI poll of 17 experts published on 30 November, most expect a 0.25-point rise, to 5.75%. SBI economists now expect 0.50 points and see it as the last rise in this cycle; Nomura also expects 0.50. These are forecasts, not an RBI decision.",
+   "status": "Stated · HSBC; Reported · PTI poll",
+   "numbers": [
+    {
+     "k": "HSBC call",
+     "v": "+50 bps, to 6%"
+    },
+    {
+     "k": "PTI poll",
+     "v": "most of 17 expect +25 bps"
+    }
+   ],
+   "differs": "The PTI poll report says October's rise took the repo rate to 5.75%; RBI figures in this timeline, Outlook Money and HSBC's 6% call (after 50 bps) put it at 5.50%.",
+   "sources": [
+    {
+     "name": "IANS via Social News XYZ",
+     "url": "https://www.socialnews.xyz/2026/12/01/rbi-likely-to-unveil-upwardly-revised-inflation-growth-forecasts-hsbc",
+     "primary": true
+    },
+    {
+     "name": "Nation Press",
+     "url": "https://www.nationpress.com/sciencetech/hsbc-sees-50-bps-rbi-hike-repo-at-6percent"
+    },
+    {
+     "name": "PTI via Greater Kashmir",
+     "url": "https://www.greaterkashmir.com/business/rbi-likely-to-raise-repo-rate-by-25-bps-in-december-12852134"
+    },
+    {
+     "name": "Outlook Money",
+     "url": "https://www.outlookmoney.com/invest/rbi-december-mpc-meeting-25-or-50-bps-repo-rate-hike-expectations"
+    }
+   ],
+   "added": "2026-12-02"
   }
  ],
  "chart": {

@@ -9,21 +9,21 @@
  "dek": "From near 89 to the dollar in January to a record low near 96.90, then a rebound in November. What moved the rupee this year.",
  "seoTitle": "Rupee vs dollar 2026: record lows and the rebound",
  "importance": 4,
- "status": "Rises 60 paise to 92.40 on foreign inflows",
+ "status": "Flat at 92.40 after early gains fade",
  "tone": "live",
  "big": "92.40",
  "delta": "▲ ≈ 4.6% off the low",
  "deltaTone": "good",
- "bigLabel": "Rupees per US dollar at the close on 30 Nov (PTI). Eight-month high of 92.20 on 25 Nov; record closing low 96.88 on 8 Oct.",
- "updated": "2026-12-01",
+ "bigLabel": "Rupees per US dollar at the close on 1 Dec (PTI, provisional). Eight-month high of 92.20 on 25 Nov; record closing low 96.88 on 8 Oct.",
+ "updated": "2026-12-02",
  "glance": {
-  "what": "The rupee hit a string of record lows in 2026, with a record closing low of 96.88 per dollar on 8 October. It strengthened for most of November, closing at an eight-month high of 92.20 on 25 November. After slipping to 93.00 on 27 November, it rose 60 paise to 92.40 on 30 November on foreign inflows, per PTI.",
+  "what": "The rupee hit a string of record lows in 2026, with a record closing low of 96.88 per dollar on 8 October. It strengthened for most of November, closing at an eight-month high of 92.20 on 25 November. After slipping to 93.00 on 27 November, it rose 60 paise to 92.40 on 30 November on foreign inflows and closed unchanged on 1 December, per PTI.",
   "why": "A weaker rupee makes imports like oil, electronics and foreign travel or education more expensive, and adds to inflation.",
   "next": "Falling oil prices, foreign inflows and RBI dollar sales have helped. A stronger dollar on US rate-rise bets, or a renewed oil spike, would push the other way."
  },
  "keyNumbers": [
   {
-   "label": "Rupee per $, 30 Nov",
+   "label": "Rupee per $, 1 Dec",
    "value": "92.40",
    "note": "close (PTI)",
    "hot": true
@@ -664,6 +664,50 @@
    ],
    "link": "rbi-rate-cycle",
    "added": "2026-12-01"
+  },
+  {
+   "date": "2026-12-01",
+   "dateLabel": "1 Dec 2026",
+   "phase": "market",
+   "title": "Rupee ends flat at 92.40 after giving up early gains",
+   "summary": "The rupee closed unchanged at 92.40 per dollar on 1 December, per PTI. It opened at 92.08, strengthened to 91.45 during the day on strong economic data, then fell to 92.54 before recovering, per PTI. Dealers said higher oil prices, falling Indian shares and a strong dollar wiped out the early gains. Investors are watching the RBI's decision later this week, per PTI. Foreign investors bought shares worth a net ₹6,305.37 crore on 30 November, per exchange data cited by PTI.",
+   "status": "Market data · PTI",
+   "numbers": [
+    {
+     "k": "Close",
+     "v": "92.40 (unchanged)"
+    },
+    {
+     "k": "Day's range",
+     "v": "91.45–92.54"
+    }
+   ],
+   "differs": "Early-trade reports differ: one PTI report put the rupee at 91.88, up 52 paise; Jammu Links News put it at 91.70, up 70 paise. The closing figure of 92.40 is provisional.",
+   "sources": [
+    {
+     "name": "PTI via Metro Vaartha",
+     "url": "https://english.metrovaartha.com/economy/market/rupee-settles-unchanged-at-9240-against-us-dollar",
+     "primary": true
+    },
+    {
+     "name": "PTI via Awaz The Voice",
+     "url": "https://www.awazthevoice.in/business-news/rupee-settles-unchanged-at-against-us-dollar-71802.html"
+    },
+    {
+     "name": "NewsBytes",
+     "url": "https://www.newsbytesapp.com/news/business/rupee-ends-flat-at-9240-against-us-dollar-amid-volatility/tldr"
+    },
+    {
+     "name": "ETV Bharat (PTI)",
+     "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-1-2026-enn26120101044"
+    },
+    {
+     "name": "Jammu Links News",
+     "url": "https://www.jammulinksnews.com/rupee-strengthens-70-paise-to-91-70-against-us-dollar-in-early-trade/"
+    }
+   ],
+   "link": "rbi-rate-cycle",
+   "added": "2026-12-02"
   }
  ]
 }

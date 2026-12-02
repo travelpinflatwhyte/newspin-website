@@ -16,7 +16,7 @@
  "dek": "From GPT-4.5 to GPT-6 in 19 months, plus a confidential IPO filing, billions in losses and a race with Anthropic.",
  "seoTitle": "OpenAI timeline 2025–2026: GPT-5 to GPT-6, IPO",
  "importance": 4,
- "status": "Calls for shared safety thresholds",
+ "status": "Reportedly struggling to close a $20 bn round",
  "tone": "live",
  "big": "$6.7 bn",
  "delta": "Q2 2026 revenue",
@@ -24,7 +24,7 @@
  "glance": {
   "what": "OpenAI moved from GPT-5 in August 2025 to the GPT-6 family in September 2026, releasing a new GPT-5.x version roughly every quarter in between. It filed confidentially for an IPO in June 2026, but Sam Altman later ruled out listing this year.",
   "why": "ChatGPT is the most widely used AI assistant, so OpenAI's choices on models, prices and safety set the pace for the whole industry.",
-  "next": "An IPO is expected in 2027. Lawsuits by California (16 November) and Oregon (17 November) are at an early stage. OpenAI's claimed AI-made proof on matrix multiplication (24 November) awaits checking by outside mathematicians. OpenAI and Apple are suing each other over device trade secrets; a trial is set for July 2027."
+  "next": "An IPO is expected in 2027; the FT reports OpenAI is struggling to close a $20 billion funding round at a $1.25 trillion valuation. Lawsuits by California (16 November) and Oregon (17 November) are at an early stage. OpenAI's claimed AI-made proof on matrix multiplication (24 November) awaits checking by outside mathematicians. OpenAI and Apple are suing each other over device trade secrets; a trial is set for July 2027."
  },
  "keyNumbers": [
   {
@@ -39,9 +39,9 @@
    "note": "per WSJ"
   },
   {
-   "label": "Q2 operating loss",
-   "value": "$12.3 bn",
-   "note": "per WSJ"
+   "label": "Last quarter's loss",
+   "value": "≈ $13.5 bn",
+   "note": "Jul–Sep, per FT"
   },
   {
    "label": "IPO",
@@ -57,7 +57,7 @@
    "text": "Expected IPO, per CFO Sarah Friar"
   }
  ],
- "next": "IPO expected in 2027; outside review of the 9/4 matrix multiplication proof.",
+ "next": "Whether the $20 bn funding round closes; IPO expected in 2027; outside review of the 9/4 matrix multiplication proof.",
  "links": [
   "ai-model-tracker",
   "anthropic-2026",
@@ -688,7 +688,51 @@
    ],
    "link": "anthropic-2026",
    "added": "2026-12-01"
+  },
+  {
+   "date": "2026-12-01",
+   "dateLabel": "1 Dec 2026",
+   "phase": "market",
+   "title": "FT: OpenAI struggles to close a scaled-back $20 billion funding round",
+   "summary": "OpenAI is struggling to close a funding round that it has cut from $30 billion to up to $20 billion, the Financial Times reported on 1 December, citing people familiar with the talks. The valuation sought has reportedly fallen from at least $1.4 trillion to $1.25 trillion, and OpenAI has extended its deadline for investors. The FT reported an operating loss of about $13.5 billion in the last quarter. Separately, The Information reported that OpenAI expects to burn $45 billion in cash in 2026 and $40 billion in 2027, per Reuters. OpenAI told the FT its revenue run rate grew more than 70% in the third quarter, that it has 1.2 billion weekly users, and that it expects revenue of $105 billion in 2027, up from $35 billion in 2026.",
+   "status": "Reported · Financial Times, The Information",
+   "numbers": [
+    {
+     "k": "Round target",
+     "v": "$30 bn → up to $20 bn"
+    },
+    {
+     "k": "Valuation sought",
+     "v": "≥ $1.4 tn → $1.25 tn"
+    },
+    {
+     "k": "Last quarter's loss",
+     "v": "≈ $13.5 bn"
+    },
+    {
+     "k": "2026 cash burn (projected)",
+     "v": "$45 bn"
+    }
+   ],
+   "differs": "The Decoder says the $13.5 billion loss includes stock-based pay; the New York Post calls it an operating loss.",
+   "sources": [
+    {
+     "name": "New York Post via Yahoo Finance (citing the FT)",
+     "url": "https://finance.yahoo.com/technology/ai/articles/openai-struggles-close-20b-funding-180924903.html",
+     "primary": true
+    },
+    {
+     "name": "The Decoder (citing the FT)",
+     "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/"
+    },
+    {
+     "name": "Reuters via Investing.com (citing The Information)",
+     "url": "https://www.investing.com/news/stock-market-news/openai-expects-cash-burn-to-surge-to-45-billion-in-2026-the-information-reports-5059434"
+    }
+   ],
+   "link": "anthropic-2026",
+   "added": "2026-12-02"
   }
  ],
- "updated": "2026-12-01"
+ "updated": "2026-12-02"
 }

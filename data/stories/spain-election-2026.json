@@ -12,17 +12,17 @@
   "dek": "Pedro Sánchez called an early election after parliament rejected his housing plans. Polls put the conservative PP ahead, with the far-right Vox third.",
   "seoTitle": "Spain snap election 2026: timeline",
   "importance": 3,
-  "status": "Sánchez quits as party leader; PP and Vox begin talks",
+  "status": "PP and Vox in contact; no formal talks yet",
   "tone": "hot",
   "big": "187",
   "delta": "PP + Vox seats",
   "deltaTone": "neutral",
   "bigLabel": "Seats for the PP (135) and Vox (52) together with 99% counted on election night, per the provisional Interior Ministry count reported by Reuters. 176 of 350 is a majority. Figures are provisional and differ slightly between outlets. Xinhua, ANI and The Olive Press give 184 (PP 132).",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "glance": {
     "what": "Spain votes on 29 November in a general election called early by Socialist (PSOE) prime minister Pedro Sánchez. He dissolved parliament on 5 October after it rejected two of his government's bills to protect renters from eviction, amid large protests over housing costs. Most polls put the conservative People's Party (PP), led by Alberto Núñez Feijóo, first and the far-right Vox, led by Santiago Abascal, third.",
     "why": "Spain is the European Union's fourth-largest economy. Some polls project that the PP and Vox together could win a majority, which could bring Vox into national government talks for the first time. Housing costs, corruption cases around the Socialists, and migration are the main campaign issues.",
-    "next": "Sánchez resigned as Socialist leader on 30 November and stays caretaker prime minister until a successor is appointed. Feijóo and Abascal have begun contacts; Vox wants ministers, while Feijóo prefers its support from outside the cabinet, per The Olive Press. Votes from abroad are added from 4 December, and close seats may change. The new parliament is due to meet on 23 December, followed by an investiture vote, where a candidate needs 176 votes at first, or more yes than no votes 48 hours later."
+    "next": "Sánchez resigned as Socialist leader on 30 November and stays caretaker prime minister until a successor is appointed. Feijóo and Abascal have been in contact, but Vox says formal negotiations have not started; Feijóo hopes to form a government as early as January (DPA). Votes from abroad are added from 4 December, and close seats may change. The new parliament is due to meet on 23 December, followed by an investiture vote, where a candidate needs 176 votes at first, or more yes than no votes 48 hours later."
   },
   "keyNumbers": [
     {
@@ -314,6 +314,27 @@
         }
       ],
       "added": "2026-12-01"
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "1 Dec 2026",
+      "phase": "world",
+      "title": "Feijóo promises a 'stable government'; Vox says there are contacts but no negotiations yet",
+      "summary": "PP leader Alberto Núñez Feijóo met his party's national leadership on 1 December and promised a \"stable government\", German agency DPA reports. He has said he hopes to form a government as early as January, but PP sources told broadcaster RTVE that a good deal matters more than a fast one. Vox spokesperson Ainhoa García said Feijóo and Vox leader Santiago Abascal have had \"conversations\", but that this does not mean negotiations on a government pact have started, per Europa Press. She said Vox wants a \"programmatic agreement\" and pointed to PP–Vox pacts in regions such as Andalucía and Aragón. Abascal declined to say how Vox would vote on a prime minister: \"We will make our votes count.\" DPA notes that no government can be in place before Christmas, as the new parliament first meets on 23 December.",
+      "status": "Stated · Feijóo, Vox",
+      "differs": "DPA and Europa Press give the PP 134 seats (DPA counts its regional ally UPN in that figure) and PP plus Vox 186; the election-night count reported by Reuters gave the PP 135 and the pair 187. Results are still provisional.",
+      "sources": [
+        {
+          "name": "DPA via Yahoo News",
+          "url": "https://www.yahoo.com/news/world/articles/talks-spains-government-set-drag-183355954.html",
+          "primary": true
+        },
+        {
+          "name": "Demócrata (Europa Press)",
+          "url": "https://www.democrata.es/en/politics/vox-admits-contacts-with-the-pp-but-rejects-that-a-negotiation-has-begun-to-form-a-government/"
+        }
+      ],
+      "added": "2026-12-02"
     }
   ]
 }

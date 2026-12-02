@@ -15,9 +15,9 @@
   "big": "5",
   "delta": "AI firms sued",
   "bigLabel": "Companies named in a lawsuit filed on 12 Nov that asks a court to freeze advanced AI development",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "glance": {
-    "what": "In the past two weeks OpenAI, Google, Meta, Anthropic, Alibaba, Zhipu and Microsoft released new models. Nvidia forced out its founder, reported doubled sales, then brought Jensen Huang back, and the US blacklisted Megaspeed, the firm at the centre of the reports. Anthropic listed on Nasdaq and has traded just below its IPO price since 24 November. Nonprofits asked a court to freeze frontier AI, and California sued OpenAI over AI safety. Anthropic and OpenAI have both posted AI-made maths proofs that outside mathematicians have not yet checked. Axios reported that some staff at both firms doubt some unreleased models can be released safely; Dario Amodei called a related Axios claim about him \"absurd\". The FCC approved SpaceX's plan for up to a million AI computing satellites, and Reuters reported that US limits are delaying Chinese models.",
+    "what": "In the past two weeks OpenAI, Google, Meta, Anthropic, Alibaba, Zhipu and Microsoft released new models. Nvidia forced out its founder, reported doubled sales, then brought Jensen Huang back, and the US blacklisted Megaspeed, the firm at the centre of the reports. Anthropic listed on Nasdaq, dipped below its IPO price, then closed at a record on 1 December. Nonprofits asked a court to freeze frontier AI, and California sued OpenAI over AI safety. Anthropic and OpenAI have both posted AI-made maths proofs that outside mathematicians have not yet checked. Axios reported that some staff at both firms doubt some unreleased models can be released safely; Dario Amodei called a related Axios claim about him \"absurd\". The FCC approved SpaceX's plan for up to a million AI computing satellites, and Reuters reported that US limits are delaying Chinese models. Amazon released its first open-weight model, Ergo, and the FT reported that OpenAI is struggling to raise $20 billion.",
     "why": "AI is now in phones, offices and government services. Who builds it, who pays for it and what rules apply decide what you can use, what it costs and how safe it is.",
     "next": "A US list of AI 'national champions' is reportedly due within a week."
   },
@@ -29,9 +29,9 @@
       "hot": true
     },
     {
-      "label": "Anthropic close, 30 Nov",
-      "value": "$106.45",
-      "note": "record, +15.9%"
+      "label": "Anthropic close, 1 Dec",
+      "value": "$110.76",
+      "note": "record, +4.05%"
     },
     {
       "label": "Free Google Vids clips",
@@ -1000,6 +1000,52 @@
       ],
       "link": "anthropic-2026",
       "added": "2026-12-01"
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "1 Dec 2026",
+      "phase": "tech",
+      "title": "Amazon releases an open AI model and lets firms run Claude in-house; FT says OpenAI struggles to raise $20 billion; Meta's Muse Charm goes on sale",
+      "summary": "Amazon released Ergo, its first open-weight model, with 1.1 trillion parameters, and said businesses can now run Anthropic's Claude in their own data centres through AWS. The Financial Times reported that OpenAI is struggling to close a funding round cut from $30 billion to up to $20 billion, at a lower $1.25 trillion valuation; The Information reported OpenAI expects to burn $45 billion in cash this year. Meta began selling its $299 Muse Charm AI device in the US. Anthropic's shares closed 4.05% higher at a record $110.76, per TokenPost. On 30 November Google said users will be able to keep search history while opting out of AI training, and SpaceX renamed the Cursor coding app Grok Build.",
+      "status": "Confirmed · Amazon, Meta; Reported (FT, The Information); Market data",
+      "numbers": [
+        {
+          "k": "Amazon Ergo",
+          "v": "1.1 tn parameters"
+        },
+        {
+          "k": "OpenAI round",
+          "v": "$30 bn → up to $20 bn (FT)"
+        },
+        {
+          "k": "Anthropic close",
+          "v": "$110.76 (+4.05%)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "ITPro",
+          "url": "https://www.itpro.com/artificial-intelligence/generative-ai/aws-unveils-amazon-ergo-a-new-open-weight-ai-model-for-agentic-coding-tasks",
+          "primary": true
+        },
+        {
+          "name": "TokenPost",
+          "url": "https://www.tokenpost.com/news/technology/66195"
+        },
+        {
+          "name": "The Decoder (citing the FT)",
+          "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/"
+        },
+        {
+          "name": "PYMNTS",
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-offers-299-muse-charm-device-via-muse-app/"
+        },
+        {
+          "name": "TokenPost (markets)",
+          "url": "https://www.tokenpost.com/news/investing/66400"
+        }
+      ],
+      "added": "2026-12-02"
     }
   ]
 }

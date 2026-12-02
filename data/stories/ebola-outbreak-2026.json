@@ -9,17 +9,17 @@
  "dek": "An Ebola strain with no approved vaccine has spread across eastern Congo and into four other countries, and fighting is slowing the response.",
  "seoTitle": "Ebola outbreak in Congo 2026: timeline",
  "importance": 4,
- "status": "Vaccine efficacy trial starts in Congo",
+ "status": "First volunteers vaccinated in Congo trial",
  "tone": "live",
  "big": "6,025",
  "delta": "deaths, 28 Nov",
  "deltaTone": "bad",
  "bigLabel": "Ebola deaths in Congo in government data published on 28 November, with 12,254 confirmed cases (Reuters). Counts may change.",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "glance": {
   "what": "An outbreak of the Bundibugyo strain of Ebola, declared in May, has infected 12,021 confirmed people and killed 5,904 as of 24 November, per Congo's National Institute of Public Health. Almost all cases are in the Democratic Republic of the Congo, across 8 of its 26 provinces. Uganda, Kenya, Nigeria and France have also had cases. WHO has declared it a global health emergency.",
   "why": "Ebola spreads through contact with an infected person's body fluids and often kills. This strain has no approved vaccine or treatment. Fighting by armed groups in eastern Congo is hampering health workers, and travellers have carried the virus to other countries, which has led to airport screening and travel rules.",
-  "next": "WHO and Africa CDC have a response plan to May 2027 that they say needs about $1.58 billion. WHO and ECDC publish regular updates on case numbers. The US rule that air passengers sign they have not been in Congo runs to 18 December unless changed."
+  "next": "WHO and Africa CDC have a response plan to May 2027 that they say needs about $1.58 billion. WHO and ECDC publish regular updates on case numbers. The US rule that air passengers sign they have not been in Congo runs to 18 December unless changed. The first 200 trial volunteers in Congo began receiving an experimental vaccine on 30 November; WHO hopes for first results in January 2027."
  },
  "keyNumbers": [
   {
@@ -51,7 +51,7 @@
    "text": "US rule on air passengers who have been in Congo is due to end unless extended"
   }
  ],
- "next": "Results of vaccine trials in Uganda and Congo; whether fighting in Ituri eases; whether the US extends its travel rule beyond 18 December.",
+ "next": "First vaccine trial results, hoped for in January (WHO); whether fighting in Ituri and North Kivu eases; whether the US extends its travel rule beyond 18 December.",
  "links": [],
  "events": [
   {
@@ -418,6 +418,36 @@
     }
    ],
    "added": "2026-12-01"
+  },
+  {
+   "date": "2026-12-01",
+   "dateLabel": "1 Dec 2026",
+   "phase": "world",
+   "title": "First volunteers get the trial vaccine in Bunia; WHO hopes for first results in January",
+   "summary": "Health workers gave the first doses of the Oxford/Serum Institute trial vaccine on Monday, 30 November, in Bunia, the capital of Ituri province, AFP reports. \"For now, we are going to vaccinate 200 volunteers, drawn from among the contacts of positive cases,\" said Steve Ahuka, a field manager for Congo's response. WHO's representative in Congo, Catherine Smallwood, said she hopes for first results on how well the vaccine works in January 2027, and that the trial's length depends on its effectiveness, per AFP and Euronews. Gavi has bought 1.5 million doses of this vaccine, Euronews reports.",
+   "status": "Stated · Congo response team, WHO (via AFP)",
+   "numbers": [
+    {
+     "k": "Trial volunteers",
+     "v": "200"
+    },
+    {
+     "k": "First results hoped",
+     "v": "January 2027 (WHO)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "AFP via Yahoo News",
+     "url": "https://www.yahoo.com/news/science/articles/volunteers-ebola-candidate-vaccine-dr-014727227.html",
+     "primary": true
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/01/vaccine-trials-begin-against-ebola-strain-behind-dr-congos-worst-outbreak"
+    }
+   ],
+   "added": "2026-12-02"
   }
  ]
 }

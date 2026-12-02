@@ -13,22 +13,22 @@
   "dek": "How the US–Iran conflict disrupted the world’s most important oil route, and why it matters so much to India.",
   "seoTitle": "Strait of Hormuz crisis 2026: oil and India",
   "importance": 4,
-  "status": "Oil ends November down nearly 19%; US destroys mine-laying drone",
+  "status": "Oil jumps nearly 5% on Hormuz mine claims",
   "tone": "live",
-  "big": "$95.66",
-  "delta": "▲ 0.2% on 30 Nov",
-  "bigLabel": "Settlement of the expiring January Brent contract on 30 Nov (Reuters). The more active February contract settled at $90.44. Brent fell just under 19% in November, its first monthly fall since June.",
-  "updated": "2026-12-01",
+  "big": "$94.79",
+  "delta": "▲ 4.8% on 1 Dec",
+  "bigLabel": "Settlement of the February Brent contract, now the front month, on 1 Dec, up $4.35 (Oklahoma Energy Today, US News America). Reports tied the jump to Iranian claims, unconfirmed, of more tankers hitting mines near Hormuz.",
+  "updated": "2026-12-02",
   "glance": {
     "what": "Since the war began, shipping through the Strait of Hormuz has been disrupted. Brent peaked near $118 in late October, then fell sharply in November as Qatar mediated talks between Iran and the US, before rebounding on fresh attacks.",
     "why": "India imports most of its crude oil, and a large share of its oil, LNG and almost all its LPG has passed through Hormuz. The government says it absorbed ₹43 of a needed ₹50-a-litre diesel increase.",
-    "next": "Brent fell just under 19% in November, its first monthly fall since June, as Gulf exports kept moving despite attacks (Reuters). The US says it destroyed an Iranian sea drone trying to lay mines in Hormuz on 29 November; Iran says it will keep restricting the strait until the US accepts its terms, and its Revolutionary Guards claim more tankers hit mines, which is unconfirmed. OPEC+ put off decisions on later 2027 quotas to 6 June 2027."
+    "next": "Brent fell just under 19% in November, its first monthly fall since June, then jumped nearly 5% on 1 December after Iran's Revolutionary Guards claimed more tankers hit mines near Hormuz (unconfirmed). The US says the main shipping lanes are clear of mines. Iran says it will keep restricting the strait until the US accepts its terms; Qatar says contacts continue to revive talks. OPEC+ put off decisions on later 2027 quotas to 6 June 2027."
   },
   "keyNumbers": [
     {
-      "label": "Brent, 30 Nov",
-      "value": "$95.66",
-      "note": "expiring Jan contract; Feb $90.44",
+      "label": "Brent, 1 Dec",
+      "value": "$94.79",
+      "note": "Feb contract, +4.8%",
       "hot": true
     },
     {
@@ -49,7 +49,7 @@
   ],
   "forYou": "Higher oil prices feed into petrol, diesel, cooking gas and airfares, and weaken the rupee.",
   "upcoming": [],
-  "next": "Whether Iran eases Hormuz restrictions or the US–Iran talks restart; more attacks on tankers and on Saudi and Yemeni ports; oil prices when markets reopen on 30 November.",
+  "next": "Whether Qatar's contacts revive US–Iran talks; whether Iran eases Hormuz restrictions; more attacks on tankers and on Saudi and Yemeni sites.",
   "links": [
     "rupee-slide-2026",
     "russian-oil",
@@ -1325,6 +1325,61 @@
         }
       ],
       "added": "2026-12-01"
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "1 Dec 2026",
+      "phase": "market",
+      "title": "Oil jumps nearly 5% after Iran claims more tankers hit mines near Hormuz",
+      "summary": "Brent crude for February, now the front-month contract, settled at $94.79 a barrel on 1 December, up $4.35 or 4.8%. US crude (WTI) settled at $86.41, up $4.01. Reports tied the rise to Iranian Revolutionary Guards claims that three tankers had hit mines while leaving the Strait of Hormuz, the third north of Oman's Musandam peninsula; the claims have not been independently confirmed. The Saudi-led coalition said it intercepted two cruise missiles aimed at the Riyadh region and six drones over the Eastern Province, per a report citing Reuters and Bloomberg. Iran's chief negotiator, Mohammad Baqer Qalibaf, said that if Iran could not export oil, no one else should be able to, per the Fars agency.",
+      "status": "Market data; Allegation · Revolutionary Guards (unconfirmed)",
+      "numbers": [
+        {
+          "k": "Brent Feb",
+          "v": "$94.79 (+$4.35, +4.8%)"
+        },
+        {
+          "k": "WTI",
+          "v": "$86.41 (+$4.01)"
+        }
+      ],
+      "differs": "Saudi outlet Sabq attributed the rise to better demand indicators rather than to the Hormuz attacks.",
+      "sources": [
+        {
+          "name": "Oklahoma Energy Today",
+          "url": "https://okenergytoday.com/2026/12/crude-oil-jumped-5-tuesday-on-growing-worry-over-iranian-attacks",
+          "primary": true
+        },
+        {
+          "name": "US News America (Reuters, Bloomberg)",
+          "url": "https://usnewsamerica.com/brent-settles-at-94-79-and-wti-at-86-41-as-hormuz-tanker-attacks-lift-oil-nearly-5/"
+        },
+        {
+          "name": "Sabq",
+          "url": "https://sabq.org/en/article/oil-jumps-nearly-5-as-demand-indicators-rise"
+        }
+      ],
+      "added": "2026-12-02"
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "1 Dec 2026",
+      "phase": "world",
+      "title": "Qatar says contacts continue to revive US–Iran talks",
+      "summary": "Ibrahim Al Hashmi, a Qatari foreign ministry official, said on 1 December that \"there are ongoing communications among all parties aimed at reviving the negotiation process\" between the US and Iran, per The New Arab. He called mediation \"a long, arduous and complex path\" and gave no timetable, per A News. Qatar and Pakistan have led mediation since the war began. The two sides remain far apart, mainly over the Strait of Hormuz: the US escorts ships and blockades Iranian ports, while Iran wants vessels to use its designated route.",
+      "status": "Stated · Qatar foreign ministry",
+      "sources": [
+        {
+          "name": "The New Arab",
+          "url": "https://www.newarab.com/news/mediator-qatar-says-efforts-ongoing-revive-us-iran-talks",
+          "primary": true
+        },
+        {
+          "name": "Anadolu via A News",
+          "url": "https://www.anews.com.tr/middle-east/2026/12/01/qatar-says-continuing-mediation-efforts-to-revive-stalled-talks-between-us-iran"
+        }
+      ],
+      "added": "2026-12-02"
     }
   ],
   "deltaTone": "neutral"

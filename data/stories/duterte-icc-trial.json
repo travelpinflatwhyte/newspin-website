@@ -12,17 +12,17 @@
  "dek": "The former Philippine president faces crimes-against-humanity charges over drug-war killings. His ICC trial opened on 30 November 2026.",
  "seoTitle": "Duterte ICC trial: charges and timeline",
  "importance": 3,
- "status": "Trial opens; Duterte pleads not guilty",
+ "status": "Defence seeks dismissal; first witness testifies",
  "tone": "hot",
  "big": "3",
  "delta": "counts of crimes against humanity",
  "deltaTone": "neutral",
  "bigLabel": "Counts Duterte faces at the ICC: murder and attempted murder as crimes against humanity, covering 2011 to 2019 (Coalition for the ICC, Human Rights Watch). He pleaded not guilty on 30 November.",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "glance": {
   "what": "Rodrigo Duterte, president of the Philippines from 2016 to 2022, was arrested in Manila in March 2025 on an International Criminal Court warrant and taken to The Hague. Judges confirmed three counts of crimes against humanity in April 2026, covering killings during his time as Davao City mayor and as president. His trial opened on 30 November 2026 and he pleaded not guilty.",
   "why": "Thousands of people were killed in his anti-drug campaign: more than 6,000 according to Philippine police, and up to 30,000 according to human rights groups (AP, Al Jazeera). It is the first ICC trial of a former Asian head of state, and a test of whether the court can try a former leader of a country that has left it.",
-  "next": "Prosecutors are due to start calling witnesses, and the first five are expected before the court's winter recess from 18 December, per GMA News. AP says the trial is expected to last many months."
+  "next": "The defence has asked the judges to throw out the case. Prosecutors called their first witness, journalist Maria Ressa, on 1 December, and more are expected before the court's winter recess from 18 December, per GMA News. AP says the trial is expected to last many months; AFP says years."
  },
  "keyNumbers": [
   {
@@ -55,7 +55,7 @@
    "text": "ICC winter recess begins; first prosecution witnesses expected before it (GMA News)"
   }
  ],
- "next": "Prosecution witnesses through December and the months ahead; defence challenges over Duterte's health; any verdict is likely far off.",
+ "next": "Maria Ressa's testimony continues this week; more prosecution witnesses before the winter recess from 18 December; any verdict is likely far off.",
  "links": [],
  "events": [
   {
@@ -193,6 +193,27 @@
     }
    ],
    "added": "2026-12-01"
+  },
+  {
+   "date": "2026-12-01",
+   "dateLabel": "1 Dec 2026",
+   "phase": "law",
+   "title": "Defence asks judges to throw out the case; journalist Maria Ressa is the first prosecution witness",
+   "summary": "On the trial's second day, defence lawyer Peter Haynes asked the judges to dismiss the case so that Duterte could be tried in the Philippines. \"This case should not be here,\" he said, arguing that the ICC \"has supplanted\" Philippine courts and that the killings do not meet the legal test for crimes against humanity, which requires a \"widespread or systematic\" attack on civilians, per AFP. \"Rodrigo Duterte was not attacking the civilian population in the Philippines,\" Haynes said. Prosecutors then called their first witness, Nobel Peace Prize winner and Rappler co-founder Maria Ressa. \"After President Duterte took office, it was like Joseph Conrad, the horror, the daily killings,\" she said, per AFP. Rolling Stone Philippines says she is expected to testify until Thursday or Friday. AFP says Duterte, 81, appeared alert and waved to supporters.",
+   "status": "Stated · defence, prosecution witness (via AFP)",
+   "differs": "AFP says prosecutors chose 84 murders and two attempted murders as examples; earlier reports of the confirmed charges (Al Jazeera, Human Rights Watch) gave 76 murders and two attempted murders.",
+   "sources": [
+    {
+     "name": "Arab News (AFP)",
+     "url": "https://www.arabnews.com/world/dutertes-lawyer-urges-icc-to-throw-out-case-3014825",
+     "primary": true
+    },
+    {
+     "name": "Rolling Stone Philippines",
+     "url": "https://rollingstonephilippines.com/state-of-affairs/philippine-politics/maria-ressa-first-witness-duterte-icc-trial/"
+    }
+   ],
+   "added": "2026-12-02"
   }
  ]
 }

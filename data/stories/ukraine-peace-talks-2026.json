@@ -11,19 +11,19 @@
     "Volodymyr Zelenskyy"
   ],
   "title": "Russia–Ukraine peace talks: from Abu Dhabi to the Crimean bridge strikes",
-  "dek": "US-brokered talks restarted in November after nine months and agreed a big prisoner swap. Then Ukraine hit the Crimean bridge, Putin hardened his line and Russia struck Kyiv's bridges.",
+  "dek": "US-brokered talks resumed in November and agreed a prisoner swap. Since then Ukraine has hit the Crimean bridge and Russia has kept striking Kyiv and the grid.",
   "seoTitle": "Russia–Ukraine peace talks 2026: timeline",
   "importance": 4,
-  "status": "Lavrov rules out pause in fighting during talks",
+  "status": "Russian strikes kill six; UK envoy's home hit",
   "tone": "live",
   "big": "1,000+",
   "delta": "prisoners per side",
   "bigLabel": "Size of the prisoner exchange agreed in Abu Dhabi on 11 Nov, per a Russian general quoted by TASS. Kyiv says the first prisoners could return in late November or early December; the final number is not set.",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "glance": {
     "what": "The US brokered three-way talks with Russia and Ukraine in Abu Dhabi in January and February 2026, then they stalled for nine months. They resumed on 10–11 November and agreed a large prisoner exchange, but not the main dispute: Russia wants all of Ukraine's Donbas region. In the week after, Ukraine struck the bridge linking Russia to occupied Crimea three times. On 20 November Russia hit three bridges in Kyiv; Ukraine said eight people were killed.",
     "why": "It is Europe's largest war since 1945. Its course affects energy and food prices, sanctions on Russia (including on the oil India buys) and European security.",
-    "next": "On 29 November Zelenskyy offered a ceasefire along the current front line, calling it a \"very big compromise\", while saying Ukraine will not recognise annexed land. The Kremlin says another US-mediated round in Abu Dhabi is planned, with no date set. Lists for a large prisoner exchange are being drawn up; Kyiv expects the first stage in late November or early December. Russian drone and missile strikes on Ukraine's energy grid continue, and the Kremlin has not said whether Putin will attend the G20 summit in Florida on 14–15 December."
+    "next": "On 29 November Zelenskyy offered a ceasefire along the current front line, calling it a \"very big compromise\", while saying Ukraine will not recognise annexed land. The Kremlin says another US-mediated round in Abu Dhabi is planned, with no date set. Lists for a large prisoner exchange are being drawn up; Kyiv expects the first stage in late November or early December. Russian strikes on Ukraine's energy grid continue: on 1 December six people were killed and nine regions lost power. The Kremlin has not said whether Putin will attend the G20 summit in Florida on 14–15 December."
   },
   "keyNumbers": [
     {
@@ -754,6 +754,45 @@
         }
       ],
       "added": "2026-12-01"
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "1 Dec 2026",
+      "phase": "world",
+      "title": "Russian missiles and drones hit Kyiv and other regions; six reported killed and UK ambassador's residence damaged",
+      "summary": "Russia attacked Kyiv and other regions on Tuesday, 1 December, after a night of drone strikes. Five people were killed in Kyiv and one in Zaporizhzhia, per Ukraine's Censor.NET, and UPI reports six killed and dozens injured. Zelenskyy said Russia fired 40 missiles. Attacks caused power cuts in nine regions, AP reports, and damaged a bridge over the Dnipro in Cherkasy region, per UPI. Prime Minister Serhii Koretskyi said the main targets were \"the energy sector, transport infrastructure, civilian enterprises and residential areas\". Drone fragments hit the Kyiv residence of the British ambassador, and Britain summoned Russia's chargé d'affaires; Prime Minister Andy Burnham said the damage was \"yet another reminder of Russia's ongoing bombardment and complete disregard for peace\". The Russian embassy in London said Russian forces \"do not attack civilian targets\". AP says US-led talks have produced no breakthrough so far.",
+      "status": "Confirmed · Ukrainian officials; Stated · UK government",
+      "numbers": [
+        {
+          "k": "Killed",
+          "v": "6 (5 in Kyiv, 1 in Zaporizhzhia)"
+        },
+        {
+          "k": "Missiles",
+          "v": "40 (Zelenskyy)"
+        },
+        {
+          "k": "Regions with power cuts",
+          "v": "9 (AP)"
+        }
+      ],
+      "differs": "An early AP report, before the missile strikes, gave one death, in Zaporizhzhia.",
+      "sources": [
+        {
+          "name": "UPI via Yahoo News",
+          "url": "https://www.yahoo.com/news/world/articles/britain-summons-russian-diplomat-over-211948823.html",
+          "primary": true
+        },
+        {
+          "name": "Censor.NET",
+          "url": "https://censor.net/en/news/4036474/massive-strike-on-1-december-energy-infrastructure-and-residential-areas-were-targeted"
+        },
+        {
+          "name": "AP via News4Jax",
+          "url": "https://www.news4jax.com/news/world/2026/12/01/russia-fires-drones-at-ukraine-as-zelenskyy-warns-of-a-possible-ballistic-missile-attack/"
+        }
+      ],
+      "added": "2026-12-02"
     }
   ]
 }

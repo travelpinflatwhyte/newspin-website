@@ -20,7 +20,7 @@
   "delta": "proposed Lok Sabha maximum",
   "deltaTone": "neutral",
   "bigLabel": "Proposed maximum size of the Lok Sabha under the Constitution (132nd Amendment) Bill, up from the current limit of 550 (The Wire). The Lok Sabha has 543 seats now.",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "glance": {
     "what": "On 1 December the Lok Sabha passed revised bills that would raise every state's number of Lok Sabha and assembly seats by 50% and bring in seats reserved for women. The vote was 363 for and 166 against, above the two-thirds needed. A similar package failed on 17 April 2026, 298 to 230. The DMK and the NCP (SP), both in opposition, backed the new bills; Congress opposed them.",
     "why": "Delimitation decides how many MPs and MLAs each state gets and where constituency lines fall. Since 1976 each state's share of Lok Sabha seats has been frozen on 1971 population figures. Southern states, whose populations grew more slowly, have feared losing seats to northern states if seats were redrawn by today's population. Raising every state's seats by the same proportion keeps each state's share as it is. The bills would also bring in the one-third quota for women passed in 2023.",
@@ -37,6 +37,11 @@
       "label": "Lok Sabha vote, 1 Dec",
       "value": "363–166",
       "note": "353 needed; passed"
+    },
+    {
+      "label": "Rajya Sabha, needed",
+      "value": "163",
+      "note": "if all 244 members vote"
     },
     {
       "label": "Seat increase per state",
@@ -62,7 +67,7 @@
       "text": "Rajya Sabha due to take up the bills"
     }
   ],
-  "next": "The Rajya Sabha vote, due from 2 December, where the government also needs two-thirds of members present and voting; then approval by at least half the state legislatures.",
+  "next": "The Rajya Sabha vote, due in a two-day sitting from 2 December, where the government needs two-thirds of members present and voting (163 if all 244 vote) and is reported to need the BJD and YSRCP; then approval by at least half the state legislatures.",
   "links": [],
   "events": [
     {
@@ -382,6 +387,41 @@
         }
       ],
       "added": "2026-12-01"
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "1 Dec 2026",
+      "phase": "politics",
+      "title": "Rajya Sabha vote: the government is reported to be a few votes short of two-thirds without BJD and YSRCP",
+      "summary": "The Rajya Sabha is due to take up the three bills on 2 December, in a two-day sitting, per ETV Bharat. It has 244 members, with one seat vacant. A change to the Constitution needs a majority of all members (123) and two-thirds of those present and voting; if all 244 vote, that is 163. ETV Bharat estimates the ruling NDA's support at about 151, or 159 with the DMK's eight MPs, about four short. Asian Mirror puts the NDA at 153 to 154. Both say the BJD (five MPs) and YSRCP (four), which are in neither alliance, could decide the vote. These are estimates; the actual count depends on who attends and votes.",
+      "status": "Reported",
+      "numbers": [
+        {
+          "k": "Rajya Sabha members",
+          "v": "244 (1 vacancy)"
+        },
+        {
+          "k": "Needed if all vote",
+          "v": "163"
+        }
+      ],
+      "differs": "ETV Bharat estimates NDA support at about 151 (141 NDA MPs plus about 10 nominated and independent members); Asian Mirror gives 153–154.",
+      "sources": [
+        {
+          "name": "ETV Bharat",
+          "url": "https://www.etvbharat.com/en/bharat/delimitation-bill-next-test-in-rajya-sabha-as-nda-closes-in-on-two-third-majority-in-upper-house-enn26120105651",
+          "primary": true
+        },
+        {
+          "name": "Asian Mirror",
+          "url": "https://www.asianmirror.us/delimitation-bills-rajya-sabha-dec-2/"
+        },
+        {
+          "name": "Outlook",
+          "url": "https://www.outlookindia.com/national/delimitation-bill-passes-lok-sabha-rajya-sabha-what-happens-next-in-rajya-sabha-and-beyond"
+        }
+      ],
+      "added": "2026-12-02"
     }
   ]
 }

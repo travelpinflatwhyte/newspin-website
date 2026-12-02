@@ -13,17 +13,17 @@
   "dek": "Netanyahu's bloc lost its majority on 27 October. His rival Gadi Eisenkot has until early December to build a coalition, and talks on a unity deal have failed.",
   "seoTitle": "Israel coalition talks 2026: Eisenkot vs Netanyahu",
   "importance": 3,
-  "status": "Eisenkot talks hinge on conscription plan",
+  "status": "Eisenkot signs Bennett; bloc at 48 seats",
   "tone": "hot",
-  "big": "67",
-  "delta": "MKs backed Eisenkot",
+  "big": "48",
+  "delta": "seats signed up, 61 needed",
   "deltaTone": "neutral",
-  "bigLabel": "Members of the 120-seat Knesset who recommended Gadi Eisenkot for prime minister, against 48 for Netanyahu (Times of Israel). Recommending a candidate is not the same as joining his government; 61 seats are needed to govern.",
-  "updated": "2026-12-01",
+  "bigLabel": "Seats held by Eisenkot's Yashar and the three parties that have signed coalition deals with it, of 120 in the Knesset (CBS, Al Jazeera). 61 are needed for a majority; he may seek a minority government with outside backing.",
+  "updated": "2026-12-02",
   "glance": {
-    "what": "Israel voted on 27 October. Neither Benjamin Netanyahu's bloc nor that of his rival Gadi Eisenkot won the 61 seats needed for a majority. On 8 November President Herzog asked Eisenkot to form a government. Netanyahu offered a unity government with Eisenkot as prime minister first, but their talks on 29 November ended without a deal.",
+    "what": "Israel voted on 27 October. Neither Benjamin Netanyahu's bloc nor that of his rival Gadi Eisenkot won the 61 seats needed for a majority. On 8 November President Herzog asked Eisenkot to form a government. Unity talks with Netanyahu failed on 29 November, and on 1 December Eisenkot signed a deal with Naftali Bennett, giving his four-party bloc 48 seats.",
     "why": "Israel and the US attacked Iran on 28 February (AP), starting the war that has disrupted oil shipping and pushed up fuel prices worldwide. A change of prime minister after Netanyahu's long time in office could shift Israel's approach to Iran, Gaza and the US.",
-    "next": "Eisenkot is trying to form a government without Likud. His mandate ends in early December unless extended by 14 days. If he fails, the president can give another member, including Netanyahu, 28 days; if that fails too, Israel holds a new election."
+    "next": "Eisenkot is talking to United Torah Judaism and the Arab-led Ra'am, and may first seek approval for a minority government. His mandate ends on 6 December unless extended by 14 days. If he fails, the president can give another member, including Netanyahu, 28 days; if that fails too, Israel holds a new election."
   },
   "keyNumbers": [
     {
@@ -33,14 +33,14 @@
       "hot": true
     },
     {
+      "label": "Eisenkot's signed bloc",
+      "value": "48",
+      "note": "4 parties (CBS, Al Jazeera)"
+    },
+    {
       "label": "Likud",
       "value": "27",
       "note": "seats (Netanyahu)"
-    },
-    {
-      "label": "Yashar",
-      "value": "21",
-      "note": "seats (Eisenkot)"
     },
     {
       "label": "Extension allowed",
@@ -51,12 +51,12 @@
   "forYou": "Who governs Israel affects the course of the war with Iran, and so oil prices, fuel costs and flights over West Asia, including for Indian travellers and workers in the Gulf.",
   "upcoming": [
     {
-      "date": "2026-12-04",
-      "label": "4–6 Dec",
-      "text": "Eisenkot's mandate ends unless extended (AP says 4 Dec; Al Jazeera 6 Dec)"
+      "date": "2026-12-06",
+      "label": "6 Dec",
+      "text": "Eisenkot's mandate ends unless extended (CBS, Al Jazeera, Times of Israel; AP earlier said 4 Dec)"
     }
   ],
-  "next": "Whether Eisenkot forms a government without Likud or asks for a 14-day extension; which parties join him; whether Netanyahu gets a turn if Eisenkot fails.",
+  "next": "Whether Eisenkot brings in United Torah Judaism or Ra'am, or seeks a minority government, before his mandate ends on 6 December; whether he asks for a 14-day extension.",
   "links": [
     "west-asia-oil"
   ],
@@ -203,6 +203,41 @@
         }
       ],
       "added": "2026-12-01"
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "1 Dec 2026",
+      "phase": "world",
+      "key": true,
+      "title": "Eisenkot signs a coalition deal with Bennett; his four-party bloc has 48 of the 61 seats needed",
+      "summary": "Gadi Eisenkot's Yashar party signed a coalition agreement with Naftali Bennett's B'Yachad on 1 December, completing deals with all three of its main allies, CBS News and Al Jazeera report. The four parties hold 48 of the Knesset's 120 seats, 13 short of a majority. \"My partners and I intend to move quickly,\" Eisenkot said. \"We will continue working to broaden the coalition, whether before or after the government is sworn in.\" He is negotiating with the ultra-Orthodox United Torah Judaism (7 seats) and the Arab-led Ra'am (8), and may first seek approval for a minority government, per CBS and The National. A Yashar official told CBS the aim is to swear in the government this week. His mandate expires on 6 December, and he can ask President Herzog for a two-week extension. Eisenkot's party said he spoke by phone with President Trump on 30 November. Netanyahu has said a government must not be formed with Arab-led parties, per Al Jazeera.",
+      "status": "Confirmed · Yashar (via CBS, Al Jazeera)",
+      "numbers": [
+        {
+          "k": "Seats in signed bloc",
+          "v": "48 of 120"
+        },
+        {
+          "k": "Needed for majority",
+          "v": "61"
+        }
+      ],
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/gadi-eizenkot-israel-coalition-government-netanyahu/",
+          "primary": true
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/eisenkot-inks-deal-with-bennett-can-he-form-a-government-now"
+        },
+        {
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/01/eisenkot-edges-closer-to-new-israeli-government/"
+        }
+      ],
+      "added": "2026-12-02"
     }
   ]
 }

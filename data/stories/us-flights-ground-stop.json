@@ -14,16 +14,16 @@
   "dek": "Why every departure in the United States stopped for about four hours on Friday, what officials say caused it, and what it means if you are flying this weekend.",
   "seoTitle": "US FAA nationwide ground stop: timeline in IST",
   "importance": 4,
-  "status": "Flights normal · cause under investigation",
+  "status": "Flights normal · FAA names preliminary cause",
   "tone": "live",
   "big": "10,000+",
   "delta": "flights disrupted",
   "bigLabel": "Flights delayed or cancelled during Friday's nationwide ground stop, per CNBC. Counts differ between flight trackers and keep changing.",
-  "updated": "2026-11-25",
+  "updated": "2026-12-02",
   "glance": {
     "what": "On Friday afternoon US time (early Saturday in India), the Federal Aviation Administration (FAA), which runs US air traffic control, stopped every flight from taking off at US airports after a communications failure hit several of its air traffic control centres. The stop was lifted about four hours later.",
     "why": "It was only the second nationwide ground stop since the 11 September 2001 attacks, and thousands of flights were cancelled. Planes and crews ended up in the wrong places, so delays and cancellations are expected through the weekend.",
-    "next": "Flights are back to normal. The root cause is still not known: the FAA has paused installing the router model involved, and officials and the router's maker disagree over whether the equipment or its set-up was at fault. FAA chief Bryan Bedford faces a House panel on 1 December, and Transportation Secretary Sean Duffy a Senate subcommittee on 2 December, where his $50 billion funding request will be questioned."
+    "next": "Flights are back to normal. On 1 December FAA chief Bryan Bedford told a House panel the preliminary cause was a badly installed router in Arkansas, which the technician \"forced through\" despite a faulty fibre line. The contractor L3Harris blames incompatible routers, and the router's maker says it worked as configured. Transportation Secretary Sean Duffy faces a Senate subcommittee on 2 December over his $50 billion funding request."
   },
   "keyNumbers": [
     {
@@ -43,8 +43,8 @@
     },
     {
       "label": "Cause",
-      "value": "Overloaded routers",
-      "note": "on L3Harris-run FAA network, per Transportation Secretary"
+      "value": "Bad router installation",
+      "note": "preliminary, per FAA chief; L3Harris and HPE differ"
     },
     {
       "label": "Cancelled Sunday",
@@ -60,17 +60,12 @@
   "forYou": "Flying to, from or within the US this weekend? Check your flight status with the airline before leaving for the airport. Delta and United are letting affected passengers change flights without a fee. Under US Transportation Department rules, if your flight is cancelled and you do not accept another flight, you are entitled to a refund.",
   "upcoming": [
     {
-      "date": "2026-12-01",
-      "label": "1 Dec",
-      "text": "FAA Administrator Bryan Bedford before a House panel"
-    },
-    {
       "date": "2026-12-02",
       "label": "2 Dec",
       "text": "Senate Commerce aviation subcommittee questions Duffy on the $50 billion request"
     }
   ],
-  "next": "Congressional hearings: Bedford on 1 December, Duffy on 2 December; the search for the root cause; Duffy's $50 billion funding request.",
+  "next": "Duffy before a Senate subcommittee on 2 December; the final root-cause findings; Duffy's $50 billion funding request.",
   "links": [
     "microsoft-365-outage",
     "india-flying-winter-2026"
@@ -590,6 +585,42 @@
         }
       ],
       "added": "2026-11-25"
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "1 Dec (US time)",
+      "phase": "policy",
+      "key": true,
+      "title": "FAA chief blames a 'bad installation' of a router for the ground stop",
+      "summary": "FAA Administrator Bryan Bedford told the House aviation subcommittee on 1 December that a \"bad installation\" of a new router is the preliminary root cause of the 13 November ground stop, per ABC News. He said a first attempt to install the router at a remote site in El Dorado, Arkansas, failed on 21 October. When the contractor's technician returned on 13 November, he \"forced it through\", Bedford said, unaware of a fault in the main fibre-optic line; this caused \"a cascading event on a backup copper line\" and flooded the network with signals, per the Denver Gazette and Forbes. Forbes says the technician worked for L3Harris. L3Harris blamed an \"incompatibility\" between two router types and said it has asked the router maker to change its software. Hewlett Packard Enterprise, which makes the Juniper router, said it \"functioned as it was configured by the installer\". Bedford said: \"Why don't we stop with the blame game and get on with fixing the problem?\" Several lawmakers said Congress may not approve the full $50 billion funding request.",
+      "status": "Stated · FAA (preliminary)",
+      "differs": "The FAA points to how the router was installed; L3Harris points to incompatibility between router types; HPE says its device worked as configured by the installer.",
+      "numbers": [
+        {
+          "k": "Control centres hit",
+          "v": "17 of 22"
+        },
+        {
+          "k": "First install attempt",
+          "v": "21 Oct (failed)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/US/faa-chief-bad-installation-router-led-nationwide-ground/story?id=138570563",
+          "primary": true
+        },
+        {
+          "name": "Denver Gazette",
+          "url": "https://www.denvergazette.com/2026/12/01/faa-leader-router-installation-fiber-optic-flaw-caused-ground-stop/"
+        },
+        {
+          "name": "Forbes",
+          "url": "https://www.forbes.com/sites/suzannerowankelleher/2026/12/01/faa-chief-bad-installation-of-router-led-to-nationwide-ground-stop-last-month/"
+        }
+      ],
+      "added": "2026-12-02"
     }
   ]
 }

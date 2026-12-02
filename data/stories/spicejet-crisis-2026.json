@@ -12,23 +12,28 @@
  "dek": "How one of India's oldest budget airlines came to cancel one in five flights, what it owes, and how it plans to raise up to ₹5,500 crore.",
  "seoTitle": "SpiceJet crisis 2026: cancellations, dues, fundraising",
  "importance": 3,
- "status": "Cancellations continue",
+ "status": "DGCA caps flights at 20 a day",
  "tone": "hot",
- "big": "20.29%",
- "delta": "flights cancelled",
- "bigLabel": "Share of SpiceJet's scheduled domestic flights cancelled in September 2026, per DGCA data reported by Mint. The industry average was 1.15%.",
- "updated": "2026-12-01",
+ "big": "20",
+ "delta": "daily flights allowed, from 66",
+ "bigLabel": "Daily flights SpiceJet may operate under a DGCA order dated 30 November, down from 66 in its approved winter schedule, per CNBC-TV18 and the Free Press Journal (sources). In September it cancelled 20.29% of its domestic flights, per DGCA data.",
+ "updated": "2026-12-02",
  "glance": {
   "what": "SpiceJet has been cancelling about one in five of its flights since August, according to official data. No SpiceJet flight left Mumbai for more than 12 hours from the evening of 17 November, stranding hundreds of passengers. It is reported to be flying only six aircraft and just over 20 flights a day, and media reports say it is behind on payments to suppliers, aircraft lessors and staff. It has not published financial results since the December 2025 quarter.",
   "why": "Passengers face last-minute cancellations, long delays and slow refunds. The aviation minister said in September that the regulator was reviewing SpiceJet's operations and finances.",
-  "next": "SpiceJet's reply to the DGCA's show-cause notice is due around 24 November; none had been reported by 23 November. On 18 November its board approved raising up to ₹5,500 crore; shareholders and regulators still have to approve it, and no investors have been named. The BSE will suspend trading in its shares from 10 December unless it files overdue results by 7 December."
+  "next": "The DGCA has capped SpiceJet at 20 flights a day, down from 66, after finding its 27 November reply to a show-cause notice inadequate, according to reports citing sources. It will review the airline every 15 days. On 18 November SpiceJet's board approved raising up to ₹5,500 crore; shareholders and regulators still have to approve it, and no investors have been named. The BSE will suspend trading in its shares from 10 December unless it files overdue results by 7 December."
  },
  "keyNumbers": [
   {
+   "label": "Daily flights allowed",
+   "value": "20",
+   "note": "down from 66, DGCA order 30 Nov (reported)",
+   "hot": true
+  },
+  {
    "label": "Fundraise approved",
    "value": "₹5,500 cr",
-   "note": "board, 18 Nov; needs shareholder approval",
-   "hot": true
+   "note": "board, 18 Nov; needs shareholder approval"
   },
   {
    "label": "Market share",
@@ -59,7 +64,7 @@
    "text": "BSE to suspend trading in SpiceJet shares if the results are not filed"
   }
  ],
- "next": "Shareholders must approve the ₹5,500 crore fundraise; overdue results are due by 7 December to avoid a trading suspension.",
+ "next": "DGCA reviews every 15 days; overdue results are due by 7 December to avoid a BSE trading suspension from 10 December; shareholders must approve the ₹5,500 crore fundraise.",
  "links": [
   "india-flying-winter-2026",
   "airfares-jet-fuel-2026"
@@ -538,6 +543,46 @@
    "added": "2026-11-26"
   },
   {
+   "date": "2026-11-30",
+   "dateLabel": "30 Nov–1 Dec 2026",
+   "phase": "policy",
+   "key": true,
+   "title": "DGCA cuts SpiceJet to 20 flights a day, down from 66",
+   "summary": "India's aviation regulator, the DGCA, has cut the number of daily flights SpiceJet may operate from 66 to 20, a fall of nearly 70%, CNBC-TV18 and the Free Press Journal report, citing sources and an order dated 30 November. SpiceJet replied to the regulator's show-cause notice on 27 November, but the DGCA found the reply inadequate, the reports say. SpiceJet flew between 12 and 22 flights a day from 26 to 30 November, with six aircraft, per CNBC-TV18. The DGCA will review the airline every 15 days and restore flights only if it runs its schedule reliably and brings more aircraft back into service, the Free Press Journal says. The cap is meant to stop SpiceJet selling tickets for flights it cannot fly. Business Today reports the airline must file a revised winter schedule, give full refunds, and may face a further cut to fewer than 15 flights a day. Neither the DGCA nor SpiceJet had commented publicly in the reports. For passengers, it means fewer SpiceJet flights; anyone holding a ticket should check that the flight is still running.",
+   "status": "Reported · CNBC-TV18, Free Press Journal (sources)",
+   "numbers": [
+    {
+     "k": "Daily flights allowed",
+     "v": "66 → 20 (reported)"
+    },
+    {
+     "k": "Flights flown, 26–30 Nov",
+     "v": "22, 17, 12, 13, 18 (CNBC-TV18)"
+    },
+    {
+     "k": "Review",
+     "v": "every 15 days"
+    }
+   ],
+   "differs": "CNBC-TV18 and the Free Press Journal say the DGCA issued the order; Business Today, citing official sources, attributes the cut to the government and says a further cut to fewer than 15 daily flights is being considered. Business Today also says nearly 70% of SpiceJet's flights were cancelled in the past 10 days.",
+   "sources": [
+    {
+     "name": "CNBC-TV18 (via TradingView)",
+     "url": "https://www.tradingview.com/news/cnbctv:7c4a3255e094b:0/",
+     "primary": true
+    },
+    {
+     "name": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/mumbai/dgca-slashes-spicejets-daily-schedule-to-20-flights-amid-operational-crisis-fortnightly-reviews-ordered"
+    },
+    {
+     "name": "Business Today",
+     "url": "https://www.businesstoday.in/latest/corporate/story/spicejets-daily-flights-may-be-cut-from-66-to-fewer-than-15-570571-2026-12-01"
+    }
+   ],
+   "added": "2026-12-02"
+  },
+  {
    "date": "2026-12-01",
    "dateLabel": "1 Dec",
    "phase": "policy",
@@ -558,5 +603,6 @@
    ],
    "added": "2026-12-01"
   }
- ]
+ ],
+ "deltaTone": "bad"
 }

@@ -16,7 +16,7 @@
  "dek": "After Llama 4 disappointed, Meta spent billions on a new superintelligence lab, dropped the Llama name and shipped the Muse models.",
  "seoTitle": "Meta AI timeline 2025–2026: Llama 4 to Muse",
  "importance": 3,
- "status": "Muse Wonder era",
+ "status": "Muse Charm device on sale in the US",
  "tone": "live",
  "big": "6",
  "delta": "releases in 6 months",
@@ -24,7 +24,7 @@
  "glance": {
   "what": "Llama 4 launched in April 2025 amid a benchmark controversy. Meta then invested about $14 bn in Scale AI, set up Meta Superintelligence Labs under Alexandr Wang, and from April 2026 released the closed Muse Spark, open Muse Glimmer and, in October, Muse Wonder, which Mark Zuckerberg called Meta's first frontier model.",
   "why": "Meta AI is built into WhatsApp, Instagram and Facebook, used by billions, and Meta's shift away from fully open models changes what developers can freely use.",
-  "next": "How Muse Wonder performs, how Meta answers reported privacy slips by its Muse agent, how the Muse agent does after its UK launch, whether Amazon lifts its block on Muse after reported talks, and whether Meta keeps releasing open-weight models."
+  "next": "How the $299 Muse Charm device sells after its 1 December US launch, how Meta answers reported privacy slips by its Muse agent, whether Amazon lifts its block on Muse after reported talks, and whether Meta keeps releasing open-weight models."
  },
  "keyNumbers": [
   {
@@ -51,7 +51,7 @@
  ],
  "forYou": "Meta AI inside WhatsApp and Instagram now runs on Muse models. Meta's 'Muse' personal agent launched in the US in September.",
  "upcoming": [],
- "next": "Muse Wonder rollout.",
+ "next": "Muse Charm reaches Meta's shops on 3 December, per Bloomberg.",
  "links": [
   "ai-model-tracker",
   "ai-this-week"
@@ -353,7 +353,37 @@
     }
    ],
    "added": "2026-11-27"
+  },
+  {
+   "date": "2026-12-01",
+   "dateLabel": "1 Dec 2026",
+   "phase": "tech",
+   "title": "Muse Charm, Meta's $299 pocket AI device, goes on sale in the US",
+   "summary": "Meta began selling Muse Charm, a keychain-sized device for talking to its Muse AI agent, in the US for $299. Buyers must be 18 or over and can order it only by asking Muse in the Muse app. It has a screen of about 2 inches, cameras, a fingerprint button that starts a voice chat, and its own Verizon 5G connection, with 12 months of mobile data included; Meta rates the battery at up to 24 hours. Bloomberg reports it will reach Meta's shops on 3 December. Meta first showed the device at its Connect event in September.",
+   "status": "Confirmed · Meta (via PYMNTS, iClarified)",
+   "numbers": [
+    {
+     "k": "Price (US)",
+     "v": "$299"
+    },
+    {
+     "k": "Included mobile data",
+     "v": "12 months"
+    }
+   ],
+   "sources": [
+    {
+     "name": "PYMNTS",
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-offers-299-muse-charm-device-via-muse-app/",
+     "primary": true
+    },
+    {
+     "name": "iClarified (citing Meta and Bloomberg)",
+     "url": "https://iclarified.com/103992/metas-299-muse-charm-ai-device-goes-on-sale-in-the-us"
+    }
+   ],
+   "added": "2026-12-02"
   }
  ],
- "updated": "2026-11-27"
+ "updated": "2026-12-02"
 }

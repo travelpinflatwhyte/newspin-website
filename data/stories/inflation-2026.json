@@ -15,11 +15,11 @@
  "delta": "▲ above RBI's 6% limit",
  "deltaTone": "bad",
  "bigLabel": "Retail inflation, October 2026",
- "updated": "2026-11-29",
+ "updated": "2026-12-02",
  "glance": {
   "what": "Retail inflation rose to 6.09% in October 2026, above the RBI's 6% upper tolerance limit for the first time in two years. Food inflation reached 8.94%. Wholesale inflation rose to 12.29%, pushed up by fuel and power prices.",
   "why": "Higher prices for food and fuel squeeze household budgets. Inflation above 6% puts pressure on the RBI to raise rates again.",
-  "next": "The finance ministry warns of near-term upward pressure on prices. The RBI announces its decision on 4 December, after its 2–4 Dec meeting. November inflation is due on 12 December."
+  "next": "The finance ministry warns of near-term upward pressure on prices, and HSBC and Nomura expect November inflation of about 6.4%. The RBI announces its decision on 4 December, after its 2–4 Dec meeting. November inflation is due on 12 December."
  },
  "keyNumbers": [
   {
@@ -351,6 +351,37 @@
     }
    ],
    "added": "2026-11-29"
+  },
+  {
+   "date": "2026-12-01",
+   "dateLabel": "1 Dec 2026",
+   "phase": "forecast",
+   "title": "HSBC expects November inflation of about 6.4%",
+   "summary": "HSBC economists expect retail inflation to rise to about 6.4% in November, from 6.09% in October, per IANS and Nation Press. They expect it to average about 6% over the next nine months and say food makes up about half of inflation. Nomura has also forecast about 6.4% for November, Business Standard reported on 27 November. Official November figures are due on 12 December. These are forecasts, not official data.",
+   "status": "Stated · HSBC",
+   "numbers": [
+    {
+     "k": "HSBC forecast, Nov",
+     "v": "≈ 6.4%"
+    }
+   ],
+   "sources": [
+    {
+     "name": "IANS via Social News XYZ",
+     "url": "https://www.socialnews.xyz/2026/12/01/rbi-likely-to-unveil-upwardly-revised-inflation-growth-forecasts-hsbc",
+     "primary": true
+    },
+    {
+     "name": "Nation Press",
+     "url": "https://www.nationpress.com/sciencetech/hsbc-sees-50-bps-rbi-hike-repo-at-6percent"
+    },
+    {
+     "name": "Business Standard (Nomura)",
+     "url": "https://www.business-standard.com/amp/finance/news/nomura-raises-december-rbi-rate-hike-call-to-50-bps-bob-sticks-to-25-bps-126112700852_1.html"
+    }
+   ],
+   "link": "rbi-rate-cycle",
+   "added": "2026-12-02"
   }
  ],
  "chart": {

@@ -16,21 +16,21 @@
   "dek": "From Claude 4 to the Mythos-class models, a pause under US export controls, and a Nasdaq listing on 19 November 2026.",
   "seoTitle": "Anthropic timeline 2025–2026: Claude models, IPO",
   "importance": 4,
-  "status": "Delays next model for safety; shares hit a record",
+  "status": "Claude comes to customers' own data centres; shares at a record",
   "tone": "hot",
-  "big": "$106.45",
-  "delta": "▲ 15.9% on 30 Nov",
-  "bigLabel": "Anthropic's closing share price on 30 Nov (US time), a record, per Forbes and BigGo Finance; IPO price $83",
+  "big": "$110.76",
+  "delta": "▲ 4.05% on 1 Dec",
+  "bigLabel": "Anthropic's closing share price on 1 Dec (US time), a record, per TokenPost; IPO price $83",
   "glance": {
     "what": "Anthropic released Claude 4 in May 2025, then a new top model every few months, adding a 'Mythos' tier above Opus in 2026. It filed publicly for an IPO in October and began marketing its shares on 10 November.",
     "why": "Claude is one of the leading AI assistants, especially for coding and business use, and Anthropic's listing is a test of how investors value AI labs.",
-    "next": "On 30 November Anthropic said it will delay pretraining its next model by at least six weeks, to January, for security and alignment work, and Amodei called for laws to slow the AI frontier. Its shares rose 15.9% that day to a record $106.45. UK MPs have asked for the unredacted METR report by 4 December, Claude-made proofs of the Riemann Hypothesis and of the VP ≠ VNP conjecture await human checking, and share lock-ups start to lift on 15 December."
+    "next": "On 30 November Anthropic said it will delay pretraining its next model by at least six weeks, to January, for security and alignment work, and Amodei called for laws to slow the AI frontier. Its shares rose 15.9% that day and another 4% on 1 December, to a record $110.76. On 1 December AWS said businesses can now run Claude in their own data centres. UK MPs have asked for the unredacted METR report by 4 December, Claude-made proofs of the Riemann Hypothesis and of the VP ≠ VNP conjecture await human checking, and share lock-ups start to lift on 15 December."
   },
   "keyNumbers": [
     {
-      "label": "Close, 30 Nov",
-      "value": "$106.45",
-      "note": "+15.9%; record; IPO price $83",
+      "label": "Close, 1 Dec",
+      "value": "$110.76",
+      "note": "+4.05%; record; IPO price $83",
       "hot": true
     },
     {
@@ -1033,7 +1033,64 @@
       ],
       "link": "us-markets-daily",
       "added": "2026-12-01"
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "1 Dec 2026",
+      "phase": "tech",
+      "title": "Businesses can run Claude in their own data centres through AWS",
+      "summary": "Amazon Web Services (AWS) and Anthropic said at AWS's re:Invent conference that companies can now run Claude inside their own data centres, the first time Anthropic has allowed this. It works through AWS 'AI Factories', where AWS installs and manages chips, networking and storage in a customer's building and the customer provides space and power. Amazon says its Nitro v7 hardware keeps prompts, answers and uploaded files out of reach of both AWS and Anthropic. The firms also announced Claude Managed Agents for Amazon Bedrock, for running Claude-based agents inside a company's own AWS setup. No prices or launch dates were given. The aim is to reach banks, governments and other organisations with strict data rules.",
+      "status": "Confirmed · AWS, Anthropic (via TechCrunch, TokenPost)",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "TokenPost",
+          "url": "https://www.tokenpost.com/news/technology/66195",
+          "primary": true
+        },
+        {
+          "name": "AI Affairs (citing TechCrunch)",
+          "url": "https://www.aiaffairs.com/corporate/aws-anthropic-claude-customer-data-centres-ai-factories/"
+        },
+        {
+          "name": "DigitalToday",
+          "url": "https://www.digitaltoday.co.kr/en/view/133441/claude-available-on-premises-not-just-cloud-aws-anthropic-alliance"
+        }
+      ],
+      "added": "2026-12-02"
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "1 Dec 2026",
+      "phase": "market",
+      "title": "Shares rise about 4% to close at $110.76, a new record",
+      "summary": "Anthropic's shares closed at $110.76 on Tuesday, up 4.05%, per TokenPost, after the previous day's record $106.45. Reuters reported the stock briefly traded around $112, above the $111.50 at which it opened on its first day of trading on 19 November. Reuters linked the recovery to investors buying back in after a post-listing slump.",
+      "status": "Market data · TokenPost, Reuters",
+      "numbers": [
+        {
+          "k": "Close",
+          "v": "$110.76 (+4.05%)"
+        },
+        {
+          "k": "First-day opening trade",
+          "v": "$111.50"
+        }
+      ],
+      "differs": "Reuters gave an intraday rise of 5.3% to about $112 and no closing price; the closing figure is from TokenPost.",
+      "sources": [
+        {
+          "name": "TokenPost",
+          "url": "https://www.tokenpost.com/news/investing/66400",
+          "primary": true
+        },
+        {
+          "name": "Reuters via KELO",
+          "url": "https://kelo.com/2026/12/01/anthropic-shakes-off-post-ipo-slump-to-surpass-debut-opening-price/"
+        }
+      ],
+      "link": "us-markets-daily",
+      "added": "2026-12-02"
     }
   ],
-  "updated": "2026-12-01"
+  "updated": "2026-12-02"
 }

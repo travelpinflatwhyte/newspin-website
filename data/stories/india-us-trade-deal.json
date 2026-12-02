@@ -13,16 +13,16 @@
   "dek": "A tariff cut was announced with fanfare. Nine months later, courts, new duties and a sanctions law have kept it in limbo.",
   "seoTitle": "India–US trade deal 2026: tariffs timeline",
   "importance": 4,
-  "status": "New round of talks in Delhi",
+  "status": "MEA: deal at an 'advanced stage'",
   "tone": "hot",
   "big": "10%",
   "delta": "deal unsigned",
   "bigLabel": "US duty on most Indian goods since 24 Jul",
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "glance": {
     "what": "The US and India announced a deal in February to cut US tariffs on Indian goods to 18% from 50%. On 18 November India's Commerce Secretary said the deal is \"more or less finalised\" but cannot be signed until the US sets its new tariff structure.",
     "why": "US tariffs decide how competitive Indian exports like textiles, gems, engineering goods and pharma are in India’s biggest export market.",
-    "next": "A US team is in New Delhi for two to three days of talks from 30 November; no signing date has been given. The US has proposed a tariff of up to 25% on Indian goods, cut to 17% with a trade deal; comments are due by 5 January and hearings start on 25 January. A former senior US diplomat says both sides may aim to close phase one around the G20 summit in Florida in December."
+    "next": "The foreign ministry said on 1 December that the deal is at an \"advanced stage\". A three-day round of talks in New Delhi was due to end on 2 December; no signing date has been given. Prime Minister Modi is due in the US for the G20 summit on 14–15 December, but it is not clear whether a deal will be announced there. The US has proposed a tariff of up to 25% on Indian goods, cut to 17% with a trade deal; comments are due by 5 January."
   },
   "keyNumbers": [
     {
@@ -56,8 +56,8 @@
   "upcoming": [
     {
       "date": "2026-12-14",
-      "label": "Dec",
-      "text": "G20 summit in Florida, a possible target for phase one"
+      "label": "14–15 Dec",
+      "text": "G20 summit in the US; a possible moment to announce phase one"
     },
     {
       "date": "2027-01-05",
@@ -65,7 +65,7 @@
       "text": "Comments due on the proposed US tariff"
     }
   ],
-  "next": "Outcome of the Delhi talks that began on 30 November; comments on the proposed 25% US tariff by 5 January; a possible push to close phase one around the G20 summit in December.",
+  "next": "Results of the Delhi round that ended around 2 December; a possible announcement around the G20 summit on 14–15 December; comments on the proposed 25% US tariff by 5 January.",
   "links": [
     "us-tariffs-2026",
     "russian-oil",
@@ -425,6 +425,36 @@
         }
       ],
       "added": "2026-11-30"
+    },
+    {
+      "date": "2026-12-02",
+      "dateLabel": "1–2 Dec 2026",
+      "phase": "trade",
+      "title": "MEA says the trade deal is at an 'advanced stage'; Delhi round due to end",
+      "summary": "\"The India-US Bilateral Trade Agreement is at an advanced stage,\" foreign ministry spokesperson Randhir Jaiswal said on 1 December, adding that both sides \"remain engaged\", per PTI. He said the US chief negotiator, Assistant US Trade Representative Brendan Lynch, was in New Delhi and talks were ongoing. A senior official told IANS the three-day round, led on India's side by Additional Secretary Darpan Jain, was expected to end on 2 December. PTI said it was not yet clear whether a deal would be announced during Prime Minister Modi's trip to the US for the G20 summit this month. Mark Linscott of the US-India Strategic Partnership Forum, a business group, said the prospects of announcing that talks were substantially concluded at the summit on 14–15 December \"look very good\". No signing date has been set.",
+      "status": "Stated · MEA",
+      "numbers": [
+        {
+          "k": "Proposed US tariff",
+          "v": "up to 25%; 17% with a deal"
+        }
+      ],
+      "sources": [
+        {
+          "name": "PTI via ThePrint",
+          "url": "https://theprint.in/india/india-us-trade-deal-at-an-advanced-stage-mea/3114292/",
+          "primary": true
+        },
+        {
+          "name": "IANS via Social News XYZ",
+          "url": "https://www.socialnews.xyz/2026/12/02/india-us-officials-to-conclude-current-round-of-trade-talks-today/"
+        },
+        {
+          "name": "The Indian Eye",
+          "url": "https://theindianeye.com/2026/12/01/india-us-trade-deal-likely-around-g20-leaders-summit/"
+        }
+      ],
+      "added": "2026-12-02"
     }
   ]
 }

@@ -9,51 +9,51 @@
   "dek": "How the Nifty 50 and Sensex opened and closed each trading day, the overnight gap, and the reasons reporters gave.",
   "seoTitle": "Sensex and Nifty today: open, close and gap, day by day",
   "importance": 4,
-  "status": "Nifty falls 0.98% as the November rally pauses",
+  "status": "Nifty falls 0.86%, IT shares lead the drop",
   "tone": "live",
-  "big": "25,893.25",
-  "delta": "▼ 257.30 (0.98%)",
-  "bigLabel": "Nifty 50 close on 1 Dec",
-  "updated": "2026-12-01",
+  "big": "25,670.00",
+  "delta": "▼ 223.25 (0.86%)",
+  "bigLabel": "Nifty 50 close on 2 Dec",
+  "updated": "2026-12-02",
   "market": {
     "index": "Nifty 50",
     "second": "Sensex",
     "tz": "IST, closes 3:30 pm"
   },
   "glance": {
-    "what": "The Nifty 50 closed at 25,893.25 on 1 December, down 257.30 points (0.98%), after a lower open. The Sensex fell 537.94 points to 84,483.08.",
-    "why": "Reporters point to profit-taking after November's rally, selling in bank, financial and IT shares, and higher crude oil prices. Auto and realty shares fell the most.",
-    "next": "The RBI's policy meeting runs 2 to 4 December."
+    "what": "The Nifty 50 closed at 25,670 on 2 December, down 223.25 points (0.86%), its second straight fall. The Sensex fell 852.39 points to 83,630.69.",
+    "why": "Reporters point to profit-taking, higher crude oil prices and US bond yields, and caution before the RBI's rate decision. IT shares fell the most, led by TCS.",
+    "next": "The RBI announces its policy decision on 4 December."
   },
   "keyNumbers": [
     {
-      "label": "Nifty 50, 1 Dec",
-      "value": "25,893.25",
-      "note": "−257.30 (0.98%)",
+      "label": "Nifty 50, 2 Dec",
+      "value": "25,670.00",
+      "note": "−223.25 (0.86%)",
       "hot": true
     },
     {
-      "label": "Sensex, 1 Dec",
-      "value": "84,483.08",
-      "note": "−537.94 (0.63%)"
+      "label": "Sensex, 2 Dec",
+      "value": "83,630.69",
+      "note": "−852.39 (1.01%)"
     },
     {
-      "label": "Nifty Auto, 1 Dec",
-      "value": "−1.96%",
+      "label": "Nifty IT, 2 Dec",
+      "value": "−2.24%",
       "note": "weakest sector"
     },
     {
-      "label": "Nifty Midcap 100, 1 Dec",
-      "value": "−0.40%",
-      "note": "Smallcap 100 +0.79%"
+      "label": "Nifty Midcap 100, 2 Dec",
+      "value": "−1.04%",
+      "note": "Smallcap 100 −0.42%"
     }
   ],
   "forYou": "If you own an index fund or ETF that tracks the Nifty 50 or Sensex, its value moves roughly in step with these numbers. A gap at the open usually reflects news that broke while Indian markets were shut, such as overnight moves on Wall Street. This is information, not investment advice.",
   "upcoming": [
     {
-      "date": "2026-12-02",
-      "label": "2–4 Dec",
-      "text": "RBI monetary policy meeting"
+      "date": "2026-12-04",
+      "label": "4 Dec",
+      "text": "RBI policy decision"
     }
   ],
   "next": "Watch foreign investor flows, oil prices and the dollar.",
@@ -813,6 +813,62 @@
         }
       ],
       "added": "2026-12-01"
+    },
+    {
+      "date": "2026-12-02",
+      "dateLabel": "2 Dec 2026",
+      "phase": "market",
+      "title": "Nifty falls 0.86% to 25,670 as IT shares drop ahead of the RBI decision",
+      "summary": "The Nifty opened 0.36% lower at 25,800.70, according to Univest, and fell to about 25,596 by mid-morning. It closed down 223.25 points (0.86%) at 25,670, according to Business Today and DSIJ. The Sensex fell 852.39 points (1.01%) to 83,630.69. Nifty IT fell 2.24%, the weakest sector, and Nifty FMCG 1.45%, per DSIJ; Nifty Auto and Nifty Pharma ended slightly higher. The Nifty Midcap 100 fell 1.04% and the Smallcap 100 0.42%. TCS was the Nifty's biggest loser, down 3.92%, per DSIJ; PTI also named InterGlobe Aviation, HCL Tech and Titan among the losers and Trent, Adani Ports and Axis Bank among the gainers. Reports pointed to profit-taking, Brent crude rising towards $95–96 a barrel, higher US bond yields and caution before the RBI's rate decision on 4 December. Vinod Nair of Geojit Investments said stronger GDP growth had raised expectations of an RBI rate rise.",
+      "status": "Market data · Business Today, DSIJ, PTI",
+      "differs": "Only Univest gives an opening level (25,800.70); Kotak Neo put the Nifty at 25,762.35 at around 9:15 am. Brent is given as about $95 (DSIJ, Business Today) and $96.32 (PTI), at different times of day. A quote in Business Today says all sectors ended lower, but DSIJ's figures show Nifty Auto (+0.08%) and Nifty Pharma (+0.03%) slightly up.",
+      "numbers": [
+        {
+          "k": "Sensex close",
+          "v": "83,630.69 (−852.39)"
+        },
+        {
+          "k": "Nifty IT",
+          "v": "−2.24% (DSIJ)"
+        },
+        {
+          "k": "Nifty FMCG",
+          "v": "−1.45%"
+        },
+        {
+          "k": "Nifty Midcap 100",
+          "v": "−1.04%"
+        },
+        {
+          "k": "TCS",
+          "v": "−3.92%"
+        }
+      ],
+      "session": {
+        "prev": 25893.25,
+        "open": 25800.7,
+        "close": 25670.0
+      },
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-extend-fall-for-second-day-what-lies-ahead-for-d-street-570766-2026-12-02",
+          "primary": true
+        },
+        {
+          "name": "DSIJ",
+          "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-nifty-extend-losses-for-2nd-day-it-fmcg-and-realty-stocks-fall-60745"
+        },
+        {
+          "name": "PTI via The Pioneer",
+          "url": "https://dailypioneer.com/business/sensex-tumbles-852-points-nifty-ends-at-25670-as-market-decline-continues"
+        },
+        {
+          "name": "Univest (opening)",
+          "url": "https://univest.in/blogs/sensex-nifty-today-2-december-2026-muted-start-turns-1-percent-fall-crude-us-yields-rbi-rate-hike"
+        }
+      ],
+      "added": "2026-12-02"
     }
   ]
 }

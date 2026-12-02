@@ -1,593 +1,593 @@
 {
- "slug": "rbi-rate-cycle",
- "short": "RBI rates",
- "category": "Economy",
- "regions": [
-  "India"
- ],
- "title": "RBI’s interest-rate cycle: from five cuts to its first hike in over three years",
- "dek": "How the Reserve Bank went from cutting rates to raising them in 20 months, and what it means for your loans and the economy.",
- "seoTitle": "RBI repo rate 2025–2026: every cut and hike",
- "importance": 5,
- "status": "Next meeting 2–4 Dec",
- "tone": "wait",
- "big": "5.50%",
- "delta": "▲ 25 bps",
- "deltaTone": "neutral",
- "bigLabel": "Repo rate after the 7 Oct hike",
- "updated": "2026-12-02",
- "glance": {
-  "what": "On 7 Oct 2026 the RBI raised its key rate to 5.50%, its first increase since February 2023, after cutting it five times in 2025.",
-  "why": "Inflation picked up sharply through mid-2026. Borrowers with repo-linked floating loans may see higher EMIs at their next reset.",
-  "next": "The next policy meeting is 2–4 Dec 2026, with the decision on 4 December. With October inflation at 6.09%, 56 of 61 economists in a Reuters poll, all 14 in a Moneycontrol poll and most of 17 in a PTI poll expect a rise to 5.75%; Nomura, SBI and HSBC expect a bigger rise, to 6%. GDP grew 7.9% in July–September, above the RBI's 7.2% projection."
- },
- "keyNumbers": [
-  {
-   "label": "Repo rate",
-   "value": "5.50%",
-   "note": "▲ 25 bps on 7 Oct",
-   "hot": true
+  "slug": "rbi-rate-cycle",
+  "short": "RBI rates",
+  "category": "Economy",
+  "regions": [
+    "India"
+  ],
+  "title": "RBI’s interest-rate cycle: from five cuts to its first hike in over three years",
+  "dek": "How the Reserve Bank went from cutting rates to raising them in 20 months, and what it means for your loans and the economy.",
+  "seoTitle": "RBI repo rate 2025–2026: every cut and hike",
+  "importance": 5,
+  "status": "Next meeting 2–4 Dec",
+  "tone": "wait",
+  "big": "5.50%",
+  "delta": "▲ 25 bps",
+  "deltaTone": "neutral",
+  "bigLabel": "Repo rate after the 7 Oct hike",
+  "updated": "2026-12-02",
+  "glance": {
+    "what": "On 7 Oct 2026 the RBI raised its key rate to 5.50%, its first increase since February 2023, after cutting it five times in 2025.",
+    "why": "Inflation picked up sharply through mid-2026. Borrowers with repo-linked floating loans may see higher EMIs at their next reset.",
+    "next": "The next policy meeting is 2–4 Dec 2026, with the decision on 4 December. With October inflation at 6.09%, 56 of 61 economists in a Reuters poll, all 14 in a Moneycontrol poll and most of 17 in a PTI poll expect a rise to 5.75%; Nomura, SBI and HSBC expect a bigger rise, to 6%. GDP grew 7.9% in July–September, above the RBI's 7.2% projection."
   },
-  {
-   "label": "Standing deposit rate",
-   "value": "5.25%",
-   "note": "was 5.00%"
-  },
-  {
-   "label": "MSF / Bank rate",
-   "value": "5.75%",
-   "note": "was 5.50%"
-  },
-  {
-   "label": "Stance",
-   "value": "Calibrated tightening",
-   "note": "was neutral"
+  "keyNumbers": [
+    {
+      "label": "Repo rate",
+      "value": "5.50%",
+      "note": "▲ 25 bps on 7 Oct",
+      "hot": true
+    },
+    {
+      "label": "Standing deposit rate",
+      "value": "5.25%",
+      "note": "was 5.00%"
+    },
+    {
+      "label": "MSF / Bank rate",
+      "value": "5.75%",
+      "note": "was 5.50%"
+    },
+    {
+      "label": "Stance",
+      "value": "Calibrated tightening",
+      "note": "was neutral"
+    }
+  ],
+  "forYou": "Home and car loans linked to the repo rate may cost more at their next reset, depending on your loan terms. Fixed-rate loans you already have are not affected.",
+  "upcoming": [
+    {
+      "date": "2026-12-04",
+      "label": "4 Dec",
+      "text": "RBI policy decision (meeting began 2 Dec)"
+    }
+  ],
+  "next": "RBI policy meeting, 2–4 Dec 2026.",
+  "links": [
+    "inflation-2026",
+    "rupee-slide-2026"
+  ],
+  "events": [
+    {
+      "date": "2025-02-07",
+      "dateLabel": "Feb 2025",
+      "phase": "cut",
+      "title": "RBI starts cutting rates as inflation cools",
+      "summary": "The Monetary Policy Committee cuts the repo rate by 0.25 percentage points, starting an easing cycle.",
+      "status": "Confirmed",
+      "numbers": [
+        {
+          "k": "Repo rate",
+          "v": "6.50% → 6.25%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "RBI Annual Report",
+          "url": "https://rbi.org.in/SCRIPTs/AnnualReportPublications.aspx?Id=1463",
+          "primary": true
+        },
+        {
+          "name": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/amp/business/indian-economy-remains-resilient-rbi-governor-malhotra"
+        }
+      ],
+      "chartValue": 6.25
+    },
+    {
+      "date": "2025-04-09",
+      "dateLabel": "Apr 2025",
+      "phase": "cut",
+      "title": "A second 0.25-point cut",
+      "summary": "With retail inflation still easing, the RBI cuts again.",
+      "status": "Confirmed",
+      "numbers": [
+        {
+          "k": "Repo rate",
+          "v": "6.25% → 6.00%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/amp/business/indian-economy-remains-resilient-rbi-governor-malhotra"
+        }
+      ],
+      "chartValue": 6.0
+    },
+    {
+      "date": "2025-06-06",
+      "dateLabel": "Jun 2025",
+      "phase": "cut",
+      "title": "A big 0.50-point cut, then a signal to slow down",
+      "summary": "The MPC front-loads a larger cut but switches its stance from accommodative to neutral, saying room for more cuts is limited.",
+      "status": "Confirmed",
+      "numbers": [
+        {
+          "k": "Repo rate",
+          "v": "6.00% → 5.50%"
+        },
+        {
+          "k": "Vote",
+          "v": "5–1"
+        },
+        {
+          "k": "Stance",
+          "v": "Accommodative → Neutral"
+        }
+      ],
+      "sources": [
+        {
+          "name": "RBI Annual Report",
+          "url": "https://rbi.org.in/SCRIPTs/AnnualReportPublications.aspx?Id=1463",
+          "primary": true
+        },
+        {
+          "name": "Outlook Money",
+          "url": "https://www.outlookmoney.com/amp/story/banking/rbi-mpc-meet-2026-rbi-keeps-repo-rate-unchanged-at-525-per-cent"
+        }
+      ],
+      "chartValue": 5.5
+    },
+    {
+      "date": "2025-10-01",
+      "dateLabel": "Aug–Oct 2025",
+      "phase": "hold",
+      "title": "Rates on hold amid US tariff uncertainty",
+      "summary": "The RBI keeps the rate at 5.50% at two meetings while earlier cuts work through the banking system.",
+      "status": "Confirmed",
+      "numbers": [
+        {
+          "k": "Repo rate",
+          "v": "5.50% (unchanged)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "RBI Annual Report",
+          "url": "https://rbi.org.in/SCRIPTs/AnnualReportPublications.aspx?Id=1463",
+          "primary": true
+        },
+        {
+          "name": "Continuum Economics",
+          "url": "https://continuumeconomics.com/a/9b35b127/rbi-holds-rates-balances-growth-optimism-with-global-risks"
+        }
+      ],
+      "chartValue": 5.5
+    },
+    {
+      "date": "2025-12-05",
+      "dateLabel": "Dec 2025",
+      "phase": "cut",
+      "title": "The last cut of the cycle",
+      "summary": "A unanimous 0.25-point cut takes total easing since February to 1.25 percentage points.",
+      "status": "Confirmed",
+      "numbers": [
+        {
+          "k": "Repo rate",
+          "v": "5.50% → 5.25%"
+        },
+        {
+          "k": "Vote",
+          "v": "Unanimous"
+        },
+        {
+          "k": "Total cuts",
+          "v": "125 bps"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Sahi",
+          "url": "https://www.sahi.com/blogs/rbi-cut-repo-rate-by-25-bps-to-5-25-amid-easing-inflation"
+        },
+        {
+          "name": "Outlook Money",
+          "url": "https://www.outlookmoney.com/banking/rbi-mpc-2026-5-key-takeaways-as-repo-rate-remains-at-525-per-cent"
+        }
+      ],
+      "chartValue": 5.25
+    },
+    {
+      "date": "2026-02-06",
+      "dateLabel": "6 Feb 2026",
+      "phase": "hold",
+      "title": "Hold as the rupee hits a record low",
+      "summary": "The RBI holds at 5.25% with the rupee near 92 to the dollar and geopolitical risks rising.",
+      "status": "Confirmed",
+      "numbers": [
+        {
+          "k": "Repo rate",
+          "v": "5.25% (unchanged)"
+        },
+        {
+          "k": "Rupee",
+          "v": "≈ ₹92 / $"
+        }
+      ],
+      "sources": [
+        {
+          "name": "5paisa",
+          "url": "https://www.5paisa.com/news/rbi-keeps-repo-rate-unchanged-at-525-in-february-2026-mpc-review"
+        },
+        {
+          "name": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/amp/business/indian-economy-remains-resilient-rbi-governor-malhotra"
+        },
+        {
+          "name": "IndiaBonds",
+          "url": "https://www.indiabonds.com/bonduni/news/february-2026-rbi-monetary-policy-highlights/"
+        }
+      ],
+      "chartValue": 5.25
+    },
+    {
+      "date": "2026-06-05",
+      "dateLabel": "Apr–Jun 2026",
+      "phase": "hold",
+      "title": "Two more holds as energy prices climb",
+      "summary": "On 8 April and 5 June the RBI stays put, citing global uncertainty and elevated energy prices linked to the West Asia conflict.",
+      "status": "Confirmed",
+      "numbers": [
+        {
+          "k": "Repo rate",
+          "v": "5.25% (unchanged)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/amp/latest/economy/story/rbi-mpc-2026-repo-rate-unchanged-at-525-maintains-neutral-stance-524548-2026-04-08"
+        },
+        {
+          "name": "RBI statement, 5 Jun 2026 (via TaxGuru)",
+          "url": "https://taxguru.in/?p=1048778"
+        }
+      ],
+      "chartValue": 5.25
+    },
+    {
+      "date": "2026-08-05",
+      "dateLabel": "5 Aug 2026",
+      "phase": "hold",
+      "title": "Fifth hold in a row; RBI wants more clarity on inflation",
+      "summary": "The MPC holds unanimously and says it needs more clarity on the path of inflation before acting.",
+      "status": "Confirmed",
+      "numbers": [
+        {
+          "k": "Repo rate",
+          "v": "5.25% (unchanged)"
+        },
+        {
+          "k": "FY27 CPI forecast",
+          "v": "5.0%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Moneylife",
+          "url": "https://www.moneylife.in/article/rbi-keeps-repo-rate-unchanged-at-525-percentage-amid-west-asia-conflict-and-trade-uncertainty/81258.html"
+        },
+        {
+          "name": "Sahi",
+          "url": "https://sahi.com/blogs/rbi-mpc-meeting-august-2026-highlights"
+        }
+      ],
+      "chartValue": 5.25
+    },
+    {
+      "date": "2026-09-24",
+      "dateLabel": "24 Sep 2026",
+      "phase": "forecast",
+      "title": "Forecasters start calling for a hike",
+      "summary": "S&P expects a rise to 5.50%. Fitch sees 5.75% by early 2027. SBI Research recommends hikes in both October and December.",
+      "status": "Forecast, not RBI action",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/latest/economy/story/rbi-repo-rate-hike-on-or-off-sp-sees-5-5-fitch-projects-5-75-in-2027-557373-2026-09-24"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-30",
+      "dateLabel": "Jul–Sep 2026",
+      "phase": "data",
+      "title": "Inflation jumps",
+      "summary": "Retail inflation averages 4.9% in July–September, up from 3.9% the quarter before. Wholesale inflation tops 10%.",
+      "status": "Official data",
+      "numbers": [
+        {
+          "k": "CPI (Q2 avg)",
+          "v": "4.9%"
+        },
+        {
+          "k": "Food inflation",
+          "v": "6.4%"
+        },
+        {
+          "k": "WPI (Q2 avg)",
+          "v": "10.4%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "PRS Monthly Policy Review, Oct 2026",
+          "url": "https://prsindia.org/files/policy/policy_annual_policy_review/Monthly%20Policy%20Review/2026-11-02/MPR_October_2026.pdf",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "date": "2026-10-07",
+      "dateLabel": "7 Oct 2026",
+      "phase": "hike",
+      "key": true,
+      "title": "RBI raises rates for the first time since February 2023",
+      "summary": "A unanimous 0.25-point hike to 5.50%. The stance shifts to “calibrated tightening” on a 4–2 vote, which signals that rate cuts are off the table for now.",
+      "status": "Confirmed · RBI statement",
+      "numbers": [
+        {
+          "k": "Repo rate",
+          "v": "5.25% → 5.50%"
+        },
+        {
+          "k": "SDF",
+          "v": "5.00% → 5.25%"
+        },
+        {
+          "k": "MSF / Bank rate",
+          "v": "5.50% → 5.75%"
+        },
+        {
+          "k": "Rate vote",
+          "v": "Unanimous"
+        },
+        {
+          "k": "Stance vote",
+          "v": "4–2"
+        },
+        {
+          "k": "CRR daily minimum",
+          "v": "90% → 99%"
+        }
+      ],
+      "differs": "The FY27 inflation projection is listed as 5.0% by PRS but reported as 5.2% by Swarajya and Deccan Herald. Check the RBI statement before citing.",
+      "sources": [
+        {
+          "name": "SCC Online (RBI statement)",
+          "url": "https://www.scconline.com/blog/post/2026/10/09/rbi-hikes-repo-rate-to-5-50-percent-october-2026/",
+          "primary": true
+        },
+        {
+          "name": "Deccan Herald",
+          "url": "https://www.deccanherald.com/business/rbi-mpc-meeting-2026-repo-rate-hiked-by-25-basis-points-to-55-newsalert-4173194"
+        },
+        {
+          "name": "Oneindia / ANI",
+          "url": "https://www.oneindia.com/business/rbi-hikes-policy-repo-rate-by-25-basis-point-to-5-5-8227137.html"
+        },
+        {
+          "name": "Moneylife",
+          "url": "https://www.moneylife.in/article/repo-rate-raised-to-550-percentage-by-rbi-amid-challenging-global-uncertainty-inflation/81869.html"
+        },
+        {
+          "name": "Swarajya",
+          "url": "https://swarajyamag.com/economy/rbi-raises-repo-rate-to-55-per-cent-projects-fy27-growth-at-71-per-cent-and-inflation-at-52-per-cent"
+        },
+        {
+          "name": "PRS Monthly Policy Review",
+          "url": "https://prsindia.org/files/policy/policy_annual_policy_review/Monthly%20Policy%20Review/2026-11-02/MPR_October_2026.pdf"
+        },
+        {
+          "name": "Corplaw Updates",
+          "url": "https://www.corplawupdates.in/updates/rbi-repo-rate-hike-5-50-percent-october-2026"
+        }
+      ],
+      "chartValue": 5.5
+    },
+    {
+      "date": "2026-11-12",
+      "dateLabel": "12 Nov 2026",
+      "phase": "data",
+      "title": "Inflation crosses 6% before the December meeting",
+      "summary": "October retail inflation comes in at 6.09%, above the RBI's tolerance band. It is the last inflation reading before the 2–4 Dec policy meeting, and economists are now talking about another hike.",
+      "status": "Official data · MoSPI",
+      "numbers": [
+        {
+          "k": "CPI, Oct",
+          "v": "6.09%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/economy/news/retail-inflation-at-6-09-in-october-breaches-rbi-s-upper-band-after-2-yrs-126111201088_1.html",
+          "primary": true
+        },
+        {
+          "name": "The Daily Jagran",
+          "url": "https://thedailyjagran.com/business/news/retail-inflation-breaches-6pc-after-two-years-are-repo-rate-hikes-inevitable-10336101"
+        }
+      ],
+      "added": "2026-11-13"
+    },
+    {
+      "date": "2026-11-20",
+      "dateLabel": "20 Nov 2026",
+      "phase": "data",
+      "title": "Reuters poll: most economists expect a December hike to 5.75%",
+      "summary": "In a Reuters poll taken from 13 to 20 November, 56 of 61 economists expect the RBI to raise the repo rate by 0.25 percentage points to 5.75% at its 2–4 December meeting. Three expect no change and two expect a bigger rise. Most (34 of 46) expect one more rise, to 6%, in February. Economists cite higher energy costs from the Middle East war and a patchy monsoon, and expect inflation to stay above the RBI's 4% target this year and next. This is a forecast by economists, not an RBI decision.",
+      "status": "Reported · Reuters poll",
+      "numbers": [
+        {
+          "k": "Expect a hike to 5.75%",
+          "v": "56 of 61"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters, via WBOW",
+          "url": "https://1027wbow.com/2026/11/20/indias-rbi-expected-to-raise-rates-in-december-deliver-final-hike-in-february-reuters-poll/",
+          "primary": true
+        }
+      ],
+      "added": "2026-11-20"
+    },
+    {
+      "date": "2026-11-23",
+      "dateLabel": "23 Nov 2026",
+      "phase": "data",
+      "title": "Moneycontrol poll: all 14 economists expect a December hike to 5.75%",
+      "summary": "All 14 economists polled by Moneycontrol expect the RBI to raise the repo rate by 0.25 percentage points to 5.75% at its 2–4 December meeting. Their forecasts for where the rate will peak range from 5.75% to 6.25%. Some expect inflation to stay above 6% for the next two quarters. This is a forecast by economists, not an RBI decision.",
+      "status": "Reported · Moneycontrol poll",
+      "numbers": [
+        {
+          "k": "Expect a hike to 5.75%",
+          "v": "14 of 14"
+        },
+        {
+          "k": "Expected peak rate",
+          "v": "5.75–6.25%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "NewsBytes (Moneycontrol poll)",
+          "url": "https://www.newsbytesapp.com/news/business/rbi-to-raise-repo-rate-by-25bps-in-december-survey/story",
+          "primary": true
+        },
+        {
+          "name": "News Minimalist (Moneycontrol poll)",
+          "url": "https://www.newsminimalist.com/articles/rbi-mpc-poll-economists-see-25-bps-december-rate-hike-as-inflation-tops-6percent-8654a694"
+        }
+      ],
+      "added": "2026-11-26"
+    },
+    {
+      "date": "2026-11-27",
+      "dateLabel": "27 Nov 2026",
+      "phase": "forecast",
+      "title": "Nomura now expects a half-point hike in December; Bank of Baroda sticks with a quarter point",
+      "summary": "Nomura raised its forecast for the RBI's December decision to a 50 basis point (0.50 percentage point) rise from 25, mainly because food prices have climbed faster than expected, Business Standard reports. It puts the odds at 60% for 50 points and 40% for 25, and expects a pause after that. Bank of Baroda still expects a 25-point rise, which the report describes as the consensus. Nomura expects November retail inflation of about 6.4%.",
+      "status": "Stated · Nomura, Bank of Baroda",
+      "numbers": [
+        {
+          "k": "Nomura call",
+          "v": "+50 bps (60% odds)"
+        },
+        {
+          "k": "BoB call",
+          "v": "+25 bps"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/amp/finance/news/nomura-raises-december-rbi-rate-hike-call-to-50-bps-bob-sticks-to-25-bps-126112700852_1.html",
+          "primary": true
+        }
+      ],
+      "added": "2026-11-29"
+    },
+    {
+      "date": "2026-11-30",
+      "dateLabel": "30 Nov 2026",
+      "phase": "data",
+      "title": "Economy grew 7.9% in July–September, faster than forecast",
+      "summary": "India's GDP (the value of everything the economy produces) grew 7.9% in July–September from a year earlier, government figures released on 30 November show, per Scroll and Investing.com. Growth was 7.8% in April–June. Economists polled by Reuters had expected 7.6%, Marketcalls reports, and the RBI's October projection for the quarter was 7.2%. Manufacturing grew 9.3% and construction 9.8%, while farm output grew 2.1% and mining shrank 5.2%, per Investing.com. Prime Minister Narendra Modi called the figure \"MOMENTOUS\" in a post on X. Faster growth gives the RBI less reason to hold off on raising rates to fight inflation, Marketcalls notes; the RBI announces its decision on 4 December.",
+      "status": "Official data · MoSPI, via Scroll and Investing.com",
+      "differs": "Scroll puts manufacturing growth at 12%; Investing.com, Marketcalls and Gujarat Samachar give 9.3%.",
+      "numbers": [
+        {
+          "k": "GDP growth, Jul–Sep",
+          "v": "7.9%"
+        },
+        {
+          "k": "Apr–Jun",
+          "v": "7.8%"
+        },
+        {
+          "k": "Reuters poll",
+          "v": "7.6%"
+        },
+        {
+          "k": "RBI projection",
+          "v": "7.2%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Scroll",
+          "url": "https://scroll.in/latest/1097435/indias-gdp-grew-at-7-9-in-july-september-quarter-says-centre",
+          "primary": true
+        },
+        {
+          "name": "Investing.com",
+          "url": "https://www.investing.com/news/economic-indicators/indias-gdp-grows-79-in-q2-led-by-industry-93CH-5055343"
+        },
+        {
+          "name": "Marketcalls",
+          "url": "https://www.marketcalls.in/economy/india-q2-gdp-growth-hits-7-9-four-days-before-the-rbi-decision.html"
+        }
+      ],
+      "added": "2026-11-30"
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "1 Dec 2026",
+      "phase": "forecast",
+      "title": "HSBC expects a half-point hike to 6%; most economists in a PTI poll still see a quarter point",
+      "summary": "HSBC economists expect the RBI to raise the repo rate by 0.50 percentage points to 6% on 4 December, per IANS and Nation Press. They also expect the RBI to raise its inflation and growth forecasts and keep its \"calibrated tightening\" stance. HSBC's other scenario is two quarter-point rises at back-to-back meetings. It notes that overnight call rates have been above the repo rate for about a month, which it calls \"tightening by stealth\". In a PTI poll of 17 experts published on 30 November, most expect a 0.25-point rise, to 5.75%. SBI economists now expect 0.50 points and see it as the last rise in this cycle; Nomura also expects 0.50. These are forecasts, not an RBI decision.",
+      "status": "Stated · HSBC; Reported · PTI poll",
+      "numbers": [
+        {
+          "k": "HSBC call",
+          "v": "+50 bps, to 6%"
+        },
+        {
+          "k": "PTI poll",
+          "v": "most of 17 expect +25 bps"
+        }
+      ],
+      "differs": "The PTI poll report says October's rise took the repo rate to 5.75%; RBI figures in this timeline, Outlook Money and HSBC's 6% call (after 50 bps) put it at 5.50%.",
+      "sources": [
+        {
+          "name": "IANS via Social News XYZ",
+          "url": "https://www.socialnews.xyz/2026/12/01/rbi-likely-to-unveil-upwardly-revised-inflation-growth-forecasts-hsbc",
+          "primary": true
+        },
+        {
+          "name": "Nation Press",
+          "url": "https://www.nationpress.com/sciencetech/hsbc-sees-50-bps-rbi-hike-repo-at-6percent"
+        },
+        {
+          "name": "PTI via Greater Kashmir",
+          "url": "https://www.greaterkashmir.com/business/rbi-likely-to-raise-repo-rate-by-25-bps-in-december-12852134"
+        },
+        {
+          "name": "Outlook Money",
+          "url": "https://www.outlookmoney.com/invest/rbi-december-mpc-meeting-25-or-50-bps-repo-rate-hike-expectations"
+        }
+      ],
+      "added": "2026-12-02"
+    }
+  ],
+  "chart": {
+    "title": "Repo rate, %",
+    "unit": "%",
+    "step": true,
+    "note": "The RBI's repo rate after each decision in this timeline."
   }
- ],
- "forYou": "Home and car loans linked to the repo rate may cost more at their next reset, depending on your loan terms. Fixed-rate loans you already have are not affected.",
- "upcoming": [
-  {
-   "date": "2026-12-02",
-   "label": "2–4 Dec",
-   "text": "Next RBI policy meeting"
-  }
- ],
- "next": "RBI policy meeting, 2–4 Dec 2026.",
- "links": [
-  "inflation-2026",
-  "rupee-slide-2026"
- ],
- "events": [
-  {
-   "date": "2025-02-07",
-   "dateLabel": "Feb 2025",
-   "phase": "cut",
-   "title": "RBI starts cutting rates as inflation cools",
-   "summary": "The Monetary Policy Committee cuts the repo rate by 0.25 percentage points, starting an easing cycle.",
-   "status": "Confirmed",
-   "numbers": [
-    {
-     "k": "Repo rate",
-     "v": "6.50% → 6.25%"
-    }
-   ],
-   "sources": [
-    {
-     "name": "RBI Annual Report",
-     "url": "https://rbi.org.in/SCRIPTs/AnnualReportPublications.aspx?Id=1463",
-     "primary": true
-    },
-    {
-     "name": "Free Press Journal",
-     "url": "https://www.freepressjournal.in/amp/business/indian-economy-remains-resilient-rbi-governor-malhotra"
-    }
-   ],
-   "chartValue": 6.25
-  },
-  {
-   "date": "2025-04-09",
-   "dateLabel": "Apr 2025",
-   "phase": "cut",
-   "title": "A second 0.25-point cut",
-   "summary": "With retail inflation still easing, the RBI cuts again.",
-   "status": "Confirmed",
-   "numbers": [
-    {
-     "k": "Repo rate",
-     "v": "6.25% → 6.00%"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Free Press Journal",
-     "url": "https://www.freepressjournal.in/amp/business/indian-economy-remains-resilient-rbi-governor-malhotra"
-    }
-   ],
-   "chartValue": 6.0
-  },
-  {
-   "date": "2025-06-06",
-   "dateLabel": "Jun 2025",
-   "phase": "cut",
-   "title": "A big 0.50-point cut, then a signal to slow down",
-   "summary": "The MPC front-loads a larger cut but switches its stance from accommodative to neutral, saying room for more cuts is limited.",
-   "status": "Confirmed",
-   "numbers": [
-    {
-     "k": "Repo rate",
-     "v": "6.00% → 5.50%"
-    },
-    {
-     "k": "Vote",
-     "v": "5–1"
-    },
-    {
-     "k": "Stance",
-     "v": "Accommodative → Neutral"
-    }
-   ],
-   "sources": [
-    {
-     "name": "RBI Annual Report",
-     "url": "https://rbi.org.in/SCRIPTs/AnnualReportPublications.aspx?Id=1463",
-     "primary": true
-    },
-    {
-     "name": "Outlook Money",
-     "url": "https://www.outlookmoney.com/amp/story/banking/rbi-mpc-meet-2026-rbi-keeps-repo-rate-unchanged-at-525-per-cent"
-    }
-   ],
-   "chartValue": 5.5
-  },
-  {
-   "date": "2025-10-01",
-   "dateLabel": "Aug–Oct 2025",
-   "phase": "hold",
-   "title": "Rates on hold amid US tariff uncertainty",
-   "summary": "The RBI keeps the rate at 5.50% at two meetings while earlier cuts work through the banking system.",
-   "status": "Confirmed",
-   "numbers": [
-    {
-     "k": "Repo rate",
-     "v": "5.50% (unchanged)"
-    }
-   ],
-   "sources": [
-    {
-     "name": "RBI Annual Report",
-     "url": "https://rbi.org.in/SCRIPTs/AnnualReportPublications.aspx?Id=1463",
-     "primary": true
-    },
-    {
-     "name": "Continuum Economics",
-     "url": "https://continuumeconomics.com/a/9b35b127/rbi-holds-rates-balances-growth-optimism-with-global-risks"
-    }
-   ],
-   "chartValue": 5.5
-  },
-  {
-   "date": "2025-12-05",
-   "dateLabel": "Dec 2025",
-   "phase": "cut",
-   "title": "The last cut of the cycle",
-   "summary": "A unanimous 0.25-point cut takes total easing since February to 1.25 percentage points.",
-   "status": "Confirmed",
-   "numbers": [
-    {
-     "k": "Repo rate",
-     "v": "5.50% → 5.25%"
-    },
-    {
-     "k": "Vote",
-     "v": "Unanimous"
-    },
-    {
-     "k": "Total cuts",
-     "v": "125 bps"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Sahi",
-     "url": "https://www.sahi.com/blogs/rbi-cut-repo-rate-by-25-bps-to-5-25-amid-easing-inflation"
-    },
-    {
-     "name": "Outlook Money",
-     "url": "https://www.outlookmoney.com/banking/rbi-mpc-2026-5-key-takeaways-as-repo-rate-remains-at-525-per-cent"
-    }
-   ],
-   "chartValue": 5.25
-  },
-  {
-   "date": "2026-02-06",
-   "dateLabel": "6 Feb 2026",
-   "phase": "hold",
-   "title": "Hold as the rupee hits a record low",
-   "summary": "The RBI holds at 5.25% with the rupee near 92 to the dollar and geopolitical risks rising.",
-   "status": "Confirmed",
-   "numbers": [
-    {
-     "k": "Repo rate",
-     "v": "5.25% (unchanged)"
-    },
-    {
-     "k": "Rupee",
-     "v": "≈ ₹92 / $"
-    }
-   ],
-   "sources": [
-    {
-     "name": "5paisa",
-     "url": "https://www.5paisa.com/news/rbi-keeps-repo-rate-unchanged-at-525-in-february-2026-mpc-review"
-    },
-    {
-     "name": "Free Press Journal",
-     "url": "https://www.freepressjournal.in/amp/business/indian-economy-remains-resilient-rbi-governor-malhotra"
-    },
-    {
-     "name": "IndiaBonds",
-     "url": "https://www.indiabonds.com/bonduni/news/february-2026-rbi-monetary-policy-highlights/"
-    }
-   ],
-   "chartValue": 5.25
-  },
-  {
-   "date": "2026-06-05",
-   "dateLabel": "Apr–Jun 2026",
-   "phase": "hold",
-   "title": "Two more holds as energy prices climb",
-   "summary": "On 8 April and 5 June the RBI stays put, citing global uncertainty and elevated energy prices linked to the West Asia conflict.",
-   "status": "Confirmed",
-   "numbers": [
-    {
-     "k": "Repo rate",
-     "v": "5.25% (unchanged)"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Business Today",
-     "url": "https://www.businesstoday.in/amp/latest/economy/story/rbi-mpc-2026-repo-rate-unchanged-at-525-maintains-neutral-stance-524548-2026-04-08"
-    },
-    {
-     "name": "RBI statement, 5 Jun 2026 (via TaxGuru)",
-     "url": "https://taxguru.in/?p=1048778"
-    }
-   ],
-   "chartValue": 5.25
-  },
-  {
-   "date": "2026-08-05",
-   "dateLabel": "5 Aug 2026",
-   "phase": "hold",
-   "title": "Fifth hold in a row; RBI wants more clarity on inflation",
-   "summary": "The MPC holds unanimously and says it needs more clarity on the path of inflation before acting.",
-   "status": "Confirmed",
-   "numbers": [
-    {
-     "k": "Repo rate",
-     "v": "5.25% (unchanged)"
-    },
-    {
-     "k": "FY27 CPI forecast",
-     "v": "5.0%"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Moneylife",
-     "url": "https://www.moneylife.in/article/rbi-keeps-repo-rate-unchanged-at-525-percentage-amid-west-asia-conflict-and-trade-uncertainty/81258.html"
-    },
-    {
-     "name": "Sahi",
-     "url": "https://sahi.com/blogs/rbi-mpc-meeting-august-2026-highlights"
-    }
-   ],
-   "chartValue": 5.25
-  },
-  {
-   "date": "2026-09-24",
-   "dateLabel": "24 Sep 2026",
-   "phase": "forecast",
-   "title": "Forecasters start calling for a hike",
-   "summary": "S&P expects a rise to 5.50%. Fitch sees 5.75% by early 2027. SBI Research recommends hikes in both October and December.",
-   "status": "Forecast, not RBI action",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "Business Today",
-     "url": "https://www.businesstoday.in/latest/economy/story/rbi-repo-rate-hike-on-or-off-sp-sees-5-5-fitch-projects-5-75-in-2027-557373-2026-09-24"
-    }
-   ]
-  },
-  {
-   "date": "2026-09-30",
-   "dateLabel": "Jul–Sep 2026",
-   "phase": "data",
-   "title": "Inflation jumps",
-   "summary": "Retail inflation averages 4.9% in July–September, up from 3.9% the quarter before. Wholesale inflation tops 10%.",
-   "status": "Official data",
-   "numbers": [
-    {
-     "k": "CPI (Q2 avg)",
-     "v": "4.9%"
-    },
-    {
-     "k": "Food inflation",
-     "v": "6.4%"
-    },
-    {
-     "k": "WPI (Q2 avg)",
-     "v": "10.4%"
-    }
-   ],
-   "sources": [
-    {
-     "name": "PRS Monthly Policy Review, Oct 2026",
-     "url": "https://prsindia.org/files/policy/policy_annual_policy_review/Monthly%20Policy%20Review/2026-11-02/MPR_October_2026.pdf",
-     "primary": true
-    }
-   ]
-  },
-  {
-   "date": "2026-10-07",
-   "dateLabel": "7 Oct 2026",
-   "phase": "hike",
-   "key": true,
-   "title": "RBI raises rates for the first time since February 2023",
-   "summary": "A unanimous 0.25-point hike to 5.50%. The stance shifts to “calibrated tightening” on a 4–2 vote, which signals that rate cuts are off the table for now.",
-   "status": "Confirmed · RBI statement",
-   "numbers": [
-    {
-     "k": "Repo rate",
-     "v": "5.25% → 5.50%"
-    },
-    {
-     "k": "SDF",
-     "v": "5.00% → 5.25%"
-    },
-    {
-     "k": "MSF / Bank rate",
-     "v": "5.50% → 5.75%"
-    },
-    {
-     "k": "Rate vote",
-     "v": "Unanimous"
-    },
-    {
-     "k": "Stance vote",
-     "v": "4–2"
-    },
-    {
-     "k": "CRR daily minimum",
-     "v": "90% → 99%"
-    }
-   ],
-   "differs": "The FY27 inflation projection is listed as 5.0% by PRS but reported as 5.2% by Swarajya and Deccan Herald. Check the RBI statement before citing.",
-   "sources": [
-    {
-     "name": "SCC Online (RBI statement)",
-     "url": "https://www.scconline.com/blog/post/2026/10/09/rbi-hikes-repo-rate-to-5-50-percent-october-2026/",
-     "primary": true
-    },
-    {
-     "name": "Deccan Herald",
-     "url": "https://www.deccanherald.com/business/rbi-mpc-meeting-2026-repo-rate-hiked-by-25-basis-points-to-55-newsalert-4173194"
-    },
-    {
-     "name": "Oneindia / ANI",
-     "url": "https://www.oneindia.com/business/rbi-hikes-policy-repo-rate-by-25-basis-point-to-5-5-8227137.html"
-    },
-    {
-     "name": "Moneylife",
-     "url": "https://www.moneylife.in/article/repo-rate-raised-to-550-percentage-by-rbi-amid-challenging-global-uncertainty-inflation/81869.html"
-    },
-    {
-     "name": "Swarajya",
-     "url": "https://swarajyamag.com/economy/rbi-raises-repo-rate-to-55-per-cent-projects-fy27-growth-at-71-per-cent-and-inflation-at-52-per-cent"
-    },
-    {
-     "name": "PRS Monthly Policy Review",
-     "url": "https://prsindia.org/files/policy/policy_annual_policy_review/Monthly%20Policy%20Review/2026-11-02/MPR_October_2026.pdf"
-    },
-    {
-     "name": "Corplaw Updates",
-     "url": "https://www.corplawupdates.in/updates/rbi-repo-rate-hike-5-50-percent-october-2026"
-    }
-   ],
-   "chartValue": 5.5
-  },
-  {
-   "date": "2026-11-12",
-   "dateLabel": "12 Nov 2026",
-   "phase": "data",
-   "title": "Inflation crosses 6% before the December meeting",
-   "summary": "October retail inflation comes in at 6.09%, above the RBI's tolerance band. It is the last inflation reading before the 2–4 Dec policy meeting, and economists are now talking about another hike.",
-   "status": "Official data · MoSPI",
-   "numbers": [
-    {
-     "k": "CPI, Oct",
-     "v": "6.09%"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Business Standard",
-     "url": "https://www.business-standard.com/economy/news/retail-inflation-at-6-09-in-october-breaches-rbi-s-upper-band-after-2-yrs-126111201088_1.html",
-     "primary": true
-    },
-    {
-     "name": "The Daily Jagran",
-     "url": "https://thedailyjagran.com/business/news/retail-inflation-breaches-6pc-after-two-years-are-repo-rate-hikes-inevitable-10336101"
-    }
-   ],
-   "added": "2026-11-13"
-  },
-  {
-   "date": "2026-11-20",
-   "dateLabel": "20 Nov 2026",
-   "phase": "data",
-   "title": "Reuters poll: most economists expect a December hike to 5.75%",
-   "summary": "In a Reuters poll taken from 13 to 20 November, 56 of 61 economists expect the RBI to raise the repo rate by 0.25 percentage points to 5.75% at its 2–4 December meeting. Three expect no change and two expect a bigger rise. Most (34 of 46) expect one more rise, to 6%, in February. Economists cite higher energy costs from the Middle East war and a patchy monsoon, and expect inflation to stay above the RBI's 4% target this year and next. This is a forecast by economists, not an RBI decision.",
-   "status": "Reported · Reuters poll",
-   "numbers": [
-    {
-     "k": "Expect a hike to 5.75%",
-     "v": "56 of 61"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Reuters, via WBOW",
-     "url": "https://1027wbow.com/2026/11/20/indias-rbi-expected-to-raise-rates-in-december-deliver-final-hike-in-february-reuters-poll/",
-     "primary": true
-    }
-   ],
-   "added": "2026-11-20"
-  },
-  {
-   "date": "2026-11-23",
-   "dateLabel": "23 Nov 2026",
-   "phase": "data",
-   "title": "Moneycontrol poll: all 14 economists expect a December hike to 5.75%",
-   "summary": "All 14 economists polled by Moneycontrol expect the RBI to raise the repo rate by 0.25 percentage points to 5.75% at its 2–4 December meeting. Their forecasts for where the rate will peak range from 5.75% to 6.25%. Some expect inflation to stay above 6% for the next two quarters. This is a forecast by economists, not an RBI decision.",
-   "status": "Reported · Moneycontrol poll",
-   "numbers": [
-    {
-     "k": "Expect a hike to 5.75%",
-     "v": "14 of 14"
-    },
-    {
-     "k": "Expected peak rate",
-     "v": "5.75–6.25%"
-    }
-   ],
-   "sources": [
-    {
-     "name": "NewsBytes (Moneycontrol poll)",
-     "url": "https://www.newsbytesapp.com/news/business/rbi-to-raise-repo-rate-by-25bps-in-december-survey/story",
-     "primary": true
-    },
-    {
-     "name": "News Minimalist (Moneycontrol poll)",
-     "url": "https://www.newsminimalist.com/articles/rbi-mpc-poll-economists-see-25-bps-december-rate-hike-as-inflation-tops-6percent-8654a694"
-    }
-   ],
-   "added": "2026-11-26"
-  },
-  {
-   "date": "2026-11-27",
-   "dateLabel": "27 Nov 2026",
-   "phase": "forecast",
-   "title": "Nomura now expects a half-point hike in December; Bank of Baroda sticks with a quarter point",
-   "summary": "Nomura raised its forecast for the RBI's December decision to a 50 basis point (0.50 percentage point) rise from 25, mainly because food prices have climbed faster than expected, Business Standard reports. It puts the odds at 60% for 50 points and 40% for 25, and expects a pause after that. Bank of Baroda still expects a 25-point rise, which the report describes as the consensus. Nomura expects November retail inflation of about 6.4%.",
-   "status": "Stated · Nomura, Bank of Baroda",
-   "numbers": [
-    {
-     "k": "Nomura call",
-     "v": "+50 bps (60% odds)"
-    },
-    {
-     "k": "BoB call",
-     "v": "+25 bps"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Business Standard",
-     "url": "https://www.business-standard.com/amp/finance/news/nomura-raises-december-rbi-rate-hike-call-to-50-bps-bob-sticks-to-25-bps-126112700852_1.html",
-     "primary": true
-    }
-   ],
-   "added": "2026-11-29"
-  },
-  {
-   "date": "2026-11-30",
-   "dateLabel": "30 Nov 2026",
-   "phase": "data",
-   "title": "Economy grew 7.9% in July–September, faster than forecast",
-   "summary": "India's GDP (the value of everything the economy produces) grew 7.9% in July–September from a year earlier, government figures released on 30 November show, per Scroll and Investing.com. Growth was 7.8% in April–June. Economists polled by Reuters had expected 7.6%, Marketcalls reports, and the RBI's October projection for the quarter was 7.2%. Manufacturing grew 9.3% and construction 9.8%, while farm output grew 2.1% and mining shrank 5.2%, per Investing.com. Prime Minister Narendra Modi called the figure \"MOMENTOUS\" in a post on X. Faster growth gives the RBI less reason to hold off on raising rates to fight inflation, Marketcalls notes; the RBI announces its decision on 4 December.",
-   "status": "Official data · MoSPI, via Scroll and Investing.com",
-   "differs": "Scroll puts manufacturing growth at 12%; Investing.com, Marketcalls and Gujarat Samachar give 9.3%.",
-   "numbers": [
-    {
-     "k": "GDP growth, Jul–Sep",
-     "v": "7.9%"
-    },
-    {
-     "k": "Apr–Jun",
-     "v": "7.8%"
-    },
-    {
-     "k": "Reuters poll",
-     "v": "7.6%"
-    },
-    {
-     "k": "RBI projection",
-     "v": "7.2%"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Scroll",
-     "url": "https://scroll.in/latest/1097435/indias-gdp-grew-at-7-9-in-july-september-quarter-says-centre",
-     "primary": true
-    },
-    {
-     "name": "Investing.com",
-     "url": "https://www.investing.com/news/economic-indicators/indias-gdp-grows-79-in-q2-led-by-industry-93CH-5055343"
-    },
-    {
-     "name": "Marketcalls",
-     "url": "https://www.marketcalls.in/economy/india-q2-gdp-growth-hits-7-9-four-days-before-the-rbi-decision.html"
-    }
-   ],
-   "added": "2026-11-30"
-  },
-  {
-   "date": "2026-12-01",
-   "dateLabel": "1 Dec 2026",
-   "phase": "forecast",
-   "title": "HSBC expects a half-point hike to 6%; most economists in a PTI poll still see a quarter point",
-   "summary": "HSBC economists expect the RBI to raise the repo rate by 0.50 percentage points to 6% on 4 December, per IANS and Nation Press. They also expect the RBI to raise its inflation and growth forecasts and keep its \"calibrated tightening\" stance. HSBC's other scenario is two quarter-point rises at back-to-back meetings. It notes that overnight call rates have been above the repo rate for about a month, which it calls \"tightening by stealth\". In a PTI poll of 17 experts published on 30 November, most expect a 0.25-point rise, to 5.75%. SBI economists now expect 0.50 points and see it as the last rise in this cycle; Nomura also expects 0.50. These are forecasts, not an RBI decision.",
-   "status": "Stated · HSBC; Reported · PTI poll",
-   "numbers": [
-    {
-     "k": "HSBC call",
-     "v": "+50 bps, to 6%"
-    },
-    {
-     "k": "PTI poll",
-     "v": "most of 17 expect +25 bps"
-    }
-   ],
-   "differs": "The PTI poll report says October's rise took the repo rate to 5.75%; RBI figures in this timeline, Outlook Money and HSBC's 6% call (after 50 bps) put it at 5.50%.",
-   "sources": [
-    {
-     "name": "IANS via Social News XYZ",
-     "url": "https://www.socialnews.xyz/2026/12/01/rbi-likely-to-unveil-upwardly-revised-inflation-growth-forecasts-hsbc",
-     "primary": true
-    },
-    {
-     "name": "Nation Press",
-     "url": "https://www.nationpress.com/sciencetech/hsbc-sees-50-bps-rbi-hike-repo-at-6percent"
-    },
-    {
-     "name": "PTI via Greater Kashmir",
-     "url": "https://www.greaterkashmir.com/business/rbi-likely-to-raise-repo-rate-by-25-bps-in-december-12852134"
-    },
-    {
-     "name": "Outlook Money",
-     "url": "https://www.outlookmoney.com/invest/rbi-december-mpc-meeting-25-or-50-bps-repo-rate-hike-expectations"
-    }
-   ],
-   "added": "2026-12-02"
-  }
- ],
- "chart": {
-  "title": "Repo rate, %",
-  "unit": "%",
-  "step": true,
-  "note": "The RBI's repo rate after each decision in this timeline."
- }
 }

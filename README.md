@@ -64,7 +64,7 @@ The home page, top to bottom:
 - **Next strip:** firm, dated events coming up.
 - **Moving now:** up to four stories in the full card style, with news in the last 48 hours (topped up with the next highest-ranked stories if fewer moved). The roll-ups `ai-this-week` and `ai-model-tracker` are left out here and in Latest updates, because they repeat news from each company's timeline (`ROLLUPS` in `build.py`). Followed stories are not forced in.
 - **Latest updates:** the eight newest events across all stories, grouped by day, each linking to that event.
-- **All timelines:** every active story as one line in four groups (AI, India economy, World and US, Travel and everyday; see `home_group()`). A green dot means its latest event is from today or yesterday. On phones the groups fold, with the first open.
+- **All timelines:** every active story as one line in five groups (AI, India economy, World and US, People, Travel and everyday; see `home_group()`). A green dot means its latest event is from today or yesterday. On phones the groups fold, with the first open.
 - **Quiet for now:** a story with no new event for 60 days, and nothing scheduled within 30 days, is listed in one line at the bottom until it gets a new event.
 
 The ranking runs in `build.py` (and the same formula exists in `static/app.js`). Keep the two in step if you change the formula.
@@ -81,11 +81,11 @@ Each story is a JSON file. To add an event, add an object to `events`:
 
 Optional: `"key": true` highlights it, `"differs": "…"` adds a Sources differ note, `"link": "<slug>"` links another story, `"added": "YYYY-MM-DD"` sets when it was added (used for "new since your last visit"; defaults to the event date).
 
-Phases: cut, hold, hike, data, forecast, policy, market, world, trade, law, tech.
+Phases: cut, hold, hike, data, forecast, policy, market, world, trade, law, tech, ai, travel, leadership, life.
 
 Optional story fields: `"people"` and `"companies"` (public figures and companies the story is mainly about; never private individuals) feed the big-names ranking point. `"disclosure"` adds a short conflict-of-interest note under the story's dek, e.g. when someone at Newspin once worked at the company covered.
 
-Each story also has `"regions"` (any of India, World, US), and a `category` (Economy, Markets, Trade, World, Policy, Tech, AI, Travel). Stories that started less than four months ago get a zoomed-in timeline track automatically.
+Each story also has `"regions"` (any of India, World, US), and a `category` (Economy, Markets, Trade, World, Policy, Tech, AI, Travel, People). Stories that started less than four months ago get a zoomed-in timeline track automatically.
 
 Also update `updated`, the card fields (`big`, `delta`, `bigLabel`, `status`, `tone`, `next`), `glance` and `upcoming` as the story moves. Then run `python3 build.py` and upload `dist/` again.
 

@@ -39,7 +39,7 @@
     }
   ],
   "bigNames": ["Donald Trump", "Narendra Modi", "Elon Musk", "Vladimir Putin", "Nvidia", "OpenAI", "Apple", "Google", "Reliance", "Tata"],
-  "order": [
+  "order": ["warren-buffett", 
     "delimitation-lok-sabha-bills",
     "israel-coalition-talks-2026",
     "duterte-icc-trial",
@@ -98,7 +98,8 @@
     "World",
     "Policy",
     "Tech",
-    "Travel"
+    "Travel",
+    "People"
   ],
   "regions": [
     "All",

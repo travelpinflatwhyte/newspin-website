@@ -9,23 +9,23 @@
  "dek": "From near 89 to the dollar in January to a record low near 96.90, then a rebound in November. What moved the rupee this year.",
  "seoTitle": "Rupee vs dollar 2026: record lows and the rebound",
  "importance": 4,
- "status": "Down 53 paise to 92.95",
+ "status": "Little changed at 92.97 before the RBI",
  "tone": "live",
- "big": "92.95",
- "delta": "▼ 53 paise on 2 Dec",
+ "big": "92.97",
+ "delta": "▼ 2 paise on 3 Dec",
  "deltaTone": "bad",
- "bigLabel": "Rupees per US dollar at the close on 2 Dec (PTI; Reuters 92.98). Eight-month high of 92.20 on 25 Nov; record closing low 96.88 on 8 Oct.",
+ "bigLabel": "Rupees per US dollar at the close on 3 Dec (PTI, provisional; Reuters 92.96). Eight-month high of 92.20 on 25 Nov; record closing low 96.88 on 8 Oct.",
  "updated": "2026-12-03",
  "glance": {
-  "what": "The rupee hit a string of record lows in 2026, with a record closing low of 96.88 per dollar on 8 October. It strengthened for most of November, closing at an eight-month high of 92.20 on 25 November. After slipping to 93.00 on 27 November, it rose 60 paise to 92.40 on 30 November on foreign inflows and closed unchanged on 1 December, per PTI.",
+  "what": "The rupee hit a string of record lows in 2026, with a record closing low of 96.88 per dollar on 8 October. It strengthened for most of November, closing at an eight-month high of 92.20 on 25 November. After slipping to 93.00 on 27 November, it rose 60 paise to 92.40 on 30 November on foreign inflows and closed unchanged on 1 December, per PTI. It fell 53 paise to 92.95 on 2 December and ended little changed at 92.97 on 3 December.",
   "why": "A weaker rupee makes imports like oil, electronics and foreign travel or education more expensive, and adds to inflation.",
   "next": "Oil refiners buying dollars in the market again, oil prices and the RBI's policy decision on 4 December are the near-term factors. A stronger dollar on US rate-rise bets would add pressure."
  },
  "keyNumbers": [
   {
-   "label": "Rupee per $, 2 Dec",
-   "value": "92.95",
-   "note": "close (PTI), −53 paise",
+   "label": "Rupee per $, 3 Dec",
+   "value": "92.97",
+   "note": "close (PTI), −2 paise",
    "hot": true
   },
   {
@@ -732,6 +732,33 @@
     {
      "name": "Business Recorder (Reuters)",
      "url": "https://www.brecorder.com/news/40451743/indian-rupee-hits-near-two-week-low-on-index-rebalancing-outflows-oil-firms-return"
+    }
+   ],
+   "added": "2026-12-03"
+  },
+  {
+   "date": "2026-12-03",
+   "dateLabel": "3 Dec 2026",
+   "phase": "market",
+   "title": "Rupee ends little changed near 92.97 before the RBI decision",
+   "summary": "The rupee closed at 92.97 per dollar on 3 December (provisional), down 2 paise, per PTI. It moved between 92.71 and 93.15 during the day. Dealers cited dollar buying by state-run oil companies and a stronger dollar; Reuters said the dollar index touched a 21-month high above 105. Brent crude fell 1.62% to $93.79 a barrel, per PTI. Reuters had the rupee at 92.96. Traders are waiting for the RBI's policy decision at 10 am on Friday 4 December; Reuters says most economists it polled expect a 0.25 percentage point rate rise.",
+   "status": "Market data · PTI, Reuters",
+   "numbers": [
+    {
+     "k": "Rupee close",
+     "v": "92.97 per $ (−2 paise, provisional)"
+    }
+   ],
+   "differs": "PTI gives 92.97 against a previous close of 92.95; Reuters gives 92.96 against 92.98, which it describes as 'up slightly'.",
+   "sources": [
+    {
+     "name": "PTI via DT Next",
+     "url": "https://www.dtnext.in/news/business/rupee-falls-2-paise-to-close-at-9297-against-us-dollar",
+     "primary": true
+    },
+    {
+     "name": "Business Recorder (Reuters)",
+     "url": "https://www.brecorder.com/news/40451919/indian-rupee-ends-choppy-day-flat-all-eyes-turn-to-rbi-policy-outcome"
     }
    ],
    "added": "2026-12-03"

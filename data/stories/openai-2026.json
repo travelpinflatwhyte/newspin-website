@@ -16,7 +16,7 @@
  "dek": "From GPT-4.5 to GPT-6 in 19 months, plus a confidential IPO filing, billions in losses and a race with Anthropic.",
  "seoTitle": "OpenAI timeline 2025–2026: GPT-5 to GPT-6, IPO",
  "importance": 4,
- "status": "Apple widens trade-secrets suit; UK testers say GPT-6.2 Astra beat their hardest cyber range",
+ "status": "OpenAI models stay in SpaceX's Grok Build",
  "tone": "live",
  "big": "$6.7 bn",
  "delta": "Q2 2026 revenue",
@@ -782,6 +782,37 @@
     }
    ],
    "added": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "dateLabel": "2 Dec 2026",
+   "phase": "tech",
+   "title": "OpenAI reverses its cutoff and agrees to keep its models in SpaceX's Grok Build",
+   "summary": "OpenAI and SpaceX reached a new agreement that keeps OpenAI's models in Grok Build, the coding app formerly called Cursor, per Reuters. It reverses OpenAI's plan, announced in August after SpaceX bought Cursor, to end the contract; OpenAI had proposed a 12 November cutoff and then temporarily extended access. Grok Build says OpenAI's GPT-6 family, including Astra and Sol 6.2, is now available. Per Unite.AI, the deal includes stronger protections against misuse of OpenAI's models and their outputs, including copying them to train rival models. Financial terms were not disclosed.",
+   "status": "Confirmed · OpenAI, Grok Build (via Reuters)",
+   "numbers": [
+    {
+     "k": "Earlier proposed cutoff",
+     "v": "12 Nov 2026"
+    },
+    {
+     "k": "Financial terms",
+     "v": "Not disclosed"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Reuters via The Star",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/03/openai-spacex-reach-deal-to-bring-openai-models-to-grok-build",
+     "primary": true
+    },
+    {
+     "name": "Unite.AI",
+     "url": "https://www.unite.ai/openai-reaches-spacex-agreement-to-keep-models-in-grok-build/"
+    }
+   ],
+   "added": "2026-12-03",
+   "link": "xai-grok-2026"
   }
  ],
  "updated": "2026-12-03"

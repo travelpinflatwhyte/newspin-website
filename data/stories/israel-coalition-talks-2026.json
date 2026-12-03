@@ -13,7 +13,7 @@
   "dek": "Netanyahu's bloc lost its majority on 27 October. His rival Gadi Eisenkot has until early December to build a coalition, and talks on a unity deal have failed.",
   "seoTitle": "Israel coalition talks 2026: Eisenkot vs Netanyahu",
   "importance": 3,
-  "status": "Eisenkot eyes minority government before 6 Dec deadline",
+  "status": "Bennett rules out Joint List-backed government; mandate ends 6 Dec",
   "tone": "hot",
   "big": "48",
   "delta": "seats signed up, 61 needed",
@@ -56,7 +56,7 @@
       "text": "Eisenkot's mandate ends unless extended (CBS, Al Jazeera, Times of Israel; AP earlier said 4 Dec)"
     }
   ],
-  "next": "Whether Eisenkot brings in United Torah Judaism or Ra'am, or seeks a minority government, before his mandate ends on 6 December; whether he asks for a 14-day extension.",
+  "next": "Whether Eisenkot reaches deals with United Torah Judaism and Ra'am, or asks for a 14-day extension, before his mandate ends on 6 December.",
   "links": [
     "west-asia-oil"
   ],
@@ -278,6 +278,37 @@
         {
           "name": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/2/whats-behind-netanyahus-call-for-protests-against-eisenkots-coalition"
+        }
+      ],
+      "added": "2026-12-03"
+    },
+    {
+      "date": "2026-12-02",
+      "dateLabel": "2 Dec 2026",
+      "phase": "world",
+      "title": "Bennett rules out a minority government that relies on the Joint List",
+      "summary": "A day after signing a coalition deal with Gadi Eisenkot, Naftali Bennett said in a video statement: 'We will not support a 48-seat government that relies on the Joint List, especially when there are alternatives,' per the Times of Israel. He did not rule out the Arab-led Ra'am party. Reuters says this removes Eisenkot's option of winning a confidence vote 48–46 with Ra'am abstaining; he now needs deals with United Torah Judaism (UTJ) and Ra'am. Bennett also wants to approve any deal with UTJ on military service for ultra-Orthodox men. UTJ leader Yaakov Asher accused him of 'anti-Torah-world sentiments'. Eisenkot wrote: 'Patience and composure. Change and reform are on the way.' His mandate ends on 6 December; he can ask President Herzog for a 14-day extension.",
+      "status": "Stated · Bennett, Eisenkot, UTJ",
+      "differs": "Ynet translates Eisenkot's post as 'Change and repair'; the Times of Israel has 'Change and reform'.",
+      "numbers": [
+        {
+          "k": "Eisenkot bloc",
+          "v": "48 of 120 seats"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/bennett-rules-out-minority-govt-reliant-on-joint-list-sets-demands-for-enlistment-opposed-by-utj/",
+          "primary": true
+        },
+        {
+          "name": "Reuters (via bdnews24)",
+          "url": "https://bdnews24.com/world/middle-east/aovon1y4hf"
+        },
+        {
+          "name": "Ynet",
+          "url": "https://www.ynetnews.com/article/rjrxlnryme"
         }
       ],
       "added": "2026-12-03"

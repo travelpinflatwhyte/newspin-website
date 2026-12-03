@@ -11,11 +11,11 @@
  "importance": 4,
  "status": "First volunteers vaccinated in Congo trial",
  "tone": "live",
- "big": "6,025",
- "delta": "deaths, 28 Nov",
+ "big": "6,086",
+ "delta": "deaths, 29 Nov (CDC)",
  "deltaTone": "bad",
  "bigLabel": "Ebola deaths in Congo in government data published on 28 November, with 12,254 confirmed cases (Reuters). Counts may change.",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "glance": {
   "what": "An outbreak of the Bundibugyo strain of Ebola, declared in May, has infected 12,021 confirmed people and killed 5,904 as of 24 November, per Congo's National Institute of Public Health. Almost all cases are in the Democratic Republic of the Congo, across 8 of its 26 provinces. Uganda, Kenya, Nigeria and France have also had cases. WHO has declared it a global health emergency.",
   "why": "Ebola spreads through contact with an infected person's body fluids and often kills. This strain has no approved vaccine or treatment. Fighting by armed groups in eastern Congo is hampering health workers, and travellers have carried the virus to other countries, which has led to airport screening and travel rules.",
@@ -448,6 +448,36 @@
     }
    ],
    "added": "2026-12-02"
+  },
+  {
+   "date": "2026-12-02",
+   "dateLabel": "2 Dec 2026",
+   "phase": "world",
+   "title": "Oxfam says aid cuts and neglected water systems gave the outbreak a two-month head start",
+   "summary": "An Oxfam report says aid cuts and years of neglect of water and sanitation systems in eastern Congo gave the outbreak a two-month head start, Reuters reports. Systems built during the 2018–2020 epidemic had largely fallen into disrepair. UN figures in the report show water and sanitation funding fell to $36.5 million in 2025 from nearly $81 million in 2024. A US health department spokesperson said Washington remains committed to fighting the outbreak. Separately, the US CDC counted 12,397 confirmed cases and 6,086 deaths as of 29 November, almost all in Congo.",
+   "status": "Stated · Oxfam; Official data · CDC",
+   "numbers": [
+    {
+     "k": "Confirmed cases (CDC, 29 Nov)",
+     "v": "12,397"
+    },
+    {
+     "k": "Deaths (CDC, 29 Nov)",
+     "v": "6,086"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Reuters (via Arab News)",
+     "url": "https://www.arabnews.pk/world/aid-cuts-neglected-infrastructure-worsened-congo-ebola-outbreak-oxfam-says-3008783",
+     "primary": true
+    },
+    {
+     "name": "US CDC",
+     "url": "https://www.cdc.gov/ebola/situation-summary/index.html"
+    }
+   ],
+   "added": "2026-12-03"
   }
  ]
 }

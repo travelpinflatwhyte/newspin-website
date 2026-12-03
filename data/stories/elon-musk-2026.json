@@ -1,0 +1,627 @@
+{
+ "slug": "elon-musk-2026",
+ "short": "Elon Musk",
+ "category": "People",
+ "regions": [
+  "US",
+  "World"
+ ],
+ "people": [
+  "Elon Musk"
+ ],
+ "companies": [
+  "Tesla",
+  "SpaceX",
+  "xAI",
+  "X"
+ ],
+ "title": "Elon Musk in 2026: SpaceX goes public, Tesla merger talks and court fights",
+ "dek": "Musk runs Tesla and SpaceX, which now owns xAI and X. His year: a record share sale, a lost OpenAI case, merger talks and new lawsuits.",
+ "seoTitle": "Elon Musk in 2026: timeline",
+ "importance": 4,
+ "status": "Tesla vote 3 Dec · merger talks",
+ "tone": "hot",
+ "big": "$820bn",
+ "delta": "▼ from $1.33tn peak (16 Jun)",
+ "deltaTone": "neutral",
+ "bigLabel": "Musk's net worth on the Bloomberg Billionaires Index, as reported on 26 Nov 2026. About $650 billion of it is SpaceX stock.",
+ "updated": "2026-12-03",
+ "glance": {
+  "what": "Elon Musk is chief executive of Tesla and of SpaceX, which bought his AI company xAI (and with it X, formerly Twitter) in February and listed on Nasdaq in June. The listing briefly made him the first person worth $1 trillion. Tesla and SpaceX have set up committees of independent directors to study merging the two companies.",
+  "why": "His companies build rockets, satellite internet, electric cars and AI. He was the biggest known donor in the 2026 US midterm elections, and his decisions on Starlink have affected Ukraine's front line and the satellite internet market in India.",
+  "next": "Tesla's annual meeting on 3 December (US time), where Musk is up for re-election to the board. Bloomberg reported that a Tesla–SpaceX merger could be announced as soon as December or slip into 2027. Musk has said he will appeal the OpenAI verdict, and lawsuits by New Mexico, Virginia and Oregon over Grok images are at an early stage."
+ },
+ "keyNumbers": [
+  {
+   "label": "Net worth",
+   "value": "$820bn",
+   "note": "Bloomberg, 26 Nov",
+   "hot": true
+  },
+  {
+   "label": "Tesla stake",
+   "value": "19.9%",
+   "note": "after June option exercise"
+  },
+  {
+   "label": "SpaceX voting power",
+   "value": "about 85%",
+   "note": "per SpaceX's listing papers (Electrek)"
+  },
+  {
+   "label": "Midterm donations",
+   "value": "$276m+",
+   "note": "July to October (AP, NYT)"
+  }
+ ],
+ "forYou": "If you own Tesla or SpaceX shares, or a fund that holds them, a merger of the two would need the backing of at least half of all Tesla shares, not just of the votes cast. US children with an active Trump Account are due two SpaceX shares under the November pledge; no date has been set.",
+ "links": [],
+ "next": "Tesla annual meeting 3 Dec (US); possible Tesla–SpaceX merger announcement; Musk's planned OpenAI appeal; Grok lawsuits.",
+ "upcoming": [
+  {
+   "date": "2026-12-03",
+   "label": "3 Dec (US)",
+   "text": "Tesla annual meeting at Giga Texas, 3 pm Central; Musk up for re-election to the board"
+  }
+ ],
+ "events": [
+  {
+   "date": "2002-03-01",
+   "dateLabel": "March 2002",
+   "phase": "leadership",
+   "title": "Founds SpaceX",
+   "summary": "Elon Musk founded SpaceX in March 2002 with money from the sale of PayPal. Its first rocket, Falcon 1, failed on its first launch in 2006 and reached orbit in September 2008.",
+   "status": "Reported",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/road-spacexs-juggernaut-ipo-152918051.html",
+     "primary": true
+    },
+    {
+     "name": "Fox Business",
+     "url": "https://www.foxbusiness.com/markets/spacex-ipo-elon-musk-trillionaire-net-worth"
+    }
+   ],
+   "added": "2026-12-03"
+  },
+  {
+   "date": "2022-10-27",
+   "dateLabel": "27 Oct 2022",
+   "phase": "leadership",
+   "title": "Buys Twitter for $44 billion",
+   "summary": "Musk completed his $44 billion purchase of Twitter, paying $54.20 a share and taking the company private. He dismissed several top executives the same day, including chief executive Parag Agrawal.",
+   "status": "Reported",
+   "numbers": [
+    {
+     "k": "Price",
+     "v": "$44bn"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2022/10/27/elon-musk-twitter-acquisition-closes/",
+     "primary": true
+    },
+    {
+     "name": "Boston Globe (AP)",
+     "url": "https://www.bostonglobe.com/2022/10/27/business/elon-musk-completes-44-billion-deal-own-twitter/"
+    }
+   ],
+   "added": "2026-12-03"
+  },
+  {
+   "date": "2025-05-28",
+   "dateLabel": "28 May 2025",
+   "phase": "world",
+   "title": "Leaves the Trump administration",
+   "summary": "Musk said his time as a 'special government employee', a role capped at 130 days, was ending. He had led the Department of Government Efficiency (DOGE), which brought thousands of federal job cuts and many lawsuits. Days earlier he had criticised President Trump's tax-and-spending bill: 'I think a bill can be big or it could be beautiful. But I don't know if it could be both.'",
+   "status": "Stated · Elon Musk",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/elon-musk-leaving-trump-administration-after-efforts-to-slash-federal-budget-through-doge",
+     "primary": true
+    },
+    {
+     "name": "ABC7",
+     "url": "https://abc7.com/post/elon-musk-is-leaving-trump-administration-criticizing-presidents-big-beautiful-bill/16580917/"
+    }
+   ],
+   "added": "2026-12-03"
+  },
+  {
+   "date": "2025-11-06",
+   "dateLabel": "6 Nov 2025",
+   "phase": "market",
+   "title": "Tesla shareholders approve a new pay plan worth up to about $878 billion",
+   "summary": "More than 75% of the Tesla shareholder vote backed a 10-year pay plan for Musk worth up to about $878 billion in Tesla stock, often called a $1 trillion package. He gets the shares only if Tesla meets targets, including a market value of $8.5 trillion, 20 million vehicles delivered, 1 million robotaxis in operation and 1 million robots sold.",
+   "status": "Reported",
+   "numbers": [
+    {
+     "k": "Maximum value",
+     "v": "about $878bn in stock"
+    },
+    {
+     "k": "Vote in favour",
+     "v": "over 75%"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2025/11/6/tesla-shareholders-approve-878bn-pay-plan-for-elon-musk",
+     "primary": true
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2025/12/19/musk-wins-us-appeal-to-restore-2018-tesla-pay-package"
+    }
+   ],
+   "added": "2026-12-03"
+  },
+  {
+   "date": "2025-12-19",
+   "dateLabel": "19 Dec 2025",
+   "phase": "law",
+   "key": true,
+   "title": "Delaware's top court restores his 2018 Tesla pay package",
+   "summary": "Delaware's Supreme Court unanimously reinstated Musk's 2018 Tesla pay package, overturning a 2024 lower-court ruling that had cancelled it. The justices said cancelling it left him 'uncompensated for his time and efforts over a period of six years'. The package gave him options on about 304 million Tesla shares. The case was brought by an investor who held nine Tesla shares.",
+   "status": "Confirmed · Delaware Supreme Court",
+   "numbers": [
+    {
+     "k": "Value when set in 2018",
+     "v": "$56bn"
+    },
+    {
+     "k": "Options",
+     "v": "about 304 million shares"
+    }
+   ],
+   "differs": "Estimates of the package's value at the time differ by date and method: Al Jazeera says it had grown to about $120 billion by early November 2025; TechCrunch cites a Bloomberg estimate of about $140 billion in the week of the ruling.",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2025/12/19/elon-musks-56b-tesla-pay-package-restored-by-delaware-supreme-court",
+     "primary": true
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2025/12/19/musk-wins-us-appeal-to-restore-2018-tesla-pay-package"
+    }
+   ],
+   "added": "2026-12-03"
+  },
+  {
+   "date": "2026-02-02",
+   "dateLabel": "2 Feb 2026",
+   "phase": "leadership",
+   "key": true,
+   "link": "xai-grok-2026",
+   "title": "SpaceX buys his AI company xAI",
+   "summary": "SpaceX bought xAI, Musk's AI company and the maker of the Grok chatbot, in an all-stock deal. xAI already owned X, formerly Twitter. People familiar with the deal said it valued SpaceX at $1 trillion and xAI at $250 billion; Reuters, citing LSEG data, called it the largest merger on record. Musk said it marked 'not just the next chapter, but the next book' for the two companies.",
+   "status": "Reported",
+   "numbers": [
+    {
+     "k": "SpaceX value",
+     "v": "$1tn"
+    },
+    {
+     "k": "xAI value",
+     "v": "$250bn"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Reuters via Yahoo Finance",
+     "url": "https://finance.yahoo.com/news/musks-spacex-merge-xai-combined-212210116.html",
+     "primary": true
+    },
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/1970823"
+    }
+   ],
+   "added": "2026-12-03"
+  },
+  {
+   "date": "2026-05-04",
+   "dateLabel": "4 May 2026",
+   "phase": "law",
+   "title": "Settles the SEC's Twitter-stake case for $1.5 million",
+   "summary": "Musk agreed to pay a $1.5 million civil penalty, through a trust in his name, to settle the Securities and Exchange Commission's lawsuit over his Twitter stake, without admitting wrongdoing. The SEC had alleged that he disclosed his stake 11 days late in 2022, buying more than $500 million of shares at artificially low prices and saving $150 million. He does not have to pay that back. In July a federal judge approved the deal while citing 'serious misgivings'.",
+   "status": "Confirmed · US District Court",
+   "numbers": [
+    {
+     "k": "Penalty",
+     "v": "$1.5m"
+    },
+    {
+     "k": "Alleged saving",
+     "v": "$150m"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Daily Record (AP)",
+     "url": "https://thedailyrecord.com/2026/05/05/elon-musk-settles-sec-twitter-lawsuit/",
+     "primary": true
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/07/09/elon-musk-judge-twitter-red-flags-misgivings/"
+    }
+   ],
+   "added": "2026-12-03"
+  },
+  {
+   "date": "2026-05-18",
+   "dateLabel": "18 May 2026",
+   "phase": "law",
+   "key": true,
+   "link": "openai-2026",
+   "title": "Loses his lawsuit against OpenAI",
+   "summary": "A federal jury in Oakland, California, found that Musk had waited too long to sue OpenAI, its leaders Sam Altman and Greg Brockman, and Microsoft. Judge Yvonne Gonzalez Rogers adopted the verdict and dismissed his claims. Musk had accused them of turning a charity into a for-profit business. He called the ruling 'a calendar technicality' and wrote: 'I will be filing an appeal with the Ninth Circuit.' OpenAI's lawyer called the suit 'a hypocritical attempt to sabotage a competitor'.",
+   "status": "Confirmed · US District Court",
+   "numbers": [
+    {
+     "k": "Musk's early investment in OpenAI",
+     "v": "$38m"
+    },
+    {
+     "k": "Jury deliberation",
+     "v": "under 2 hours"
+    }
+   ],
+   "differs": "Reports describe the damages sought differently: TechCrunch says Musk's expert put the alleged wrongful gains at $78.8 billion to $135 billion; The Decoder says he sought up to $134 billion. PBS (AP) describes the nine-person jury as advisory.",
+   "sources": [
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/nation/jury-sides-with-openai-saying-elon-musks-lawsuit-was-not-filed-on-time",
+     "primary": true
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/5/18/elon-musk-loses-lawsuit-against-openai"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/05/18/elon-musk-has-lost-his-lawsuit-against-sam-altman-and-openai/"
+    },
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/elon-musk-appeals-134-billion-openai-loss-calls-verdict-a-calendar-technicality/"
+    }
+   ],
+   "added": "2026-12-03"
+  },
+  {
+   "date": "2026-06-12",
+   "dateLabel": "12 Jun 2026",
+   "phase": "market",
+   "key": true,
+   "link": "starlink-2026",
+   "title": "SpaceX lists on Nasdaq; Forbes says he is the first person worth $1 trillion",
+   "summary": "SpaceX shares began trading on Nasdaq under the ticker SPCX after the company raised $75 billion at $135 a share, the largest share sale on record. The stock closed its first day at $160.95. Forbes put Musk's net worth at about $1.1 trillion, making him the first person worth $1 trillion.",
+   "status": "Market data",
+   "numbers": [
+    {
+     "k": "Raised",
+     "v": "$75bn"
+    },
+    {
+     "k": "Listing price",
+     "v": "$135"
+    },
+    {
+     "k": "First-day close",
+     "v": "$160.95"
+    },
+    {
+     "k": "Net worth (Forbes)",
+     "v": "about $1.1tn"
+    }
+   ],
+   "differs": "Reports measure his control differently: ABC News says he holds 82% of a special class of SpaceX shares; Electrek and Decrypt put his share of SpaceX voting power at about 85%.",
+   "sources": [
+    {
+     "name": "ABC7 (ABC News)",
+     "url": "https://abc7news.com/post/spacex-ipo-could-make-elon-musk-first-trillionaire/19281005/",
+     "primary": true
+    },
+    {
+     "name": "Fox Business",
+     "url": "https://www.foxbusiness.com/markets/spacex-ipo-elon-musk-trillionaire-net-worth"
+    }
+   ],
+   "added": "2026-12-03"
+  },
+  {
+   "date": "2026-06-16",
+   "dateLabel": "16 Jun 2026",
+   "phase": "market",
+   "title": "Exercises his restored Tesla options; stake rises to 19.9%",
+   "summary": "Musk exercised the 303,960,630 options from his reinstated 2018 Tesla award at $23.34 a share, his filings show. Tesla held back about 17.5 million shares, worth about $7.1 billion, to cover the cost, and he sold no shares on the market. He now owns 19.9% of Tesla. The new shares cannot be sold until January 2028.",
+   "status": "Official data",
+   "numbers": [
+    {
+     "k": "Options exercised",
+     "v": "303,960,630"
+    },
+    {
+     "k": "Tesla stake",
+     "v": "19.9%"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/06/17/musk-exercises-2018-tesla-pay-package-116-billion/",
+     "primary": true
+    },
+    {
+     "name": "Stocktwits",
+     "url": "https://stocktwits.com/news-articles/markets/equity/tsla-stock-elon-musk-exercises-2018-stock-options-award-boosts-stake-in-ev-giant/cZKKXg9R7eX"
+    }
+   ],
+   "added": "2026-12-03"
+  },
+  {
+   "date": "2026-06-24",
+   "dateLabel": "24 Jun 2026",
+   "phase": "market",
+   "title": "Drops below $1 trillion as SpaceX and Tesla shares fall",
+   "summary": "Less than two weeks after SpaceX listed, a sell-off in technology shares cut Musk's net worth to $946 billion on the Bloomberg Billionaires Index. SpaceX shares had fallen more than 30% from their 16 June high. By 1 August his fortune was about $684 billion on the same index, after SpaceX hit a record low of $108.37, below its $135 listing price. It climbed back above $1 trillion in early October before falling again.",
+   "status": "Market data",
+   "numbers": [
+    {
+     "k": "Net worth, 24 Jun (Bloomberg)",
+     "v": "$946bn"
+    },
+    {
+     "k": "Net worth, 1 Aug (Bloomberg)",
+     "v": "about $684bn"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fox Business",
+     "url": "https://www.foxbusiness.com/markets/elon-musk-loses-trillionaire-status-after-tech-sell-off-erases-billions-from-fortune",
+     "primary": true
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/08/01/elon-musk-net-worth-spacex-stock-rout-spcx-tesla-shares/"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/world-news/elon-musk-is-a-trillionaire-again-as-spacex-claws-back-post-ipo-slump-126100600140_1.html"
+    }
+   ],
+   "added": "2026-12-03"
+  },
+  {
+   "date": "2026-10-07",
+   "dateLabel": "7 Oct 2026",
+   "phase": "world",
+   "link": "starlink-2026",
+   "title": "Says 'oligarchs' are blocking Starlink in India",
+   "summary": "Musk wrote on X that Starlink is 'being blocked by certain oligarchs' in India, adding: 'You can guess who they are'. Starlink holds Indian licences but cannot sell its service until it gets spectrum and security clearance. India's communications ministry called the suggestion of unfair treatment 'baseless and misconceived'.",
+   "status": "Allegation · Elon Musk",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "ThePrint",
+     "url": "https://theprint.in/tech/starlink-being-blocked-by-certain-oligarchs-in-india-you-can-guess-who-they-are-says-elon-musk/3065024/",
+     "primary": true
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/10/8/india-defends-satellite-internet-approval-process-after-elon-musk-jab"
+    }
+   ],
+   "added": "2026-12-03"
+  },
+  {
+   "date": "2026-10-08",
+   "dateLabel": "8 Oct 2026",
+   "phase": "world",
+   "title": "Receives the National Medal of Science from Trump",
+   "summary": "President Donald Trump gave Musk the National Medal of Science in Washington, along with Google co-founder Sergey Brin, Nvidia's Jensen Huang and AMD's Lisa Su. Trump called Musk 'our modern-day Thomas Edison'. The two had fallen out publicly in 2025 over Trump's tax-and-spending plans and have since reconciled.",
+   "status": "Reported",
+   "numbers": [],
+   "differs": "Space.com says the ceremony was at the White House; Al Jazeera says it was held at the Institute of Peace in Washington.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/10/8/trump-gives-top-us-science-awards-to-elon-musk-and-other-tech-executives",
+     "primary": true
+    },
+    {
+     "name": "Space.com",
+     "url": "https://space.com/space-exploration/trump-awards-spacex-founder-elon-musk-national-medal-of-science"
+    }
+   ],
+   "added": "2026-12-03"
+  },
+  {
+   "date": "2026-10-12",
+   "dateLabel": "12 Oct 2026",
+   "phase": "world",
+   "link": "us-midterms-2026",
+   "title": "Becomes the biggest known donor in the midterm elections",
+   "summary": "Musk gave more than $276 million to help Republicans from July onwards, making him the biggest known donor in the 2026 US midterms, the New York Times reported. That included $158 million to the Senate Leadership Fund, a group backing Republican Senate candidates, and $76 million to his own America PAC. A spokesman for his PAC confirmed the figures. In May he had said of political spending: 'I think I've done enough.'",
+   "status": "Confirmed · America PAC",
+   "numbers": [
+    {
+     "k": "Given since July",
+     "v": "$276m+"
+    },
+    {
+     "k": "Given since 2025",
+     "v": "$366m"
+    }
+   ],
+   "sources": [
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/politics/elon-musk-quietly-becomes-biggest-known-donor-in-midterm-contests-as-he-tries-to-save-republicans",
+     "primary": true
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/10/12/elon-musk-spends-366m-to-bolster-republican-party-in-us-midterm-elections"
+    }
+   ],
+   "added": "2026-12-03"
+  },
+  {
+   "date": "2026-10-20",
+   "dateLabel": "20 Oct 2026",
+   "phase": "leadership",
+   "key": true,
+   "title": "Tesla and SpaceX set up committees to weigh a merger",
+   "summary": "Musk said Tesla and SpaceX had each formed a special committee of independent directors to consider combining the two companies. He said he cannot take part because 'I'm a conflicted party', and that no terms had been agreed. 'At the end of the day, the shareholders have to be supportive of this,' he said. A deal would need the backing of at least half of all Tesla shares, not just of the votes cast.",
+   "status": "Stated · Elon Musk",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/10/20/spacex-and-tesla-boards-form-special-committees-to-review-merger/",
+     "primary": true
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/381753/spacex-filing-elon-musk-final-word-tesla-merger"
+    }
+   ],
+   "added": "2026-12-03"
+  },
+  {
+   "date": "2026-10-24",
+   "dateLabel": "24 Oct 2026",
+   "phase": "world",
+   "link": "starlink-2026",
+   "title": "Accuses Ukraine's military of breaking Starlink's rules",
+   "summary": "After a week of Starlink speed limits that Ukrainian officials said disrupted drones at the front, Musk wrote: 'Ukraine military violated Starlink terms of service and used it for offensive drone strikes to kill people.' Speeds were restored the same day. Serhii Beskrestnov, a defence technology adviser to President Zelenskyy, disputed the claim, saying Ukraine 'physically cannot use commercial Starlink' for deep or medium-range strikes.",
+   "status": "Allegation · Elon Musk",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "ClickOnDetroit (AP)",
+     "url": "https://www.clickondetroit.com/news/world/2026/10/25/ukraine-disputes-elon-musks-claim-that-its-military-violated-starlinks-terms-of-service/",
+     "primary": true
+    },
+    {
+     "name": "Newsweek",
+     "url": "https://www.newsweek.com/elon-musk-says-ukraine-violated-starlink-terms-12614989"
+    }
+   ],
+   "added": "2026-12-03"
+  },
+  {
+   "date": "2026-11-13",
+   "dateLabel": "13 Nov 2026",
+   "phase": "leadership",
+   "title": "Bloomberg: a Tesla–SpaceX merger could be announced in December",
+   "summary": "Bloomberg News reported, citing people familiar with the matter, that SpaceX and Tesla were making progress in merger talks and could announce a deal as soon as December, or in early 2027. Neither company commented. Texas's incoming attorney general, Nathan Johnson, said: 'Any merger of companies of that consequence warrants tremendous scrutiny.' On the stock market SpaceX was worth about $1.9 trillion and Tesla about $1.55 trillion.",
+   "status": "Reported",
+   "numbers": [
+    {
+     "k": "SpaceX market value",
+     "v": "about $1.9tn"
+    },
+    {
+     "k": "Tesla market value",
+     "v": "about $1.55tn"
+    }
+   ],
+   "differs": "Reports round Tesla's market value differently, from about $1.5 trillion (Electrek) to about $1.6 trillion (Stock Analysis).",
+   "sources": [
+    {
+     "name": "New Straits Times (Reuters)",
+     "url": "https://www.nst.com.my/amp/business/corporate/2026/11/1576644/spacex-tesla-merger-talks-progress",
+     "primary": true
+    },
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/11/12/spacex-tesla-merger-announcement-december-report/"
+    },
+    {
+     "name": "Stock Analysis",
+     "url": "https://stockanalysis.com/news/spacex-tesla-merger-talks-december-texas-scrutiny/"
+    }
+   ],
+   "added": "2026-12-03"
+  },
+  {
+   "date": "2026-11-25",
+   "dateLabel": "25 Nov 2026",
+   "phase": "life",
+   "title": "Pledges two SpaceX shares for every US child with a Trump Account",
+   "summary": "SpaceX said it will give one new share to every active Trump Account, a government-backed investment account for US children, and Musk said he will add one of his own: 'Every child in America will receive two SpaceX shares, one from the company and one from me personally.' In October he had pledged one share per child for 2027. No delivery date has been given. The Next Web estimated the gift at about $18 billion at that day's share price.",
+   "status": "Stated · Elon Musk and SpaceX",
+   "numbers": [
+    {
+     "k": "Shares per child",
+     "v": "2"
+    },
+    {
+     "k": "Estimated value",
+     "v": "about $18bn"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fox Business",
+     "url": "https://foxbusiness.com/markets/elon-musk-spacex-pledge-major-stock-donations-active-trump-accounts",
+     "primary": true
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/elon-musk-will-give-two-spacex-shares-for-every-us-child"
+    },
+    {
+     "name": "Money",
+     "url": "https://money.com/elon-musk-spacex-stock-kids/"
+    }
+   ],
+   "added": "2026-12-03"
+  },
+  {
+   "date": "2026-12-01",
+   "dateLabel": "1 Dec 2026",
+   "phase": "law",
+   "link": "xai-grok-2026",
+   "title": "New Mexico sues Musk and xAI over sexual images made by Grok",
+   "summary": "New Mexico's Department of Justice sued Musk and xAI in state court in Santa Fe under its consumer protection law. The state alleges that Grok was released without adequate safeguards and produced sexual images of children, and of adults without their consent. It seeks a court order, the return of profits and $5,000 per violation. xAI pointed to a 23 November post calling such content 'abhorrent'. A week earlier Virginia and Oregon sued SpaceX, X and SpaceX's AI unit over Grok images.",
+   "status": "Filed · not ruled on",
+   "numbers": [
+    {
+     "k": "Penalty sought",
+     "v": "$5,000 per violation"
+    }
+   ],
+   "differs": "Anadolu says the Virginia and Oregon suits also named Musk; AP's reports on those suits list his companies and do not say he was named personally.",
+   "sources": [
+    {
+     "name": "Source NM via News From The States",
+     "url": "https://www.newsfromthestates.com/article/nmdoj-sues-elon-musk-alleging-his-ai-bot-produced-sexual-images-children",
+     "primary": true
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/world/new-mexico-sues-elon-musk-xai-over-grok-child-sexual-abuse-material/4144908"
+    },
+    {
+     "name": "OPB (AP)",
+     "url": "https://www.opb.org/article/2026/11/23/sexual-images-from-elon-musk-ai-chatbot-harmed-consumers-ags-argue/"
+    }
+   ],
+   "added": "2026-12-03"
+  }
+ ]
+}

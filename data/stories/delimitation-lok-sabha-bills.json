@@ -502,6 +502,32 @@
         }
       ],
       "added": "2026-12-03"
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "3 Dec 2026",
+      "phase": "politics",
+      "title": "AAP suspends an MP who voted for the bills in the Lok Sabha",
+      "summary": "The Aam Aadmi Party suspended its Lok Sabha MP for Anandpur Sahib, Malvinder Singh Kang, for voting for the delimitation bill, PTI reports. Punjab AAP said on X that Kang 'betrayed the people of Punjab and the country in collusion with the BJP'. Punjab minister Harpal Singh Cheema said the party would soon ask the Lok Sabha Speaker to end Kang's membership. Scroll reports that the Akali Dal (Waris Punjab De) expelled Faridkot MP Sarabjeet Singh Khalsa, and that other opposition parties said they would act against members who broke party instructions. Kang's response was not reported. The Rajya Sabha vote is expected on the evening of 3 December.",
+      "status": "Stated · AAP; Reported (other parties)",
+      "numbers": [
+        {
+          "k": "Lok Sabha vote, 1 Dec",
+          "v": "363 for, 166 against"
+        }
+      ],
+      "sources": [
+        {
+          "name": "ThePrint (PTI)",
+          "url": "https://theprint.in/india/betrayed-people-of-punjab-aap-mp-kang-suspended-from-party-for-voting-in-favour-of-delimitation-bill/3116257/",
+          "primary": true
+        },
+        {
+          "name": "Scroll",
+          "url": "https://scroll.in/latest/1097499/delimitation-updates-rajya-sabha-continues-debate-on-bill"
+        }
+      ],
+      "added": "2026-12-03"
     }
   ]
 }

@@ -13,12 +13,12 @@
   "dek": "A tariff cut was announced with fanfare. Nine months later, courts, new duties and a sanctions law have kept it in limbo.",
   "seoTitle": "India–US trade deal 2026: tariffs timeline",
   "importance": 4,
-  "status": "MEA: deal at an 'advanced stage'",
+  "status": "Delhi round ends; no deal yet",
   "tone": "hot",
   "big": "10%",
   "delta": "deal unsigned",
   "bigLabel": "US duty on most Indian goods since 24 Jul",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "glance": {
     "what": "The US and India announced a deal in February to cut US tariffs on Indian goods to 18% from 50%. On 18 November India's Commerce Secretary said the deal is \"more or less finalised\" but cannot be signed until the US sets its new tariff structure.",
     "why": "US tariffs decide how competitive Indian exports like textiles, gems, engineering goods and pharma are in India’s biggest export market.",
@@ -65,7 +65,7 @@
       "text": "Comments due on the proposed US tariff"
     }
   ],
-  "next": "Results of the Delhi round that ended around 2 December; a possible announcement around the G20 summit on 14–15 December; comments on the proposed 25% US tariff by 5 January.",
+  "next": "A possible announcement around the G20 summit on 14–15 December; comments on the proposed 25% US tariff by 5 January.",
   "links": [
     "us-tariffs-2026",
     "russian-oil",
@@ -455,6 +455,32 @@
         }
       ],
       "added": "2026-12-02"
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "3 Dec 2026",
+      "phase": "trade",
+      "title": "Delhi round ends with no deal; Commerce Ministry calls talks 'positive and forward-looking'",
+      "summary": "Three days of talks on the first phase of the trade agreement ended on 2 December, an official told PTI. The US team was led by chief negotiator Brendan Lynch and India's by Darpan Jain, an additional secretary in the commerce department. No agreement or signing date was announced. A Commerce Ministry statement on 3 December said the two sides had 'positive and forward-looking deliberations' and are working towards a 'balanced and mutually beneficial trade deal', per IANS. PTI says India rejects the US finding of 'structural excess manufacturing capacity', which a 25 November US report cited when it proposed tariffs of up to 25% on Indian goods, capped at 17% if a deal is agreed.",
+      "status": "Stated · Commerce Ministry",
+      "numbers": [
+        {
+          "k": "Proposed US tariff",
+          "v": "up to 25%; 17% with a deal"
+        }
+      ],
+      "sources": [
+        {
+          "name": "PTI (via Nagaland Post)",
+          "url": "https://nagalandpost.com/india-us-wrap-up-three-daytalks-on-first-phase-of-trade-pact/",
+          "primary": true
+        },
+        {
+          "name": "IANS (via Bhaskar Live)",
+          "url": "https://bhaskarlive.in/others/india-us-reiterate-shared-objective-of-reaching-a-balanced-bilateral-trade-deal-2173330"
+        }
+      ],
+      "added": "2026-12-03"
     }
   ]
 }

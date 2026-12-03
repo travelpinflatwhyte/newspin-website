@@ -10,7 +10,7 @@
   "dek": "New models, money, lawsuits and leadership changes at OpenAI, Anthropic, Google, Meta, Nvidia and others. The AI news worth knowing, updated with each refresh.",
   "seoTitle": "AI news this week: timeline of key developments",
   "importance": 4,
-  "status": "Apple widens OpenAI suit; Astra beats UK cyber test; CellGemma",
+  "status": "OpenAI stays in Grok Build; Gemini 4 Live; Huang smuggling claims",
   "tone": "live",
   "big": "5",
   "delta": "AI firms sued",
@@ -1114,6 +1114,30 @@
         }
       ],
       "link": "openai-2026",
+      "added": "2026-12-03"
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "3 Dec 2026",
+      "phase": "ai",
+      "title": "OpenAI models stay in SpaceX's Grok Build; Google releases Gemini 4 Live; lawmakers say Huang acknowledged chip smuggling",
+      "summary": "OpenAI reversed its plan to cut off Grok Build, the coding app SpaceX bought as Cursor, and agreed to keep its models there, per Reuters; terms were not disclosed. Google released Gemini 4 Live and Gemini 4 Live Translate, real-time voice models for the Gemini app, Search, Translate and Meet. House lawmakers said Nvidia's Jensen Huang acknowledged in closed-door questioning that chips had been smuggled into China; Yahoo Finance says it was unclear whether he meant Nvidia chips. Huang appears before the Senate Banking Committee on 3 December, US time.",
+      "status": "Confirmed · OpenAI, Google; Stated · House lawmakers",
+      "sources": [
+        {
+          "name": "Reuters via The Star",
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/12/03/openai-spacex-reach-deal-to-bring-openai-models-to-grok-build",
+          "primary": true
+        },
+        {
+          "name": "VentureBeat",
+          "url": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x"
+        },
+        {
+          "name": "Financial Times via The Irish Times",
+          "url": "https://www.irishtimes.com/business/2026/12/02/jensen-huang-admits-nvidia-chips-were-smuggled-into-china/"
+        }
+      ],
       "added": "2026-12-03"
     }
   ]

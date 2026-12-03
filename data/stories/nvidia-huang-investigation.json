@@ -24,7 +24,7 @@
  "bigLabel": "Nvidia share close on 2 Dec, per TokenPost",
  "updated": "2026-12-03",
  "glance": {
-  "what": "Nvidia's board unanimously reinstated Jensen Huang as CEO on 23 November, 11 days after he resigned. He left after The New York Times reported that US intelligence found he had a close relationship with a Megaspeed executive they concluded was working for Beijing, and a second relationship, with a senior Nvidia executive, was reported. Since then California's attorney general has subpoenaed Nvidia, Reuters and the Times have reported an SEC inquiry into its accounting, and the US has put Megaspeed and six other companies on its trade blacklist. Reuters reported on 25 November that the Justice Department never opened a formal investigation into Huang himself. The Washington Post reported that Pentagon leaders discussed using a wartime law as leverage on Nvidia's board; the Pentagon denies it. On 27 November Bloomberg reported that Nvidia Blackwell servers had turned up at a Shanghai data centre linked to Megaspeed; how they got there is not clear. On 1 December Huang told two House committees under oath that he did not believe he had passed on secrets, and Semafor reported that Trump is considering a government stake in Nvidia.",
+  "what": "Nvidia's board unanimously reinstated Jensen Huang as CEO on 23 November, 11 days after he resigned. He left after The New York Times reported that US intelligence found he had a close relationship with a Megaspeed executive they concluded was working for Beijing, and a second relationship, with a senior Nvidia executive, was reported. Since then California's attorney general has subpoenaed Nvidia, Reuters and the Times have reported an SEC inquiry into its accounting, and the US has put Megaspeed and six other companies on its trade blacklist. Reuters reported on 25 November that the Justice Department never opened a formal investigation into Huang himself. The Washington Post reported that Pentagon leaders discussed using a wartime law as leverage on Nvidia's board; the Pentagon denies it. On 27 November Bloomberg reported that Nvidia Blackwell servers had turned up at a Shanghai data centre linked to Megaspeed; how they got there is not clear. On 1 December Huang told two House committees under oath that he did not believe he had passed on secrets, and Semafor reported that Trump is considering a government stake in Nvidia. Lawmakers said on 2 December that Huang had acknowledged chips were smuggled into China.",
   "why": "Nvidia makes the chips behind most of the world's AI and is one of the most valuable companies on earth. The board says senior US officials told it Huang's return poses no national security risk, but it has not named them, and several investigations are still open.",
   "next": "Huang testifies in public before the Senate Banking Committee on 3 December at 10 am US Eastern time (8:30 pm IST), per PBS. Lawmakers say they will compare Teter's and Huang's accounts; neither transcript has been released. Commerce Secretary Howard Lutnick is due for a transcribed interview on 17 December, per PBS. The board's own investigation continues."
  },
@@ -1439,6 +1439,33 @@
     }
    ],
    "link": "us-markets-daily",
+   "added": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "dateLabel": "2 Dec 2026",
+   "phase": "policy",
+   "title": "Lawmakers say Huang acknowledged for the first time that chips were smuggled into China",
+   "summary": "Lawmakers who questioned Jensen Huang on 1 December said he acknowledged that Nvidia chips had been smuggled into China, per the Financial Times. That differs from his earlier position that there was no evidence of this. They said he did not link the smuggling to Megaspeed. Yahoo Finance reported that Huang said he had 'seen reports that chip smuggling had occurred'. Representative Gregory Meeks said it was the first time Huang had said there was diversion to China. China committee chair John Moolenaar said Nvidia 'does not take national security considerations seriously'. Nvidia has said it follows all US export rules. No transcript has been released.",
+   "status": "Stated · House lawmakers",
+   "differs": "The FT, citing lawmakers, says Huang acknowledged Nvidia chips were smuggled into China; Yahoo Finance says it was unclear whether he meant Nvidia chips specifically.",
+   "numbers": [
+    {
+     "k": "Transcript released",
+     "v": "No"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Financial Times via The Irish Times",
+     "url": "https://www.irishtimes.com/business/2026/12/02/jensen-huang-admits-nvidia-chips-were-smuggled-into-china/",
+     "primary": true
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/article/huang-acknowledges-ai-chips-have-been-diverted-to-china-in-congressional-hearing-135351716.html"
+    }
+   ],
    "added": "2026-12-03"
   }
  ],

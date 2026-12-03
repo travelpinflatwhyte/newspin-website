@@ -20,7 +20,7 @@
  "delta": "funding runs out",
  "deltaTone": "neutral",
  "bigLabel": "Current US government funding ends at 11:59 pm US Eastern time on 11 December (10:29 am IST on 12 December) unless Congress passes a new law.",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "glance": {
   "what": "Most of the US government is funded by a stopgap law that runs out on 11 December. In the past year the US has had a 43-day full shutdown and a record 76-day shutdown of Homeland Security.",
   "why": "In a shutdown, unfunded agencies stop non-essential work and many federal workers go unpaid, including air traffic controllers and airport screeners, which has meant flight cuts and long security queues before.",
@@ -339,6 +339,32 @@
     }
    ],
    "added": "2026-12-02"
+  },
+  {
+   "date": "2026-12-02",
+   "dateLabel": "2 Dec 2026",
+   "phase": "policy",
+   "title": "Republicans signal openness on Iran war limits; several Democrats wary of a shutdown",
+   "summary": "Senate Appropriations chair Susan Collins said she is open to 'reasonable restrictions' on Pentagon money for offensive operations against Iran but has not seen the Democrats' text, per Newsmax and Roll Call. Majority Leader John Thune said he would 'like to think' the parties could find a 'landing spot'. Collins favours passing a few full-year spending bills plus a stopgap 'possibly through March', Roll Call reports. Several Democrats said they do not want a shutdown over the issue. 'A shutdown will not accomplish that goal,' said Senator Peter Welch. Senator Chris Van Hollen still urges Democrats to refuse a stopgap that funds the war. Funding runs out on 11 December.",
+   "status": "Stated · senators",
+   "numbers": [
+    {
+     "k": "Funding runs out",
+     "v": "11 Dec"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Newsmax",
+     "url": "https://www.newsmax.com/us/More-Dems-Balking-at-Pushing-a-Shutdown-to-Cut-Iran-War-Funds/2026/12/02/id/1278266/",
+     "primary": true
+    },
+    {
+     "name": "Roll Call (via NewsBeep)",
+     "url": "https://www.newsbeep.com/831775/"
+    }
+   ],
+   "added": "2026-12-03"
   }
  ]
 }

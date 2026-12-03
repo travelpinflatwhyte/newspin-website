@@ -13,7 +13,7 @@
   "dek": "Google went from Gemini 3 to three Gemini 4 models in under a year, while pushing AI into Search, Android and free video tools.",
   "seoTitle": "Google Gemini timeline 2025–2026: Gemini 3 to 4",
   "importance": 4,
-  "status": "CellGemma released; parents sue over Gemini in schools",
+  "status": "Gemini 4 Live voice models released",
   "tone": "live",
   "big": "Gemini 4",
   "delta": "Argon, Carbon, Hydrogen, Neon",
@@ -453,6 +453,36 @@
         {
           "name": "N Globe",
           "url": "https://nglobenews.com/en/article/google-search-personal-knowledge-agent-2027-2026-12-02"
+        }
+      ],
+      "added": "2026-12-03"
+    },
+    {
+      "date": "2026-12-02",
+      "dateLabel": "2 Dec 2026",
+      "phase": "ai",
+      "title": "Google releases Gemini 4 Live and Gemini 4 Live Translate, real-time voice models",
+      "summary": "Google released two real-time voice models. Gemini 4 Live powers spoken conversations in the Gemini app, and Search Live is getting it worldwide over the coming weeks. Gemini 4 Live Translate is rolling out in the Google Translate app on Android and iOS, and in Google Meet for eligible paying subscribers. Developers can try both in preview through Google AI Studio and the Live API. Google says Gemini 4 Live starts answering in 0.39 seconds, down from just over a second for Gemini 3.8 Live, and the translator's delay before it starts speaking fell from more than three seconds to under two.",
+      "status": "Confirmed · Google (via VentureBeat, TestingCatalog)",
+      "numbers": [
+        {
+          "k": "Time to first audio",
+          "v": "0.39 s (was 1.18 s, per VentureBeat)"
+        },
+        {
+          "k": "Live audio price",
+          "v": "$3 in / $12 out per M tokens"
+        }
+      ],
+      "sources": [
+        {
+          "name": "VentureBeat",
+          "url": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x",
+          "primary": true
+        },
+        {
+          "name": "TestingCatalog",
+          "url": "https://www.testingcatalog.com/google-launches-gemini-4-live-and-gemini-4-live-translate/"
         }
       ],
       "added": "2026-12-03"

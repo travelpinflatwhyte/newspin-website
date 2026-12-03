@@ -16,7 +16,7 @@
  "dek": "From GPT-4.5 to GPT-6 in 19 months, plus a confidential IPO filing, billions in losses and a race with Anthropic.",
  "seoTitle": "OpenAI timeline 2025–2026: GPT-5 to GPT-6, IPO",
  "importance": 4,
- "status": "Reportedly struggling to close a $20 bn round",
+ "status": "Apple widens trade-secrets suit; UK testers say GPT-6.2 Astra beat their hardest cyber range",
  "tone": "live",
  "big": "$6.7 bn",
  "delta": "Q2 2026 revenue",
@@ -732,7 +732,57 @@
    ],
    "link": "anthropic-2026",
    "added": "2026-12-02"
+  },
+  {
+   "date": "2026-12-01",
+   "dateLabel": "1 Dec 2026",
+   "phase": "law",
+   "title": "Apple says OpenAI obtained at least 481 of its trade secrets, in an amended lawsuit",
+   "summary": "Apple asked the court to update its lawsuit against OpenAI, alleging that OpenAI obtained \"at least 481\" Apple trade secrets through former Apple employees, and calling this \"the tip of the iceberg\", per Engadget and Android Headlines. Most of the new claims concern Tang Tan, now OpenAI's chief hardware officer; Apple alleges he copied tens of thousands of confidential files to a personal computer. Apple says the files included mock-ups of future products and cost and pricing documents. OpenAI has denied Apple's claims in earlier filings and has agreed not to use the disputed files while the case goes on; responding to the new filing, it pointed to its own countersuit and said \"Apple set quite a trap for employees.\" No court has ruled on the claims.",
+   "status": "Allegation · Apple; Filed · not ruled on",
+   "sources": [
+    {
+     "name": "Engadget",
+     "url": "https://www.engadget.com/2331910/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/",
+     "primary": true
+    },
+    {
+     "name": "Android Headlines",
+     "url": "https://www.androidheadlines.com/2026/12/apple-openai-481-trade-secrets-lawsuit.html"
+    }
+   ],
+   "added": "2026-12-03"
+  },
+  {
+   "date": "2026-12-01",
+   "dateLabel": "1 Dec 2026",
+   "phase": "ai",
+   "title": "UK AI Security Institute says OpenAI's newest model broke into its hardest test network in every run",
+   "summary": "The UK AI Security Institute (AISI) said GPT-6.2 Astra broke into \"Zero Energy\", its hardest simulated company network, in all 12 attempts, and GPT-6 Astra in 11 of 12, per Startup Fortune and Crypto Briefing. The network has no planted weaknesses, so the models had to find their own way in. The fastest run took 5 hours 18 minutes at an estimated cost of about $50. Testers had switched off the models' cyber safeguards and no defenders were present. AISI chief executive Henry de Zoete said: \"We expected this range to hold for a lot longer.\" An earlier model, GPT-5.6, failed every run.",
+   "status": "Confirmed · UK AISI (via reports)",
+   "numbers": [
+    {
+     "k": "GPT-6.2 Astra",
+     "v": "12 of 12 runs"
+    },
+    {
+     "k": "Fastest run",
+     "v": "5 h 18 min"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Startup Fortune",
+     "url": "https://startupfortune.com/openais-gpt-62-astra-solves-the-uks-hardest-cyber-range-in-five-hours/",
+     "primary": true
+    },
+    {
+     "name": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/gpt-6-astra-solves-aisi-zero-energy-cyber-range/"
+    }
+   ],
+   "added": "2026-12-03"
   }
  ],
- "updated": "2026-12-02"
+ "updated": "2026-12-03"
 }

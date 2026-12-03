@@ -14,17 +14,17 @@
   "dek": "A plan to enlarge the Lok Sabha and assemblies by half and add seats for women failed in April. A revised version passed the Lok Sabha on 1 December.",
   "seoTitle": "Delimitation bill 2026: Lok Sabha seats explained",
   "importance": 4,
-  "status": "Rajya Sabha debate under way; vote due",
+  "status": "BJD and YSRCP back bills; Rajya Sabha vote due 3 Dec",
   "tone": "hot",
   "big": "850",
   "delta": "proposed Lok Sabha maximum",
   "deltaTone": "neutral",
   "bigLabel": "Proposed maximum size of the Lok Sabha under the Constitution (132nd Amendment) Bill, up from the current limit of 550 (The Wire). The Lok Sabha has 543 seats now.",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "glance": {
     "what": "On 1 December the Lok Sabha passed revised bills that would raise every state's number of Lok Sabha and assembly seats by 50% and bring in seats reserved for women. The vote was 363 for and 166 against, above the two-thirds needed. A similar package failed on 17 April 2026, 298 to 230. The DMK and the NCP (SP), both in opposition, backed the new bills; Congress opposed them.",
     "why": "Delimitation decides how many MPs and MLAs each state gets and where constituency lines fall. Since 1976 each state's share of Lok Sabha seats has been frozen on 1971 population figures. Southern states, whose populations grew more slowly, have feared losing seats to northern states if seats were redrawn by today's population. Raising every state's seats by the same proportion keeps each state's share as it is. The bills would also bring in the one-third quota for women passed in 2023.",
-    "next": "The Rajya Sabha began a 16-hour debate on 2 December; the special sitting is due to end on 3 December. There the constitutional change needs two-thirds of members present and voting. It then needs approval from at least half the state legislatures. The government wants the women's quota in place before the 2029 Lok Sabha election."
+    "next": "The Rajya Sabha debated until 2:04 am and meets again at 11 am on 3 December, when the vote is expected. The constitutional change needs two-thirds of members present and voting. The BJD (five MPs) and YSRCP have said they will back it. If it passes, at least half the state legislatures must approve it, and then the President must sign it."
   },
   "keyNumbers": [
     {
@@ -457,6 +457,51 @@
         }
       ],
       "added": "2026-12-02"
+    },
+    {
+      "date": "2026-12-02",
+      "dateLabel": "2 Dec 2026",
+      "phase": "politics",
+      "title": "Rajya Sabha debates past 2 am; BJD and YSRCP back the bills; vote due on 3 December",
+      "summary": "Prime Minister Narendra Modi spoke for nearly an hour in the Rajya Sabha on 2 December, per the Free Press Journal. \"When we did not succeed in April, many believed that PM Modi had been defeated,\" he said, per IANS, and he called the women's quota \"an attempt to win everyone's hearts\", per ETV Bharat. Finance Minister Nirmala Sitharaman said \"Every state's share will increase by 50 per cent\" and that the change takes effect only after half the states back it, per Open magazine. Leader of the Opposition Mallikarjun Kharge asked \"What is the basis for increasing the number of seats to 850?\" and said the Prime Minister never replied to his four letters, per The Week; he asked for the bills to be withdrawn. The BJD, with five Rajya Sabha MPs, said it would support the constitutional amendment after, it said, the Centre agreed to raise Odisha's Lok Sabha seats to 32, per The Open Press and NationPress. The YSRCP backed the bills and asked for three safeguards, per Telangana Today; AAP said it would oppose them, per ANI. Shiv Sena (UBT) MP Sanjay Raut alleged that money was used to win votes; the chair kept the remark off the record, per ANI. The House adjourned at 2:04 am on 3 December and meets again at 11 am.",
+      "status": "Confirmed · Rajya Sabha proceedings (as reported); Allegation · Sanjay Raut (Shiv Sena UBT)",
+      "differs": "Outlets word Modi's remark about the opposition calling people 'traitors' differently, probably because it was translated from Hindi.",
+      "sources": [
+        {
+          "name": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/india/modi-in-rajya-sabha-in-nearly-one-hour-speech-pm-urges-opposition-to-make-amends-on-womens-quota",
+          "primary": true
+        },
+        {
+          "name": "IANS",
+          "url": "https://ianslive.in/i-failed-but-never-called-anyone-a-traitor-pm-modi-targets-dynasty-politics-during-womens-reservation-debate--20261202190031"
+        },
+        {
+          "name": "Open magazine",
+          "url": "https://openthemagazine.com/politics/congress-does-not-want-new-women-mps-and-mlas-says-sitharaman-defends-delimitation-formula"
+        },
+        {
+          "name": "The Week",
+          "url": "https://www.theweek.in/news/india/2026/12/02/delimitation-bill-fiery-clash-in-rajya-sabha-as-kharge-alleges-manufactured-majority-amit-shah-praful-patel-counter-him.html"
+        },
+        {
+          "name": "The Open Press",
+          "url": "https://theopenpress.in/article/bjd-backs-delimitation-womens-quota-bills-rajya-sabha"
+        },
+        {
+          "name": "NationPress",
+          "url": "https://www.nationpress.com/national/bjd-backs-delimitation-bill-says-no-to-bjp"
+        },
+        {
+          "name": "Telangana Today",
+          "url": "https://telanganatoday.com/ysrcp-backs-delimitation-women-s-quota-bills-seeks-three-safeguards"
+        },
+        {
+          "name": "ANI via webindia123",
+          "url": "https://news.webindia123.com/news/Articles/India/20261203/4527573.html"
+        }
+      ],
+      "added": "2026-12-03"
     }
   ]
 }

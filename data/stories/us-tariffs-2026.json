@@ -15,13 +15,13 @@
  "dek": "The Supreme Court threw out Trump's emergency tariffs in February. Washington has been rebuilding them, law by law, ever since. Here is where they stand.",
  "seoTitle": "US tariffs 2026: Supreme Court ruling, Section 122 and Section 301 explained",
  "importance": 4,
- "status": "Partners push back on proposed tariffs",
+ "status": "Mexico eyes interim deal by mid-December",
  "tone": "hot",
  "big": "25%",
  "delta": "proposed for India",
  "deltaTone": "neutral",
  "bigLabel": "Highest proposed US tariff on Indian goods under the 25 Nov plan (now 10%)",
- "updated": "2026-11-28",
+ "updated": "2026-12-03",
  "glance": {
   "what": "In February the US Supreme Court ruled that Trump's emergency tariffs were illegal. The US replaced them with a temporary 10% tariff, then in July with 10% or 12.5% tariffs on 60 economies. On 25 November it proposed further tariffs on 14 economies, up to 25% for India and 35% for Vietnam. China, Japan, the EU and Singapore objected; China said it would take \"necessary measures\".",
   "why": "Tariffs are taxes paid by US importers on foreign goods. Higher rates make exports such as Indian textiles, gems and engineering goods dearer in the US, and can raise prices for US shoppers.",
@@ -53,9 +53,19 @@
  "forYou": "If you work for an exporter or own shares in export-heavy companies, the final US rate matters more than the proposal. Nothing proposed on 25 November applies yet, and rates can change after hearings or trade deals.",
  "upcoming": [
   {
+   "date": "2026-12-14",
+   "label": "14–15 Dec",
+   "text": "G20 summit; possible US–Mexico interim trade deal (per Mexico's ambassador)"
+  },
+  {
    "date": "2027-01-05",
    "label": "5 Jan",
    "text": "Deadline for comments on the proposed tariffs"
+  },
+  {
+   "date": "2027-01-14",
+   "label": "14 Jan",
+   "text": "USTR hearing on the proposed Brazil aircraft and sugar duties"
   },
   {
    "date": "2027-01-25",
@@ -340,6 +350,26 @@
    "added": "2026-11-26"
   },
   {
+   "date": "2026-11-25",
+   "dateLabel": "25 Nov 2026",
+   "phase": "trade",
+   "title": "US proposes a 10% tariff on Brazilian aircraft and higher duties on out-of-quota sugar",
+   "summary": "The US Trade Representative proposed changing its Section 301 action on Brazil, per a Federal Register notice described by EY and GHY. It would end the exemption for finished Brazilian aircraft and add a 10% duty. It would also replace the 25% duty on some Brazilian sugar with fixed duties of $0.44 a kilo for raw cane sugar and $0.60 a kilo for raw beet and refined sugar, applying to above-quota imports from all countries, not only Brazil. USTR said Brazil \"has made insufficient progress\". Written comments are due by 30 December and a public hearing is set for 14 January 2027.",
+   "status": "Confirmed · USTR (Federal Register notice)",
+   "sources": [
+    {
+     "name": "EY Tax News",
+     "url": "https://taxnews.ey.com/news/2026-2541-ustr-proposes-modifying-section-301-action-on-brazil-to-impose-additional-duties-on-out-of-quota-sugar-and-finished-aircraft-comment-period-and-hearing-announced",
+     "primary": true
+    },
+    {
+     "name": "GHY",
+     "url": "https://www.ghy.com/trade-compliance/us-proposes-10-tariff-on-brazilian-aircraft-and-higher-out-of-quota-sugar-tariff-under-section-301"
+    }
+   ],
+   "added": "2026-12-03"
+  },
+  {
    "date": "2026-11-26",
    "dateLabel": "26 Nov 2026",
    "phase": "trade",
@@ -368,6 +398,22 @@
     }
    ],
    "added": "2026-11-28"
+  },
+  {
+   "date": "2026-12-02",
+   "dateLabel": "2 Dec 2026",
+   "phase": "trade",
+   "title": "Mexico seeks lower US car and metals tariffs in talks on an interim deal",
+   "summary": "Mexico's ambassador to Washington, Roberto Lazzeri, said an interim trade deal with the US could come by mid-December, per Reuters. He said it depends on the US cutting its Section 232 tariffs on cars and metals and exempting Mexico from any future Section 301 duties. Asked whether Presidents Trump and Sheinbaum could sign it at the G20 summit on 14–15 December, he said: \"It's always possible.\" Canada's chief trade negotiator with the US, Janice Charette, said Canada is also looking to the G20 for a similar deal.",
+   "status": "Stated · Mexico's ambassador; Reported · Reuters",
+   "sources": [
+    {
+     "name": "Reuters via WKZO",
+     "url": "https://wkzo.com/2026/12/02/mexico-wants-lower-us-autos-metals-tariffs-exemptions-from-future-duties-envoy-says",
+     "primary": true
+    }
+   ],
+   "added": "2026-12-03"
   }
  ]
 }

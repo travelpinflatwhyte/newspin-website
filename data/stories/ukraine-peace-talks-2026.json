@@ -14,12 +14,12 @@
   "dek": "US-brokered talks resumed in November and agreed a prisoner swap. Since then Ukraine has hit the Crimean bridge and Russia has kept striking Kyiv and the grid.",
   "seoTitle": "Russia–Ukraine peace talks 2026: timeline",
   "importance": 4,
-  "status": "Russian strikes kill six; UK envoy's home hit",
+  "status": "Talks stalled; deadly strikes on Kharkiv and Kyiv; prisoner swap disputed",
   "tone": "live",
   "big": "1,000+",
   "delta": "prisoners per side",
   "bigLabel": "Size of the prisoner exchange agreed in Abu Dhabi on 11 Nov, per a Russian general quoted by TASS. Kyiv says the first prisoners could return in late November or early December; the final number is not set.",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "glance": {
     "what": "The US brokered three-way talks with Russia and Ukraine in Abu Dhabi in January and February 2026, then they stalled for nine months. They resumed on 10–11 November and agreed a large prisoner exchange, but not the main dispute: Russia wants all of Ukraine's Donbas region. In the week after, Ukraine struck the bridge linking Russia to occupied Crimea three times. On 20 November Russia hit three bridges in Kyiv; Ukraine said eight people were killed.",
     "why": "It is Europe's largest war since 1945. Its course affects energy and food prices, sanctions on Russia (including on the oil India buys) and European security.",
@@ -793,6 +793,71 @@
         }
       ],
       "added": "2026-12-02"
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "1 Dec 2026",
+      "phase": "world",
+      "title": "Trump's envoys brief senators on the peace talks for the first time",
+      "summary": "Steve Witkoff and Jared Kushner gave a closed briefing of about two hours to the Senate Foreign Relations Committee on 1 December, per Meduza and the Kyiv Independent. Kushner said talks with Russia were \"very, very detailed\" and that the US hopes to share proposals on Ukraine's post-war security with Russia \"very soon\". Democrats criticised the envoys, while committee chairman Jim Risch said \"everyone came away with a better feeling\". No date was given for the next round of talks.",
+      "status": "Stated",
+      "sources": [
+        {
+          "name": "Meduza",
+          "url": "https://meduza.io/en/feature/2026/12/02/witkoff-and-kushner-brief-the-senate-on-russia-ukraine-peace-talks-for-the-first-time-draw-democratic-criticism",
+          "primary": true
+        },
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/trumps-ukraine-negotiators-face-bipartisan-pushback-during-closed-door-senate-briefing/"
+        }
+      ],
+      "added": "2026-12-03"
+    },
+    {
+      "date": "2026-12-02",
+      "dateLabel": "2 Dec 2026",
+      "phase": "world",
+      "title": "Russian strikes kill at least 11 across Ukraine, six of them at a Kharkiv bus station",
+      "summary": "A Russian missile hit a bus station in Kharkiv on 2 December, killing six people, Ukrainian officials said, per AP, the Kyiv Independent and Al Jazeera. Russia launched 35 jet-powered drones during the day, almost all aimed at Kyiv, per Ukraine's air force via the Kyiv Independent. Power was cut in eight regions after overnight strikes, per Ukraine's deputy energy minister. Russia's defence ministry said it shot down 852 Ukrainian drones overnight, per Al Jazeera. AP says US-mediated talks have stalled.",
+      "status": "Reported · AP, Kyiv Independent, Al Jazeera",
+      "differs": "Deaths in Kyiv: 2 in AP's earlier count, 8 per President Zelenskyy (Al Jazeera, Kyiv Independent) and 10 in a Kyiv Independent headline. The national toll is 11 per AP and at least 17 per Al Jazeera.",
+      "sources": [
+        {
+          "name": "AP via KSAT",
+          "url": "https://www.ksat.com/news/world/2026/12/02/a-russian-attack-on-a-bus-station-in-kharkiv-kills-6-people-ukrainian-officials-say/",
+          "primary": true
+        },
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-war-latest-10-killed-in-kyiv-as-russia-launches-35-jet-powered-drones-in-daytime-attack/"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack"
+        }
+      ],
+      "added": "2026-12-03"
+    },
+    {
+      "date": "2026-12-02",
+      "dateLabel": "2 Dec 2026",
+      "phase": "world",
+      "title": "Russia and Ukraine trade blame over a planned 1,175-for-1,175 prisoner exchange",
+      "summary": "Putin aide Vladimir Medinsky said Russia is ready for the 1,175-for-1,175 exchange agreed in Abu Dhabi, but said Kyiv had picked only 117 names from Russia's list and had not sent its own, per Xinhua. Ukraine's prisoner-of-war coordination headquarters said Russia uses exchanges \"for propaganda purposes\", that Ukraine had handed over its lists in advance and that it is ready for the swap, per UA.News. No date for the exchange has been set.",
+      "status": "Allegation · Medinsky; Stated · Ukraine's POW headquarters",
+      "sources": [
+        {
+          "name": "Xinhua",
+          "url": "https://english.news.cn/europe/20261202/35cdb647e90b4540a219b8d1f66b926f/c.html",
+          "primary": true
+        },
+        {
+          "name": "UA.News",
+          "url": "https://ua.news/en/war-vs-rf/koordshtab-sprostuvav-zvinuvachennia-medinskogo-shchodo-obminu-polonenimi"
+        }
+      ],
+      "added": "2026-12-03"
     }
   ]
 }

@@ -13,12 +13,12 @@
   "dek": "How the US–Iran conflict disrupted the world’s most important oil route, and why it matters so much to India.",
   "seoTitle": "Strait of Hormuz crisis 2026: oil and India",
   "importance": 4,
-  "status": "Oil jumps nearly 5% on Hormuz mine claims",
+  "status": "Trump says no deal needed with Iran; Brent at $95",
   "tone": "live",
   "big": "$94.79",
   "delta": "▲ 4.8% on 1 Dec",
   "bigLabel": "Settlement of the February Brent contract, now the front month, on 1 Dec, up $4.35 (Oklahoma Energy Today, US News America). Reports tied the jump to Iranian claims, unconfirmed, of more tankers hitting mines near Hormuz.",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "glance": {
     "what": "Since the war began, shipping through the Strait of Hormuz has been disrupted. Brent peaked near $118 in late October, then fell sharply in November as Qatar mediated talks between Iran and the US, before rebounding on fresh attacks.",
     "why": "India imports most of its crude oil, and a large share of its oil, LNG and almost all its LPG has passed through Hormuz. The government says it absorbed ₹43 of a needed ₹50-a-litre diesel increase.",
@@ -1380,6 +1380,65 @@
         }
       ],
       "added": "2026-12-02"
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "1 Dec 2026",
+      "phase": "world",
+      "title": "Trump says the US is no longer seeking a deal with Iran; Iran threatens Gulf oil exports",
+      "summary": "Speaking at the White House on Tuesday 1 December (2 December in India), President Trump said: \"We're not looking really for an agreement. We don't think we need an agreement any longer,\" per IANS and Al Jazeera. He said Iran \"haven't lived up to what they were supposed to be doing\", per IANS, and CBS News reported he said the US naval blockade would stay \"as long as we need\". Al Jazeera reported he said he was not seeking a change of Iran's leaders. Iran's parliament speaker and chief negotiator, Mohammad Bagher Ghalibaf, said: \"If we are not going to export oil in the Persian Gulf, nobody else can export oil either,\" and that Iran would not reopen Hormuz unless the US lifts its blockade, per Al Jazeera and CBS News citing Tasnim. Qatar says its contacts to revive talks are continuing.",
+      "status": "Stated · Trump; Stated · Ghalibaf",
+      "key": true,
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
+          "primary": true
+        },
+        {
+          "name": "IANS via Morung Express",
+          "url": "https://www.morungexpress.com/trump-says-us-no-longer-seeking-agreement-with-iran"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+        }
+      ],
+      "added": "2026-12-03"
+    },
+    {
+      "date": "2026-12-02",
+      "dateLabel": "2 Dec 2026",
+      "phase": "market",
+      "title": "Oil edges higher again as Iran's Revolutionary Guards claim two more tankers hit mines",
+      "summary": "Brent crude settled at $95.33 a barrel on 2 December, up 54 cents, and US crude at $86.99, up 58 cents, per Reuters via The Circuitry and Newsquawk. Brent traded between $94.62 and $96.55 during the day. Iran's Revolutionary Guards navy said two more tankers hit mines late on Tuesday and caught fire, one near Khasab in Oman, per OilPrice.com; there was no independent confirmation. US government data showed crude stocks rose more than expected last week, per Newsquawk.",
+      "status": "Market data; Allegation · Iran's Revolutionary Guards (mine strikes)",
+      "numbers": [
+        {
+          "k": "Brent",
+          "v": "$95.33 (+$0.54)"
+        },
+        {
+          "k": "US crude",
+          "v": "$86.99 (+$0.58)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Circuitry (citing Reuters)",
+          "url": "https://thecircuitry.to/article/brent-settles-at-9533-and-wti-at-8699-as-oil-extends-its-rally-mx6na76q",
+          "primary": true
+        },
+        {
+          "name": "StockNow (Newsquawk)",
+          "url": "https://stocknow.ai/en/breaking-news/e9vkqhlqconuowm47zz62qv7/crude-wrap-wti-f7-settles-usd-0-58-higher-at-86-99-bbl-brent-g7-settles-usd-0-54"
+        },
+        {
+          "name": "OilPrice.com",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Tops-96-as-Iran-Reports-Two-More-Tanker-Mine-Strikes.html"
+        }
+      ],
+      "added": "2026-12-03"
     }
   ],
   "deltaTone": "neutral"

@@ -10,48 +10,48 @@
   "dek": "How the S&P 500, Dow and Nasdaq opened and closed each trading day, the gap at the open, and the reasons reporters gave. Dates are US dates; the close comes at 2:30 am IST.",
   "seoTitle": "S&P 500, Dow and Nasdaq today: open, close and gap, day by day",
   "importance": 4,
-  "status": "Chip shares lift the Nasdaq 1.3%; oil and bond yields jump",
+  "status": "Dow up for a seventh day; chip shares pull the Nasdaq down 0.45%",
   "tone": "live",
-  "big": "7,404.20",
-  "delta": "▲ 0.81%",
-  "bigLabel": "S&P 500 close on Tuesday 1 Dec (US time), per The Motley Fool and Vista Partners",
-  "updated": "2026-12-02",
+  "big": "7,401.26",
+  "delta": "▼ 0.04%",
+  "bigLabel": "S&P 500 close on Wednesday 2 Dec (US time), per N Globe and ad-hoc-news",
+  "updated": "2026-12-03",
   "market": {
     "index": "S&P 500",
     "second": "Dow and Nasdaq",
     "tz": "US time; closes 2:30 am IST"
   },
   "glance": {
-    "what": "The S&P 500 rose 0.81% to 7,404.20 on Tuesday 1 December as chip and AI shares rose again; the Nasdaq gained 1.31% and the Dow 0.22% to 50,935.33. Oil jumped about 4.6% and the 10-year Treasury yield rose back above 5%. All three indexes fell over November, per Yahoo Finance.",
+    "what": "The S&P 500 slipped 0.04% to 7,401.26 on Wednesday 2 December. The Dow rose 0.63% to 51,257.32, its seventh straight gain, while the Nasdaq fell 0.45% as chip shares, led by Nvidia, dropped. Investors moved into health care, consumer staples and utilities. The 10-year Treasury yield stayed above 5%.",
     "why": "Doubts about AI spending, new US tariff proposals and expectations of a Fed rate rise in December are weighing on tech shares. Big US moves often set the tone for Indian markets the next trading day.",
-    "next": "November jobs data is due on Friday 4 December. Traders expect the Fed to raise rates at its meeting on 9 December."
+    "next": "Huang testifies in public to the Senate Banking Committee on Thursday 3 December. November jobs data is due on Friday 4 December, and traders expect the Fed to raise rates at its meeting on 9 December."
   },
   "keyNumbers": [
     {
-      "label": "S&P 500, 1 Dec",
-      "value": "7,404.20",
-      "note": "+0.81%",
+      "label": "S&P 500, 2 Dec",
+      "value": "7,401.26",
+      "note": "−0.04%",
       "hot": true
     },
     {
       "label": "Dow",
-      "value": "50,935.33",
-      "note": "+0.22%"
+      "value": "51,257.32",
+      "note": "+0.63%"
     },
     {
       "label": "Nasdaq",
-      "value": "24,800.05",
-      "note": "+1.31%"
+      "value": "24,689.01",
+      "note": "−0.45%"
     },
     {
       "label": "10-year yield",
-      "value": "5.05%",
-      "note": "4.93% per Motley Fool"
+      "value": "≈5.08%",
+      "note": "N Globe; Investrade 5.076%"
     }
   ],
   "forYou": "Indian IT companies earn much of their money in the US, and foreign investors move money between the two markets, so a sharp Wall Street fall often shows up in Indian shares the next morning. This is information, not investment advice.",
   "upcoming": [],
-  "next": "Next session: Wednesday 2 December. US jobs data on Friday 4 December, then the Fed's meeting on 9 December, where most traders expect a rate rise.",
+  "next": "Next session: Thursday 3 December, with Huang's Senate hearing. US jobs data on Friday 4 December, then the Fed's meeting on 9 December, where most traders expect a rate rise.",
   "links": [
     "india-markets-daily",
     "nvidia-huang-investigation",
@@ -812,6 +812,62 @@
       ],
       "link": "nvidia-huang-investigation",
       "added": "2026-12-02"
+    },
+    {
+      "date": "2026-12-02",
+      "dateLabel": "2 Dec 2026",
+      "phase": "market",
+      "title": "Dow rises for a seventh day while chip shares pull the Nasdaq down",
+      "summary": "The S&P 500 slipped 0.04% to 7,401.26 on Wednesday, per N Globe and ad-hoc-news. The Dow rose 0.63% to 51,257.32, its seventh gain in a row and its longest winning run since May 2025, per N Globe. The Nasdaq fell 0.45% to 24,689.01 as chip shares fell; Nvidia lost about 2% to 3% as lawmakers questioned its general counsel and Bloomberg reported Justice Department subpoenas, per N Globe and Reuters via GV Wire. Investors moved into health care, consumer staples and utilities instead, per Investrade. The 10-year Treasury yield edged up to about 5.08%. US crude settled at $86.99 a barrel, up 0.67%, after President Trump said the US is no longer seeking a deal with Iran, per Investrade. Payroll firm ADP said private employers added 76,000 jobs in November, a little below the 80,000 economists expected. Reports did not give opening levels, so this day has no gap figure.",
+      "status": "Market data · N Globe, ad-hoc-news, Investrade, Reuters (via GV Wire)",
+      "numbers": [
+        {
+          "k": "S&P 500",
+          "v": "7,401.26 (−2.94, −0.04%)"
+        },
+        {
+          "k": "Dow",
+          "v": "51,257.32 (+321.99, +0.63%)"
+        },
+        {
+          "k": "Nasdaq",
+          "v": "24,689.01 (−111.03, −0.45%)"
+        },
+        {
+          "k": "10-year yield",
+          "v": "≈5.08%"
+        },
+        {
+          "k": "US crude",
+          "v": "$86.99 (+0.67%)"
+        }
+      ],
+      "differs": "Investrade's table gives the S&P 500's fall as 2.73 points and the Dow's gain as 323.00 points; N Globe and ad-hoc-news give 2.94 and 321.99. N Globe says the Nasdaq's fall ended a three-day rally, while Investrade says it snapped a three-day losing streak. Nvidia's fall is put at 2.2% (N Globe) and about 3% (TokenPost, The Motley Fool).",
+      "sources": [
+        {
+          "name": "N Globe",
+          "url": "https://nglobenews.com/en/article/us-stocks-close-dec2-dow-nasdaq-split-2026-12-02",
+          "primary": true
+        },
+        {
+          "name": "ad-hoc-news",
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/s-und-p-500-closes-nearly-flat-as-nvidia-weighs-on-stocks/70590748"
+        },
+        {
+          "name": "Investrade",
+          "url": "https://investrade.com/market-review-december-02-2026/"
+        },
+        {
+          "name": "JournalArta",
+          "url": "https://journalarta.com/en/2026/12/03/sp-500-closes-at-7401-as-five-session-range-holds/"
+        },
+        {
+          "name": "Reuters via GV Wire",
+          "url": "https://gvwire.com/2026/12/02/wall-street-ends-mixed-nvidia-weighs-on-nasdaq"
+        }
+      ],
+      "link": "nvidia-huang-investigation",
+      "added": "2026-12-03"
     }
   ]
 }

@@ -14,16 +14,16 @@
   "dek": "Why every departure in the United States stopped for about four hours on Friday, what officials say caused it, and what it means if you are flying this weekend.",
   "seoTitle": "US FAA nationwide ground stop: timeline in IST",
   "importance": 4,
-  "status": "Flights normal · FAA names preliminary cause",
+  "status": "Duffy admits oversight failings; senators question $50bn plan",
   "tone": "live",
   "big": "10,000+",
   "delta": "flights disrupted",
   "bigLabel": "Flights delayed or cancelled during Friday's nationwide ground stop, per CNBC. Counts differ between flight trackers and keep changing.",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "glance": {
     "what": "On Friday afternoon US time (early Saturday in India), the Federal Aviation Administration (FAA), which runs US air traffic control, stopped every flight from taking off at US airports after a communications failure hit several of its air traffic control centres. The stop was lifted about four hours later.",
     "why": "It was only the second nationwide ground stop since the 11 September 2001 attacks, and thousands of flights were cancelled. Planes and crews ended up in the wrong places, so delays and cancellations are expected through the weekend.",
-    "next": "Flights are back to normal. On 1 December FAA chief Bryan Bedford told a House panel the preliminary cause was a badly installed router in Arkansas, which the technician \"forced through\" despite a faulty fibre line. The contractor L3Harris blames incompatible routers, and the router's maker says it worked as configured. Transportation Secretary Sean Duffy faces a Senate subcommittee on 2 December over his $50 billion funding request."
+    "next": "Flights are back to normal. The FAA says the preliminary cause was a badly installed router in Arkansas. On 2 December Duffy admitted weaker oversight of the contractor than there should have been, asked the inspector general to investigate L3Harris, and agreed to give senators a detailed cost estimate and schedule for his $50 billion request within 60 days. Congress has not decided how much to approve."
   },
   "keyNumbers": [
     {
@@ -58,14 +58,8 @@
     }
   ],
   "forYou": "Flying to, from or within the US this weekend? Check your flight status with the airline before leaving for the airport. Delta and United are letting affected passengers change flights without a fee. Under US Transportation Department rules, if your flight is cancelled and you do not accept another flight, you are entitled to a refund.",
-  "upcoming": [
-    {
-      "date": "2026-12-02",
-      "label": "2 Dec",
-      "text": "Senate Commerce aviation subcommittee questions Duffy on the $50 billion request"
-    }
-  ],
-  "next": "Duffy before a Senate subcommittee on 2 December; the final root-cause findings; Duffy's $50 billion funding request.",
+  "upcoming": [],
+  "next": "Duffy owes senators a detailed cost estimate and schedule for the $50 billion request; the inspector general has been asked to investigate L3Harris.",
   "links": [
     "microsoft-365-outage",
     "india-flying-winter-2026"
@@ -621,6 +615,41 @@
         }
       ],
       "added": "2026-12-02"
+    },
+    {
+      "date": "2026-12-02",
+      "dateLabel": "2 Dec 2026",
+      "phase": "policy",
+      "title": "Duffy admits weak oversight of the contractor as senators question his $50 billion request",
+      "summary": "Transportation Secretary Sean Duffy told a Senate Commerce aviation subcommittee on 2 December that his department did not monitor the contractor's work \"to the level we should have\" and that \"there should have been far better oversight\", per USA Today. He said \"there was a configuration issue that caused a loop of data\" and \"to be clear, we never lost communication.\" He accepted that doing the router work on a Friday afternoon was a mistake, per USA Today and KMPH. Duffy blamed contractor L3Harris and said he had not received its network logs; afterwards he asked the department's inspector general to investigate L3Harris's management of FAA telecom systems, per Spectrum News. Senator Tammy Duckworth said \"Sending Congress a page and a half letter requesting $50.1 billion dollars is not a plan\" and asked for a detailed cost estimate and schedule within 60 days, which Duffy agreed to, per USA Today and Spectrum. Commerce Committee chairman Ted Cruz said \"billions to renovate terminals and have fancier shopping malls in airports is not a safety priority.\" KMPH reports about $30 billion of the request is for air traffic technology, including new control centres and up to 140 control towers.",
+      "status": "Stated · Duffy and senators at the hearing",
+      "numbers": [
+        {
+          "k": "Funding request",
+          "v": "$50 billion"
+        },
+        {
+          "k": "Already approved last year",
+          "v": "$12.5 billion"
+        }
+      ],
+      "differs": "Senator John Fetterman said $10 billion of the request is for new control towers (USA Today); KMPH describes $10 billion as airport grants for runways and other infrastructure.",
+      "sources": [
+        {
+          "name": "USA Today via Yahoo",
+          "url": "https://www.yahoo.com/news/us/articles/duffy-defends-50b-request-admits-220230160.html",
+          "primary": true
+        },
+        {
+          "name": "Spectrum News",
+          "url": "https://spectrumlocalnews.com/nc/mountain/transportation/2026/12/02/duffy--50-billion-faa-investment-senate-hearing"
+        },
+        {
+          "name": "KMPH (The National News Desk)",
+          "url": "https://kmph.com/news/connect-to-congress/sean-duffy-faces-pushback-from-congress-over-50-billion-request-for-aviation-modernization-faa-ground-stop-air-traffic-control"
+        }
+      ],
+      "added": "2026-12-03"
     }
   ]
 }

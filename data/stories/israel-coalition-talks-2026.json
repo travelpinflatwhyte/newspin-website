@@ -13,17 +13,17 @@
   "dek": "Netanyahu's bloc lost its majority on 27 October. His rival Gadi Eisenkot has until early December to build a coalition, and talks on a unity deal have failed.",
   "seoTitle": "Israel coalition talks 2026: Eisenkot vs Netanyahu",
   "importance": 3,
-  "status": "Eisenkot signs Bennett; bloc at 48 seats",
+  "status": "Eisenkot eyes minority government before 6 Dec deadline",
   "tone": "hot",
   "big": "48",
   "delta": "seats signed up, 61 needed",
   "deltaTone": "neutral",
   "bigLabel": "Seats held by Eisenkot's Yashar and the three parties that have signed coalition deals with it, of 120 in the Knesset (CBS, Al Jazeera). 61 are needed for a majority; he may seek a minority government with outside backing.",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "glance": {
     "what": "Israel voted on 27 October. Neither Benjamin Netanyahu's bloc nor that of his rival Gadi Eisenkot won the 61 seats needed for a majority. On 8 November President Herzog asked Eisenkot to form a government. Unity talks with Netanyahu failed on 29 November, and on 1 December Eisenkot signed a deal with Naftali Bennett, giving his four-party bloc 48 seats.",
     "why": "Israel and the US attacked Iran on 28 February (AP), starting the war that has disrupted oil shipping and pushed up fuel prices worldwide. A change of prime minister after Netanyahu's long time in office could shift Israel's approach to Iran, Gaza and the US.",
-    "next": "Eisenkot is talking to United Torah Judaism and the Arab-led Ra'am, and may first seek approval for a minority government. His mandate ends on 6 December unless extended by 14 days. If he fails, the president can give another member, including Netanyahu, 28 days; if that fails too, Israel holds a new election."
+    "next": "Eisenkot's deadline to form a government is 6 December. President Herzog can extend it by 14 days, and UTJ has urged Eisenkot to ask for that, per the Times of Israel. A minority government would need more yes than no votes in a Knesset confidence vote."
   },
   "keyNumbers": [
     {
@@ -238,6 +238,49 @@
         }
       ],
       "added": "2026-12-02"
+    },
+    {
+      "date": "2026-12-02",
+      "dateLabel": "2 Dec 2026",
+      "phase": "world",
+      "title": "Eisenkot reported to aim for a minority government backed from outside by Arab-led parties",
+      "summary": "Gadi Eisenkot wants to form and swear in a minority government of 48 seats by Sunday 6 December without United Torah Judaism (UTJ), relying on outside support from the Arab-led Ra'am and Joint List, the Times of Israel and Ynet report. Talks with UTJ over military service exemptions for ultra-Orthodox men have stalled with \"significant gaps\", per Ynet. Several MPs from Eisenkot's Yashar party reportedly have doubts, and party officials told all 21 of its MPs to back the government or resign, per the Times of Israel and Ynet. A minority government needs only more yes than no votes in the Knesset's confidence vote, per The National. Netanyahu called supporters to a rally outside the Knesset on the evening of 2 December and repeated his call for a \"Zionist unity government\", per Al Jazeera.",
+      "status": "Reported",
+      "numbers": [
+        {
+          "k": "Eisenkot's bloc",
+          "v": "48 seats"
+        },
+        {
+          "k": "Netanyahu's bloc",
+          "v": "53 seats"
+        },
+        {
+          "k": "Majority",
+          "v": "61 of 120"
+        }
+      ],
+      "differs": "Al Jazeera says the Arab-led parties have said they would back Eisenkot's bloc; The National says some in the bloc oppose relying on Arab support.",
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/yashar-said-to-tell-party-mks-to-either-support-arab-backed-government-or-resign",
+          "primary": true
+        },
+        {
+          "name": "Ynet",
+          "url": "https://www.ynetnews.com/article/s12fhfakqx"
+        },
+        {
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/02/israeli-government-eisenkot-lines-up-key-cabinet-posts-amid-speculation-he-will-stake-claim-without-majority/"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/2/whats-behind-netanyahus-call-for-protests-against-eisenkots-coalition"
+        }
+      ],
+      "added": "2026-12-03"
     }
   ]
 }

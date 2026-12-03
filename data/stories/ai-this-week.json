@@ -10,12 +10,12 @@
   "dek": "New models, money, lawsuits and leadership changes at OpenAI, Anthropic, Google, Meta, Nvidia and others. The AI news worth knowing, updated with each refresh.",
   "seoTitle": "AI news this week: timeline of key developments",
   "importance": 4,
-  "status": "Updated with each refresh",
+  "status": "Apple widens OpenAI suit; Astra beats UK cyber test; CellGemma",
   "tone": "live",
   "big": "5",
   "delta": "AI firms sued",
   "bigLabel": "Companies named in a lawsuit filed on 12 Nov that asks a court to freeze advanced AI development",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "glance": {
     "what": "In the past two weeks OpenAI, Google, Meta, Anthropic, Alibaba, Zhipu and Microsoft released new models. Nvidia forced out its founder, reported doubled sales, then brought Jensen Huang back, and the US blacklisted Megaspeed, the firm at the centre of the reports. Anthropic listed on Nasdaq, dipped below its IPO price, then closed at a record on 1 December. Nonprofits asked a court to freeze frontier AI, and California sued OpenAI over AI safety. Anthropic and OpenAI have both posted AI-made maths proofs that outside mathematicians have not yet checked. Axios reported that some staff at both firms doubt some unreleased models can be released safely; Dario Amodei called a related Axios claim about him \"absurd\". The FCC approved SpaceX's plan for up to a million AI computing satellites, and Reuters reported that US limits are delaying Chinese models. Amazon released its first open-weight model, Ergo, and the FT reported that OpenAI is struggling to raise $20 billion.",
     "why": "AI is now in phones, offices and government services. Who builds it, who pays for it and what rules apply decide what you can use, what it costs and how safe it is.",
@@ -1074,6 +1074,47 @@
         }
       ],
       "added": "2026-12-02"
+    },
+    {
+      "date": "2026-12-02",
+      "dateLabel": "2 Dec 2026",
+      "phase": "ai",
+      "title": "Apple widens its OpenAI lawsuit; UK testers say GPT-6.2 Astra beat their hardest cyber range; Google releases CellGemma",
+      "summary": "Apple amended its lawsuit against OpenAI, alleging OpenAI obtained at least 481 Apple trade secrets through former employees; OpenAI denies wrongdoing and no court has ruled. The UK AI Security Institute said OpenAI's GPT-6.2 Astra broke into its hardest simulated company network in all 12 attempts, with safeguards switched off. Google DeepMind released CellGemma, an open model that predicts how cells respond to treatments. Eight US parents sued Google to take Gemini off school devices, and New Mexico's attorney general sued Elon Musk and xAI over sexual images made by Grok; both are allegations not yet ruled on. DeepSeek published code to run its models on Huawei's Ascend chips. Nvidia shares fell about 3% as lawmakers questioned its general counsel.",
+      "status": "Allegation · Apple, New Mexico AG, parents (Filed · not ruled on); Confirmed · UK AISI, Google DeepMind; Stated · DeepSeek",
+      "sources": [
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2331910/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/",
+          "primary": true
+        },
+        {
+          "name": "Startup Fortune",
+          "url": "https://startupfortune.com/openais-gpt-62-astra-solves-the-uks-hardest-cyber-range-in-five-hours/"
+        },
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+        },
+        {
+          "name": "GovTech (Bloomberg)",
+          "url": "https://www.govtech.com/education/k-12/parents-sue-google-to-disable-gemini-on-school-devices"
+        },
+        {
+          "name": "Anadolu (A News)",
+          "url": "https://www.anews.com.tr/world/2026/12/02/mexico-sues-elon-musk-xai-over-grok-child-sexual-abuse-material"
+        },
+        {
+          "name": "Caixin Global",
+          "url": "https://www.caixinglobal.com/2026-12-02/deepseek-opens-a-way-to-run-its-ai-models-on-huawei-chips-102510945.html"
+        },
+        {
+          "name": "TokenPost",
+          "url": "https://tokenpost.com/news/technology/67292"
+        }
+      ],
+      "link": "openai-2026",
+      "added": "2026-12-03"
     }
   ]
 }

@@ -18,11 +18,11 @@
  "delta": "counts of crimes against humanity",
  "deltaTone": "neutral",
  "bigLabel": "Counts Duterte faces at the ICC: murder and attempted murder as crimes against humanity, covering 2011 to 2019 (Coalition for the ICC, Human Rights Watch). He pleaded not guilty on 30 November.",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "glance": {
   "what": "Rodrigo Duterte, president of the Philippines from 2016 to 2022, was arrested in Manila in March 2025 on an International Criminal Court warrant and taken to The Hague. Judges confirmed three counts of crimes against humanity in April 2026, covering killings during his time as Davao City mayor and as president. His trial opened on 30 November 2026 and he pleaded not guilty.",
   "why": "Thousands of people were killed in his anti-drug campaign: more than 6,000 according to Philippine police, and up to 30,000 according to human rights groups (AP, Al Jazeera). It is the first ICC trial of a former Asian head of state, and a test of whether the court can try a former leader of a country that has left it.",
-  "next": "The defence has asked the judges to throw out the case. Prosecutors called their first witness, journalist Maria Ressa, on 1 December, and more are expected before the court's winter recess from 18 December, per GMA News. AP says the trial is expected to last many months; AFP says years."
+  "next": "Ressa returns on 3 December to answer the judges' questions; hearings are set for 3 and 4 December. Prosecutors expect to call about 100 witnesses, the first five before the court's winter recess from 18 December, per the Philippine Canadian Inquirer."
  },
  "keyNumbers": [
   {
@@ -214,6 +214,26 @@
     }
    ],
    "added": "2026-12-02"
+  },
+  {
+   "date": "2026-12-02",
+   "dateLabel": "2 Dec 2026",
+   "phase": "law",
+   "title": "Ressa tells the court about online attacks on journalists; defence finishes questioning her",
+   "summary": "On the third day of the trial, journalist Maria Ressa, the prosecution's first expert witness, said researchers tracked nearly 50,000 social media posts and more than 1.8 million comments aimed at discrediting journalists during the drug war, per GMA News and the Philippine Canadian Inquirer. She said women journalists were attacked at least 10 times more than men by 2017, per GMA. She alleged that about 375 contract workers at the previous government's communications office were linked to online trolling; the Inquirer notes this has not been independently established. Presiding Judge Joanna Korner asked prosecutors to focus on matters directly relevant to the charges, and defence lawyer Peter Haynes completed his cross-examination. No ruling on the defence's request to dismiss the case has been reported.",
+   "status": "Reported; Allegation · Maria Ressa (trolling claims)",
+   "sources": [
+    {
+     "name": "GMA News",
+     "url": "https://www.gmanetwork.com/news/topstories/nation/1011490/ph-media-targeted-with-50k-posts-1-8m-comments-in-duterte-drug-war-says-ressa/story/",
+     "primary": true
+    },
+    {
+     "name": "Philippine Canadian Inquirer",
+     "url": "https://canadianinquirer.net/2026/12/03/icc-examines-alleged-role-of-online-disinformation-in-dutertes-drug-war/"
+    }
+   ],
+   "added": "2026-12-03"
   }
  ]
 }

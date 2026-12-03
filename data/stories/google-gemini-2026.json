@@ -13,7 +13,7 @@
   "dek": "Google went from Gemini 3 to three Gemini 4 models in under a year, while pushing AI into Search, Android and free video tools.",
   "seoTitle": "Google Gemini timeline 2025–2026: Gemini 3 to 4",
   "importance": 4,
-  "status": "New opt-out from AI training on search activity",
+  "status": "CellGemma released; parents sue over Gemini in schools",
   "tone": "live",
   "big": "Gemini 4",
   "delta": "Argon, Carbon, Hydrogen, Neon",
@@ -396,7 +396,67 @@
         }
       ],
       "added": "2026-12-02"
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "1 Dec 2026",
+      "phase": "ai",
+      "title": "Google DeepMind releases CellGemma, an open model that predicts how cells respond to treatments",
+      "summary": "Google DeepMind released CellGemma, an open model that predicts how human cells react to drugs, immune-signalling proteins and gene edits, so researchers can screen ideas on a computer before lab work, per Google and Interesting Engineering. It is built on Gemma 4 E4B, trained on more than 564 million cell states and runs on a single workstation graphics chip. With academic partners, drugs suggested by the model made thyroid cancer cells vulnerable to engineered immune cells in lab tests; the work is early and has not been tested in people. It is free to use under the Apache 2.0 licence.",
+      "status": "Confirmed · Google DeepMind",
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+          "primary": true
+        },
+        {
+          "name": "Interesting Engineering",
+          "url": "https://interestingengineering.com/ai-robotics/google-cellgemma-cancer-drug-discovery"
+        }
+      ],
+      "added": "2026-12-03"
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "1 Dec 2026",
+      "phase": "policy",
+      "title": "Parents sue Google to take Gemini out of school devices",
+      "summary": "Eight parents from eight US states, suing on behalf of 11 children, filed a lawsuit in federal court in the Eastern District of Texas and are seeking class-action status, per Bloomberg via GovTech and The Next Web. They ask that Gemini be removed from Chromebooks, Workspace for Education and Search for school students, or turned off unless parents agree. They are not seeking money. Google said: \"We give schools and educators control over the technology in their classrooms.\"",
+      "status": "Allegation · parents; Filed · not ruled on",
+      "sources": [
+        {
+          "name": "GovTech (Bloomberg)",
+          "url": "https://www.govtech.com/education/k-12/parents-sue-google-to-disable-gemini-on-school-devices",
+          "primary": true
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/google-gemini-classrooms-lawsuit-injunction"
+        }
+      ],
+      "added": "2026-12-03"
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "1 Dec 2026",
+      "phase": "ai",
+      "title": "Business Insider: Google plans to turn Search into a \"personal knowledge agent\" from 2027",
+      "summary": "Business Insider reported on an internal roadmap that Search chief Liz Reid shared with staff in October, per Android Headlines and N Globe. Under the plan, from 2027 Google would merge search, chat and its assistant into one agent that learns users' interests and preferred sources and carries out tasks for them. The document says Google \"cannot build the most personal knowledge agent without knowing you extremely well\", per N Globe. Google has not commented on the record.",
+      "status": "Reported · Business Insider",
+      "sources": [
+        {
+          "name": "Android Headlines",
+          "url": "https://www.androidheadlines.com/2026/12/google-search-personal-ai-agent-2027.html",
+          "primary": true
+        },
+        {
+          "name": "N Globe",
+          "url": "https://nglobenews.com/en/article/google-search-personal-knowledge-agent-2027-2026-12-02"
+        }
+      ],
+      "added": "2026-12-03"
     }
   ],
-  "updated": "2026-12-02"
+  "updated": "2026-12-03"
 }

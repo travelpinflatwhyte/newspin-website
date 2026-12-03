@@ -9,23 +9,23 @@
  "dek": "From near 89 to the dollar in January to a record low near 96.90, then a rebound in November. What moved the rupee this year.",
  "seoTitle": "Rupee vs dollar 2026: record lows and the rebound",
  "importance": 4,
- "status": "Flat at 92.40 after early gains fade",
+ "status": "Down 53 paise to 92.95",
  "tone": "live",
- "big": "92.40",
- "delta": "▲ ≈ 4.6% off the low",
- "deltaTone": "good",
- "bigLabel": "Rupees per US dollar at the close on 1 Dec (PTI, provisional). Eight-month high of 92.20 on 25 Nov; record closing low 96.88 on 8 Oct.",
- "updated": "2026-12-02",
+ "big": "92.95",
+ "delta": "▼ 53 paise on 2 Dec",
+ "deltaTone": "bad",
+ "bigLabel": "Rupees per US dollar at the close on 2 Dec (PTI; Reuters 92.98). Eight-month high of 92.20 on 25 Nov; record closing low 96.88 on 8 Oct.",
+ "updated": "2026-12-03",
  "glance": {
   "what": "The rupee hit a string of record lows in 2026, with a record closing low of 96.88 per dollar on 8 October. It strengthened for most of November, closing at an eight-month high of 92.20 on 25 November. After slipping to 93.00 on 27 November, it rose 60 paise to 92.40 on 30 November on foreign inflows and closed unchanged on 1 December, per PTI.",
   "why": "A weaker rupee makes imports like oil, electronics and foreign travel or education more expensive, and adds to inflation.",
-  "next": "Falling oil prices, foreign inflows and RBI dollar sales have helped. A stronger dollar on US rate-rise bets, or a renewed oil spike, would push the other way."
+  "next": "Oil refiners buying dollars in the market again, oil prices and the RBI's policy decision on 4 December are the near-term factors. A stronger dollar on US rate-rise bets would add pressure."
  },
  "keyNumbers": [
   {
-   "label": "Rupee per $, 1 Dec",
-   "value": "92.40",
-   "note": "close (PTI)",
+   "label": "Rupee per $, 2 Dec",
+   "value": "92.95",
+   "note": "close (PTI), −53 paise",
    "hot": true
   },
   {
@@ -708,6 +708,33 @@
    ],
    "link": "rbi-rate-cycle",
    "added": "2026-12-02"
+  },
+  {
+   "date": "2026-12-02",
+   "dateLabel": "2 Dec 2026",
+   "phase": "market",
+   "title": "Rupee falls 53 paise to 92.95 as oil rises and refiners return to the market",
+   "summary": "The rupee closed at 92.95 per dollar on 2 December, down 53 paise, per PTI. It opened at 92.70 and moved between 92.65 and 93.20 during the day. Dealers cited higher crude prices, a sharp fall in Indian shares and a firmer dollar, as well as the RBI letting state-run oil refiners buy half their daily dollar needs in the market again. Reuters had a close of 92.98, the weakest since 20 November, and also cited dollar demand linked to an index rebalancing. Traders are cautious before the RBI's policy decision on Friday 4 December.",
+   "status": "Market data · PTI, Reuters",
+   "numbers": [
+    {
+     "k": "Rupee close",
+     "v": "92.95 per $ (−53 paise)"
+    }
+   ],
+   "differs": "PTI gives the close as 92.95 against a previous close of 92.42; Reuters gives 92.98 against 92.50. PTI's earlier report put the 1 December close at 92.40.",
+   "sources": [
+    {
+     "name": "ThePrint (PTI)",
+     "url": "https://theprint.in/economy/rupee-drops-53-paise-to-settle-at-92-95-against-us-dollar/3115862/",
+     "primary": true
+    },
+    {
+     "name": "Business Recorder (Reuters)",
+     "url": "https://www.brecorder.com/news/40451743/indian-rupee-hits-near-two-week-low-on-index-rebalancing-outflows-oil-firms-return"
+    }
+   ],
+   "added": "2026-12-03"
   }
  ]
 }

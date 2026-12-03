@@ -12,13 +12,13 @@
   "dek": "Russian missiles have landed in Poland, Estonia is closing its border, Denmark has expelled a Russian diplomat, and Ukraine's war is reaching ships far from the front.",
   "seoTitle": "Russia and NATO's eastern flank: timeline",
   "importance": 4,
-  "status": "NATO split on downing missiles over Ukraine",
+  "status": "NATO split on Polish plan to shoot down Russian missiles",
   "tone": "live",
   "big": "3",
   "delta": "Russian missiles in Poland, 20 Nov",
   "deltaTone": "neutral",
   "bigLabel": "Kh-101 cruise missiles that came down in south-east Poland during a Russian attack on Ukraine on 20 November, per Polish prosecutors. No one was hurt.",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "glance": {
     "what": "A run of incidents linked to Russia has hit NATO and EU countries. Russian missiles came down in Poland in July and again on 20 November. Estonia blames Russian military intelligence for an arson attempt and is closing its road border with Russia. Denmark expelled Russia's defence attaché over an alleged murder plot. Ukraine says it hit a Russian warship in a Libyan port.",
     "why": "NATO's 32 members have promised to treat an attack on one as an attack on all. Each incident tests how the alliance responds without being drawn into the war. Border closures, air-raid alerts and expulsions also affect travel and trade in the region.",
@@ -342,6 +342,30 @@
         }
       ],
       "added": "2026-12-02"
+    },
+    {
+      "date": "2026-12-02",
+      "dateLabel": "2 Dec 2026",
+      "phase": "world",
+      "title": "Poland presses NATO to consider shooting down Russian missiles; Rubio warns against widening the war",
+      "summary": "At a NATO foreign ministers' meeting in Brussels on 2 December, Poland's Radosław Sikorski asked allies to consider shooting down Russian missiles and drones that threaten alliance territory, including over Ukraine. \"As an alliance we need to have a persuasive answer,\" he said, per AP via PBS. US Secretary of State Marco Rubio said \"the threat of this metastasizing has grown\" and that countries defending themselves over Ukrainian airspace would \"have to coordinate that with Ukraine\". NATO Secretary General Mark Rutte said \"there is no consensus\", so no joint decision was taken. Finland's and Iceland's ministers said they were open to discussing the idea, per the Kyiv Independent; Germany was reluctant, per AP. Britain announced sanctions on 16 companies, including firms linked to Russia's Rassvet satellite system.",
+      "status": "Stated",
+      "sources": [
+        {
+          "name": "AP via PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/rubio-warns-against-widening-the-ukraine-war-as-poland-seeks-missile-shootdowns-at-nato",
+          "primary": true
+        },
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/finland-iceland-ready-to-discuss-polish-proposal-to-intercept-russian-missiles-over-ukraine/"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack"
+        }
+      ],
+      "added": "2026-12-03"
     }
   ]
 }

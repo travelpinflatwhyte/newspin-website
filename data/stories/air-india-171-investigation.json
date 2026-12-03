@@ -19,7 +19,7 @@
  "big": "260",
  "delta": "lives lost",
  "bigLabel": "241 of the 242 people on board and 19 people on the ground died when Air India flight 171 crashed in Ahmedabad on 12 June 2025",
- "updated": "2026-11-20",
+ "updated": "2026-12-03",
  "glance": {
   "what": "Air India flight 171, a Boeing 787-8 from Ahmedabad to London Gatwick, crashed about 32 seconds after take-off. A preliminary report found that the switches that send fuel to both engines moved to the off position about three seconds after lift-off, one second apart. It did not say why or how.",
   "why": "It is the deadliest crash of a Boeing 787 and the type's first fatal accident. The investigation, by India's Aircraft Accident Investigation Bureau (AAIB), decides what changes airlines, Boeing and regulators may have to make. Its purpose is safety, not deciding who is to blame or who pays compensation.",
@@ -331,6 +331,26 @@
     }
    ],
    "added": "2026-11-20"
+  },
+  {
+   "date": "2026-11-30",
+   "dateLabel": "30 Nov 2026",
+   "phase": "travel",
+   "title": "Pilots' federation asks investigators to examine the jet's reported 2022 electrical incident",
+   "summary": "The Federation of Indian Pilots wrote to India's Aircraft Accident Investigation Bureau (AAIB) asking it to examine a reported electrical and fire-related incident on the same Boeing 787 in January 2022 before it finalises its report, per India TV and Eastern Eye. The federation asked whether the cause of repeated damage to one of the plane's power distribution panels was ever found and fixed, and sought an independent technical assessment. It said: \"We are not suggesting that the 2022 incident necessarily caused or contributed to the 2025 accident.\" Neither report includes a response from the AAIB, Air India or Boeing. The final report has not been published.",
+   "status": "Stated · Federation of Indian Pilots",
+   "sources": [
+    {
+     "name": "India TV",
+     "url": "https://www.indiatvnews.com/news/india/three-years-before-ahmedabad-crash-ai171-aircraft-suffered-serious-electrical-failure-2026-11-30-1060788",
+     "primary": true
+    },
+    {
+     "name": "Eastern Eye",
+     "url": "https://easterneye.biz/air-india-crash-ai171-federation-of-indian-pilots-aaib"
+    }
+   ],
+   "added": "2026-12-03"
   }
  ]
 }

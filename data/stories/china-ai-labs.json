@@ -14,7 +14,7 @@
   "dek": "Cheap, open models from DeepSeek, Alibaba, Moonshot and Zhipu closed much of the gap with US labs, and sparked accusations of copying.",
   "seoTitle": "Chinese AI models 2025–2026: DeepSeek V4, Qwen, Kimi",
   "importance": 3,
-  "status": "StepFun releases Step 5",
+  "status": "DeepSeek opens code to run its models on Huawei chips",
   "tone": "live",
   "big": "6",
   "delta": "releases in ~2 months",
@@ -478,7 +478,27 @@
         }
       ],
       "added": "2026-12-01"
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "1 Dec 2026",
+      "phase": "tech",
+      "title": "DeepSeek publishes code to run its models on Huawei's Ascend chips",
+      "summary": "DeepSeek released open-source code for DeepInfer, the software it uses to serve its models to users, tuned to run DeepSeek V4.1 Flash on Huawei's Ascend 950-series chips, per Caixin and Digital Today. DeepSeek says the code has handled V4.1 Flash's large-scale user traffic. Caixin says the release helps Chinese developers use home-grown chips as US export controls tighten.",
+      "status": "Stated · DeepSeek",
+      "sources": [
+        {
+          "name": "Caixin Global",
+          "url": "https://www.caixinglobal.com/2026-12-02/deepseek-opens-a-way-to-run-its-ai-models-on-huawei-chips-102510945.html",
+          "primary": true
+        },
+        {
+          "name": "Digital Today",
+          "url": "https://www.digitaltoday.co.kr/en/view/134207/deepseek-releases-inference-code-for-huawei-ai-chips-to-cut-reliance-on-nvidia"
+        }
+      ],
+      "added": "2026-12-03"
     }
   ],
-  "updated": "2026-12-01"
+  "updated": "2026-12-03"
 }

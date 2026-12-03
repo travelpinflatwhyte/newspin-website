@@ -17,16 +17,16 @@
  "dek": "A report that Nvidia's founder was targeted by Chinese intelligence led to his resignation, a share slide, regulator inquiries and, 11 days later, his return.",
  "seoTitle": "Jensen Huang reinstated as Nvidia CEO: timeline",
  "importance": 4,
- "status": "Huang questioned under oath; Senate hearing on 3 December",
+ "status": "Top lawyer's account differs from Huang's, lawmakers say; Senate hearing 3 Dec",
  "tone": "hot",
- "big": "$156.67",
- "delta": "▲ 2.70% on 1 Dec",
- "bigLabel": "Nvidia share price at the close on 1 December, the day Huang was questioned by House committees (The Company Chronicle, The Motley Fool)",
- "updated": "2026-12-02",
+ "big": "$151.72",
+ "delta": "▼ 3% on 2 Dec",
+ "bigLabel": "Nvidia share close on 2 Dec, per TokenPost",
+ "updated": "2026-12-03",
  "glance": {
   "what": "Nvidia's board unanimously reinstated Jensen Huang as CEO on 23 November, 11 days after he resigned. He left after The New York Times reported that US intelligence found he had a close relationship with a Megaspeed executive they concluded was working for Beijing, and a second relationship, with a senior Nvidia executive, was reported. Since then California's attorney general has subpoenaed Nvidia, Reuters and the Times have reported an SEC inquiry into its accounting, and the US has put Megaspeed and six other companies on its trade blacklist. Reuters reported on 25 November that the Justice Department never opened a formal investigation into Huang himself. The Washington Post reported that Pentagon leaders discussed using a wartime law as leverage on Nvidia's board; the Pentagon denies it. On 27 November Bloomberg reported that Nvidia Blackwell servers had turned up at a Shanghai data centre linked to Megaspeed; how they got there is not clear. On 1 December Huang told two House committees under oath that he did not believe he had passed on secrets, and Semafor reported that Trump is considering a government stake in Nvidia.",
   "why": "Nvidia makes the chips behind most of the world's AI and is one of the most valuable companies on earth. The board says senior US officials told it Huang's return poses no national security risk, but it has not named them, and several investigations are still open.",
-  "next": "Nvidia's general counsel faces the same House committees on 2 December, and a transcript of Huang's interview may be released. A public Senate Banking Committee hearing with Huang is set for 3 December. The board's own investigation continues."
+  "next": "Huang testifies in public before the Senate Banking Committee on 3 December at 10 am US Eastern time (8:30 pm IST), per PBS. Lawmakers say they will compare Teter's and Huang's accounts; neither transcript has been released. Commerce Secretary Howard Lutnick is due for a transcribed interview on 17 December, per PBS. The board's own investigation continues."
  },
  "keyNumbers": [
   {
@@ -59,17 +59,17 @@
  "forYou": "If you hold Nvidia shares or tech funds, expect sharp swings while the investigations continue. No outlet has reported that Huang broke any law or that Nvidia secrets were lost; the espionage claims are allegations that China denies, and the board has not published findings. This is information, not investment advice.",
  "upcoming": [
   {
-   "date": "2026-12-02",
-   "label": "2 Dec",
-   "text": "Nvidia general counsel Tim Teter's interview"
-  },
-  {
    "date": "2026-12-03",
    "label": "3 Dec",
-   "text": "Senate Banking Committee public hearing with Huang (reported)"
+   "text": "Senate Banking Committee public hearing with Huang, 10 am ET (8:30 pm IST)"
+  },
+  {
+   "date": "2026-12-17",
+   "label": "17 Dec",
+   "text": "Commerce Secretary Lutnick transcribed interview (per PBS)"
   }
  ],
- "next": "General counsel Tim Teter's closed-door interview on 2 December; the transcript of Huang's interview; a public Senate Banking Committee hearing with Huang on 3 December; the board committee's investigation; inquiries by the SEC (reported), California's attorney general and Congress.",
+ "next": "Huang's public Senate Banking hearing on 3 December; Lutnick's interview on 17 December.",
  "links": [
   "india-us-trade-deal",
   "apple-story"
@@ -1331,10 +1331,119 @@
    ],
    "link": "us-markets-daily",
    "added": "2026-12-02"
+  },
+  {
+   "date": "2026-12-02",
+   "dateLabel": "2 Dec 2026",
+   "phase": "policy",
+   "title": "Lawmakers say Nvidia's top lawyer was forthright but contradicted Huang 'in a number of places'",
+   "summary": "Nvidia general counsel Tim Teter was questioned behind closed doors on 2 December by the leaders of the House Foreign Affairs Committee and the House Select Committee on China, on and off for nearly nine hours, per Reuters. The day before, Huang had told the same committees that Teter was responsible for export-control compliance. Lawmakers said Teter was forthright, Reuters reported. Foreign Affairs chairman Brian Mast said \"We learned an extensive amount\" and that some of Teter's statements contradicted Huang's \"in a number of places\"; he gave no details. Reuters also reported, citing a Commerce official and others, that Teter approached Commerce investigators looking into Megaspeed in August 2025, saying a high-level official had cleared him to do so. Nvidia said Teter \"is forthright and engages in respectful back-and-forth on issues that are critical to NVIDIA.\" No transcript of either interview has been released.",
+   "status": "Stated · Rep. Brian Mast; Reported · Reuters",
+   "key": true,
+   "sources": [
+    {
+     "name": "Reuters (via Devdiscourse)",
+     "url": "https://www.devdiscourse.com/article/international/4015575-wrapup-4-us-lawmakers-say-nvidias-top-lawyer-was-forthright-answering-questions-on-china-chip-flows",
+     "primary": true
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/nvidia-general-counsel-faces-questions-lawmakers-export-controls/story?id=138592889"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/2/nvidia-ceo-back-on-us-capitol-hill-as-companys-top-lawyer-is-questioned"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/tim-teter-nvidia-house-interview-export-compliance"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/watch-live-nvidias-jensen-huang-expected-to-testify-in-senate-hearing-after-alleged-spy-affair"
+    }
+   ],
+   "added": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "dateLabel": "2 Dec 2026",
+   "phase": "law",
+   "title": "Bloomberg: Justice Department subpoenas Nvidia as a witness in chip-smuggling cases",
+   "summary": "Bloomberg reported that in recent weeks the Justice Department sent Nvidia subpoenas for information in criminal investigations into chip smuggling, including the Megaspeed case and the alleged diversion of Super Micro products, per The Next Web. People familiar with the matter told Bloomberg that Nvidia is a witness, not a target. CBS News had reported a witness subpoena in the Megaspeed case the week before. Nvidia said: \"We cooperate with all government requests for information.\"",
+   "status": "Reported · Bloomberg",
+   "sources": [
+    {
+     "name": "The Next Web (citing Bloomberg)",
+     "url": "https://thenextweb.com/news/tim-teter-nvidia-house-interview-export-compliance",
+     "primary": true
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
+    }
+   ],
+   "added": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "dateLabel": "2 Dec 2026",
+   "phase": "policy",
+   "title": "Huang meets the House Intelligence Committee's top Democrat and appears at Nvidia's Washington conference",
+   "summary": "Huang met Representative Jim Himes, the top Democrat on the House Intelligence Committee, for about 45 minutes, per AP. Himes's spokesman said Huang asked for the meeting, per Reuters. Afterwards Himes said there are \"intelligence-oriented things for us to follow up on\" and that he \"still [has] not gotten a very good response\" on whether the government opened a counter-intelligence investigation. The same day Huang made a surprise appearance at Nvidia's GTC conference in Washington, where he apologised for his absence, per Forbes.",
+   "status": "Stated · Rep. Jim Himes",
+   "sources": [
+    {
+     "name": "AP via Yahoo",
+     "url": "https://www.yahoo.com/news/politics/articles/nvidia-general-counsel-gets-grilling-201739548.html",
+     "primary": true
+    },
+    {
+     "name": "Forbes",
+     "url": "https://www.forbes.com/sites/saradorn/2026/12/02/nvidias-jensen-huang-makes-surprise-appearances-in-washington/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/2/nvidia-ceo-back-on-us-capitol-hill-as-companys-top-lawyer-is-questioned"
+    }
+   ],
+   "added": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "dateLabel": "2 Dec 2026",
+   "phase": "market",
+   "title": "Nvidia shares fall about 3%",
+   "summary": "Nvidia shares closed down 3% at $151.72 on 2 December, per TokenPost, after falling as much as 4.8% during the day. The Motley Fool linked the fall to the congressional questioning and the subpoena reports, and also cited a Reuters report that Tencent, Alibaba and ByteDance plan to move part of their 2027 Nvidia budgets to Chinese chips. Nvidia's fall weighed on the Nasdaq, which lost 0.45%, per Reuters.",
+   "status": "Market data · TokenPost, The Motley Fool",
+   "numbers": [
+    {
+     "k": "Nvidia close",
+     "v": "$151.72 (−3%)"
+    }
+   ],
+   "differs": "N Globe puts Nvidia's fall at 2.2%; TokenPost gives 3% and The Motley Fool 3.1% at midday.",
+   "sources": [
+    {
+     "name": "TokenPost",
+     "url": "https://tokenpost.com/news/technology/67292",
+     "primary": true
+    },
+    {
+     "name": "The Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/02/why-nvidia-stock-is-down-today/"
+    },
+    {
+     "name": "Reuters via GV Wire",
+     "url": "https://gvwire.com/2026/12/02/wall-street-ends-mixed-nvidia-weighs-on-nasdaq"
+    }
+   ],
+   "link": "us-markets-daily",
+   "added": "2026-12-03"
   }
  ],
- "heroTitle": "Under oath, Huang tells House panels he does not believe he passed on secrets",
- "heroDek": "In a closed-door interview on 1 December he said Nvidia has obeyed export laws and apologised for his personal conduct. Semafor reports Trump is weighing a government stake in Nvidia. A public Senate hearing follows on 3 December.",
- "heroAsOf": "2026-12-02",
+ "heroTitle": "Lawmakers say Nvidia's top lawyer contradicted Huang in places; Huang faces senators today",
+ "heroDek": "After nearly nine hours with general counsel Tim Teter, House Foreign Affairs chairman Brian Mast said parts of his account differed from Huang's. Huang testifies in public to the Senate Banking Committee on 3 December.",
+ "heroAsOf": "2026-12-03",
  "deltaTone": "neutral"
 }

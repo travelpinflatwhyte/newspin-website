@@ -12,13 +12,13 @@
   "dek": "Pedro Sánchez called an early election after parliament rejected his housing plans. Polls put the conservative PP ahead, with the far-right Vox third.",
   "seoTitle": "Spain snap election 2026: timeline",
   "importance": 3,
-  "status": "PP and Vox in contact; no formal talks yet",
+  "status": "PP expects an easy deal with Vox; count of votes from abroad on 4 Dec",
   "tone": "hot",
   "big": "187",
   "delta": "PP + Vox seats",
   "deltaTone": "neutral",
   "bigLabel": "Seats for the PP (135) and Vox (52) together with 99% counted on election night, per the provisional Interior Ministry count reported by Reuters. 176 of 350 is a majority. Figures are provisional and differ slightly between outlets. Xinhua, ANI and The Olive Press give 184 (PP 132).",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "glance": {
     "what": "Spain votes on 29 November in a general election called early by Socialist (PSOE) prime minister Pedro Sánchez. He dissolved parliament on 5 October after it rejected two of his government's bills to protect renters from eviction, amid large protests over housing costs. Most polls put the conservative People's Party (PP), led by Alberto Núñez Feijóo, first and the far-right Vox, led by Santiago Abascal, third.",
     "why": "Spain is the European Union's fourth-largest economy. Some polls project that the PP and Vox together could win a majority, which could bring Vox into national government talks for the first time. Housing costs, corruption cases around the Socialists, and migration are the main campaign issues.",
@@ -335,6 +335,31 @@
         }
       ],
       "added": "2026-12-02"
+    },
+    {
+      "date": "2026-12-02",
+      "dateLabel": "2 Dec 2026",
+      "phase": "world",
+      "title": "PP expects a \"relatively simple\" deal with Vox; Vox wants policy agreed before posts",
+      "summary": "PP secretary-general Miguel Tellado told Telemadrid that reaching a deal with Vox \"va a ser relativamente sencillo\" (\"will be relatively simple\"), pointing to four regional pacts and similar views on immigration, per EFE via Infobae. Vox spokesperson Ainhoa García told Telecinco that Vox wants quick, private talks and a policy agreement first, calling cabinet posts \"completamente secundario\" (\"completely secondary\"), per Moncloa.com. Vox's priorities include tax cuts, deregulation, \"remigración\" (sending home irregular migrants and legal residents who commit crimes) and priority for Spaniards in social aid and housing. No deal has been announced, and no date for the investiture vote has been set.",
+      "status": "Stated · PP, Vox",
+      "differs": "Estrella Digital (1 Dec), citing PP sources, says the PP is considering four ministries for Vox and that both sides have named negotiators; Moncloa.com (2 Dec) says Vox has not yet named its team, and Vox called reports about ministries \"especulaciones interesadas\" (self-serving speculation). An investiture is reported for the first half or second week of January; neither is confirmed.",
+      "sources": [
+        {
+          "name": "Infobae (EFE)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/02/tellado-augura-un-acuerdo-relativamente-sencillo-con-vox-para-formar-gobierno/",
+          "primary": true
+        },
+        {
+          "name": "Moncloa.com",
+          "url": "https://www.moncloa.com/2026/12/02/vox-pacto-pp-investidura-3479450/"
+        },
+        {
+          "name": "Estrella Digital",
+          "url": "https://www.estrelladigital.es/espana/negociacion-pp-vox-feijoo-abascal-cuatro-ministerios-investidura-enero/20261201193523454457.html"
+        }
+      ],
+      "added": "2026-12-03"
     }
   ]
 }

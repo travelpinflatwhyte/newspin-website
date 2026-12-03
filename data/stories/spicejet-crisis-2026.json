@@ -12,12 +12,12 @@
  "dek": "How one of India's oldest budget airlines came to cancel one in five flights, what it owes, and how it plans to raise up to ₹5,500 crore.",
  "seoTitle": "SpiceJet crisis 2026: cancellations, dues, fundraising",
  "importance": 3,
- "status": "DGCA caps flights at 20 a day",
+ "status": "Told to sell only approved flights; Dubai flights cancelled",
  "tone": "hot",
  "big": "20",
  "delta": "daily flights allowed, from 66",
  "bigLabel": "Daily flights SpiceJet may operate under a DGCA order dated 30 November, down from 66 in its approved winter schedule, per CNBC-TV18 and the Free Press Journal (sources). In September it cancelled 20.29% of its domestic flights, per DGCA data.",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "glance": {
   "what": "SpiceJet has been cancelling about one in five of its flights since August, according to official data. No SpiceJet flight left Mumbai for more than 12 hours from the evening of 17 November, stranding hundreds of passengers. It is reported to be flying only six aircraft and just over 20 flights a day, and media reports say it is behind on payments to suppliers, aircraft lessors and staff. It has not published financial results since the December 2025 quarter.",
   "why": "Passengers face last-minute cancellations, long delays and slow refunds. The aviation minister said in September that the regulator was reviewing SpiceJet's operations and finances.",
@@ -602,6 +602,32 @@
     }
    ],
    "added": "2026-12-01"
+  },
+  {
+   "date": "2026-12-02",
+   "dateLabel": "2 Dec 2026",
+   "phase": "travel",
+   "title": "Government tells SpiceJet to sell tickets only for approved flights; Dubai departures cancelled",
+   "summary": "After a meeting on 30 November between Aviation Minister Ram Mohan Naidu, officials and SpiceJet's management, the government told SpiceJet to sell tickets only for flights in its DGCA-approved schedule and to run them without cancellations, Business Standard reports, citing The Times of India. It also asked the airline to restart Dubai flights immediately. Dubai Airports' departure board showed four SpiceJet flights from Dubai, to Kochi, Ahmedabad, Amritsar and New Delhi, cancelled on 2 December, per Gulf News, and Kochi airport issued a SpiceJet advisory. SpiceJet shares fell 4.92% to ₹8.75 on the BSE on 1 December, per Business Standard. Passengers with SpiceJet bookings should check flight status with the airline before going to the airport.",
+   "status": "Reported",
+   "numbers": [
+    {
+     "k": "SpiceJet share, 1 Dec",
+     "v": "₹8.75 (−4.92%)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/industry/aviation/dgca-asks-spicejet-to-cut-winter-flights-amid-cancellations-safety-vigil-126120200315_1.html",
+     "primary": true
+    },
+    {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/business/aviation/spicejet-crisis-deepens-indian-airports-issue-travel-alerts-dubai-flights-cancelled-1.500768811"
+    }
+   ],
+   "added": "2026-12-03"
   }
  ],
  "deltaTone": "bad"

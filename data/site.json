@@ -38,8 +38,21 @@
       "label": "US trade deal"
     }
   ],
-  "bigNames": ["Donald Trump", "Narendra Modi", "Elon Musk", "Vladimir Putin", "Nvidia", "OpenAI", "Apple", "Google", "Reliance", "Tata"],
-  "order": ["warren-buffett", 
+  "bigNames": [
+    "Donald Trump",
+    "Narendra Modi",
+    "Elon Musk",
+    "Vladimir Putin",
+    "Nvidia",
+    "OpenAI",
+    "Apple",
+    "Google",
+    "Reliance",
+    "Tata"
+  ],
+  "order": [
+    "warren-buffett",
+    "un-secretary-general-race",
     "delimitation-lok-sabha-bills",
     "israel-coalition-talks-2026",
     "duterte-icc-trial",

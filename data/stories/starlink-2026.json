@@ -21,16 +21,16 @@
   "dek": "SpaceX won US approval for up to a million data-centre satellites, while Starlink still waits to launch in India and faces disputes in Ukraine and South Africa.",
   "seoTitle": "Starlink 2026: million satellites, India launch",
   "importance": 4,
-  "status": "No Falcon 9 Starlink launch in November, a first since 2022",
+  "status": "Starlink to deorbit about 1,000 satellites",
   "tone": "hot",
   "big": "1 million",
   "delta": "approved 25 Nov",
   "deltaTone": "neutral",
   "bigLabel": "Data-centre satellites the FCC has allowed SpaceX to launch, by 2040",
-  "updated": "2026-12-02",
-  "heroTitle": "SpaceX goes a month without a Falcon 9 Starlink launch as it moves to Starship",
-  "heroDek": "No Starlink satellites flew on Falcon 9 in November, the first such month since 2022. SpaceX is still disputing a Washington Post report that Iran used Starlink in the war. In India, Starlink is licensed but still waiting for spectrum and security clearance.",
-  "heroAsOf": "2026-12-02",
+  "updated": "2026-12-03",
+  "heroTitle": "Starlink to bring down about 1,000 satellites under a stricter safety rule",
+  "heroDek": "Starlink says every satellite must now keep continuous contact with the ground. It gave no timetable. SpaceX launched no Starlink satellites on Falcon 9 in November, a first since 2022.",
+  "heroAsOf": "2026-12-03",
   "glance": {
     "what": "Starlink is SpaceX's satellite internet service, with over 11,100 satellites in low Earth orbit and 13.6 million home subscribers. On 25 November the US Federal Communications Commission (FCC) approved a separate SpaceX plan for up to 1,000,000 satellites that would work as data centres for AI in orbit. In India, Starlink got its licence in June 2025 but has not launched.",
     "why": "Starlink can bring internet to villages and remote areas that cables and towers do not reach. A million more satellites would crowd orbit; astronomers say they would spoil the night sky and telescope images. In Ukraine, the army relies on the service for drones and communications.",
@@ -772,6 +772,26 @@
       ],
       "link": "spacex-starship",
       "added": "2026-12-02"
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "1 Dec 2026",
+      "phase": "tech",
+      "title": "Starlink to bring down about 1,000 satellites under a stricter safety rule",
+      "summary": "Starlink said on X that it has \"raised its safety criteria to require all satellites to have continuous contact with the ground\" and will bring down about 1,000 satellites that do not meet the rule, per The Register and TS2. It said the satellites will keep avoiding collisions on the way down, \"with reentries targeted over the open ocean and away from populated islands\", and that it is coordinating with other operators and US Space Command. It gave no timetable and did not say which satellite models are affected. The Register puts Starlink at just over 11,000 of about 17,000 active satellites in orbit.",
+      "status": "Stated · Starlink",
+      "sources": [
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/offbeat/2026/12/02/starlink-raises-the-safety-bar-sending-1000-satellites-back-to-earth/5314032",
+          "primary": true
+        },
+        {
+          "name": "TS2",
+          "url": "https://ts2.tech/en/starlink-orders-about-1000-satellites-out-of-orbit-under-new-safety-rule/"
+        }
+      ],
+      "added": "2026-12-03"
     }
   ]
 }

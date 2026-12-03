@@ -64,7 +64,7 @@ The home page, top to bottom:
 - **Next strip:** firm, dated events coming up.
 - **Moving now:** up to four stories in the full card style, with news in the last 48 hours (topped up with the next highest-ranked stories if fewer moved). The roll-ups `ai-this-week` and `ai-model-tracker` are left out here and in Latest updates, because they repeat news from each company's timeline (`ROLLUPS` in `build.py`). Followed stories are not forced in.
 - **Latest updates:** the eight newest events across all stories, grouped by day, each linking to that event.
-- **All timelines:** every active story as one line in five groups (AI, India economy, World and US, People, Travel and everyday; see `home_group()`). A green dot means its latest event is from today or yesterday. On phones the groups fold, with the first open.
+- **All timelines:** every active story as one line in six groups (AI, India economy, India policy, World and US, People, Travel; see `home_group()`), each ending with a link to its section page. A green dot means its latest event is from today or yesterday. On phones the groups fold, with the first open.
 - **Quiet for now:** a story with no new event for 60 days, and nothing scheduled within 30 days, is listed in one line at the bottom until it gets a new event.
 
 The ranking runs in `build.py` (and the same formula exists in `static/app.js`). Keep the two in step if you change the formula.
@@ -116,6 +116,9 @@ Story pages get a Key moments / Everything switch (stories with 3+ events marked
 
 ### Chart (optional)
 Add `"chart": {"title": "Repo rate, %", "unit": "%", "step": true, "note": "..."}` to a story and a `chartValue` number to each event that reports that figure (taken from the event's own sourced `numbers`). At least 3 points are needed. Market wraps chart their daily closes automatically. Don't chart figures that mix measures (intraday vs close, different times of day).
+
+## Section pages
+Each home group has its own page, built automatically: `/ai/`, `/india-economy/`, `/india-policy/`, `/world/`, `/people/`, `/travel/` (`SECTIONS` and `build_section()` in build.py). A page shows that group's active stories as full cards (most active first), its ten latest updates, what's coming up in the next 30 days, and its quiet stories. Stories are placed by `home_group()` from their `category` and `regions`; set `"section": "<group name>"` on a story to override it (Digi Yatra uses `"Travel"`). Story breadcrumbs, the home-page groups and the footer link to these pages, and they are in the sitemap.
 
 ## Search and sharing
 - Every page: title, description, canonical, Open Graph and Twitter tags, `max-image-preview:large`.

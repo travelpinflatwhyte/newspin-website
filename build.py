@@ -391,6 +391,7 @@ def page(site, *, title, desc, path, body, story_slug=None, og_image="/og/home.p
 </main>
 <footer class="site-footer"><div class="wrap">
   <span>© {dt.date.today().year} Newspin · {e(site['tagline'])}</span>
+  <nav class="foot-secs" aria-label="Sections">{''.join(f'<a href="/{v[0]}/"{cur("sec-" + v[0])}>{e(k)}</a>' for k, v in SECTIONS.items())}</nav>
   <nav aria-label="Footer"><a href="/week/">This week</a><a href="/about/">How it works</a><a href="/about/#corrections">Corrections</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms &amp; disclaimer</a></nav>
   <p class="foot-note">Newspin summarises reporting from the sources linked on each timeline. It is general information, not financial, legal or medical advice.</p>
   <button type="button" class="theme-btn" id="theme-btn" aria-label="Switch to dark mode"><svg class="i-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg><svg class="i-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg></button>
@@ -540,20 +541,37 @@ def sm_data(s):
 # Home v3: roll-up stories repeat news that already sits in each company's timeline,
 # so they stay out of "Moving now" and "Latest updates" (they still appear in the AI group).
 ROLLUPS = {"ai-this-week", "ai-model-tracker"}
-HOME_GROUPS = ["AI", "India economy", "World and US", "People", "Travel and everyday"]
+HOME_GROUPS = ["AI", "India economy", "India policy", "World and US", "People", "Travel"]
+# One page per home group: (group, path slug, page heading, description for search and sharing)
+SECTIONS = {
+    "AI": ("ai", "AI news timelines", "Every big AI story as a sourced timeline: model launches, OpenAI, Anthropic, Google, Meta, xAI, Chinese labs, Nvidia and the rules."),
+    "India economy": ("india-economy", "India economy and markets timelines", "Inflation, RBI rates, the rupee, the budget, trade deals and tariffs, and the daily Indian and US market wraps, as sourced timelines."),
+    "India policy": ("india-policy", "India policy and politics timelines", "New laws, bills and rules in India and what they mean for ordinary people, as sourced timelines."),
+    "World and US": ("world", "World and US news timelines", "The biggest world and US stories, from wars and peace talks to elections and courts, as sourced timelines."),
+    "People": ("people", "People in the news", "Timelines of the public figures at the centre of the news: what they did, said and decided this year, every fact sourced."),
+    "Travel": ("travel", "Travel and flying timelines", "Airline crises, air crash investigations, airfares and jet fuel, flight disruptions and airport rules, as sourced timelines."),
+}
 
 
 def home_group(s):
+    if s.get("section") in SECTIONS:  # optional per-story override
+        return s["section"]
     cat, regions = s["category"], s.get("regions", ["India"])
     if cat == "AI":
         return "AI"
     if cat == "People":
         return "People"
+    if cat == "Travel":
+        return "Travel"
     if cat in ("Economy", "Markets", "Trade"):
         return "India economy"
-    if cat == "World" or (cat == "Tech" and regions != ["India"]):
+    if cat == "World" or (cat in ("Tech", "Policy") and "India" not in regions):
         return "World and US"
-    return "Travel and everyday"
+    return "India policy"
+
+
+def section_path(s):
+    return f"/{SECTIONS[home_group(s)][0]}/"
 
 
 def day_label(x, today):
@@ -663,6 +681,42 @@ def market_panel(s):
 
 
 # ---------- home ----------
+def story_card(s, f, stories, axis, today, is_live):
+    """One story in the full card style (home "Moving now" and the section pages)."""
+    slug = s["slug"]
+    latest = latest_event(s)
+    feat = ""
+    hot = " hot" if s["tone"] == "hot" else ""
+    long_ = " long" if len(s["big"]) > 6 else ""
+    stands = f'<p class="stands">{e(s["glance"]["what"])}</p>'
+    links = ", ".join(f'<a href="/stories/{e(l)}/">{e(stories[l]["short"])}</a>' for l in s.get("links", []) if l in stories)
+    linked = f'<div class="linked">Linked to {links}</div>' if links else ""
+    if is_live:
+        status_pill = f'<span class="status tone-{e(s["tone"])}">{e(s["status"])}</span>'
+    else:
+        status_pill = f'<span class="status tone-quiet">No update in {(today - d(f["latest"])).days} days</span>'
+    return f"""
+<article class="card {cat_class(s['category'])}{feat}{hot}" data-slug="{e(slug)}" data-cat="{e(s['category'])}" data-regions="{e(' '.join(s.get('regions', ['India'])))}" data-latest="{e(f['latest'])}" data-next="{e(f['next'])}" data-upnext="{e(f['upnext'])}" data-keyat="{e(f['keyat'])}" data-imp="{f['imp']}" data-added="{e(' '.join(f['added']))}" data-news="{e(' '.join(f['news']))}" data-aud="{f['aud']}">
+  <div class="card-band">
+    <div class="row"><span class="cat">{e(s['category'])}{NEW_TAG if is_new_story(s, today) else ''}</span>{status_pill}</div>
+    <div class="big-row"><span class="big{long_}">{e(s['big'])}</span><span class="delta">{e(s['delta'])}</span></div>
+    <span class="big-label">{e(s['bigLabel'])}</span>
+  </div>
+  <div class="card-body">
+    <h3 style="view-transition-name:t-{e(slug)}"><a href="/stories/{e(slug)}/">{e(s['title'])}</a></h3>
+    {stands}
+    {track_html(s, axis, link_prefix=f"/stories/{slug}/", recent=True)}
+    <div class="latest"><span class="d">{e(latest['dateLabel'])}</span><span class="t">{e(latest['title'])}</span></div>
+    <div class="next"><strong>Next:</strong> {e(s['next'])}</div>
+    {linked}
+    <div class="card-actions">
+      <a class="btn btn-dark btn-sm" href="/stories/{e(slug)}/">Open timeline</a>
+      {follow_btn(slug, "btn btn-follow btn-sm", short=s['short'])}
+    </div>
+  </div>
+</article>"""
+
+
 def build_home(site, stories, order, axis):
     today = axis.today
     # calendar
@@ -708,40 +762,7 @@ def build_home(site, stories, order, axis):
     all_moved = all(x in moved for x in moving)
     cards, quiet_cards = [], []
     for slug in moving:
-        s = stories[slug]
-        f = facts[slug]
-        latest = latest_event(s)
-        feat = ""
-        hot = " hot" if s["tone"] == "hot" else ""
-        long_ = " long" if len(s["big"]) > 6 else ""
-        stands = f'<p class="stands">{e(s["glance"]["what"])}</p>'
-        links = ", ".join(f'<a href="/stories/{e(l)}/">{e(stories[l]["short"])}</a>' for l in s.get("links", []) if l in stories)
-        linked = f'<div class="linked">Linked to {links}</div>' if links else ""
-        target = cards
-        if slug in live:
-            status_pill = f'<span class="status tone-{e(s["tone"])}">{e(s["status"])}</span>'
-        else:
-            status_pill = f'<span class="status tone-quiet">No update in {(today - d(f["latest"])).days} days</span>'
-        target.append(f"""
-<article class="card {cat_class(s['category'])}{feat}{hot}" data-slug="{e(slug)}" data-cat="{e(s['category'])}" data-regions="{e(' '.join(s.get('regions', ['India'])))}" data-latest="{e(f['latest'])}" data-next="{e(f['next'])}" data-upnext="{e(f['upnext'])}" data-keyat="{e(f['keyat'])}" data-imp="{f['imp']}" data-added="{e(' '.join(f['added']))}" data-news="{e(' '.join(f['news']))}" data-aud="{f['aud']}">
-  <div class="card-band">
-    <div class="row"><span class="cat">{e(s['category'])}{NEW_TAG if is_new_story(s, today) else ''}</span>{status_pill}</div>
-    <div class="big-row"><span class="big{long_}">{e(s['big'])}</span><span class="delta">{e(s['delta'])}</span></div>
-    <span class="big-label">{e(s['bigLabel'])}</span>
-  </div>
-  <div class="card-body">
-    <h3 style="view-transition-name:t-{e(slug)}"><a href="/stories/{e(slug)}/">{e(s['title'])}</a></h3>
-    {stands}
-    {track_html(s, axis, link_prefix=f"/stories/{slug}/", recent=True)}
-    <div class="latest"><span class="d">{e(latest['dateLabel'])}</span><span class="t">{e(latest['title'])}</span></div>
-    <div class="next"><strong>Next:</strong> {e(s['next'])}</div>
-    {linked}
-    <div class="card-actions">
-      <a class="btn btn-dark btn-sm" href="/stories/{e(slug)}/">Open timeline</a>
-      {follow_btn(slug, "btn btn-follow btn-sm", short=s['short'])}
-    </div>
-  </div>
-</article>""")
+        cards.append(story_card(stories[slug], facts[slug], stories, axis, today, slug in live))
 
     js_data = [sm_data(stories[x]) for x in [hero_slug] + grid_live + quiet]
 
@@ -851,7 +872,7 @@ def build_home(site, stories, order, axis):
         lu.append(f'<li class="lu-item {cat_class(s["category"])}"><a href="/stories/{e(slug)}/#e{i + 1}"><span class="lu-dot" aria-hidden="true"></span>'
                   f'<span><span class="lu-s">{e(s["short"])}</span><span class="lu-t">{e(ev["title"])}</span></span></a></li>')
 
-    # All timelines: every active story as one line, in four groups
+    # All timelines: every active story as one line, one group per section page
     groups = {g: [] for g in HOME_GROUPS}
     for slug in sorted(live, key=lambda x: (facts[x]["latest"], rank(facts[x], today)[0]), reverse=True):
         groups[home_group(stories[slug])].append(slug)
@@ -867,7 +888,8 @@ def build_home(site, stories, order, axis):
             rows.append(f'<li><a href="/stories/{e(slug)}/" data-ix="{e(slug)}"><span class="ix-dot{" fresh" if fresh else ""}" aria-hidden="true"></span>'
                         f'<span class="ix-main"><span class="ix-name">{e(s["short"])}{NEW_TAG if is_new_story(s, today) else ""}{"<span class=sr-only> (updated in the last day)</span>" if fresh else ""}</span>'
                         f'<span class="ix-t">{e(le["title"])}</span></span><span class="ix-d">{e(short_date(d(le["date"]), today))}</span></a></li>')
-        ix_html.append(f'<details class="ix-group" open><summary><span>{e(g)}</span> <span class="n">· {len(groups[g])}</span></summary><ul class="ix">{"".join(rows)}</ul></details>')
+        ix_html.append(f'<details class="ix-group" open><summary><span>{e(g)}</span> <span class="n">· {len(groups[g])}</span></summary><ul class="ix">{"".join(rows)}</ul>'
+                       f'<a class="ix-more" href="/{SECTIONS[g][0]}/">Open the {e(g)} page →</a></details>')
     quiet_links = ", ".join(f'<a href="/stories/{e(x)}/">{e(stories[x]["short"])}</a>' for x in quiet)
     quiet_line = (f'<p class="quiet-line"><b>Quiet for now · {len(quiet)}</b> {quiet_links}. '
                   f'<span class="note">No news in {QUIET_DAYS} days; they come back up when something happens.</span></p>') if quiet else ""
@@ -1151,7 +1173,7 @@ def build_story(site, stories, s, axis):
     g_used = set()
     body = f"""
 <div class="wrap">
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Timelines</a> / {e(s['category'])}</nav>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Timelines</a> / <a href="{section_path(s)}">{e(home_group(s))}</a></nav>
   <section class="story-hero" aria-labelledby="t">
     <div class="meta"><span class="pill pill-cat {cat_class(s['category'])}">{e(s['category'])}</span>{NEW_TAG if is_new_story(s, axis.today) else ''}<span>{len(evs)} events since {e(evs[0]['dateLabel'])}</span><span aria-hidden="true">·</span><span>Last updated {e(nice_date(s['updated']))}</span></div>
     <h1 id="t" style="view-transition-name:t-{e(slug)}">{e(s['title'])}</h1>
@@ -1215,11 +1237,100 @@ def build_story(site, stories, s, axis):
         org,
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Timelines", "item": dom + "/"},
-            {"@type": "ListItem", "position": 2, "name": s["category"], "item": dom + "/"},
+            {"@type": "ListItem", "position": 2, "name": home_group(s), "item": dom + section_path(s)},
             {"@type": "ListItem", "position": 3, "name": s["short"], "item": url}]}]}
     return page(site, title=f"{s['seoTitle']} | Newspin", desc=s["dek"], path=f"/stories/{slug}/", body=body,
                 story_slug=slug, og_image=f"/og/{slug}.png", jsonld=ld, nav="story",
                 og_alt=f"{s['short']} timeline: {s['big']}", published=published, modified=modified)
+
+
+# ---------- section pages (one per home group) ----------
+def build_section(site, stories, order, axis, group):
+    today = axis.today
+    path_slug, heading, desc = SECTIONS[group]
+    path = f"/{path_slug}/"
+    dom = site["domain"].rstrip("/")
+    slugs = [x for x in order if home_group(stories[x]) == group]
+    facts = {x: story_facts(stories[x], today) for x in slugs}
+    ranked = sorted(slugs, key=lambda x: -rank(facts[x], today)[0])
+    live = [x for x in ranked if not rank(facts[x], today)[1]]
+    quiet = [x for x in ranked if rank(facts[x], today)[1]]
+    cards = "".join(story_card(stories[x], facts[x], stories, axis, today, True) for x in live)
+    newest = max((latest_event(stories[x]).get("added", latest_event(stories[x])["date"]) for x in slugs), default=site["today"])
+
+    # latest updates in this section (roll-ups repeat company news, so they are left out)
+    evs = []
+    for slug in slugs:
+        if slug in ROLLUPS:
+            continue
+        for i, ev in enumerate(stories[slug]["events"]):
+            if ev["phase"] == "forecast" or d(ev["date"]) > today:
+                continue
+            evs.append((ev["date"], ev.get("added", ev["date"]), i, slug, ev))
+    evs.sort(key=lambda x: (x[0], x[1], x[2]), reverse=True)
+    lu, last_day = [], None
+    for date, _, i, slug, ev in evs[:10]:
+        st = stories[slug]
+        if date != last_day:
+            lu.append(f'<li class="lu-day" data-day="{e(date)}">{e(day_label(d(date), today))}</li>')
+            last_day = date
+        lu.append(f'<li class="lu-item {cat_class(st["category"])}"><a href="/stories/{e(slug)}/#{e(ev["aid"])}"><span class="lu-dot" aria-hidden="true"></span>'
+                  f'<span><span class="lu-s">{e(st["short"])}</span><span class="lu-t">{e(ev["title"])}</span></span></a></li>')
+    lu_html = "".join(lu) or '<li class="lu-day">No updates yet</li>'
+
+    # coming up in the next 30 days
+    ahead = []
+    for slug in slugs:
+        for u in stories[slug].get("upcoming", []):
+            ud = d(u["date"])
+            if today <= ud <= today + dt.timedelta(days=30) and not u.get("minor"):
+                ahead.append((ud, stories[slug], u))
+    ahead.sort(key=lambda x: x[0])
+    ahead_html = "".join(f'<li><span class="when{" today" if ud == today else ""}">{"Today" if ud == today else e(u["label"])}</span><span class="what">{e(u["text"])} <a href="/stories/{e(st["slug"])}/">· {e(st["short"])}</a></span></li>' for ud, st, u in ahead[:8])
+    ahead_sec = (f'<section class="cal sec-ahead" aria-labelledby="sa-h"><h2 class="eyebrow" id="sa-h">Coming up</h2><ol>{ahead_html}</ol></section>') if ahead else ""
+
+    quiet_links = ", ".join(f'<a href="/stories/{e(x)}/">{e(stories[x]["short"])}</a>' for x in quiet)
+    quiet_line = (f'<p class="quiet-line"><b>Quiet for now · {len(quiet)}</b> {quiet_links}. '
+                  f'<span class="note">No news in {QUIET_DAYS} days; they come back up when something happens.</span></p>') if quiet else ""
+    chips = "".join(f'<a class="sec-chip" href="/{v[0]}/"{" aria-current=page" if k == group else ""}>{e(k)}</a>' for k, v in SECTIONS.items())
+    n = len(slugs)
+    body = f"""
+<div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Timelines</a> / {e(group)}</nav>
+  <section class="story-hero sec-hero" aria-labelledby="t">
+    <div class="meta"><span>{n} {"timeline" if n == 1 else "timelines"}</span><span aria-hidden="true">·</span><span>Last updated {e(nice_date(newest))}</span></div>
+    <h1 id="t">{e(heading)}</h1>
+    <p class="dek">{e(desc)}</p>
+    <div class="hero-actions"><button type="button" class="btn btn-light" data-share="{e(dom + path)}" data-share-text="{e(heading)} on Newspin">{ICON_SHARE}Share</button></div>
+  </section>
+  <nav class="sec-nav" aria-label="Sections">{chips}</nav>
+  <div class="home-grid">
+    <section aria-labelledby="sc-h">
+      <div class="sec-head"><h2 id="sc-h">Timelines</h2><span class="note">Most active first</span></div>
+      <div class="cards sec-cards">{cards or '<p class="note">No active timelines right now.</p>'}</div>
+      <div class="foot-line">{quiet_line}</div>
+    </section>
+    <div class="sec-side">
+      <section class="updates" aria-labelledby="lu-h">
+        <div class="sec-head"><h2 id="lu-h">Latest updates</h2><a class="note lu-week" href="/week/">The week in review →</a></div>
+        <ul class="lu">{lu_html}</ul>
+      </section>
+      {ahead_sec}
+    </div>
+  </div>
+</div>
+"""
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "CollectionPage", "name": heading, "description": desc, "url": dom + path, "inLanguage": "en-IN",
+         "isPartOf": {"@type": "WebSite", "name": "Newspin", "url": dom + "/"}},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Timelines", "item": dom + "/"},
+            {"@type": "ListItem", "position": 2, "name": group, "item": dom + path}]},
+        {"@type": "ItemList", "name": heading, "itemListElement": [
+            {"@type": "ListItem", "position": i + 1, "url": f"{dom}/stories/{x}/", "name": stories[x]["title"]}
+            for i, x in enumerate(live + quiet)]}]}
+    return page(site, title=f"{heading} | Newspin", desc=desc, path=path, body=body, jsonld=ld, nav="sec-" + path_slug,
+                og_alt=f"Newspin: {heading}")
 
 
 # ---------- simple pages ----------
@@ -1524,10 +1635,13 @@ def main():
     (DIST / "week").mkdir()
     (DIST / "week" / "index.html").write_text(build_week(site, stories, order, today))
     (DIST / "week" / "feed.xml").write_text(build_week_feed(site, stories, order, today))
+    for g in HOME_GROUPS:
+        (DIST / SECTIONS[g][0]).mkdir()
+        (DIST / SECTIONS[g][0] / "index.html").write_text(build_section(site, stories, order, axis, g))
     (DIST / "404.html").write_text(build_404(site))
     dom = site["domain"].rstrip("/")
     newest = max(stories[x]["updated"] for x in order)
-    urls = [("/", newest), ("/week/", newest)] + [(f"/stories/{s}/", stories[s]["updated"]) for s in order] + [("/about/", site["today"]), ("/privacy/", site["today"]), ("/terms/", site["today"])]
+    urls = [("/", newest), ("/week/", newest)] + [(f"/{SECTIONS[g][0]}/", max([stories[x]["updated"] for x in order if home_group(stories[x]) == g] or [newest])) for g in HOME_GROUPS] + [(f"/stories/{s}/", stories[s]["updated"]) for s in order] + [("/about/", site["today"]), ("/privacy/", site["today"]), ("/terms/", site["today"])]
     sm = "".join(f"<url><loc>{dom}{u}</loc><lastmod>{m}</lastmod></url>" for u, m in urls)
     (DIST / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>\n')
     (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {dom}/sitemap.xml\n")

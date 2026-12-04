@@ -14,15 +14,15 @@
   "dek": "Cheap, open models from DeepSeek, Alibaba, Moonshot and Zhipu closed much of the gap with US labs, and sparked accusations of copying.",
   "seoTitle": "Chinese AI models 2025–2026: DeepSeek V4, Qwen, Kimi",
   "importance": 3,
-  "status": "DeepSeek opens code to run its models on Huawei chips",
+  "status": "Alibaba releases its first open Qwen4 model",
   "tone": "live",
   "big": "6",
   "delta": "releases in ~2 months",
   "bigLabel": "Near-frontier releases from five Chinese firms between June and August 2026, per State Street Global Advisors",
   "glance": {
-    "what": "DeepSeek's R1 shook the industry in January 2025. In 2026 Chinese labs released a wave of large open-weight models, including DeepSeek V4, Moonshot's Kimi K3, Alibaba's Qwen3.8-Max and Zhipu's GLM-5.2, often far cheaper than US rivals. In November Alibaba released Qwen4-Max and Zhipu GLM-5.4.",
+    "what": "DeepSeek's R1 shook the industry in January 2025. In 2026 Chinese labs released a wave of large open-weight models, including DeepSeek V4, Moonshot's Kimi K3, Alibaba's Qwen3.8-Max and Zhipu's GLM-5.2, often far cheaper than US rivals. In November Alibaba released Qwen4-Max and Zhipu GLM-5.4. On 4 December it released Qwen4-35B-A3B, the first Qwen4 model with downloadable weights.",
     "why": "Open, cheap models let anyone build AI products without paying US companies, and they sit at the centre of the US–China technology contest.",
-    "next": "Alibaba plans open versions of smaller Qwen4 models, and DeepSeek has confirmed a V4.1 Pro; neither has a date. Reuters reports that US computing limits could delay Zhipu's GLM-5.5 to 2027 and Moonshot's Kimi K4 to around mid-2027."
+    "next": "DeepSeek has confirmed a V4.1 Pro, with no date; more open Qwen4 sizes may follow. Reuters reports that US computing limits could delay Zhipu's GLM-5.5 to 2027 and Moonshot's Kimi K4 to around mid-2027."
   },
   "keyNumbers": [
     {
@@ -49,7 +49,7 @@
   ],
   "forYou": "Chinese models are free to download and run, and some apps you use may be built on them. Their chatbots follow Chinese content rules, which shape answers on some political topics.",
   "upcoming": [],
-  "next": "Smaller open Qwen4 models and DeepSeek V4.1 Pro, both undated; GLM-5.5, reportedly delayed.",
+  "next": "DeepSeek V4.1 Pro, undated; GLM-5.5, reportedly delayed.",
   "links": [
     "ai-model-tracker",
     "anthropic-2026"
@@ -498,7 +498,47 @@
         }
       ],
       "added": "2026-12-03"
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "phase": "tech",
+      "title": "Alibaba releases Qwen4-35B-A3B, its first open-weight Qwen4 model",
+      "summary": "Alibaba's Qwen team released Qwen4-35B-A3B, a smaller model in its new Qwen4 family, with weights anyone can download from Hugging Face and ModelScope. It uses the Apache 2.0 licence, which allows free commercial use. It has about 35 billion main parameters (the internal settings a model learns), but only a few billion are used for each word it writes, so it can run on modest hardware. It reads text, images and video and can handle up to one million tokens at once. Qwen says it matches or beats its larger Qwen3.8-Flash-Next on some tests and trails it on others; these are the company's own figures. Alibaba had said in November that smaller Qwen4 models would be released openly.",
+      "status": "Confirmed · Alibaba Qwen team; benchmarks are Qwen's own",
+      "numbers": [
+        {
+          "k": "Parameters",
+          "v": "≈ 35 bn main; ≈ 3–3.8 bn active per token"
+        },
+        {
+          "k": "Context",
+          "v": "1M tokens"
+        },
+        {
+          "k": "Licence",
+          "v": "Apache 2.0"
+        }
+      ],
+      "differs": "Reports differ on how many parameters are used for each token: the Hugging Face release post and AI Weekly give about 3.8 billion; BigGo Finance and Sulat give about 3 billion. The Hugging Face post also counts about 20.5 billion extra embedding parameters, for about 56 billion in all.",
+      "sources": [
+        {
+          "name": "Hugging Face (Qwen team release post)",
+          "url": "https://huggingface.co/blog/qwen4",
+          "primary": true
+        },
+        {
+          "name": "BigGo Finance",
+          "url": "https://finance.biggo.com/news/9166e6a3-35f0-4333-afcb-73c46fe8aff9"
+        },
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/alibaba-releases-qwen4-35b-a3b-multimodal-moe-for-on-device"
+        }
+      ],
+      "link": "ai-model-tracker",
+      "added": "2026-12-04"
     }
   ],
-  "updated": "2026-12-03"
+  "updated": "2026-12-04"
 }

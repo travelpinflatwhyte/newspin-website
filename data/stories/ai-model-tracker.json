@@ -12,10 +12,10 @@
   "importance": 4,
   "status": "Updated with each release",
   "tone": "live",
-  "big": "46",
+  "big": "47",
   "delta": "releases tracked",
   "bigLabel": "Major model launches from the leading AI companies since January 2025",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "glance": {
     "what": "Since January 2025, the leading labs have released a major model roughly every two weeks. OpenAI moved from GPT-4.5 to GPT-6, Anthropic from Claude 4 to Fable 5.2, Google from Gemini 3 to Gemini 4, Meta from Llama to Muse, and Chinese labs closed much of the gap with open models.",
     "why": "Each release changes which AI tools are best and cheapest for writing, coding, search and work. Launches often land within days of each other as companies compete.",
@@ -1093,6 +1093,38 @@
         }
       ],
       "added": "2026-12-03"
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "phase": "ai",
+      "title": "Alibaba: Qwen4-35B-A3B",
+      "summary": "The first Qwen4 model with downloadable weights, under the Apache 2.0 licence. It has about 35 billion main parameters, uses only a few billion per token, reads text, images and video, and handles up to one million tokens. Qwen says it rivals its larger Qwen3.8-Flash-Next on some tests.",
+      "status": "Released",
+      "numbers": [
+        {
+          "k": "Parameters",
+          "v": "≈ 35 bn main; ≈ 3–3.8 bn active"
+        },
+        {
+          "k": "Context",
+          "v": "1M tokens"
+        }
+      ],
+      "differs": "Reports differ on how many parameters are used for each token: the Hugging Face release post and AI Weekly give about 3.8 billion; BigGo Finance and Sulat give about 3 billion. The Hugging Face post also counts about 20.5 billion extra embedding parameters, for about 56 billion in all.",
+      "sources": [
+        {
+          "name": "Hugging Face (Qwen team release post)",
+          "url": "https://huggingface.co/blog/qwen4",
+          "primary": true
+        },
+        {
+          "name": "BigGo Finance",
+          "url": "https://finance.biggo.com/news/9166e6a3-35f0-4333-afcb-73c46fe8aff9"
+        }
+      ],
+      "link": "china-ai-labs",
+      "added": "2026-12-04"
     }
   ],
   "order": "desc"

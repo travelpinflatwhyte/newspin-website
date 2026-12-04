@@ -10,11 +10,11 @@ How to use it:
 ## Done
 - [x] Warren Buffett (warren-buffett, 2026-12-02)
 - [x] Elon Musk (elon-musk-2026, 2026-12-03)
+- [x] Sam Altman (sam-altman-2026, 2026-12-04)
 
 ## Next: tech leaders first
 Most of these people also appear in a company timeline (openai-2026, anthropic-2026, google-gemini-2026, meta-ai-2026, xai-grok-2026, china-ai-labs, nvidia-huang-investigation). Keep the People story about the person: their role, decisions, statements, legal cases and money. Use `link` on events to point to the company story rather than repeating its product news. Jensen Huang already has `nvidia-huang-investigation`; his People story should cover the wider picture and link to it.
 
-- [ ] Sam Altman
 - [ ] Jensen Huang
 - [ ] Mark Zuckerberg
 - [ ] Sundar Pichai

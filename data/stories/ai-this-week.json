@@ -1171,6 +1171,32 @@
         }
       ],
       "added": "2026-12-04"
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "phase": "ai",
+      "title": "Alibaba releases its first open-weight Qwen4 model",
+      "summary": "Alibaba's Qwen team released Qwen4-35B-A3B, a smaller model in the Qwen4 family that anyone can download and use commercially under the Apache 2.0 licence. It reads text, images and video and can handle up to one million tokens. Qwen says it rivals its larger Qwen3.8-Flash-Next on some tests; those are the company's own figures.",
+      "status": "Confirmed · Alibaba Qwen team",
+      "differs": "Reports differ on how many parameters are used for each token: the Hugging Face release post and AI Weekly give about 3.8 billion; BigGo Finance and Sulat give about 3 billion. The Hugging Face post also counts about 20.5 billion extra embedding parameters, for about 56 billion in all.",
+      "sources": [
+        {
+          "name": "Hugging Face (Qwen team release post)",
+          "url": "https://huggingface.co/blog/qwen4",
+          "primary": true
+        },
+        {
+          "name": "BigGo Finance",
+          "url": "https://finance.biggo.com/news/9166e6a3-35f0-4333-afcb-73c46fe8aff9"
+        },
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/alibaba-releases-qwen4-35b-a3b-multimodal-moe-for-on-device"
+        }
+      ],
+      "link": "china-ai-labs",
+      "added": "2026-12-04"
     }
   ]
 }

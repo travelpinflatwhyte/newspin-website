@@ -5,54 +5,48 @@
   "regions": [
     "India"
   ],
-  "title": "RBI’s interest-rate cycle: from five cuts to its first hike in over three years",
-  "dek": "How the Reserve Bank went from cutting rates to raising them in 20 months, and what it means for your loans and the economy.",
+  "title": "RBI’s interest-rate cycle: from five cuts to two hikes in a row",
+  "dek": "How the Reserve Bank went from cutting rates to raising them twice in a row, and what it means for your loans and the economy.",
   "seoTitle": "RBI repo rate 2025–2026: every cut and hike",
   "importance": 5,
-  "status": "Next meeting 2–4 Dec",
-  "tone": "wait",
-  "big": "5.50%",
-  "delta": "▲ 25 bps",
+  "status": "Hiked to 6% on 4 Dec",
+  "tone": "hot",
+  "big": "6.00%",
+  "delta": "▲ 50 bps",
   "deltaTone": "neutral",
-  "bigLabel": "Repo rate after the 7 Oct hike",
-  "updated": "2026-12-02",
+  "bigLabel": "Repo rate after the 4 Dec hike",
+  "updated": "2026-12-04",
   "glance": {
-    "what": "On 7 Oct 2026 the RBI raised its key rate to 5.50%, its first increase since February 2023, after cutting it five times in 2025.",
-    "why": "Inflation picked up sharply through mid-2026. Borrowers with repo-linked floating loans may see higher EMIs at their next reset.",
-    "next": "The next policy meeting is 2–4 Dec 2026, with the decision on 4 December. With October inflation at 6.09%, 56 of 61 economists in a Reuters poll, all 14 in a Moneycontrol poll and most of 17 in a PTI poll expect a rise to 5.75%; Nomura, SBI and HSBC expect a bigger rise, to 6%. GDP grew 7.9% in July–September, above the RBI's 7.2% projection."
+    "what": "On 4 Dec 2026 the RBI raised its key rate by half a point to 6%, after a quarter-point rise in October. It had cut the rate five times in 2025.",
+    "why": "Retail inflation was 6.09% in October, above the RBI's 6% upper limit, while the economy grew 7.9% in July–September. Borrowers with repo-linked floating loans may see higher EMIs at their next reset.",
+    "next": "The RBI kept its \"calibrated tightening\" stance, which leaves room for more rises; A2Z Taxcorp reports the governor said further moves depend on incoming data. November inflation figures are due on 12 December."
   },
   "keyNumbers": [
     {
       "label": "Repo rate",
-      "value": "5.50%",
-      "note": "▲ 25 bps on 7 Oct",
+      "value": "6.00%",
+      "note": "▲ 50 bps on 4 Dec",
       "hot": true
     },
     {
       "label": "Standing deposit rate",
-      "value": "5.25%",
-      "note": "was 5.00%"
+      "value": "5.75%",
+      "note": "was 5.25%"
     },
     {
       "label": "MSF / Bank rate",
-      "value": "5.75%",
-      "note": "was 5.50%"
+      "value": "6.25%",
+      "note": "was 5.75%"
     },
     {
       "label": "Stance",
       "value": "Calibrated tightening",
-      "note": "was neutral"
+      "note": "kept"
     }
   ],
   "forYou": "Home and car loans linked to the repo rate may cost more at their next reset, depending on your loan terms. Fixed-rate loans you already have are not affected.",
-  "upcoming": [
-    {
-      "date": "2026-12-04",
-      "label": "4 Dec",
-      "text": "RBI policy decision (meeting began 2 Dec)"
-    }
-  ],
-  "next": "RBI policy meeting, 2–4 Dec 2026.",
+  "upcoming": [],
+  "next": "November inflation data on 12 December; the RBI says further moves depend on incoming data.",
   "links": [
     "inflation-2026",
     "rupee-slide-2026"
@@ -582,6 +576,55 @@
         }
       ],
       "added": "2026-12-02"
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "phase": "hike",
+      "key": true,
+      "title": "RBI raises the repo rate by half a point to 6%",
+      "summary": "The RBI raised its main lending rate, the repo rate, by 0.50 percentage points to 6% on 4 December, its second rise in a row after October's quarter-point increase, per Business Today, Goodreturns and A2Z Taxcorp. Governor Sanjay Malhotra said the Monetary Policy Committee also \"decided to retain the stance of calibrated tightening\". The rate at which banks park money with the RBI (standing deposit facility) is now 5.75%, and the MSF and bank rate 6.25%, per Business Today. The RBI raised its growth forecast for 2026–27 to 7.5% from 7.1%, per Goodreturns, and A2Z Taxcorp (citing the Economic Times) reports it now sees inflation at 5.3% for the year, with 6.3% in October–December and 6.1% in January–March. A2Z Taxcorp reports Malhotra said how much and how long rates rise \"would depend on incoming data\". In a Bloomberg survey cited by A2Z Taxcorp, 31 of 40 economists had expected a smaller, quarter-point rise. The RBI also eased rules for foreign investors buying Indian corporate bonds, A2Z Taxcorp reports. What it means: repo-linked home and car loans may cost more at their next reset.",
+      "status": "Confirmed · RBI (via Business Today)",
+      "differs": "Business Today calls 5.75% the standing deposit facility rate in its text, while the governor's quoted statement calls it the reverse repo rate.",
+      "numbers": [
+        {
+          "k": "Repo rate",
+          "v": "5.50% → 6.00%"
+        },
+        {
+          "k": "SDF",
+          "v": "5.75%"
+        },
+        {
+          "k": "MSF / Bank rate",
+          "v": "6.25%"
+        },
+        {
+          "k": "GDP forecast FY27",
+          "v": "7.1% → 7.5%"
+        },
+        {
+          "k": "CPI forecast FY27",
+          "v": "5.3%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/latest/economy/story/rbi-hikes-repo-rate-by-50-bps-maintains-calibrated-tightening-stance-571176-2026-12-04",
+          "primary": true
+        },
+        {
+          "name": "Goodreturns",
+          "url": "https://www.goodreturns.in/news/rbi-december-policy-2026-rate-increased-to-gdp-growth-forecast-upgraded-to-7-5-amid-inflation-concer-1551405.html"
+        },
+        {
+          "name": "A2Z Taxcorp (citing Economic Times)",
+          "url": "https://a2ztaxcorp.net/rbi-mpc-meeting-2026-repo-rate-hiked-by-50-bps-to-6-0-as-silent-killer-inflation-threatens-growth-red-carpet-for-fpis/"
+        }
+      ],
+      "chartValue": 6.0,
+      "added": "2026-12-04"
     }
   ],
   "chart": {

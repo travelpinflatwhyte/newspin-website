@@ -61,7 +61,7 @@
  ],
  "forYou": "If the bills become law, your state would get more MPs and MLAs, and constituency boundaries would be redrawn, so your constituency may change. One in three seats would be reserved for women. Nothing changes for voters until a delimitation commission redraws the map.",
  "upcoming": [],
- "next": "Approval by at least half the state legislatures, then the President's signature; then a delimitation commission redraws the map.",
+ "next": "Approval by at least half the state legislatures, then the President's signature; then a delimitation commission redraws the map. Kapil Sibal has said the bills will be challenged in court.",
  "links": [],
  "events": [
   {
@@ -522,6 +522,34 @@
     }
    ],
    "added": "2026-12-03"
+  },
+  {
+   "date": "2026-12-03",
+   "dateLabel": "3 Dec 2026",
+   "phase": "law",
+   "title": "Supreme Court rejects a plea to void votes of MPs facing disqualification; Sibal says he will go to court",
+   "summary": "A Supreme Court bench of Justices Vikram Nath, Sandeep Mehta and Aparesh Kumar Singh dismissed a public interest petition that asked it to stop MPs facing pending disqualification cases for switching parties from voting on the delimitation bills, or to cancel their votes, per Bar and Bench and LawBeat. The court gave no reasons. The petitioner's lawyer had said \"There are 74 disputed MPs\", per LawBeat. The same bench declined an urgent hearing of AAP MP Sanjay Singh's plea against seven Rajya Sabha MPs who moved from AAP to the BJP; Justice Nath told the lawyer to raise the issue in the House, per LawBeat and Nation Press. During the Rajya Sabha debate, MP Kapil Sibal said: \"You have hit all the federal structures. And we will take this to court\", per LawChakra. No court challenge to the bills had been reported as filed.",
+   "status": "Confirmed · Supreme Court order (reported); Stated · Sibal",
+   "sources": [
+    {
+     "name": "LawBeat",
+     "url": "https://lawbeat.in/top-stories/supreme-court-refuses-to-stop-mps-facing-disqualification-from-voting-on-delimitation-bills-1657432",
+     "primary": true
+    },
+    {
+     "name": "Bar and Bench",
+     "url": "https://www.barandbench.com/news/supreme-court-dismisses-pil-flagging-passage-of-delimitation-bills-with-the-votes-of-turncoat-mps"
+    },
+    {
+     "name": "Nation Press",
+     "url": "https://www.nationpress.com/national/sc-junks-plea-on-rebel-mps-delimitation-votes"
+    },
+    {
+     "name": "LawChakra",
+     "url": "https://lawchakra.in/legal-updates/sibal-delimitation-bill-court/"
+    }
+   ],
+   "added": "2026-12-04"
   },
   {
    "date": "2026-12-03",

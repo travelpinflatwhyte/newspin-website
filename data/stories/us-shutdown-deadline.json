@@ -62,7 +62,7 @@
    "text": "New Congress meets"
   }
  ],
- "next": "Whether bill text is released by the weekend of 5–6 December; whether the stopgap runs to March or only a week; whether it includes limits on Iran war funding. Funding runs out on 11 December.",
+ "next": "Whether bill text is released by the weekend of 5–6 December; whether the stopgap runs to March or only a week; whether it includes limits on Iran war funding and money for air traffic control. Funding runs out on 11 December.",
  "links": [
   "us-midterms-2026",
   "west-asia-oil",
@@ -388,6 +388,37 @@
     {
      "name": "The Washington Sun",
      "url": "https://www.washingtonsun.com/congress/senate-leaders-government-funding-shutdown-weeklong-stopgap-iran-war"
+    }
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "date": "2026-12-03",
+   "dateLabel": "3 Dec 2026",
+   "phase": "policy",
+   "title": "Thune backs adding air traffic control money to the stopgap bill",
+   "summary": "Senate Majority Leader John Thune said on 3 December he now supports adding money to modernise the US air traffic control system to the stopgap funding bill, per the Washington Examiner and Just The News. He called the bill the \"perfect legislative vehicle\" and said the upgrade is \"something that we need to do anyway\". Transportation Secretary Sean Duffy says the system needs $50 billion; Thune did not say how much he would support and said there are \"some explanations that have to be given\" about that figure. Congress gave $12.5 billion for the work in a tax and spending law last year. Duffy and the head of the Federal Aviation Administration (FAA), Bryan Bedford, lobbied lawmakers this week after an air traffic control outage caused a nationwide ground stop in early November. The government must be funded by 11 December to avoid a shutdown.",
+   "status": "Stated · Thune",
+   "differs": "The Washington Examiner reports Thune saying about $4 billion of the $12.5 billion has been spent; Just The News does not give a figure.",
+   "numbers": [
+    {
+     "k": "Requested by Duffy",
+     "v": "$50 billion"
+    },
+    {
+     "k": "Approved last year",
+     "v": "$12.5 billion"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/news/senate/4822826/thune-pivot-faa-funding-request/",
+     "primary": true
+    },
+    {
+     "name": "Just The News",
+     "url": "https://justthenews.com/government/congress/thune-expresses-support-attaching-air-traffic-control-funding-continuing"
     }
    ],
    "added": "2026-12-04"

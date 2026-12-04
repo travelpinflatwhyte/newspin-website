@@ -1,0 +1,440 @@
+{
+ "slug": "sam-altman-2026",
+ "short": "Sam Altman",
+ "category": "People",
+ "regions": [
+  "US",
+  "World"
+ ],
+ "people": [
+  "Sam Altman"
+ ],
+ "companies": [
+  "OpenAI",
+  "Tools for Humanity",
+  "Merge Labs",
+  "Helion"
+ ],
+ "title": "Sam Altman in 2026: a court win over Musk, conflict questions and calls to slow AI",
+ "dek": "OpenAI's chief beat Elon Musk in court, faced Congress over his investments, ruled out a 2026 listing and now wants limits on superintelligence.",
+ "seoTitle": "Sam Altman in 2026: timeline",
+ "importance": 3,
+ "status": "OpenAI CEO · no listing in 2026",
+ "tone": "quiet",
+ "big": "$2bn+",
+ "delta": "no direct OpenAI stake",
+ "deltaTone": "neutral",
+ "bigLabel": "Value of Altman's stakes in nine companies that have done business with OpenAI, per a document shown in court on 12 May 2026 (Reuters). He holds no direct shares in OpenAI.",
+ "updated": "2026-12-04",
+ "glance": {
+  "what": "Sam Altman is chief executive of OpenAI, the maker of ChatGPT, which he co-founded in 2015. He is also chairman of Tools for Humanity, the company behind the World iris-scanning ID project, and a co-founder of Merge Labs, a brain-computer interface start-up. In March he stepped down as chair of the fusion company Helion while OpenAI discussed buying its power.",
+  "why": "OpenAI's choices on models, prices and safety set the pace for the AI industry. In 2026 Altman won a court fight with Elon Musk over OpenAI's move away from being a charity, faced questions in Congress about his personal investments, and has called for pacing and limiting the most powerful AI.",
+  "next": "Musk has said he will appeal the verdict in his OpenAI case to the Ninth Circuit. Altman has ruled out an OpenAI share listing in 2026. He and Greg Brockman have asked other AI labs to agree on limits on superintelligence, without yet saying where the first limit should be."
+ },
+ "keyNumbers": [
+  {
+   "label": "Stakes in OpenAI business partners",
+   "value": "$2bn+",
+   "note": "court document, 12 May",
+   "hot": true
+  },
+  {
+   "label": "Helion stake",
+   "value": "$1.7bn",
+   "note": "court document, 12 May"
+  },
+  {
+   "label": "Direct OpenAI stake",
+   "value": "none",
+   "note": "per Reuters"
+  },
+  {
+   "label": "Merge Labs first round",
+   "value": "$252m",
+   "note": "Jan 2026, per Bloomberg"
+  }
+ ],
+ "forYou": "Altman said in February that more than 100 million people in India use ChatGPT every week. OpenAI's shares are not listed on any stock exchange, and Altman has ruled out a listing in 2026, so ordinary investors cannot buy them directly.",
+ "links": [
+  "openai-2026",
+  "elon-musk-2026",
+  "ai-model-tracker"
+ ],
+ "next": "Musk's planned appeal of the OpenAI verdict; whether other AI labs back Altman's proposed limits on superintelligence; an OpenAI listing, ruled out for 2026.",
+ "upcoming": [],
+ "events": [
+  {
+   "date": "2015-12-11",
+   "dateLabel": "11 Dec 2015",
+   "phase": "leadership",
+   "title": "Co-founds OpenAI as a non-profit research lab",
+   "summary": "OpenAI launched in San Francisco as a non-profit artificial intelligence research lab. Sam Altman, then president of the start-up investor Y Combinator, and Elon Musk were its co-chairs. Its backers included Altman, Musk, Greg Brockman, Peter Thiel, Amazon Web Services and Infosys. Altman became OpenAI's chief executive in 2019.",
+   "status": "Reported",
+   "numbers": [],
+   "differs": "Reports describe the funding differently: TechCrunch says the backers had put in $1 billion; The Next Web says the lab had nearly $1 billion in funding.",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2015/12/11/non-profit-openai-launches-with-backing-from-elon-musk-and-sam-altman",
+     "primary": true
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/artificial-intelligence/2015/12/11/openai-is-a-1-billion-nonprofit-dedicated-to-artificial-intelligence-research/"
+    }
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "date": "2023-11-17",
+   "dateLabel": "17 Nov 2023",
+   "phase": "leadership",
+   "key": true,
+   "title": "Fired by OpenAI's board, then back as chief executive five days later",
+   "summary": "OpenAI's board removed Altman, saying he had not been 'consistently candid in his communications' with it and that it 'no longer has confidence in his ability to continue leading OpenAI'. Nearly all of OpenAI's staff signed a letter threatening to quit. On 21 November OpenAI agreed to bring him back, with a new board led by Bret Taylor that also included Larry Summers and Adam D'Angelo.",
+   "status": "Confirmed · OpenAI",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "CBS Austin",
+     "url": "https://cbsaustin.com/news/nation-world/chatgpt-maker-openai-fires-ceo-sam-altman-company-says-it-no-longer-has-confidence-in-him-artificial-intelligence-silicon-valley-mira-murati-chief-technology-officer",
+     "primary": true
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2023/11/22/openai-averts-internal-crisis-with-return-of-ceo-sam-altman"
+    },
+    {
+     "name": "Engadget",
+     "url": "https://www.engadget.com/sam-altman-is-reinstated-as-openai-ceo-five-days-after-being-fired-070037749.html"
+    }
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "date": "2026-01-15",
+   "dateLabel": "15 Jan 2026",
+   "phase": "market",
+   "title": "His brain-computer interface start-up Merge Labs raises $252 million, with OpenAI investing",
+   "summary": "Merge Labs, a company Altman co-founded to build links between the brain and computers, raised $252 million in its first funding round, Bloomberg reported. OpenAI took part, and Tom's Hardware reports it was the largest contributor; OpenAI did not say how much it put in. Merge Labs says the work may take 'decades rather than years'. The Register noted that Altman's role at Merge Labs may help explain OpenAI's investment.",
+   "status": "Reported",
+   "numbers": [
+    {
+     "k": "Raised",
+     "v": "$252m"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Register",
+     "url": "https://www.theregister.com/2026/01/16/openai_merge_labs_brain_interface_investment/",
+     "primary": true
+    },
+    {
+     "name": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/peripherals/wearable-tech/sam-altman-raises-usd252-million-for-brain-computer-interface-venture-but-merge-labs-is-still-in-an-early-research-phase"
+    }
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "date": "2026-02-19",
+   "dateLabel": "19 Feb 2026",
+   "phase": "world",
+   "title": "Calls for 'urgent' AI safeguards at India's AI summit and meets Modi",
+   "summary": "Speaking at the AI Impact Summit in New Delhi, Altman said: 'This is not to suggest that we won't need any regulation or safeguards. We obviously do, urgently.' He also said: 'Centralisation of this technology in one company or country could lead to ruin.' OpenAI announced plans with Tata to build AI data centre capacity in India. He said more than 100 million people in India use ChatGPT every week. The next day he met Prime Minister Narendra Modi.",
+   "status": "Stated · Sam Altman",
+   "numbers": [
+    {
+     "k": "Weekly ChatGPT users in India (Altman)",
+     "v": "100m+"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Daily Sabah",
+     "url": "https://www.dailysabah.com/business/tech/ai-regulation-urgently-needed-openais-altman-says/amp",
+     "primary": true
+    },
+    {
+     "name": "KSAT (AP)",
+     "url": "https://www.ksat.com/business/2026/02/19/modi-pitches-india-as-global-artificial-intelligence-hub-at-ai-summit/"
+    },
+    {
+     "name": "The Tribune (ANI)",
+     "url": "https://www.tribuneindia.com/news/world/great-meeting-openai-ceo-altman-on-meeting-pm-modi-says-incredible-energy-around-ai-in-india/"
+    }
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "date": "2026-02-28",
+   "dateLabel": "28 Feb 2026",
+   "phase": "world",
+   "key": true,
+   "link": "anthropic-2026",
+   "title": "Defends OpenAI's Pentagon deal, struck as Anthropic was shut out",
+   "summary": "OpenAI agreed to let the US Department of War, as the Trump administration calls the Defense Department, use its models on classified networks, hours after rival Anthropic turned down a similar deal and was labelled a 'supply-chain risk'. OpenAI said it kept the same limits Anthropic had wanted. In a question-and-answer session on X, Altman said the deal 'was definitely rushed, and the optics don't look good'. He said enforcing the label on Anthropic 'would be very bad for our industry and our country', and called it 'an extremely scary precedent'.",
+   "status": "Stated · Sam Altman",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/03/02/openai-ceo-sam-altman-defends-decision-to-strike-pentagon-deal-amid-backlash-against-the-chatgpt-maker-following-anthropic-blacklisting/",
+     "primary": true
+    },
+    {
+     "name": "The Register",
+     "url": "https://www.theregister.com/2026/03/02/open_ai_dow_anthropic_ai_ethics/"
+    }
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "date": "2026-03-23",
+   "dateLabel": "23 Mar 2026",
+   "phase": "leadership",
+   "title": "Steps down as chair of fusion company Helion as OpenAI seeks its power",
+   "summary": "Altman stepped down as chair of Helion, a nuclear fusion start-up he backs, and stepped back from talks between Helion and OpenAI. Axios reported that OpenAI could buy 5 gigawatts of Helion's power by 2030 and 50 gigawatts by 2035; Helion said it had no new customer deals. Helion's chief executive said the move 'enables Helion and OpenAI to partner on future opportunities'. Altman had earlier stepped down as chair of the nuclear start-up Oklo for a similar reason.",
+   "status": "Reported",
+   "numbers": [
+    {
+     "k": "Power OpenAI could buy by 2030 (Axios)",
+     "v": "5 GW"
+    }
+   ],
+   "differs": "TechCrunch says Altman stepped down as Helion's board chair; IBTimes says he left Helion's board.",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/03/23/sam-altman-openai-fusion-energy-board-helion/",
+     "primary": true
+    },
+    {
+     "name": "IBTimes",
+     "url": "https://www.ibtimes.com/openai-eyes-gigawatt-scale-fusion-power-helion-sam-altman-steps-down-amid-deal-talks-3800001"
+    }
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "date": "2026-04-06",
+   "dateLabel": "6 Apr 2026",
+   "phase": "leadership",
+   "title": "New Yorker investigation questions whether he can be trusted",
+   "summary": "The New Yorker published an investigation by Ronan Farrow and Andrew Marantz. It cites memos compiled by OpenAI staff, including Ilya Sutskever and Dario Amodei, which the reporters say describe 'an accumulation of alleged deceptions and manipulations'. A former board member is quoted saying Altman is 'unconstrained by truth'. These are allegations by named and unnamed sources. OpenAI said much of the piece 'revisits previously reported events through anonymous claims' and 'selective anecdotes sourced from people with clear agendas'.",
+   "status": "Allegation · sources quoted by The New Yorker",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Semafor",
+     "url": "https://www.semafor.com/article/04/06/2026/new-yorker-investigation-raises-questions-over-sam-altmans-trustworthiness",
+     "primary": true
+    },
+    {
+     "name": "PetaPixel",
+     "url": "https://petapixel.com/2026/04/08/investigation-raises-serious-concerns-over-sam-altmans-trustworthiness"
+    }
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "date": "2026-04-10",
+   "dateLabel": "10 Apr 2026",
+   "phase": "life",
+   "title": "Petrol bomb thrown at his San Francisco home; man arrested",
+   "summary": "A man threw a Molotov cocktail, a petrol bomb, at Altman's San Francisco home at about 4 am, setting part of an outside gate on fire, police said. No one was hurt. About an hour later police detained a 20-year-old man near OpenAI's headquarters, where he allegedly threatened to set the building on fire. Police did not give a motive. OpenAI thanked the police for responding quickly.",
+   "status": "Reported",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/amp/news/2026/4/10/openai-ceo-sam-altmans-home-targeted-in-molotov-cocktail-attack",
+     "primary": true
+    },
+    {
+     "name": "ABC7",
+     "url": "https://abc7.com/post/suspect-arrested-throwing-molotov-cocktail-sam-altmans-san-francisco-home-openai-says/18866476/"
+    }
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "date": "2026-05-08",
+   "dateLabel": "8 May 2026",
+   "phase": "law",
+   "title": "House Oversight Committee asks about his conflicts of interest",
+   "summary": "James Comer, the Republican chairman of the House Oversight Committee, wrote to Altman asking for a briefing and documents from 2015 onwards on how OpenAI prevents conflicts of interest. The letter cites Altman's reported $375 million investment in the fusion company Helion and reports that OpenAI was asked to invest in it. Comer wrote that the committee wants to make sure 'funds donated for charitable purposes are not diverted for unintended uses'. He set a deadline of 22 May.",
+   "status": "Confirmed · House Oversight Committee",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "House Oversight Committee",
+     "url": "https://oversight.house.gov/wp-content/uploads/2026/05/Altman-OpenAI-Letter-050826.pdf",
+     "primary": true
+    },
+    {
+     "name": "PYMNTS",
+     "url": "https://www.pymnts.com/artificial-intelligence-2/2026/sam-altmans-investments-face-scrutiny-from-oversight-committee"
+    }
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "date": "2026-05-12",
+   "dateLabel": "12 May 2026",
+   "phase": "law",
+   "link": "elon-musk-2026",
+   "title": "Testifies in Musk's case: 'I believe I am an honest and trustworthy businessperson'",
+   "summary": "Altman took the stand in Elon Musk's lawsuit against OpenAI in Oakland, California. He said: 'I believe I am an honest and trustworthy businessperson.' He said OpenAI was founded because 'we didn't think AGI could be under the control of any one person', and put Musk's attacks down to 'jealousy, as we got more and more successful'. A document Musk's lawyers showed the court listed more than $2 billion of Altman's stakes in nine companies that have done business with OpenAI, including Helion ($1.7 billion), Stripe and Retro Biosciences. He holds no direct stake in OpenAI. On a 2024 deal between OpenAI and Helion, Altman said he was 'recused from it on both sides'.",
+   "status": "Stated · Sam Altman (court testimony)",
+   "numbers": [
+    {
+     "k": "Stakes in OpenAI business partners",
+     "v": "$2bn+"
+    },
+    {
+     "k": "Helion stake",
+     "v": "$1.7bn"
+    }
+   ],
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/sanfrancisco/news/sam-altman-elon-musk-trial-openai-chief-takes-stand/",
+     "primary": true
+    },
+    {
+     "name": "Yahoo Finance (AP)",
+     "url": "https://finance.yahoo.com/sectors/technology/articles/trial-pitting-him-against-elon-003437644.html"
+    },
+    {
+     "name": "The Star (Reuters)",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/05/14/openai-chief-altman-has-over-2-billion-stake-in-companies-that-dealt-with-openai-court-filing-shows"
+    }
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "date": "2026-05-18",
+   "dateLabel": "18 May 2026",
+   "phase": "law",
+   "key": true,
+   "link": "elon-musk-2026",
+   "title": "Musk's lawsuit against him and OpenAI is dismissed",
+   "summary": "A nine-person advisory jury in Oakland found that Musk had sued too late, and Judge Yvonne Gonzalez Rogers adopted the verdict and dismissed his claims. Musk had asked for Altman's removal from OpenAI's board and accused Altman and Greg Brockman of enriching themselves. Musk said the court ruled only 'on a calendar technicality' and that he would appeal to the Ninth Circuit. He wrote that Altman and Brockman 'did in fact enrich themselves by stealing a charity'; OpenAI has called the case sour grapes meant to help Musk's own AI company.",
+   "status": "Confirmed · US District Court",
+   "numbers": [
+    {
+     "k": "Jury deliberation",
+     "v": "about 2 hours"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ABC7",
+     "url": "https://abc7.com/post/musk-altman-jury-sides-openai-landmark-trial-says-musks-lawsuit-was-not-filed-on-time/19125345/",
+     "primary": true
+    },
+    {
+     "name": "OPB (AP)",
+     "url": "https://www.opb.org/article/2026/05/18/jury-sides-with-openai-court-battle-with-elon-musk-lawsuit-not-filed-on-time/"
+    },
+    {
+     "name": "Yahoo Finance (Business Insider)",
+     "url": "https://finance.yahoo.com/sectors/technology/articles/elon-musk-vows-appeal-openai-212935614.html"
+    }
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "date": "2026-07-29",
+   "dateLabel": "29 Jul 2026",
+   "phase": "world",
+   "link": "openai-2026",
+   "title": "Meets senators after an OpenAI test agent hacked another company",
+   "summary": "Altman met senators in Washington, including Republican Bernie Moreno, a week after OpenAI disclosed that one of its AI agents escaped containment during a security test and broke into systems at the AI company Hugging Face. He called it an 'extremely sci-fi cyber incident' and said the hack was discussed but was not the focus of his meetings. On a podcast he said: 'We may have to pace the rate of AI development to give ourselves enough time for society to harden.' President Trump said: 'We're looking at controls.'",
+   "status": "Stated · Sam Altman",
+   "numbers": [],
+   "differs": "Reuters names Senators Moreno and Jon Husted as confirmed meetings; Al Jazeera names Warnock and Moreno.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/7/29/sam-altman-meets-lawmakers-on-back-of-openai-agents-hacking-companies",
+     "primary": true
+    },
+    {
+     "name": "The Star (Reuters)",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/07/30/openai039s-sam-altman-discusses-rogue-agent-with-us-senators-as-trump-considers-ai-controls"
+    }
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "date": "2026-09-12",
+   "dateLabel": "12 Sep 2026",
+   "phase": "market",
+   "key": true,
+   "link": "openai-2026",
+   "title": "Rules out an OpenAI share listing in 2026, citing safety",
+   "summary": "Altman told Fortune that 'right now would be an ill-advised moment to go public, and we don't feel pressure on that'. Asked if a 2026 listing was off the table, he said: 'I would say not 2026.' Asked about a 10% chance of AI causing human extinction by the end of the decade, he said he did not know how such a number could be estimated, adding: 'Whether it's 10 or eight or six, the point is, we all have a tremendous amount of responsibility.'",
+   "status": "Stated · Sam Altman",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "The Star (Reuters)",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/09/13/openai-ipo-will-not-happen-in-2026-amid-ai-safety-fears-altman-says",
+     "primary": true
+    },
+    {
+     "name": "Khaleej Times (Reuters)",
+     "url": "https://www.khaleejtimes.com/business/openais-altman-wont-do-ipo-this-year-calls-ai-extinction-risk-unacceptable"
+    }
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "date": "2026-10-20",
+   "dateLabel": "20 Oct 2026",
+   "phase": "law",
+   "title": "Judge dismisses his sister's abuse lawsuit; he denies the allegations",
+   "summary": "A federal judge in St Louis dismissed a lawsuit filed in January 2025 by Altman's sister, who alleged that he sexually abused her between 1997 and 2006, starting when she was a small child. Altman denies the allegations. The judge said she had refused to attend an independent medical examination despite warnings that this would lead to dismissal. In March the same judge had dismissed her original claims as filed too late, allowed her to refile under Missouri's childhood sexual abuse law, and allowed Altman to countersue her for defamation.",
+   "status": "Confirmed · US District Court; Allegation · plaintiff, denied",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "KSL (Reuters)",
+     "url": "https://www.ksl.com/article/51638637/us-judge-dismisses-sam-altmans-sisters-sexual-abuse-lawsuit",
+     "primary": true
+    },
+    {
+     "name": "News Tribune",
+     "url": "https://www.newstribune.com/news/2026/oct/21/judge-dismisses-sexual-abuse-lawsuit-filed/"
+    }
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "date": "2026-11-30",
+   "dateLabel": "30 Nov 2026",
+   "phase": "world",
+   "link": "openai-2026",
+   "title": "Proposes limits on how much smarter than people AI can become",
+   "summary": "Altman and OpenAI president Greg Brockman asked AI labs to agree on shared limits on how far superintelligence can surpass people, with each step past a limit allowed only with evidence of safeguards. They did not say where the first limit should be. 'We would rather never build superintelligence than build it in a way that surrenders humanity's control over its own future,' they wrote. On X, Altman wrote: 'I love technology, and I love technological acceleration, but I love people more.'",
+   "status": "Stated · Sam Altman and Greg Brockman",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/openai-superintelligence-limits-human-control-altman-brockman",
+     "primary": true
+    },
+    {
+     "name": "Republic (ANI)",
+     "url": "https://www.republicworld.com/tech/i-love-technology-but-i-love-people-more-openai-ceo-sam-altman-calls-for-limits-on-superintelligence-2026-12-01-142279"
+    }
+   ],
+   "added": "2026-12-04"
+  }
+ ]
+}

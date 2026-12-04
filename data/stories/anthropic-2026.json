@@ -52,17 +52,12 @@
   "forYou": "Anthropic's most capable model, Claude Fable, is public. A version with fewer safety limits, Claude Mythos, is available only to approved organisations working in cybersecurity and life sciences.",
   "upcoming": [
     {
-      "date": "2026-12-04",
-      "label": "4 Dec",
-      "text": "Deadline for Anthropic's reply to the UK Commons committee on the METR report"
-    },
-    {
       "date": "2026-12-21",
       "label": "21 Dec",
       "text": "Possible entry to the Nasdaq-100 index, per The Motley Fool (not confirmed by Nasdaq)"
     }
   ],
-  "next": "Anthropic's reply to UK MPs on the METR report, due 4 December; whether it joins the Nasdaq-100 on 21 December; insider selling limits start to lift on 15 December (per StockAnalysis); human review of the Riemann and VP ≠ VNP proofs.",
+  "next": "Whether Anthropic gives UK MPs the unredacted METR report (due 4 December; no reply reported by midday 4 December, India time); whether it joins the Nasdaq-100 on 21 December; insider selling limits start to lift on 15 December (per StockAnalysis); human review of the Riemann and VP ≠ VNP proofs.",
   "links": [
     "ai-model-tracker",
     "openai-2026",

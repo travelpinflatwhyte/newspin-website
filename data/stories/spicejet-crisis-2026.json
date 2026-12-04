@@ -15,17 +15,17 @@
  "status": "No scheduled flights since 2 Dec (reported)",
  "tone": "hot",
  "big": "0",
- "delta": "scheduled flights on 3 Dec (reported)",
- "bigLabel": "Scheduled flights SpiceJet operated on 3 December, per Business Standard and the Free Press Journal, citing industry and airport sources. Under a DGCA order dated 30 November it may fly up to 20 a day, down from 66 in its approved winter schedule.",
+ "delta": "scheduled flights on 3 and 4 Dec (reported)",
+ "bigLabel": "Scheduled flights SpiceJet operated on 3 December and the morning of 4 December, per PTI, Business Standard and Business Today, citing industry and airport sources. Under a DGCA order dated 30 November it may fly up to 20 a day, down from 66 in its approved winter schedule.",
  "updated": "2026-12-04",
  "glance": {
   "what": "SpiceJet has been cancelling about one in five of its flights since August, according to official data. No SpiceJet flight left Mumbai for more than 12 hours from the evening of 17 November, stranding hundreds of passengers. It is reported to be flying only six aircraft and just over 20 flights a day, and media reports say it is behind on payments to suppliers, aircraft lessors and staff. It has not published financial results since the December 2025 quarter.",
   "why": "Passengers face last-minute cancellations, long delays and slow refunds. The aviation minister said in September that the regulator was reviewing SpiceJet's operations and finances.",
-  "next": "SpiceJet ran no scheduled flights from the afternoon of 2 December through 3 December, according to reports citing industry and airport sources; it has not said when flights will restart. The DGCA had already capped it at 20 flights a day, down from 66, and reviews the airline every 15 days. None of the ₹5,500 crore approved by its board on 18 November has been raised, Business Standard reports. Its board is reported to meet on 5 December on its audited 2025–26 results; the BSE will suspend trading in its shares from 10 December unless it files overdue results by 7 December."
+  "next": "SpiceJet ran no scheduled flights from the afternoon of 2 December through the morning of 4 December, according to reports citing industry and airport sources, though it kept selling tickets; it has not said when flights will restart. The DGCA had already capped it at 20 flights a day, down from 66. None of the ₹5,500 crore approved by its board on 18 November has been raised, Business Standard reports. Its board is reported to meet on 5 December on its audited 2025–26 results; the BSE will suspend trading in its shares from 10 December unless it files overdue results by 7 December."
  },
  "keyNumbers": [
   {
-   "label": "Scheduled flights, 3 Dec",
+   "label": "Scheduled flights, 3–4 Dec",
    "value": "0",
    "note": "reported, industry and airport sources",
    "hot": true
@@ -679,6 +679,40 @@
     {
      "name": "Reuters via ThePrint",
      "url": "https://theprint.in/world/indias-spicejet-to-operate-no-more-than-two-flights-on-thursday-source-says/3117091/"
+    }
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "date": "2026-12-04",
+   "dateLabel": "4 Dec 2026",
+   "phase": "travel",
+   "title": "No scheduled SpiceJet flights take off on Friday morning; tickets still on sale",
+   "summary": "No scheduled SpiceJet flight took off on the morning of Friday, 4 December, PTI reports, citing sources who said the airline could not make required payments. Business Today reports SpiceJet flew no flights that day although its website listed seven, and that it kept taking bookings on major routes. Delhi airport's operator posted on X: \"due to operational challenges being faced by SpiceJet Airlines, some flights have been cancelled\", including flights to Kolkata and Leh per the airport's website. SpiceJet's shares fell nearly 5% to ₹8.46 in morning trade on the BSE, PTI reports. SpiceJet has not commented on the cancellations; on 2 December it said it was in regular contact with the DGCA. Business Today reports the DGCA has asked the airline for a weekly report. Under DGCA rules, passengers on a cancelled flight can ask for a full refund, due within seven working days for card or UPI payments, or for a seat on another flight.",
+   "status": "Reported",
+   "numbers": [
+    {
+     "k": "Flights listed, 4 Dec",
+     "v": "7 (Business Today)"
+    },
+    {
+     "k": "Flown, 4 Dec",
+     "v": "0 scheduled (reported)"
+    },
+    {
+     "k": "Share price",
+     "v": "₹8.46, down nearly 5% (morning)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Tribune (PTI)",
+     "url": "https://www.tribuneindia.com/news/business/spicejets-scheduled-flight-operations-remain-uncertain",
+     "primary": true
+    },
+    {
+     "name": "Business Today",
+     "url": "https://www.businesstoday.in/latest/corporate/story/grounded-and-stranded-spicejet-flies-nowhere-yet-keeps-selling-tickets-leaving-passengers-in-the-dark-571217-2026-12-04"
     }
    ],
    "added": "2026-12-04"

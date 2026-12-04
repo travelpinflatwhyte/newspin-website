@@ -10,14 +10,14 @@
   "dek": "New models, money, lawsuits and leadership changes at OpenAI, Anthropic, Google, Meta, Nvidia and others. The AI news worth knowing, updated with each refresh.",
   "seoTitle": "AI news this week: timeline of key developments",
   "importance": 4,
-  "status": "OpenAI stays in Grok Build; Gemini 4 Live; Huang smuggling claims",
+  "status": "US urges quantum-safe encryption; Anthropic at a record; Huang before senators",
   "tone": "live",
   "big": "5",
   "delta": "AI firms sued",
   "bigLabel": "Companies named in a lawsuit filed on 12 Nov that asks a court to freeze advanced AI development",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "glance": {
-    "what": "In the past two weeks OpenAI, Google, Meta, Anthropic, Alibaba, Zhipu and Microsoft released new models. Nvidia forced out its founder, reported doubled sales, then brought Jensen Huang back, and the US blacklisted Megaspeed, the firm at the centre of the reports. Anthropic listed on Nasdaq, dipped below its IPO price, then closed at a record on 1 December. Nonprofits asked a court to freeze frontier AI, and California sued OpenAI over AI safety. Anthropic and OpenAI have both posted AI-made maths proofs that outside mathematicians have not yet checked. Axios reported that some staff at both firms doubt some unreleased models can be released safely; Dario Amodei called a related Axios claim about him \"absurd\". The FCC approved SpaceX's plan for up to a million AI computing satellites, and Reuters reported that US limits are delaying Chinese models. Amazon released its first open-weight model, Ergo, and the FT reported that OpenAI is struggling to raise $20 billion.",
+    "what": "In the past two weeks OpenAI, Google, Meta, Anthropic, Alibaba, Zhipu and Microsoft released new models. Nvidia forced out its founder, reported doubled sales, then brought Jensen Huang back, and the US blacklisted Megaspeed, the firm at the centre of the reports. Anthropic listed on Nasdaq, dipped below its IPO price, then rose to a record on 3 December. Nonprofits asked a court to freeze frontier AI, and California sued OpenAI over AI safety. Anthropic and OpenAI have both posted AI-made maths proofs that outside mathematicians have not yet checked. Axios reported that some staff at both firms doubt some unreleased models can be released safely; Dario Amodei called a related Axios claim about him \"absurd\". The FCC approved SpaceX's plan for up to a million AI computing satellites, and Reuters reported that US limits are delaying Chinese models. Amazon released its first open-weight model, Ergo, and the FT reported that OpenAI is struggling to raise $20 billion. On 2 December US security agencies urged a faster move to quantum-safe encryption after AI firms disclosed new findings.",
     "why": "AI is now in phones, offices and government services. Who builds it, who pays for it and what rules apply decide what you can use, what it costs and how safe it is.",
     "next": "A US list of AI 'national champions' is reportedly due within a week."
   },
@@ -29,9 +29,9 @@
       "hot": true
     },
     {
-      "label": "Anthropic close, 1 Dec",
-      "value": "$110.76",
-      "note": "record, +4.05%"
+      "label": "Anthropic, 3 Dec",
+      "value": "≈ $121",
+      "note": "record, +≈ 8%"
     },
     {
       "label": "Free Google Vids clips",
@@ -1139,6 +1139,38 @@
         }
       ],
       "added": "2026-12-03"
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "3 Dec 2026",
+      "phase": "ai",
+      "title": "US urges quantum-safe encryption after AI firms' discoveries; Anthropic shares hit a record; senators question Huang",
+      "summary": "US security agencies said AI companies had disclosed 'recent discoveries' affecting some encryption in use, though not an 'immediate and widespread threat', and urged a faster move to quantum-resistant encryption; Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed the call. The New York Times reported, citing unnamed sources, that the NSA asked Anthropic and OpenAI to pause cryptography research; neither has confirmed it. Bitcoin fell below $51,000, and Anthropic's shares rose about 8% to a record near $121. At a Senate hearing, Nvidia's Jensen Huang apologised and said computers with Nvidia chips are being smuggled into China; senators of both parties doubted his account.",
+      "status": "Confirmed · NSA, CISA, ONCD; Reported · The New York Times; Stated · Jensen Huang; Market data",
+      "sources": [
+        {
+          "name": "The Record",
+          "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
+          "primary": true
+        },
+        {
+          "name": "Chip Dispatch (citing The New York Times)",
+          "url": "https://chipdispatch.com/articles/nsa-asked-openai-and-anthropic-to-pause-crypto-research-nyt-reports"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+        },
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/anthropic-stock-record-high-cybersecurity-rally/"
+        },
+        {
+          "name": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/politics/3-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony"
+        }
+      ],
+      "added": "2026-12-04"
     }
   ]
 }

@@ -21,20 +21,20 @@
   "dek": "SpaceX won US approval for up to a million data-centre satellites, while Starlink still waits to launch in India and faces disputes in Ukraine and South Africa.",
   "seoTitle": "Starlink 2026: million satellites, India launch",
   "importance": 4,
-  "status": "Starlink to deorbit about 1,000 satellites",
+  "status": "Says it meets India's security rules",
   "tone": "hot",
   "big": "1 million",
   "delta": "approved 25 Nov",
   "deltaTone": "neutral",
   "bigLabel": "Data-centre satellites the FCC has allowed SpaceX to launch, by 2040",
-  "updated": "2026-12-03",
-  "heroTitle": "Starlink to bring down about 1,000 satellites under a stricter safety rule",
-  "heroDek": "Starlink says every satellite must now keep continuous contact with the ground. It gave no timetable. SpaceX launched no Starlink satellites on Falcon 9 in November, a first since 2022.",
-  "heroAsOf": "2026-12-03",
+  "updated": "2026-12-04",
+  "heroTitle": "Starlink says it has met all of India's security conditions",
+  "heroDek": "It says it can launch only after final approvals and spectrum; no price or date is set. Separately, it plans to bring down about 1,000 satellites under a stricter safety rule.",
+  "heroAsOf": "2026-12-04",
   "glance": {
     "what": "Starlink is SpaceX's satellite internet service, with over 11,100 satellites in low Earth orbit and 13.6 million home subscribers. On 25 November the US Federal Communications Commission (FCC) approved a separate SpaceX plan for up to 1,000,000 satellites that would work as data centres for AI in orbit. In India, Starlink got its licence in June 2025 but has not launched.",
     "why": "Starlink can bring internet to villages and remote areas that cables and towers do not reach. A million more satellites would crowd orbit; astronomers say they would spoil the night sky and telescope images. In Ukraine, the army relies on the service for drones and communications.",
-    "next": "In India, Starlink, Eutelsat OneWeb and Jio's satellite venture are waiting for security clearance and a final decision on spectrum charges; a panel backed 5% of revenue in September, but the Cabinet has not signed off. No Indian price has been announced. SpaceX must put its first Starmind satellite in orbit by November 2033."
+    "next": "In India, Starlink, Eutelsat OneWeb and Jio's satellite venture are waiting for final approvals and a decision on spectrum charges; a panel backed 5% of revenue in September, but the Cabinet has not signed off. On 3 December Starlink said it has met all security conditions; the government has not commented. No Indian price has been announced. SpaceX must put its first Starmind satellite in orbit by November 2033."
   },
   "keyNumbers": [
     {
@@ -792,6 +792,36 @@
         }
       ],
       "added": "2026-12-03"
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "3 Dec 2026",
+      "phase": "policy",
+      "title": "Starlink says it has met all of India's security conditions",
+      "summary": "Starlink published an India page of 'myths and facts' saying it has accepted and met all the government's security conditions, and that it can begin service only after final approvals and spectrum are allotted, per Business Standard and Business Today. It says Indian users' traffic must pass through gateways in India, their data stays in India, and it can allow lawful interception and cut service in sensitive areas. Terminals brought in illegally will not work; users must pass identity checks (KYC). \"Starlink consumer service has never been switched off without an order from, or the consent of, the local government,\" it said. No price or launch date has been set. The government has not responded publicly.",
+      "status": "Stated · Starlink",
+      "numbers": [
+        {
+          "k": "Officials at its 2025 security demonstration",
+          "v": "30+"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/technology/tech-news/starlink-says-it-has-complied-with-all-security-norms-set-by-indian-govt-126120301438_1.html",
+          "primary": true
+        },
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/technology/news/story/starlink-says-it-has-accepted-all-india-security-conditions-awaits-final-approvals-for-launch-571122-2026-12-03"
+        },
+        {
+          "name": "Business Today (myths and facts)",
+          "url": "https://www.businesstoday.in/technology/news/story/starlink-releases-myths-and-facts-note-on-india-operations-as-it-awaits-govt-nod-571129-2026-12-03"
+        }
+      ],
+      "added": "2026-12-04"
     }
   ]
 }

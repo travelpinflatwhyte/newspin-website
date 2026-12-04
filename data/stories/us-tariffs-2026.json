@@ -21,7 +21,7 @@
  "delta": "proposed for India",
  "deltaTone": "neutral",
  "bigLabel": "Highest proposed US tariff on Indian goods under the 25 Nov plan (now 10%)",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "glance": {
   "what": "In February the US Supreme Court ruled that Trump's emergency tariffs were illegal. The US replaced them with a temporary 10% tariff, then in July with 10% or 12.5% tariffs on 60 economies. On 25 November it proposed further tariffs on 14 economies, up to 25% for India and 35% for Vietnam. China, Japan, the EU and Singapore objected; China said it would take \"necessary measures\".",
   "why": "Tariffs are taxes paid by US importers on foreign goods. Higher rates make exports such as Indian textiles, gems and engineering goods dearer in the US, and can raise prices for US shoppers.",
@@ -414,6 +414,32 @@
     }
    ],
    "added": "2026-12-03"
+  },
+  {
+   "date": "2026-12-03",
+   "dateLabel": "3 Dec 2026",
+   "phase": "law",
+   "title": "Class action seeks up to $31 billion in refunds of the struck-down temporary tariff",
+   "summary": "A legal nonprofit, the Liberty Justice Center, filed a class action on 3 December seeking refunds of up to $31 billion for businesses that paid the temporary Section 122 tariff, Reuters reports. The tariff was in force for about five months in 2026. In May the US Court of International Trade ruled it illegal but limited refunds to the three importers that had sued; the government has appealed. The new suit, filed for a food importer and a chemical company, asks the trade court to extend refunds to other importers if that appeal fails. A class action is a case brought on behalf of a whole group. The court has not ruled on it.",
+   "status": "Filed · not ruled on",
+   "numbers": [
+    {
+     "k": "Refunds sought",
+     "v": "up to $31 billion"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Reuters (via 104.9 The Wolf)",
+     "url": "https://www.1049thewolf.com/2026/12/03/lawsuit-seeks-31-billion-in-refunds-from-us-for-expired-global-tariffs/",
+     "primary": true
+    },
+    {
+     "name": "piQ Markets",
+     "url": "https://piqmarkets.com/story/liberty-justice-center-sues-us-over-31-billion-in-expired-tariff-refunds"
+    }
+   ],
+   "added": "2026-12-04"
   }
  ]
 }

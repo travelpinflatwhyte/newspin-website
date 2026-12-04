@@ -16,7 +16,7 @@
  "dek": "From GPT-4.5 to GPT-6 in 19 months, plus a confidential IPO filing, billions in losses and a race with Anthropic.",
  "seoTitle": "OpenAI timeline 2025–2026: GPT-5 to GPT-6, IPO",
  "importance": 4,
- "status": "OpenAI models stay in SpaceX's Grok Build",
+ "status": "NYT: NSA asked OpenAI to pause cryptography research",
  "tone": "live",
  "big": "$6.7 bn",
  "delta": "Q2 2026 revenue",
@@ -24,7 +24,7 @@
  "glance": {
   "what": "OpenAI moved from GPT-5 in August 2025 to the GPT-6 family in September 2026, releasing a new GPT-5.x version roughly every quarter in between. It filed confidentially for an IPO in June 2026, but Sam Altman later ruled out listing this year.",
   "why": "ChatGPT is the most widely used AI assistant, so OpenAI's choices on models, prices and safety set the pace for the whole industry.",
-  "next": "An IPO is expected in 2027; the FT reports OpenAI is struggling to close a $20 billion funding round at a $1.25 trillion valuation. Lawsuits by California (16 November) and Oregon (17 November) are at an early stage. OpenAI's claimed AI-made proof on matrix multiplication (24 November) awaits checking by outside mathematicians. OpenAI and Apple are suing each other over device trade secrets; a trial is set for July 2027."
+  "next": "An IPO is expected in 2027; the FT reports OpenAI is struggling to close a $20 billion funding round at a $1.25 trillion valuation. Lawsuits by California (16 November) and Oregon (17 November) are at an early stage. OpenAI's claimed AI-made proof on matrix multiplication (24 November) awaits checking by outside mathematicians. OpenAI and Apple are suing each other over device trade secrets; a trial is set for July 2027. The New York Times reports that the NSA asked OpenAI and Anthropic to pause cryptography research; neither has confirmed it."
  },
  "keyNumbers": [
   {
@@ -813,7 +813,32 @@
    ],
    "added": "2026-12-03",
    "link": "xai-grok-2026"
+  },
+  {
+   "date": "2026-12-03",
+   "dateLabel": "3 Dec 2026",
+   "phase": "policy",
+   "title": "NYT: NSA asked OpenAI and Anthropic to pause cryptography research",
+   "summary": "The New York Times reported, citing unnamed sources, that the NSA asked OpenAI and Anthropic to pause their cryptography research and limit further work to a small team coordinating closely with the agency. Neither company nor the NSA has confirmed it. The day before, US security agencies said AI companies had disclosed 'recent discoveries that impact the security of some cryptographic systems currently in use', though not an 'immediate and widespread threat', and OpenAI joined Anthropic, Google, Microsoft, Apple, Amazon, Cloudflare and Oracle in backing a faster move to quantum-resistant encryption. The Information reported on 30 November that OpenAI's chief research officer told researchers to stop using its AI on maths problems that could break encryption, per Chip Dispatch. Officials said no encryption in use has been broken.",
+   "status": "Reported · The New York Times (anonymous sources); Confirmed · NSA, CISA, ONCD",
+   "sources": [
+    {
+     "name": "Chip Dispatch (citing The New York Times)",
+     "url": "https://chipdispatch.com/articles/nsa-asked-openai-and-anthropic-to-pause-crypto-research-nyt-reports",
+     "primary": true
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
+    },
+    {
+     "name": "HuggingNews",
+     "url": "https://huggingnews.com/ai/nsa-asks-openai-and-anthropic-to-pause-cryptography-research-after-secur-e4fd54bf"
+    }
+   ],
+   "link": "anthropic-2026",
+   "added": "2026-12-04"
   }
  ],
- "updated": "2026-12-03"
+ "updated": "2026-12-04"
 }

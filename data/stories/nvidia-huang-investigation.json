@@ -17,28 +17,28 @@
  "dek": "A report that Nvidia's founder was targeted by Chinese intelligence led to his resignation, a share slide, regulator inquiries and, 11 days later, his return.",
  "seoTitle": "Jensen Huang reinstated as Nvidia CEO: timeline",
  "importance": 4,
- "status": "Top lawyer's account differs from Huang's, lawmakers say; Senate hearing 3 Dec",
+ "status": "Huang apologises to senators; committee lines up Lutnick for 17 Dec",
  "tone": "hot",
- "big": "$151.72",
- "delta": "▼ 3% on 2 Dec",
- "bigLabel": "Nvidia share close on 2 Dec, per TokenPost",
- "updated": "2026-12-03",
+ "big": "$150.57",
+ "delta": "▼ 0.8% on 3 Dec",
+ "bigLabel": "Nvidia share close on 3 Dec, per Yahoo Finance",
+ "updated": "2026-12-04",
  "glance": {
-  "what": "Nvidia's board unanimously reinstated Jensen Huang as CEO on 23 November, 11 days after he resigned. He left after The New York Times reported that US intelligence found he had a close relationship with a Megaspeed executive they concluded was working for Beijing, and a second relationship, with a senior Nvidia executive, was reported. Since then California's attorney general has subpoenaed Nvidia, Reuters and the Times have reported an SEC inquiry into its accounting, and the US has put Megaspeed and six other companies on its trade blacklist. Reuters reported on 25 November that the Justice Department never opened a formal investigation into Huang himself. The Washington Post reported that Pentagon leaders discussed using a wartime law as leverage on Nvidia's board; the Pentagon denies it. On 27 November Bloomberg reported that Nvidia Blackwell servers had turned up at a Shanghai data centre linked to Megaspeed; how they got there is not clear. On 1 December Huang told two House committees under oath that he did not believe he had passed on secrets, and Semafor reported that Trump is considering a government stake in Nvidia. Lawmakers said on 2 December that Huang had acknowledged chips were smuggled into China.",
+  "what": "Nvidia's board unanimously reinstated Jensen Huang as CEO on 23 November, 11 days after he resigned. He left after The New York Times reported that US intelligence found he had a close relationship with a Megaspeed executive they concluded was working for Beijing, and a second relationship, with a senior Nvidia executive, was reported. Since then California's attorney general has subpoenaed Nvidia, Reuters and the Times have reported an SEC inquiry into its accounting, and the US has put Megaspeed and six other companies on its trade blacklist. Reuters reported on 25 November that the Justice Department never opened a formal investigation into Huang himself. The Washington Post reported that Pentagon leaders discussed using a wartime law as leverage on Nvidia's board; the Pentagon denies it. On 27 November Bloomberg reported that Nvidia Blackwell servers had turned up at a Shanghai data centre linked to Megaspeed; how they got there is not clear. On 1 December Huang told two House committees under oath that he did not believe he had passed on secrets, and Semafor reported that Trump is considering a government stake in Nvidia. Lawmakers said on 2 December that Huang had acknowledged chips were smuggled into China. On 3 December Huang apologised to the Senate Banking Committee, said computers with Nvidia chips are being smuggled into China, and faced doubts from senators of both parties.",
   "why": "Nvidia makes the chips behind most of the world's AI and is one of the most valuable companies on earth. The board says senior US officials told it Huang's return poses no national security risk, but it has not named them, and several investigations are still open.",
-  "next": "Huang testifies in public before the Senate Banking Committee on 3 December at 10 am US Eastern time (8:30 pm IST), per PBS. Lawmakers say they will compare Teter's and Huang's accounts; neither transcript has been released. Commerce Secretary Howard Lutnick is due for a transcribed interview on 17 December, per PBS. The board's own investigation continues."
+  "next": "Commerce Secretary Howard Lutnick appears before the Senate Banking Committee on 17 December; the committee voted to subpoena him if he does not, and he says he will attend. Senators say they will seek subpoenas for Nvidia board members. No transcript of the closed-door House interviews has been released. The board's own investigation continues."
  },
  "keyNumbers": [
   {
-   "label": "Shares, 1 Dec",
-   "value": "$156.67",
-   "note": "+2.70%",
+   "label": "Shares, 3 Dec",
+   "value": "$150.57",
+   "note": "−0.76%",
    "hot": true
   },
   {
-   "label": "Shares, 27 Nov",
-   "value": "$150.49",
-   "note": "+0.80%"
+   "label": "Shares, 1 Dec",
+   "value": "$156.67",
+   "note": "+2.70%"
   },
   {
    "label": "Firms blacklisted",
@@ -59,17 +59,12 @@
  "forYou": "If you hold Nvidia shares or tech funds, expect sharp swings while the investigations continue. No outlet has reported that Huang broke any law or that Nvidia secrets were lost; the espionage claims are allegations that China denies, and the board has not published findings. This is information, not investment advice.",
  "upcoming": [
   {
-   "date": "2026-12-03",
-   "label": "3 Dec",
-   "text": "Senate Banking Committee public hearing with Huang, 10 am ET (8:30 pm IST)"
-  },
-  {
    "date": "2026-12-17",
    "label": "17 Dec",
-   "text": "Commerce Secretary Lutnick transcribed interview (per PBS)"
+   "text": "Commerce Secretary Lutnick at a public Senate Banking Committee hearing (per CBS News)"
   }
  ],
- "next": "Huang's public Senate Banking hearing on 3 December; Lutnick's interview on 17 December.",
+ "next": "Lutnick's Senate Banking hearing on 17 December; possible subpoenas for Nvidia board members.",
  "links": [
   "india-us-trade-deal",
   "apple-story"
@@ -1467,10 +1462,115 @@
     }
    ],
    "added": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "dateLabel": "2 Dec 2026",
+   "phase": "policy",
+   "title": "House China committee chair says Nvidia made a secret promise to Beijing when it bought Mellanox",
+   "summary": "John Moolenaar, chair of the House Select Committee on China, said after questioning Nvidia's general counsel Tim Teter that Teter revealed a secret agreement with the Chinese Communist Party not to onshore critical technology to the United States, as a condition of Nvidia's purchase of Mellanox. China approved that roughly $7 billion deal in 2020 with seven conditions, two of them confidential, per Tom's Hardware; it is not clear whether the claimed promise is one of them or is still in force. Moolenaar also said Teter showed 'alarming cluelessness about China's espionage efforts' and that Nvidia showed 'a pattern of disregard for national security'. He gave no documents. He called on Congress to pass export-control legislation by the end of the year. Nvidia has said it complies with export-control and national security laws.",
+   "status": "Allegation · Rep. John Moolenaar",
+   "sources": [
+    {
+     "name": "House Select Committee on China",
+     "url": "https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-nvidia-s-top-lawyer-deepens-national-security-concerns",
+     "primary": true
+    },
+    {
+     "name": "Tom's Hardware (via Ranzware)",
+     "url": "https://ranzware.com/nvidia-made-a-secret-agreement-with-the-chinese-communist-party-house-select-claims"
+    },
+    {
+     "name": "The Outpost",
+     "url": "https://theoutpost.ai/news-story/nvidia-ceo-s-closed-door-testimony-draws-pattern-of-disregard-charge-from-congress-34534/"
+    }
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "date": "2026-12-03",
+   "dateLabel": "3 Dec 2026",
+   "phase": "policy",
+   "key": true,
+   "title": "Huang apologises to senators and says computers with Nvidia chips are being smuggled into China",
+   "summary": "Jensen Huang testified in public for the first time since the scandal, before the Senate Banking Committee. He said 'I fell short of the standards expected of everyone at Nvidia' and 'I take full responsibility for these mistakes, and I'm deeply sorry', per PBS. He said he now believes 'computers are being smuggled [into China] with our chips in it', but blamed companies far down the supply chain, and said he does not believe Megaspeed diverted chips, per CBS News. He confirmed the former Megaspeed executive asked him for a job at Nvidia after their relationship ended, and said Nvidia decided not to hire her. He said President Trump called him twice after he resigned and never discussed the allegations about her with him. Senators from both parties doubted his account. Chairman Tim Scott said 'our national security was jeopardized'. Elizabeth Warren said 'You lied to the public and you lied to your investors'; Huang said his earlier statements were true in context. Pete Ricketts said 'I don't believe a single word that you say.' Nvidia said the testimony showed its commitment to national security and export-control compliance.",
+   "status": "Stated · Jensen Huang (under oath), senators",
+   "differs": "CBS News says the hearing ran nearly four hours; the Boston Globe calls it a three-hour hearing.",
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/3-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony",
+     "primary": true
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-senate-hearing-takeaways/"
+    },
+    {
+     "name": "The Boston Globe",
+     "url": "https://www.bostonglobe.com/2026/12/03/nation/elizabeth-warren-jensen-huang-republicans/"
+    }
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "date": "2026-12-03",
+   "dateLabel": "3 Dec 2026",
+   "phase": "policy",
+   "title": "Senate committee votes to subpoena Lutnick if he skips a 17 December hearing; he says he will attend",
+   "summary": "The Senate Banking Committee voted to subpoena Commerce Secretary Howard Lutnick if he does not appear voluntarily at a public hearing on 17 December, per CBS News. Senator Thom Tillis made the motion. Lutnick posted that he agreed to appear: 'I have nothing to hide. See you on the 17th!' The Commerce Department is accused of being too slow to stop Nvidia's sales to Megaspeed, per the Boston Globe. Chairman Tim Scott told Nvidia to preserve its documents, per PBS, and senators said they would seek subpoenas for Nvidia board members; Scott said January's change in Senate control would not stop this, and Warren is due to chair the committee next year.",
+   "status": "Confirmed · Senate Banking Committee (via CBS News, PBS); Stated · Howard Lutnick",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-senate-hearing-takeaways/",
+     "primary": true
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/3-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony"
+    },
+    {
+     "name": "The Boston Globe",
+     "url": "https://www.bostonglobe.com/2026/12/03/nation/elizabeth-warren-jensen-huang-republicans/"
+    }
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "date": "2026-12-03",
+   "dateLabel": "3 Dec 2026",
+   "phase": "market",
+   "title": "Nvidia shares recover most of an early fall to close 0.8% lower",
+   "summary": "Nvidia shares closed at $150.57 on 3 December, down 0.76%, per Yahoo Finance. Earlier in the day, before the hearing, they were down 3.66% at $146.17, per TASS. The Nasdaq rose 0.34% the same day.",
+   "status": "Market data · Yahoo Finance, TASS",
+   "numbers": [
+    {
+     "k": "Nvidia close",
+     "v": "$150.57 (−0.76%)"
+    },
+    {
+     "k": "Intraday low point reported",
+     "v": "$146.17 (−3.66%)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html",
+     "primary": true
+    },
+    {
+     "name": "TASS",
+     "url": "https://tass.com/economy/2229245"
+    }
+   ],
+   "link": "us-markets-daily",
+   "added": "2026-12-04"
   }
  ],
- "heroTitle": "Lawmakers say Nvidia's top lawyer contradicted Huang in places; Huang faces senators today",
- "heroDek": "After nearly nine hours with general counsel Tim Teter, House Foreign Affairs chairman Brian Mast said parts of his account differed from Huang's. Huang testifies in public to the Senate Banking Committee on 3 December.",
- "heroAsOf": "2026-12-03",
+ "heroTitle": "Huang apologises to senators, who doubt his account of chip smuggling",
+ "heroDek": "In his first public testimony, Jensen Huang said he 'fell short' and now believes computers with Nvidia chips are being smuggled into China. Senators of both parties questioned his account and voted to subpoena Commerce Secretary Howard Lutnick if he skips a 17 December hearing.",
+ "heroAsOf": "2026-12-04",
  "deltaTone": "neutral"
 }

@@ -19,7 +19,7 @@
   "big": "10,000+",
   "delta": "flights disrupted",
   "bigLabel": "Flights delayed or cancelled during Friday's nationwide ground stop, per CNBC. Counts differ between flight trackers and keep changing.",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "glance": {
     "what": "On Friday afternoon US time (early Saturday in India), the Federal Aviation Administration (FAA), which runs US air traffic control, stopped every flight from taking off at US airports after a communications failure hit several of its air traffic control centres. The stop was lifted about four hours later.",
     "why": "It was only the second nationwide ground stop since the 11 September 2001 attacks, and thousands of flights were cancelled. Planes and crews ended up in the wrong places, so delays and cancellations are expected through the weekend.",
@@ -621,7 +621,7 @@
       "dateLabel": "2 Dec 2026",
       "phase": "policy",
       "title": "Duffy admits weak oversight of the contractor as senators question his $50 billion request",
-      "summary": "Transportation Secretary Sean Duffy told a Senate Commerce aviation subcommittee on 2 December that his department did not monitor the contractor's work \"to the level we should have\" and that \"there should have been far better oversight\", per USA Today. He said \"there was a configuration issue that caused a loop of data\" and \"to be clear, we never lost communication.\" He accepted that doing the router work on a Friday afternoon was a mistake, per USA Today and KMPH. Duffy blamed contractor L3Harris and said he had not received its network logs; afterwards he asked the department's inspector general to investigate L3Harris's management of FAA telecom systems, per Spectrum News. Senator Tammy Duckworth said \"Sending Congress a page and a half letter requesting $50.1 billion dollars is not a plan\" and asked for a detailed cost estimate and schedule within 60 days, which Duffy agreed to, per USA Today and Spectrum. Commerce Committee chairman Ted Cruz said \"billions to renovate terminals and have fancier shopping malls in airports is not a safety priority.\" KMPH reports about $30 billion of the request is for air traffic technology, including new control centres and up to 140 control towers.",
+      "summary": "Transportation Secretary Sean Duffy told a Senate Commerce aviation subcommittee on 2 December that his department did not monitor the contractor's work \"to the level we should have\" and that \"there should have been far better oversight\", per USA Today. He said \"there was a configuration issue that caused a loop of data\" and \"to be clear, we never lost communication.\" He accepted that doing the router work on a Friday afternoon was a mistake, per USA Today and KMPH. Duffy blamed contractor L3Harris and said he had not received its network logs; afterwards he asked the department's inspector general to investigate L3Harris's management of FAA telecom systems, per Spectrum News. Senator Tammy Duckworth said \"Sending Congress a page and a half letter requesting $50.1 billion dollars is not a plan\" and asked for a detailed cost estimate and schedule within 60 days, which Duffy agreed to, per USA Today and Spectrum. Commerce Committee chairman Ted Cruz said \"billions to renovate terminals and have fancier shopping malls in airports is not a safety priority.\" KMPH reports about $30 billion of the request is for air traffic technology, including new control centres and up to 140 control towers. L3Harris disputed the claim about the logs: it says it gave the FAA full access to them and that FAA officials began reviewing them at its headquarters on 14 November, per The Contrail and Newser. An L3Harris representative told The Hill the company \"welcomes the investigation\" by the inspector general and \"intends to cooperate fully\", per Newser.",
       "status": "Stated · Duffy and senators at the hearing",
       "numbers": [
         {
@@ -647,6 +647,14 @@
         {
           "name": "KMPH (The National News Desk)",
           "url": "https://kmph.com/news/connect-to-congress/sean-duffy-faces-pushback-from-congress-over-50-billion-request-for-aviation-modernization-faa-ground-stop-air-traffic-control"
+        },
+        {
+          "name": "The Contrail",
+          "url": "https://www.thecontrail.org/who-caused-faa-ground-stop-november-13/"
+        },
+        {
+          "name": "Newser",
+          "url": "https://www.newser.com/story/401019/duffy-l3harris-wont-give-us-logs-from-faa-ground-stop.html"
         }
       ],
       "added": "2026-12-03"

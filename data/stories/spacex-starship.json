@@ -21,11 +21,11 @@
   "big": "15",
   "delta": "test flights",
   "bigLabel": "Starship test flights since April 2023: 10 counted as successes and 5 as failures, as of 14 November 2026",
-  "updated": "2026-11-27",
+  "updated": "2026-12-04",
   "glance": {
     "what": "Starship is SpaceX's giant two-stage rocket: a Super Heavy booster and the Starship spacecraft on top, both meant to be reused. On Flight 15 the spacecraft was caught by the arms of its launch tower in Texas after about 22.5 hours in space, the first time a rocket's upper stage has been recovered this way. The booster's catch was called off and it came down in the Gulf of Mexico.",
     "why": "Reusing both stages, like an aircraft, could make launches much cheaper. Starship is central to SpaceX's next-generation Starlink satellites and to NASA's plan to land astronauts on the Moon.",
-    "next": "SpaceX is expected to try catching both stages on the next flight, and to begin launching from Florida. Mexico's environment agency is checking debris that washed up near the border after Flight 15; SpaceX says it found very little. Mexico wants talks with the US on Starship flights over its airspace. NASA's Moon plans need a demonstration of refuelling in orbit, planned for 2027."
+    "next": "SpaceX is expected to try catching both stages on the next flight, and to begin launching from Florida; no date has been announced. Mexico has asked the US, through its embassy, for a joint working group on launches and has raised moving the launch site; its environment agency is weighing sanctions over suspected debris, which SpaceX says is not clearly its own. NASA's Moon plans need a demonstration of refuelling in orbit, planned for 2027."
   },
   "keyNumbers": [
     {
@@ -113,7 +113,7 @@
       "text": "Public comments close on SpaceX's request to the FAA for up to 456 Starship launches a year from Starbase"
     }
   ],
-  "next": "Flight 16: a likely attempt to catch both stages, and Starship's first launch from Florida; no date announced. FAA public comments on SpaceX's plan for up to 456 launches a year from Starbase close on 7 December. Mexico is seeking US talks on Starship flights over its airspace and wants SpaceX to collect suspected debris; SpaceX says little was found.",
+  "next": "Flight 16: a likely attempt to catch both stages, and Starship's first launch from Florida; no date announced. FAA public comments on SpaceX's plan for up to 456 launches a year from Starbase close on 7 December. Mexico has asked the US for a joint working group on launches and has raised moving the launch site.",
   "links": [
     "xai-grok-2026",
     "us-flights-ground-stop"
@@ -521,6 +521,32 @@
       ],
       "differs": "Alto Nivel's headline says Sheinbaum will ask the US to relocate SpaceX's base; its report and Reuters both say she only did not rule out moving the launch site if necessary.",
       "added": "2026-11-27"
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "3 Dec 2026",
+      "phase": "world",
+      "title": "Mexico raises moving Starship launches with the US",
+      "summary": "Mexico's President Claudia Sheinbaum said her government has raised with the US the option of moving SpaceX's launch site to another part of the US, so that rockets do not cross Mexican airspace, per EFE and PorEsto. She said Mexico wants a working group of both countries' aviation authorities to coordinate launches, and that the request has been handed to the US embassy. \"When the rockets rise, they pass through Mexican airspace,\" she said. She said suspected debris \"fell on the US side, but the current drew it toward Mexico\", and that the environment agency, Profepa, will decide on any sanctions. The US government and SpaceX did not respond in these reports.",
+      "status": "Stated · President Sheinbaum",
+      "numbers": [],
+      "differs": "On 26 November Sheinbaum said only that the site could be moved \"if necessary\"; on 3 December EFE reports that the proposal \"has been made\", without saying it is a formal demand. Several Mexican outlets headline it as a request to relocate.",
+      "sources": [
+        {
+          "name": "El Informador (EFE)",
+          "url": "https://www.informador.mx/mexico/mexico-planteo-a-estados-unidos-reubicar-los-lanzamientos-de-spacex-para-evitar-su-paso-por-el-espacio-aereo-nacional-20261203-0079.html",
+          "primary": true
+        },
+        {
+          "name": "PorEsto",
+          "url": "https://www.poresto.com/mexico/2026/12/3/mexico-plantea-eu-reubicar-lanzamientos-spacex-analiza-sanciones-danos-ambientales.html"
+        },
+        {
+          "name": "Tribuna",
+          "url": "https://tribuna.com.mx/ciencia-y-tecnologia/2026/12/03/sin-tratos-con-spacex-mexico-pide-a-estados-unidos-acuerdo-sobre-espacio-aereo-aclara-sheinbaum_731103/"
+        }
+      ],
+      "added": "2026-12-04"
     }
   ]
 }

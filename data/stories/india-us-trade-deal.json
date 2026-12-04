@@ -18,7 +18,7 @@
   "big": "10%",
   "delta": "deal unsigned",
   "bigLabel": "US duty on most Indian goods since 24 Jul",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "glance": {
     "what": "The US and India announced a deal in February to cut US tariffs on Indian goods to 18% from 50%. On 18 November India's Commerce Secretary said the deal is \"more or less finalised\" but cannot be signed until the US sets its new tariff structure.",
     "why": "US tariffs decide how competitive Indian exports like textiles, gems, engineering goods and pharma are in India’s biggest export market.",
@@ -481,6 +481,26 @@
         }
       ],
       "added": "2026-12-03"
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "3 Dec 2026",
+      "phase": "trade",
+      "title": "Goyal says changing US policies delayed the deal but India hopes to 'cross the hump' soon",
+      "summary": "Commerce Minister Piyush Goyal said on 3 December that India and the US had finalised the trade deal several times, but \"circumstances in the US have kept changing from time to time\", per ANI. Speaking at the Global Technology Summit in New Delhi, he said India had been consistent: \"The same leader, the same laws, the same negotiating requests and offerings.\" He said: \"I believe now we are in a situation where the US has put in place largely that framework,\" and \"we should be in a position to cross the hump in the near future\", per BozokMedia. No date for a deal was given.",
+      "status": "Stated · Piyush Goyal",
+      "sources": [
+        {
+          "name": "ANI (via News India Times)",
+          "url": "https://newsindiatimes.com/india-us-trade-deal-finalized-multiple-times-but-changing-us-policies-delayed-progress-piyush-goyal/",
+          "primary": true
+        },
+        {
+          "name": "BozokMedia",
+          "url": "https://www.bozokmedia.com/en/business/2026/12/03/india-us-trade-deal-nears-completion-hurdles-expected-to-be-overcome-soon-piyush-goyal-461023/"
+        }
+      ],
+      "added": "2026-12-04"
     }
   ]
 }

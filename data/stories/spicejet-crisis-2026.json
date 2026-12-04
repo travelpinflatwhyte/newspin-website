@@ -12,23 +12,28 @@
  "dek": "How one of India's oldest budget airlines came to cancel one in five flights, what it owes, and how it plans to raise up to ₹5,500 crore.",
  "seoTitle": "SpiceJet crisis 2026: cancellations, dues, fundraising",
  "importance": 3,
- "status": "Told to sell only approved flights; Dubai flights cancelled",
+ "status": "No scheduled flights since 2 Dec (reported)",
  "tone": "hot",
- "big": "20",
- "delta": "daily flights allowed, from 66",
- "bigLabel": "Daily flights SpiceJet may operate under a DGCA order dated 30 November, down from 66 in its approved winter schedule, per CNBC-TV18 and the Free Press Journal (sources). In September it cancelled 20.29% of its domestic flights, per DGCA data.",
- "updated": "2026-12-03",
+ "big": "0",
+ "delta": "scheduled flights on 3 Dec (reported)",
+ "bigLabel": "Scheduled flights SpiceJet operated on 3 December, per Business Standard and the Free Press Journal, citing industry and airport sources. Under a DGCA order dated 30 November it may fly up to 20 a day, down from 66 in its approved winter schedule.",
+ "updated": "2026-12-04",
  "glance": {
   "what": "SpiceJet has been cancelling about one in five of its flights since August, according to official data. No SpiceJet flight left Mumbai for more than 12 hours from the evening of 17 November, stranding hundreds of passengers. It is reported to be flying only six aircraft and just over 20 flights a day, and media reports say it is behind on payments to suppliers, aircraft lessors and staff. It has not published financial results since the December 2025 quarter.",
   "why": "Passengers face last-minute cancellations, long delays and slow refunds. The aviation minister said in September that the regulator was reviewing SpiceJet's operations and finances.",
-  "next": "The DGCA has capped SpiceJet at 20 flights a day, down from 66, after finding its 27 November reply to a show-cause notice inadequate, according to reports citing sources. It will review the airline every 15 days. On 18 November SpiceJet's board approved raising up to ₹5,500 crore; shareholders and regulators still have to approve it, and no investors have been named. The BSE will suspend trading in its shares from 10 December unless it files overdue results by 7 December."
+  "next": "SpiceJet ran no scheduled flights from the afternoon of 2 December through 3 December, according to reports citing industry and airport sources; it has not said when flights will restart. The DGCA had already capped it at 20 flights a day, down from 66, and reviews the airline every 15 days. None of the ₹5,500 crore approved by its board on 18 November has been raised, Business Standard reports. Its board is reported to meet on 5 December on its audited 2025–26 results; the BSE will suspend trading in its shares from 10 December unless it files overdue results by 7 December."
  },
  "keyNumbers": [
   {
+   "label": "Scheduled flights, 3 Dec",
+   "value": "0",
+   "note": "reported, industry and airport sources",
+   "hot": true
+  },
+  {
    "label": "Daily flights allowed",
    "value": "20",
-   "note": "down from 66, DGCA order 30 Nov (reported)",
-   "hot": true
+   "note": "down from 66, DGCA order 30 Nov (reported)"
   },
   {
    "label": "Fundraise approved",
@@ -54,6 +59,11 @@
  "forYou": "Booked on SpiceJet? Check your flight status on the day and keep proof of any cancellation or long delay. If SpiceJet cancels your flight, ask for a refund or a seat on another flight; DGCA rules set deadlines for airlines to pay refunds.",
  "upcoming": [
   {
+   "date": "2026-12-05",
+   "label": "5 Dec",
+   "text": "SpiceJet board meets on audited 2025–26 results (reported)"
+  },
+  {
    "date": "2026-12-07",
    "label": "7 Dec",
    "text": "Deadline for SpiceJet to file its overdue March and June quarter results"
@@ -64,7 +74,7 @@
    "text": "BSE to suspend trading in SpiceJet shares if the results are not filed"
   }
  ],
- "next": "DGCA reviews every 15 days; overdue results are due by 7 December to avoid a BSE trading suspension from 10 December; shareholders must approve the ₹5,500 crore fundraise.",
+ "next": "Whether and when SpiceJet restarts flights; board meeting on results 5 December (reported); overdue results due by 7 December to avoid a BSE trading suspension from 10 December; DGCA reviews every 15 days.",
  "links": [
   "india-flying-winter-2026",
   "airfares-jet-fuel-2026"
@@ -628,6 +638,50 @@
     }
    ],
    "added": "2026-12-03"
+  },
+  {
+   "date": "2026-12-03",
+   "dateLabel": "3 Dec 2026",
+   "phase": "travel",
+   "key": true,
+   "title": "SpiceJet runs no scheduled flights for more than a day",
+   "summary": "SpiceJet operated no scheduled flights from the afternoon of Wednesday, 2 December, through Thursday, 3 December, Business Standard and the Free Press Journal report, citing aviation industry and airport sources and flight-tracking data. Gulf News reports it flew six flights on 2 December. A source told Reuters the airline would operate no more than two flights on 3 December; one charter flight, Delhi–Udaipur–Patna–Delhi, was expected, but Business Standard could not confirm it flew. At Mumbai airport the SpiceJet counter told passengers \"all flights are cancelled\", and Business Standard reports staff had allegedly stopped coming to work over unpaid salaries. Business Standard says SpiceJet owes money to aircraft lessors, airports, oil companies and other suppliers, and that none of the ₹5,500 crore approved by its board on 18 November had been raised. SpiceJet, the DGCA and the aviation ministry had not commented. The Free Press Journal reports SpiceJet's board will meet on 5 December to consider its audited results for 2025–26. Passengers holding SpiceJet tickets should contact the airline before travelling and can ask for a refund for a cancelled flight.",
+   "status": "Reported",
+   "numbers": [
+    {
+     "k": "Scheduled flights, 3 Dec",
+     "v": "0 (reported)"
+    },
+    {
+     "k": "Flights, 2 Dec",
+     "v": "6 (Gulf News)"
+    },
+    {
+     "k": "Allowed by DGCA",
+     "v": "20 a day"
+    }
+   ],
+   "differs": "Business Standard says the last scheduled flight left around 5 pm on 2 December; the Free Press Journal says around 3 pm. Reuters, citing a source, said SpiceJet would fly no more than two flights on 3 December.",
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/companies/news/spicejet-operates-no-scheduled-flights-on-thursday-as-financial-woes-deepen-126120301293_1.html",
+     "primary": true
+    },
+    {
+     "name": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/business/spicejet-operations-near-halt-as-airline-operates-zero-scheduled-flights-for-over-26-hours-amid-cash-crisis"
+    },
+    {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/business/aviation/spicejet-operates-zero-flights-as-cash-crisis-deepens-reports-1.500770535"
+    },
+    {
+     "name": "Reuters via ThePrint",
+     "url": "https://theprint.in/world/indias-spicejet-to-operate-no-more-than-two-flights-on-thursday-source-says/3117091/"
+    }
+   ],
+   "added": "2026-12-04"
   }
  ],
  "deltaTone": "bad"

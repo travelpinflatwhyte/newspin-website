@@ -12,17 +12,17 @@
  "dek": "The former Philippine president faces crimes-against-humanity charges over drug-war killings. His ICC trial opened on 30 November 2026.",
  "seoTitle": "Duterte ICC trial: charges and timeline",
  "importance": 3,
- "status": "Defence seeks dismissal; first witness testifies",
+ "status": "Ressa finishes; second prosecution witness next",
  "tone": "hot",
  "big": "3",
  "delta": "counts of crimes against humanity",
  "deltaTone": "neutral",
  "bigLabel": "Counts Duterte faces at the ICC: murder and attempted murder as crimes against humanity, covering 2011 to 2019 (Coalition for the ICC, Human Rights Watch). He pleaded not guilty on 30 November.",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "glance": {
   "what": "Rodrigo Duterte, president of the Philippines from 2016 to 2022, was arrested in Manila in March 2025 on an International Criminal Court warrant and taken to The Hague. Judges confirmed three counts of crimes against humanity in April 2026, covering killings during his time as Davao City mayor and as president. His trial opened on 30 November 2026 and he pleaded not guilty.",
   "why": "Thousands of people were killed in his anti-drug campaign: more than 6,000 according to Philippine police, and up to 30,000 according to human rights groups (AP, Al Jazeera). It is the first ICC trial of a former Asian head of state, and a test of whether the court can try a former leader of a country that has left it.",
-  "next": "Ressa returns on 3 December to answer the judges' questions; hearings are set for 3 and 4 December. Prosecutors expect to call about 100 witnesses, the first five before the court's winter recess from 18 December, per the Philippine Canadian Inquirer."
+  "next": "Ressa finished her testimony on 3 December. The second prosecution witness, a former UN special rapporteur, is due from 4 December. Prosecutors expect to call about 100 witnesses, the first five before the court's winter recess from 18 December. No ruling on the defence's request to dismiss the case has been reported."
  },
  "keyNumbers": [
   {
@@ -55,7 +55,7 @@
    "text": "ICC winter recess begins; first prosecution witnesses expected before it (GMA News)"
   }
  ],
- "next": "Maria Ressa's testimony continues this week; more prosecution witnesses before the winter recess from 18 December; any verdict is likely far off.",
+ "next": "A former UN special rapporteur testifies as the second prosecution witness from 4 December; more witnesses before the winter recess from 18 December; any verdict is likely far off.",
  "links": [],
  "events": [
   {
@@ -234,6 +234,26 @@
     }
    ],
    "added": "2026-12-03"
+  },
+  {
+   "date": "2026-12-03",
+   "dateLabel": "3 Dec 2026",
+   "phase": "law",
+   "title": "Ressa answers the judges' questions and finishes her testimony; a former UN rapporteur is next",
+   "summary": "On the fourth day of the trial, journalist Maria Ressa returned to answer the judges' questions and completed her testimony, per the Inquirer and GMA News. She said Duterte believed in governing through \"fear and violence\", per the Inquirer. The prosecution's second witness, known in court as P-1100, is due to testify from 4 December, per GMA News. The ICC says the witness will speak about work as a former UN special rapporteur documenting alleged extrajudicial killings in the Philippines, including Davao, in 2007–2009. The UN has waived the witness's immunity only \"to the extent necessary\", and judges asked prosecutors to finish their questions within one hour. Prosecutors say this will be the first evidence on Duterte's alleged personal criminal responsibility.",
+   "status": "Reported; Allegation · prosecution",
+   "sources": [
+    {
+     "name": "GMA News",
+     "url": "https://www.gmanetwork.com/news/topstories/nation/1011617/rodrigo-duterte-icc-trial-p-1100-is-second-to-take-prosecution-witness-stand/story/",
+     "primary": true
+    },
+    {
+     "name": "Inquirer (live updates)",
+     "url": "https://www.inquirer.net/497751/live-updates-duterte-on-icc-trial-dec-3-2026/"
+    }
+   ],
+   "added": "2026-12-04"
   }
  ]
 }

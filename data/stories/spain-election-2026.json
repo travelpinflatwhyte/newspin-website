@@ -12,17 +12,17 @@
   "dek": "Pedro Sánchez called an early election after parliament rejected his housing plans. Polls put the conservative PP ahead, with the far-right Vox third.",
   "seoTitle": "Spain snap election 2026: timeline",
   "importance": 3,
-  "status": "PP expects an easy deal with Vox; count of votes from abroad on 4 Dec",
+  "status": "PP and Vox open formal talks; votes from abroad counted from 4 Dec",
   "tone": "hot",
   "big": "187",
   "delta": "PP + Vox seats",
   "deltaTone": "neutral",
   "bigLabel": "Seats for the PP (135) and Vox (52) together with 99% counted on election night, per the provisional Interior Ministry count reported by Reuters. 176 of 350 is a majority. Figures are provisional and differ slightly between outlets. Xinhua, ANI and The Olive Press give 184 (PP 132).",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "glance": {
     "what": "Spain votes on 29 November in a general election called early by Socialist (PSOE) prime minister Pedro Sánchez. He dissolved parliament on 5 October after it rejected two of his government's bills to protect renters from eviction, amid large protests over housing costs. Most polls put the conservative People's Party (PP), led by Alberto Núñez Feijóo, first and the far-right Vox, led by Santiago Abascal, third.",
     "why": "Spain is the European Union's fourth-largest economy. Some polls project that the PP and Vox together could win a majority, which could bring Vox into national government talks for the first time. Housing costs, corruption cases around the Socialists, and migration are the main campaign issues.",
-    "next": "Sánchez resigned as Socialist leader on 30 November and stays caretaker prime minister until a successor is appointed. Feijóo and Abascal have been in contact, but Vox says formal negotiations have not started; Feijóo hopes to form a government as early as January (DPA). Votes from abroad are added from 4 December, and close seats may change. The new parliament is due to meet on 23 December, followed by an investiture vote, where a candidate needs 176 votes at first, or more yes than no votes 48 hours later."
+    "next": "Sánchez resigned as Socialist leader on 30 November and stays caretaker prime minister until a successor is appointed. Feijóo and Abascal met on 2 December and set up a small team to negotiate a government; they have not said whether Vox would join the cabinet. Votes from abroad are added from 4 December, and close seats may change. The new parliament is due to meet on 23 December, followed by an investiture vote, where a candidate needs 176 votes at first, or more yes than no votes 48 hours later."
   },
   "keyNumbers": [
     {
@@ -60,7 +60,7 @@
       "text": "New Cortes due to convene (reported)"
     }
   ],
-  "next": "The official count with votes from abroad from 4 December; whether the PP and Vox form a coalition or a support deal; the new parliament meets on 23 December, then an investiture vote on a prime minister.",
+  "next": "Talks between PP and Vox negotiators on a coalition or support deal; the official count with votes from abroad from 4 December; the new parliament meets on 23 December, then an investiture vote, expected in January.",
   "links": [],
   "events": [
     {
@@ -360,6 +360,27 @@
         }
       ],
       "added": "2026-12-03"
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "3 Dec 2026",
+      "phase": "world",
+      "title": "Feijóo and Abascal meet and set up a team to negotiate a government",
+      "summary": "PP leader Alberto Núñez Feijóo and Vox leader Santiago Abascal met in a Madrid hotel on 2 December, the parties said in separate statements on 3 December, per AFP and The Olive Press. They agreed to set up a small negotiating team, working \"with the best of intentions and with the aim of giving Spain a stable government as soon as possible\". They did not say whether they want a formal coalition or a support deal. Both parties said any agreement would be published, with \"no hidden clauses\", per The Olive Press. Abascal said Vox's support depends on the PP adopting its main policies, including deporting migrants who are in Spain illegally. The PP has said any deal must respect the constitution and EU obligations. An investiture vote is expected in January, El País reports, per The Olive Press.",
+      "status": "Confirmed · PP, Vox",
+      "differs": "AFP and The Olive Press give the PP 132 seats and Vox 52 (184 together); Reuters' provisional count gave the PP 135.",
+      "sources": [
+        {
+          "name": "AFP via Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/spanish-far-begin-talks-form-122516841.html",
+          "primary": true
+        },
+        {
+          "name": "The Olive Press",
+          "url": "https://www.theolivepress.es/spain-news/2026/12/03/feijoo-abascal-pp-vox-coalition-deal/"
+        }
+      ],
+      "added": "2026-12-04"
     }
   ]
 }

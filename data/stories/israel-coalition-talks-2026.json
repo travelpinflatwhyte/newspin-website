@@ -13,17 +13,17 @@
   "dek": "Netanyahu's bloc lost its majority on 27 October. His rival Gadi Eisenkot has until early December to build a coalition, and talks on a unity deal have failed.",
   "seoTitle": "Israel coalition talks 2026: Eisenkot vs Netanyahu",
   "importance": 3,
-  "status": "Bennett rules out Joint List-backed government; mandate ends 6 Dec",
+  "status": "Bennett's MKs split from him; UTJ rabbis weigh draft deal",
   "tone": "hot",
   "big": "48",
   "delta": "seats signed up, 61 needed",
   "deltaTone": "neutral",
-  "bigLabel": "Seats held by Eisenkot's Yashar and the three parties that have signed coalition deals with it, of 120 in the Knesset (CBS, Al Jazeera). 61 are needed for a majority; he may seek a minority government with outside backing.",
-  "updated": "2026-12-03",
+  "bigLabel": "Seats held by Eisenkot's Yashar and the three parties that have signed coalition deals with it, of 120 in the Knesset (CBS, Al Jazeera). 61 are needed for a majority. After Bennett's six MKs broke with him on 3 December, the Times of Israel counts 47 without Bennett.",
+  "updated": "2026-12-04",
   "glance": {
     "what": "Israel voted on 27 October. Neither Benjamin Netanyahu's bloc nor that of his rival Gadi Eisenkot won the 61 seats needed for a majority. On 8 November President Herzog asked Eisenkot to form a government. Unity talks with Netanyahu failed on 29 November, and on 1 December Eisenkot signed a deal with Naftali Bennett, giving his four-party bloc 48 seats.",
     "why": "Israel and the US attacked Iran on 28 February (AP), starting the war that has disrupted oil shipping and pushed up fuel prices worldwide. A change of prime minister after Netanyahu's long time in office could shift Israel's approach to Iran, Gaza and the US.",
-    "next": "Eisenkot's deadline to form a government is 6 December. President Herzog can extend it by 14 days, and UTJ has urged Eisenkot to ask for that, per the Times of Israel. A minority government would need more yes than no votes in a Knesset confidence vote."
+    "next": "Eisenkot's deadline to form a government is 6 December; President Herzog can extend it by 14 days. A draft deal with United Torah Judaism (UTJ) on military service for ultra-Orthodox men awaits approval by UTJ's rabbis, and Ra'am says a government could be formed soon. A minority government would need more yes than no votes in a Knesset confidence vote."
   },
   "keyNumbers": [
     {
@@ -56,7 +56,7 @@
       "text": "Eisenkot's mandate ends unless extended (CBS, Al Jazeera, Times of Israel; AP earlier said 4 Dec)"
     }
   ],
-  "next": "Whether Eisenkot reaches deals with United Torah Judaism and Ra'am, or asks for a 14-day extension, before his mandate ends on 6 December.",
+  "next": "Whether UTJ's rabbis approve the draft deal on military service, whether Ra'am joins, and whether Eisenkot tells President Herzog he can form a government or asks for a 14-day extension before 6 December.",
   "links": [
     "west-asia-oil"
   ],
@@ -312,6 +312,49 @@
         }
       ],
       "added": "2026-12-03"
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "3 Dec 2026",
+      "phase": "world",
+      "title": "Bennett's six MKs break with him to deal directly with Eisenkot; Yashar and UTJ negotiators agree a draft on military service",
+      "summary": "All six other members of the Knesset from Naftali Bennett's B'Yachad party said on 3 December that they would negotiate on their own with Gadi Eisenkot's Yashar party to form an Eisenkot-led government, per the Times of Israel and World Israel News. They said they were \"elected with the votes of a public that seeks change\". Bennett, now without a faction, wrote \"I'm staying\" and denied he was leaving politics. Ynet reports he told Eisenkot's bloc privately he would not vote against the new government. The same day, negotiators for Yashar and United Torah Judaism (UTJ) reached a draft deal on military service for ultra-Orthodox men after overnight talks, a senior UTJ source told the Jerusalem Post; UTJ's rabbis must still approve it, and they rejected similar drafts twice before. Ra'am, an Arab-led party, said a government could be formed \"in a short time\". Eisenkot's mandate ends on 6 December; he can ask President Herzog for up to 14 more days.",
+      "status": "Stated · B'Yachad MKs, Bennett; Reported · UTJ source (draft deal)",
+      "differs": "The Times of Israel puts Eisenkot's bloc at 47 seats without Bennett; World Israel News and Ynet still count the four signed lists as 48.",
+      "numbers": [
+        {
+          "k": "B'Yachad MKs breaking with Bennett",
+          "v": "6"
+        },
+        {
+          "k": "UTJ seats",
+          "v": "7"
+        },
+        {
+          "k": "Ra'am seats",
+          "v": "8"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/bennett-dumped-by-his-own-faction-after-upending-eisenkots-bid-for-government/",
+          "primary": true
+        },
+        {
+          "name": "Jerusalem Post",
+          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916969"
+        },
+        {
+          "name": "World Israel News",
+          "url": "https://worldisraelnews.com/bennetts-entire-party-rebels-against-him-as-eisenkots-deadline-looms/"
+        },
+        {
+          "name": "Ynet",
+          "url": "https://www.ynetnews.com/article/bk11ylc0jmg"
+        }
+      ],
+      "added": "2026-12-04"
     }
   ]
 }

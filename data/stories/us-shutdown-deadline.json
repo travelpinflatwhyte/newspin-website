@@ -14,17 +14,17 @@
  "dek": "Three US shutdowns in a year, a stopgap that runs out on 11 December, and a fight over money for the Iran war.",
  "seoTitle": "US government shutdown deadline: 11 Dec timeline",
  "importance": 3,
- "status": "Funded to 11 Dec; Iran limits in talks",
+ "status": "Funded to 11 Dec; Iran deal 'a work in progress'",
  "tone": "live",
  "big": "11 Dec",
  "delta": "funding runs out",
  "deltaTone": "neutral",
  "bigLabel": "Current US government funding ends at 11:59 pm US Eastern time on 11 December (10:29 am IST on 12 December) unless Congress passes a new law.",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "glance": {
   "what": "Most of the US government is funded by a stopgap law that runs out on 11 December. In the past year the US has had a 43-day full shutdown and a record 76-day shutdown of Homeland Security.",
   "why": "In a shutdown, unfunded agencies stop non-essential work and many federal workers go unpaid, including air traffic controllers and airport screeners, which has meant flight cuts and long security queues before.",
-  "next": "Congress must pass another stopgap or full-year spending bills by 11 December. On 1 December three Democratic senators proposed barring money for military action against Iran without approval from Congress; Senate Majority Leader John Thune said Republicans are \"looking at it\". A stopgap needs 60 Senate votes. The new Congress meets in January."
+  "next": "Congress must pass another stopgap or full-year spending bills by 11 December. Democrats want limits on money for offensive operations against Iran without approval from Congress; Senate leaders are working on a deal that pairs limits with some war funding, and Majority Leader John Thune says text is needed by the weekend. A stopgap needs 60 Senate votes. The new Congress meets in January."
  },
  "keyNumbers": [
   {
@@ -62,7 +62,7 @@
    "text": "New Congress meets"
   }
  ],
- "next": "Whether the Senate agrees a stopgap, and for how long, before funding runs out on 11 December; whether Republicans accept a version of the Democrats' Iran war amendment.",
+ "next": "Whether bill text is released by the weekend of 5–6 December; whether the stopgap runs to March or only a week; whether it includes limits on Iran war funding. Funding runs out on 11 December.",
  "links": [
   "us-midterms-2026",
   "west-asia-oil",
@@ -365,6 +365,32 @@
     }
    ],
    "added": "2026-12-03"
+  },
+  {
+   "date": "2026-12-03",
+   "dateLabel": "3 Dec 2026",
+   "phase": "policy",
+   "title": "Thune moves a placeholder funding bill and says text is needed by the weekend; Iran deal 'a work in progress'",
+   "summary": "Senate Majority Leader John Thune said negotiators need to release bill text this weekend to hold votes before funding runs out on 11 December, per Newsmax and The Washington Sun. He called the deal, which would pair limits on US military operations against Iran with more money for the Pentagon, \"a work in progress\". On 3 December Thune moved to advance a placeholder bill to carry whatever deal emerges, and suggested adding the defence policy bill (NDAA) and the farm bill, Newsmax reports, citing The Hill. How much new defence money Democrats would approve is not settled; \"We've got some serious needs in defense,\" Thune said. Senator Tim Kaine expects the Iran part could be finished this weekend, and Senator Tammy Duckworth said the sides are not \"that far apart\". Republican leaders are weighing a one-week stopgap as a fallback, and most lawmakers reportedly prefer a bill that runs to March, per The Washington Sun. House Speaker Mike Johnson said the House is waiting for the Senate.",
+   "status": "Stated · Thune, senators; Reported · Newsmax, The Washington Sun",
+   "numbers": [
+    {
+     "k": "Funding runs out",
+     "v": "11 Dec"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Newsmax via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/thune-funding-text-needed-weekend-204954255.html",
+     "primary": true
+    },
+    {
+     "name": "The Washington Sun",
+     "url": "https://www.washingtonsun.com/congress/senate-leaders-government-funding-shutdown-weeklong-stopgap-iran-war"
+    }
+   ],
+   "added": "2026-12-04"
   }
  ]
 }

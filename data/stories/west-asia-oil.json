@@ -13,22 +13,22 @@
   "dek": "How the US–Iran conflict disrupted the world’s most important oil route, and why it matters so much to India.",
   "seoTitle": "Strait of Hormuz crisis 2026: oil and India",
   "importance": 4,
-  "status": "Trump says no deal needed with Iran; Brent at $95",
+  "status": "Oil slips about 2% on US stockpiles; UN warns over Hormuz",
   "tone": "live",
-  "big": "$94.79",
-  "delta": "▲ 4.8% on 1 Dec",
-  "bigLabel": "Settlement of the February Brent contract, now the front month, on 1 Dec, up $4.35 (Oklahoma Energy Today, US News America). Reports tied the jump to Iranian claims, unconfirmed, of more tankers hitting mines near Hormuz.",
-  "updated": "2026-12-03",
+  "big": "≈ $93",
+  "delta": "▼ about 2% on 3 Dec",
+  "bigLabel": "Brent during trading on 3 Dec, down about 2.2% as US stockpiles grew (OilPrice.com $93.24; Business AM $93.18). No settlement figure was found; Brent settled at $95.33 on 2 Dec.",
+  "updated": "2026-12-04",
   "glance": {
     "what": "Since the war began, shipping through the Strait of Hormuz has been disrupted. Brent peaked near $118 in late October, then fell sharply in November as Qatar mediated talks between Iran and the US, before rebounding on fresh attacks.",
     "why": "India imports most of its crude oil, and a large share of its oil, LNG and almost all its LPG has passed through Hormuz. The government says it absorbed ₹43 of a needed ₹50-a-litre diesel increase.",
-    "next": "Brent fell just under 19% in November, its first monthly fall since June, then jumped nearly 5% on 1 December after Iran's Revolutionary Guards claimed more tankers hit mines near Hormuz (unconfirmed). The US says the main shipping lanes are clear of mines. Iran says it will keep restricting the strait until the US accepts its terms; Qatar says contacts continue to revive talks. OPEC+ put off decisions on later 2027 quotas to 6 June 2027."
+    "next": "Brent fell just under 19% in November, its first monthly fall since June, then jumped nearly 5% on 1 December after Iran's Revolutionary Guards claimed more tankers hit mines near Hormuz (unconfirmed). It fell about 2% on 3 December as US stockpiles grew. The US says the main shipping lanes are clear of mines. Iran says it will keep restricting the strait until the US accepts its terms; Qatar says contacts continue to revive talks. OPEC+ put off decisions on later 2027 quotas to 6 June 2027."
   },
   "keyNumbers": [
     {
-      "label": "Brent, 1 Dec",
-      "value": "$94.79",
-      "note": "Feb contract, +4.8%",
+      "label": "Brent, 3 Dec",
+      "value": "≈ $93",
+      "note": "during trading, −2.2%",
       "hot": true
     },
     {
@@ -1439,6 +1439,57 @@
         }
       ],
       "added": "2026-12-03"
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "3 Dec 2026",
+      "phase": "market",
+      "title": "Oil falls about 2% as US stockpiles grow; UN chief warns Hormuz disruption could fuel insecurity",
+      "summary": "Oil prices fell about 2% on 3 December as US crude stocks rose for a fourth week, per OilPrice.com. US government data showed stocks up 3.3 million barrels in the week to 27 November and US output at a record for a sixth week. Brent traded at about $93.2 a barrel, down about 2.2%, per OilPrice.com and Business AM. US crude ended the day at about $84.25, down 3.15%, per Vista Partners. Iran's Revolutionary Guards navy said a tanker exploded after hitting a sea mine on a route it considers unauthorised, per Business AM; there was no independent confirmation. At the UN, Secretary-General António Guterres said: \"Navigational rights and freedoms must be fully restored and fully respected.\" He warned the disruption \"could aggravate social tensions and sow the seeds for further insecurity\", per The National. The International Maritime Organization has confirmed 150 attacks on commercial ships in the Middle East this year, killing at least 26 seafarers. A US Central Command spokesman said US forces were ready if Iran tried to break the US naval blockade, per Gulf News.",
+      "status": "Market data; Stated · Guterres; Allegation · Iran's Revolutionary Guards (mine strike)",
+      "numbers": [
+        {
+          "k": "Brent, during trading",
+          "v": "≈ $93.2 (−2.2%)"
+        },
+        {
+          "k": "US crude close",
+          "v": "$84.25 (−3.15%)"
+        },
+        {
+          "k": "US crude stocks",
+          "v": "+3.3m barrels"
+        },
+        {
+          "k": "Ship attacks this year (IMO)",
+          "v": "150"
+        }
+      ],
+      "differs": "No Brent settlement price was found. OilPrice.com gives Brent at $93.24 (−2.19%) late morning in Europe and Business AM $93.18 (−2.26%); Matrix News, earlier in the day, gave $94.36. US crude's close is $84.25 per Vista Partners and $84.23 per The Company Chronicle.",
+      "sources": [
+        {
+          "name": "OilPrice.com (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/energy/articles/oil-falls-more-2-u-142021455.html",
+          "primary": true
+        },
+        {
+          "name": "Business AM",
+          "url": "https://businessamlive.com/oil-loses-2-as-us-inventory-build-offsets-strait-of-hormuz-tensions/"
+        },
+        {
+          "name": "Vista Partners",
+          "url": "https://vistapglobal.com/stocks-traded-choppy-finish-mixed-as-encryption-fears-rattled-crypto-and-lifted-cybersecurity-daily-market-summary-for-thursday-december-3-2026-amd-amzn-ant-biib-crm-eprx-googl/"
+        },
+        {
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/news/2026/12/03/hormuz-shipping-iran-un/"
+        },
+        {
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/world/mena/us-challenges-iran-over-hormuz-blockade-i-like-to-see-them-try-1.500769443"
+        }
+      ],
+      "added": "2026-12-04"
     }
   ],
   "deltaTone": "neutral"

@@ -14,12 +14,12 @@
   "dek": "US-brokered talks resumed in November and agreed a prisoner swap. Since then Ukraine has hit the Crimean bridge and Russia has kept striking Kyiv and the grid.",
   "seoTitle": "Russia–Ukraine peace talks 2026: timeline",
   "importance": 4,
-  "status": "Talks stalled; deadly strikes on Kharkiv and Kyiv; prisoner swap disputed",
+  "status": "Talks stalled; third day of deadly daytime strikes",
   "tone": "live",
   "big": "1,000+",
   "delta": "prisoners per side",
   "bigLabel": "Size of the prisoner exchange agreed in Abu Dhabi on 11 Nov, per a Russian general quoted by TASS. Kyiv says the first prisoners could return in late November or early December; the final number is not set.",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "glance": {
     "what": "The US brokered three-way talks with Russia and Ukraine in Abu Dhabi in January and February 2026, then they stalled for nine months. They resumed on 10–11 November and agreed a large prisoner exchange, but not the main dispute: Russia wants all of Ukraine's Donbas region. In the week after, Ukraine struck the bridge linking Russia to occupied Crimea three times. On 20 November Russia hit three bridges in Kyiv; Ukraine said eight people were killed.",
     "why": "It is Europe's largest war since 1945. Its course affects energy and food prices, sanctions on Russia (including on the oil India buys) and European security.",
@@ -858,6 +858,37 @@
         }
       ],
       "added": "2026-12-03"
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "3 Dec 2026",
+      "phase": "world",
+      "title": "Missile hits a Kyiv shopping centre on a third straight day of daytime strikes",
+      "summary": "A Russian missile hit a shopping centre in Kyiv's Obolon district on 3 December, killing four people, per AP and Al Jazeera. Ukraine's interior ministry raised the death toll from the 2 December attacks to 24, and at least 33 civilians were killed over three days, per AP. Ukraine's National Opera suspended work after its building was damaged; the German embassy and the British ambassador's residence were also lightly damaged this week, per Al Jazeera. Germany's foreign minister Johann Wadephul said: \"This shows the duplicity with which Putin acts.\" Russia's defence ministry said it shot down 918 Ukrainian drones overnight, and Ukraine said it hit the Taneco oil refinery in Tatarstan. AP says Moscow says it remains engaged in the US-led talks; no date for a new round has been set.",
+      "status": "Reported · AP, Al Jazeera",
+      "differs": "Injured at the mall: 7 per Kyiv's military administration (AP); 20 taken to hospital per Mayor Vitali Klitschko (Al Jazeera). The day's toll across Ukraine is 5 per AP.",
+      "numbers": [
+        {
+          "k": "Killed at Kyiv mall",
+          "v": "4"
+        },
+        {
+          "k": "Civilians killed, 1–3 Dec",
+          "v": "at least 33"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AP via News4Jax",
+          "url": "https://www.news4jax.com/business/2026/12/03/a-third-straight-day-of-russian-daylight-strikes-kills-4-in-kyiv/",
+          "primary": true
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre"
+        }
+      ],
+      "added": "2026-12-04"
     }
   ]
 }

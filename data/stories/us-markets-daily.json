@@ -10,48 +10,48 @@
   "dek": "How the S&P 500, Dow and Nasdaq opened and closed each trading day, the gap at the open, and the reasons reporters gave. Dates are US dates; the close comes at 2:30 am IST.",
   "seoTitle": "S&P 500, Dow and Nasdaq today: open, close and gap, day by day",
   "importance": 4,
-  "status": "Dow up for a seventh day; chip shares pull the Nasdaq down 0.45%",
+  "status": "Dow's seven-day run ends; S&P 500 edges up 0.06% as bitcoin slides",
   "tone": "live",
-  "big": "7,401.26",
-  "delta": "▼ 0.04%",
-  "bigLabel": "S&P 500 close on Wednesday 2 Dec (US time), per N Globe and ad-hoc-news",
-  "updated": "2026-12-03",
+  "big": "7,405.98",
+  "delta": "▲ 0.06%",
+  "bigLabel": "S&P 500 close on Thursday 3 Dec (US time), per AP, Vista Partners and Yahoo Finance",
+  "updated": "2026-12-04",
   "market": {
     "index": "S&P 500",
     "second": "Dow and Nasdaq",
     "tz": "US time; closes 2:30 am IST"
   },
   "glance": {
-    "what": "The S&P 500 slipped 0.04% to 7,401.26 on Wednesday 2 December. The Dow rose 0.63% to 51,257.32, its seventh straight gain, while the Nasdaq fell 0.45% as chip shares, led by Nvidia, dropped. Investors moved into health care, consumer staples and utilities. The 10-year Treasury yield stayed above 5%.",
+    "what": "The S&P 500 rose 0.06% to 7,405.98 on Thursday 3 December after an early fall. The Dow fell 0.20%, ending a seven-day winning run, and the Nasdaq rose 0.34% as chip shares recovered. A US security agency's warning about encryption sent bitcoin down to its lowest in about two years and lifted cybersecurity shares. The 10-year Treasury yield stayed near 5.08%.",
     "why": "Doubts about AI spending, new US tariff proposals and expectations of a Fed rate rise in December are weighing on tech shares. Big US moves often set the tone for Indian markets the next trading day.",
-    "next": "Huang testifies in public to the Senate Banking Committee on Thursday 3 December. November jobs data is due on Friday 4 December, and traders expect the Fed to raise rates at its meeting on 9 December."
+    "next": "The November jobs report is due on Friday 4 December, and traders expect the Fed to raise rates at its meeting on 9 December."
   },
   "keyNumbers": [
     {
-      "label": "S&P 500, 2 Dec",
-      "value": "7,401.26",
-      "note": "−0.04%",
+      "label": "S&P 500, 3 Dec",
+      "value": "7,405.98",
+      "note": "+0.06%",
       "hot": true
     },
     {
       "label": "Dow",
-      "value": "51,257.32",
-      "note": "+0.63%"
+      "value": "51,156.87",
+      "note": "−0.20%"
     },
     {
       "label": "Nasdaq",
-      "value": "24,689.01",
-      "note": "−0.45%"
+      "value": "24,773.02",
+      "note": "+0.34%"
     },
     {
       "label": "10-year yield",
       "value": "≈5.08%",
-      "note": "N Globe; Investrade 5.076%"
+      "note": "Vista Partners, The Company Chronicle"
     }
   ],
   "forYou": "Indian IT companies earn much of their money in the US, and foreign investors move money between the two markets, so a sharp Wall Street fall often shows up in Indian shares the next morning. This is information, not investment advice.",
   "upcoming": [],
-  "next": "Next session: Thursday 3 December, with Huang's Senate hearing. US jobs data on Friday 4 December, then the Fed's meeting on 9 December, where most traders expect a rate rise.",
+  "next": "Next session: Friday 4 December, with the November jobs report. Then the Fed's meeting on 9 December, where most traders expect a rate rise.",
   "links": [
     "india-markets-daily",
     "nvidia-huang-investigation",
@@ -868,6 +868,62 @@
       ],
       "link": "nvidia-huang-investigation",
       "added": "2026-12-03"
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "3 Dec 2026",
+      "phase": "market",
+      "title": "Dow's winning run ends as encryption warning hits bitcoin and lifts cybersecurity shares",
+      "summary": "The S&P 500 rose 0.06% to 7,405.98 on Thursday after being down 0.8% earlier in the day, per AP (via The Library), Vista Partners and Yahoo Finance. The Dow fell 0.20% to 51,156.87, ending a seven-day winning run, while the Nasdaq rose 0.34% to 24,773.02. On Wednesday the US National Security Agency urged a faster move to encryption that can resist future computers, citing advances in AI. Bitcoin fell about 10% to 12% to around $52,000, its lowest in about two years, and shares of crypto companies fell. Cybersecurity shares jumped: CrowdStrike, Palo Alto Networks and Zscaler each rose about 14%, per The Company Chronicle. A chip-share index rose 3.90% after Wednesday's fall, with AMD up 7.1%. Nvidia fell 0.76% to $150.57 as its CEO Jensen Huang testified to the Senate Banking Committee; he said \"computers are being smuggled with our chips in them\", per Yahoo Finance. Salesforce fell 4.93% after a revenue outlook below forecasts. US crude fell about 3% to $84.25 a barrel as US stockpiles rose. First-time jobless claims fell to 181,000, per Vista Partners. Reports did not give opening levels, so this day has no gap figure.",
+      "status": "Market data · AP (via The Library), Vista Partners, Yahoo Finance, The Company Chronicle",
+      "numbers": [
+        {
+          "k": "S&P 500",
+          "v": "7,405.98 (+4.72, +0.06%)"
+        },
+        {
+          "k": "Dow",
+          "v": "51,156.87 (−100.45, −0.20%)"
+        },
+        {
+          "k": "Nasdaq",
+          "v": "24,773.02 (+84.01, +0.34%)"
+        },
+        {
+          "k": "10-year yield",
+          "v": "≈5.08%"
+        },
+        {
+          "k": "US crude",
+          "v": "$84.25 (−3.15%)"
+        },
+        {
+          "k": "Bitcoin",
+          "v": "≈ $52,000"
+        }
+      ],
+      "differs": "Bitcoin's fall is given as 11.96% to $52,021 (Vista Partners), about 10% to near $53,000 (The Library) and about 8.6% to around $53,800 on Yahoo's daily data (The Company Chronicle). US crude's close is $84.25 per Vista Partners and $84.23 per The Company Chronicle. The cybersecurity gains are given as 7% to 10% early in the day by Yahoo Finance and about 13% to 14% at the close by The Company Chronicle and The Library.",
+      "sources": [
+        {
+          "name": "The Library (citing AP)",
+          "url": "https://thelibraryestate.com/united-states-markets-closing-report-cybersecurity-stocks-surge-as-dow-streak-ends-dec-3-2026/",
+          "primary": true
+        },
+        {
+          "name": "Vista Partners",
+          "url": "https://vistapglobal.com/stocks-traded-choppy-finish-mixed-as-encryption-fears-rattled-crypto-and-lifted-cybersecurity-daily-market-summary-for-thursday-december-3-2026-amd-amzn-ant-biib-crm-eprx-googl/"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+        },
+        {
+          "name": "The Company Chronicle",
+          "url": "https://thecompanychronicle.com/story/stocks-close-chips-rebound-4-percent-cybersecurity-stocks-jump-bitcoin-sinks-december-3-2026"
+        }
+      ],
+      "link": "nvidia-huang-investigation",
+      "added": "2026-12-04"
     }
   ]
 }

@@ -20,7 +20,7 @@
  "delta": "proposed Lok Sabha maximum",
  "deltaTone": "neutral",
  "bigLabel": "Proposed maximum size of the Lok Sabha under the Constitution (132nd Amendment) Bill, up from the current limit of 550 (The Wire). The Lok Sabha has 543 seats now.",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "glance": {
   "what": "Parliament has passed bills that would raise every state's number of Lok Sabha and assembly seats by 50% and bring in seats reserved for women. The Lok Sabha voted 363 to 166 on 1 December and the Rajya Sabha 177 to 65 on 3 December, both above the two-thirds needed. A similar package failed on 17 April 2026, 298 to 230.",
   "why": "Delimitation decides how many MPs and MLAs each state gets and where constituency lines fall. Since 1976 each state's share of Lok Sabha seats has been frozen on 1971 population figures. Southern states, whose populations grew more slowly, have feared losing seats to northern states if seats were redrawn by today's population. Raising every state's seats by the same proportion keeps each state's share as it is. The bills would also bring in the one-third quota for women passed in 2023.",
@@ -558,6 +558,26 @@
     }
    ],
    "added": "2026-12-03"
+  },
+  {
+   "date": "2026-12-03",
+   "dateLabel": "3 Dec 2026",
+   "phase": "politics",
+   "title": "Stalin defends DMK's vote for the bills after Rahul Gandhi criticises allies",
+   "summary": "Congress leader Rahul Gandhi called cross-voting by allies of the opposition INDIA bloc \"a completely disgraceful act\" at a press conference, per ANI, and India TV reports he said he was \"hurt\" by the DMK's decision. DMK chief and Tamil Nadu Chief Minister M.K. Stalin replied on X: \"We have only supported a Bill that incorporated our demands and have not extended any political support to the BJP.\" He asked why the DMK should back the Congress's call for delimitation based on the 2027 Census, \"which could seriously undermine our political representation\". The DMK voted for the bills in the Rajya Sabha on 3 December.",
+   "status": "Stated · Rahul Gandhi, M.K. Stalin",
+   "sources": [
+    {
+     "name": "ANI via Asianet Newsable",
+     "url": "https://newsable.asianetnews.com/india/dmk-chief-stalin-defends-delimitation-bill-support-against-criticism-articleshow-e2ia0e8",
+     "primary": true
+    },
+    {
+     "name": "India TV",
+     "url": "https://www.indiatvnews.com/tamil-nadu/chennai-sad-and-shameful-stalin-calls-out-congress-political-gains-irony-as-rahul-slams-dmk-over-delimitation-bill-2026-12-03-1061019"
+    }
+   ],
+   "added": "2026-12-04"
   }
  ]
 }

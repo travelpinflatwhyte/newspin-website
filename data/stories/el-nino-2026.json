@@ -1,0 +1,155 @@
+{
+  "slug": "el-nino-2026",
+  "short": "El Niño",
+  "category": "World",
+  "regions": [
+    "World",
+    "India"
+  ],
+  "title": "El Niño 2026: the strongest on record, and what it means for weather worldwide",
+  "dek": "A Pacific warming that weakened India's monsoon is now the strongest El Niño since records began in 1950, the UN weather agency says, and will last into 2027.",
+  "seoTitle": "El Niño 2026: record strength, timeline",
+  "importance": 4,
+  "status": "Record strength · lasts into 2027",
+  "tone": "hot",
+  "big": "≈100%",
+  "delta": "chance it lasts to March 2027",
+  "deltaTone": "neutral",
+  "bigLabel": "The World Meteorological Organization's forecast, 3 Dec 2026, that El Niño conditions continue through March 2027",
+  "updated": "2026-12-04",
+  "glance": {
+    "what": "El Niño is a natural warming of the surface of the central and eastern Pacific Ocean that shifts rain and heat around the world. The US weather agency NOAA declared one in June 2026. On 3 December the World Meteorological Organization (WMO) said it is the strongest since modern records began in 1950, and that it will almost certainly last until at least March 2027.",
+    "why": "El Niño years tend to bring drought to some regions and floods to others, and push up global temperatures. India's 2026 monsoon ended 12.6% below normal, its weakest since 2015. Peru and Ecuador have declared emergencies over heavy rain and floods.",
+    "next": "The WMO expects El Niño to peak in December–January and its effects to be felt well into 2027. NOAA, whose own analysis does not yet call the event a record, is due to publish its next monthly update."
+  },
+  "keyNumbers": [
+    {
+      "label": "Chance it lasts to March 2027",
+      "value": "≈100%",
+      "note": "WMO, 3 Dec",
+      "hot": true
+    },
+    {
+      "label": "Pacific warmth forecast",
+      "value": "+3.6°C",
+      "note": "Dec–Feb average above normal, WMO"
+    },
+    {
+      "label": "India's 2026 monsoon",
+      "value": "12.6% below normal",
+      "note": "IMD, weakest since 2015"
+    },
+    {
+      "label": "Records go back to",
+      "value": "1950",
+      "note": "WMO"
+    }
+  ],
+  "forYou": "El Niño does not cause any one storm or dry spell, but it makes some more likely. In India, the weak 2026 monsoon hit farms in the east, north-east and south hardest, and the finance ministry has named a possible strong El Niño as a risk to prices. Around the world, the WMO expects warmer than normal weather on almost all land from December to February.",
+  "upcoming": [],
+  "next": "El Niño's peak, expected in December–January (WMO); NOAA's next monthly update; effects on weather into 2027.",
+  "links": [
+    "inflation-2026",
+    "cop31-climate-talks"
+  ],
+  "events": [
+    {
+      "date": "2026-06-11",
+      "dateLabel": "11 Jun 2026",
+      "phase": "data",
+      "key": true,
+      "title": "US weather agency declares El Niño",
+      "summary": "The US National Oceanic and Atmospheric Administration (NOAA) issued an El Niño Advisory, saying El Niño conditions are present in the tropical Pacific and expected to strengthen. It gave a 63% chance of a very strong event between November 2026 and January 2027, per ABC News. The UK's Met Office said El Niño raises the risk of drier conditions in parts of Indonesia, Australia, India and South America.",
+      "status": "Official data · NOAA",
+      "numbers": [
+        {
+          "k": "Chance of a very strong event, Nov–Jan",
+          "v": "63%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/US/el-nino-returns-intensify-strong-event-year-noaa/story?id=133777735",
+          "primary": true
+        },
+        {
+          "name": "Met Office",
+          "url": "https://www.metoffice.gov.uk/blog/2026/el-nino-declared-for-2026-as-pacific-warms"
+        }
+      ],
+      "added": "2026-12-04"
+    },
+    {
+      "date": "2026-09-30",
+      "dateLabel": "30 Sep 2026",
+      "phase": "data",
+      "title": "India's monsoon ends 12.6% below normal, the weakest since 2015",
+      "summary": "The India Meteorological Department's (IMD) end-of-season figures show 759.4 mm of rain from June to September, against a normal of 868.6 mm. That is 12.6% short and the weakest monsoon since 2015, also a strong El Niño year. East and north-east India and the south were hit hardest, at about a quarter below normal; 17 of 36 weather subdivisions were deficient. Both reports link the shortfall to El Niño.",
+      "status": "Official data · IMD",
+      "numbers": [
+        {
+          "k": "Monsoon rain",
+          "v": "759.4 mm vs 868.6 mm normal"
+        },
+        {
+          "k": "Shortfall",
+          "v": "12.6%"
+        }
+      ],
+      "differs": "Tech Times gives the total as 759 mm and the shortfall as about 13%, rounding the same IMD figures.",
+      "sources": [
+        {
+          "name": "The Pioneer",
+          "url": "https://dailypioneer.com/india/why-this-el-nino-has-hit-indias-monsoon-so-hard",
+          "primary": true
+        },
+        {
+          "name": "Tech Times",
+          "url": "https://www.techtimes.com/articles/328334/20260930/india-monsoon-2026-ends-worst-deficit-over-decade-imd-confirms.htm"
+        }
+      ],
+      "added": "2026-12-04"
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "3 Dec 2026",
+      "phase": "data",
+      "key": true,
+      "title": "UN weather agency says this El Niño is the strongest on record",
+      "summary": "The World Meteorological Organization (WMO) said the current El Niño is the strongest since modern records began in 1950, and put the chance that it lasts through March 2027 at nearly 100%. It forecasts Pacific surface waters to average a record 3.6°C above normal from December to February, with a peak in December–January. It expects warmer than normal weather on almost all land, wetter conditions in parts of East Africa and drier ones in southern Africa and South-east Asia. Peru and Ecuador have declared emergencies over heavy rain and floods. UN Secretary-General António Guterres said it is \"turning an already overheated world into a planetary pressure cooker\".",
+      "status": "Official data · WMO",
+      "numbers": [
+        {
+          "k": "Chance it lasts to March 2027",
+          "v": "nearly 100%"
+        },
+        {
+          "k": "Chance it lasts to May 2027",
+          "v": "80%"
+        },
+        {
+          "k": "Forecast Pacific warmth, Dec–Feb",
+          "v": "+3.6°C"
+        }
+      ],
+      "differs": "ABC News reports that NOAA's latest analysis does not yet rank the event as a record; NOAA's next monthly update was due the following week.",
+      "sources": [
+        {
+          "name": "WMO",
+          "url": "https://wmo.int/news/media-centre/record-breaking-el-nino-set-continue-until-least-march-2027",
+          "primary": true
+        },
+        {
+          "name": "ABC News via Yahoo",
+          "url": "https://www.yahoo.com/news/science/articles/el-nino-reaches-record-strength-070133817.html"
+        },
+        {
+          "name": "USA Today via Yahoo",
+          "url": "https://www.yahoo.com/news/science/articles/el-ni-o-now-strongest-143733255.html"
+        }
+      ],
+      "added": "2026-12-04"
+    }
+  ]
+}

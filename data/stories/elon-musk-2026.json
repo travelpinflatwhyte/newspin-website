@@ -19,17 +19,17 @@
  "dek": "Musk runs Tesla and SpaceX, which now owns xAI and X. His year: a record share sale, a lost OpenAI case, merger talks and new lawsuits.",
  "seoTitle": "Elon Musk in 2026: timeline",
  "importance": 4,
- "status": "Tesla vote 3 Dec · merger talks",
+ "status": "Re-elected to Tesla board · merger talks",
  "tone": "hot",
  "big": "$820bn",
  "delta": "▼ from $1.33tn peak (16 Jun)",
  "deltaTone": "neutral",
  "bigLabel": "Musk's net worth on the Bloomberg Billionaires Index, as reported on 26 Nov 2026. About $650 billion of it is SpaceX stock.",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "glance": {
   "what": "Elon Musk is chief executive of Tesla and of SpaceX, which bought his AI company xAI (and with it X, formerly Twitter) in February and listed on Nasdaq in June. The listing briefly made him the first person worth $1 trillion. Tesla and SpaceX have set up committees of independent directors to study merging the two companies.",
   "why": "His companies build rockets, satellite internet, electric cars and AI. He was the biggest known donor in the 2026 US midterm elections, and his decisions on Starlink have affected Ukraine's front line and the satellite internet market in India.",
-  "next": "Tesla's annual meeting on 3 December (US time), where Musk is up for re-election to the board. Bloomberg reported that a Tesla–SpaceX merger could be announced as soon as December or slip into 2027. Musk has said he will appeal the OpenAI verdict, and lawsuits by New Mexico, Virginia and Oregon over Grok images are at an early stage."
+  "next": "Tesla's chair says merger talks with SpaceX are making progress but there is no agreement yet; CNBC reports the companies are aiming to agree terms before Christmas. A deal would need the backing of at least half of all Tesla shares. Musk has said he will appeal the OpenAI verdict, and lawsuits by New Mexico, Virginia and Oregon over Grok images are at an early stage."
  },
  "keyNumbers": [
   {
@@ -56,14 +56,8 @@
  ],
  "forYou": "If you own Tesla or SpaceX shares, or a fund that holds them, a merger of the two would need the backing of at least half of all Tesla shares, not just of the votes cast. US children with an active Trump Account are due two SpaceX shares under the November pledge; no date has been set.",
  "links": [],
- "next": "Tesla annual meeting 3 Dec (US); possible Tesla–SpaceX merger announcement; Musk's planned OpenAI appeal; Grok lawsuits.",
- "upcoming": [
-  {
-   "date": "2026-12-03",
-   "label": "3 Dec (US)",
-   "text": "Tesla annual meeting at Giga Texas, 3 pm Central; Musk up for re-election to the board"
-  }
- ],
+ "next": "Tesla–SpaceX merger terms, which CNBC reports the companies want agreed before Christmas; Musk's planned OpenAI appeal; Grok lawsuits.",
+ "upcoming": [],
  "events": [
   {
    "date": "2002-03-01",
@@ -622,6 +616,36 @@
     }
    ],
    "added": "2026-12-03"
+  },
+  {
+   "date": "2026-12-03",
+   "dateLabel": "3 Dec 2026",
+   "phase": "leadership",
+   "title": "Re-elected to Tesla's board; Tesla's chair says there is no SpaceX deal yet",
+   "summary": "Tesla shareholders re-elected Musk, board chair Robyn Denholm and co-founder JB Straubel to the board for three more years at the annual meeting at Giga Texas, on preliminary results. No vote counts were given; proxy advisers ISS and Glass Lewis had recommended voting against Denholm. They also backed 2025 executive pay in a non-binding vote and kept PwC as auditor. Denholm, who leads Tesla's committee on a possible merger with SpaceX, said the two sides are \"making progress\" but have \"not yet reached agreement\", and Tesla \"cannot guarantee that we will\". Musk did not speak about the merger. The same day CNBC reported, citing people close to the talks, that the companies are aiming to agree terms before Christmas.",
+   "status": "Confirmed · Tesla (preliminary results); Reported · CNBC",
+   "numbers": [
+    {
+     "k": "Board term",
+     "v": "3 years"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/article/tesla-leaves-shareholders-in-the-dark-on-potential-spacex-merger-225848049.html",
+     "primary": true
+    },
+    {
+     "name": "Drive Tesla",
+     "url": "https://driveteslacanada.ca/news/tesla-shareholders-reelect-musk-denholm-straubel-board/"
+    },
+    {
+     "name": "StockAnalysis (CNBC report)",
+     "url": "https://stockanalysis.com/news/tesla-spacex-merger-terms-before-christmas/"
+    }
+   ],
+   "added": "2026-12-04"
   }
  ]
 }

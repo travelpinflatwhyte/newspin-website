@@ -16,21 +16,21 @@
   "dek": "From Claude 4 to the Mythos-class models, a pause under US export controls, and a Nasdaq listing on 19 November 2026.",
   "seoTitle": "Anthropic timeline 2025–2026: Claude models, IPO",
   "importance": 4,
-  "status": "Claude comes to customers' own data centres; shares at a record",
+  "status": "US urges quantum-safe encryption after AI discoveries; shares at a record",
   "tone": "hot",
-  "big": "$110.76",
-  "delta": "▲ 4.05% on 1 Dec",
-  "bigLabel": "Anthropic's closing share price on 1 Dec (US time), a record, per TokenPost; IPO price $83",
+  "big": "≈ $121",
+  "delta": "▲ ≈ 8% on 3 Dec",
+  "bigLabel": "Anthropic's share price at the end of trading on 3 Dec (US time), a record, per IndMoney; IPO price $83",
   "glance": {
     "what": "Anthropic released Claude 4 in May 2025, then a new top model every few months, adding a 'Mythos' tier above Opus in 2026. It filed publicly for an IPO in October and began marketing its shares on 10 November.",
     "why": "Claude is one of the leading AI assistants, especially for coding and business use, and Anthropic's listing is a test of how investors value AI labs.",
-    "next": "On 30 November Anthropic said it will delay pretraining its next model by at least six weeks, to January, for security and alignment work, and Amodei called for laws to slow the AI frontier. The same day it published four papers on the maths behind post-quantum encryption, after online rumours that AI had broken RSA; the papers do not involve RSA, and cryptographers called the attack they describe far from practical. Its shares rose 15.9% that day and another 4% on 1 December, to a record $110.76. On 1 December AWS said businesses can now run Claude in their own data centres. UK MPs have asked for the unredacted METR report by 4 December, Claude-made proofs of the Riemann Hypothesis and of the VP ≠ VNP conjecture await human checking, and share lock-ups start to lift on 15 December."
+    "next": "On 30 November Anthropic said it will delay pretraining its next model by at least six weeks, to January, for security and alignment work, and Amodei called for laws to slow the AI frontier. The same day it published four papers on the maths behind post-quantum encryption, after online rumours that AI had broken RSA; the papers do not involve RSA, and cryptographers called the attack they describe far from practical. Its shares rose 15.9% that day and another 4% on 1 December, to a record $110.76. On 1 December AWS said businesses can now run Claude in their own data centres. On 2 December US security agencies urged a faster move to quantum-safe encryption after unnamed AI firms disclosed new findings, and Anthropic joined seven companies backing the call; the New York Times reported that the NSA asked Anthropic and OpenAI to pause cryptography research. The shares rose about 8% to a record on 3 December. UK MPs have asked for the unredacted METR report by 4 December, Claude-made proofs of the Riemann Hypothesis and of the VP ≠ VNP conjecture await human checking, and share lock-ups start to lift on 15 December."
   },
   "keyNumbers": [
     {
-      "label": "Close, 1 Dec",
-      "value": "$110.76",
-      "note": "+4.05%; record; IPO price $83",
+      "label": "Price, 3 Dec",
+      "value": "≈ $121",
+      "note": "+≈ 8%; record; IPO price $83",
       "hot": true
     },
     {
@@ -55,9 +55,14 @@
       "date": "2026-12-04",
       "label": "4 Dec",
       "text": "Deadline for Anthropic's reply to the UK Commons committee on the METR report"
+    },
+    {
+      "date": "2026-12-21",
+      "label": "21 Dec",
+      "text": "Possible entry to the Nasdaq-100 index, per The Motley Fool (not confirmed by Nasdaq)"
     }
   ],
-  "next": "Anthropic's reply to UK MPs on the METR report, due 4 December; how the shares trade as insider selling limits start to lift on 15 December (per StockAnalysis); Anthropic's first filings as a listed company; human review of the Riemann and VP ≠ VNP proofs.",
+  "next": "Anthropic's reply to UK MPs on the METR report, due 4 December; whether it joins the Nasdaq-100 on 21 December; insider selling limits start to lift on 15 December (per StockAnalysis); human review of the Riemann and VP ≠ VNP proofs.",
   "links": [
     "ai-model-tracker",
     "openai-2026",
@@ -1117,7 +1122,99 @@
       ],
       "link": "us-markets-daily",
       "added": "2026-12-02"
+    },
+    {
+      "date": "2026-12-02",
+      "dateLabel": "2 Dec 2026",
+      "phase": "policy",
+      "title": "US security agencies urge a faster switch to quantum-safe encryption after AI firms' discoveries; Anthropic and seven others back the call",
+      "summary": "The NSA, the US cyber agency CISA and the Office of the National Cyber Director said AI companies had disclosed 'recent discoveries that impact the security of some cryptographic systems currently in use', but that these 'do not present an immediate and widespread threat'. The NSA told operators of the most sensitive government networks to 'immediately accelerate' their move to quantum-resistant ('post-quantum') encryption. The agencies did not say which companies or discoveries they meant. That evening Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle said in a joint statement that they 'strongly support' moving to the new post-quantum standards 'as soon as possible'. Bitcoin, which relies on similar maths, fell below $51,000 the next day, per Yahoo Finance. For ordinary users nothing changes yet: officials said no encryption in use has been broken.",
+      "status": "Confirmed · NSA, CISA, ONCD; Stated · eight tech companies",
+      "sources": [
+        {
+          "name": "The Record",
+          "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
+          "primary": true
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+        },
+        {
+          "name": "The Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/03/why-anthropic-stock-is-soaring-again/"
+        }
+      ],
+      "added": "2026-12-04"
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "3 Dec 2026",
+      "phase": "policy",
+      "title": "NYT: NSA asked Anthropic and OpenAI to pause cryptography research",
+      "summary": "The New York Times reported, citing unnamed sources, that the NSA asked Anthropic and OpenAI to pause their cryptography research and to limit further work to a small team coordinating closely with the agency. Neither company nor the NSA has confirmed the request. The Financial Times reported that the AI findings did not break RSA-2048, the encryption widely used for online banking and email, per HuggingNews.",
+      "status": "Reported · The New York Times (anonymous sources)",
+      "sources": [
+        {
+          "name": "Chip Dispatch (citing The New York Times)",
+          "url": "https://chipdispatch.com/articles/nsa-asked-openai-and-anthropic-to-pause-crypto-research-nyt-reports",
+          "primary": true
+        },
+        {
+          "name": "HuggingNews",
+          "url": "https://huggingnews.com/ai/nsa-asks-openai-and-anthropic-to-pause-cryptography-research-after-secur-e4fd54bf"
+        }
+      ],
+      "link": "openai-2026",
+      "added": "2026-12-04"
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "3 Dec 2026",
+      "phase": "market",
+      "title": "Shares jump about 8% to a new record as encryption warnings lift security stocks",
+      "summary": "Anthropic's shares rose about 8% on 3 December to a record, ending the day near $121, per IndMoney, after closing at $111.78 on 2 December. They touched $123.20 during the day, above the first-day high of $115.10, per StockAnalysis. That valued the company at about $1.6 trillion, per Reuters. The Motley Fool linked the rise to the NSA's encryption warning, which also lifted cybersecurity stocks, and said Anthropic is on track to join the Nasdaq-100 index on 21 December; Nasdaq has not confirmed this. The shares have risen from an intraday low of $73.85 on 25 November.",
+      "status": "Market data · IndMoney, StockAnalysis, Reuters",
+      "numbers": [
+        {
+          "k": "Price at end of trading, 3 Dec",
+          "v": "≈ $121 (+≈ 8%)"
+        },
+        {
+          "k": "Close, 2 Dec",
+          "v": "$111.78"
+        },
+        {
+          "k": "Intraday record",
+          "v": "$123.20"
+        }
+      ],
+      "differs": "Crypto Briefing gives $122.18 as the closing price; Reuters gives $122.18 as an intraday high, and IndMoney shows $121.02 at the close.",
+      "sources": [
+        {
+          "name": "IndMoney",
+          "url": "https://www.indmoney.com/us-stocks/anthropic-pbc-share-price-ant",
+          "primary": true
+        },
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/anthropic-stock-record-high-cybersecurity-rally/"
+        },
+        {
+          "name": "Reuters (via WHTC)",
+          "url": "https://whtc.com/2026/12/03/anthropic-hits-record-high-as-post-ipo-slump-fades/"
+        },
+        {
+          "name": "El Fondo",
+          "url": "https://www.el-fondo.com/en/news/anthropic-rises-471-in-pre-market-trade-toward-record-high"
+        },
+        {
+          "name": "The Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/03/why-anthropic-stock-is-soaring-again/"
+        }
+      ],
+      "added": "2026-12-04"
     }
   ],
-  "updated": "2026-12-02"
+  "updated": "2026-12-04"
 }

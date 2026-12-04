@@ -323,6 +323,18 @@
         "straw polls"
       ],
       "def": "An informal, secret vote in the UN Security Council to test support for candidates for Secretary-General. Members can 'encourage', 'discourage' or give no opinion."
+    },
+    {
+      "term": "El Niño",
+      "also": [
+        "El Nino"
+      ],
+      "def": "A natural warming of the surface of the central and eastern Pacific Ocean every few years. It shifts rain and heat around the world, often bringing drought to some regions and floods to others."
+    },
+    {
+      "term": "KYC",
+      "case": true,
+      "def": "Short for 'know your customer': identity checks a company must run on a customer, such as verifying an ID document and address, before giving them service."
     }
   ]
 }

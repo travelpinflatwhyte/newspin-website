@@ -1,767 +1,806 @@
 {
- "slug": "rupee-slide-2026",
- "short": "Rupee",
- "category": "Markets",
- "regions": [
-  "India"
- ],
- "title": "The rupee in 2026: a record slide, then a rebound",
- "dek": "From near 89 to the dollar in January to a record low near 96.90, then a rebound in November. What moved the rupee this year.",
- "seoTitle": "Rupee vs dollar 2026: record lows and the rebound",
- "importance": 4,
- "status": "Little changed at 92.97 before the RBI",
- "tone": "live",
- "big": "92.97",
- "delta": "▼ 2 paise on 3 Dec",
- "deltaTone": "bad",
- "bigLabel": "Rupees per US dollar at the close on 3 Dec (PTI, provisional; Reuters 92.96). Eight-month high of 92.20 on 25 Nov; record closing low 96.88 on 8 Oct.",
- "updated": "2026-12-03",
- "glance": {
-  "what": "The rupee hit a string of record lows in 2026, with a record closing low of 96.88 per dollar on 8 October. It strengthened for most of November, closing at an eight-month high of 92.20 on 25 November. After slipping to 93.00 on 27 November, it rose 60 paise to 92.40 on 30 November on foreign inflows and closed unchanged on 1 December, per PTI. It fell 53 paise to 92.95 on 2 December and ended little changed at 92.97 on 3 December.",
-  "why": "A weaker rupee makes imports like oil, electronics and foreign travel or education more expensive, and adds to inflation.",
-  "next": "Oil refiners buying dollars in the market again, oil prices and the RBI's policy decision on 4 December are the near-term factors. A stronger dollar on US rate-rise bets would add pressure."
- },
- "keyNumbers": [
-  {
-   "label": "Rupee per $, 3 Dec",
-   "value": "92.97",
-   "note": "close (PTI), −2 paise",
-   "hot": true
+  "slug": "rupee-slide-2026",
+  "short": "Rupee",
+  "category": "Markets",
+  "regions": [
+    "India"
+  ],
+  "title": "The rupee in 2026: a record slide, then a rebound",
+  "dek": "From near 89 to the dollar in January to a record low near 96.90, then a rebound in November. What moved the rupee this year.",
+  "seoTitle": "Rupee vs dollar 2026: record lows and the rebound",
+  "importance": 4,
+  "status": "Near 93 after the RBI's rate rise",
+  "tone": "live",
+  "big": "93.00",
+  "delta": "▼ 3 paise on 4 Dec",
+  "deltaTone": "bad",
+  "bigLabel": "Rupees per US dollar at the close on 4 Dec (PTI, provisional; Reuters 92.97). Eight-month high of 92.20 on 25 Nov; record closing low 96.88 on 8 Oct.",
+  "updated": "2026-12-04",
+  "glance": {
+    "what": "The rupee hit a string of record lows in 2026, with a record closing low of 96.88 per dollar on 8 October. It strengthened for most of November, closing at an eight-month high of 92.20 on 25 November. After slipping to 93.00 on 27 November, it rose 60 paise to 92.40 on 30 November on foreign inflows and closed unchanged on 1 December, per PTI. It fell 53 paise to 92.95 on 2 December and ended little changed at 92.97 on 3 December. On 4 December it closed at 93.00 (PTI; Reuters 92.97) after the RBI raised its repo rate by half a point to 6%.",
+    "why": "A weaker rupee makes imports like oil, electronics and foreign travel or education more expensive, and adds to inflation.",
+    "next": "Oil refiners buying dollars in the market again, oil prices and the RBI's policy decision on 4 December are the near-term factors. A stronger dollar on US rate-rise bets would add pressure."
   },
-  {
-   "label": "Record closing low",
-   "value": "96.88",
-   "note": "8 Oct (PTI)"
-  },
-  {
-   "label": "Start of 2026",
-   "value": "≈ 89",
-   "note": "per dollar"
-  },
-  {
-   "label": "RBI dollar sales",
-   "value": "$18.2 bn",
-   "note": "reported, Oct"
-  }
- ],
- "forYou": "Anything priced in dollars costs more: foreign trips, overseas tuition, imported gadgets. Families receiving money from abroad get more rupees per dollar or dirham.",
- "upcoming": [],
- "next": "Watch the RBI's decision on 4 December, oil prices and foreign investor flows.",
- "links": [
-  "west-asia-oil",
-  "rbi-rate-cycle"
- ],
- "events": [
-  {
-   "date": "2026-01-21",
-   "dateLabel": "21 Jan 2026",
-   "phase": "market",
-   "title": "First record low of the year",
-   "summary": "The rupee weakens toward 91.7 per dollar as foreign investors sell Indian stocks.",
-   "status": "Market data",
-   "numbers": [
+  "keyNumbers": [
     {
-     "k": "Rupee per $",
-     "v": "≈ 91.7"
+      "label": "Rupee per $, 4 Dec",
+      "value": "93.00",
+      "note": "close (PTI), −3 paise; Reuters 92.97",
+      "hot": true
+    },
+    {
+      "label": "Record closing low",
+      "value": "96.88",
+      "note": "8 Oct (PTI)"
+    },
+    {
+      "label": "Start of 2026",
+      "value": "≈ 89",
+      "note": "per dollar"
+    },
+    {
+      "label": "RBI dollar sales",
+      "value": "$18.2 bn",
+      "note": "reported, Oct"
     }
-   ],
-   "sources": [
+  ],
+  "forYou": "Anything priced in dollars costs more: foreign trips, overseas tuition, imported gadgets. Families receiving money from abroad get more rupees per dollar or dirham.",
+  "upcoming": [],
+  "next": "Watch the RBI's decision on 4 December, oil prices and foreign investor flows.",
+  "links": [
+    "west-asia-oil",
+    "rbi-rate-cycle"
+  ],
+  "events": [
     {
-     "name": "Trading Economics",
-     "url": "https://tradingeconomics.com/india/currency/news/518615"
+      "date": "2026-01-21",
+      "dateLabel": "21 Jan 2026",
+      "phase": "market",
+      "title": "First record low of the year",
+      "summary": "The rupee weakens toward 91.7 per dollar as foreign investors sell Indian stocks.",
+      "status": "Market data",
+      "numbers": [
+        {
+          "k": "Rupee per $",
+          "v": "≈ 91.7"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Trading Economics",
+          "url": "https://tradingeconomics.com/india/currency/news/518615"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-10",
+      "dateLabel": "10 Mar 2026",
+      "phase": "market",
+      "title": "Past 92 as war in West Asia lifts oil",
+      "summary": "Soaring oil prices and fighting in the Gulf push the rupee past 92 for the first time.",
+      "status": "Market data",
+      "numbers": [
+        {
+          "k": "Rupee per $",
+          "v": "> 92"
+        }
+      ],
+      "link": "west-asia-oil",
+      "sources": [
+        {
+          "name": "Trading Economics",
+          "url": "https://tradingeconomics.com/india/currency/news/518615"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-23",
+      "dateLabel": "23 Mar 2026",
+      "phase": "market",
+      "title": "A lifetime low of 93.96",
+      "summary": "Global uncertainty drives the rupee to a new record.",
+      "status": "Market data",
+      "numbers": [
+        {
+          "k": "Rupee per $",
+          "v": "93.96"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Bernama / Xinhua",
+          "url": "https://bernama.com/tv/news.php?id=2536891"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-18",
+      "dateLabel": "18 May 2026",
+      "phase": "market",
+      "title": "Through 96 as oil surges",
+      "summary": "The rupee hits 96.25 in early trade after closing below 96 for the first time the previous Friday. Foreign investors pulled nearly $20 billion from Indian equities in the first four months of 2026.",
+      "status": "Market data",
+      "numbers": [
+        {
+          "k": "Rupee per $",
+          "v": "96.25"
+        },
+        {
+          "k": "FPI outflows, Jan–Apr",
+          "v": "≈ $20 bn"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Herald / PTI",
+          "url": "https://www.deccanherald.com/business/markets/rupee-falls-to-record-low-of-9625-against-us-dollar-in-early-trade-4006721"
+        },
+        {
+          "name": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/business/rupee-slumps-to-all-time-low-of-9625-as-oil-surges-dollar-strengthens"
+        },
+        {
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/amp/story/business%2Fmarkets%2Findian-rupee-hits-new-record-below-26-as-oil-surge-boosts-uae-remittance-value-1.500538193"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-06",
+      "dateLabel": "6 Oct 2026",
+      "phase": "market",
+      "key": true,
+      "title": "Hovering near record lows ahead of the RBI decision",
+      "summary": "The rupee trades around 96.4 per dollar. The RBI keeps selling dollars to slow the fall, and markets price in a rate hike.",
+      "status": "Market data",
+      "numbers": [
+        {
+          "k": "Rupee per $",
+          "v": "≈ 96.4"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Trading Economics",
+          "url": "https://tradingeconomics.com/india/currency/news/589727"
+        },
+        {
+          "name": "Outlook Business",
+          "url": "https://www.outlookbusiness.com/economy-and-policy/rupee-nears-97-against-dollar-whats-driving-the-fall-and-how-india-is-fighting-back"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-05",
+      "dateLabel": "Late Oct–5 Nov",
+      "phase": "market",
+      "title": "RBI steps in; the rupee turns",
+      "summary": "After the RBI sells dollars and tightens currency rules, the rupee rises nearly 1% in October, one of Asia's best performers that month, and settles around 94.46 on 5 November.",
+      "status": "Market data",
+      "numbers": [
+        {
+          "k": "Close, 5 Nov",
+          "v": "94.46"
+        }
+      ],
+      "sources": [
+        {
+          "name": "NewsBytes",
+          "url": "https://www.newsbytesapp.com/news/business/indian-rupee-rises-nearly-1-to-9447-after-rbi-actions/tldr"
+        },
+        {
+          "name": "Telangana Today (PTI)",
+          "url": "https://telanganatoday.com/rupee-ends-unchanged-at-94-46-against-us-dollar-after-intraday-losses",
+          "primary": true
+        }
+      ],
+      "added": "2026-11-13"
+    },
+    {
+      "date": "2026-11-09",
+      "dateLabel": "9 Nov 2026",
+      "phase": "market",
+      "key": true,
+      "title": "A six-month high of 93.70",
+      "summary": "The rupee touches 93.70 per dollar in early trade, its strongest in about six months, as crude falls and foreign money flows back in. It has recovered more than 3% from its record low near 96.90, and closes the day at 93.93.",
+      "status": "Market data",
+      "numbers": [
+        {
+          "k": "Intraday high",
+          "v": "93.70"
+        },
+        {
+          "k": "Close",
+          "v": "93.93"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/global-markets/rupee-vs-dollar-today-november-9-2026-six-month-high/",
+          "primary": true
+        },
+        {
+          "name": "HDFC Sky (PTI)",
+          "url": "https://hdfcsky.com/news/rupee-rises-5-paise-to-close-at-93-93-against-us-dollar"
+        }
+      ],
+      "added": "2026-11-13"
+    },
+    {
+      "date": "2026-11-12",
+      "dateLabel": "12–13 Nov",
+      "phase": "market",
+      "title": "A small pullback from the high",
+      "summary": "The rupee slips 41 paise to close at 94.12 on 12 November as the dollar strengthens, then edges up to 94.05 in early trade on 13 November on foreign inflows and softer oil. One forex adviser still sees the broader trend favouring the rupee.",
+      "status": "Market data · PTI",
+      "numbers": [
+        {
+          "k": "Close, 12 Nov",
+          "v": "94.12"
+        },
+        {
+          "k": "Early, 13 Nov",
+          "v": "94.05"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Herald (PTI)",
+          "url": "https://www.deccanherald.com/business/markets/rupee-rises-7-paise-to-9405-against-us-dollar-in-early-trade-4216856",
+          "primary": true
+        },
+        {
+          "name": "HDFC Sky (PTI)",
+          "url": "https://hdfcsky.com/news/rupee-rises-7-paise-to-94-05-against-us-dollar-in-early-trade"
+        }
+      ],
+      "added": "2026-11-13"
+    },
+    {
+      "date": "2026-11-13",
+      "dateLabel": "13 Nov 2026",
+      "phase": "market",
+      "title": "Slips to 94.20 on US rate worries",
+      "summary": "The rupee falls 8 paise to close at 94.20 per dollar (provisional). Dealers point to a stronger dollar after higher-than-expected US inflation data, which raised bets that the US Federal Reserve will raise interest rates in December, and to falling Indian shares.",
+      "status": "Market data · PTI",
+      "numbers": [
+        {
+          "k": "Close",
+          "v": "94.20"
+        }
+      ],
+      "sources": [
+        {
+          "name": "HDFC Sky (PTI)",
+          "url": "https://hdfcsky.com/news/rupee-falls-8-paise-to-close-at-94-20-against-us-dollar",
+          "primary": true
+        },
+        {
+          "name": "The Sen Times (PTI)",
+          "url": "https://thesentimes.com/rupee-falls-8-paise-to-close-at-94-20-against-us-dollar/"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "date": "2026-11-16",
+      "dateLabel": "16 Nov 2026",
+      "phase": "market",
+      "title": "Edges up to 94.13 as oil eases",
+      "summary": "The rupee rises 6 paise to 94.13 per dollar in early trade on Monday, after closing Friday at 94.19 (final figure). Forex traders credit lower crude oil prices and rising Indian shares, while a strong dollar, rising US bond yields and US-Iran tension limit the gain.",
+      "status": "Market data · PTI",
+      "numbers": [
+        {
+          "k": "Early trade",
+          "v": "94.13"
+        },
+        {
+          "k": "Friday close",
+          "v": "94.19"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Daily Excelsior (PTI)",
+          "url": "https://www.dailyexcelsior.com/rupee-rises-6-paise-to-94-13-against-us-dollar-in-early-trade",
+          "primary": true
+        }
+      ],
+      "added": "2026-11-16"
+    },
+    {
+      "date": "2026-11-17",
+      "dateLabel": "17 Nov 2026",
+      "phase": "market",
+      "title": "Rises to 93.63 as oil falls and foreign money flows in",
+      "summary": "The rupee closed Monday 25 paise stronger at 93.94 per dollar, then opened at 93.72 on Tuesday and touched 93.63 in early trade, PTI reports. Dealers credit lower oil prices, which ease India's import bill, and foreign investors buying Indian shares: they bought ₹4,864.68 crore of shares on Monday alone, according to exchange data. Moneycontrol links the inflows to investors moving money away from AI-linked trades elsewhere.",
+      "status": "Market data · PTI",
+      "differs": "Moneycontrol gives Monday's close as 93.93 and Tuesday's opening as 93.73; PTI gives 93.94 and 93.72.",
+      "numbers": [
+        {
+          "k": "Early trade",
+          "v": "93.63"
+        },
+        {
+          "k": "Monday close",
+          "v": "93.94"
+        }
+      ],
+      "sources": [
+        {
+          "name": "HDFC Sky (PTI)",
+          "url": "https://hdfcsky.com/news/rupee-rises-31-paise-to-93-63-against-us-dollar-in-early-trade-november-17-2026",
+          "primary": true
+        },
+        {
+          "name": "Moneycontrol via TradingView",
+          "url": "https://www.tradingview.com/news/moneycontrol:7fca6c7da094b:0-currency-check-rupee-opens-20-paise-higher-at-93-73-on-lower-oil-prices-foreign-inflows/"
+        }
+      ],
+      "added": "2026-11-17"
+    },
+    {
+      "date": "2026-11-20",
+      "dateLabel": "20 Nov 2026",
+      "phase": "market",
+      "title": "Rupee crosses 93 and closes at a seven-month high of 92.67",
+      "summary": "The rupee closed at 92.67 per dollar on Friday (provisional), 65 paise stronger than Thursday and its strongest level in seven months, PTI reports. During the day it crossed 93 for the first time since 20 April, per Business Today. Dealers credit foreign investors buying Indian shares, lower oil prices (Brent fell 1.82% to $90.31 during the day, per PTI) and a rally in Indian stocks. Business Today says foreign investors have put about $12 billion into Indian shares this month, and also points to exporters selling dollars and possible RBI action. On the two days before, PTI reported closes of 93.44 (provisional) on Wednesday and 93.32 on Thursday.",
+      "status": "Market data · PTI",
+      "differs": "NewsBytes gives 92.68 for Friday. PTI's own report gives the gain as both 65 and 67 paise. For Thursday, PTI gives a close of 93.32; Kotak Neo gives 93.29 in one place and 93.32 in another. For the 17 Nov close, Business Today gives 93.47.",
+      "numbers": [
+        {
+          "k": "Close, 20 Nov (provisional)",
+          "v": "92.67"
+        },
+        {
+          "k": "Close, 19 Nov",
+          "v": "93.32"
+        }
+      ],
+      "sources": [
+        {
+          "name": "HDFC Sky (PTI)",
+          "url": "https://hdfcsky.com/news/rupee-settles-above-93-level-after-7-months-on-fii-flows-weak-crude-gains-65-paise-to-92-67-usd",
+          "primary": true
+        },
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/india/story/rupee-breaches-93-mark-hits-7-month-high-as-fpis-pump-12-billion-into-indian-stocks-568697-2026-11-20"
+        },
+        {
+          "name": "NewsBytes",
+          "url": "https://www.newsbytesapp.com/news/business/indian-rupee-hits-7-month-high-at-9268-per-dollar/tldr"
+        },
+        {
+          "name": "HDFC Sky (PTI), 18 Nov",
+          "url": "https://hdfcsky.com/news/rupee-rises-7-paise-to-close-at-93-44-against-us-dollar"
+        },
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/global-markets/rupee-strengthens-against-us-dollar-for-fifth-straight-session-on-record-fpi-buying/"
+        }
+      ],
+      "added": "2026-11-20"
+    },
+    {
+      "date": "2026-11-20",
+      "dateLabel": "20 Nov 2026 (week to 13 Nov)",
+      "phase": "data",
+      "title": "Forex reserves fall $14.2 billion to a three-month low; rupee on track for its best month in eight years",
+      "summary": "India's foreign exchange reserves fell by $14.20 billion to $705.34 billion in the week to 13 November, the lowest in about three months, RBI data released on Friday show, per The Tribune and Moody's via TradingView. Foreign currency assets fell $7.90 billion and gold holdings $6.18 billion. Forex reserves are the dollars, other currencies and gold the RBI holds, partly to steady the rupee. Separately, Business Standard reports the rupee is up 2.46% in November so far, on course for its best monthly gain in more than eight years, helped by nearly $13 billion of foreign investment.",
+      "status": "Official data · RBI; Market data · Business Standard",
+      "differs": "Business Standard gives Friday's close as 92.68; PTI gives 92.67 (provisional).",
+      "numbers": [
+        {
+          "k": "Forex reserves, 13 Nov",
+          "v": "$705.34 bn"
+        },
+        {
+          "k": "Weekly change",
+          "v": "−$14.20 bn"
+        },
+        {
+          "k": "Rupee gain in Nov so far",
+          "v": "2.46%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Tribune",
+          "url": "https://www.tribuneindia.com/news/business/forex-reserves-fall-usd-14-2-billion-to-3-month-low-of-usd-705-34-billion/",
+          "primary": true
+        },
+        {
+          "name": "Moody's via TradingView",
+          "url": "https://www.tradingview.com/news/moodys:96f6915d0746b:0-india-s-forex-reserves-fall-14-21-bn-to-705-34-bn/"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/amp/markets/news/rupee-set-for-best-monthly-gain-in-8-years-on-strong-foreign-fund-inflows-126112001061_1.html"
+        }
+      ],
+      "added": "2026-11-23"
+    },
+    {
+      "date": "2026-11-23",
+      "dateLabel": "23 Nov 2026",
+      "phase": "market",
+      "title": "Rupee ends its rally, closing 30 paise weaker at 92.92 as Indian shares fall",
+      "summary": "The rupee settled 30 paise weaker at 92.92 per dollar on Monday (provisional), PTI reports via Telangana Today. It had strengthened to 92.43 early on, helped by cheaper oil, but weakened as Indian shares fell sharply; it touched 93.11 during the day. A dealer at Mirae Asset Sharekhan linked the fall to the drop in Indian shares. A firm US dollar, near a 19-month high, also weighed, per Angel One. Brent crude was at $92.08 a barrel, down 0.53%. Angel One describes the move as the rupee easing slightly from a seven-month high.",
+      "status": "Market data · PTI, Angel One",
+      "differs": "PTI reports differ on Monday's opening rate: 92.47 in the closing report (Telangana Today) and 93.47 in the early-trade report (HDFC Sky). Angel One gives a level of 92.9160 at 6:09 pm. Business Standard put the day's low at 93.08 at 12:30 pm; PTI gives 93.11. PTI's final figure for Friday's close is 92.62; its provisional figure on Friday was 92.67.",
+      "numbers": [
+        {
+          "k": "Close, 23 Nov",
+          "v": "92.92 (provisional)"
+        },
+        {
+          "k": "Change",
+          "v": "−30 paise"
+        },
+        {
+          "k": "Weakest level",
+          "v": "93.11"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Telangana Today (PTI)",
+          "url": "https://telanganatoday.com/indian-rupee-reverses-gains-settles-at-92-92-against-us-dollar",
+          "primary": true
+        },
+        {
+          "name": "Angel One",
+          "url": "https://www.angelone.in/news/economy/usd-inr-rupee-eases-slightly-from-7-month-high-around-92-92-against-us-dollar"
+        },
+        {
+          "name": "ETV Bharat (PTI)",
+          "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-november-23-2026-enn26112300948"
+        },
+        {
+          "name": "HDFC Sky (PTI)",
+          "url": "https://hdfcsky.com/news/rupee-declines-23-paise-to-92-85-against-us-dollar-in-early-trade-november-23-2026"
+        },
+        {
+          "name": "Business Standard (live blog)",
+          "url": "https://www.business-standard.com/markets/news/stock-market-live-november-23-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126112300084_1.html"
+        }
+      ],
+      "added": "2026-11-25"
+    },
+    {
+      "date": "2026-11-25",
+      "dateLabel": "25 Nov 2026",
+      "phase": "market",
+      "title": "Rupee rises 69 paise to close at 92.16, an eight-month high that erases its losses for the financial year",
+      "summary": "The rupee opened at 92.65 per dollar on Wednesday and closed at 92.16 (provisional), up 69 paise from Monday's close of 92.85, PTI reports. PTI calls it the rupee's highest level this year and an eight-month high; it wipes out all the rupee's losses since the financial year began in April. The rupee has gained in five straight sessions since 94.19 on 13 November. Currency markets were shut on Tuesday for Guru Nanak Jayanti. Analysts quoted by PTI credit strong buying in Indian shares, foreign investor inflows, cheaper crude and RBI steps to improve dollar supply; a firm US dollar limited the gains. Foreign investors bought a net ₹5,672.99 crore of Indian shares on Monday, per exchange data cited by PTI. Brent crude was at $91.55 a barrel. A stronger rupee makes imports such as fuel and foreign travel slightly cheaper.",
+      "status": "Market data · PTI, AIR News",
+      "differs": "PTI's afternoon report gave a best level of 92.29; DSIJ put the best level at 92.18 and InCred Money at 92.21. AIR News first reported a close of 92.23, then 92.16. The 92.16 close is provisional. PTI's final figure for Monday's close is 92.85, not the provisional 92.92 shown earlier.",
+      "numbers": [
+        {
+          "k": "Open, 25 Nov",
+          "v": "92.65"
+        },
+        {
+          "k": "Close, 25 Nov",
+          "v": "92.16 (provisional), +69 paise"
+        },
+        {
+          "k": "Monday's close (PTI final)",
+          "v": "92.85"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Pioneer (PTI)",
+          "url": "https://dailypioneer.com/business/rupee-rises-69-paise-eight-month-high-9216-us-dollar",
+          "primary": true
+        },
+        {
+          "name": "AIR News",
+          "url": "https://www.airnews.in/articles/f4d0d73d8b-rupee-jumps-69-paise-to-92-16-against-dollar-erasing-all-fy26-losses"
+        },
+        {
+          "name": "Metrovaartha",
+          "url": "https://english.metrovaartha.com/economy/market/rupee-soars-69-paise-to-settle-at-its-8-month-high-of-9216-against-us-dollar"
+        },
+        {
+          "name": "ThePrint (PTI)",
+          "url": "https://theprint.in/economy/rupee-recoups-all-its-fy27-losses-climbs-56-paise-to-hit-eight-month-high-of-92-29-usd-intraday/3108400/"
+        },
+        {
+          "name": "DSIJ",
+          "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-surges-1500-points-nifty-50-gains-185-as-fmcg-and-banking-stocks-lead-market-recovery-60621"
+        },
+        {
+          "name": "InCred Money",
+          "url": "https://www.incredmoney.com/blog/stock-market-today-highlights-25-november-2026/"
+        }
+      ],
+      "added": "2026-11-26"
+    },
+    {
+      "date": "2026-11-26",
+      "dateLabel": "26 Nov 2026",
+      "phase": "market",
+      "title": "Rupee slips 24 paise to 92.44 as oil rises and US tariff worries weigh",
+      "summary": "The rupee opened at 92.50 per dollar on Thursday and closed at 92.44 (provisional), down 24 paise, PTI reports. It moved between 92.31 and 92.66 during the day. Forex traders blamed higher crude oil prices and worries over the proposed US tariffs of up to 25% on Indian goods; foreign investor inflows limited the fall. Rajeev Sharan of Brickwork Ratings said Brent crude climbing back above $95 a barrel and the tariff proposal were the two pressures. Brent was at $93.80 a barrel in futures trade at the time of the report. Foreign investors bought a net ₹4,479.08 crore of Indian shares on Wednesday, per exchange data. PTI now gives Wednesday's close as 92.20, up 65 paise, not the provisional 92.16 shown earlier.",
+      "status": "Market data · PTI",
+      "differs": "PTI's afternoon report gives a provisional close of 92.44, down 24 paise; a later Millennium Post report says the rupee settled at 92.38, down 18 paise.",
+      "numbers": [
+        {
+          "k": "Open, 26 Nov",
+          "v": "92.50"
+        },
+        {
+          "k": "Close, 26 Nov",
+          "v": "92.44 (provisional), −24 paise"
+        },
+        {
+          "k": "Wednesday's close (revised)",
+          "v": "92.20"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Telangana Today (PTI)",
+          "url": "https://telanganatoday.com/rupee-retreats-after-65-paise-rally-settles-at-92-44-against-dollar",
+          "primary": true
+        },
+        {
+          "name": "Millennium Post",
+          "url": "https://www.millenniumpost.in/business/rupee-declines-18-paise-to-9238-against-us-dollar-684683"
+        }
+      ],
+      "link": "india-us-trade-deal",
+      "added": "2026-11-27"
+    },
+    {
+      "date": "2026-11-27",
+      "dateLabel": "27 Nov 2026",
+      "phase": "market",
+      "title": "Rupee falls 60 paise to 92.98 as oil climbs and the dollar firms",
+      "summary": "The rupee opened at 92.44 per dollar on Friday and closed at 92.98 (provisional), down 60 paise, PTI reports. It touched 93.01 during the day, its weakest level of the session. Anuj Choudhary of Mirae Asset Sharekhan said crude oil rose after reports that Houthis attacked a Saudi Aramco facility, and also pointed to a firmer dollar and month-end dollar demand from importers. Brent crude was at $97.19 a barrel in futures trade, and the dollar index at 103.77. Kaveri More of Choice Broking said record foreign share purchases in November, of $15.16 billion, had supported the rupee. Foreign investors bought a net ₹5,843.33 crore of Indian shares on Thursday. The Sensex fell 1.17% and the Nifty 1.07% on Friday. PTI notes the rupee had recovered nearly 5% from its record closing low of 96.88 on 8 October.",
+      "status": "Market data",
+      "numbers": [
+        {
+          "k": "Close, 27 Nov",
+          "v": "92.98 (provisional)"
+        },
+        {
+          "k": "Change",
+          "v": "−60 paise"
+        },
+        {
+          "k": "Day's weakest",
+          "v": "93.01"
+        },
+        {
+          "k": "Brent",
+          "v": "$97.19"
+        }
+      ],
+      "differs": "PTI's Friday report gives Thursday's close as 92.38, after an 18-paise fall; its Thursday report had given a provisional close of 92.44, down 24 paise.",
+      "sources": [
+        {
+          "name": "Telangana Today (PTI)",
+          "url": "https://telanganatoday.com/strong-dollar-rising-crude-prices-drag-rupee-down-to-92-98",
+          "primary": true
+        },
+        {
+          "name": "HDFC Sky (PTI)",
+          "url": "https://hdfcsky.com/news/rupee-nosedives-60-paise-to-settle-at-92-98-against-us-dollar"
+        }
+      ],
+      "added": "2026-11-28"
+    },
+    {
+      "date": "2026-11-27",
+      "dateLabel": "27 Nov 2026",
+      "phase": "data",
+      "title": "Forex reserves fall $4.44 billion to $700.90 billion, mainly on lower gold values",
+      "summary": "India's foreign exchange reserves fell $4.44 billion to $700.90 billion in the week to 20 November, RBI data released on Friday, 27 November, show. Most of the fall came from gold, whose value dropped $4.10 billion to $94.52 billion. Foreign currency assets slipped $266 million to $583.19 billion. The Tribune (ANI) calls it a 16-week low. Reserves are the RBI's buffer for selling dollars to steady the rupee.",
+      "status": "Official data · RBI",
+      "numbers": [
+        {
+          "k": "Reserves, 20 Nov week",
+          "v": "$700.90 bn"
+        },
+        {
+          "k": "Weekly change",
+          "v": "−$4.44 bn"
+        },
+        {
+          "k": "Gold",
+          "v": "$94.52 bn"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/amp/finance/news/india-s-forex-reserves-fall-4-44-billion-to-700-90-billion-on-gold-losses-126112700994_1.html",
+          "primary": true
+        },
+        {
+          "name": "The Tribune (ANI)",
+          "url": "https://www.tribuneindia.com/news/central-bank/indias-forex-reserves-fall-to-16-week-low-of-usd-700-90-billion-as-gold-reserves-decline"
+        }
+      ],
+      "added": "2026-11-29"
+    },
+    {
+      "date": "2026-11-30",
+      "dateLabel": "30 Nov 2026",
+      "phase": "market",
+      "title": "Rupee rises 60 paise to 92.40 on foreign inflows",
+      "summary": "The rupee closed at 92.40 per dollar on 30 November, up 60 paise, per PTI. It opened at 92.91 and touched 92.30 during the day. Dealers cited foreign inflows of more than $16 billion in November, foreign investors' share buying and progress in India–US trade talks, while a firmer dollar and higher oil prices limited gains, per PTI. One analyst said investors were cautious before the RBI's decision on Friday, where a rate rise is widely expected.",
+      "status": "Market data · PTI",
+      "numbers": [
+        {
+          "k": "Close",
+          "v": "92.40 (+60 paise)"
+        },
+        {
+          "k": "Previous close",
+          "v": "93.00 (PTI, final)"
+        }
+      ],
+      "differs": "PTI's provisional report gave the close as 92.35, up 65 paise; Nation Press gave 92.30. PTI now gives the 27 Nov close as 93.00, not the provisional 92.98. Nation Press says November was the rupee's best month since 2018; this was not confirmed elsewhere.",
+      "sources": [
+        {
+          "name": "PTI via ThePrint",
+          "url": "https://theprint.in/economy/rupee-rebounds-60-paise-to-close-at-92-40-against-us-dollar-on-fii-inflows/3113576/",
+          "primary": true
+        },
+        {
+          "name": "PTI via Greater Kashmir",
+          "url": "https://www.greaterkashmir.com/national/rupee-rebounds-65-paise-to-close-at-9235-against-us-dollar-12853689"
+        },
+        {
+          "name": "Nation Press",
+          "url": "https://www.nationpress.com/national/rupee-posts-best-month-since-2018"
+        }
+      ],
+      "link": "rbi-rate-cycle",
+      "added": "2026-12-01"
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "1 Dec 2026",
+      "phase": "market",
+      "title": "Rupee ends flat at 92.40 after giving up early gains",
+      "summary": "The rupee closed unchanged at 92.40 per dollar on 1 December, per PTI. It opened at 92.08, strengthened to 91.45 during the day on strong economic data, then fell to 92.54 before recovering, per PTI. Dealers said higher oil prices, falling Indian shares and a strong dollar wiped out the early gains. Investors are watching the RBI's decision later this week, per PTI. Foreign investors bought shares worth a net ₹6,305.37 crore on 30 November, per exchange data cited by PTI.",
+      "status": "Market data · PTI",
+      "numbers": [
+        {
+          "k": "Close",
+          "v": "92.40 (unchanged)"
+        },
+        {
+          "k": "Day's range",
+          "v": "91.45–92.54"
+        }
+      ],
+      "differs": "Early-trade reports differ: one PTI report put the rupee at 91.88, up 52 paise; Jammu Links News put it at 91.70, up 70 paise. The closing figure of 92.40 is provisional.",
+      "sources": [
+        {
+          "name": "PTI via Metro Vaartha",
+          "url": "https://english.metrovaartha.com/economy/market/rupee-settles-unchanged-at-9240-against-us-dollar",
+          "primary": true
+        },
+        {
+          "name": "PTI via Awaz The Voice",
+          "url": "https://www.awazthevoice.in/business-news/rupee-settles-unchanged-at-against-us-dollar-71802.html"
+        },
+        {
+          "name": "NewsBytes",
+          "url": "https://www.newsbytesapp.com/news/business/rupee-ends-flat-at-9240-against-us-dollar-amid-volatility/tldr"
+        },
+        {
+          "name": "ETV Bharat (PTI)",
+          "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-1-2026-enn26120101044"
+        },
+        {
+          "name": "Jammu Links News",
+          "url": "https://www.jammulinksnews.com/rupee-strengthens-70-paise-to-91-70-against-us-dollar-in-early-trade/"
+        }
+      ],
+      "link": "rbi-rate-cycle",
+      "added": "2026-12-02"
+    },
+    {
+      "date": "2026-12-02",
+      "dateLabel": "2 Dec 2026",
+      "phase": "market",
+      "title": "Rupee falls 53 paise to 92.95 as oil rises and refiners return to the market",
+      "summary": "The rupee closed at 92.95 per dollar on 2 December, down 53 paise, per PTI. It opened at 92.70 and moved between 92.65 and 93.20 during the day. Dealers cited higher crude prices, a sharp fall in Indian shares and a firmer dollar, as well as the RBI letting state-run oil refiners buy half their daily dollar needs in the market again. Reuters had a close of 92.98, the weakest since 20 November, and also cited dollar demand linked to an index rebalancing. Traders are cautious before the RBI's policy decision on Friday 4 December.",
+      "status": "Market data · PTI, Reuters",
+      "numbers": [
+        {
+          "k": "Rupee close",
+          "v": "92.95 per $ (−53 paise)"
+        }
+      ],
+      "differs": "PTI gives the close as 92.95 against a previous close of 92.42; Reuters gives 92.98 against 92.50. PTI's earlier report put the 1 December close at 92.40.",
+      "sources": [
+        {
+          "name": "ThePrint (PTI)",
+          "url": "https://theprint.in/economy/rupee-drops-53-paise-to-settle-at-92-95-against-us-dollar/3115862/",
+          "primary": true
+        },
+        {
+          "name": "Business Recorder (Reuters)",
+          "url": "https://www.brecorder.com/news/40451743/indian-rupee-hits-near-two-week-low-on-index-rebalancing-outflows-oil-firms-return"
+        }
+      ],
+      "added": "2026-12-03"
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "3 Dec 2026",
+      "phase": "market",
+      "title": "Rupee ends little changed near 92.97 before the RBI decision",
+      "summary": "The rupee closed at 92.97 per dollar on 3 December (provisional), down 2 paise, per PTI. It moved between 92.71 and 93.15 during the day. Dealers cited dollar buying by state-run oil companies and a stronger dollar; Reuters said the dollar index touched a 21-month high above 105. Brent crude fell 1.62% to $93.79 a barrel, per PTI. Reuters had the rupee at 92.96. Traders are waiting for the RBI's policy decision at 10 am on Friday 4 December; Reuters says most economists it polled expect a 0.25 percentage point rate rise.",
+      "status": "Market data · PTI, Reuters",
+      "numbers": [
+        {
+          "k": "Rupee close",
+          "v": "92.97 per $ (−2 paise, provisional)"
+        }
+      ],
+      "differs": "PTI gives 92.97 against a previous close of 92.95; Reuters gives 92.96 against 92.98, which it describes as 'up slightly'.",
+      "sources": [
+        {
+          "name": "PTI via DT Next",
+          "url": "https://www.dtnext.in/news/business/rupee-falls-2-paise-to-close-at-9297-against-us-dollar",
+          "primary": true
+        },
+        {
+          "name": "Business Recorder (Reuters)",
+          "url": "https://www.brecorder.com/news/40451919/indian-rupee-ends-choppy-day-flat-all-eyes-turn-to-rbi-policy-outcome"
+        }
+      ],
+      "added": "2026-12-03"
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "phase": "market",
+      "title": "Rupee ends near 93 per dollar despite the RBI's half-point rate rise",
+      "summary": "The rupee opened at 92.95 per dollar on 4 December and strengthened to 92.76 after the RBI raised its repo rate by 0.50 percentage points to 6%, per PTI. It gave up those gains as the US dollar rose against other currencies and importers bought dollars, and closed 3 paise weaker at 93.00 (provisional), per PTI. Reuters put the close at 92.97, little changed, and said the bigger-than-expected hike helped the rupee hold its ground while the dollar climbed to a 21-month high against major currencies. Lower oil prices and a rise in Indian shares limited the fall, per PTI.",
+      "status": "Market data · PTI, Reuters",
+      "differs": "PTI gives the close as 93.00 (−3 paise, provisional); Reuters gives 92.97, against 92.96 the day before.",
+      "numbers": [
+        {
+          "k": "Close (PTI)",
+          "v": "93.00, −3 paise"
+        },
+        {
+          "k": "Close (Reuters)",
+          "v": "92.97"
+        },
+        {
+          "k": "Strongest level",
+          "v": "92.76"
+        },
+        {
+          "k": "Repo rate",
+          "v": "6%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "PTI via Daily Excelsior",
+          "url": "https://www.dailyexcelsior.com/rupee-falls-3-paise-to-close-at-93-against-us-dollar-after-rbi-policy-decision",
+          "primary": true
+        },
+        {
+          "name": "Reuters via Business Recorder",
+          "url": "https://www.brecorder.com/news/40452094/outsized-rbi-rate-hike-helps-indian-indian-rupee-hold-ground-in-face-of-firmer-dollar"
+        }
+      ],
+      "added": "2026-12-04"
     }
-   ]
-  },
-  {
-   "date": "2026-03-10",
-   "dateLabel": "10 Mar 2026",
-   "phase": "market",
-   "title": "Past 92 as war in West Asia lifts oil",
-   "summary": "Soaring oil prices and fighting in the Gulf push the rupee past 92 for the first time.",
-   "status": "Market data",
-   "numbers": [
-    {
-     "k": "Rupee per $",
-     "v": "> 92"
-    }
-   ],
-   "link": "west-asia-oil",
-   "sources": [
-    {
-     "name": "Trading Economics",
-     "url": "https://tradingeconomics.com/india/currency/news/518615"
-    }
-   ]
-  },
-  {
-   "date": "2026-03-23",
-   "dateLabel": "23 Mar 2026",
-   "phase": "market",
-   "title": "A lifetime low of 93.96",
-   "summary": "Global uncertainty drives the rupee to a new record.",
-   "status": "Market data",
-   "numbers": [
-    {
-     "k": "Rupee per $",
-     "v": "93.96"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Bernama / Xinhua",
-     "url": "https://bernama.com/tv/news.php?id=2536891"
-    }
-   ]
-  },
-  {
-   "date": "2026-05-18",
-   "dateLabel": "18 May 2026",
-   "phase": "market",
-   "title": "Through 96 as oil surges",
-   "summary": "The rupee hits 96.25 in early trade after closing below 96 for the first time the previous Friday. Foreign investors pulled nearly $20 billion from Indian equities in the first four months of 2026.",
-   "status": "Market data",
-   "numbers": [
-    {
-     "k": "Rupee per $",
-     "v": "96.25"
-    },
-    {
-     "k": "FPI outflows, Jan–Apr",
-     "v": "≈ $20 bn"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Deccan Herald / PTI",
-     "url": "https://www.deccanherald.com/business/markets/rupee-falls-to-record-low-of-9625-against-us-dollar-in-early-trade-4006721"
-    },
-    {
-     "name": "Free Press Journal",
-     "url": "https://www.freepressjournal.in/business/rupee-slumps-to-all-time-low-of-9625-as-oil-surges-dollar-strengthens"
-    },
-    {
-     "name": "Gulf News",
-     "url": "https://gulfnews.com/amp/story/business%2Fmarkets%2Findian-rupee-hits-new-record-below-26-as-oil-surge-boosts-uae-remittance-value-1.500538193"
-    }
-   ]
-  },
-  {
-   "date": "2026-10-06",
-   "dateLabel": "6 Oct 2026",
-   "phase": "market",
-   "key": true,
-   "title": "Hovering near record lows ahead of the RBI decision",
-   "summary": "The rupee trades around 96.4 per dollar. The RBI keeps selling dollars to slow the fall, and markets price in a rate hike.",
-   "status": "Market data",
-   "numbers": [
-    {
-     "k": "Rupee per $",
-     "v": "≈ 96.4"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Trading Economics",
-     "url": "https://tradingeconomics.com/india/currency/news/589727"
-    },
-    {
-     "name": "Outlook Business",
-     "url": "https://www.outlookbusiness.com/economy-and-policy/rupee-nears-97-against-dollar-whats-driving-the-fall-and-how-india-is-fighting-back"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-05",
-   "dateLabel": "Late Oct–5 Nov",
-   "phase": "market",
-   "title": "RBI steps in; the rupee turns",
-   "summary": "After the RBI sells dollars and tightens currency rules, the rupee rises nearly 1% in October, one of Asia's best performers that month, and settles around 94.46 on 5 November.",
-   "status": "Market data",
-   "numbers": [
-    {
-     "k": "Close, 5 Nov",
-     "v": "94.46"
-    }
-   ],
-   "sources": [
-    {
-     "name": "NewsBytes",
-     "url": "https://www.newsbytesapp.com/news/business/indian-rupee-rises-nearly-1-to-9447-after-rbi-actions/tldr"
-    },
-    {
-     "name": "Telangana Today (PTI)",
-     "url": "https://telanganatoday.com/rupee-ends-unchanged-at-94-46-against-us-dollar-after-intraday-losses",
-     "primary": true
-    }
-   ],
-   "added": "2026-11-13"
-  },
-  {
-   "date": "2026-11-09",
-   "dateLabel": "9 Nov 2026",
-   "phase": "market",
-   "key": true,
-   "title": "A six-month high of 93.70",
-   "summary": "The rupee touches 93.70 per dollar in early trade, its strongest in about six months, as crude falls and foreign money flows back in. It has recovered more than 3% from its record low near 96.90, and closes the day at 93.93.",
-   "status": "Market data",
-   "numbers": [
-    {
-     "k": "Intraday high",
-     "v": "93.70"
-    },
-    {
-     "k": "Close",
-     "v": "93.93"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Kotak Neo",
-     "url": "https://www.kotakneo.com/news/global-markets/rupee-vs-dollar-today-november-9-2026-six-month-high/",
-     "primary": true
-    },
-    {
-     "name": "HDFC Sky (PTI)",
-     "url": "https://hdfcsky.com/news/rupee-rises-5-paise-to-close-at-93-93-against-us-dollar"
-    }
-   ],
-   "added": "2026-11-13"
-  },
-  {
-   "date": "2026-11-12",
-   "dateLabel": "12–13 Nov",
-   "phase": "market",
-   "title": "A small pullback from the high",
-   "summary": "The rupee slips 41 paise to close at 94.12 on 12 November as the dollar strengthens, then edges up to 94.05 in early trade on 13 November on foreign inflows and softer oil. One forex adviser still sees the broader trend favouring the rupee.",
-   "status": "Market data · PTI",
-   "numbers": [
-    {
-     "k": "Close, 12 Nov",
-     "v": "94.12"
-    },
-    {
-     "k": "Early, 13 Nov",
-     "v": "94.05"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Deccan Herald (PTI)",
-     "url": "https://www.deccanherald.com/business/markets/rupee-rises-7-paise-to-9405-against-us-dollar-in-early-trade-4216856",
-     "primary": true
-    },
-    {
-     "name": "HDFC Sky (PTI)",
-     "url": "https://hdfcsky.com/news/rupee-rises-7-paise-to-94-05-against-us-dollar-in-early-trade"
-    }
-   ],
-   "added": "2026-11-13"
-  },
-  {
-   "date": "2026-11-13",
-   "dateLabel": "13 Nov 2026",
-   "phase": "market",
-   "title": "Slips to 94.20 on US rate worries",
-   "summary": "The rupee falls 8 paise to close at 94.20 per dollar (provisional). Dealers point to a stronger dollar after higher-than-expected US inflation data, which raised bets that the US Federal Reserve will raise interest rates in December, and to falling Indian shares.",
-   "status": "Market data · PTI",
-   "numbers": [
-    {
-     "k": "Close",
-     "v": "94.20"
-    }
-   ],
-   "sources": [
-    {
-     "name": "HDFC Sky (PTI)",
-     "url": "https://hdfcsky.com/news/rupee-falls-8-paise-to-close-at-94-20-against-us-dollar",
-     "primary": true
-    },
-    {
-     "name": "The Sen Times (PTI)",
-     "url": "https://thesentimes.com/rupee-falls-8-paise-to-close-at-94-20-against-us-dollar/"
-    }
-   ],
-   "added": "2026-11-14"
-  },
-  {
-   "date": "2026-11-16",
-   "dateLabel": "16 Nov 2026",
-   "phase": "market",
-   "title": "Edges up to 94.13 as oil eases",
-   "summary": "The rupee rises 6 paise to 94.13 per dollar in early trade on Monday, after closing Friday at 94.19 (final figure). Forex traders credit lower crude oil prices and rising Indian shares, while a strong dollar, rising US bond yields and US-Iran tension limit the gain.",
-   "status": "Market data · PTI",
-   "numbers": [
-    {
-     "k": "Early trade",
-     "v": "94.13"
-    },
-    {
-     "k": "Friday close",
-     "v": "94.19"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Daily Excelsior (PTI)",
-     "url": "https://www.dailyexcelsior.com/rupee-rises-6-paise-to-94-13-against-us-dollar-in-early-trade",
-     "primary": true
-    }
-   ],
-   "added": "2026-11-16"
-  },
-  {
-   "date": "2026-11-17",
-   "dateLabel": "17 Nov 2026",
-   "phase": "market",
-   "title": "Rises to 93.63 as oil falls and foreign money flows in",
-   "summary": "The rupee closed Monday 25 paise stronger at 93.94 per dollar, then opened at 93.72 on Tuesday and touched 93.63 in early trade, PTI reports. Dealers credit lower oil prices, which ease India's import bill, and foreign investors buying Indian shares: they bought ₹4,864.68 crore of shares on Monday alone, according to exchange data. Moneycontrol links the inflows to investors moving money away from AI-linked trades elsewhere.",
-   "status": "Market data · PTI",
-   "differs": "Moneycontrol gives Monday's close as 93.93 and Tuesday's opening as 93.73; PTI gives 93.94 and 93.72.",
-   "numbers": [
-    {
-     "k": "Early trade",
-     "v": "93.63"
-    },
-    {
-     "k": "Monday close",
-     "v": "93.94"
-    }
-   ],
-   "sources": [
-    {
-     "name": "HDFC Sky (PTI)",
-     "url": "https://hdfcsky.com/news/rupee-rises-31-paise-to-93-63-against-us-dollar-in-early-trade-november-17-2026",
-     "primary": true
-    },
-    {
-     "name": "Moneycontrol via TradingView",
-     "url": "https://www.tradingview.com/news/moneycontrol:7fca6c7da094b:0-currency-check-rupee-opens-20-paise-higher-at-93-73-on-lower-oil-prices-foreign-inflows/"
-    }
-   ],
-   "added": "2026-11-17"
-  },
-  {
-   "date": "2026-11-20",
-   "dateLabel": "20 Nov 2026",
-   "phase": "market",
-   "title": "Rupee crosses 93 and closes at a seven-month high of 92.67",
-   "summary": "The rupee closed at 92.67 per dollar on Friday (provisional), 65 paise stronger than Thursday and its strongest level in seven months, PTI reports. During the day it crossed 93 for the first time since 20 April, per Business Today. Dealers credit foreign investors buying Indian shares, lower oil prices (Brent fell 1.82% to $90.31 during the day, per PTI) and a rally in Indian stocks. Business Today says foreign investors have put about $12 billion into Indian shares this month, and also points to exporters selling dollars and possible RBI action. On the two days before, PTI reported closes of 93.44 (provisional) on Wednesday and 93.32 on Thursday.",
-   "status": "Market data · PTI",
-   "differs": "NewsBytes gives 92.68 for Friday. PTI's own report gives the gain as both 65 and 67 paise. For Thursday, PTI gives a close of 93.32; Kotak Neo gives 93.29 in one place and 93.32 in another. For the 17 Nov close, Business Today gives 93.47.",
-   "numbers": [
-    {
-     "k": "Close, 20 Nov (provisional)",
-     "v": "92.67"
-    },
-    {
-     "k": "Close, 19 Nov",
-     "v": "93.32"
-    }
-   ],
-   "sources": [
-    {
-     "name": "HDFC Sky (PTI)",
-     "url": "https://hdfcsky.com/news/rupee-settles-above-93-level-after-7-months-on-fii-flows-weak-crude-gains-65-paise-to-92-67-usd",
-     "primary": true
-    },
-    {
-     "name": "Business Today",
-     "url": "https://www.businesstoday.in/india/story/rupee-breaches-93-mark-hits-7-month-high-as-fpis-pump-12-billion-into-indian-stocks-568697-2026-11-20"
-    },
-    {
-     "name": "NewsBytes",
-     "url": "https://www.newsbytesapp.com/news/business/indian-rupee-hits-7-month-high-at-9268-per-dollar/tldr"
-    },
-    {
-     "name": "HDFC Sky (PTI), 18 Nov",
-     "url": "https://hdfcsky.com/news/rupee-rises-7-paise-to-close-at-93-44-against-us-dollar"
-    },
-    {
-     "name": "Kotak Neo",
-     "url": "https://www.kotakneo.com/news/global-markets/rupee-strengthens-against-us-dollar-for-fifth-straight-session-on-record-fpi-buying/"
-    }
-   ],
-   "added": "2026-11-20"
-  },
-  {
-   "date": "2026-11-20",
-   "dateLabel": "20 Nov 2026 (week to 13 Nov)",
-   "phase": "data",
-   "title": "Forex reserves fall $14.2 billion to a three-month low; rupee on track for its best month in eight years",
-   "summary": "India's foreign exchange reserves fell by $14.20 billion to $705.34 billion in the week to 13 November, the lowest in about three months, RBI data released on Friday show, per The Tribune and Moody's via TradingView. Foreign currency assets fell $7.90 billion and gold holdings $6.18 billion. Forex reserves are the dollars, other currencies and gold the RBI holds, partly to steady the rupee. Separately, Business Standard reports the rupee is up 2.46% in November so far, on course for its best monthly gain in more than eight years, helped by nearly $13 billion of foreign investment.",
-   "status": "Official data · RBI; Market data · Business Standard",
-   "differs": "Business Standard gives Friday's close as 92.68; PTI gives 92.67 (provisional).",
-   "numbers": [
-    {
-     "k": "Forex reserves, 13 Nov",
-     "v": "$705.34 bn"
-    },
-    {
-     "k": "Weekly change",
-     "v": "−$14.20 bn"
-    },
-    {
-     "k": "Rupee gain in Nov so far",
-     "v": "2.46%"
-    }
-   ],
-   "sources": [
-    {
-     "name": "The Tribune",
-     "url": "https://www.tribuneindia.com/news/business/forex-reserves-fall-usd-14-2-billion-to-3-month-low-of-usd-705-34-billion/",
-     "primary": true
-    },
-    {
-     "name": "Moody's via TradingView",
-     "url": "https://www.tradingview.com/news/moodys:96f6915d0746b:0-india-s-forex-reserves-fall-14-21-bn-to-705-34-bn/"
-    },
-    {
-     "name": "Business Standard",
-     "url": "https://www.business-standard.com/amp/markets/news/rupee-set-for-best-monthly-gain-in-8-years-on-strong-foreign-fund-inflows-126112001061_1.html"
-    }
-   ],
-   "added": "2026-11-23"
-  },
-  {
-   "date": "2026-11-23",
-   "dateLabel": "23 Nov 2026",
-   "phase": "market",
-   "title": "Rupee ends its rally, closing 30 paise weaker at 92.92 as Indian shares fall",
-   "summary": "The rupee settled 30 paise weaker at 92.92 per dollar on Monday (provisional), PTI reports via Telangana Today. It had strengthened to 92.43 early on, helped by cheaper oil, but weakened as Indian shares fell sharply; it touched 93.11 during the day. A dealer at Mirae Asset Sharekhan linked the fall to the drop in Indian shares. A firm US dollar, near a 19-month high, also weighed, per Angel One. Brent crude was at $92.08 a barrel, down 0.53%. Angel One describes the move as the rupee easing slightly from a seven-month high.",
-   "status": "Market data · PTI, Angel One",
-   "differs": "PTI reports differ on Monday's opening rate: 92.47 in the closing report (Telangana Today) and 93.47 in the early-trade report (HDFC Sky). Angel One gives a level of 92.9160 at 6:09 pm. Business Standard put the day's low at 93.08 at 12:30 pm; PTI gives 93.11. PTI's final figure for Friday's close is 92.62; its provisional figure on Friday was 92.67.",
-   "numbers": [
-    {
-     "k": "Close, 23 Nov",
-     "v": "92.92 (provisional)"
-    },
-    {
-     "k": "Change",
-     "v": "−30 paise"
-    },
-    {
-     "k": "Weakest level",
-     "v": "93.11"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Telangana Today (PTI)",
-     "url": "https://telanganatoday.com/indian-rupee-reverses-gains-settles-at-92-92-against-us-dollar",
-     "primary": true
-    },
-    {
-     "name": "Angel One",
-     "url": "https://www.angelone.in/news/economy/usd-inr-rupee-eases-slightly-from-7-month-high-around-92-92-against-us-dollar"
-    },
-    {
-     "name": "ETV Bharat (PTI)",
-     "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-november-23-2026-enn26112300948"
-    },
-    {
-     "name": "HDFC Sky (PTI)",
-     "url": "https://hdfcsky.com/news/rupee-declines-23-paise-to-92-85-against-us-dollar-in-early-trade-november-23-2026"
-    },
-    {
-     "name": "Business Standard (live blog)",
-     "url": "https://www.business-standard.com/markets/news/stock-market-live-november-23-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126112300084_1.html"
-    }
-   ],
-   "added": "2026-11-25"
-  },
-  {
-   "date": "2026-11-25",
-   "dateLabel": "25 Nov 2026",
-   "phase": "market",
-   "title": "Rupee rises 69 paise to close at 92.16, an eight-month high that erases its losses for the financial year",
-   "summary": "The rupee opened at 92.65 per dollar on Wednesday and closed at 92.16 (provisional), up 69 paise from Monday's close of 92.85, PTI reports. PTI calls it the rupee's highest level this year and an eight-month high; it wipes out all the rupee's losses since the financial year began in April. The rupee has gained in five straight sessions since 94.19 on 13 November. Currency markets were shut on Tuesday for Guru Nanak Jayanti. Analysts quoted by PTI credit strong buying in Indian shares, foreign investor inflows, cheaper crude and RBI steps to improve dollar supply; a firm US dollar limited the gains. Foreign investors bought a net ₹5,672.99 crore of Indian shares on Monday, per exchange data cited by PTI. Brent crude was at $91.55 a barrel. A stronger rupee makes imports such as fuel and foreign travel slightly cheaper.",
-   "status": "Market data · PTI, AIR News",
-   "differs": "PTI's afternoon report gave a best level of 92.29; DSIJ put the best level at 92.18 and InCred Money at 92.21. AIR News first reported a close of 92.23, then 92.16. The 92.16 close is provisional. PTI's final figure for Monday's close is 92.85, not the provisional 92.92 shown earlier.",
-   "numbers": [
-    {
-     "k": "Open, 25 Nov",
-     "v": "92.65"
-    },
-    {
-     "k": "Close, 25 Nov",
-     "v": "92.16 (provisional), +69 paise"
-    },
-    {
-     "k": "Monday's close (PTI final)",
-     "v": "92.85"
-    }
-   ],
-   "sources": [
-    {
-     "name": "The Pioneer (PTI)",
-     "url": "https://dailypioneer.com/business/rupee-rises-69-paise-eight-month-high-9216-us-dollar",
-     "primary": true
-    },
-    {
-     "name": "AIR News",
-     "url": "https://www.airnews.in/articles/f4d0d73d8b-rupee-jumps-69-paise-to-92-16-against-dollar-erasing-all-fy26-losses"
-    },
-    {
-     "name": "Metrovaartha",
-     "url": "https://english.metrovaartha.com/economy/market/rupee-soars-69-paise-to-settle-at-its-8-month-high-of-9216-against-us-dollar"
-    },
-    {
-     "name": "ThePrint (PTI)",
-     "url": "https://theprint.in/economy/rupee-recoups-all-its-fy27-losses-climbs-56-paise-to-hit-eight-month-high-of-92-29-usd-intraday/3108400/"
-    },
-    {
-     "name": "DSIJ",
-     "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-surges-1500-points-nifty-50-gains-185-as-fmcg-and-banking-stocks-lead-market-recovery-60621"
-    },
-    {
-     "name": "InCred Money",
-     "url": "https://www.incredmoney.com/blog/stock-market-today-highlights-25-november-2026/"
-    }
-   ],
-   "added": "2026-11-26"
-  },
-  {
-   "date": "2026-11-26",
-   "dateLabel": "26 Nov 2026",
-   "phase": "market",
-   "title": "Rupee slips 24 paise to 92.44 as oil rises and US tariff worries weigh",
-   "summary": "The rupee opened at 92.50 per dollar on Thursday and closed at 92.44 (provisional), down 24 paise, PTI reports. It moved between 92.31 and 92.66 during the day. Forex traders blamed higher crude oil prices and worries over the proposed US tariffs of up to 25% on Indian goods; foreign investor inflows limited the fall. Rajeev Sharan of Brickwork Ratings said Brent crude climbing back above $95 a barrel and the tariff proposal were the two pressures. Brent was at $93.80 a barrel in futures trade at the time of the report. Foreign investors bought a net ₹4,479.08 crore of Indian shares on Wednesday, per exchange data. PTI now gives Wednesday's close as 92.20, up 65 paise, not the provisional 92.16 shown earlier.",
-   "status": "Market data · PTI",
-   "differs": "PTI's afternoon report gives a provisional close of 92.44, down 24 paise; a later Millennium Post report says the rupee settled at 92.38, down 18 paise.",
-   "numbers": [
-    {
-     "k": "Open, 26 Nov",
-     "v": "92.50"
-    },
-    {
-     "k": "Close, 26 Nov",
-     "v": "92.44 (provisional), −24 paise"
-    },
-    {
-     "k": "Wednesday's close (revised)",
-     "v": "92.20"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Telangana Today (PTI)",
-     "url": "https://telanganatoday.com/rupee-retreats-after-65-paise-rally-settles-at-92-44-against-dollar",
-     "primary": true
-    },
-    {
-     "name": "Millennium Post",
-     "url": "https://www.millenniumpost.in/business/rupee-declines-18-paise-to-9238-against-us-dollar-684683"
-    }
-   ],
-   "link": "india-us-trade-deal",
-   "added": "2026-11-27"
-  },
-  {
-   "date": "2026-11-27",
-   "dateLabel": "27 Nov 2026",
-   "phase": "market",
-   "title": "Rupee falls 60 paise to 92.98 as oil climbs and the dollar firms",
-   "summary": "The rupee opened at 92.44 per dollar on Friday and closed at 92.98 (provisional), down 60 paise, PTI reports. It touched 93.01 during the day, its weakest level of the session. Anuj Choudhary of Mirae Asset Sharekhan said crude oil rose after reports that Houthis attacked a Saudi Aramco facility, and also pointed to a firmer dollar and month-end dollar demand from importers. Brent crude was at $97.19 a barrel in futures trade, and the dollar index at 103.77. Kaveri More of Choice Broking said record foreign share purchases in November, of $15.16 billion, had supported the rupee. Foreign investors bought a net ₹5,843.33 crore of Indian shares on Thursday. The Sensex fell 1.17% and the Nifty 1.07% on Friday. PTI notes the rupee had recovered nearly 5% from its record closing low of 96.88 on 8 October.",
-   "status": "Market data",
-   "numbers": [
-    {
-     "k": "Close, 27 Nov",
-     "v": "92.98 (provisional)"
-    },
-    {
-     "k": "Change",
-     "v": "−60 paise"
-    },
-    {
-     "k": "Day's weakest",
-     "v": "93.01"
-    },
-    {
-     "k": "Brent",
-     "v": "$97.19"
-    }
-   ],
-   "differs": "PTI's Friday report gives Thursday's close as 92.38, after an 18-paise fall; its Thursday report had given a provisional close of 92.44, down 24 paise.",
-   "sources": [
-    {
-     "name": "Telangana Today (PTI)",
-     "url": "https://telanganatoday.com/strong-dollar-rising-crude-prices-drag-rupee-down-to-92-98",
-     "primary": true
-    },
-    {
-     "name": "HDFC Sky (PTI)",
-     "url": "https://hdfcsky.com/news/rupee-nosedives-60-paise-to-settle-at-92-98-against-us-dollar"
-    }
-   ],
-   "added": "2026-11-28"
-  },
-  {
-   "date": "2026-11-27",
-   "dateLabel": "27 Nov 2026",
-   "phase": "data",
-   "title": "Forex reserves fall $4.44 billion to $700.90 billion, mainly on lower gold values",
-   "summary": "India's foreign exchange reserves fell $4.44 billion to $700.90 billion in the week to 20 November, RBI data released on Friday, 27 November, show. Most of the fall came from gold, whose value dropped $4.10 billion to $94.52 billion. Foreign currency assets slipped $266 million to $583.19 billion. The Tribune (ANI) calls it a 16-week low. Reserves are the RBI's buffer for selling dollars to steady the rupee.",
-   "status": "Official data · RBI",
-   "numbers": [
-    {
-     "k": "Reserves, 20 Nov week",
-     "v": "$700.90 bn"
-    },
-    {
-     "k": "Weekly change",
-     "v": "−$4.44 bn"
-    },
-    {
-     "k": "Gold",
-     "v": "$94.52 bn"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Business Standard",
-     "url": "https://www.business-standard.com/amp/finance/news/india-s-forex-reserves-fall-4-44-billion-to-700-90-billion-on-gold-losses-126112700994_1.html",
-     "primary": true
-    },
-    {
-     "name": "The Tribune (ANI)",
-     "url": "https://www.tribuneindia.com/news/central-bank/indias-forex-reserves-fall-to-16-week-low-of-usd-700-90-billion-as-gold-reserves-decline"
-    }
-   ],
-   "added": "2026-11-29"
-  },
-  {
-   "date": "2026-11-30",
-   "dateLabel": "30 Nov 2026",
-   "phase": "market",
-   "title": "Rupee rises 60 paise to 92.40 on foreign inflows",
-   "summary": "The rupee closed at 92.40 per dollar on 30 November, up 60 paise, per PTI. It opened at 92.91 and touched 92.30 during the day. Dealers cited foreign inflows of more than $16 billion in November, foreign investors' share buying and progress in India–US trade talks, while a firmer dollar and higher oil prices limited gains, per PTI. One analyst said investors were cautious before the RBI's decision on Friday, where a rate rise is widely expected.",
-   "status": "Market data · PTI",
-   "numbers": [
-    {
-     "k": "Close",
-     "v": "92.40 (+60 paise)"
-    },
-    {
-     "k": "Previous close",
-     "v": "93.00 (PTI, final)"
-    }
-   ],
-   "differs": "PTI's provisional report gave the close as 92.35, up 65 paise; Nation Press gave 92.30. PTI now gives the 27 Nov close as 93.00, not the provisional 92.98. Nation Press says November was the rupee's best month since 2018; this was not confirmed elsewhere.",
-   "sources": [
-    {
-     "name": "PTI via ThePrint",
-     "url": "https://theprint.in/economy/rupee-rebounds-60-paise-to-close-at-92-40-against-us-dollar-on-fii-inflows/3113576/",
-     "primary": true
-    },
-    {
-     "name": "PTI via Greater Kashmir",
-     "url": "https://www.greaterkashmir.com/national/rupee-rebounds-65-paise-to-close-at-9235-against-us-dollar-12853689"
-    },
-    {
-     "name": "Nation Press",
-     "url": "https://www.nationpress.com/national/rupee-posts-best-month-since-2018"
-    }
-   ],
-   "link": "rbi-rate-cycle",
-   "added": "2026-12-01"
-  },
-  {
-   "date": "2026-12-01",
-   "dateLabel": "1 Dec 2026",
-   "phase": "market",
-   "title": "Rupee ends flat at 92.40 after giving up early gains",
-   "summary": "The rupee closed unchanged at 92.40 per dollar on 1 December, per PTI. It opened at 92.08, strengthened to 91.45 during the day on strong economic data, then fell to 92.54 before recovering, per PTI. Dealers said higher oil prices, falling Indian shares and a strong dollar wiped out the early gains. Investors are watching the RBI's decision later this week, per PTI. Foreign investors bought shares worth a net ₹6,305.37 crore on 30 November, per exchange data cited by PTI.",
-   "status": "Market data · PTI",
-   "numbers": [
-    {
-     "k": "Close",
-     "v": "92.40 (unchanged)"
-    },
-    {
-     "k": "Day's range",
-     "v": "91.45–92.54"
-    }
-   ],
-   "differs": "Early-trade reports differ: one PTI report put the rupee at 91.88, up 52 paise; Jammu Links News put it at 91.70, up 70 paise. The closing figure of 92.40 is provisional.",
-   "sources": [
-    {
-     "name": "PTI via Metro Vaartha",
-     "url": "https://english.metrovaartha.com/economy/market/rupee-settles-unchanged-at-9240-against-us-dollar",
-     "primary": true
-    },
-    {
-     "name": "PTI via Awaz The Voice",
-     "url": "https://www.awazthevoice.in/business-news/rupee-settles-unchanged-at-against-us-dollar-71802.html"
-    },
-    {
-     "name": "NewsBytes",
-     "url": "https://www.newsbytesapp.com/news/business/rupee-ends-flat-at-9240-against-us-dollar-amid-volatility/tldr"
-    },
-    {
-     "name": "ETV Bharat (PTI)",
-     "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-1-2026-enn26120101044"
-    },
-    {
-     "name": "Jammu Links News",
-     "url": "https://www.jammulinksnews.com/rupee-strengthens-70-paise-to-91-70-against-us-dollar-in-early-trade/"
-    }
-   ],
-   "link": "rbi-rate-cycle",
-   "added": "2026-12-02"
-  },
-  {
-   "date": "2026-12-02",
-   "dateLabel": "2 Dec 2026",
-   "phase": "market",
-   "title": "Rupee falls 53 paise to 92.95 as oil rises and refiners return to the market",
-   "summary": "The rupee closed at 92.95 per dollar on 2 December, down 53 paise, per PTI. It opened at 92.70 and moved between 92.65 and 93.20 during the day. Dealers cited higher crude prices, a sharp fall in Indian shares and a firmer dollar, as well as the RBI letting state-run oil refiners buy half their daily dollar needs in the market again. Reuters had a close of 92.98, the weakest since 20 November, and also cited dollar demand linked to an index rebalancing. Traders are cautious before the RBI's policy decision on Friday 4 December.",
-   "status": "Market data · PTI, Reuters",
-   "numbers": [
-    {
-     "k": "Rupee close",
-     "v": "92.95 per $ (−53 paise)"
-    }
-   ],
-   "differs": "PTI gives the close as 92.95 against a previous close of 92.42; Reuters gives 92.98 against 92.50. PTI's earlier report put the 1 December close at 92.40.",
-   "sources": [
-    {
-     "name": "ThePrint (PTI)",
-     "url": "https://theprint.in/economy/rupee-drops-53-paise-to-settle-at-92-95-against-us-dollar/3115862/",
-     "primary": true
-    },
-    {
-     "name": "Business Recorder (Reuters)",
-     "url": "https://www.brecorder.com/news/40451743/indian-rupee-hits-near-two-week-low-on-index-rebalancing-outflows-oil-firms-return"
-    }
-   ],
-   "added": "2026-12-03"
-  },
-  {
-   "date": "2026-12-03",
-   "dateLabel": "3 Dec 2026",
-   "phase": "market",
-   "title": "Rupee ends little changed near 92.97 before the RBI decision",
-   "summary": "The rupee closed at 92.97 per dollar on 3 December (provisional), down 2 paise, per PTI. It moved between 92.71 and 93.15 during the day. Dealers cited dollar buying by state-run oil companies and a stronger dollar; Reuters said the dollar index touched a 21-month high above 105. Brent crude fell 1.62% to $93.79 a barrel, per PTI. Reuters had the rupee at 92.96. Traders are waiting for the RBI's policy decision at 10 am on Friday 4 December; Reuters says most economists it polled expect a 0.25 percentage point rate rise.",
-   "status": "Market data · PTI, Reuters",
-   "numbers": [
-    {
-     "k": "Rupee close",
-     "v": "92.97 per $ (−2 paise, provisional)"
-    }
-   ],
-   "differs": "PTI gives 92.97 against a previous close of 92.95; Reuters gives 92.96 against 92.98, which it describes as 'up slightly'.",
-   "sources": [
-    {
-     "name": "PTI via DT Next",
-     "url": "https://www.dtnext.in/news/business/rupee-falls-2-paise-to-close-at-9297-against-us-dollar",
-     "primary": true
-    },
-    {
-     "name": "Business Recorder (Reuters)",
-     "url": "https://www.brecorder.com/news/40451919/indian-rupee-ends-choppy-day-flat-all-eyes-turn-to-rbi-policy-outcome"
-    }
-   ],
-   "added": "2026-12-03"
-  }
- ]
+  ]
 }

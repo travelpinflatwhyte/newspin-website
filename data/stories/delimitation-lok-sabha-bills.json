@@ -14,7 +14,7 @@
  "dek": "A plan to enlarge the Lok Sabha and assemblies by half and add seats for women failed in April. A revised version passed both Houses in December.",
  "seoTitle": "Delimitation bill 2026: Lok Sabha seats explained",
  "importance": 4,
- "status": "Passed by Rajya Sabha 177–65; states must now approve",
+ "status": "Passed by Parliament; at least 13 states plan sittings to approve it",
  "tone": "hot",
  "big": "850",
  "delta": "proposed Lok Sabha maximum",
@@ -24,7 +24,7 @@
  "glance": {
   "what": "Parliament has passed bills that would raise every state's number of Lok Sabha and assembly seats by 50% and bring in seats reserved for women. The Lok Sabha voted 363 to 166 on 1 December and the Rajya Sabha 177 to 65 on 3 December, both above the two-thirds needed. A similar package failed on 17 April 2026, 298 to 230.",
   "why": "Delimitation decides how many MPs and MLAs each state gets and where constituency lines fall. Since 1976 each state's share of Lok Sabha seats has been frozen on 1971 population figures. Southern states, whose populations grew more slowly, have feared losing seats to northern states if seats were redrawn by today's population. Raising every state's seats by the same proportion keeps each state's share as it is. The bills would also bring in the one-third quota for women passed in 2023.",
-  "next": "At least half the state legislatures must approve the constitutional amendment, and then the President must sign it. A delimitation commission would then redraw constituencies."
+  "next": "At least half the state legislatures (14 of 28) must approve the constitutional amendment; sittings in at least 13 states are planned from 7 December. Then the President must sign it, and a delimitation commission would redraw constituencies."
  },
  "keyNumbers": [
   {
@@ -63,11 +63,26 @@
  "upcoming": [
   {
    "date": "2026-12-07",
-   "label": "7–8 Dec",
-   "text": "Chhattisgarh Assembly special session to approve the amendment"
+   "label": "7 Dec",
+   "text": "Assembly sittings begin in Chhattisgarh (7–8 Dec), Assam, Andhra Pradesh and Madhya Pradesh (7–11 Dec), per reports"
+  },
+  {
+   "date": "2026-12-09",
+   "label": "9 Dec",
+   "text": "Meghalaya's one-day special sitting; Rajasthan and Manipur expected, per Daily Jagran"
+  },
+  {
+   "date": "2026-12-10",
+   "label": "10 Dec",
+   "text": "Odisha Assembly sitting on the amendment"
+  },
+  {
+   "date": "2026-12-11",
+   "label": "11 Dec",
+   "text": "Uttar Pradesh session likely to begin, per Daily Jagran"
   }
  ],
- "next": "Approval by at least 14 of the 28 state legislatures — Chhattisgarh holds a special session on 7–8 December — then the President's signature; then a delimitation commission redraws the map. Kapil Sibal has said the bills will be challenged in court.",
+ "next": "Approval by at least 14 of the 28 state legislatures; at least 13 states plan sittings between 7 and 12 December. Then the President's signature, and a delimitation commission to redraw the map. Kapil Sibal has said the bills will be challenged in court.",
  "links": [],
  "events": [
   {
@@ -643,6 +658,45 @@
     {
      "name": "Organiser",
      "url": "https://organiser.org/2026/12/04/430680/bharat/chhattisgarh/delimitation-bill-2026-chhattisgarh-set-to-become-first-state-to-ratify-womens-quota-linked-constitutional-amendment/"
+    }
+   ],
+   "added": "2026-12-05"
+  },
+  {
+   "date": "2026-12-05",
+   "dateLabel": "5 Dec 2026",
+   "phase": "policy",
+   "title": "At least 13 states plan Assembly sittings from 7 December to approve the amendment",
+   "summary": "At least 13 states plan special sittings, or are bringing forward Assembly sessions, to approve the Constitution (132nd Amendment) Bill, per India TV, Daijiworld and Daily Jagran: Uttar Pradesh, Chhattisgarh, Assam, Andhra Pradesh, Rajasthan, Odisha, Madhya Pradesh, Bihar, Manipur, Meghalaya, Arunachal Pradesh, Nagaland and Tripura. Daily Jagran reports Assam has moved its winter session forward a week to open on 7 December, Andhra Pradesh's Governor has called a special sitting on 7 December, Madhya Pradesh will move a proposal during its 7–11 December session, Meghalaya will sit on 9 December and Odisha on 10 December; Uttar Pradesh's session is likely to start on 11 December. Parliamentary Affairs Minister Kiren Rijiju said the Rajya Sabha Secretariat has asked state legislatures to ratify the bill, per India TV. At least 14 of the 28 state legislatures must approve it before it goes to the President; the BJP and its NDA allies govern 20 states, per India TV and Daily Jagran.",
+   "status": "Reported; Stated · state leaders and Assembly officials",
+   "differs": "India TV and Daijiworld say Bihar's Chief Minister announced a special session on 7 December; Daily Jagran quotes Bihar's Speaker as saying dates are still being finalised for a session next week.",
+   "numbers": [
+    {
+     "k": "States planning sittings",
+     "v": "at least 13 (reported)"
+    },
+    {
+     "k": "States needed",
+     "v": "at least 14 of 28"
+    },
+    {
+     "k": "States run by NDA",
+     "v": "20"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Daily Jagran",
+     "url": "https://www.thedailyjagran.com/india/news/up-assam-bihar-among-13-states-to-hold-special-sessions-for-constitution-132nd-amendment-bill-ratification-10338761",
+     "primary": true
+    },
+    {
+     "name": "India TV",
+     "url": "https://www.indiatvnews.com/news/india/uttar-pradesh-andhra-bihar-among-13-states-to-call-special-session-to-ratify-women-s-quota-bill-2026-12-05-1061122"
+    },
+    {
+     "name": "Daijiworld",
+     "url": "https://daijiworld.com/news/newsDisplay?newsID=1337153"
     }
    ],
    "added": "2026-12-05"

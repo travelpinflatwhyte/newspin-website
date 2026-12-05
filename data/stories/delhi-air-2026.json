@@ -9,28 +9,28 @@
   "dek": "From a clean October day to Diwali smog, Stage III curbs and their lifting. How Delhi's air turned this season, and what the rules mean for you.",
   "seoTitle": "Delhi AQI and GRAP 2026: winter pollution timeline",
   "importance": 4,
-  "status": "Very poor · Stage II; 'poor' forecast for the weekend",
+  "status": "Very poor · Stage II; improvement forecast from 7 Dec",
   "tone": "hot",
-  "big": "310",
+  "big": "308",
   "delta": "very poor",
-  "bigLabel": "Delhi's 24-hour average AQI on 3 Dec (CPCB, via PTI), up from 293 on 2 Dec and back in the 'very poor' band. November's average of 299 was the lowest for the month since 2015.",
-  "updated": "2026-12-04",
+  "bigLabel": "Delhi's 24-hour average AQI on 4 Dec (CPCB, via PTI), a second 'very poor' day after 310 on 3 Dec. Saturday morning's reading was 314 (IANS). November's average of 299 was the lowest for the month since 2015.",
+  "updated": "2026-12-05",
   "glance": {
     "what": "Delhi's air turned 'severe' on 13 November, with AQI at 403, then eased into the 'poor' band: 214 at 7 am on 18 November, 289 at 8:30 am on 19 November, 269 at 8 am on 20 November, the season's coldest morning so far, 278 on 21 November, with 25 of 57 stations 'very poor', 237 at 9 am on 22 November, a daily average of 227 on 24 November, 220 on 25 November, 224 on 26 November, 226 on 27 November and 293 for 28 November as a whole, the highest since 14 November, with 29 of 59 stations 'very poor'. On the morning of 29 November it reached 329 ('very poor'), with Chandni Chowk 'severe' at 428. Curbs moved from Stage I on 21 October to Stage III on 6 November; the air commission lifted Stage III on 17 November, leaving Stage I and II in force. Diwali brought the worst festival-day air since 2021.",
     "why": "Air in the 'very poor' and 'severe' bands harms everyone's lungs, especially children, older people and anyone with asthma or heart disease. Each GRAP stage adds limits on construction, vehicles and burning.",
-    "next": "Delhi's air slipped back to 'very poor' at 310 on 3 December, the season's coldest day so far, after 284 on 1 December and 293 on 2 December. The official forecast expects 'poor' air from 4 to 6 December. Stage I and II curbs stay. The air commission wants Delhi and nearby states to cut pollution by 15–20% in 2027."
+    "next": "Delhi's air was 'very poor' at 310 on 3 December and 308 on 4 December, and 314 on Saturday morning. The official forecast expects pollution to ease from Monday, 7 December. Stage I and II curbs stay. The air commission wants Delhi and nearby states to cut pollution by 15–20% in 2027."
   },
   "keyNumbers": [
     {
-      "label": "Daily AQI, 3 Dec",
-      "value": "310",
-      "note": "very poor; 37 of 58 stations 'very poor'",
+      "label": "Daily AQI, 4 Dec",
+      "value": "308",
+      "note": "very poor; 35 of 57 stations 'very poor'",
       "hot": true
     },
     {
-      "label": "Daily AQI, 1 Dec",
-      "value": "284",
-      "note": "poor; lowest 1 Dec since 2019"
+      "label": "Daily AQI, 3 Dec",
+      "value": "310",
+      "note": "very poor; season's coldest day"
     },
     {
       "label": "November average",
@@ -66,7 +66,7 @@
       "text": "Entry curbs on non-BS-VI outside vehicles end"
     }
   ],
-  "next": "The official forecast expects 'poor' air from 4 to 6 December; whether GRAP restrictions change; Delhi's construction ban from 10 December; the fog season.",
+  "next": "The official forecast expects pollution to ease from Monday, 7 December; whether GRAP restrictions change; Delhi's construction ban from 10 December; the fog season.",
   "links": [
     "west-asia-oil"
   ],
@@ -1134,6 +1134,53 @@
         }
       ],
       "added": "2026-12-04"
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "phase": "data",
+      "title": "Daily AQI 308, a second 'very poor' day; improvement forecast from Monday",
+      "summary": "Delhi's 24-hour average AQI was 308 ('very poor') on Friday, 4 December, down slightly from 310 the day before, PTI reports. Of 57 monitoring stations, 35 were 'very poor' and 22 'poor'. Vehicles were the largest single source of fine particles (PM2.5) at 22.9%, per the official decision-support system cited by PTI. Friday was the season's coldest day for a second day, with a maximum of 25°C at Safdarjung, per IANS. The official early-warning system expects PM2.5 and PM10 levels to fall from Monday, 7 December. On Saturday morning the CPCB reading was 314, per IANS and IBTimes, a third 'very poor' day; DTU was 'severe' at 407.",
+      "status": "Official data · CPCB (via PTI, IANS)",
+      "numbers": [
+        {
+          "k": "Daily AQI, 4 Dec",
+          "v": "308 (very poor)"
+        },
+        {
+          "k": "Stations 'very poor'",
+          "v": "35 of 57"
+        },
+        {
+          "k": "Vehicles' share of PM2.5",
+          "v": "22.9%"
+        },
+        {
+          "k": "Saturday morning, 5 Dec",
+          "v": "314"
+        }
+      ],
+      "differs": "ITDC India ePress gives Saturday's reading as 312; IANS and IBTimes give 314. Neither says what time the reading was taken.",
+      "sources": [
+        {
+          "name": "PTI via ThePrint",
+          "url": "https://theprint.in/india/delhis-air-quality-remains-very-poor-for-second-day-improvement-likely-from-monday/3117819/",
+          "primary": true
+        },
+        {
+          "name": "IANS via Punjab News Express",
+          "url": "https://punjabnewsexpress.com/national/news/delhis-air-quality-remains-very-poor-for-third-consecutive-day-aqi-recorded-at-314-334412"
+        },
+        {
+          "name": "IBTimes India",
+          "url": "https://www.ibtimes.co.in/jk-sees-fresh-snowfall-rain-western-disturbance-remains-active-delhi-aqi-stays-very-poor-314-908917"
+        },
+        {
+          "name": "ITDC India ePress",
+          "url": "https://itdcindia.com/delhi-air-quality-remains-very-poor-third-consecutive-day/"
+        }
+      ],
+      "added": "2026-12-05"
     }
   ],
   "deltaTone": "neutral"

@@ -10,48 +10,48 @@
   "dek": "How the S&P 500, Dow and Nasdaq opened and closed each trading day, the gap at the open, and the reasons reporters gave. Dates are US dates; the close comes at 2:30 am IST.",
   "seoTitle": "S&P 500, Dow and Nasdaq today: open, close and gap, day by day",
   "importance": 4,
-  "status": "Dow's seven-day run ends; S&P 500 edges up 0.06% as bitcoin slides",
+  "status": "S&P 500 falls 1.47% as Nvidia slides and the US loses jobs",
   "tone": "live",
-  "big": "7,405.98",
-  "delta": "▲ 0.06%",
-  "bigLabel": "S&P 500 close on Thursday 3 Dec (US time), per AP, Vista Partners and Yahoo Finance",
-  "updated": "2026-12-04",
+  "big": "7,297.07",
+  "delta": "▼ 1.47%",
+  "bigLabel": "S&P 500 close on Friday 4 Dec (US time), per AP and Reuters",
+  "updated": "2026-12-05",
   "market": {
     "index": "S&P 500",
     "second": "Dow and Nasdaq",
     "tz": "US time; closes 2:30 am IST"
   },
   "glance": {
-    "what": "The S&P 500 rose 0.06% to 7,405.98 on Thursday 3 December after an early fall. The Dow fell 0.20%, ending a seven-day winning run, and the Nasdaq rose 0.34% as chip shares recovered. A US security agency's warning about encryption sent bitcoin down to its lowest in about two years and lifted cybersecurity shares. The 10-year Treasury yield stayed near 5.08%.",
+    "what": "The S&P 500 fell 1.47% to 7,297.07 on Friday 4 December, ending the week roughly where it started. Nvidia fell 7.81% after delaying its quarterly report and disclosing weaknesses in its financial controls, and a report on OpenAI's revenue hit other AI shares. US employers cut 6,000 jobs in November, and the 10-year Treasury yield fell to 5.01%.",
     "why": "Doubts about AI spending, new US tariff proposals and expectations of a Fed rate rise in December are weighing on tech shares. Big US moves often set the tone for Indian markets the next trading day.",
-    "next": "The November jobs report is due on Friday 4 December, and traders expect the Fed to raise rates at its meeting on 9 December."
+    "next": "The Fed meets on 8–9 December; traders expect a quarter-point rate rise, and bets on a larger one have nearly gone, per Reuters."
   },
   "keyNumbers": [
     {
-      "label": "S&P 500, 3 Dec",
-      "value": "7,405.98",
-      "note": "+0.06%",
+      "label": "S&P 500, 4 Dec",
+      "value": "7,297.07",
+      "note": "−1.47%",
       "hot": true
     },
     {
       "label": "Dow",
-      "value": "51,156.87",
-      "note": "−0.20%"
+      "value": "50,760.79",
+      "note": "−0.77%"
     },
     {
       "label": "Nasdaq",
-      "value": "24,773.02",
-      "note": "+0.34%"
+      "value": "24,186.78",
+      "note": "−2.37%"
     },
     {
       "label": "10-year yield",
-      "value": "≈5.08%",
-      "note": "Vista Partners, The Company Chronicle"
+      "value": "5.01%",
+      "note": "AP"
     }
   ],
   "forYou": "Indian IT companies earn much of their money in the US, and foreign investors move money between the two markets, so a sharp Wall Street fall often shows up in Indian shares the next morning. This is information, not investment advice.",
   "upcoming": [],
-  "next": "Next session: Friday 4 December, with the November jobs report. Then the Fed's meeting on 9 December, where most traders expect a rate rise.",
+  "next": "Next session: Monday 7 December. The Fed meets on 8–9 December; after the jobs report, traders still expect a quarter-point rate rise, per Reuters.",
   "links": [
     "india-markets-daily",
     "nvidia-huang-investigation",
@@ -924,6 +924,74 @@
       ],
       "link": "nvidia-huang-investigation",
       "added": "2026-12-04"
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "phase": "market",
+      "title": "S&P 500 falls 1.47% as Nvidia drops on a delayed filing and the US loses jobs in November",
+      "summary": "The S&P 500 fell 1.47% to 7,297.07 on Friday, per AP and Reuters, wiping out its gain for the week. It closed 0.42 points below the previous Friday's level. The Dow fell 0.77% to 50,760.79 and the Nasdaq fell 2.37% to 24,186.78. Nvidia fell 7.81% to $138.81, per The National, after it told US regulators it needed more time to file its quarterly report (10-Q). Nvidia said it had found \"material weaknesses\" in its financial controls and linked the delay partly to the investigation into CEO Jensen Huang. A Wall Street Journal report that OpenAI is missing its internal revenue targets also hit AI shares: Broadcom fell 7.9% and AMD 8%, per AP. The November jobs report showed US employers cut 6,000 jobs, against forecasts of a gain, while the unemployment rate fell to 4.0%. The 10-year Treasury yield fell to 5.01% from 5.07% before the report, per AP, as traders scaled back bets on a bigger Fed rate rise. The S&P 500's opening level, 7,351.69 (down 0.73%), comes from Reuters only; no second report gave it.",
+      "status": "Market data · AP, Reuters; Official data · US Bureau of Labor Statistics (via AP, Reuters)",
+      "numbers": [
+        {
+          "k": "S&P 500",
+          "v": "7,297.07 (−108.91, −1.47%)"
+        },
+        {
+          "k": "Dow",
+          "v": "50,760.79 (−396.08, −0.77%)"
+        },
+        {
+          "k": "Nasdaq",
+          "v": "24,186.78 (−586.24, −2.37%)"
+        },
+        {
+          "k": "10-year yield",
+          "v": "5.01%"
+        },
+        {
+          "k": "US crude",
+          "v": "$83.15 (−1.43%)"
+        },
+        {
+          "k": "November jobs",
+          "v": "−6,000; unemployment 4.0%"
+        },
+        {
+          "k": "Nvidia",
+          "v": "$138.81 (−7.81%)"
+        }
+      ],
+      "differs": "Economists' forecast for November jobs is given as a gain of 90,000 (AP, Reuters via The Daily Record) and 85,000 (Eurasia Business News). Reuters first credited the Nvidia drop to a Semafor reporter's report that the filing would be delayed; The National reports Nvidia's own filing. The opening level is from Reuters only.",
+      "sources": [
+        {
+          "name": "AP (via CMG)",
+          "url": "https://www.cmg-plus.com/2026/12/04/the-closing-bell-sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/",
+          "primary": true
+        },
+        {
+          "name": "Reuters (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html"
+        },
+        {
+          "name": "Reuters, opening levels (via MarketScreener)",
+          "url": "https://www.marketscreener.com/news/nasdaq-s-p-500-open-lower-as-nvidia-falls-on-report-of-delayed-quarterly-filing-ce7851d2dd8cff2c"
+        },
+        {
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/future/technology/2026/12/04/nvidia-misses-10q-deadline-sec/"
+        },
+        {
+          "name": "Reuters (via The Daily Record)",
+          "url": "https://thedailyrecord.com/2026/12/04/fed-raise-rates-despite-job-losses-us/"
+        },
+        {
+          "name": "EnergyNow",
+          "url": "https://energynow.ca/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/"
+        }
+      ],
+      "link": "nvidia-huang-investigation",
+      "added": "2026-12-05"
     }
   ]
 }

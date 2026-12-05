@@ -16,11 +16,11 @@
  "dek": "From GPT-4.5 to GPT-6 in 19 months, plus a confidential IPO filing, billions in losses and a race with Anthropic.",
  "seoTitle": "OpenAI timeline 2025–2026: GPT-5 to GPT-6, IPO",
  "importance": 4,
- "status": "NYT: NSA asked OpenAI to pause cryptography research",
+ "status": "WSJ: sales running nearly 20% below target",
  "tone": "live",
- "big": "$6.7 bn",
- "delta": "Q2 2026 revenue",
- "bigLabel": "OpenAI's reported revenue for April–June 2026, with a $12.3 bn operating loss, per the Wall Street Journal",
+ "big": "≈ $50 bn",
+ "delta": "annualised, end-Nov",
+ "bigLabel": "OpenAI's annualised revenue pace at the end of November 2026, nearly 20% below its internal target, per the Wall Street Journal",
  "glance": {
   "what": "OpenAI moved from GPT-5 in August 2025 to the GPT-6 family in September 2026, releasing a new GPT-5.x version roughly every quarter in between. It filed confidentially for an IPO in June 2026, but Sam Altman later ruled out listing this year.",
   "why": "ChatGPT is the most widely used AI assistant, so OpenAI's choices on models, prices and safety set the pace for the whole industry.",
@@ -57,7 +57,7 @@
    "text": "Expected IPO, per CFO Sarah Friar"
   }
  ],
- "next": "Whether the $20 bn funding round closes; IPO expected in 2027; outside review of the 9/4 matrix multiplication proof.",
+ "next": "Whether OpenAI makes up the gap in December; whether the $20 bn funding round closes; IPO expected in 2027; outside review of the 9/4 matrix multiplication proof.",
  "links": [
   "ai-model-tracker",
   "anthropic-2026",
@@ -784,6 +784,26 @@
    "added": "2026-12-03"
   },
   {
+   "date": "2026-12-01",
+   "dateLabel": "1 Dec 2026",
+   "phase": "tech",
+   "title": "OpenAI's GPT-6 Cyber security model comes to Amazon's cloud",
+   "summary": "At Amazon's AWS re:Invent conference, Sam Altman and AWS announced that approved AWS customers can use GPT-6 Cyber, OpenAI's model for finding and fixing software security holes, through Amazon Bedrock. OpenAI is offering up to $25 million in AWS credits to help customers use it. The two companies will also send joint teams of engineers to work inside customer companies. Altman called them 'the strongest cyber models in the world now'.",
+   "status": "Confirmed · AWS, OpenAI",
+   "sources": [
+    {
+     "name": "GeekWire",
+     "url": "https://www.geekwire.com/2026/sam-altman-makes-aws-cameo-as-amazon-and-openai-expand-cybersecurity-partnership/",
+     "primary": true
+    },
+    {
+     "name": "Android Headlines",
+     "url": "https://www.androidheadlines.com/2026/12/sam-altman-ai-new-renaissance-2027-aws-reinvent.html"
+    }
+   ],
+   "added": "2026-12-05"
+  },
+  {
    "date": "2026-12-02",
    "dateLabel": "2 Dec 2026",
    "phase": "tech",
@@ -838,7 +858,66 @@
    ],
    "link": "anthropic-2026",
    "added": "2026-12-04"
+  },
+  {
+   "date": "2026-12-03",
+   "dateLabel": "3 Dec 2026",
+   "phase": "leadership",
+   "title": "Brockman tells staff that revenue, not user numbers, is now OpenAI's main goal",
+   "summary": "OpenAI president Greg Brockman told staff in a memo that 'time-discounted revenue' is the company's 'north star', Bloomberg reported on 4 December. He wrote that 'Our most important business metric will be top-line revenue', and told staff not to chase measures such as weekly users, which 'require a second step to turn into revenue'. Most projects should aim at about six months ahead, he wrote. He linked the change to OpenAI's plan to become a public company, which will bring 'increasing scrutiny on our business metrics'.",
+   "status": "Reported · Bloomberg (memo seen)",
+   "sources": [
+    {
+     "name": "Bloomberg via Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/ai/articles/openai-tells-staff-target-revenue-190843411.html",
+     "primary": true
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/openai-brockman-memo-revenue-north-star-ipo"
+    }
+   ],
+   "added": "2026-12-05"
+  },
+  {
+   "date": "2026-12-04",
+   "dateLabel": "4 Dec 2026",
+   "phase": "market",
+   "title": "WSJ: OpenAI's sales are running nearly 20% below its target, and AI shares fall",
+   "summary": "OpenAI ended November with annualised revenue of about $50 billion, nearly 20% below its internal target for the October–December quarter, the Wall Street Journal reported, citing people familiar with the matter. 'Annualised revenue' is an internal estimate of a year's sales at the current pace; it is roughly where OpenAI was two months earlier. The Journal linked the slowdown mainly to a muted response to GPT-6.2, released in November. An OpenAI spokesperson said the company is at an early stage and pointed to growth in its advertising business. AI and chip shares fell around the world after the report; SoftBank, which owns about 13% of OpenAI, closed about 7% lower in Tokyo.",
+   "status": "Reported · Wall Street Journal",
+   "numbers": [
+    {
+     "k": "Annualised revenue, end-Nov",
+     "v": "≈ $50 bn"
+    },
+    {
+     "k": "Gap to internal Q4 target",
+     "v": "nearly 20%"
+    },
+    {
+     "k": "July–Sept revenue",
+     "v": "≈ $10 bn"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/openai-revenue-target-wsj-ai-stocks-fall",
+     "primary": true
+    },
+    {
+     "name": "WinBuzzer",
+     "url": "https://winbuzzer.com/2026/12/04/ai-stocks-fall-as-openai-reportedly-trails-revenue-target-xcxwbn/"
+    },
+    {
+     "name": "Yahoo Finance (markets live)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+    }
+   ],
+   "key": true,
+   "added": "2026-12-05"
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-05"
 }

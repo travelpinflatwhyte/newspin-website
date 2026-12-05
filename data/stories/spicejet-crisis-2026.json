@@ -12,14 +12,14 @@
  "dek": "How one of India's oldest budget airlines came to cancel one in five flights, what it owes, and how it plans to raise up to ₹5,500 crore.",
  "seoTitle": "SpiceJet crisis 2026: cancellations, dues, fundraising",
  "importance": 3,
- "status": "No scheduled flights since 2 Dec (reported)",
+ "status": "Scheduled flights paused 5–10 Dec; restart planned 11 Dec",
  "tone": "hot",
- "big": "0",
- "delta": "scheduled flights on 3 and 4 Dec (reported)",
- "bigLabel": "Scheduled flights SpiceJet operated on 3 December and the morning of 4 December, per PTI, Business Standard and Business Today, citing industry and airport sources. Under a DGCA order dated 30 November it may fly up to 20 a day, down from 66 in its approved winter schedule.",
- "updated": "2026-12-04",
+ "big": "6 days",
+ "delta": "scheduled flights paused, 5–10 Dec",
+ "bigLabel": "SpiceJet says it will run no scheduled flights from 5 to 10 December and restart on 11 December on a revised schedule; charter flights continue. It had flown two scheduled flights on 4 December and none on 3 December, PTI reports.",
+ "updated": "2026-12-05",
  "glance": {
-  "what": "SpiceJet has been cancelling about one in five of its flights since August, according to official data. No SpiceJet flight left Mumbai for more than 12 hours from the evening of 17 November, stranding hundreds of passengers. It is reported to be flying only six aircraft and just over 20 flights a day, and media reports say it is behind on payments to suppliers, aircraft lessors and staff. It has not published financial results since the December 2025 quarter.",
+  "what": "SpiceJet has paused all its scheduled flights from 5 to 10 December and says it will restart on 11 December with a smaller schedule, adding flights gradually; it keeps flying charters. It had run almost no scheduled flights since 2 December. The airline says it is in talks with investors; none of the up to ₹5,500 crore its board approved on 18 November has been raised. It is reported to be flying about six aircraft, and the DGCA had already capped it at 20 flights a day, down from 66.",
   "why": "Passengers face last-minute cancellations, long delays and slow refunds. The aviation minister said in September that the regulator was reviewing SpiceJet's operations and finances.",
   "next": "SpiceJet ran no scheduled flights from the afternoon of 2 December through the morning of 4 December, according to reports citing industry and airport sources, though it kept selling tickets; it has not said when flights will restart. The DGCA had already capped it at 20 flights a day, down from 66. None of the ₹5,500 crore approved by its board on 18 November has been raised, Business Standard reports. Its board is reported to meet on 5 December on its audited 2025–26 results; the BSE will suspend trading in its shares from 10 December unless it files overdue results by 7 December."
  },
@@ -72,9 +72,14 @@
    "date": "2026-12-10",
    "label": "10 Dec",
    "text": "BSE to suspend trading in SpiceJet shares if the results are not filed"
+  },
+  {
+   "date": "2026-12-11",
+   "label": "11 Dec",
+   "text": "SpiceJet plans to restart scheduled flights on a revised schedule"
   }
  ],
- "next": "Whether and when SpiceJet restarts flights; board meeting on results 5 December (reported); overdue results due by 7 December to avoid a BSE trading suspension from 10 December; DGCA reviews every 15 days.",
+ "next": "SpiceJet's planned restart on 11 December on a revised schedule; board meeting on audited 2025–26 results on 5 December (reported); overdue results due by 7 December to avoid a BSE trading suspension from 10 December; talks with investors on the ₹5,500 crore fundraise.",
  "links": [
   "india-flying-winter-2026",
   "airfares-jet-fuel-2026"
@@ -716,6 +721,54 @@
     }
    ],
    "added": "2026-12-04"
+  },
+  {
+   "date": "2026-12-04",
+   "dateLabel": "4 Dec 2026",
+   "phase": "travel",
+   "key": true,
+   "title": "SpiceJet pauses all scheduled flights from 5 to 10 December; plans to restart on 11 December",
+   "summary": "SpiceJet said on Friday evening it will suspend its scheduled flights from 5 to 10 December and restart on 11 December on a revised schedule, adding flights step by step. It said it had asked the government for permission to pause, to \"regroup, realign its operations\", and that it will keep flying charter flights. The airline said it is \"actively engaged with potential investors\" and blamed the West Asia crisis, which it said has more than doubled jet fuel costs. PTI, citing sources, reports SpiceJet flew two scheduled flights on Friday, both Delhi–Dharamsala, and about six aircraft are operational. Reuters reports its domestic market share fell to 1% in October from nearly 15% in 2019, and that a British court has ruled for four units of lessor ICBC Leasing in a dispute over more than $114 million in unpaid rent and dues on seven Boeing jets. None of the up to ₹5,500 crore approved by its board on 18 November has been raised so far, according to Reuters. Passengers booked for 5–10 December should check with the airline; under DGCA rules a cancelled flight entitles you to a full refund or another flight.",
+   "status": "Confirmed · SpiceJet",
+   "numbers": [
+    {
+     "k": "Scheduled flights paused",
+     "v": "5–10 Dec"
+    },
+    {
+     "k": "Planned restart",
+     "v": "11 Dec, revised schedule"
+    },
+    {
+     "k": "Scheduled flights flown, 4 Dec",
+     "v": "2 (PTI, sources)"
+    },
+    {
+     "k": "Domestic market share, Oct",
+     "v": "1% (Reuters)"
+    },
+    {
+     "k": "Share price, 4 Dec close",
+     "v": "₹8.46, down nearly 5% (lower circuit)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Deccan Chronicle (PTI)",
+     "url": "https://www.deccanchronicle.com/lifestyle/travel/spicejet-suspends-flights-until-dec-10-seeks-funds-from-investors-2010881",
+     "primary": true
+    },
+    {
+     "name": "The Express Tribune (Reuters)",
+     "url": "https://tribune.com.pk/story/2643980/indias-spicejet-suspends-scheduled-flights"
+    },
+    {
+     "name": "Oneindia",
+     "url": "https://www.oneindia.com/india/spicejet-suspends-regular-flights-from-dec-5-to-10-amid-financial-crisis-months-after-taking-bookin-8279829.html"
+    }
+   ],
+   "differs": "PTI and Reuters say SpiceJet flew two scheduled flights on Friday 4 December (Delhi–Dharamsala per PTI); earlier on 4 December PTI and Business Today reported no scheduled flights had taken off that morning.",
+   "added": "2026-12-05"
   }
  ],
  "deltaTone": "bad"

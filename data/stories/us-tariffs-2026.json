@@ -15,13 +15,13 @@
  "dek": "The Supreme Court threw out Trump's emergency tariffs in February. Washington has been rebuilding them, law by law, ever since. Here is where they stand.",
  "seoTitle": "US tariffs 2026: Supreme Court ruling, Section 122 and Section 301 explained",
  "importance": 4,
- "status": "Mexico eyes interim deal by mid-December",
+ "status": "Solar tariffs take effect; Mexico eyes interim deal",
  "tone": "hot",
  "big": "25%",
  "delta": "proposed for India",
  "deltaTone": "neutral",
  "bigLabel": "Highest proposed US tariff on Indian goods under the 25 Nov plan (now 10%)",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "glance": {
   "what": "In February the US Supreme Court ruled that Trump's emergency tariffs were illegal. The US replaced them with a temporary 10% tariff, then in July with 10% or 12.5% tariffs on 60 economies. On 25 November it proposed further tariffs on 14 economies, up to 25% for India and 35% for Vietnam. China, Japan, the EU and Singapore objected; China said it would take \"necessary measures\".",
   "why": "Tariffs are taxes paid by US importers on foreign goods. Higher rates make exports such as Indian textiles, gems and engineering goods dearer in the US, and can raise prices for US shoppers.",
@@ -440,6 +440,44 @@
     }
    ],
    "added": "2026-12-04"
+  },
+  {
+   "date": "2026-12-04",
+   "dateLabel": "4 Dec 2026",
+   "phase": "trade",
+   "title": "New US tariffs and minimum import prices on solar panels and parts take effect",
+   "summary": "US tariffs on imported solar products took effect at 12:01 am US Eastern time on 4 December, under a proclamation Trump signed on 6 August using Section 232, a national-security trade law. They add a 15% tariff on polysilicon ingots, wafers, solar cells and solar modules, and set minimum import prices: $21 a kilogram for raw polysilicon, $100 a kilogram for ingots and wafers, 22 cents a watt for cells and 38 cents a watt for modules, per law firm Wiley. For Japan, South Korea, Taiwan, Switzerland, Liechtenstein and EU countries the total duty is generally 15%; for the UK the extra rate is 10%, per Wiley. Polysilicon is the material most solar panels are made from. The median panel price in the US rose 35% from July to October, to 38.5 cents a watt, according to data firm Anza cited by Canary Media. Pavel Molchanov of Raymond James said \"Americans will continue to pay higher costs for their solar equipment\", while US makers Qcells and T1 Energy welcomed the tariffs.",
+   "status": "Official data",
+   "numbers": [
+    {
+     "k": "Extra tariff",
+     "v": "15%"
+    },
+    {
+     "k": "Minimum price, modules",
+     "v": "$0.38 a watt"
+    },
+    {
+     "k": "Minimum price, cells",
+     "v": "$0.22 a watt"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wiley (law firm alert)",
+     "url": "https://www.wiley.law/alert-Trump-Administration-Imposes-Section-232-Tariffs-and-Minimum-Import-Prices-on-Polysilicon-and-its-Derivatives",
+     "primary": true
+    },
+    {
+     "name": "Canary Media (via Now.Solar)",
+     "url": "https://now.solar/2026/12/04/how-americas-solar-industry-is-reacting-as-big-new-tariffs-set-in-canary-media/"
+    },
+    {
+     "name": "Hashtag Investing",
+     "url": "https://www.hashtaginvesting.com/blog/trumps-new-15-solar-product-tariff-takes-effect-against-canada-as-washington-imposes-minimum-import-prices"
+    }
+   ],
+   "added": "2026-12-05"
   }
  ]
 }

@@ -11,11 +11,11 @@
  "importance": 4,
  "status": "First volunteers vaccinated in Congo trial",
  "tone": "live",
- "big": "6,086",
- "delta": "deaths, 29 Nov (CDC)",
+ "big": "6,209",
+ "delta": "deaths, 2 Dec (Congo data)",
  "deltaTone": "bad",
- "bigLabel": "Ebola deaths in Congo in government data published on 28 November, with 12,254 confirmed cases (Reuters). Counts may change.",
- "updated": "2026-12-03",
+ "bigLabel": "Ebola deaths in Congo counted by its public health institute as of 2 December, with 12,550 confirmed cases (Anadolu Agency). Counts may change.",
+ "updated": "2026-12-05",
  "glance": {
   "what": "An outbreak of the Bundibugyo strain of Ebola, declared in May, has infected 12,021 confirmed people and killed 5,904 as of 24 November, per Congo's National Institute of Public Health. Almost all cases are in the Democratic Republic of the Congo, across 8 of its 26 provinces. Uganda, Kenya, Nigeria and France have also had cases. WHO has declared it a global health emergency.",
   "why": "Ebola spreads through contact with an infected person's body fluids and often kills. This strain has no approved vaccine or treatment. Fighting by armed groups in eastern Congo is hampering health workers, and travellers have carried the virus to other countries, which has led to airport screening and travel rules.",
@@ -478,6 +478,44 @@
     }
    ],
    "added": "2026-12-03"
+  },
+  {
+   "date": "2026-12-02",
+   "dateLabel": "2 Dec 2026",
+   "phase": "data",
+   "title": "Congo counts 12,550 confirmed cases and 6,209 deaths; contact tracing below target",
+   "summary": "Congo's public health institute (INSP) counted 12,550 confirmed Ebola cases and 6,209 deaths as of 2 December, per Anadolu Agency. That is 66 more cases and 47 more deaths than a day earlier. About half of confirmed cases have died. The outbreak has reached 69 health zones in eight provinces, 28 of them in Ituri and 18 in North Kivu. Health workers followed up 80.3% of known contacts of patients, below the 95% target the institute has set; following up contacts is how new cases are found early. Congo's communication ministry published the same totals on 4 December, per ABNews via Algérie Brèves News.",
+   "status": "Official data · INSP (Congo)",
+   "numbers": [
+    {
+     "k": "Confirmed cases (2 Dec)",
+     "v": "12,550"
+    },
+    {
+     "k": "Deaths (2 Dec)",
+     "v": "6,209"
+    },
+    {
+     "k": "Recovered",
+     "v": "3,512"
+    },
+    {
+     "k": "Contacts followed up",
+     "v": "80.3% (target 95%)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Anadolu Agency (French)",
+     "url": "https://www.aa.com.tr/fr/sante/ebola-en-rdc-le-bilan-atteint-6-209-morts-pour-12-550-cas-confirm%C3%A9s/4147542",
+     "primary": true
+    },
+    {
+     "name": "Algérie Brèves News (ABNews)",
+     "url": "https://algeriebrevesnews.dz/rd-congo-12-550-cas-confirmes-debola-dont-6-209-deces/"
+    }
+   ],
+   "added": "2026-12-05"
   }
  ]
 }

@@ -16,7 +16,7 @@
  "dek": "After Llama 4 disappointed, Meta spent billions on a new superintelligence lab, dropped the Llama name and shipped the Muse models.",
  "seoTitle": "Meta AI timeline 2025–2026: Llama 4 to Muse",
  "importance": 3,
- "status": "Muse Charm device on sale in the US",
+ "status": "Weighs a phone-like Muse device",
  "tone": "live",
  "big": "6",
  "delta": "releases in 6 months",
@@ -51,7 +51,7 @@
  ],
  "forYou": "Meta AI inside WhatsApp and Instagram now runs on Muse models. Meta's 'Muse' personal agent launched in the US in September.",
  "upcoming": [],
- "next": "Muse Charm reaches Meta's shops on 3 December, per Bloomberg.",
+ "next": "Whether Meta announces new Muse devices; a Muse Charm successor is planned, with no date.",
  "links": [
   "ai-model-tracker",
   "ai-this-week"
@@ -383,7 +383,27 @@
     }
    ],
    "added": "2026-12-02"
+  },
+  {
+   "date": "2026-12-03",
+   "dateLabel": "3 Dec 2026",
+   "phase": "tech",
+   "title": "Meta's technology chief says it would consider a phone-like device built around Muse",
+   "summary": "Meta plans a 'constellation' of devices with its Muse AI agent at the centre, chief technology officer Andrew Bosworth told Bloomberg. Asked about a larger rectangular device with a screen, like a smartphone, he said: 'I'd consider it.' He said AI assistants have made smartwatches, which Meta had shelved, more plausible again. Smart glasses remain Meta's main focus, and executives said a successor to the Muse Charm is planned. No products or dates were announced.",
+   "status": "Stated · Andrew Bosworth (to Bloomberg)",
+   "sources": [
+    {
+     "name": "PYMNTS (citing Bloomberg)",
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-rethinks-shelved-hardware-devices-thanks-to-muse/",
+     "primary": true
+    },
+    {
+     "name": "Android Central",
+     "url": "https://www.androidcentral.com/apps-software/meta/meta-believes-muse-ai-is-enough-to-warrant-the-return-of-its-smartphone-ambitions"
+    }
+   ],
+   "added": "2026-12-05"
   }
  ],
- "updated": "2026-12-02"
+ "updated": "2026-12-05"
 }

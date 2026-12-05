@@ -10,12 +10,12 @@
   "dek": "New models, money, lawsuits and leadership changes at OpenAI, Anthropic, Google, Meta, Nvidia and others. The AI news worth knowing, updated with each refresh.",
   "seoTitle": "AI news this week: timeline of key developments",
   "importance": 4,
-  "status": "US urges quantum-safe encryption; Anthropic at a record; Huang before senators",
+  "status": "OpenAI's sales trail target; Nvidia files late; MiniMax M4 released",
   "tone": "live",
   "big": "5",
   "delta": "AI firms sued",
   "bigLabel": "Companies named in a lawsuit filed on 12 Nov that asks a court to freeze advanced AI development",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "glance": {
     "what": "In the past two weeks OpenAI, Google, Meta, Anthropic, Alibaba, Zhipu and Microsoft released new models. Nvidia forced out its founder, reported doubled sales, then brought Jensen Huang back, and the US blacklisted Megaspeed, the firm at the centre of the reports. Anthropic listed on Nasdaq, dipped below its IPO price, then rose to a record on 3 December. Nonprofits asked a court to freeze frontier AI, and California sued OpenAI over AI safety. Anthropic and OpenAI have both posted AI-made maths proofs that outside mathematicians have not yet checked. Axios reported that some staff at both firms doubt some unreleased models can be released safely; Dario Amodei called a related Axios claim about him \"absurd\". The FCC approved SpaceX's plan for up to a million AI computing satellites, and Reuters reported that US limits are delaying Chinese models. Amazon released its first open-weight model, Ergo, and the FT reported that OpenAI is struggling to raise $20 billion. On 2 December US security agencies urged a faster move to quantum-safe encryption after AI firms disclosed new findings.",
     "why": "AI is now in phones, offices and government services. Who builds it, who pays for it and what rules apply decide what you can use, what it costs and how safe it is.",
@@ -46,7 +46,7 @@
   ],
   "forYou": "Most of this week's launches need nothing from you. Free AI video tools and new models bring a wave of scam apps and fake 'premium' offers, so download only from official app stores and company sites.",
   "upcoming": [],
-  "next": "A reported US list of AI 'national champions'; how AI shares trade after the sell-off.",
+  "next": "Nvidia's delayed quarterly report, due by 9 December; how AI shares trade after the sell-off; Anthropic joins the Nasdaq-100 on 21 December.",
   "links": [
     "ai-model-tracker",
     "openai-2026",
@@ -1173,6 +1173,35 @@
       "added": "2026-12-04"
     },
     {
+      "date": "2026-12-03",
+      "dateLabel": "3 Dec 2026",
+      "phase": "ai",
+      "title": "MiniMax releases a 2.74-trillion-parameter model; DeepSeek sets limits on open releases; White House sets lab safety deadlines",
+      "summary": "China's MiniMax released M4, a very large model it says runs on Chinese chips; its downloadable files are promised 'soon'. DeepSeek published a policy under which its most capable models may not be released openly unless they pass its safety tests. Separately, Semafor reported that the White House AI task force gave six companies (SpaceX, Google, Meta, Nvidia, OpenAI and Anthropic) until 31 December to set up internal safety teams and hire outside auditors, under a voluntary accord with no clear penalty for missing the date.",
+      "status": "Confirmed · MiniMax, DeepSeek; Reported · Semafor (task force)",
+      "sources": [
+        {
+          "name": "Asia Daily",
+          "url": "https://asiadaily.org/news/22170/",
+          "primary": true
+        },
+        {
+          "name": "TechNode",
+          "url": "https://technode.com/2026/12/04/deepseek-sets-safety-conditions-for-releasing-its-most-capable-model-weights/"
+        },
+        {
+          "name": "AI Affairs",
+          "url": "https://www.aiaffairs.com/government/white-house-ai-task-force-safety-teams-auditors-december-deadline/"
+        },
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/trump-ai-task-force-sets-dec-31-audit-deadline-for-six-labs"
+        }
+      ],
+      "link": "china-ai-labs",
+      "added": "2026-12-05"
+    },
+    {
       "date": "2026-12-04",
       "dateLabel": "4 Dec 2026",
       "phase": "ai",
@@ -1197,6 +1226,31 @@
       ],
       "link": "china-ai-labs",
       "added": "2026-12-04"
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "phase": "market",
+      "title": "WSJ: OpenAI's sales trail its target, and AI shares fall; Nvidia delays its quarterly report",
+      "summary": "The Wall Street Journal reported that OpenAI ended November with annual sales running at about $50 billion, nearly 20% below its internal target, after a muted response to GPT-6.2. Chip and AI shares fell: Nvidia closed about 8% lower and the Nasdaq Composite about 2.4% lower. After the close, Nvidia said it would file its quarterly report late and that it had found 'material weaknesses' in its financial controls linked to the investigation of Jensen Huang. Nasdaq also confirmed Anthropic will join the Nasdaq-100 index on 21 December.",
+      "status": "Reported · Wall Street Journal; Confirmed · Nvidia filing; Market data",
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/openai-revenue-target-wsj-ai-stocks-fall",
+          "primary": true
+        },
+        {
+          "name": "SEC (Nvidia Form 12b-25)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+        },
+        {
+          "name": "The Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/"
+        }
+      ],
+      "link": "openai-2026",
+      "added": "2026-12-05"
     }
   ]
 }

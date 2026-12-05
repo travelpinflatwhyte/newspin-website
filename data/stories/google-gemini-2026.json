@@ -13,7 +13,7 @@
   "dek": "Google went from Gemini 3 to three Gemini 4 models in under a year, while pushing AI into Search, Android and free video tools.",
   "seoTitle": "Google Gemini timeline 2025–2026: Gemini 3 to 4",
   "importance": 4,
-  "status": "Gemini 4 Live voice models released",
+  "status": "DeepMind claims a maths proof found with Gemini 4",
   "tone": "live",
   "big": "Gemini 4",
   "delta": "Argon, Carbon, Hydrogen, Neon",
@@ -48,7 +48,7 @@
   ],
   "forYou": "Many Gemini features arrive free on Android phones and in Google apps. The most capable models usually go first to paid Google AI Ultra subscribers and developers.",
   "upcoming": [],
-  "next": "Wider Gemini 4 rollout; the AI-training opt-out reaching users.",
+  "next": "Wider Gemini 4 rollout; the AI-training opt-out reaching users; outside review of the Cohen–Lenstra proof.",
   "links": [
     "ai-model-tracker",
     "ai-this-week"
@@ -486,7 +486,37 @@
         }
       ],
       "added": "2026-12-03"
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "3 Dec 2026",
+      "phase": "ai",
+      "title": "Google DeepMind posts a claimed proof of a 1984 maths prediction, found with Gemini 4 agents",
+      "summary": "Google DeepMind posted two papers claiming progress on the Cohen–Lenstra heuristics, predictions made in 1984 about the structure of certain number systems. The main 191-page paper claims to prove one case: that a particular average (the '5-torsion' count) equals 2, as predicted. The work was done 'semiautonomously' by AI agents built on an internal version of Gemini 4, guided by mathematician Carlo Pagano of Google DeepMind and Concordia University. Neither paper has been peer reviewed. DeepMind says the main results were checked in Lean 4, a proof-checking language, but that code had not been published at the time of reporting.",
+      "status": "Stated · Google DeepMind (not peer reviewed)",
+      "numbers": [
+        {
+          "k": "Main paper",
+          "v": "191 pages"
+        },
+        {
+          "k": "Companion paper",
+          "v": "70 pages"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Pasquale Pillitteri",
+          "url": "https://pasqualepillitteri.it/en/news/38816/gemini-4-cohen-lenstra-conjecture-proof",
+          "primary": true
+        },
+        {
+          "name": "wpnews",
+          "url": "https://wpnews.pro/news/google-deepmind-claims-cohen-lenstra-5-torsion-proof-with-gemini-4"
+        }
+      ],
+      "added": "2026-12-05"
     }
   ],
-  "updated": "2026-12-03"
+  "updated": "2026-12-05"
 }

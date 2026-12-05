@@ -14,12 +14,12 @@
   "dek": "US-brokered talks resumed in November and agreed a prisoner swap. Since then Ukraine has hit the Crimean bridge and Russia has kept striking Kyiv and the grid.",
   "seoTitle": "Russia–Ukraine peace talks 2026: timeline",
   "importance": 4,
-  "status": "Talks stalled; third day of deadly daytime strikes",
+  "status": "Allies say they're ready to talk; Russia yet to set a date",
   "tone": "live",
   "big": "1,000+",
   "delta": "prisoners per side",
   "bigLabel": "Size of the prisoner exchange agreed in Abu Dhabi on 11 Nov, per a Russian general quoted by TASS. Kyiv says the first prisoners could return in late November or early December; the final number is not set.",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "glance": {
     "what": "The US brokered three-way talks with Russia and Ukraine in Abu Dhabi in January and February 2026, then they stalled for nine months. They resumed on 10–11 November and agreed a large prisoner exchange, but not the main dispute: Russia wants all of Ukraine's Donbas region. In the week after, Ukraine struck the bridge linking Russia to occupied Crimea three times. On 20 November Russia hit three bridges in Kyiv; Ukraine said eight people were killed.",
     "why": "It is Europe's largest war since 1945. Its course affects energy and food prices, sanctions on Russia (including on the oil India buys) and European security.",
@@ -50,7 +50,7 @@
   ],
   "forYou": "The war affects global oil and grain prices, and US sanctions policy on Russian oil, which India buys in large amounts.",
   "upcoming": [],
-  "next": "Date of the next Abu Dhabi round; whether Russia responds to a ceasefire on the front line; whether the first stage of the prisoner swap happens by early December.",
+  "next": "Whether Russia agrees a date for envoy-level talks, which the US, Europe and Ukraine called for on 4 December; whether Europeans get a seat; whether the first stage of the prisoner swap happens.",
   "links": [
     "russian-oil",
     "russia-nato-eastern-flank"
@@ -889,6 +889,27 @@
         }
       ],
       "added": "2026-12-04"
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "phase": "world",
+      "title": "US, Europe, NATO and Ukraine say they are 'fully prepared' for talks and urge Russia to set a date",
+      "summary": "US envoys Steve Witkoff and Jared Kushner, the head of US European Command, Ukraine's negotiators, and national security advisers from France, Germany, Italy, Poland and the UK held a video meeting with the EU and NATO on 4 December, per the Kyiv Independent and TASS. A joint statement released by the German government said: \"We are fully aligned and fully prepared for peace talks with Russia to end the war in Ukraine.\" It called for envoy-level talks with Russia as soon as possible and urged Moscow to agree a date. The meeting focused on security guarantees for Ukraine after the war. President Zelensky said: \"I hope the Russians will not derail these meetings.\" No date for the next round has been set; the last round, in Abu Dhabi on 10–11 November, ended without a breakthrough.",
+      "status": "Confirmed · joint statement (German government)",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/officials-from-europe-ukraine-us-meet-to-align-positions-ahead-of-peace-talks-with-russia/",
+          "primary": true
+        },
+        {
+          "name": "TASS",
+          "url": "https://tass.com/world/2229989"
+        }
+      ],
+      "added": "2026-12-05"
     }
   ]
 }

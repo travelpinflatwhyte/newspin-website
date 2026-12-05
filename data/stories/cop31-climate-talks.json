@@ -10,13 +10,13 @@
   "dek": "Nearly 200 countries met in Türkiye for two weeks and two days of overtime, then failed to agree a main deal after a split over fossil fuels.",
   "seoTitle": "COP31 Antalya climate summit: timeline",
   "importance": 3,
-  "status": "Ended without agreement",
+  "status": "Ended without agreement; UN proposes process changes",
   "tone": "live",
   "big": "44 h",
   "delta": "past the scheduled close",
   "deltaTone": "neutral",
   "bigLabel": "How long COP31 ran past its official end before closing without a main agreement on 22 Nov, per ABC Australia",
-  "updated": "2026-11-23",
+  "updated": "2026-12-05",
   "glance": {
     "what": "The UN's yearly climate summit, COP31, opened in Antalya, Türkiye, on 9 November. Drafts of the main deal first called for moving away from fossil fuels, then dropped any mention of them. On 22 November, after running two days over time, the summit ended without adopting the main decision, because the EU and several other countries rejected a text with no fossil-fuel reference.",
     "why": "Burning coal, oil and gas is the main cause of global warming. The summit was also meant to agree money to help poorer countries cope with floods, heat and droughts. ABC Australia says it is the first UN climate summit since Copenhagen in 2009 to end without a deal all countries backed. Earlier commitments, such as the 2023 pledge to move away from fossil fuels, still stand.",
@@ -47,7 +47,7 @@
   ],
   "forYou": "Nothing changes overnight for households. India's own climate targets and solar push carry on; the failed summit mainly delays global agreement on cutting fossil fuels and on money for poorer countries to adapt.",
   "upcoming": [],
-  "next": "COP32 in Addis Ababa takes up the unresolved questions; no date reported yet.",
+  "next": "How countries respond to Stiell's proposed changes; COP32 in Addis Ababa in 2027 takes up the unresolved questions.",
   "links": [
     "west-asia-oil"
   ],
@@ -158,6 +158,31 @@
         }
       ],
       "added": "2026-11-23"
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "3 Dec 2026",
+      "phase": "policy",
+      "title": "UN climate chief proposes changes to how COP talks are run after Antalya",
+      "summary": "UN climate chief Simon Stiell called for \"a stronger, more strategic and more impactful multilateral process\" after COP31 ended without a main agreement, per Inside Climate News and CarbonCopy. He proposed more continuity between one year's summit and the next, more support for host countries, diplomacy all year round, and a bigger role for the UN climate secretariat, which now mainly runs the talks. He also called for better systems to report emissions, track adaptation and follow climate finance pledges. Mohamed Adow of Power Shift Africa warned the new focus on carrying out existing plans could become \"a way of sidestepping difficult political questions\". COP32 takes place in Addis Ababa, Ethiopia, in 2027.",
+      "status": "Stated · Simon Stiell (UNFCCC)",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Inside Climate News",
+          "url": "https://insideclimatenews.org/news/03122026/un-climate-chief-cop-reform/",
+          "primary": true
+        },
+        {
+          "name": "CarbonCopy",
+          "url": "https://www.carboncopy.info/un-climate-chief-calls-for-process-overhaul-after-cop-31-impasse"
+        },
+        {
+          "name": "Climate Home News",
+          "url": "https://www.climatechangenews.com/2026/12/03/un-climate-chief-seeks-bigger-role-in-steering-cop-presidencies-after-antalya-disarray/"
+        }
+      ],
+      "added": "2026-12-05"
     }
   ]
 }

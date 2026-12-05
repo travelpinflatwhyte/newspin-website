@@ -15,7 +15,7 @@
   "delta": "▲ 50 bps",
   "deltaTone": "neutral",
   "bigLabel": "Repo rate after the 4 Dec hike",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "glance": {
     "what": "On 4 Dec 2026 the RBI raised its key rate by half a point to 6%, after a quarter-point rise in October. It had cut the rate five times in 2025.",
     "why": "Retail inflation was 6.09% in October, above the RBI's 6% upper limit, while the economy grew 7.9% in July–September. Borrowers with repo-linked floating loans may see higher EMIs at their next reset.",
@@ -625,6 +625,48 @@
       ],
       "chartValue": 6.0,
       "added": "2026-12-04"
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "phase": "hike",
+      "title": "Banks raise loan rates by half a point after the RBI's hike",
+      "summary": "Several public-sector banks raised their repo-linked lending rates by 0.50 percentage points within hours of the RBI's rate rise, per PTI. Bank of Baroda raised its rate to 8.65% from 8.15%, Indian Bank to 8.70% from 8.20%, and Bank of India and Indian Overseas Bank to 8.85% from 8.35%. Most changes take effect from 5 December; Bank of India's took effect on 4 December, per Equitybulls. Bank of Maharashtra raised some deposit rates, by up to 1.25 percentage points on 3–5 year deposits. What it means: many home and car loans are tied to these rates, so borrowers' interest costs or EMIs will rise at their next reset, while some savers get higher deposit rates.",
+      "status": "Confirmed · banks (via PTI)",
+      "numbers": [
+        {
+          "k": "Bank of Baroda",
+          "v": "8.15% → 8.65%"
+        },
+        {
+          "k": "Indian Bank",
+          "v": "8.20% → 8.70%"
+        },
+        {
+          "k": "Bank of India",
+          "v": "8.35% → 8.85%"
+        },
+        {
+          "k": "Indian Overseas Bank",
+          "v": "8.35% → 8.85%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "PTI via Siasat",
+          "url": "https://www.siasat.com/many-banks-raise-lending-rates-after-rbis-50-bps-hike-3593615/",
+          "primary": true
+        },
+        {
+          "name": "Equitybulls",
+          "url": "https://www.equitybulls.com/news/380156/bank-india-raises-rblr-8-85-immediate-effect"
+        },
+        {
+          "name": "Nation Press",
+          "url": "https://www.nationpress.com/business/bank-of-baroda-lifts-lending-rate-to-865percent"
+        }
+      ],
+      "added": "2026-12-05"
     }
   ],
   "chart": {

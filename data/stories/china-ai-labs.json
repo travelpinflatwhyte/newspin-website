@@ -14,7 +14,7 @@
   "dek": "Cheap, open models from DeepSeek, Alibaba, Moonshot and Zhipu closed much of the gap with US labs, and sparked accusations of copying.",
   "seoTitle": "Chinese AI models 2025–2026: DeepSeek V4, Qwen, Kimi",
   "importance": 3,
-  "status": "Alibaba releases its first open Qwen4 model",
+  "status": "MiniMax releases M4; DeepSeek sets limits on open releases",
   "tone": "live",
   "big": "6",
   "delta": "releases in ~2 months",
@@ -49,7 +49,7 @@
   ],
   "forYou": "Chinese models are free to download and run, and some apps you use may be built on them. Their chatbots follow Chinese content rules, which shape answers on some political topics.",
   "upcoming": [],
-  "next": "DeepSeek V4.1 Pro, undated; GLM-5.5, reportedly delayed.",
+  "next": "DeepSeek V4.1 Pro, undated; MiniMax M4 downloadable weights, 'soon'; GLM-5.5, reportedly delayed.",
   "links": [
     "ai-model-tracker",
     "anthropic-2026"
@@ -500,6 +500,66 @@
       "added": "2026-12-03"
     },
     {
+      "date": "2026-12-03",
+      "dateLabel": "3 Dec 2026",
+      "phase": "ai",
+      "title": "MiniMax releases M4, a 2.74-trillion-parameter model it says runs on Chinese chips",
+      "summary": "MiniMax, a Shanghai AI company listed in Hong Kong, released M4, a 'mixture-of-experts' model: it has about 2.74 trillion parameters but uses only about 66 billion for each token, which makes it cheaper to run. MiniMax says M4 was trained and runs on Chinese chips, including Huawei's Ascend 950DT and T-Head's Zhenwu M890, and relies less on high-bandwidth memory, a part that US export rules make hard for Chinese firms to buy. These are the company's own claims; no outside group has tested them. M4 is available through MiniMax's paid service now, and the company says downloadable weights will come 'soon', with no date. MiniMax shares rose as much as 42% in Hong Kong trading on 4 December, to HK$188.60, per Asia Daily.",
+      "status": "Confirmed · MiniMax",
+      "numbers": [
+        {
+          "k": "Parameters",
+          "v": "≈ 2.74 tn total; ≈ 66 bn active"
+        },
+        {
+          "k": "Context",
+          "v": "1M tokens"
+        },
+        {
+          "k": "Share move, 4 Dec",
+          "v": "up to +42% intraday (HK$188.60)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Asia Daily",
+          "url": "https://asiadaily.org/news/22170/",
+          "primary": true
+        },
+        {
+          "name": "Startup Fortune",
+          "url": "https://startupfortune.com/minimax-launches-274-trillion-parameter-m4-and-says-it-needs-less-hbm/"
+        },
+        {
+          "name": "AI Gazette via Build Wiz AI Show (4 Dec)",
+          "url": "https://luongnv.com/podcast/episodes/2026-12-04_morning-edition-friday-4-december-2026/"
+        }
+      ],
+      "key": true,
+      "added": "2026-12-05"
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "3 Dec 2026",
+      "phase": "ai",
+      "title": "DeepSeek sets safety tests that could keep its strongest models from being released openly",
+      "summary": "DeepSeek published a risk policy that rates each new model on four risks: cyberattacks, chemical and biological weapons, harmful manipulation, and loss of control. Models in the highest of three tiers will not have their weights published unless DeepSeek documents a sufficient safety margin. Open-weight models are tested with safety filters removed, because those filters do not come with downloaded files. DeepSeek says it remains committed to open weights. The policy is voluntary and DeepSeek sets the tiers itself.",
+      "status": "Confirmed · DeepSeek",
+      "sources": [
+        {
+          "name": "TechNode",
+          "url": "https://technode.com/2026/12/04/deepseek-sets-safety-conditions-for-releasing-its-most-capable-model-weights/",
+          "primary": true
+        },
+        {
+          "name": "AI Gazette via Build Wiz AI Show (4 Dec)",
+          "url": "https://luongnv.com/podcast/episodes/2026-12-04_morning-edition-friday-4-december-2026/"
+        }
+      ],
+      "differs": "TechNode says the document is dated only 'December'; the AI Gazette summary says DeepSeek published it on 3 December.",
+      "added": "2026-12-05"
+    },
+    {
       "date": "2026-12-04",
       "dateLabel": "4 Dec 2026",
       "phase": "tech",
@@ -540,5 +600,5 @@
       "added": "2026-12-04"
     }
   ],
-  "updated": "2026-12-04"
+  "updated": "2026-12-05"
 }

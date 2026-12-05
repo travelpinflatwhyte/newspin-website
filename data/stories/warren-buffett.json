@@ -17,13 +17,13 @@
  "dek": "Buffett died on 1 December 2026, aged 96. How he built Berkshire, handed it over, and what happens to his fortune now.",
  "seoTitle": "Warren Buffett dies at 96: life and timeline",
  "importance": 4,
- "status": "Died 1 Dec, aged 96",
- "tone": "hot",
+ "status": "Buried in Omaha, 3 Dec",
+ "tone": "quiet",
  "big": "96",
  "delta": "died 1 Dec 2026",
  "deltaTone": "neutral",
  "bigLabel": "Buffett's age when he died, per Berkshire Hathaway. Greg Abel is chief executive and Howard Buffett chairman.",
- "updated": "2026-12-02",
+ "updated": "2026-12-05",
  "glance": {
   "what": "Warren Buffett, who turned a failing textile company into Berkshire Hathaway, a holding company worth about $1 trillion, died on 1 December 2026 (US time), aged 96. He had handed the chief executive job to Greg Abel at the start of 2026 and the chairman's role to his son Howard in September.",
   "why": "Buffett built one of the world's largest companies and topped the Forbes list of the richest people in 2008. He pledged to give away almost all of his fortune, most of it after his death through his three children.",
@@ -48,7 +48,7 @@
  ],
  "forYou": "If you own Berkshire Hathaway shares, or an index fund that holds them, the company's leadership stays the same: Greg Abel already runs it and Howard Buffett chairs the board.",
  "links": [],
- "next": "Funeral or memorial plans; how Berkshire shares trade; the next annual meeting, where the company and family plan to honour him.",
+ "next": "A celebration of life hosted by friends at a later date; a public tribute at Berkshire's 2027 annual meeting; how Berkshire shares trade.",
  "upcoming": [],
  "events": [
   {
@@ -295,6 +295,27 @@
     }
    ],
    "added": "2026-12-02"
+  },
+  {
+   "date": "2026-12-03",
+   "dateLabel": "3 Dec 2026",
+   "phase": "life",
+   "title": "Buffett is buried in Omaha in a small family ceremony",
+   "summary": "Warren Buffett was buried on Thursday in a small ceremony attended by his three children and his surviving sister, his son Howard Buffett told the AP on 4 December. Howard declined to say where; an employee at Forest Lawn Cemetery in Omaha confirmed he was buried there, per the AP in The Boston Globe. His friends plan a celebration of life at a later date, and Berkshire Hathaway plans a public tribute at next year's annual meeting. Irv Blumkin, chairman of Nebraska Furniture Mart, said Buffett \"loved the community\".",
+   "status": "Confirmed · Howard Buffett (via AP)",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "AP via ClickOnDetroit",
+     "url": "https://www.clickondetroit.com/news/national/2026/12/04/warren-buffett-has-been-buried-in-a-small-ceremony-his-son-tells-the-ap/",
+     "primary": true
+    },
+    {
+     "name": "The Boston Globe (AP)",
+     "url": "https://www.bostonglobe.com/2026/12/04/business/warren-buffett-buried-nebraska/"
+    }
+   ],
+   "added": "2026-12-05"
   }
  ]
 }

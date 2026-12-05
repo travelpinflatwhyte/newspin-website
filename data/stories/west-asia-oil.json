@@ -13,12 +13,12 @@
   "dek": "How the US–Iran conflict disrupted the world’s most important oil route, and why it matters so much to India.",
   "seoTitle": "Strait of Hormuz crisis 2026: oil and India",
   "importance": 4,
-  "status": "Oil slips about 2% on US stockpiles; UN warns over Hormuz",
+  "status": "Oil falls again as Iran claims three more tankers hit mines",
   "tone": "live",
-  "big": "≈ $93",
-  "delta": "▼ about 2% on 3 Dec",
-  "bigLabel": "Brent during trading on 3 Dec, down about 2.2% as US stockpiles grew (OilPrice.com $93.24; Business AM $93.18). No settlement figure was found; Brent settled at $95.33 on 2 Dec.",
-  "updated": "2026-12-04",
+  "big": "$91.63",
+  "delta": "▼ 1.4% on 4 Dec",
+  "bigLabel": "Brent settlement price on 4 Dec, per Bloomberg (via Rigzone) and EnergyNow",
+  "updated": "2026-12-05",
   "glance": {
     "what": "Since the war began, shipping through the Strait of Hormuz has been disrupted. Brent peaked near $118 in late October, then fell sharply in November as Qatar mediated talks between Iran and the US, before rebounding on fresh attacks.",
     "why": "India imports most of its crude oil, and a large share of its oil, LNG and almost all its LPG has passed through Hormuz. The government says it absorbed ₹43 of a needed ₹50-a-litre diesel increase.",
@@ -1490,6 +1490,49 @@
         }
       ],
       "added": "2026-12-04"
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "phase": "market",
+      "title": "Oil falls 1.4% after weak US jobs data; Iran's Revolutionary Guards say three more tankers hit mines",
+      "summary": "Brent crude settled at $91.63 a barrel on 4 December, down 1.4%, and US crude at $83.15, also down 1.4%, per Bloomberg (via Rigzone) and EnergyNow. Weak US jobs data and a report on OpenAI's revenue led to selling across markets, and US crude stocks have been rising. Gulf exports are above 80% of their pre-war level despite the attacks, per EnergyNow. Iran's Revolutionary Guards navy said three tankers hit mines in the Strait of Hormuz from Thursday night, \"causing fires and explosions\", per AP and Reuters. It said two were hit north of Oman's Khasab port and one off Musandam, and two other tankers turned back. The ships were not named. AP and Reuters said the claims could not be independently verified.",
+      "status": "Market data; Allegation · Iran's Revolutionary Guards (mine strikes)",
+      "numbers": [
+        {
+          "k": "Brent settle",
+          "v": "$91.63 (−$1.31, −1.41%)"
+        },
+        {
+          "k": "US crude settle",
+          "v": "$83.15 (−$1.21, −1.43%)"
+        },
+        {
+          "k": "Tankers Iran says hit mines",
+          "v": "3"
+        }
+      ],
+      "differs": "EnergyNow says Brent's $3.81 fall over the week mostly reflects a switch from the January to the February contract.",
+      "sources": [
+        {
+          "name": "Bloomberg (via Rigzone)",
+          "url": "https://www.rigzone.com/news/wire/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article/",
+          "primary": true
+        },
+        {
+          "name": "EnergyNow",
+          "url": "https://energynow.ca/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/"
+        },
+        {
+          "name": "AP (via KSAT)",
+          "url": "https://www.ksat.com/news/world/2026/12/04/iran-says-3-tankers-struck-mines-in-strait-of-hormuz-and-other-mideast-news/"
+        },
+        {
+          "name": "Reuters (via gCaptain)",
+          "url": "https://gcaptain.com/irans-revolutionary-guards-say-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/"
+        }
+      ],
+      "added": "2026-12-05"
     }
   ],
   "deltaTone": "neutral"

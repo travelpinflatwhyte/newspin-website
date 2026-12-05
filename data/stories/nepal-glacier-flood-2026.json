@@ -1,0 +1,229 @@
+{
+  "slug": "nepal-glacier-flood-2026",
+  "short": "Nepal flood",
+  "category": "World",
+  "regions": [
+    "World",
+    "India"
+  ],
+  "title": "Nepal's glacier flood: from the August disaster to a toll of more than 5,000",
+  "dek": "A glacier collapse on the Nepal–China border sent a flood down the Bhote Koshi. Months later, Nepal has declared thousands of missing people dead.",
+  "seoTitle": "Nepal glacier flood 2026: timeline",
+  "importance": 3,
+  "status": "Toll 5,366 after missing declared dead",
+  "tone": "live",
+  "big": "5,366",
+  "delta": "deaths in Nepal",
+  "deltaTone": "bad",
+  "bigLabel": "Nepal's official flood death toll after 3,915 missing people were declared dead on 3 December (AFP)",
+  "updated": "2026-12-05",
+  "glance": {
+    "what": "On 26 August 2026 a flash flood, which experts cited by Reuters linked to part of a glacier breaking off, swept down the Bhote Koshi river from the Tibetan side of the border into northern Nepal. On 3 December Nepal declared 3,915 missing people dead, raising its death toll to 5,366, including 623 foreigners from 19 countries (AFP).",
+    "why": "Reuters calls it Nepal's worst disaster since the 2015 earthquake. Rebuilding is estimated at about $5 billion, nearly a tenth of Nepal's economy. Declaring the missing dead lets families get the death certificates they need for compensation, pensions and insurance.",
+    "next": "Death certificates and relief payments for families; rebuilding; how India's $1.6 billion package is spent; families still in tents as winter sets in."
+  },
+  "keyNumbers": [
+    {
+      "label": "Death toll in Nepal",
+      "value": "5,366",
+      "note": "after 3 Dec declaration (AFP)",
+      "hot": true
+    },
+    {
+      "label": "Missing declared dead",
+      "value": "3,915",
+      "note": "3 Dec"
+    },
+    {
+      "label": "Foreigners among them",
+      "value": "623",
+      "note": "from 19 countries"
+    },
+    {
+      "label": "Rebuilding estimate",
+      "value": "≈ $5 bn",
+      "note": "Reuters"
+    }
+  ],
+  "forYou": "India pledged about $1.6 billion for Nepal's recovery, as grants and a loan for energy projects. For families, a death certificate unlocks relief payments: the government's policy gives Rs 200,000 (Nepali rupees) for one death in a family, per Peoples' Review.",
+  "upcoming": [],
+  "next": "Death certificates and compensation for families; rebuilding, estimated at about $5 billion; how India's $1.6 billion package is spent.",
+  "links": [],
+  "events": [
+    {
+      "date": "2026-08-26",
+      "dateLabel": "26 Aug 2026",
+      "phase": "world",
+      "key": true,
+      "title": "Glacier collapse sends a flash flood down the Bhote Koshi into Nepal",
+      "summary": "A flash flood hit Nepal's northern Rasuwa district from about 9 am on 26 August, moving down the Bhote Koshi river from the Tibetan side of the border, per Nepal News. Experts cited by Reuters said the lower part of a glacier broke off and crashed into the river, per The Brief; Nepal News reported that scientists had not reached a final conclusion on the cause. The worst damage was in Timure and Syabrubesi near the China border, and the flood spread into Nuwakot and Dhading. As many as 14 hydropower projects were hit, cutting more than 400 MW from the grid, and parts of highways and at least two bridges were destroyed, per Nepal News. On the first evening police reported at least 95 dead and the Nepal Tourism Board said 403 tourists were missing; in China's Gyirong county, state broadcaster CCTV reported 3 dead and 265 missing.",
+      "status": "Reported",
+      "numbers": [
+        {
+          "k": "Deaths reported on day one (Nepal Police)",
+          "v": "at least 95"
+        },
+        {
+          "k": "Tourists missing (Nepal Tourism Board)",
+          "v": "403"
+        },
+        {
+          "k": "Power cut from the grid",
+          "v": "400+ MW"
+        }
+      ],
+      "differs": "Death and missing figures varied widely in the first days: The Brief cites AP for at least 160 killed and Reuters for nearly 1,500 missing across Nepal and China by 26–27 August.",
+      "sources": [
+        {
+          "name": "Nepal News",
+          "url": "https://english.nepalnews.com/s/explainers/95-dead-hundreds-missing-what-we-know-so-far-about-bhote-koshi-flood/",
+          "primary": true
+        },
+        {
+          "name": "The Brief",
+          "url": "https://www.thebrief.news/en/standard/article/16120/glacial-collapse-triggers-deadly-floods-on-the-nepal-china-border"
+        }
+      ],
+      "added": "2026-12-05"
+    },
+    {
+      "date": "2026-10-09",
+      "dateLabel": "9 Oct 2026",
+      "phase": "law",
+      "title": "Nepal cuts the wait to declare missing flood victims dead from 12 years to about 45 days",
+      "summary": "Nepal's president issued an ordinance cutting the time before missing disaster victims can be declared dead from 12 years to about 45 days, AFP reported. An ordinance is a temporary law issued by the president on the government's advice. Without death certificates, families could not claim compensation, pensions or insurance, or transfer property. Government spokesman Sasmit Pokharel said \"The 12-year period is being reduced to around 45 days.\" At the time the flood had killed more than 1,400 people and more than 5,000 were missing, including hundreds of foreigners, per AFP. Under the government's relief policy a family gets Rs 200,000 for one death and Rs 100,000 for each further death, per Peoples' Review.",
+      "status": "Confirmed · Nepal government",
+      "numbers": [
+        {
+          "k": "Old waiting period",
+          "v": "12 years"
+        },
+        {
+          "k": "New waiting period",
+          "v": "about 45 days"
+        },
+        {
+          "k": "Relief per family (first death)",
+          "v": "Rs 200,000 (Nepali rupees)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AFP via The Star",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/10/nepal-cuts-12-yeqr-wait-period-to-declare-missing-flood-victims-dead",
+          "primary": true
+        },
+        {
+          "name": "Peoples' Review",
+          "url": "https://peoplesreview.com.np/2026/10/10/people-missing-in-floods-can-now-be-declared-dead-in-45-days/"
+        }
+      ],
+      "added": "2026-12-05"
+    },
+    {
+      "date": "2026-11-23",
+      "dateLabel": "23 Nov 2026",
+      "phase": "world",
+      "title": "India pledges about $1.6 billion for Nepal's flood recovery during Balendra Shah's visit",
+      "summary": "India announced a development package worth about $1.6 billion for Nepal during Prime Minister Balendra Shah's visit to New Delhi on 23 November, his first since taking office in March. Al Jazeera reports it includes a $377 million grant for reconstruction and new infrastructure and a $1.24 billion line of credit (a loan) for energy projects. Prime Minister Narendra Modi said \"Our commitment is to ensure that the lives of the affected families get back on track\", per ThePrint. The two sides also agreed on Nepal's transit-trade access to India's Kandla and Paradip ports and flagged off a cross-border railway, per ThePrint. Al Jazeera put the flood toll then at more than 1,300 dead and more than 5,000 missing.",
+      "status": "Confirmed · Government of India",
+      "numbers": [
+        {
+          "k": "Package",
+          "v": "about $1.6 billion"
+        },
+        {
+          "k": "Grant",
+          "v": "$377 million"
+        },
+        {
+          "k": "Line of credit",
+          "v": "$1.24 billion"
+        }
+      ],
+      "differs": "Al Jazeera gives the package as 240 billion Nepali rupees; ThePrint quotes Modi as saying 24 billion Nepali rupees. Both give about $1.6 billion.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/23/india-pledges-1-6bn-in-flood-relief-for-nepal",
+          "primary": true
+        },
+        {
+          "name": "ThePrint",
+          "url": "https://theprint.in/diplomacy/india-announces-1-6-billion-aid-package-for-nepal-flood-recovery-during-pm-balens-1st-bilateral-visit/3106454/"
+        }
+      ],
+      "added": "2026-12-05"
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "3 Dec 2026",
+      "phase": "world",
+      "key": true,
+      "title": "Nepal declares 3,915 missing people dead, raising the flood toll to 5,366",
+      "summary": "Nepal's disaster authority declared 3,915 people missing since the 26 August flood dead, raising the country's death toll to 5,366, AFP reports. Of those declared dead, 623 were foreigners from 19 countries. Authority chief Dharam Raj Uprety said \"This will enable victims' families to get the death certificates required to get the financial assistance\", per Reuters. Only 112 recovered bodies have been identified by DNA and handed to families; hundreds more are buried at marked sites so families can claim them later, per Reuters. Reuters calls it Nepal's worst disaster since the 2015 earthquake, and authorities estimate rebuilding at about $5 billion, nearly a tenth of Nepal's economy. In China, state media reported 43 dead and 519 missing, per AFP.",
+      "status": "Official data",
+      "numbers": [
+        {
+          "k": "Death toll in Nepal",
+          "v": "5,366"
+        },
+        {
+          "k": "Missing declared dead",
+          "v": "3,915"
+        },
+        {
+          "k": "Foreigners among them",
+          "v": "623 from 19 countries"
+        },
+        {
+          "k": "Rebuilding estimate",
+          "v": "about $5 billion"
+        }
+      ],
+      "differs": "AFP says 1,451 deaths had been declared before 3 December; Reuters says 1,464 bodies were recovered. The two figures plus 3,915 do not add up to the same total.",
+      "sources": [
+        {
+          "name": "AFP via The Sun (Malaysia)",
+          "url": "https://thesun.my/news/nepal-flood-death-toll-hits-5366-as-missing-declared-dead/",
+          "primary": true
+        },
+        {
+          "name": "Reuters via GMA News",
+          "url": "https://www.gmanetwork.com/news/topstories/world/1011709/nepal-declares-dead-thousands-missing-since-august-floods/story/"
+        },
+        {
+          "name": "AsiaNews",
+          "url": "https://www.asianews.it/en/south-asia/nepal/nepal-declares-3915-people-missing-in-floods-to-be-dead"
+        }
+      ],
+      "added": "2026-12-05"
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "phase": "world",
+      "title": "Save the Children: about 570 flood-hit children still in tents as winter sets in",
+      "summary": "About 570 children in flood-hit areas are still living in tents as temperatures fall, Save the Children said, per AsiaNews. The charity estimates about 730,000 children and teenagers in Nepal were affected by floods in 2026, about two and a half times the average of the previous four years, and says this is likely an underestimate. It says household poverty in affected areas rose to nearly 15% from 12% before the floods. Some families had already been displaced from Rasuwa by the 2015 earthquake.",
+      "status": "Stated · Save the Children",
+      "numbers": [
+        {
+          "k": "Children still in tents",
+          "v": "about 570"
+        },
+        {
+          "k": "Children affected by 2026 floods",
+          "v": "about 730,000"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AsiaNews",
+          "url": "https://www.asianews.it/en/south-asia/nepal/nepal-declares-3915-people-missing-in-floods-to-be-dead",
+          "primary": true
+        }
+      ],
+      "added": "2026-12-05"
+    }
+  ]
+}

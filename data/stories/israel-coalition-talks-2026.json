@@ -13,13 +13,13 @@
   "dek": "Netanyahu's bloc lost its majority on 27 October. His rival Gadi Eisenkot has until early December to build a coalition, and talks on a unity deal have failed.",
   "seoTitle": "Israel coalition talks 2026: Eisenkot vs Netanyahu",
   "importance": 3,
-  "status": "Bennett's MKs split from him; UTJ rabbis weigh draft deal",
+  "status": "Eisenkot rejects Netanyahu offer; mandate ends Sunday",
   "tone": "hot",
   "big": "48",
   "delta": "seats signed up, 61 needed",
   "deltaTone": "neutral",
   "bigLabel": "Seats held by Eisenkot's Yashar and the three parties that have signed coalition deals with it, of 120 in the Knesset (CBS, Al Jazeera). 61 are needed for a majority. After Bennett's six MKs broke with him on 3 December, the Times of Israel counts 47 without Bennett.",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "glance": {
     "what": "Israel voted on 27 October. Neither Benjamin Netanyahu's bloc nor that of his rival Gadi Eisenkot won the 61 seats needed for a majority. On 8 November President Herzog asked Eisenkot to form a government. Unity talks with Netanyahu failed on 29 November, and on 1 December Eisenkot signed a deal with Naftali Bennett, giving his four-party bloc 48 seats.",
     "why": "Israel and the US attacked Iran on 28 February (AP), starting the war that has disrupted oil shipping and pushed up fuel prices worldwide. A change of prime minister after Netanyahu's long time in office could shift Israel's approach to Iran, Gaza and the US.",
@@ -54,9 +54,14 @@
       "date": "2026-12-06",
       "label": "6 Dec",
       "text": "Eisenkot's mandate ends unless extended (CBS, Al Jazeera, Times of Israel; AP earlier said 4 Dec)"
+    },
+    {
+      "date": "2026-12-09",
+      "label": "9 Dec",
+      "text": "New government could be sworn in after a Knesset confidence vote (Channel 12, via Anadolu)"
     }
   ],
-  "next": "Whether UTJ's rabbis approve the draft deal on military service, whether Ra'am joins, and whether Eisenkot tells President Herzog he can form a government or asks for a 14-day extension before 6 December.",
+  "next": "Whether UTJ's rabbis approve the draft military-service deal; whether Eisenkot tells President Herzog on 6 December that he can form a government or asks for up to 14 more days; a Knesset confidence vote, reported by Channel 12 for as early as 9 December. If broad talks fail, Eisenkot says he will seek a minority 'emergency' government.",
   "links": [
     "west-asia-oil"
   ],
@@ -355,6 +360,46 @@
         }
       ],
       "added": "2026-12-04"
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "phase": "world",
+      "title": "Eisenkot rejects Netanyahu's unity offer and says he will form a government, or a minority 'emergency' one",
+      "summary": "Gadi Eisenkot rejected a last-minute offer from Benjamin Netanyahu to form a national unity government, per Xinhua and the Times of Israel. Netanyahu offered a state commission of inquiry into the 7 October 2023 attack led by a jointly chosen judge, a freeze on his government's judicial overhaul, and to let Eisenkot serve first as prime minister in a rotation, per i24NEWS. Eisenkot said Netanyahu's public offer did not match what his team said in private. He said he is trying for \"the broadest possible government\" next week; if that fails, he will put a minority \"national emergency government\" of opposition parties to a Knesset vote, try to widen it, and return to voters if he cannot. He met President Isaac Herzog on Friday; his mandate ends on Sunday 6 December, and Herzog can extend it by up to 14 days. Israel's Channel 12 reported that he plans to tell Herzog on Sunday that he has a government, to be sworn in by 9 December, per Anadolu. United Torah Judaism's rabbis had not yet decided on the draft military-service deal, and a UTJ MK said nothing would be signed before Saturday night.",
+      "status": "Stated · Eisenkot; Reported · Channel 12 (via Anadolu)",
+      "numbers": [
+        {
+          "k": "Mandate ends",
+          "v": "6 Dec (extension of up to 14 days possible)"
+        },
+        {
+          "k": "Seats for a majority",
+          "v": "61 of 120"
+        }
+      ],
+      "differs": "Xinhua says a minority government would rest on four opposition parties with 47 seats; earlier reports (CBS, Al Jazeera) counted 48 for Eisenkot's four-party bloc.",
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/eisenkot-im-trying-for-broad-coalition-will-set-up-emergency-government-if-needed/",
+          "primary": true
+        },
+        {
+          "name": "Xinhua",
+          "url": "https://english.news.cn/20261205/400b871205bc46d5bb4d7dedb3f52b61/c.html"
+        },
+        {
+          "name": "i24NEWS",
+          "url": "https://www.i24news.tv/en/news/israel/politics/artc-eisenkot-aims-to-form-government-next-week-as-netanyahu-offers-state-inquiry-into-october-7"
+        },
+        {
+          "name": "Anadolu (anews)",
+          "url": "https://www.anews.com.tr/world/2026/12/04/israels-eisenkot-plans-to-announce-new-government-on-sunday"
+        }
+      ],
+      "key": true,
+      "added": "2026-12-05"
     }
   ]
 }

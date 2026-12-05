@@ -12,13 +12,13 @@
   "dek": "Pedro Sánchez called an early election after parliament rejected his housing plans. Polls put the conservative PP ahead, with the far-right Vox third.",
   "seoTitle": "Spain snap election 2026: timeline",
   "importance": 3,
-  "status": "PP and Vox open formal talks; official count with votes from abroad under way",
+  "status": "PP–Vox talks under way; PP expects a government by January",
   "tone": "hot",
   "big": "187",
   "delta": "PP + Vox seats",
   "deltaTone": "neutral",
   "bigLabel": "Seats for the PP (135) and Vox (52) together with 99% counted on election night, per the provisional Interior Ministry count reported by Reuters. 176 of 350 is a majority. Figures are provisional and differ slightly between outlets. Xinhua, ANI and The Olive Press give 184 (PP 132).",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "glance": {
     "what": "Spain votes on 29 November in a general election called early by Socialist (PSOE) prime minister Pedro Sánchez. He dissolved parliament on 5 October after it rejected two of his government's bills to protect renters from eviction, amid large protests over housing costs. Most polls put the conservative People's Party (PP), led by Alberto Núñez Feijóo, first and the far-right Vox, led by Santiago Abascal, third.",
     "why": "Spain is the European Union's fourth-largest economy. Some polls project that the PP and Vox together could win a majority, which could bring Vox into national government talks for the first time. Housing costs, corruption cases around the Socialists, and migration are the main campaign issues.",
@@ -60,7 +60,7 @@
       "text": "New Cortes due to convene (reported)"
     }
   ],
-  "next": "Talks between PP and Vox negotiators on a coalition or support deal; the official count, which adds votes from abroad, runs from 4 to 7 December; the new parliament meets on 23 December, then an investiture vote, expected in January.",
+  "next": "Talks between PP and Vox negotiators; the official count with votes from abroad finishes by 7 December; the new parliament meets on 23 December; an investiture vote is aimed for 15–20 January (Senate speaker).",
   "links": [],
   "events": [
     {
@@ -381,6 +381,27 @@
         }
       ],
       "added": "2026-12-04"
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "phase": "world",
+      "title": "PP says Spain will 'probably' have a government by January; Vox says it has no red lines",
+      "summary": "PP parliamentary spokesperson Ester Muñoz said on Antena 3 that there will \"probably\" be a government by January, and that the PP will move as fast as possible, per EFE via Infobae. She said she could not give an exact date because the new parliament meets on 23 December, then the King consults parties before an investiture vote, with Christmas in between. Vox MEP Jorge Buxadé told RNE that Vox has \"no red lines, nor black ones\" going into the talks, per Spain in English. Vox has named a lawyer, Ainhoa García Flórez, to its negotiating team; the PP has not named its negotiators. Senate speaker Pedro Rollán has said he aims for an investiture vote between 15 and 20 January.",
+      "status": "Stated · Ester Muñoz (PP), Jorge Buxadé (Vox)",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Infobae (EFE)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/04/el-pp-dice-que-se-va-a-dar-prisa-y-probablemente-para-enero-habra-ya-un-nuevo-gobierno/",
+          "primary": true
+        },
+        {
+          "name": "Spain in English",
+          "url": "https://www.spainenglish.com/2026/12/04/pp-and-vox-open-talks-on-spains-next-government-with-january-in-sight/"
+        }
+      ],
+      "added": "2026-12-05"
     }
   ]
 }

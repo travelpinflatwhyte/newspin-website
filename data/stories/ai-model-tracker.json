@@ -12,10 +12,10 @@
   "importance": 4,
   "status": "Updated with each release",
   "tone": "live",
-  "big": "47",
+  "big": "48",
   "delta": "releases tracked",
   "bigLabel": "Major model launches from the leading AI companies since January 2025",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "glance": {
     "what": "Since January 2025, the leading labs have released a major model roughly every two weeks. OpenAI moved from GPT-4.5 to GPT-6, Anthropic from Claude 4 to Fable 5.2, Google from Gemini 3 to Gemini 4, Meta from Llama to Muse, and Chinese labs closed much of the gap with open models.",
     "why": "Each release changes which AI tools are best and cheapest for writing, coding, search and work. Launches often land within days of each other as companies compete.",
@@ -52,7 +52,7 @@
       "text": "Grok 5 and DeepSeek V4.1 Pro"
     }
   ],
-  "next": "Grok 5 and DeepSeek V4.1 Pro, both undated.",
+  "next": "Grok 5, DeepSeek V4.1 Pro and the downloadable MiniMax M4 weights, all undated.",
   "links": [
     "openai-2026",
     "anthropic-2026",
@@ -1093,6 +1093,37 @@
         }
       ],
       "added": "2026-12-03"
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "3 Dec 2026",
+      "phase": "ai",
+      "title": "MiniMax: M4",
+      "summary": "Shanghai-based MiniMax released M4, a model with about 2.74 trillion parameters, of which about 66 billion are used for each word-piece (token). It handles text and images and up to one million tokens. MiniMax says it was trained and runs on Chinese chips, including Huawei's Ascend 950DT, and needs less of the scarce high-bandwidth memory used in AI chips; no outside party has checked these claims. It is available through MiniMax's paid service (API) now; MiniMax says the downloadable weights will follow 'soon', with no date.",
+      "status": "Released",
+      "numbers": [
+        {
+          "k": "Parameters",
+          "v": "≈ 2.74 tn total; ≈ 66 bn active"
+        },
+        {
+          "k": "Context",
+          "v": "1M tokens"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Asia Daily",
+          "url": "https://asiadaily.org/news/22170/",
+          "primary": true
+        },
+        {
+          "name": "Startup Fortune",
+          "url": "https://startupfortune.com/minimax-launches-274-trillion-parameter-m4-and-says-it-needs-less-hbm/"
+        }
+      ],
+      "link": "china-ai-labs",
+      "added": "2026-12-05"
     },
     {
       "date": "2026-12-04",

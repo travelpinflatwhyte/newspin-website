@@ -15,7 +15,7 @@
   "delta": "no deal yet",
   "deltaTone": "neutral",
   "bigLabel": "Proposed EU loan to cover Ukraine's 2027 wartime budget, per Euronews; AP and Al Jazeera give it as $49bn. EU leaders did not agree it at their 26 Nov summit.",
-  "updated": "2026-11-27",
+  "updated": "2026-12-05",
   "glance": {
     "what": "EU leaders met in Brussels on 26 November to agree the bloc's long-term budget for 2028–2034 and a new loan for Ukraine. After more than 12 hours of talks they had no deal on either, per AP. Some countries want a smaller budget, others want more money for farming and poorer regions, and four countries oppose using EU money for military aid to Ukraine.",
     "why": "The EU budget pays for farm subsidies, help for poorer regions, research and more across 27 countries. Ukraine depends on European money to keep its government and army running while the war with Russia goes on. Every country must agree, so one government can hold up the deal.",
@@ -47,6 +47,11 @@
   "forYou": "Little changes for people outside Europe right away. A long delay could leave Ukraine short of money in 2027, which could affect the war and, through it, energy and food markets that India and other countries watch closely.",
   "upcoming": [
     {
+      "date": "2026-12-11",
+      "label": "11 Dec",
+      "text": "Costa may present a new draft compromise on the 2028–2034 budget (reported, Agence Europe)"
+    },
+    {
       "date": "2026-12-17",
       "label": "17–18 Dec",
       "text": "EU leaders' summit; another attempt at a budget and Ukraine loan deal"
@@ -57,7 +62,7 @@
       "text": "Deadline set by France's Macron and Costa for a deal"
     }
   ],
-  "next": "EU leaders try again at their 17–18 December summit. Costa wants a deal by the end of the year.",
+  "next": "Costa may present a new draft budget compromise on 11 December, with EU ambassadors possibly meeting on 12 December (Agence Europe); leaders try again at their 17–18 December summit. Costa wants a deal by the end of the year.",
   "links": [
     "ukraine-peace-talks-2026",
     "russia-nato-eastern-flank"

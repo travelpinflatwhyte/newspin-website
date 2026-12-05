@@ -12,13 +12,13 @@
   "dek": "Russian missiles have landed in Poland, Estonia is closing its border, Denmark has expelled a Russian diplomat, and Ukraine's war is reaching ships far from the front.",
   "seoTitle": "Russia and NATO's eastern flank: timeline",
   "importance": 4,
-  "status": "NATO split on Polish plan to shoot down Russian missiles",
+  "status": "Kremlin warns Poland over plan to shoot down missiles",
   "tone": "live",
   "big": "3",
   "delta": "Russian missiles in Poland, 20 Nov",
   "deltaTone": "neutral",
   "bigLabel": "Kh-101 cruise missiles that came down in south-east Poland during a Russian attack on Ukraine on 20 November, per Polish prosecutors. No one was hurt.",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "glance": {
     "what": "A run of incidents linked to Russia has hit NATO and EU countries. Russian missiles came down in Poland in July and again on 20 November. Estonia blames Russian military intelligence for an arson attempt and is closing its road border with Russia. Denmark expelled Russia's defence attaché over an alleged murder plot. Ukraine says it hit a Russian warship in a Libyan port.",
     "why": "NATO's 32 members have promised to treat an attack on one as an attack on all. Each incident tests how the alliance responds without being drawn into the war. Border closures, air-raid alerts and expulsions also affect travel and trade in the region.",
@@ -49,7 +49,7 @@
   ],
   "forYou": "For most readers in India nothing changes directly. A wider conflict in Europe could push up oil and gas prices and disrupt flights over the region; Estonia's border closure affects travellers between the Baltics and Russia.",
   "upcoming": [],
-  "next": "What NATO foreign ministers agree in Brussels; Poland's planned no-fly zone; any extra NATO deployments to Poland; Russia's response to Estonia's border closure.",
+  "next": "Whether Poland or other allies decide nationally to shoot down Russian missiles over Ukraine, and Russia's response; NATO commander Grynkewich's assessment of forces needed; Poland's planned no-fly zone by early 2027; Russia's response to Estonia's border closure.",
   "links": [
     "ukraine-peace-talks-2026",
     "west-asia-oil"
@@ -366,6 +366,57 @@
         }
       ],
       "added": "2026-12-03"
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "3 Dec 2026",
+      "phase": "world",
+      "title": "Kremlin warns Poland that shooting down Russian missiles over Ukraine would bring 'symmetrical' action",
+      "summary": "Kremlin spokesman Dmitry Peskov said on 3 December that if Poland shoots down Russian missiles over Ukraine, \"this would, of course, force Russia to take symmetrical actions\", per Interfax via the Kyiv Independent and AFP via Latin Times. He called it \"a very confrontational step\" but did not say what Russia would do. A day earlier, US Secretary of State Marco Rubio said Washington would not block Poland and that any action over Ukraine should be coordinated with Kyiv. NATO has no agreement among its 32 members, so any shoot-down would be a national decision, NATO chief Mark Rutte said. Poland plans a no-fly zone along its border with Ukraine by early 2027.",
+      "status": "Stated · Dmitry Peskov (Kremlin)",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/kremlin-threatens-symmetrical-actions-if-poland-shoots-down-russian-missiles-over-ukraine/",
+          "primary": true
+        },
+        {
+          "name": "Latin Times (AFP)",
+          "url": "https://www.latintimes.com/rubio-poland-intercept-russian-missiles-over-ukraine-602154"
+        },
+        {
+          "name": "Brussels Signal",
+          "url": "https://brusselssignal.eu/2026/12/us-backs-polish-push-to-shoot-down-russian-missiles-over-ukraine/"
+        }
+      ],
+      "added": "2026-12-05"
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "phase": "world",
+      "title": "Satellite images show Russia expanding five military sites near Finland and Norway, Reuters reports",
+      "summary": "Satellite images reviewed by military analysts show Russia expanding five military sites from Leningrad region to the Arctic, Reuters reported, per the Kyiv Independent. They include forest cleared for a planned military town in Karelia for a newly formed army corps, possible new ammunition bunkers at a large equipment store near Petrozavodsk, and new firing ranges at Kamenka, about 60 km from the Finnish border. Large areas were also cleared for two training grounds about 16 km from Norway. The report links the building to Russia's plans to strengthen its forces after Finland and Sweden joined NATO.",
+      "status": "Reported · Reuters (satellite imagery)",
+      "numbers": [
+        {
+          "k": "Sites expanding",
+          "v": "5"
+        },
+        {
+          "k": "Kamenka to Finnish border",
+          "v": "about 60 km"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Kyiv Independent (Reuters)",
+          "url": "https://kyivindependent.com/satellite-images-show-expansion-of-russian-military-facilities-near-finnish-border-reuters-reports/",
+          "primary": true
+        }
+      ],
+      "added": "2026-12-05"
     }
   ]
 }

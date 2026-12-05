@@ -15,7 +15,7 @@
   "delta": "▼ 3 paise on 4 Dec",
   "deltaTone": "bad",
   "bigLabel": "Rupees per US dollar at the close on 4 Dec (PTI, provisional; Reuters 92.97). Eight-month high of 92.20 on 25 Nov; record closing low 96.88 on 8 Oct.",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "glance": {
     "what": "The rupee hit a string of record lows in 2026, with a record closing low of 96.88 per dollar on 8 October. It strengthened for most of November, closing at an eight-month high of 92.20 on 25 November. After slipping to 93.00 on 27 November, it rose 60 paise to 92.40 on 30 November on foreign inflows and closed unchanged on 1 December, per PTI. It fell 53 paise to 92.95 on 2 December and ended little changed at 92.97 on 3 December. On 4 December it closed at 93.00 (PTI; Reuters 92.97) after the RBI raised its repo rate by half a point to 6%.",
     "why": "A weaker rupee makes imports like oil, electronics and foreign travel or education more expensive, and adds to inflation.",
@@ -46,7 +46,7 @@
   ],
   "forYou": "Anything priced in dollars costs more: foreign trips, overseas tuition, imported gadgets. Families receiving money from abroad get more rupees per dollar or dirham.",
   "upcoming": [],
-  "next": "Watch the RBI's decision on 4 December, oil prices and foreign investor flows.",
+  "next": "Watch oil prices, the US Fed's decision on 9 December and foreign investor flows. Markets reopen on Monday 7 December.",
   "links": [
     "west-asia-oil",
     "rbi-rate-cycle"
@@ -801,6 +801,40 @@
         }
       ],
       "added": "2026-12-04"
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "phase": "data",
+      "title": "Forex reserves dip below $700 billion as gold values fall again",
+      "summary": "India's foreign exchange reserves fell $1.51 billion to $699.39 billion in the week to 27 November, RBI data released on 4 December showed, per PTI. Foreign currency assets, the largest part, rose $1.86 billion to $585.05 billion. Gold reserves fell $3.33 billion to $91.19 billion, their third weekly fall in value. Reserves are the dollars, other currencies and gold the RBI holds, partly to steady the rupee.",
+      "status": "Official data · RBI (via PTI)",
+      "numbers": [
+        {
+          "k": "Total reserves",
+          "v": "$699.39 bn (−$1.51 bn)"
+        },
+        {
+          "k": "Foreign currency assets",
+          "v": "$585.05 bn (+$1.86 bn)"
+        },
+        {
+          "k": "Gold",
+          "v": "$91.19 bn (−$3.33 bn)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "PTI via Daily Excelsior",
+          "url": "https://www.dailyexcelsior.com/forex-reserves-drop-usd-1-51-bn-to-usd-699-39-bn",
+          "primary": true
+        },
+        {
+          "name": "Lapaas Voice",
+          "url": "https://lapaasvoice.com/rbi-data-indias-forex-reserves-decline-1-51-billion-to-699-39-billion"
+        }
+      ],
+      "added": "2026-12-05"
     }
   ]
 }

@@ -13,16 +13,16 @@
  "dek": "The results so far, the races still being counted, and what changes when the new Congress meets in January.",
  "seoTitle": "US midterm elections 2026: results timeline",
  "importance": 4,
- "status": "Schumer keeps leader post; Minnesota recount on",
+ "status": "Minnesota recount confirms Johnson; Louisiana runoffs next",
  "tone": "live",
  "big": "255",
  "delta": "House seats, Democrats",
  "bigLabel": "Democratic House seats won in AP's count as of 13 Nov, 1:16 pm IST, against 169 for Republicans. Counts may change.",
- "updated": "2026-12-02",
+ "updated": "2026-12-05",
  "glance": {
   "what": "Americans voted on 3 November for all 435 House seats and 35 Senate seats. As of 13 November, AP's count shows Democrats with 255 House seats won and Republicans with 169, and 55 Senate seats for Democrats (including 2 who caucus with them) against 44 for Republicans.",
   "why": "Congress writes US spending and trade laws and confirms judges and officials, so the result shapes the last two years of President Trump's term, including tariff fights that matter to Indian exporters.",
-  "next": "All Senate races have now been called by AP, and on 1 December Senate Democrats kept Chuck Schumer as their leader. Roll Call says three House races remain: two Louisiana runoffs on 12 December and a hand recount in Minnesota's 1st district, due to be certified on 8 December. States are certifying results. The new Congress is due to meet in early January 2027."
+  "next": "All Senate races have been called by AP, and Senate Democrats kept Chuck Schumer as their leader on 1 December. A hand recount confirmed Democrat Jake Johnson's win in Minnesota's 1st district on 3 December, and AP called the race; the state canvassing board reviews the result on 8 December. Two Louisiana House seats go to runoffs on 12 December. The new Congress is due to meet in early January 2027."
  },
  "keyNumbers": [
   {
@@ -52,7 +52,7 @@
   {
    "date": "2026-12-08",
    "label": "8 Dec",
-   "text": "Minnesota canvassing board rules on challenged ballots and certifies the 1st district result (MPR News)"
+   "text": "Minnesota State Canvassing Board reviews the 1st district recount results (KTTC)"
   },
   {
    "date": "2026-12-12",
@@ -65,7 +65,7 @@
    "text": "New Congress meets"
   }
  ],
- "next": "Minnesota recount and canvassing board ruling on 8 December; Louisiana runoffs on 12 December; state certification; the new Congress meets in January.",
+ "next": "Minnesota's canvassing board reviews the recount on 8 December; Louisiana runoffs on 12 December; state certification; the new Congress meets in January.",
  "links": [
   "india-us-trade-deal",
   "russian-oil"
@@ -335,6 +335,44 @@
     }
    ],
    "added": "2026-12-02"
+  },
+  {
+   "date": "2026-12-03",
+   "dateLabel": "3 Dec 2026",
+   "phase": "world",
+   "title": "Recount confirms Democrat Jake Johnson's win in Minnesota's 1st district; AP calls the race",
+   "summary": "A hand recount in Minnesota's 1st congressional district confirmed Democrat Jake Johnson's win over Republican Rep. Brad Finstad, and The Associated Press then called the race for Johnson. Unofficial recount figures from the Minnesota Secretary of State's Office give Johnson 163,154 votes and Finstad 162,837, a margin of 317 votes, down from 324 in the original count, per KTTC. The recount ran from 30 November to 3 December in 21 counties and covered more than 325,000 ballots. KTTC reports this was the last House race from the general election to be called; two Louisiana seats go to runoffs on 12 December. Finstad had not issued a statement on the result, per KTTC. Johnson said: \"I'm grateful to the people of southern Minnesota for electing me as their next congressman.\" The State Canvassing Board reviews the recount results on 8 December.",
+   "status": "Confirmed · AP; recount figures unofficial",
+   "numbers": [
+    {
+     "k": "Recount margin (unofficial)",
+     "v": "317 votes"
+    },
+    {
+     "k": "Johnson",
+     "v": "163,154"
+    },
+    {
+     "k": "Finstad",
+     "v": "162,837"
+    }
+   ],
+   "sources": [
+    {
+     "name": "KTTC (AP call)",
+     "url": "https://www.kttc.com/2026/12/04/ap-calls-minnesotas-1st-congressional-district-race-jake-johnson/",
+     "primary": true
+    },
+    {
+     "name": "KTTC",
+     "url": "https://www.kttc.com/2026/12/03/jake-johnson-wins-cd-1-election-after-state-funded-recount/"
+    },
+    {
+     "name": "Northern News Now",
+     "url": "https://www.northernnewsnow.com/2026/12/04/recount-confirms-jake-johnsons-win-minnesotas-1st-district/"
+    }
+   ],
+   "added": "2026-12-05"
   }
  ]
 }

@@ -16,7 +16,7 @@
   "dek": "From Claude 4 to the Mythos-class models, a pause under US export controls, and a Nasdaq listing on 19 November 2026.",
   "seoTitle": "Anthropic timeline 2025–2026: Claude models, IPO",
   "importance": 4,
-  "status": "US urges quantum-safe encryption after AI discoveries; shares at a record",
+  "status": "Confirmed for the Nasdaq-100 on 21 December",
   "tone": "hot",
   "big": "≈ $121",
   "delta": "▲ ≈ 8% on 3 Dec",
@@ -54,10 +54,10 @@
     {
       "date": "2026-12-21",
       "label": "21 Dec",
-      "text": "Possible entry to the Nasdaq-100 index, per The Motley Fool (not confirmed by Nasdaq)"
+      "text": "Joins the Nasdaq-100 index before trading opens (confirmed by Nasdaq)"
     }
   ],
-  "next": "Whether Anthropic gives UK MPs the unredacted METR report (due 4 December; no reply reported by midday 4 December, India time); whether it joins the Nasdaq-100 on 21 December; insider selling limits start to lift on 15 December (per StockAnalysis); human review of the Riemann and VP ≠ VNP proofs.",
+  "next": "Whether Anthropic gives UK MPs the unredacted METR report (due 4 December; no reply reported as of 5 December, India time); it joins the Nasdaq-100 on 21 December; insider selling limits start to lift on 15 December (per StockAnalysis); human review of the Riemann and VP ≠ VNP proofs.",
   "links": [
     "ai-model-tracker",
     "openai-2026",
@@ -1209,7 +1209,41 @@
         }
       ],
       "added": "2026-12-04"
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "3 Dec 2026",
+      "phase": "market",
+      "title": "Nasdaq confirms Anthropic will join the Nasdaq-100 on 21 December",
+      "summary": "Nasdaq announced on the evening of 3 December (US time) that Anthropic will join the Nasdaq-100, an index of 100 of the largest non-financial companies on Nasdaq, before trading opens on 21 December. It qualified under 'fast entry' rules that let new listings in after as few as 15 trading days instead of the usual three months. Funds that track the index will need to buy the shares; a J.P. Morgan note estimated about $12.7 billion, per 24/7 Wall St. Nasdaq has not said which company Anthropic replaces; full results of the yearly index review are due after the close on 11 December.",
+      "status": "Confirmed · Nasdaq",
+      "numbers": [
+        {
+          "k": "Joins index",
+          "v": "21 Dec 2026"
+        },
+        {
+          "k": "Estimated index-fund buying",
+          "v": "≈ $12.7 bn (J.P. Morgan)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/04/anthropic-stock-hits-a-record-as-it-gets-fast-tracked-into-the-nasdaq-100/",
+          "primary": true
+        },
+        {
+          "name": "The Crypto Basic",
+          "url": "https://thecryptobasic.com/2026/12/04/nasdaq-officially-confirms-anthropic-will-join-nasdaq-100-on-december-21-opening-exposure-through-over-800-billion-in-index-tracking-products/"
+        },
+        {
+          "name": "Yahoo Finance (markets live)",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+        }
+      ],
+      "added": "2026-12-05"
     }
   ],
-  "updated": "2026-12-04"
+  "updated": "2026-12-05"
 }

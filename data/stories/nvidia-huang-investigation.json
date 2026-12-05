@@ -17,12 +17,12 @@
  "dek": "A report that Nvidia's founder was targeted by Chinese intelligence led to his resignation, a share slide, regulator inquiries and, 11 days later, his return.",
  "seoTitle": "Jensen Huang reinstated as Nvidia CEO: timeline",
  "importance": 4,
- "status": "Huang apologises to senators; committee lines up Lutnick for 17 Dec",
+ "status": "Files late; flags weaknesses in its financial controls",
  "tone": "hot",
- "big": "$150.57",
- "delta": "▼ 0.8% on 3 Dec",
- "bigLabel": "Nvidia share close on 3 Dec, per Yahoo Finance",
- "updated": "2026-12-04",
+ "big": "$138.81",
+ "delta": "▼ 7.8% on 4 Dec",
+ "bigLabel": "Nvidia share close on 4 Dec, per The Motley Fool (another source gives $138.54)",
+ "updated": "2026-12-05",
  "glance": {
   "what": "Nvidia's board unanimously reinstated Jensen Huang as CEO on 23 November, 11 days after he resigned. He left after The New York Times reported that US intelligence found he had a close relationship with a Megaspeed executive they concluded was working for Beijing, and a second relationship, with a senior Nvidia executive, was reported. Since then California's attorney general has subpoenaed Nvidia, Reuters and the Times have reported an SEC inquiry into its accounting, and the US has put Megaspeed and six other companies on its trade blacklist. Reuters reported on 25 November that the Justice Department never opened a formal investigation into Huang himself. The Washington Post reported that Pentagon leaders discussed using a wartime law as leverage on Nvidia's board; the Pentagon denies it. On 27 November Bloomberg reported that Nvidia Blackwell servers had turned up at a Shanghai data centre linked to Megaspeed; how they got there is not clear. On 1 December Huang told two House committees under oath that he did not believe he had passed on secrets, and Semafor reported that Trump is considering a government stake in Nvidia. Lawmakers said on 2 December that Huang had acknowledged chips were smuggled into China. On 3 December Huang apologised to the Senate Banking Committee, said computers with Nvidia chips are being smuggled into China, and faced doubts from senators of both parties.",
   "why": "Nvidia makes the chips behind most of the world's AI and is one of the most valuable companies on earth. The board says senior US officials told it Huang's return poses no national security risk, but it has not named them, and several investigations are still open.",
@@ -59,12 +59,17 @@
  "forYou": "If you hold Nvidia shares or tech funds, expect sharp swings while the investigations continue. No outlet has reported that Huang broke any law or that Nvidia secrets were lost; the espionage claims are allegations that China denies, and the board has not published findings. This is information, not investment advice.",
  "upcoming": [
   {
+   "date": "2026-12-09",
+   "label": "9 Dec",
+   "text": "Last day for Nvidia to file its delayed quarterly report within the SEC's five-day extension"
+  },
+  {
    "date": "2026-12-17",
    "label": "17 Dec",
    "text": "Commerce Secretary Lutnick at a public Senate Banking Committee hearing (per CBS News)"
   }
  ],
- "next": "Lutnick's Senate Banking hearing on 17 December; possible subpoenas for Nvidia board members.",
+ "next": "Nvidia's delayed quarterly report, due by 9 December; Lutnick's Senate Banking hearing on 17 December; possible subpoenas for Nvidia board members.",
  "links": [
   "india-us-trade-deal",
   "apple-story"
@@ -1567,10 +1572,77 @@
    ],
    "link": "us-markets-daily",
    "added": "2026-12-04"
+  },
+  {
+   "date": "2026-12-04",
+   "dateLabel": "4 Dec 2026",
+   "phase": "law",
+   "title": "Nvidia delays its quarterly report and admits weaknesses in its financial controls",
+   "summary": "Nvidia told the US Securities and Exchange Commission it needs more time to file its quarterly report (Form 10-Q) for the three months to 25 October, which was due on 4 December. In the filing it said it had found 'material weaknesses' in its internal controls over financial reporting: senior managers had not reported relationships as its conflict-of-interest rules require. It said on 3 December that earlier findings that its controls were effective should no longer be relied on, but StockAnalysis reports Nvidia says this has not caused errors in published accounts. The board's investigation, begun on 8 November, covers Huang's relationship with a former Megaspeed executive, other policy breaches and possible export-control violations. Nvidia says it will file within the five-day extension, by 9 December; it is its first late quarterly report since 2006, per StockAnalysis.",
+   "status": "Confirmed · Nvidia SEC filing",
+   "numbers": [
+    {
+     "k": "Report delayed",
+     "v": "Q3 FY2027 10-Q (quarter to 25 Oct)"
+    },
+    {
+     "k": "New deadline",
+     "v": "9 Dec (5-day extension)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "SEC (Nvidia Form 12b-25)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+     "primary": true
+    },
+    {
+     "name": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/"
+    }
+   ],
+   "key": true,
+   "added": "2026-12-05"
+  },
+  {
+   "date": "2026-12-04",
+   "dateLabel": "4 Dec 2026",
+   "phase": "market",
+   "title": "Nvidia shares fall about 8% on reports of the delay",
+   "summary": "Nvidia shares fell about 8% on 4 December after Semafor reported the company was expected to miss its filing deadline, and as a report on OpenAI's slowing sales hit AI shares. They fell a further 2.7% in after-hours trading once the late-filing notice was out, per StockAnalysis. On 1 December finance chief Colette Kress had said the company expected the report 'to be on time'.",
+   "status": "Market data",
+   "numbers": [
+    {
+     "k": "Nvidia close",
+     "v": "$138.81 (−7.81%)"
+    }
+   ],
+   "differs": "The Motley Fool gives the close as $138.81, down 7.81%; VLSI gives $138.54, down 7.99%.",
+   "sources": [
+    {
+     "name": "The Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/",
+     "primary": true
+    },
+    {
+     "name": "Investing.com",
+     "url": "https://www.investing.com/news/stock-market-news/nvidia-shares-slide-as-semafor-reports-company-expected-to-delay-10q-filing-5067502"
+    },
+    {
+     "name": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/"
+    },
+    {
+     "name": "VLSI",
+     "url": "https://www.vlsi.kr/en/nvidia-10q-deadline-missed-7-facts-en/"
+    }
+   ],
+   "link": "us-markets-daily",
+   "added": "2026-12-05"
   }
  ],
- "heroTitle": "Huang apologises to senators, who doubt his account of chip smuggling",
- "heroDek": "In his first public testimony, Jensen Huang said he 'fell short' and now believes computers with Nvidia chips are being smuggled into China. Senators of both parties questioned his account and voted to subpoena Commerce Secretary Howard Lutnick if he skips a 17 December hearing.",
- "heroAsOf": "2026-12-04",
+ "heroTitle": "Nvidia files its quarterly report late and admits weaknesses in its controls",
+ "heroDek": "Nvidia said senior managers failed to report relationships as its rules require, tied to the investigation of Jensen Huang. It plans to file by 9 December. Its shares fell about 8%.",
+ "heroAsOf": "2026-12-05",
  "deltaTone": "neutral"
 }

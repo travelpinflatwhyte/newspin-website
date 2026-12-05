@@ -12,13 +12,13 @@
  "dek": "The former Philippine president faces crimes-against-humanity charges over drug-war killings. His ICC trial opened on 30 November 2026.",
  "seoTitle": "Duterte ICC trial: charges and timeline",
  "importance": 3,
- "status": "Ressa finishes; second prosecution witness next",
+ "status": "Alston testifies; trial resumes 7 Dec",
  "tone": "hot",
  "big": "3",
  "delta": "counts of crimes against humanity",
  "deltaTone": "neutral",
  "bigLabel": "Counts Duterte faces at the ICC: murder and attempted murder as crimes against humanity, covering 2011 to 2019 (Coalition for the ICC, Human Rights Watch). He pleaded not guilty on 30 November.",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "glance": {
   "what": "Rodrigo Duterte, president of the Philippines from 2016 to 2022, was arrested in Manila in March 2025 on an International Criminal Court warrant and taken to The Hague. Judges confirmed three counts of crimes against humanity in April 2026, covering killings during his time as Davao City mayor and as president. His trial opened on 30 November 2026 and he pleaded not guilty.",
   "why": "Thousands of people were killed in his anti-drug campaign: more than 6,000 according to Philippine police, and up to 30,000 according to human rights groups (AP, Al Jazeera). It is the first ICC trial of a former Asian head of state, and a test of whether the court can try a former leader of a country that has left it.",
@@ -50,12 +50,27 @@
  "forYou": "The case is being watched by families of people killed in the Philippines' drug war, and by other countries weighing how far international courts can hold former leaders to account.",
  "upcoming": [
   {
+   "date": "2026-12-07",
+   "label": "7 Dec",
+   "text": "Trial resumes after its first week (GMA News)"
+  },
+  {
+   "date": "2026-12-11",
+   "label": "11 Dec",
+   "text": "Prosecutors expect to finish the first part of their evidence (Philstar)"
+  },
+  {
    "date": "2026-12-18",
    "label": "18 Dec",
    "text": "ICC winter recess begins; first prosecution witnesses expected before it (GMA News)"
+  },
+  {
+   "date": "2027-01-12",
+   "label": "12 Jan 2027",
+   "text": "Trial resumes after the winter break (Philstar)"
   }
  ],
- "next": "A former UN special rapporteur testifies as the second prosecution witness from 4 December; more witnesses before the winter recess from 18 December; any verdict is likely far off.",
+ "next": "Hearings resume on 7 December. Prosecutors expect to finish the first part of their evidence by 11 December, with a possible extra hearing on 14 December, per Philstar. The trial then breaks for winter and resumes on 12 January 2027. Prosecutors have also asked to admit written statements from four more witnesses. Any verdict is likely far off.",
  "links": [],
  "events": [
   {
@@ -254,6 +269,40 @@
     }
    ],
    "added": "2026-12-04"
+  },
+  {
+   "date": "2026-12-04",
+   "dateLabel": "4 Dec 2026",
+   "phase": "law",
+   "title": "Former UN rapporteur Philip Alston testifies about killings in Davao; trial adjourns to 7 December",
+   "summary": "Philip Alston, the UN's special rapporteur on extrajudicial killings from 2004 to 2010, was the prosecution's second witness on the trial's fifth day, per GMA News and the Inquirer. He led a UN fact-finding visit to the Philippines in 2007 and spoke to victims, rights groups and officials, including Duterte, then mayor of Davao. He said a climate of fear kept local officials from investigating killings, and that officials' claims not to know about a death squad were not believable. Under questioning by defence lawyer Kate Gibson, he agreed that what he knows about the period covered by the charges comes from reports and press coverage, not first-hand. Asked by Presiding Judge Joanna Korner how he concluded the 'Davao Death Squad' existed, he said: \"I am not in a position to collect what you would consider to be evidence\", but that the material he received was clear enough for him to be convinced. The judge adjourned the trial's first week; hearings resume on 7 December.",
+   "status": "Stated · Philip Alston (testimony)",
+   "numbers": [
+    {
+     "k": "Witnesses heard so far",
+     "v": "2"
+    },
+    {
+     "k": "Trial resumes",
+     "v": "7 Dec 2026"
+    }
+   ],
+   "sources": [
+    {
+     "name": "GMA News",
+     "url": "https://www.gmanetwork.com/news/topstories/nation/1011724/rodrigo-duterte-icc-trial-day-5-ends-after-ex-un-rapporteur-s-testimony/story/",
+     "primary": true
+    },
+    {
+     "name": "Inquirer (live updates)",
+     "url": "https://www.inquirer.net/497958/live-updates-rodrigo-duterte-on-icc-trial-dec-4-2026/"
+    },
+    {
+     "name": "Philstar",
+     "url": "https://www.philstar.com/headlines/2026/12/04/2574483/icc-trial-former-un-rapporteur-testify-vs-duterte"
+    }
+   ],
+   "added": "2026-12-05"
   }
  ]
 }

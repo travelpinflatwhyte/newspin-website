@@ -1639,6 +1639,40 @@
    ],
    "link": "us-markets-daily",
    "added": "2026-12-05"
+  },
+  {
+   "date": "2026-12-04",
+   "dateLabel": "4 Dec 2026",
+   "phase": "law",
+   "title": "House committees publish his testimony and count 138 'I do not recall' answers",
+   "summary": "Two House committee chairmen released the 253-page transcript of Jensen Huang's 1 December interview, given under oath. They said he answered 'I do not recall' 138 times and 'I don't know' 122 times, and accused him of 'willful blindness' about national security. The chairmen are Republicans Brian Mast and John Moolenaar. Fox Business said it had asked Nvidia for comment.",
+   "status": "Allegation · House committee chairmen Mast and Moolenaar",
+   "numbers": [
+    {
+     "k": "'I do not recall'",
+     "v": "138 times"
+    },
+    {
+     "k": "'I don't know'",
+     "v": "122 times"
+    },
+    {
+     "k": "Transcript",
+     "v": "253 pages"
+    }
+   ],
+   "sources": [
+    {
+     "name": "House Foreign Affairs Committee",
+     "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview",
+     "primary": true
+    },
+    {
+     "name": "Fox Business",
+     "url": "https://www.foxbusiness.com/politics/house-panels-release-jensen-huang-transcript-committees-cite-138-do-not-recall-remarks"
+    }
+   ],
+   "added": "2026-12-05"
   }
  ],
  "heroTitle": "Nvidia files its quarterly report late and admits weaknesses in its controls",

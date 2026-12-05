@@ -1,0 +1,429 @@
+{
+  "slug": "jensen-huang-2026",
+  "short": "Jensen Huang",
+  "category": "People",
+  "regions": [
+    "US",
+    "World"
+  ],
+  "people": [
+    "Jensen Huang"
+  ],
+  "companies": [
+    "Nvidia"
+  ],
+  "title": "Jensen Huang in 2026: record sales, an 11-day exit and questions in Congress",
+  "dek": "Nvidia's founder sold chips at record pace, then resigned over a spy report and affairs, returned 11 days later and testified to Congress under oath.",
+  "seoTitle": "Jensen Huang in 2026: timeline",
+  "importance": 3,
+  "status": "Nvidia CEO again · under congressional scrutiny",
+  "tone": "hot",
+  "big": "$133bn",
+  "delta": "▼ $44bn since Nov",
+  "deltaTone": "neutral",
+  "bigLabel": "Huang's net worth in Forbes's 1 December ranking, down from about $177 billion in November (via IBTimes UK)",
+  "updated": "2026-12-05",
+  "glance": {
+    "what": "Jensen Huang co-founded Nvidia in 1993 and runs it as president and chief executive. He resigned on 12 November after reports that a Megaspeed executive he had a close relationship with was passing information to Beijing, and after reports of two affairs. Nvidia's board reinstated him on 23 November.",
+    "why": "Nvidia's sales and share price move global markets, and Huang has pushed to sell chips in China while saying it should not get the newest ones. In December he testified under oath to House and Senate committees, where he said Nvidia chips are being smuggled into China.",
+    "next": "The board's independent investigation of the reports about Huang continues, and Nvidia has yet to file its delayed quarterly report. Senators have discussed subpoenas for Nvidia's board members. Senate Democratic leader Chuck Schumer said after the hearing: 'Today is just the start for Jensen Huang.'"
+  },
+  "keyNumbers": [
+    {
+      "label": "Net worth (Forbes)",
+      "value": "$133bn",
+      "note": "1 Dec ranking, via IBTimes UK",
+      "hot": true
+    },
+    {
+      "label": "Nvidia stake",
+      "value": "about 3.5%",
+      "note": "about 870m shares, per Fortune"
+    },
+    {
+      "label": "Time out as CEO",
+      "value": "11 days",
+      "note": "12 to 23 Nov"
+    },
+    {
+      "label": "'I do not recall'",
+      "value": "138",
+      "note": "House committees' count, 4 Dec"
+    },
+    {
+      "label": "Nvidia yearly revenue",
+      "value": "$215.9bn",
+      "note": "year to Jan 2026"
+    }
+  ],
+  "forYou": "Many US index funds, and the international funds sold in India, hold Nvidia shares, so news about Huang can move their value. No court or regulator has found that he broke a law. The espionage claims are allegations that China denies, and Huang says he never passed on sensitive information. This is information, not investment advice.",
+  "links": [
+    "nvidia-huang-investigation",
+    "ai-model-tracker",
+    "elon-musk-2026",
+    "sam-altman-2026"
+  ],
+  "next": "Nvidia's delayed quarterly report, due by 9 December; the Nvidia board's investigation; possible subpoenas for Nvidia board members; further questions from Congress.",
+  "upcoming": [
+    {
+      "date": "2026-12-09",
+      "label": "9 Dec",
+      "text": "Last day for Nvidia to file its delayed quarterly report within the SEC's five-day extension"
+    }
+  ],
+  "events": [
+    {
+      "date": "1993-04-05",
+      "dateLabel": "5 Apr 1993",
+      "phase": "leadership",
+      "title": "Co-founds Nvidia with two other engineers",
+      "summary": "Jensen Huang founded Nvidia with Chris Malachowsky and Curtis Priem, according to the company's own history. The three engineers met at a Denny's restaurant in San Jose to plan a chip that would make video game graphics faster and more realistic, the Associated Press reported. Huang has led the company since.",
+      "status": "Confirmed · Nvidia",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Nvidia corporate timeline",
+          "url": "https://www.nvidia.com/en-gb/about-nvidia/corporate-timeline.md",
+          "primary": true
+        },
+        {
+          "name": "Associated Press (via KSAT)",
+          "url": "https://www.ksat.com/business/2024/06/20/how-nvidia-became-an-ai-giant/"
+        }
+      ],
+      "added": "2026-12-05"
+    },
+    {
+      "date": "2025-10-29",
+      "dateLabel": "29 Oct 2025",
+      "phase": "market",
+      "title": "Nvidia becomes the first company worth $5 trillion",
+      "summary": "Nvidia became the first public company valued at $5 trillion, about three months after it first passed $4 trillion. Its shares closed at $207.04, ABC7 reported. A day earlier Huang had disclosed $500 billion in AI chip orders. Al Jazeera, citing Reuters calculations, put his stake at about $179.2 billion.",
+      "status": "Market data",
+      "numbers": [
+        {
+          "k": "Market value",
+          "v": "$5.03 trn"
+        },
+        {
+          "k": "Chip orders disclosed",
+          "v": "$500 bn"
+        },
+        {
+          "k": "Huang's stake",
+          "v": "about $179.2 bn"
+        }
+      ],
+      "sources": [
+        {
+          "name": "ABC7 News",
+          "url": "https://abc7news.com/post/nvidia-silicon-valley-based-artificial-intelligence-chipmaker-is-first-5-trillion-company/18086644/",
+          "primary": true
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2025/10/29/chipmaker-nvidia-hits-5-trillion-valuation"
+        }
+      ],
+      "added": "2026-12-05"
+    },
+    {
+      "date": "2026-02-25",
+      "dateLabel": "25 Feb 2026",
+      "phase": "market",
+      "title": "Reports $215.9 billion in yearly revenue, up 65%",
+      "summary": "Nvidia said its revenue for the year to January 2026 was $215.9 billion, up 65% on the year before. Revenue for the last three months alone was a record $68.1 billion. 'Computing demand is growing exponentially — the agentic AI inflection point has arrived,' Huang said. 'Agentic' AI means systems that carry out tasks on their own, not just answer questions.",
+      "status": "Official data",
+      "numbers": [
+        {
+          "k": "Full-year revenue",
+          "v": "$215.9 bn"
+        },
+        {
+          "k": "Quarter revenue",
+          "v": "$68.1 bn"
+        },
+        {
+          "k": "Yearly growth",
+          "v": "65%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Nvidia (SEC filing)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/q4fy26pr.htm",
+          "primary": true
+        },
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/02/25/nvidia-nvda-earnings-q4-results-jensen-huang/"
+        }
+      ],
+      "added": "2026-12-05"
+    },
+    {
+      "date": "2026-03-16",
+      "dateLabel": "16 Mar 2026",
+      "phase": "leadership",
+      "title": "GTC keynote: Huang says he sees at least $1 trillion in revenue through 2027",
+      "summary": "At Nvidia's yearly GTC conference in San Jose, Huang said he sees at least $1 trillion in revenue through 2027. He showed the Vera Rubin computing platform and named Feynman as the chip design that will follow it. He also announced plans for AI computing in orbit and a software stack, NemoClaw, for securing AI agents.",
+      "status": "Stated · Jensen Huang",
+      "numbers": [
+        {
+          "k": "Revenue outlook",
+          "v": "at least $1 trn"
+        }
+      ],
+      "differs": "Nvidia's own summary says Huang sees at least $1 trillion in revenue from 2025 through 2027; TechRepublic reports it as at least $1 trillion from its latest AI chips, Blackwell and Vera Rubin, by 2027.",
+      "sources": [
+        {
+          "name": "Nvidia blog",
+          "url": "https://blogs.nvidia.com/blog/gtc-2026-news/",
+          "primary": true
+        },
+        {
+          "name": "TechRepublic",
+          "url": "https://techrepublic.com/article/news-nvidia-gtc-2026-live-updates"
+        }
+      ],
+      "added": "2026-12-05"
+    },
+    {
+      "date": "2026-03-17",
+      "dateLabel": "17 Mar 2026",
+      "phase": "world",
+      "title": "Says Chinese customers have ordered H200 chips and production is restarting",
+      "summary": "Huang said Nvidia had been licensed to sell its H200 AI chips to many customers in China and had received purchase orders from them. 'We are in the process of restarting our manufacturing,' he told reporters at GTC. The Register noted that in late February Nvidia's finance chief had said its forecast included no revenue from Chinese data-centre customers.",
+      "status": "Stated · Jensen Huang",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/2026/03/17/nvidia_h200_china_sales_resume/",
+          "primary": true
+        },
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/nvidia-has-received-pos-from-chinese-customers"
+        }
+      ],
+      "added": "2026-12-05"
+    },
+    {
+      "date": "2026-05-05",
+      "dateLabel": "5 May 2026",
+      "phase": "world",
+      "title": "Says China should not get Nvidia's latest chips",
+      "summary": "Asked at the Milken Institute Global Conference whether China should have 'the latest and greatest chips', Huang answered: 'No. We're an American company.' He said the United States should have 'the first, the most, and the best', but added: 'We should compete globally.' Reports of his remarks appeared on 5 May; the conference transcript does not give the date.",
+      "status": "Stated · Jensen Huang",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Milken Institute (transcript)",
+          "url": "https://milkeninstitute.org/sites/default/files/2026-05/LeadingAgeAIAConversationNVIDIACEOJensenHuang_Transcript_GC26.pdf",
+          "primary": true
+        },
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-ceo-jensen-huang-says-china-should-not-have-blackwell-or-rubin-ai-gpus-firmly-states-us-should-have-the-first-the-most-and-the-best-when-it-comes-to-ai-hardware"
+        },
+        {
+          "name": "Wccftech",
+          "url": "https://wccftech.com/nvidia-ceo-jensen-huang-draws-a-hard-line-on-china-no-blackwell-no-rubin/amp/"
+        }
+      ],
+      "added": "2026-12-05"
+    },
+    {
+      "date": "2026-06-01",
+      "dateLabel": "1 Jun 2026",
+      "phase": "leadership",
+      "title": "In Taipei, says Vera Rubin is in full production and launches chips for Windows PCs",
+      "summary": "Opening the Computex trade show in Taipei, Huang said Nvidia's Vera Rubin platform had reached full production. He also launched RTX Spark, a chip for Windows laptops and desktops made with Taiwan's MediaTek. He named Anthropic, OpenAI and SpaceX among the first customers for Nvidia's new Vera processor.",
+      "status": "Stated · Jensen Huang",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/jensen-huang-computex-2026-keynote",
+          "primary": true
+        },
+        {
+          "name": "in.gr",
+          "url": "https://www.in.gr/2026/06/02/english-edition/jensen-huang-dominates-computex-with-ai-and-new-chip-push/amp/"
+        }
+      ],
+      "added": "2026-12-05"
+    },
+    {
+      "date": "2026-10-29",
+      "dateLabel": "29 Oct 2026",
+      "phase": "law",
+      "key": true,
+      "title": "New York Times reports Huang was targeted by Chinese intelligence",
+      "summary": "The New York Times, citing US intelligence officials, reported that an executive at Megaspeed, a Singapore data-centre company, who had a close relationship with Huang was passing information to Beijing. Officials reportedly believed Huang did not know. Nvidia said meeting customers is part of a CEO's job. China's foreign ministry called the reports 'baseless and purely slanderous smears'.",
+      "status": "Reported · The New York Times",
+      "numbers": [],
+      "link": "nvidia-huang-investigation",
+      "sources": [
+        {
+          "name": "ABC7 News",
+          "url": "https://abc7news.com/story/nvidia-denies-report-ceo-was-allegedly-targeted-chinese-spy-plot/20000206/",
+          "primary": true
+        },
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/10/29/report-nvidia-ceo-jensen-huang-was-targeted-by-a-chinese-spy/"
+        }
+      ],
+      "added": "2026-12-05"
+    },
+    {
+      "date": "2026-11-12",
+      "dateLabel": "12 Nov 2026",
+      "phase": "leadership",
+      "key": true,
+      "title": "Resigns as Nvidia's chief executive after 33 years",
+      "summary": "Jensen Huang stepped down as Nvidia's president, chief executive and board member with immediate effect. Finance chief Colette Kress became interim CEO. He left after reports of two extramarital relationships, one with the Megaspeed executive US officials suspected of links to Chinese intelligence; he had admitted to staff that he was unfaithful to his wife.",
+      "status": "Confirmed · Nvidia",
+      "numbers": [],
+      "link": "nvidia-huang-investigation",
+      "sources": [
+        {
+          "name": "Nvidia (SEC filing)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm",
+          "primary": true
+        },
+        {
+          "name": "Beebom",
+          "url": "https://beebom.com/nvidia-president-ceo-jensen-huang-resigns/"
+        }
+      ],
+      "added": "2026-12-05"
+    },
+    {
+      "date": "2026-11-23",
+      "dateLabel": "23 Nov 2026",
+      "phase": "leadership",
+      "key": true,
+      "title": "Nvidia's board unanimously reinstates him as CEO",
+      "summary": "Nvidia's board voted unanimously to bring Huang back as president, chief executive and board member, 11 days after he resigned. The board said it was satisfied with his candour and had input from senior US government officials. 'I take this responsibility with the greatest humility and renewed commitment,' Huang said. The board's own investigation continues.",
+      "status": "Confirmed · Nvidia",
+      "numbers": [],
+      "link": "nvidia-huang-investigation",
+      "sources": [
+        {
+          "name": "Nvidia (SEC filing)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm",
+          "primary": true
+        },
+        {
+          "name": "FOX 5 New York",
+          "url": "https://www.fox5ny.com/news/nvidia-reinstates-jensen-huang-president-ceo"
+        }
+      ],
+      "added": "2026-12-05"
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "1 Dec 2026",
+      "phase": "market",
+      "title": "Forbes puts his fortune at about $133 billion, down from $177 billion",
+      "summary": "Forbes's December ranking put Huang's net worth at about $133 billion, down about $44 billion from its November estimate, IBTimes UK reported. That moved him from 7th to 14th on its list of the world's richest people. Fortune reported on 12 November that he holds about 870 million Nvidia shares, roughly 3.5% of the company, through his own name and family trusts.",
+      "status": "Reported",
+      "numbers": [
+        {
+          "k": "Net worth (Forbes)",
+          "v": "about $133 bn"
+        },
+        {
+          "k": "Fall since November",
+          "v": "about $44 bn"
+        },
+        {
+          "k": "Nvidia stake",
+          "v": "about 3.5%"
+        }
+      ],
+      "differs": "Wealth estimates differ by tracker and day: Fortune put his fortune at about $145 billion on 12 November, 13th in the world on the Bloomberg Billionaires Index.",
+      "sources": [
+        {
+          "name": "IBTimes UK",
+          "url": "https://www.ibtimes.co.uk/jensen-huang-fortune-falls-44-billion-nvidia-shares-forbes-top-10-1835928",
+          "primary": true
+        },
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/11/12/ceo-jensen-huang-net-worth-drops-10-billion-nvidia-stock-slides-fallout-affair-scandals-company-exec-alleged-spy/"
+        }
+      ],
+      "added": "2026-12-05"
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "3 Dec 2026",
+      "phase": "law",
+      "key": true,
+      "title": "Under oath, tells senators chips are being smuggled into China and apologises for his affairs",
+      "summary": "Testifying in public to the Senate Banking Committee, Huang said: 'Regretfully, I do believe that computers are being smuggled with our chips in it.' He apologised for his extramarital affairs and said he never gave sensitive or confidential information to the Megaspeed executive. He said he 'got no deal to get my job back'. Two days earlier he had answered House committees' questions in private.",
+      "status": "Stated · Jensen Huang (under oath)",
+      "numbers": [],
+      "link": "nvidia-huang-investigation",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways",
+          "primary": true
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/key-takeaways-jensen-huangs-heated-congressional-hearing/story?id=138644278"
+        },
+        {
+          "name": "Time",
+          "url": "https://time.com/article/2026/12/03/jensen-huang-hearing-highlights-takeaways/"
+        },
+        {
+          "name": "Associated Press (via ADN)",
+          "url": "https://www.adn.com/business-economy/2026/12/01/nvidias-huang-tells-house-panels-he-did-not-believe-woman-with-whom-he-had-affair-was-a-spy/"
+        }
+      ],
+      "added": "2026-12-05"
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "phase": "law",
+      "title": "House committees publish his testimony and count 138 'I do not recall' answers",
+      "summary": "Two House committee chairmen released the 253-page transcript of Huang's 1 December interview, given under oath. They said he answered 'I do not recall' 138 times and 'I don't know' 122 times, and accused him of 'willful blindness' about national security. The chairmen are Republicans Brian Mast and John Moolenaar. Fox Business said it had asked Nvidia for comment.",
+      "status": "Allegation · House committee chairmen Mast and Moolenaar",
+      "numbers": [
+        {
+          "k": "'I do not recall'",
+          "v": "138 times"
+        },
+        {
+          "k": "'I don't know'",
+          "v": "122 times"
+        },
+        {
+          "k": "Transcript",
+          "v": "253 pages"
+        }
+      ],
+      "link": "nvidia-huang-investigation",
+      "sources": [
+        {
+          "name": "House Foreign Affairs Committee",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview",
+          "primary": true
+        },
+        {
+          "name": "Fox Business",
+          "url": "https://www.foxbusiness.com/politics/house-panels-release-jensen-huang-transcript-committees-cite-138-do-not-recall-remarks"
+        }
+      ],
+      "added": "2026-12-05"
+    }
+  ]
+}

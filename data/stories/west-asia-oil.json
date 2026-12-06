@@ -13,7 +13,7 @@
   "dek": "How the US–Iran conflict disrupted the world’s most important oil route, and why it matters so much to India.",
   "seoTitle": "Strait of Hormuz crisis 2026: oil and India",
   "importance": 4,
-  "status": "Oil falls again as Iran claims three more tankers hit mines",
+  "status": "Indian-flagged tanker hit off Fujairah; crew of 33 safe",
   "tone": "live",
   "big": "$91.63",
   "delta": "▼ 1.4% on 4 Dec",
@@ -22,7 +22,7 @@
   "glance": {
     "what": "Since the war began, shipping through the Strait of Hormuz has been disrupted. Brent peaked near $118 in late October, then fell sharply in November as Qatar mediated talks between Iran and the US, before rebounding on fresh attacks.",
     "why": "India imports most of its crude oil, and a large share of its oil, LNG and almost all its LPG has passed through Hormuz. The government says it absorbed ₹43 of a needed ₹50-a-litre diesel increase.",
-    "next": "Brent fell just under 19% in November, its first monthly fall since June, then jumped nearly 5% on 1 December after Iran's Revolutionary Guards claimed more tankers hit mines near Hormuz (unconfirmed). It fell about 2% on 3 December as US stockpiles grew. The US says the main shipping lanes are clear of mines. Iran says it will keep restricting the strait until the US accepts its terms; Qatar says contacts continue to revive talks. OPEC+ put off decisions on later 2027 quotas to 6 June 2027."
+    "next": "Brent fell just under 19% in November, its first monthly fall since June, then jumped nearly 5% on 1 December after Iran's Revolutionary Guards claimed more tankers hit mines near Hormuz (unconfirmed). It fell about 2% on 3 December as US stockpiles grew. The US says the main shipping lanes are clear of mines. Iran says it will keep restricting the strait until the US accepts its terms; Qatar says contacts continue to revive talks. OPEC+ put off decisions on later 2027 quotas to 6 June 2027. On 5 December the Indian-flagged tanker Desh Viraat was hit by an unknown projectile off Fujairah; all 33 Indian crew are safe."
   },
   "keyNumbers": [
     {
@@ -1579,6 +1579,64 @@
         }
       ],
       "added": "2026-12-06"
+    },
+    {
+      "date": "2026-12-05",
+      "dateLabel": "5 Dec 2026",
+      "phase": "conflict",
+      "title": "Indian-flagged tanker Desh Viraat hit by a projectile off Fujairah; Iran's Revolutionary Guards say five more tankers caught fire",
+      "summary": "The Indian-flagged crude tanker MT Desh Viraat, carrying 33 Indian seafarers, was hit by an unknown projectile at the Fujairah anchorage in the UAE on 5 December, Shipping Minister Sarbananda Sonowal said on X, per Daily Jagran. All 33 crew are safe. The UK's maritime agency UKMTO reported a vessel hit by an \"unknown projectile\" in the Gulf of Oman early on Saturday; the fire was put out and \"all crew are safe and accounted for\", per AFP. Security firm Vanguard said that ship was India-flagged and at anchor about 18 nautical miles east of Fujairah. It came a day after a Panama-flagged tanker caught fire 9 nautical miles east of Fujairah, injuring three crew, per Vanguard (via AFP). No one has said who fired the projectiles. On Saturday evening Iran's Revolutionary Guards navy said five \"violating\" tankers using an \"unauthorised\" route were hit by explosions and fires while transferring cargo at sea in the eastern part of the strait. It did not name the ships; the claim was not independently verified. India's foreign ministry said on 4 December that it condemns attacks on ships.",
+      "status": "Confirmed · India's Shipping Minister (Desh Viraat); Allegation · Iran's Revolutionary Guards (five tankers)",
+      "numbers": [
+        {
+          "k": "Indian crew on Desh Viraat",
+          "v": "33, all safe"
+        },
+        {
+          "k": "Tankers Iran says were hit",
+          "v": "5"
+        }
+      ],
+      "differs": "Daily Jagran says it has not been independently established that UKMTO's report concerns the Desh Viraat; AFP, citing Vanguard, says the ship UKMTO reported was India-flagged.",
+      "sources": [
+        {
+          "name": "Daily Jagran",
+          "url": "https://www.thedailyjagran.com/world/news/indian-flagged-oil-tanker-mt-desh-viraat-targeted-near-uae-all-33-crew-members-safe-10338789",
+          "primary": true
+        },
+        {
+          "name": "Arab News (AFP)",
+          "url": "https://www.arabnews.com/middle-east/three-tankers-attacked-off-uae-maritime-agencies-3015317"
+        },
+        {
+          "name": "Kuwait Times (AFP)",
+          "url": "https://kuwaittimes.com/article/54982/world/tankers-catch-fire-after-attacks-off-uaes-fujairah-maritime-agencies-say/"
+        }
+      ],
+      "added": "2026-12-06",
+      "key": true
+    },
+    {
+      "date": "2026-12-06",
+      "dateLabel": "6 Dec 2026",
+      "phase": "conflict",
+      "title": "Iran's navy says another tanker hit a mine east of Hormuz",
+      "summary": "Iran's navy said on Sunday that a tanker caught fire after hitting a naval mine in the eastern Strait of Hormuz, per Anadolu and ANI, both citing the state agency IRNA. It said the ship had switched off its tracking systems and entered a restricted area, \"ignoring issued warnings\". The ship was not named and there was no independent confirmation.",
+      "status": "Allegation · Iran's navy",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Anadolu (via A News)",
+          "url": "https://www.anews.com.tr/middle-east/2026/12/06/tanker-catches-fire-after-hitting-sea-mine-in-hormuz-iran-says",
+          "primary": true
+        },
+        {
+          "name": "ANI via The Tribune",
+          "url": "https://www.tribuneindia.com/news/world/tanker-struck-naval-mine-after-ignoring-warnings-catches-fire-in-strait-of-hormuz-irgc/"
+        }
+      ],
+      "added": "2026-12-06",
+      "differs": "ANI's headline and opening credit the claim to the Revolutionary Guards' navy, while the quote it carries is attributed by IRNA to Iran's navy; Anadolu says Iran's navy."
     }
   ],
   "deltaTone": "neutral"

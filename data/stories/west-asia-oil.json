@@ -18,7 +18,7 @@
   "big": "$91.63",
   "delta": "▼ 1.4% on 4 Dec",
   "bigLabel": "Brent settlement price on 4 Dec, per Bloomberg (via Rigzone) and EnergyNow",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "glance": {
     "what": "Since the war began, shipping through the Strait of Hormuz has been disrupted. Brent peaked near $118 in late October, then fell sharply in November as Qatar mediated talks between Iran and the US, before rebounding on fresh attacks.",
     "why": "India imports most of its crude oil, and a large share of its oil, LNG and almost all its LPG has passed through Hormuz. The government says it absorbed ₹43 of a needed ₹50-a-litre diesel increase.",
@@ -1533,6 +1533,31 @@
         }
       ],
       "added": "2026-12-05"
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "phase": "conflict",
+      "title": "US F-16 goes down near the Strait of Hormuz; pilot rescued by a drone boat",
+      "summary": "A US Air Force F-16 went down near the Strait of Hormuz on Friday 4 December. US Central Command said the pilot was rescued after an emergency ejection near the coast of Oman, and that the cause is under investigation. A US unmanned surface vessel (a drone boat) picked the pilot out of the water before an Air Force rescue team took over, per CBS and Al Jazeera. President Trump said the pilot was in \"great shape\" and that it \"could have been hit\" or had a problem with the plane. CBS, citing US officials, said the military is looking at possible friendly fire but has not ruled out an Iranian surface-to-air missile. Iran's military command said it was not responsible and that the jet was hit by another US F-16. US F-16s have been escorting ships through the strait.",
+      "status": "Confirmed · US Central Command (pilot rescued); cause under investigation",
+      "differs": "Air & Space Forces Magazine, citing people familiar with an initial US review, says friendly fire from another US jet is believed responsible; CBS says officials have not ruled out a missile. The Washington Post earlier cited a US official treating it as a likely Iranian missile.",
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
+          "primary": true
+        },
+        {
+          "name": "Air & Space Forces Magazine",
+          "url": "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape"
+        }
+      ],
+      "added": "2026-12-06"
     }
   ],
   "deltaTone": "neutral"

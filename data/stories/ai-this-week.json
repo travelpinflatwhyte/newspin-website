@@ -10,12 +10,12 @@
   "dek": "New models, money, lawsuits and leadership changes at OpenAI, Anthropic, Google, Meta, Nvidia and others. The AI news worth knowing, updated with each refresh.",
   "seoTitle": "AI news this week: timeline of key developments",
   "importance": 4,
-  "status": "OpenAI's sales trail target; Nvidia files late; MiniMax M4 released",
+  "status": "Anthropic and OpenAI say encryption flaws are no immediate threat",
   "tone": "live",
   "big": "5",
   "delta": "AI firms sued",
   "bigLabel": "Companies named in a lawsuit filed on 12 Nov that asks a court to freeze advanced AI development",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "glance": {
     "what": "In the past two weeks OpenAI, Google, Meta, Anthropic, Alibaba, Zhipu and Microsoft released new models. Nvidia forced out its founder, reported doubled sales, then brought Jensen Huang back, and the US blacklisted Megaspeed, the firm at the centre of the reports. Anthropic listed on Nasdaq, dipped below its IPO price, then rose to a record on 3 December. Nonprofits asked a court to freeze frontier AI, and California sued OpenAI over AI safety. Anthropic and OpenAI have both posted AI-made maths proofs that outside mathematicians have not yet checked. Axios reported that some staff at both firms doubt some unreleased models can be released safely; Dario Amodei called a related Axios claim about him \"absurd\". The FCC approved SpaceX's plan for up to a million AI computing satellites, and Reuters reported that US limits are delaying Chinese models. Amazon released its first open-weight model, Ergo, and the FT reported that OpenAI is struggling to raise $20 billion. On 2 December US security agencies urged a faster move to quantum-safe encryption after AI firms disclosed new findings.",
     "why": "AI is now in phones, offices and government services. Who builds it, who pays for it and what rules apply decide what you can use, what it costs and how safe it is.",
@@ -1251,6 +1251,33 @@
       ],
       "link": "openai-2026",
       "added": "2026-12-05"
+    },
+    {
+      "date": "2026-12-05",
+      "dateLabel": "5 Dec 2026",
+      "phase": "tech",
+      "title": "Anthropic and OpenAI say the encryption weaknesses their AI found are not an immediate threat",
+      "summary": "In a joint statement on Saturday 5 December (US time), Anthropic and OpenAI said the weaknesses in widely used encryption that their AI models found in recent months, while testing models, are not an immediate threat to the public. They said the weaknesses are in the underlying mathematics and have always existed, that they reported them to the US government, and that the findings do not affect the US standards body NIST's new 'post-quantum' encryption standards. They said they are moving their own systems to stronger encryption by the first half of 2027, years earlier than planned, and are adding safeguards so their models do not help build new attacks. They did not name the affected methods. Bitcoin, which had fallen sharply during the week, rose after the statement, per Bitcoin Magazine.",
+      "status": "Stated · Anthropic and OpenAI",
+      "numbers": [
+        {
+          "k": "Own systems migrated by",
+          "v": "first half of 2027"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AP (via Click2Houston)",
+          "url": "https://www.click2houston.com/business/2026/12/05/ai-models-from-anthropic-and-openai-found-weaknesses-in-some-of-the-ways-data-is-protected-online/",
+          "primary": true
+        },
+        {
+          "name": "Bitcoin Magazine",
+          "url": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat"
+        }
+      ],
+      "added": "2026-12-06",
+      "link": "anthropic-2026"
     }
   ]
 }

@@ -1243,7 +1243,33 @@
         }
       ],
       "added": "2026-12-05"
+    },
+    {
+      "date": "2026-12-05",
+      "dateLabel": "5 Dec 2026",
+      "phase": "tech",
+      "title": "Anthropic and OpenAI say the encryption weaknesses their AI found are not an immediate threat",
+      "summary": "In a joint statement on Saturday 5 December (US time), Anthropic and OpenAI said the weaknesses in widely used encryption that their AI models found in recent months, while testing models, are not an immediate threat to the public. They said the weaknesses are in the underlying mathematics and have always existed, that they reported them to the US government, and that the findings do not affect the US standards body NIST's new 'post-quantum' encryption standards. They said they are moving their own systems to stronger encryption by the first half of 2027, years earlier than planned, and are adding safeguards so their models do not help build new attacks. They did not name the affected methods. Bitcoin, which had fallen sharply during the week, rose after the statement, per Bitcoin Magazine.",
+      "status": "Stated · Anthropic and OpenAI",
+      "numbers": [
+        {
+          "k": "Own systems migrated by",
+          "v": "first half of 2027"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AP (via Click2Houston)",
+          "url": "https://www.click2houston.com/business/2026/12/05/ai-models-from-anthropic-and-openai-found-weaknesses-in-some-of-the-ways-data-is-protected-online/",
+          "primary": true
+        },
+        {
+          "name": "Bitcoin Magazine",
+          "url": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat"
+        }
+      ],
+      "added": "2026-12-06"
     }
   ],
-  "updated": "2026-12-05"
+  "updated": "2026-12-06"
 }

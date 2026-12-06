@@ -17,7 +17,7 @@
  "big": "6 days",
  "delta": "scheduled flights paused, 5–10 Dec",
  "bigLabel": "SpiceJet says it will run no scheduled flights from 5 to 10 December and restart on 11 December on a revised schedule; charter flights continue. It had flown two scheduled flights on 4 December and none on 3 December, PTI reports.",
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "glance": {
   "what": "SpiceJet has paused all its scheduled flights from 5 to 10 December and says it will restart on 11 December with a smaller schedule, adding flights gradually; it keeps flying charters. It had run almost no scheduled flights since 2 December. The airline says it is in talks with investors; none of the up to ₹5,500 crore its board approved on 18 November has been raised. It is reported to be flying about six aircraft, and the DGCA had already capped it at 20 flights a day, down from 66.",
   "why": "Passengers face last-minute cancellations, long delays and slow refunds. The aviation minister said in September that the regulator was reviewing SpiceJet's operations and finances.",
@@ -59,11 +59,6 @@
  "forYou": "Booked on SpiceJet? Check your flight status on the day and keep proof of any cancellation or long delay. If SpiceJet cancels your flight, ask for a refund or a seat on another flight; DGCA rules set deadlines for airlines to pay refunds.",
  "upcoming": [
   {
-   "date": "2026-12-05",
-   "label": "5 Dec",
-   "text": "SpiceJet board meets on audited 2025–26 results (reported)"
-  },
-  {
    "date": "2026-12-07",
    "label": "7 Dec",
    "text": "Deadline for SpiceJet to file its overdue March and June quarter results"
@@ -79,7 +74,7 @@
    "text": "SpiceJet plans to restart scheduled flights on a revised schedule"
   }
  ],
- "next": "SpiceJet's planned restart on 11 December on a revised schedule; board meeting on audited 2025–26 results on 5 December (reported); overdue results due by 7 December to avoid a BSE trading suspension from 10 December; talks with investors on the ₹5,500 crore fundraise.",
+ "next": "Whether SpiceJet files its remaining overdue results by 7 December to avoid a BSE trading suspension from 10 December; its planned restart on 11 December on a revised schedule; talks with investors on the ₹5,500 crore fundraise, which its auditor says its survival depends on.",
  "links": [
   "india-flying-winter-2026",
   "airfares-jet-fuel-2026"
@@ -769,6 +764,41 @@
    ],
    "differs": "PTI and Reuters say SpiceJet flew two scheduled flights on Friday 4 December (Delhi–Dharamsala per PTI); earlier on 4 December PTI and Business Today reported no scheduled flights had taken off that morning.",
    "added": "2026-12-05"
+  },
+  {
+   "date": "2026-12-05",
+   "dateLabel": "5 Dec 2026",
+   "phase": "travel",
+   "title": "SpiceJet's board approves its overdue 2025–26 results; auditor declines to give an opinion",
+   "summary": "SpiceJet's board approved its audited results for the January–March quarter and the year to 31 March 2026 at a meeting on 5 December that ran late into the night, according to summaries of its stock-exchange filing. The auditor issued a 'disclaimer of opinion', meaning it could not say whether the accounts give a true picture. It pointed to serious doubt over whether SpiceJet can keep operating (a 'going concern' doubt), which depends on plans including the up to ₹5,500 crore fundraise its board approved in November. The auditor also said the value of leased aircraft and of its SpiceXpress cargo unit had not been tested for impairment. Q4 revenue was about ₹1,362 crore. The reported loss figures differ between summaries, so Newspin has left them out until they can be checked against the filing.",
+   "status": "Reported (summaries of SpiceJet's BSE filing)",
+   "numbers": [
+    {
+     "k": "Auditor's opinion",
+     "v": "Disclaimer (going-concern doubt)"
+    },
+    {
+     "k": "Q4 revenue (Jan–Mar 2026)",
+     "v": "≈ ₹1,362 crore"
+    }
+   ],
+   "differs": "Tulsian and Perivis say the Q4 standalone net loss was about ₹698 crore and ₹705 crore respectively; Tulsian says the disclaimer covers both standalone and consolidated results, Multibagg says standalone only.",
+   "sources": [
+    {
+     "name": "Tulsian (BSE filing summary)",
+     "url": "https://news.tulsian.ai/news/company-results/spicejet-fy26-net-loss-18-4b-auditor-disclaimer.html",
+     "primary": true
+    },
+    {
+     "name": "Perivis (BSE filing summary)",
+     "url": "https://blog.perivis.com/2026/12/05/spicejet-fy26-results-and-board-meeting-highlights/"
+    },
+    {
+     "name": "Multibagg",
+     "url": "https://www.multibagg.ai/market-pulse/articles/spicejet-fy26-results-audit-disclaimer-cmxaytedn001f2rpnwaffnd8d"
+    }
+   ],
+   "added": "2026-12-06"
   }
  ],
  "deltaTone": "bad"

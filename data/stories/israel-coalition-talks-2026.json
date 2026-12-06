@@ -13,7 +13,7 @@
   "dek": "Netanyahu's bloc lost its majority on 27 October. His rival Gadi Eisenkot has until early December to build a coalition, and talks on a unity deal have failed.",
   "seoTitle": "Israel coalition talks 2026: Eisenkot vs Netanyahu",
   "importance": 3,
-  "status": "Mandate ends tonight; Eisenkot rules out an extension",
+  "status": "Mandate ends tonight; UTJ's rabbis yet to decide",
   "tone": "hot",
   "big": "48",
   "delta": "seats signed up, 61 needed",
@@ -436,6 +436,37 @@
         {
           "name": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
+        }
+      ],
+      "added": "2026-12-06"
+    },
+    {
+      "date": "2026-12-06",
+      "dateLabel": "6 Dec 2026",
+      "phase": "world",
+      "title": "No decision from UTJ's rabbis by Sunday morning; Eisenkot expected to tell Herzog he has a government",
+      "summary": "United Torah Judaism's chair Yaakov Asher and MK Yitzhak Pindrus met Degel HaTorah's spiritual leaders on Saturday evening, but no decision had come by Sunday morning, the Jerusalem Post reported. Israel National News said the rabbis were weighing demands for further changes; the Jerusalem Post said they fear legal advisers or the High Court could block the exemption commitments. The draft reportedly exempts all yeshiva students; citing i24, Al Jazeera said it also freezes arrests of draft evaders. Eisenkot is expected to tell President Herzog he has formed a government, with or without UTJ, before his mandate ends at 11:59 pm local time on Sunday (21:59 GMT), per Al Jazeera, and will not seek an extension.",
+      "status": "Reported · Israeli media (via Jerusalem Post, Israel National News, Al Jazeera)",
+      "numbers": [
+        {
+          "k": "Mandate deadline",
+          "v": "21:59 GMT, 6 Dec"
+        }
+      ],
+      "differs": "Al Jazeera and the Jerusalem Post put Eisenkot's signed-up bloc at 48 seats; the Times of Israel, citing Hebrew media, says a government without UTJ would rest on 47.",
+      "sources": [
+        {
+          "name": "Jerusalem Post",
+          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230",
+          "primary": true
+        },
+        {
+          "name": "Israel National News",
+          "url": "https://www.israelnationalnews.com/news/437913"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal"
         }
       ],
       "added": "2026-12-06"

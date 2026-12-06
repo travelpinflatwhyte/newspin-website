@@ -770,8 +770,8 @@
    "dateLabel": "5 Dec 2026",
    "phase": "travel",
    "title": "SpiceJet's board approves its overdue 2025–26 results; auditor declines to give an opinion",
-   "summary": "SpiceJet's board approved its audited results for the January–March quarter and the year to 31 March 2026 at a meeting on 5 December that ran late into the night, according to summaries of its stock-exchange filing. The auditor issued a 'disclaimer of opinion', meaning it could not say whether the accounts give a true picture. It pointed to serious doubt over whether SpiceJet can keep operating (a 'going concern' doubt), which depends on plans including the up to ₹5,500 crore fundraise its board approved in November. The auditor also said the value of leased aircraft and of its SpiceXpress cargo unit had not been tested for impairment. Q4 revenue was about ₹1,362 crore. The reported loss figures differ between summaries, so Newspin has left them out until they can be checked against the filing.",
-   "status": "Reported (summaries of SpiceJet's BSE filing)",
+   "summary": "SpiceJet's board approved its audited results for the January–March quarter and the year to 31 March 2026 at a meeting on 5 December that ran late into the night, according to summaries of its stock-exchange filing. The auditor issued a 'disclaimer of opinion', meaning it could not say whether the accounts give a true picture. It pointed to serious doubt over whether SpiceJet can keep operating (a 'going concern' doubt), which depends on plans including the up to ₹5,500 crore fundraise its board approved in November. The auditor also said the value of leased aircraft and of its SpiceXpress cargo unit had not been tested for impairment. Q4 revenue was about ₹1,362 crore. PTI, which reported the filing, said SpiceJet posted a standalone net loss of ₹1,842.76 crore for 2025–26, against a profit of ₹58 crore a year earlier, and a loss of ₹704.61 crore in the January–March quarter. It said current liabilities exceed current assets by more than ₹5,006 crore.",
+   "status": "Reported (PTI and summaries of SpiceJet's BSE filing)",
    "numbers": [
     {
      "k": "Auditor's opinion",
@@ -780,14 +780,26 @@
     {
      "k": "Q4 revenue (Jan–Mar 2026)",
      "v": "≈ ₹1,362 crore"
+    },
+    {
+     "k": "FY26 standalone net loss",
+     "v": "₹1,842.76 crore (PTI)"
+    },
+    {
+     "k": "Q4 net loss",
+     "v": "₹704.61 crore (PTI)"
     }
    ],
-   "differs": "Tulsian and Perivis say the Q4 standalone net loss was about ₹698 crore and ₹705 crore respectively; Tulsian says the disclaimer covers both standalone and consolidated results, Multibagg says standalone only.",
+   "differs": "Tulsian put the Q4 standalone net loss at about ₹698 crore; PTI and Perivis give about ₹705 crore. Tulsian says the disclaimer covers both standalone and consolidated results, Multibagg says standalone only.",
    "sources": [
     {
      "name": "Tulsian (BSE filing summary)",
      "url": "https://news.tulsian.ai/news/company-results/spicejet-fy26-net-loss-18-4b-auditor-disclaimer.html",
      "primary": true
+    },
+    {
+     "name": "PTI via The Tribune",
+     "url": "https://www.tribuneindia.com/news/business/spicejet-posts-rs-705-crore-march-quarter-loss-auditor-flags-doubts-over-its-ability-to-continue"
     },
     {
      "name": "Perivis (BSE filing summary)",

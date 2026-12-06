@@ -9,28 +9,29 @@
   "dek": "From a clean October day to Diwali smog, Stage III curbs and their lifting. How Delhi's air turned this season, and what the rules mean for you.",
   "seoTitle": "Delhi AQI and GRAP 2026: winter pollution timeline",
   "importance": 4,
-  "status": "Very poor · Stage II; improvement forecast from 7 Dec",
+  "status": "Very poor · Stage II; 'poor' forecast Sun–Tue",
   "tone": "hot",
-  "big": "308",
+  "big": "314",
   "delta": "very poor",
-  "bigLabel": "Delhi's 24-hour average AQI on 4 Dec (CPCB, via PTI), a second 'very poor' day after 310 on 3 Dec. Saturday morning's reading was 314 (IANS). November's average of 299 was the lowest for the month since 2015.",
-  "updated": "2026-12-05",
+  "bigLabel": "Delhi's 24-hour average AQI on 5 Dec (CPCB, via PTI), a third straight 'very poor' day after 310 on 3 Dec and 308 on 4 Dec. November's average of 299 was the lowest for the month since 2015.",
+  "updated": "2026-12-06",
   "glance": {
     "what": "Delhi's air turned 'severe' on 13 November, with AQI at 403, then eased into the 'poor' band: 214 at 7 am on 18 November, 289 at 8:30 am on 19 November, 269 at 8 am on 20 November, the season's coldest morning so far, 278 on 21 November, with 25 of 57 stations 'very poor', 237 at 9 am on 22 November, a daily average of 227 on 24 November, 220 on 25 November, 224 on 26 November, 226 on 27 November and 293 for 28 November as a whole, the highest since 14 November, with 29 of 59 stations 'very poor'. On the morning of 29 November it reached 329 ('very poor'), with Chandni Chowk 'severe' at 428. Curbs moved from Stage I on 21 October to Stage III on 6 November; the air commission lifted Stage III on 17 November, leaving Stage I and II in force. Diwali brought the worst festival-day air since 2021.",
     "why": "Air in the 'very poor' and 'severe' bands harms everyone's lungs, especially children, older people and anyone with asthma or heart disease. Each GRAP stage adds limits on construction, vehicles and burning.",
-    "next": "Delhi's air was 'very poor' at 310 on 3 December and 308 on 4 December, and 314 on Saturday morning. The official forecast expects pollution to ease from Monday, 7 December. Stage I and II curbs stay. The air commission wants Delhi and nearby states to cut pollution by 15–20% in 2027."
+    "next": "Delhi's air was 'very poor' for three days in a row: 310 on 3 December, 308 on 4 December and 314 on 5 December. The official forecast expects 'poor' air from Sunday to Tuesday. Stage I and II curbs stay. The air commission wants Delhi and nearby states to cut pollution by 15–20% in 2027."
   },
   "keyNumbers": [
+    {
+      "label": "Daily AQI, 5 Dec",
+      "value": "314",
+      "note": "very poor; DTU 'severe' at 410",
+      "hot": true
+    },
     {
       "label": "Daily AQI, 4 Dec",
       "value": "308",
       "note": "very poor; 35 of 57 stations 'very poor'",
-      "hot": true
-    },
-    {
-      "label": "Daily AQI, 3 Dec",
-      "value": "310",
-      "note": "very poor; season's coldest day"
+      "hot": false
     },
     {
       "label": "November average",
@@ -1181,6 +1182,40 @@
         }
       ],
       "added": "2026-12-05"
+    },
+    {
+      "date": "2026-12-05",
+      "dateLabel": "5 Dec 2026",
+      "phase": "data",
+      "title": "Daily AQI 314, a third straight 'very poor' day; 'poor' air forecast from Sunday",
+      "summary": "Delhi's 24-hour average AQI was 314 ('very poor') on Saturday, 5 December, the third 'very poor' day in a row, PTI reports. By 4 pm, one of 57 monitoring stations was 'severe', 34 were 'very poor' and 22 'poor'. The worst reading was at DTU, at 410. The official early-warning system expects air in the 'poor' band from Sunday to Tuesday.",
+      "status": "Official data · CPCB (via PTI)",
+      "numbers": [
+        {
+          "k": "Daily AQI, 5 Dec",
+          "v": "314 (very poor)"
+        },
+        {
+          "k": "Stations 'very poor'",
+          "v": "34 of 57"
+        },
+        {
+          "k": "Worst station",
+          "v": "DTU, 410"
+        }
+      ],
+      "sources": [
+        {
+          "name": "PTI via ThePrint",
+          "url": "https://theprint.in/india/delhis-air-quality-very-poor-aqi-at-314/3118644/",
+          "primary": true
+        },
+        {
+          "name": "News24",
+          "url": "https://news24online.com/india/delhi-air-quality-update-delhi-aqi-remains-very-poor-for-third-straight-day-settles-at-314-as-most-stations-in-red-one-logs-severe-delhi-pollution/960228"
+        }
+      ],
+      "added": "2026-12-06"
     }
   ],
   "deltaTone": "neutral"

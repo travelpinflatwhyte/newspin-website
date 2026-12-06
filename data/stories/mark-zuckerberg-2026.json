@@ -1,0 +1,550 @@
+{
+ "slug": "mark-zuckerberg-2026",
+ "short": "Mark Zuckerberg",
+ "category": "People",
+ "regions": [
+  "US",
+  "World"
+ ],
+ "people": [
+  "Mark Zuckerberg"
+ ],
+ "companies": [
+  "Meta"
+ ],
+ "title": "Mark Zuckerberg in 2026: a record AI bet, courtrooms and a new class of shares",
+ "dek": "Meta's founder raised AI spending to as much as $145 billion, cut a tenth of staff, testified to a jury and reshaped Meta's shares while keeping control.",
+ "seoTitle": "Mark Zuckerberg in 2026: timeline",
+ "importance": 3,
+ "status": "Meta CEO · steering a $135–145bn AI build-out",
+ "tone": "quiet",
+ "big": "$218bn",
+ "delta": "▲ ≈$6bn on the month",
+ "deltaTone": "neutral",
+ "bigLabel": "Zuckerberg's net worth in Forbes's ranking as of 1 December 2026, fifth in the world (via Forbes Brasil and Forbes Argentina)",
+ "updated": "2026-12-06",
+ "glance": {
+  "what": "Mark Zuckerberg co-founded Facebook in 2004 and is chief executive of Meta, which owns Facebook, Instagram and WhatsApp. Through shares with extra votes he controls about 60.6% of the votes at Meta, per its SEC filing. In 2026 he has put AI at the centre of the company, launching the Muse models and devices.",
+  "why": "Billions of people use Meta's apps, and its AI spending, $130–145 billion in 2026 alone by its latest forecast, is among the largest of any company. In 2026 juries, states and regulators have tested how Meta's apps affect teenagers, and its new non-voting shares let him sell stock without giving up control.",
+  "next": "Meta's non-voting Class C shares take effect on 19 January 2027. The FTC's appeal of the antitrust ruling and the court approval of the states' settlement are pending. Meta has said it will keep 'investing aggressively' in AI in 2027."
+ },
+ "keyNumbers": [
+  {
+   "label": "Net worth (Forbes)",
+   "value": "$218bn",
+   "note": "1 Dec ranking, 5th",
+   "hot": true
+  },
+  {
+   "label": "Voting power at Meta",
+   "value": "about 60.6%",
+   "note": "SEC filing, as of 1 Oct"
+  },
+  {
+   "label": "Meta's 2026 spending plan",
+   "value": "$135–145bn",
+   "note": "capital spending, Oct forecast"
+  },
+  {
+   "label": "Teen-harm settlement",
+   "value": "up to $18bn",
+   "note": "over 10 years, needs court approval"
+  },
+  {
+   "label": "Jobs cut in 2026",
+   "value": "about 8,000",
+   "note": "roughly 10% of staff"
+  }
+ ],
+ "forYou": "Meta's shares are held by many US index funds and by international funds sold in India, so its results and Zuckerberg's decisions can move their value. If you use Instagram or Facebook, the court cases and the states' settlement are about features such as teen time limits and age checks. This is information, not investment advice.",
+ "links": [
+  "meta-ai-2026",
+  "jensen-huang-2026",
+  "elon-musk-2026",
+  "sam-altman-2026"
+ ],
+ "next": "Class C shares take effect on 19 January 2027; the FTC's antitrust appeal; court approval of the states' settlement.",
+ "upcoming": [
+  {
+   "date": "2027-01-19",
+   "label": "19 Jan 2027",
+   "text": "Meta's non-voting Class C shares take effect"
+  }
+ ],
+ "events": [
+  {
+   "date": "2004-02-04",
+   "dateLabel": "4 Feb 2004",
+   "phase": "leadership",
+   "title": "Launches 'The Facebook' as a Harvard student",
+   "summary": "Mark Zuckerberg, then a student at Harvard University, launched 'The Facebook', a website for Harvard students to connect with each other. It later opened to other universities and then to everyone, and became Facebook.",
+   "status": "Confirmed",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "History.com",
+     "url": "https://www.history.com/this-day-in-history/February-4/facebook-launches-mark-zuckerberg",
+     "primary": true
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/lifestyle/this-day-history-feb-4-2004-harvard-student-mark-zuckerberg-launches-the-facebook"
+    }
+   ],
+   "key": true,
+   "added": "2026-12-06"
+  },
+  {
+   "date": "2012-05-18",
+   "dateLabel": "18 May 2012",
+   "phase": "market",
+   "title": "Facebook's shares begin trading on Nasdaq",
+   "summary": "Facebook's shares started trading on the Nasdaq exchange after the company priced its initial public offering at $38 a share. They opened at $42.05 and closed the first day at $38.23, CNN Money reported. The sale raised about $16 billion.",
+   "status": "Market data",
+   "numbers": [
+    {
+     "k": "IPO price",
+     "v": "$38 a share"
+    },
+    {
+     "k": "First-day close",
+     "v": "$38.23"
+    },
+    {
+     "k": "Raised",
+     "v": "about $16 bn"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Facebook",
+     "url": "https://about.fb.com/news/2012/05/facebook-announces-pricing-of-initial-public-offering/",
+     "primary": true
+    },
+    {
+     "name": "CNN Money",
+     "url": "https://money.cnn.com/2012/05/18/technology/facebook-ipo-trading/index.htm"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "date": "2021-10-28",
+   "dateLabel": "28 Oct 2021",
+   "phase": "leadership",
+   "title": "Renames the company Meta",
+   "summary": "At the company's Connect event, Zuckerberg announced that Facebook's parent company would be renamed Meta, after the 'metaverse', the idea of shared virtual worlds. 'Over time, I hope that we are seen as a metaverse company,' he said.",
+   "status": "Confirmed · Meta",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2021/10/28/facebook-name-change-meta-metaverse-mark-zuckerberg/",
+     "primary": true
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2021/10/28/facebook-meta-new-name"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "date": "2026-01-20",
+   "dateLabel": "20 Jan 2026",
+   "phase": "law",
+   "title": "US competition regulator appeals the ruling that cleared Meta of monopoly",
+   "summary": "The Federal Trade Commission (FTC) said it would appeal a judge's ruling of 18 November 2025 that Meta does not hold a monopoly in social networking. The FTC repeated its claim that Meta 'illegally maintained a monopoly' by buying Instagram and WhatsApp. Zuckerberg had testified at the 2025 trial. Meta denies the claim.",
+   "status": "Filed · not ruled on",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "AP via ClickOrlando",
+     "url": "https://www.clickorlando.com/business/2026/01/20/ftc-says-it-will-appeal-meta-antitrust-decision/",
+     "primary": true
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/business/2026/01/21/ftc-presses-on-with-appeal-after-metas-monopoly-battle-win"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "date": "2026-01-28",
+   "dateLabel": "28 Jan 2026",
+   "phase": "market",
+   "title": "Plans up to $135 billion of spending in 2026, mostly on AI",
+   "summary": "Meta said it expects to spend $115–135 billion on capital projects such as data centres in 2026, up from $72.22 billion in 2025. Revenue for 2025 was $200.97 billion, up 22%. 'We are now seeing a major AI acceleration,' Zuckerberg told analysts, and he said he was looking forward to 'advancing personal superintelligence' in 2026. Shares rose about 10% in after-hours trading, Axios reported.",
+   "status": "Official data · Meta",
+   "numbers": [
+    {
+     "k": "2026 capital spending plan",
+     "v": "$115–135 bn"
+    },
+    {
+     "k": "2025 capital spending",
+     "v": "$72.22 bn"
+    },
+    {
+     "k": "2025 revenue",
+     "v": "$200.97 bn (+22%)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Meta",
+     "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx",
+     "primary": true
+    },
+    {
+     "name": "Axios",
+     "url": "https://axios.com/2026/01/28/meta-earnings-outlook-ai-spending"
+    }
+   ],
+   "key": true,
+   "added": "2026-12-06"
+  },
+  {
+   "date": "2026-02-01",
+   "dateLabel": "1 Feb 2026",
+   "phase": "life",
+   "title": "His charity narrows its focus to Biohub and AI biology",
+   "summary": "The Chan Zuckerberg Initiative, which Zuckerberg runs with his wife Priscilla Chan, cut about 70 jobs, roughly 8% of its staff, at the start of 2026, a spokesperson told Fortune. It is stepping back from education, criminal justice and housing to focus on Biohub, its science arm. In November 2025 Zuckerberg said Biohub 'is going to be the main focus of our philanthropy going forward'.",
+   "status": "Confirmed · Chan Zuckerberg Initiative (to Fortune)",
+   "numbers": [
+    {
+     "k": "Jobs cut",
+     "v": "about 70 (≈8%)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/02/01/chan-zuckerberg-initiative-layoffs-all-in-on-ai-biomedical-research/",
+     "primary": true
+    },
+    {
+     "name": "NBC Bay Area",
+     "url": "https://www.nbcbayarea.com/news/local/zuckerberg-chan-philanthropy/3976625/"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "date": "2026-02-18",
+   "dateLabel": "18 Feb 2026",
+   "phase": "law",
+   "title": "Testifies to a jury in the first social media addiction trial",
+   "summary": "Zuckerberg testified in Los Angeles in the first 'bellwether' (test) trial over claims that social media platforms addict children, his first time before a jury, Fortune reported. A young woman alleged that Instagram and YouTube harmed her. He said Meta restricts users under 13, and on age checks said: 'I don't see why this is so complicated.' He said he did not believe the evidence showed that beauty filters cause harm.",
+   "status": "Confirmed (testimony); claims are allegations by the plaintiff",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "AP via KPTV",
+     "url": "https://www.kptv.com/2026/02/18/zuckerberg-testifies-trial-accusing-social-media-firms-addicting-kids-their-platforms/?outputType=amp",
+     "primary": true
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/02/18/zuckerberg-testimony-meta-social-media-addiction-youth-harm/"
+    }
+   ],
+   "key": true,
+   "added": "2026-12-06"
+  },
+  {
+   "date": "2026-03-25",
+   "dateLabel": "25 Mar 2026",
+   "phase": "law",
+   "title": "Jury finds Meta and YouTube liable in the Los Angeles addiction case",
+   "summary": "The jury in the trial where Zuckerberg testified found Meta and YouTube liable. It awarded $3 million in compensatory damages and recommended $3 million in punitive damages, with Meta responsible for 70% and YouTube 30%, AP reported. Meta said it disagreed with the verdict and may appeal.",
+   "status": "Confirmed · jury verdict; Meta may appeal",
+   "numbers": [
+    {
+     "k": "Damages",
+     "v": "$3m + $3m punitive"
+    },
+    {
+     "k": "Meta's share",
+     "v": "70%"
+    }
+   ],
+   "sources": [
+    {
+     "name": "AP via Anchorage Daily News",
+     "url": "https://www.adn.com/nation-world/2026/03/25/jury-finds-instagram-and-youtube-liable-in-landmark-social-media-addiction-trial/",
+     "primary": true
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "date": "2026-03-25",
+   "dateLabel": "25 Mar 2026",
+   "phase": "world",
+   "title": "Named to the White House science and technology advisory council",
+   "summary": "President Trump named Zuckerberg, Nvidia's Jensen Huang and Oracle's Larry Ellison among 13 members of the President's Council of Advisors on Science and Technology, Forbes reported, citing the Wall Street Journal. Meta confirmed his participation to the Journal, according to Forbes.",
+   "status": "Reported (Forbes, citing WSJ)",
+   "numbers": [
+    {
+     "k": "Members named",
+     "v": "13"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Forbes",
+     "url": "https://www.forbes.com/sites/saradorn/2026/03/25/trump-taps-zuckerberg-huang-and-ellison-for-white-house-ai-panel-report-says/",
+     "primary": true
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "date": "2026-04-08",
+   "dateLabel": "8 Apr 2026",
+   "phase": "leadership",
+   "title": "Meta launches Muse Spark, its first model from the superintelligence lab",
+   "summary": "Meta replaced its Llama models with Muse Spark, the first model from Meta Superintelligence Labs. 'We are building products that don't just answer your questions but act as agents that do things for you,' Zuckerberg wrote on Threads.",
+   "status": "Stated · Zuckerberg",
+   "numbers": [],
+   "link": "meta-ai-2026",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/04/08/meta-debuts-the-muse-spark-model-in-a-ground-up-overhaul-of-its-ai/",
+     "primary": true
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "date": "2026-04-23",
+   "dateLabel": "23 Apr 2026",
+   "phase": "leadership",
+   "title": "Meta announces about 8,000 job cuts, roughly 10% of staff",
+   "summary": "Meta said it would lay off about 8,000 people, roughly 10% of its workforce, from 20 May, and leave about 6,000 open roles unfilled, NPR reported. When the cuts took effect, Zuckerberg wrote in a memo that 'AI is the most consequential technology of our lifetimes' and that success 'isn't a given'. He said no more company-wide layoffs were expected that year, Fortune reported. Meta had 66,775 employees at the end of September, down 15% in a year.",
+   "status": "Confirmed · Meta",
+   "numbers": [
+    {
+     "k": "Jobs cut",
+     "v": "about 8,000 (≈10%)"
+    },
+    {
+     "k": "Headcount, 30 Sep",
+     "v": "66,775 (−15%)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "NPR via OPB",
+     "url": "https://www.opb.org/article/2026/04/23/meta-will-lay-off-10percent-of-its-staff/",
+     "primary": true
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/05/21/meta-10-percent-workforce-layoffs-ai-tech-success-is-not-a-given-8-thousand-employees-mark-zuckerberg/"
+    }
+   ],
+   "key": true,
+   "added": "2026-12-06"
+  },
+  {
+   "date": "2026-07-29",
+   "dateLabel": "29 Jul 2026",
+   "phase": "market",
+   "title": "Raises the 2026 spending plan to as much as $145 billion and hints at a cloud business",
+   "summary": "Meta raised its 2026 capital spending forecast to $130–145 billion after spending $50.9 billion in the first half, Fortune reported. Zuckerberg confirmed plans to sell computing capacity to others, saying Meta was 'getting a lot of offers for compute at a significant premium' to what it paid. Shares fell about 7% after hours.",
+   "status": "Stated · Zuckerberg; Market data",
+   "numbers": [
+    {
+     "k": "2026 capital spending plan",
+     "v": "$130–145 bn"
+    },
+    {
+     "k": "Spent in first half",
+     "v": "$50.9 bn"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/07/29/meta-earnings-zuckerberg-hints-cloud-business-free-cash-flow-capex/",
+     "primary": true
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "date": "2026-08-26",
+   "dateLabel": "26 Aug 2026",
+   "phase": "law",
+   "title": "Meta agrees to pay up to $18 billion to settle the states' teen-harm case",
+   "summary": "Meta agreed to pay up to $18 billion over 10 years to settle claims by US states that its platforms harmed teenagers, ending a federal trial in Oakland at which Zuckerberg was expected to testify, AP reported. About 30% is paid only if YouTube and TikTok adopt similar measures. The terms include two-hour daily limits for teens. The deal needs court approval; New Mexico and Florida are not part of it. Meta took a $9.89 billion charge for it in July–September.",
+   "status": "Filed · needs court approval",
+   "numbers": [
+    {
+     "k": "Settlement",
+     "v": "up to $18 bn over 10 years"
+    },
+    {
+     "k": "Charge in Q3",
+     "v": "$9.89 bn"
+    }
+   ],
+   "differs": "AP says 48 states, Washington DC and some territories joined the settlement; Meta's third-quarter results refer to 52 state attorneys general.",
+   "sources": [
+    {
+     "name": "AP via WFSB",
+     "url": "https://www.wfsb.com/2026/08/26/meta-reaches-17-billion-settlement-with-states-landmark-trial-over-teen-social-media-addiction/?outputType=amp",
+     "primary": true
+    },
+    {
+     "name": "Bloomberg Law",
+     "url": "https://news.bloomberglaw.com/litigation/meta-states-agree-to-settle-teen-social-media-harm-case"
+    }
+   ],
+   "key": true,
+   "added": "2026-12-06"
+  },
+  {
+   "date": "2026-09-29",
+   "dateLabel": "29 Sep 2026",
+   "phase": "world",
+   "title": "Meta signs the White House AI safety accord, which Semafor says he drafted",
+   "summary": "Meta, Nvidia, xAI, OpenAI, Google and Anthropic signed a voluntary set of AI safety principles at the White House. It is not legally binding, Al Jazeera reported. Semafor, citing unnamed sources, reported that Zuckerberg drafted the accord and enlisted Jensen Huang's support; Meta did not comment. Zuckerberg publicly called it 'good steps forward'.",
+   "status": "Confirmed (signing); Reported · Semafor (his role)",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/9/30/how-does-trumps-white-house-ai-accord-work",
+     "primary": true
+    },
+    {
+     "name": "Semafor",
+     "url": "https://www.semafor.com/article/09/30/2026/how-zuckerberg-shaped-trumps-ai-industry-pledge"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "date": "2026-10-12",
+   "dateLabel": "12 Oct 2026",
+   "phase": "leadership",
+   "title": "Says Meta has reached the AI 'frontier' with Muse Wonder",
+   "summary": "As Meta released Muse Wonder, which it called its first frontier model, Zuckerberg told the Financial Times that getting there 'required a large amount of compute and investment'. He also said AI 'can be engineered with normal guardrails and built responsibly'.",
+   "status": "Stated · Zuckerberg (to the FT)",
+   "numbers": [],
+   "link": "meta-ai-2026",
+   "sources": [
+    {
+     "name": "Semafor",
+     "url": "https://www.semafor.com/article/10/12/2026/meta-has-reached-ai-frontier-zuckerberg-says",
+     "primary": true
+    },
+    {
+     "name": "Irish Times (FT)",
+     "url": "https://www.irishtimes.com/business/2026/10/13/mark-zuckerberg-says-meta-has-reached-ai-frontier/"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "date": "2026-10-21",
+   "dateLabel": "21 Oct 2026",
+   "phase": "market",
+   "title": "Meta creates non-voting shares; he agrees to stay in California for eight years",
+   "summary": "With its July–September results, Meta announced a new class of non-voting 'Class C' shares, one for every existing share, taking effect on 19 January 2027. Under a 'Founder Alignment Agreement' in Meta's SEC filing, Zuckerberg can sell 20% of his new shares freely, with the rest tied to sales of his voting shares, and commits to stay living in California, or wherever Meta is based, for eight years. The filing says he had told a board committee he was considering leaving California because of a proposed wealth tax. He controls about 60.6% of Meta's votes. Revenue for the quarter was $64.6 billion, up 26%.",
+   "status": "Official · Meta SEC filing",
+   "numbers": [
+    {
+     "k": "His voting power",
+     "v": "about 60.6%"
+    },
+    {
+     "k": "Q3 revenue",
+     "v": "$64.6 bn (+26%)"
+    },
+    {
+     "k": "Shares take effect",
+     "v": "19 Jan 2027"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Meta SEC filing (DEF 14C)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001326801/000162828026068935/meta-20261102.htm",
+     "primary": true
+    },
+    {
+     "name": "Meta",
+     "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/381640/meta-non-voting-stock-fund-ai-buildout-zuckerberg-control?amp=1"
+    }
+   ],
+   "key": true,
+   "added": "2026-12-06"
+  },
+  {
+   "date": "2026-11-09",
+   "dateLabel": "9 Nov 2026",
+   "phase": "market",
+   "title": "California voters reject the billionaire wealth tax",
+   "summary": "AP projected that California voters rejected Proposition 40, a one-time 5% tax on billionaires' wealth, in the 3 November vote. Meta's SEC filing had said the tax could leave Zuckerberg with a 'multi-billion dollar' bill.",
+   "status": "Confirmed · AP projection",
+   "numbers": [
+    {
+     "k": "Proposed tax",
+     "v": "one-time 5%"
+    }
+   ],
+   "sources": [
+    {
+     "name": "AP via ABC7",
+     "url": "https://abc7.com/post/california-voters-reject-prop-40-measure-tax-wealth-billionaires/20028513/",
+     "primary": true
+    },
+    {
+     "name": "Meta SEC filing (DEF 14C)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001326801/000162828026068935/meta-20261102.htm"
+    }
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "date": "2026-12-01",
+   "dateLabel": "1 Dec 2026",
+   "phase": "market",
+   "title": "Forbes puts his wealth at $218 billion, fifth in the world",
+   "summary": "Forbes's monthly ranking, as of 1 December, put Zuckerberg's net worth at $218 billion, fifth in the world, up from sixth and about $6 billion more than a month earlier. Most of his wealth is his Meta stake, so it moves with Meta's share price.",
+   "status": "Official data · Forbes",
+   "numbers": [
+    {
+     "k": "Net worth",
+     "v": "$218 bn"
+    },
+    {
+     "k": "Rank",
+     "v": "5th"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Forbes Brasil",
+     "url": "https://forbes.com.br/forbes-money/2026/12/ranking-de-bilionarios-as-pessoas-mais-ricas-do-mundo-em-dezembro-de-2026/",
+     "primary": true
+    },
+    {
+     "name": "Forbes Argentina",
+     "url": "https://www.forbesargentina.com/millonarios/las-10-personas-mas-ricas-mundo-diciembre-2026-quienes-ganaron-perdieron-mas-dinero-n103706/amp"
+    }
+   ],
+   "added": "2026-12-06"
+  }
+ ]
+}

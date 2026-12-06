@@ -14,13 +14,13 @@
  "dek": "Three US shutdowns in a year, a stopgap that runs out on 11 December, and a fight over money for the Iran war.",
  "seoTitle": "US government shutdown deadline: 11 Dec timeline",
  "importance": 3,
- "status": "Funded to 11 Dec; Iran deal 'a work in progress'",
+ "status": "Funded to 11 Dec; no bill text yet, Senate vote planned early next week",
  "tone": "live",
  "big": "11 Dec",
  "delta": "funding runs out",
  "deltaTone": "neutral",
  "bigLabel": "Current US government funding ends at 11:59 pm US Eastern time on 11 December (10:29 am IST on 12 December) unless Congress passes a new law.",
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "glance": {
   "what": "Most of the US government is funded by a stopgap law that runs out on 11 December. In the past year the US has had a 43-day full shutdown and a record 76-day shutdown of Homeland Security.",
   "why": "In a shutdown, unfunded agencies stop non-essential work and many federal workers go unpaid, including air traffic controllers and airport screeners, which has meant flight cuts and long security queues before.",
@@ -422,6 +422,32 @@
     }
    ],
    "added": "2026-12-04"
+  },
+  {
+   "date": "2026-12-05",
+   "dateLabel": "5 Dec 2026",
+   "phase": "policy",
+   "title": "Still no bill text; Thune plans a first Senate vote early next week as Democrats press Iran limits",
+   "summary": "Senate Republican leader John Thune scheduled a procedural vote for early next week on a House bill to be used as the vehicle for the stopgap, and said the text must be written before Monday to meet the 11 December deadline, Reuters reported. He told AP he was hopeful of a deal over the weekend. Democrats led by Senators Tammy Duckworth, Tim Kaine and Jeff Merkley want funding through March and a bar on money for offensive operations against Iran, including the blockade of Iranian ports, unless Congress approves them. Thune said the blockade language 'creates a lot of heartburn'. Duckworth said she would vote no without the Iran limits.",
+   "status": "Reported (Reuters, AP)",
+   "numbers": [
+    {
+     "k": "Funding deadline",
+     "v": "11 Dec"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Reuters via Jerusalem Post",
+     "url": "https://www.jpost.com/american-politics/article-917226",
+     "primary": true
+    },
+    {
+     "name": "AP via KRMG",
+     "url": "https://krmg.com/2026/12/05/democrats-see-new-leverage-to-restrict-trumps-war-in-iran-as-a-possible-government-shutdown-looms/"
+    }
+   ],
+   "added": "2026-12-06"
   }
  ]
 }

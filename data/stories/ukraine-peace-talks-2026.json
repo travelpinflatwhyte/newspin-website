@@ -14,12 +14,12 @@
   "dek": "US-brokered talks resumed in November and agreed a prisoner swap. Since then Ukraine has hit the Crimean bridge and Russia has kept striking Kyiv and the grid.",
   "seoTitle": "Russia–Ukraine peace talks 2026: timeline",
   "importance": 4,
-  "status": "Allies say they're ready to talk; Russia yet to set a date",
+  "status": "Allies ready to talk; Kremlin questions European role",
   "tone": "live",
   "big": "1,000+",
   "delta": "prisoners per side",
   "bigLabel": "Size of the prisoner exchange agreed in Abu Dhabi on 11 Nov, per a Russian general quoted by TASS. Kyiv says the first prisoners could return in late November or early December; the final number is not set.",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "glance": {
     "what": "The US brokered three-way talks with Russia and Ukraine in Abu Dhabi in January and February 2026, then they stalled for nine months. They resumed on 10–11 November and agreed a large prisoner exchange, but not the main dispute: Russia wants all of Ukraine's Donbas region. In the week after, Ukraine struck the bridge linking Russia to occupied Crimea three times. On 20 November Russia hit three bridges in Kyiv; Ukraine said eight people were killed.",
     "why": "It is Europe's largest war since 1945. Its course affects energy and food prices, sanctions on Russia (including on the oil India buys) and European security.",
@@ -910,6 +910,27 @@
         }
       ],
       "added": "2026-12-05"
+    },
+    {
+      "date": "2026-12-05",
+      "dateLabel": "5 Dec 2026",
+      "phase": "world",
+      "title": "Kremlin says talks including Europeans 'may be completely pointless', citing a leaked call that London and Paris call a forgery",
+      "summary": "Kremlin spokesman Dmitry Peskov said continuing talks 'in such a multilateral format may be completely pointless', pointing to a purported leaked transcript of a call between British and French leaders. He said no European had confirmed they were willing to come to Moscow and that President Putin would decide whether Europeans take part, per The Moscow Times and TASS. On 4 December Russia summoned the British and French ambassadors over the transcript, which it said included threats towards Kaliningrad and Crimea. Britain and France called the transcript a forgery. No date for talks has been set.",
+      "status": "Stated · Kremlin; transcript disputed by UK and France",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/05/kremlin-says-it-wants-europeans-to-clarify-position-on-ukraine-talks-a812460",
+          "primary": true
+        },
+        {
+          "name": "TASS",
+          "url": "https://tass.com/politics/2230097"
+        }
+      ],
+      "added": "2026-12-06"
     }
   ]
 }

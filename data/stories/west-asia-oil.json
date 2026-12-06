@@ -1558,6 +1558,27 @@
         }
       ],
       "added": "2026-12-06"
+    },
+    {
+      "date": "2026-12-05",
+      "dateLabel": "5 Dec 2026",
+      "phase": "conflict",
+      "title": "US investigating the F-16 loss as possible friendly fire, officials tell CNN",
+      "summary": "Three US officials told CNN that the military is investigating the loss of the F-16 near the Strait of Hormuz as a potential friendly-fire incident. People familiar with an initial review told Air & Space Forces Magazine it is believed to have been hit by another American fighter. US Central Command says the cause is still under investigation. Iran's military has denied responsibility.",
+      "status": "Reported · US officials (via CNN); cause not confirmed",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "CNN via CTV News",
+          "url": "https://www.ctvnews.ca/world/mideast-conflict/article/us-investigating-downed-fighter-jet-near-strait-of-hormuz-as-potential-friendly-fire-incident/",
+          "primary": true
+        },
+        {
+          "name": "Air & Space Forces Magazine",
+          "url": "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/"
+        }
+      ],
+      "added": "2026-12-06"
     }
   ],
   "deltaTone": "neutral"

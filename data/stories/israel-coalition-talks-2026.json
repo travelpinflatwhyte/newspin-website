@@ -10,32 +10,32 @@
     "Gadi Eisenkot"
   ],
   "title": "Israel after the 2026 election: can Eisenkot form a government without Netanyahu?",
-  "dek": "Netanyahu's bloc lost its majority on 27 October. His rival Gadi Eisenkot has until early December to build a coalition, and talks on a unity deal have failed.",
+  "dek": "Netanyahu's bloc lost its majority in October. On 6 December Gadi Eisenkot said he had formed a minority government; it still needs a Knesset vote.",
   "seoTitle": "Israel coalition talks 2026: Eisenkot vs Netanyahu",
   "importance": 3,
-  "status": "Mandate ends tonight; UTJ's rabbis yet to decide",
+  "status": "Eisenkot says he has a government; Knesset vote due",
   "tone": "hot",
-  "big": "48",
-  "delta": "seats signed up, 61 needed",
+  "big": "47",
+  "delta": "seats in Eisenkot's bloc; Ra'am and Joint List (19) to back it",
   "deltaTone": "neutral",
-  "bigLabel": "Seats held by Eisenkot's Yashar and the three parties that have signed coalition deals with it, of 120 in the Knesset (CBS, Al Jazeera). 61 are needed for a majority. After Bennett's six MKs broke with him on 3 December, the Times of Israel counts 47 without Bennett.",
-  "updated": "2026-12-06",
+  "bigLabel": "Seats held by the parties in Gadi Eisenkot's planned minority government, of 120 in the Knesset (Times of Israel, ANI). It relies on outside support from the Arab-majority Ra'am and, if needed, the Joint List, which hold 19 seats between them. The confidence vote needs a simple majority (more yes than no votes), not 61.",
+  "updated": "2026-12-07",
   "glance": {
-    "what": "Israel voted on 27 October. Neither Benjamin Netanyahu's bloc nor that of his rival Gadi Eisenkot won the 61 seats needed for a majority. On 8 November President Herzog asked Eisenkot to form a government. Unity talks with Netanyahu failed on 29 November, and on 1 December Eisenkot signed a deal with Naftali Bennett, giving his four-party bloc 48 seats.",
+    "what": "Israel voted on 27 October. Neither Benjamin Netanyahu's bloc nor that of his rival Gadi Eisenkot won the 61 seats needed for a majority. President Herzog gave Eisenkot the mandate on 8 November. Unity talks with Netanyahu failed, and on Sunday 6 December, less than three hours before his deadline, Eisenkot told Herzog he has formed a government. It is a minority government of 47 seats that relies on Arab-majority parties voting for it from outside.",
     "why": "Israel and the US attacked Iran on 28 February (AP), starting the war that has disrupted oil shipping and pushed up fuel prices worldwide. A change of prime minister after Netanyahu's long time in office could shift Israel's approach to Iran, Gaza and the US.",
-    "next": "Eisenkot's deadline to form a government is 6 December; President Herzog can extend it by 14 days. A draft deal with United Torah Judaism (UTJ) on military service for ultra-Orthodox men awaits approval by UTJ's rabbis, and Ra'am says a government could be formed soon. A minority government would need more yes than no votes in a Knesset confidence vote."
+    "next": "Knesset Speaker Matan Kahana must tell the Knesset; it then has seven days to hold a confidence vote, which needs a simple majority (Times of Israel). If the government wins it, Netanyahu leaves office. United Torah Judaism (UTJ) has not joined; its chair says its MKs will vote against a minority government if no deal is reached first."
   },
   "keyNumbers": [
     {
-      "label": "Seats needed",
-      "value": "61",
-      "note": "of 120 in the Knesset",
+      "label": "Confidence vote",
+      "value": "Simple majority",
+      "note": "more yes than no votes; 61 is a full majority of 120",
       "hot": true
     },
     {
-      "label": "Eisenkot's signed bloc",
-      "value": "48",
-      "note": "4 parties (CBS, Al Jazeera)"
+      "label": "Eisenkot's bloc",
+      "value": "47",
+      "note": "minority government (Times of Israel)"
     },
     {
       "label": "Likud",
@@ -43,25 +43,20 @@
       "note": "seats (Netanyahu)"
     },
     {
-      "label": "Extension allowed",
-      "value": "14 days",
-      "note": "on Eisenkot's mandate"
+      "label": "Outside support",
+      "value": "19",
+      "note": "Ra'am and Joint List seats"
     }
   ],
   "forYou": "Who governs Israel affects the course of the war with Iran, and so oil prices, fuel costs and flights over West Asia, including for Indian travellers and workers in the Gulf.",
   "upcoming": [
-    {
-      "date": "2026-12-06",
-      "label": "6 Dec",
-      "text": "Eisenkot's mandate ends at 21:59 GMT; he has ruled out asking for more time (AFP, Al Jazeera)"
-    },
     {
       "date": "2026-12-09",
       "label": "9 Dec",
       "text": "New government could be sworn in after a Knesset confidence vote (Channel 12, via Anadolu)"
     }
   ],
-  "next": "Whether UTJ's rabbis approve the draft military-service deal; Eisenkot is expected to tell President Herzog before his mandate ends at 21:59 GMT on 6 December that he can form a government, with or without UTJ. A Knesset vote follows within a week (AFP); Channel 12 reported a swearing-in as early as 9 December.",
+  "next": "The date of the Knesset confidence vote (within seven days of the Speaker telling the Knesset); whether UTJ's rabbis approve the military-service deal and UTJ joins; whether any of Eisenkot's own MKs vote against.",
   "links": [
     "west-asia-oil"
   ],
@@ -470,6 +465,50 @@
         }
       ],
       "added": "2026-12-06"
+    },
+    {
+      "date": "2026-12-06",
+      "dateLabel": "6 Dec 2026",
+      "phase": "world",
+      "key": true,
+      "title": "Eisenkot tells Herzog he has formed a minority government, hours before his deadline",
+      "summary": "On Sunday evening, less than three hours before his mandate ran out, Gadi Eisenkot told President Isaac Herzog that he has formed a government (Times of Israel). \"Mr. President, I am honored to inform you that I have decided to bring the 38th government of the State of Israel before the Knesset for approval,\" he said, per a statement from his Yashar party. No deal was reached with United Torah Judaism (UTJ), so it is a minority government: Eisenkot's bloc of 47 MKs, relying on outside support from the Arab-majority Ra'am and, if needed, the Joint List, which hold 19 seats between them (Times of Israel, ANI). Herzog wished him success and said, \"We must prevent further elections and prevent a rift among our people\" (Israel National News). The Knesset Speaker must now notify the Knesset, which then has seven days to hold a confidence vote; it needs only a simple majority. UTJ's chair Yaakov Asher said his MKs would vote against a minority government if it came to a vote before a coalition deal, citing Channel 12 (Times of Israel). Likud called on lawmakers to \"vote against it\" and said Eisenkot had partnered with \"supporters of terrorism, enemies of the state\" (Times of Israel). If the government wins the vote, Netanyahu's time in office ends.",
+      "status": "Confirmed · President's Residence (via JNS, Israel National News)",
+      "numbers": [
+        {
+          "k": "Eisenkot's bloc",
+          "v": "47 of 120 seats"
+        },
+        {
+          "k": "Ra'am and Joint List (outside support)",
+          "v": "19 seats"
+        },
+        {
+          "k": "Time for confidence vote",
+          "v": "7 days after the Speaker notifies the Knesset"
+        }
+      ],
+      "differs": "Outlets translate Likud's call differently: the Times of Israel has \"vote against it\", ANI has \"vote no\". Israel National News renders Eisenkot's words as \"submit ... to the Knesset for approval\" rather than \"bring ... before the Knesset\".",
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/with-hours-to-spare-eisenkot-announces-he-has-formed-a-government-paving-the-way-to-oust-netanyahu",
+          "primary": true
+        },
+        {
+          "name": "Israel National News",
+          "url": "https://www.israelnationalnews.com/news/437998"
+        },
+        {
+          "name": "JNS",
+          "url": "https://www.jns.org/news/israel-news/eisenkot-notifies-herzog-he-formed-government-presidents-residence-tells-jns"
+        },
+        {
+          "name": "The Tribune (ANI)",
+          "url": "https://www.tribuneindia.com/news/arab-parties/netanyahus-likud-calls-eisenkots-minority-govt-dangerous-urges-lawmakers-to-vote-no"
+        }
+      ],
+      "added": "2026-12-07"
     }
   ]
 }

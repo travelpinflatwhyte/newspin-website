@@ -13,12 +13,12 @@
   "dek": "How the US–Iran conflict disrupted the world’s most important oil route, and why it matters so much to India.",
   "seoTitle": "Strait of Hormuz crisis 2026: oil and India",
   "importance": 4,
-  "status": "Indian-flagged tanker hit off Fujairah; crew of 33 safe",
+  "status": "Houthi drone hits Riyadh tower; no injuries reported",
   "tone": "live",
   "big": "$91.63",
   "delta": "▼ 1.4% on 4 Dec",
   "bigLabel": "Brent settlement price on 4 Dec, per Bloomberg (via Rigzone) and EnergyNow",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "glance": {
     "what": "Since the war began, shipping through the Strait of Hormuz has been disrupted. Brent peaked near $118 in late October, then fell sharply in November as Qatar mediated talks between Iran and the US, before rebounding on fresh attacks.",
     "why": "India imports most of its crude oil, and a large share of its oil, LNG and almost all its LPG has passed through Hormuz. The government says it absorbed ₹43 of a needed ₹50-a-litre diesel increase.",
@@ -1637,6 +1637,33 @@
       ],
       "added": "2026-12-06",
       "differs": "ANI's headline and opening credit the claim to the Revolutionary Guards' navy, while the quote it carries is attributed by IRNA to Iran's navy; Anadolu says Iran's navy."
+    },
+    {
+      "date": "2026-12-06",
+      "dateLabel": "6 Dec 2026",
+      "phase": "conflict",
+      "title": "Drone hits Riyadh's Al Faisaliah Tower; Houthis claim it as retaliation for Saudi strikes on Sanaa",
+      "summary": "A drone struck the east side of Al Faisaliah Tower, an office skyscraper in Riyadh, on Sunday. Saudi civil defence said the building suffered limited material damage and no one was hurt, per The Express (via AOL). The Saudi-led coalition said a tower in Riyadh had been struck and there were no initial reports of injuries, per HNGN. Houthi military spokesman Yahya Saree claimed the attack on the group's Telegram channel, calling it a response to Saudi strikes on a fuel facility in Sanaa, Yemen's capital. On Saturday he had told staff to leave the tower and Saudi Aramco's Riyadh headquarters if Sanaa was struck (The Express). The coalition said it also shot down other drones aimed at the Riyadh area.",
+      "status": "Confirmed · Saudi civil defence (no injuries); claim · Houthis",
+      "numbers": [
+        {
+          "k": "Injuries reported",
+          "v": "None (Saudi civil defence)"
+        }
+      ],
+      "differs": "The Express (via AOL) says the coalition intercepted several more drones heading for Riyadh; HNGN mentions one drone intercepted before the strike.",
+      "sources": [
+        {
+          "name": "The Express (via AOL)",
+          "url": "https://www.aol.com/articles/riyadhs-faisaliah-tower-struck-drone-174600000.html",
+          "primary": true
+        },
+        {
+          "name": "HNGN",
+          "url": "https://www.hngn.com/articles/274061/20261206/houthi-drone-hits-riyadhs-faisaliah-tower-day-after-threat.htm"
+        }
+      ],
+      "added": "2026-12-07"
     }
   ],
   "deltaTone": "neutral"

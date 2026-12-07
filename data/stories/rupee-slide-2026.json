@@ -9,13 +9,13 @@
   "dek": "From near 89 to the dollar in January to a record low near 96.90, then a rebound in November. What moved the rupee this year.",
   "seoTitle": "Rupee vs dollar 2026: record lows and the rebound",
   "importance": 4,
-  "status": "Near 93 after the RBI's rate rise",
+  "status": "Stronger at 92.72 per dollar",
   "tone": "live",
-  "big": "93.00",
-  "delta": "▼ 3 paise on 4 Dec",
+  "big": "92.72",
+  "delta": "▲ about 25–31 paise on 7 Dec",
   "deltaTone": "bad",
-  "bigLabel": "Rupees per US dollar at the close on 4 Dec (PTI, provisional; Reuters 92.97). Eight-month high of 92.20 on 25 Nov; record closing low 96.88 on 8 Oct.",
-  "updated": "2026-12-05",
+  "bigLabel": "Rupees per US dollar at the close on 7 Dec (HDFC Sky, Business Today, The Week). Eight-month high of 92.20 on 25 Nov; record closing low 96.88 on 8 Oct.",
+  "updated": "2026-12-07",
   "glance": {
     "what": "The rupee hit a string of record lows in 2026, with a record closing low of 96.88 per dollar on 8 October. It strengthened for most of November, closing at an eight-month high of 92.20 on 25 November. After slipping to 93.00 on 27 November, it rose 60 paise to 92.40 on 30 November on foreign inflows and closed unchanged on 1 December, per PTI. It fell 53 paise to 92.95 on 2 December and ended little changed at 92.97 on 3 December. On 4 December it closed at 93.00 (PTI; Reuters 92.97) after the RBI raised its repo rate by half a point to 6%.",
     "why": "A weaker rupee makes imports like oil, electronics and foreign travel or education more expensive, and adds to inflation.",
@@ -835,6 +835,41 @@
         }
       ],
       "added": "2026-12-05"
+    },
+    {
+      "date": "2026-12-07",
+      "dateLabel": "7 Dec 2026",
+      "phase": "market",
+      "title": "Rupee strengthens to 92.72 per dollar",
+      "summary": "The rupee closed at 92.72 per dollar on Monday, stronger than Friday, per HDFC Sky, Business Today and The Week. HDFC Sky linked the move to softer crude oil prices and foreign buying of Indian shares; it said foreign investors bought $1.38 billion of Indian shares in the first four trading days of December. The Week gave the rupee's best level of the day as 92.64.",
+      "status": "Market data · HDFC Sky, Business Today, The Week",
+      "differs": "The rise is given as 25 paise (Business Today), 26 paise from 92.98 (HDFC Sky) and 31 paise (The Week). Friday's close was reported as 93.00 (PTI, provisional) and 92.97 (Reuters).",
+      "numbers": [
+        {
+          "k": "Close",
+          "v": "92.72 per $"
+        },
+        {
+          "k": "Day's best (The Week)",
+          "v": "92.64"
+        }
+      ],
+      "sources": [
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/market-close-report-today-december-7-2026-nifty-sensex-extend-gains-as-asia-slide-inspires-it",
+          "primary": true
+        },
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-rises-681-pts-nifty-closes-above-25900-it-shares-lead-gainers-571664-2026-12-07"
+        },
+        {
+          "name": "The Week",
+          "url": "https://www.theweek.in/news/biz-tech/2026/12/07/indian-stock-markets-close-higher-led-by-tech-stocks.html"
+        }
+      ],
+      "added": "2026-12-07"
     }
   ]
 }

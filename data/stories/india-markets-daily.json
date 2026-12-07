@@ -9,43 +9,43 @@
   "dek": "How the Nifty 50 and Sensex opened and closed each trading day, the overnight gap, and the reasons reporters gave.",
   "seoTitle": "Sensex and Nifty today: open, close and gap, day by day",
   "importance": 4,
-  "status": "Nifty rises 0.20% after the RBI's half-point rate rise",
+  "status": "Nifty rises 0.87% as IT shares rally",
   "tone": "live",
-  "big": "25,698.90",
-  "delta": "▲ 50.40 (0.20%)",
-  "bigLabel": "Nifty 50 close on 4 Dec",
-  "updated": "2026-12-04",
+  "big": "25,921.20",
+  "delta": "▲ 222.30 (0.87%)",
+  "bigLabel": "Nifty 50 close on 7 Dec",
+  "updated": "2026-12-07",
   "market": {
     "index": "Nifty 50",
     "second": "Sensex",
     "tz": "IST, closes 3:30 pm"
   },
   "glance": {
-    "what": "The Nifty 50 closed at 25,698.90 on 4 December, up 50.40 points (0.20%), ending a three-day fall. The Sensex rose 429.57 points to 83,796.94.",
-    "why": "The RBI raised the repo rate by half a point to 6%, more than many expected. Bank and IT shares rose; cement and consumer durables shares fell.",
-    "next": "Markets reopen on Monday 7 December."
+    "what": "The Nifty 50 closed at 25,921.20 on 7 December, up 222.30 points (0.87%), its second straight rise. The Sensex rose 681.19 points to 84,478.13.",
+    "why": "IT shares jumped about 4.6% even as other Asian markets fell on worries about AI spending. Property and some bank shares fell.",
+    "next": "Markets reopen on Tuesday 8 December. The US Federal Reserve's rate decision is due on 9 December."
   },
   "keyNumbers": [
     {
-      "label": "Nifty 50, 4 Dec",
-      "value": "25,698.90",
-      "note": "+50.40 (0.20%)",
+      "label": "Nifty 50, 7 Dec",
+      "value": "25,921.20",
+      "note": "+222.30 (0.87%)",
       "hot": true
     },
     {
-      "label": "Sensex, 4 Dec",
-      "value": "83,796.94",
-      "note": "+429.57 (0.52%)"
+      "label": "Sensex, 7 Dec",
+      "value": "84,478.13",
+      "note": "+681.19 (0.81%)"
     },
     {
-      "label": "Nifty IT, 4 Dec",
-      "value": "+1.94%",
-      "note": "joint strongest sector, with PSU Bank"
+      "label": "Nifty IT, 7 Dec",
+      "value": "+4.62%",
+      "note": "strongest sector"
     },
     {
-      "label": "Nifty Cement, 4 Dec",
-      "value": "−1.79%",
-      "note": "weakest sector"
+      "label": "India VIX, 7 Dec",
+      "value": "14.96",
+      "note": "−0.66%; a gauge of expected swings"
     }
   ],
   "forYou": "If you own an index fund or ETF that tracks the Nifty 50 or Sensex, its value moves roughly in step with these numbers. A gap at the open usually reflects news that broke while Indian markets were shut, such as overnight moves on Wall Street. This is information, not investment advice.",
@@ -975,6 +975,76 @@
         }
       ],
       "added": "2026-12-04"
+    },
+    {
+      "date": "2026-12-07",
+      "dateLabel": "7 Dec 2026",
+      "phase": "market",
+      "title": "Nifty rises 0.87% to 25,921.20 as IT shares jump about 4.6%",
+      "summary": "The Nifty opened at 25,726.90 on Monday, per Business Upturn and Angel One, and closed at the day's high of 25,921.20, up 222.30 points (0.87%), its second straight gain, per Univest, Angel One and NationPress. The Sensex rose 681.19 points (0.81%) to 84,478.13. Most of the rise came in the last hour, per Univest. Information technology shares led: Nifty IT rose 4.62% to 34,444, per Univest and Angel One. Tech Mahindra (+5.38%), HCL Technologies (+5.09%), TCS (+4.66%) and Infosys (+4.32%) gained the most, while Kotak Mahindra Bank (−1.42%) fell the most, per Univest and Angel One. Property shares fell. HDFC Sky, Business Today and The Week said Indian IT shares rose even as other Asian markets fell on worries about artificial intelligence spending. NationPress said softer US jobs data had raised hopes that the US Federal Reserve would be less strict; the Fed's decision is due on 9 December, per HDFC Sky. The rupee closed at 92.72 per dollar, stronger than Friday, per HDFC Sky, Business Today and The Week.",
+      "status": "Market data · Univest, Angel One, NationPress",
+      "differs": "Only Univest gives the day's low (25,677). Business Upturn put the open at +0.31%, which does not match Friday's close of 25,698.90; the open figure itself matches Angel One. Nifty Realty is given as −2.6% (HDFC Sky) and −2.04% (Angel One). The rupee's rise is given as 25 paise (Business Today), 26 paise (HDFC Sky) and 31 paise (The Week).",
+      "numbers": [
+        {
+          "k": "Sensex close",
+          "v": "84,478.13 (+681.19)"
+        },
+        {
+          "k": "Nifty IT",
+          "v": "+4.62%"
+        },
+        {
+          "k": "Tech Mahindra",
+          "v": "+5.38%"
+        },
+        {
+          "k": "Kotak Mahindra Bank",
+          "v": "−1.42%"
+        },
+        {
+          "k": "India VIX",
+          "v": "14.96 (−0.66%)"
+        }
+      ],
+      "session": {
+        "prev": 25698.9,
+        "open": 25726.9,
+        "close": 25921.2,
+        "low": 25677.0,
+        "high": 25921.2
+      },
+      "sources": [
+        {
+          "name": "Univest",
+          "url": "https://univest.in/blogs/sensex-today-closes-681-points-higher-nifty-25921-first-day-revised-closing-auction-december-7-2026",
+          "primary": true
+        },
+        {
+          "name": "Angel One",
+          "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-7-2026-tech-mahindra-and-hcltech-gain-while-kotak-bank-drops-over-1"
+        },
+        {
+          "name": "NationPress",
+          "url": "https://www.nationpress.com/all/sensex-gains-681-as-it-stocks-lead-rally"
+        },
+        {
+          "name": "Business Upturn",
+          "url": "https://businessupturn.com/asia/south-asia/india/nifty-50-inches-higher-at-monday-open/"
+        },
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/market-close-report-today-december-7-2026-nifty-sensex-extend-gains-as-asia-slide-inspires-it"
+        },
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-rises-681-pts-nifty-closes-above-25900-it-shares-lead-gainers-571664-2026-12-07"
+        },
+        {
+          "name": "The Week",
+          "url": "https://www.theweek.in/news/biz-tech/2026/12/07/indian-stock-markets-close-higher-led-by-tech-stocks.html"
+        }
+      ],
+      "added": "2026-12-07"
     }
   ]
 }

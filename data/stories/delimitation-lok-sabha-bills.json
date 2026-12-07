@@ -14,17 +14,17 @@
  "dek": "A plan to enlarge the Lok Sabha and assemblies by half and add seats for women failed in April. A revised version passed both Houses in December.",
  "seoTitle": "Delimitation bill 2026: Lok Sabha seats explained",
  "importance": 4,
- "status": "Passed by Parliament; at least 13 states plan sittings to approve it",
+ "status": "Passed by Parliament; first states approve it",
  "tone": "hot",
  "big": "850",
  "delta": "proposed Lok Sabha maximum",
  "deltaTone": "neutral",
  "bigLabel": "Proposed maximum size of the Lok Sabha under the Constitution (132nd Amendment) Bill, up from the current limit of 550 (The Wire). The Lok Sabha has 543 seats now.",
- "updated": "2026-12-05",
+ "updated": "2026-12-07",
  "glance": {
   "what": "Parliament has passed bills that would raise every state's number of Lok Sabha and assembly seats by 50% and bring in seats reserved for women. The Lok Sabha voted 363 to 166 on 1 December and the Rajya Sabha 177 to 65 on 3 December, both above the two-thirds needed. A similar package failed on 17 April 2026, 298 to 230.",
   "why": "Delimitation decides how many MPs and MLAs each state gets and where constituency lines fall. Since 1976 each state's share of Lok Sabha seats has been frozen on 1971 population figures. Southern states, whose populations grew more slowly, have feared losing seats to northern states if seats were redrawn by today's population. Raising every state's seats by the same proportion keeps each state's share as it is. The bills would also bring in the one-third quota for women passed in 2023.",
-  "next": "At least half the state legislatures (14 of 28) must approve the constitutional amendment; sittings in at least 13 states are planned from 7 December. Then the President must sign it, and a delimitation commission would redraw constituencies."
+  "next": "At least half the state legislatures (14 of 28) must approve the constitutional amendment. Assam, Bihar and Manipur approved it on 7 December, and Madhya Pradesh and Andhra Pradesh were reported to have done so. Then the President must sign it, and a delimitation commission would redraw constituencies."
  },
  "keyNumbers": [
   {
@@ -62,19 +62,14 @@
  "forYou": "If the bills become law, your state would get more MPs and MLAs, and constituency boundaries would be redrawn, so your constituency may change. One in three seats would be reserved for women. Nothing changes for voters until a delimitation commission redraws the map.",
  "upcoming": [
   {
-   "date": "2026-12-07",
-   "label": "7 Dec",
-   "text": "Assembly sittings begin in Chhattisgarh (7–8 Dec), Assam, Andhra Pradesh and Madhya Pradesh (7–11 Dec), per reports"
-  },
-  {
    "date": "2026-12-09",
    "label": "9 Dec",
-   "text": "Meghalaya's one-day special sitting; Rajasthan and Manipur expected, per Daily Jagran"
+   "text": "Meghalaya's one-day special sitting; Chhattisgarh's resolution expected, per Daily Jagran"
   },
   {
    "date": "2026-12-10",
    "label": "10 Dec",
-   "text": "Odisha Assembly sitting on the amendment"
+   "text": "Odisha Assembly sitting; Gujarat special sitting, per Daily Jagran"
   },
   {
    "date": "2026-12-11",
@@ -82,7 +77,7 @@
    "text": "Uttar Pradesh session likely to begin, per Daily Jagran"
   }
  ],
- "next": "Approval by at least 14 of the 28 state legislatures; at least 13 states plan sittings between 7 and 12 December. Then the President's signature, and a delimitation commission to redraw the map. Kapil Sibal has said the bills will be challenged in court.",
+ "next": "Approval by at least 14 of the 28 state legislatures; more states sit between 9 and 12 December. Then the President's signature, and a delimitation commission to redraw the map. Kapil Sibal has said the bills will be challenged in court.",
  "links": [],
  "events": [
   {
@@ -700,6 +695,50 @@
     }
    ],
    "added": "2026-12-05"
+  },
+  {
+   "date": "2026-12-07",
+   "dateLabel": "7 Dec 2026",
+   "phase": "policy",
+   "key": true,
+   "title": "First states approve the amendment: Assam, Bihar and Manipur by voice vote",
+   "summary": "The Assam, Bihar and Manipur Assemblies approved resolutions ratifying the Constitution (132nd Amendment) Bill by voice vote on Monday, per PTI and Daily Jagran. The Thursday Times reports that Madhya Pradesh, where it says the vote was also by voice, and Andhra Pradesh ratified it the same day. In Maharashtra, Chief Minister Devendra Fadnavis tabled the resolution in Nagpur; Daily Jagran did not report a vote. Opposition members in Bihar demanded a recorded vote, per Daily Jagran, and Congress members in Madhya Pradesh walked out, per The Thursday Times. In Assam, Leader of the Opposition Wazed Ali Choudhury said Congress was not against women's reservation but wanted it without raising the number of seats, per PTI. In Manipur, Congress leader K Meghachandra Singh said his party strongly opposed it, per PTI. At least half the state legislatures (14 of 28) must approve the amendment before it goes to the President.",
+   "status": "Reported · PTI, Daily Jagran, The Thursday Times",
+   "differs": "Daily Jagran's headline lists Maharashtra among the states that approved it, but its report says only that the resolution was tabled. Only The Thursday Times reports the Madhya Pradesh and Andhra Pradesh votes as passed.",
+   "numbers": [
+    {
+     "k": "Approved by voice vote (two sources)",
+     "v": "Assam, Bihar, Manipur"
+    },
+    {
+     "k": "Also reported approved",
+     "v": "Madhya Pradesh, Andhra Pradesh"
+    },
+    {
+     "k": "States needed",
+     "v": "at least 14 of 28"
+    }
+   ],
+   "sources": [
+    {
+     "name": "PTI via Siasat",
+     "url": "https://www.siasat.com/assam-assembly-ratifies-132nd-constitutional-amendment-3595285/",
+     "primary": true
+    },
+    {
+     "name": "Daily Jagran",
+     "url": "https://www.thedailyjagran.com/india/news/delimitation-bill-ratified-in-state-assemblies-bihar-mp-assam-andhra-maharashtra-women-quota-act-10338948"
+    },
+    {
+     "name": "PTI via Awaz The Voice",
+     "url": "https://www.awazthevoice.in/india-news/manipur-assembly-votes-to-ratify-nd-constitutional-amendment-72226.html"
+    },
+    {
+     "name": "The Thursday Times",
+     "url": "https://thursdaytimes.com/2026/12/07/news/international/four-states-led-by-assam-and-bihar-ratify-indias-delimitation-amendment/"
+    }
+   ],
+   "added": "2026-12-07"
   }
  ]
 }

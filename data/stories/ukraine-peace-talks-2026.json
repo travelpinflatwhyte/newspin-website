@@ -19,7 +19,7 @@
   "big": "1,000+",
   "delta": "prisoners per side",
   "bigLabel": "Size of the prisoner exchange agreed in Abu Dhabi on 11 Nov, per a Russian general quoted by TASS. Kyiv says the first prisoners could return in late November or early December; the final number is not set.",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "glance": {
     "what": "The US brokered three-way talks with Russia and Ukraine in Abu Dhabi in January and February 2026, then they stalled for nine months. They resumed on 10–11 November and agreed a large prisoner exchange, but not the main dispute: Russia wants all of Ukraine's Donbas region. In the week after, Ukraine struck the bridge linking Russia to occupied Crimea three times. On 20 November Russia hit three bridges in Kyiv; Ukraine said eight people were killed.",
     "why": "It is Europe's largest war since 1945. Its course affects energy and food prices, sanctions on Russia (including on the oil India buys) and European security.",
@@ -931,6 +931,23 @@
         }
       ],
       "added": "2026-12-06"
+    },
+    {
+      "date": "2026-12-06",
+      "dateLabel": "6 Dec 2026",
+      "phase": "world",
+      "title": "Politico: European allies agree a plan for talks that would lift sanctions on Russia step by step",
+      "summary": "European allies have agreed a framework for talks with Russia under which sanctions would be lifted gradually as Russia keeps to a peace deal, Politico reported on 6 December, citing four European officials, per the Kyiv Independent. The EU is also working on a 'snapback' system to bring sanctions back if Russia breaks a deal. The proposed talks would include NATO and EU officials, Ukraine, Russia, the US, France, Germany, the UK, Italy and Poland, with working groups on territory, ceasefire monitoring and security guarantees. Russia has not agreed to such a format, and no date has been set.",
+      "status": "Reported · Politico",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Kyiv Independent (citing Politico)",
+          "url": "https://kyivindependent.com/europe-outlines-framework-for-russia-peace-talks-develops-sanctions-snapback-mechanism-politico-reports/",
+          "primary": true
+        }
+      ],
+      "added": "2026-12-07"
     }
   ]
 }

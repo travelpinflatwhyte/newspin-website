@@ -488,7 +488,7 @@
           "v": "7 days after the Speaker notifies the Knesset"
         }
       ],
-      "differs": "Outlets translate Likud's call differently: the Times of Israel has \"vote against it\", ANI has \"vote no\". Israel National News renders Eisenkot's words as \"submit ... to the Knesset for approval\" rather than \"bring ... before the Knesset\".",
+      "differs": "Al Jazeera puts the number of MKs backing Eisenkot's government at 46; the Times of Israel, ANI and Israel Today say 47.",
       "sources": [
         {
           "name": "Times of Israel",
@@ -506,6 +506,10 @@
         {
           "name": "The Tribune (ANI)",
           "url": "https://www.tribuneindia.com/news/arab-parties/netanyahus-likud-calls-eisenkots-minority-govt-dangerous-urges-lawmakers-to-vote-no"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
         }
       ],
       "added": "2026-12-07"

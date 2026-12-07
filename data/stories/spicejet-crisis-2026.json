@@ -17,7 +17,7 @@
  "big": "6 days",
  "delta": "scheduled flights paused, 5–10 Dec",
  "bigLabel": "SpiceJet says it will run no scheduled flights from 5 to 10 December and restart on 11 December on a revised schedule; charter flights continue. It had flown two scheduled flights on 4 December and none on 3 December, PTI reports.",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "glance": {
   "what": "SpiceJet has paused all its scheduled flights from 5 to 10 December and says it will restart on 11 December with a smaller schedule, adding flights gradually; it keeps flying charters. It had run almost no scheduled flights since 2 December. The airline says it is in talks with investors; none of the up to ₹5,500 crore its board approved on 18 November has been raised. It is reported to be flying about six aircraft, and the DGCA had already capped it at 20 flights a day, down from 66.",
   "why": "Passengers face last-minute cancellations, long delays and slow refunds. The aviation minister said in September that the regulator was reviewing SpiceJet's operations and finances.",
@@ -74,7 +74,7 @@
    "text": "SpiceJet plans to restart scheduled flights on a revised schedule"
   }
  ],
- "next": "Whether SpiceJet files its remaining overdue results by 7 December to avoid a BSE trading suspension from 10 December; its planned restart on 11 December on a revised schedule; talks with investors on the ₹5,500 crore fundraise, which its auditor says its survival depends on.",
+ "next": "Whether SpiceJet's June-quarter results are filed in time to avoid a BSE trading suspension from 10 December; its planned restart on 11 December on a revised schedule; talks with investors on the ₹5,500 crore fundraise, which its auditor says its survival depends on.",
  "links": [
   "india-flying-winter-2026",
   "airfares-jet-fuel-2026"
@@ -811,6 +811,41 @@
     }
    ],
    "added": "2026-12-06"
+  },
+  {
+   "date": "2026-12-07",
+   "dateLabel": "7 Dec 2026",
+   "phase": "market",
+   "title": "SpiceJet shares fall 5% to their daily limit after the auditor's warning",
+   "summary": "SpiceJet's shares fell 5% to ₹8.04, the lowest they were allowed to fall in a day (the 'lower circuit'), on Monday 7 December, IANS and the Free Press Journal report. It was the first trading day after the airline published its 2025–26 results, which showed a loss of about ₹1,810 crore for the group, and its auditor's 'disclaimer of opinion'. The shares are down about 73% this year. Monday was also the BSE's deadline for its overdue results; the March quarter results are out, but no report seen so far says the June quarter results have been filed.",
+   "status": "Market data",
+   "numbers": [
+    {
+     "k": "Share price",
+     "v": "₹8.04"
+    },
+    {
+     "k": "Day's fall",
+     "v": "5%"
+    },
+    {
+     "k": "FY26 loss (group)",
+     "v": "≈₹1,810 crore"
+    }
+   ],
+   "sources": [
+    {
+     "name": "IANS via Social News XYZ",
+     "url": "https://www.socialnews.xyz/2026/12/07/spicejet-hits-lower-circuit-after-fy26-loss-auditor-flags-survival-concerns/",
+     "primary": true
+    },
+    {
+     "name": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/business/spicejet-shares-plunge-73-in-2026-1810-crore-annual-loss-auditor-warning-rattle-investors"
+    }
+   ],
+   "differs": "Headlines give the yearly loss as ₹1,843 crore (SpiceJet alone, Business Standard) or ₹1,810 crore (the group including subsidiaries); both figures are in the filing.",
+   "added": "2026-12-07"
   }
  ],
  "deltaTone": "bad"

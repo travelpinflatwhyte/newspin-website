@@ -1,0 +1,561 @@
+{
+ "slug": "sundar-pichai-2026",
+ "short": "Sundar Pichai",
+ "category": "People",
+ "regions": [
+  "US",
+  "India",
+  "World"
+ ],
+ "people": [
+  "Sundar Pichai"
+ ],
+ "companies": [
+  "Google",
+  "Alphabet"
+ ],
+ "title": "Sundar Pichai in 2026: a $200 billion AI bet, India plans and court cases",
+ "dek": "Google's chief executive raised Alphabet's spending plan three times, announced $15 billion for India and steered Google through antitrust rulings.",
+ "seoTitle": "Sundar Pichai in 2026: timeline",
+ "importance": 3,
+ "status": "Google and Alphabet CEO · $195–205bn 2026 spending plan",
+ "tone": "quiet",
+ "big": "$195–205bn",
+ "delta": "▲ from $91.4bn in 2025",
+ "deltaTone": "neutral",
+ "bigLabel": "Alphabet's 2026 capital spending forecast (data centres, chips and other long-term assets), set in July and kept in October, against $91.4 billion spent in 2025",
+ "updated": "2026-12-07",
+ "glance": {
+  "what": "Sundar Pichai joined Google in 2004, led work on the Chrome browser and Android, became Google's chief executive in 2015 and also chief executive of its parent company Alphabet in 2019. In 2026 he has put Gemini AI at the centre of Google's products and greatly raised spending on data centres.",
+  "why": "Billions of people use Google Search, Android, YouTube and Gmail. Alphabet's AI spending, up to $205 billion in 2026 by its forecast, is among the largest of any company. Courts in the US and regulators in Europe have ruled on how Google runs search, ads and its app store, which could change how these services work.",
+  "next": "Appeals in the US search case are pending. Alphabet's finance chief has said spending will rise significantly in 2027; the company's next results are expected early in 2027."
+ },
+ "keyNumbers": [
+  {
+   "label": "2026 spending plan",
+   "value": "$195–205bn",
+   "note": "Alphabet forecast, July and Oct",
+   "hot": true
+  },
+  {
+   "label": "India investment",
+   "value": "$15bn",
+   "note": "announced Feb, incl. Visakhapatnam AI hub"
+  },
+  {
+   "label": "Pay package",
+   "value": "up to $692m",
+   "note": "over three years, mostly tied to performance"
+  },
+  {
+   "label": "Gemini app users",
+   "value": "1bn",
+   "note": "Pichai, Oct results call"
+  },
+  {
+   "label": "EU fine",
+   "value": "€890m",
+   "note": "Digital Markets Act, July"
+  }
+ ],
+ "forYou": "If you use Google Search, Gmail, YouTube or an Android phone, the court rulings in the US and the EU could change things like default search choices and app-store payment options. Google's planned AI hub in Visakhapatnam is part of a $15 billion investment in India. Alphabet shares are held by many US index funds and by international funds sold in India. This is information, not investment advice.",
+ "links": [
+  "google-gemini-2026",
+  "mark-zuckerberg-2026",
+  "sam-altman-2026",
+  "jensen-huang-2026"
+ ],
+ "next": "Appeals in the US search monopoly case; Alphabet's next results early in 2027 and its 2027 spending plan.",
+ "upcoming": [],
+ "events": [
+  {
+   "date": "2015-08-10",
+   "dateLabel": "10 Aug 2015",
+   "phase": "leadership",
+   "title": "Named chief executive of Google as Alphabet is created",
+   "summary": "Google co-founder Larry Page announced a new parent company, Alphabet, and said Sundar Pichai would become CEO of Google. \"It is clear to us and our board that it is time for Sundar to be CEO of Google,\" Page wrote. Pichai had joined Google in 2004 and led work on the Chrome browser and later Android.",
+   "status": "Confirmed · Google",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Google blog (Larry Page)",
+     "url": "https://blog.google/topics/alphabet/google-alphabet/",
+     "primary": true
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sundar_Pichai"
+    }
+   ],
+   "key": true,
+   "added": "2026-12-07"
+  },
+  {
+   "date": "2019-12-03",
+   "dateLabel": "3 Dec 2019",
+   "phase": "leadership",
+   "title": "Becomes CEO of Alphabet as well as Google",
+   "summary": "Larry Page stepped down as Alphabet's chief executive and Sergey Brin as its president. Pichai became chief executive of both Google and its parent company, Alphabet, NPR reported.",
+   "status": "Confirmed · Alphabet",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2019/12/03/784570156/google-founders-brin-page-step-down-pichai-takes-over-as-alphabet-ceo",
+     "primary": true
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sundar_Pichai"
+    }
+   ],
+   "key": true,
+   "added": "2026-12-07"
+  },
+  {
+   "date": "2025-07-24",
+   "dateLabel": "24 Jul 2025",
+   "phase": "market",
+   "title": "Becomes a billionaire on Bloomberg's ranking",
+   "summary": "Pichai's wealth passed $1 billion on the Bloomberg Billionaires Index, which put it at $1.1 billion, Fortune reported. He owns about 0.02% of Alphabet; most of his wealth comes from shares received as pay, and he has sold about $650 million of stock over his decade as CEO, per Fortune. Business Standard noted Forbes put the figure at $1.2 billion.",
+   "status": "Reported",
+   "numbers": [
+    {
+     "k": "Net worth (Bloomberg)",
+     "v": "$1.1 bn"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2025/07/25/google-sundar-pichai-billionaire-stock-sales-ai-rally/",
+     "primary": true
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/world-news/10-years-as-ceo-1-billion-richer-sundar-pichai-rides-alphabet-s-ai-wave-125072500838_1.html"
+    }
+   ],
+   "differs": "Bloomberg's index put his wealth at $1.1 billion; Forbes at $1.2 billion (Business Standard).",
+   "added": "2026-12-07"
+  },
+  {
+   "date": "2026-01-12",
+   "dateLabel": "12 Jan 2026",
+   "phase": "market",
+   "title": "Alphabet's market value passes $4 trillion for the first time",
+   "summary": "Alphabet became the fourth company to be worth more than $4 trillion on the stock market, after Nvidia, Microsoft and Apple, per AP. The same day Apple said Google's Gemini model will help power an upgraded Siri.",
+   "status": "Market data",
+   "numbers": [
+    {
+     "k": "Market value",
+     "v": "over $4 trillion"
+    }
+   ],
+   "sources": [
+    {
+     "name": "AP via WTOP",
+     "url": "https://wtop.com/national/2026/01/googles-corporate-parent-joins-4-trillion-club-as-investors-continue-to-bet-on-ai-breakthroughs/",
+     "primary": true
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/01/13/alphabet-reaches-the-4-trillion-club-can-it-keep-up-the-pace?.tsrc=rss"
+    }
+   ],
+   "added": "2026-12-07"
+  },
+  {
+   "date": "2026-01-16",
+   "dateLabel": "16 Jan 2026",
+   "phase": "law",
+   "title": "Google appeals the US search monopoly ruling",
+   "summary": "Google appealed Judge Amit Mehta's ruling that it holds an illegal monopoly in online search, and asked for a pause on the remedies, which include sharing some search data with rival companies. The judge had not ordered a sale of the Chrome browser. Google said people use it by choice, \"not because they're forced to.\" On 3 February the US Justice Department and a group of states filed their own appeals, arguing the remedies were too weak.",
+   "status": "Filed · not ruled on",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "PYMNTS",
+     "url": "https://www.pymnts.com/cpi-posts/google-appeals-landmark-us-antitrust-ruling-over-search-monopoly/",
+     "primary": true
+    },
+    {
+     "name": "Bloomberg Law",
+     "url": "https://news.bloomberglaw.com/antitrust/google-search-remedy-to-be-appealed-by-state-attorneys-general"
+    }
+   ],
+   "added": "2026-12-07"
+  },
+  {
+   "date": "2026-02-04",
+   "dateLabel": "4 Feb 2026",
+   "phase": "market",
+   "title": "Sets a 2026 spending plan of up to $185 billion, about double 2025",
+   "summary": "Alphabet said its 2025 revenue passed $400 billion for the first time, at $402.8 billion. It forecast capital spending (money for data centres, chips and other long-term assets) of $175–185 billion in 2026, against $91.4 billion in 2025. \"I do expect to go through the year in a supply constrained way,\" Pichai said, meaning demand for its computing power outruns what it has.",
+   "status": "Official data · Alphabet",
+   "numbers": [
+    {
+     "k": "2025 revenue",
+     "v": "$402.8 bn"
+    },
+    {
+     "k": "2026 spending plan",
+     "v": "$175–185 bn"
+    },
+    {
+     "k": "2025 spending",
+     "v": "$91.4 bn"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://www.fortune.com/2026/02/04/alphabet-google-ai-spending-supply-constraints",
+     "primary": true
+    },
+    {
+     "name": "YourStory",
+     "url": "https://yourstory.com/2026/02/alphabet-caps-2025-revenue-milestone-doubles-down-ai-spending"
+    }
+   ],
+   "added": "2026-12-07"
+  },
+  {
+   "date": "2026-02-19",
+   "dateLabel": "19 Feb 2026",
+   "phase": "world",
+   "title": "Announces $15 billion for India, including an AI hub in Visakhapatnam",
+   "summary": "Speaking at the AI Impact Summit in New Delhi, Pichai announced a $15 billion infrastructure investment in India, including an AI hub with gigawatt-scale computing in Visakhapatnam and a new undersea cable landing point, plus new India–US undersea cables. \"No technology has me dreaming bigger than AI,\" he said, adding: \"We cannot allow the digital divide to become an AI divide.\" A day earlier he told reporters that AI spending \"makes sense given the economy we are seeing.\"",
+   "status": "Stated",
+   "numbers": [
+    {
+     "k": "India investment",
+     "v": "$15 bn"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Google blog",
+     "url": "https://blog.google/company-news/inside-google/message-ceo/sundar-pichai-ai-impact-summit-2026/",
+     "primary": true
+    },
+    {
+     "name": "India TV",
+     "url": "https://www.indiatvnews.com/technology/news/sundar-pichai-announces-usd-15-billion-google-ai-investment-in-vizag-at-ai-impact-summit-2026-2026-02-19-1030876"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/02/19/google-ceo-sundar-pichai-says-ai-spending-still-makes-sense-despite-bubble-fears/"
+    }
+   ],
+   "key": true,
+   "added": "2026-12-07"
+  },
+  {
+   "date": "2026-03-06",
+   "dateLabel": "6 Mar 2026",
+   "phase": "market",
+   "title": "Alphabet gives him a pay package worth up to $692 million over three years",
+   "summary": "A filing with the US Securities and Exchange Commission showed Alphabet's board had granted Pichai a new three-year package worth up to $692 million, most of it tied to performance. Parts depend on the value of Waymo, Alphabet's self-driving car company, and Wing, its drone delivery business, and on how Alphabet's shares do against other large US companies.",
+   "status": "Official data · SEC filing",
+   "numbers": [
+    {
+     "k": "Pay package",
+     "v": "up to $692 m"
+    }
+   ],
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/03/07/google-just-gave-sundar-pichai-a-692m-pay-package",
+     "primary": true
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/03/10/google-ceo-sundar-pichai-692-million-compensation-waymo-wing-success/"
+    }
+   ],
+   "added": "2026-12-07"
+  },
+  {
+   "date": "2026-04-29",
+   "dateLabel": "29 Apr 2026",
+   "phase": "market",
+   "title": "Raises the 2026 spending plan to $180–190 billion as cloud sales grow 63%",
+   "summary": "Alphabet reported revenue of $109.9 billion for January–March, up 22%, with Google Cloud up 63% to $20.2 billion. It raised its 2026 capital spending forecast to $180–190 billion. \"We are compute constrained in the near term,\" Pichai said. The shares rose 7.6% the next day.",
+   "status": "Official data · Alphabet",
+   "numbers": [
+    {
+     "k": "Quarter revenue",
+     "v": "$109.9 bn"
+    },
+    {
+     "k": "Cloud growth",
+     "v": "63%"
+    },
+    {
+     "k": "2026 spending plan",
+     "v": "$180–190 bn"
+    }
+   ],
+   "sources": [
+    {
+     "name": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/04/29/alphabets-stock-climbs-google-cloud-revenue-runs-rampant-growing-63/",
+     "primary": true
+    },
+    {
+     "name": "Business Standard (Bloomberg)",
+     "url": "https://www.business-standard.com/world-news/alphabet-posts-strong-sales-as-ai-bets-pay-off-shares-soar-7-6-pc-126043001129_1.html"
+    }
+   ],
+   "differs": "Business Standard (Bloomberg) gives revenue of $94.7 billion excluding payments to partners; SiliconANGLE gives the total of $109.9 billion.",
+   "added": "2026-12-07"
+  },
+  {
+   "date": "2026-05-19",
+   "dateLabel": "19 May 2026",
+   "phase": "ai",
+   "title": "Says the Gemini app has over 900 million monthly users",
+   "summary": "Opening Google's I/O developer conference, Pichai said the Gemini app had over 900 million monthly users, up from 400 million a year earlier, and AI Overviews in Search over 2.5 billion. He said Google processed 3.2 quadrillion AI tokens (small chunks of text) a month, up from 480 trillion a year earlier.",
+   "status": "Stated",
+   "numbers": [
+    {
+     "k": "Gemini app users",
+     "v": "900 m+ a month"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Google blog",
+     "url": "https://blog.google/innovation-and-ai/sundar-pichai-io-2026/",
+     "primary": true
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/05/19/google-i-o-conference-ai-search-smart-glasses/"
+    }
+   ],
+   "link": "google-gemini-2026",
+   "added": "2026-12-07"
+  },
+  {
+   "date": "2026-06-14",
+   "dateLabel": "14 Jun 2026",
+   "phase": "life",
+   "title": "Gives the commencement speech at Stanford, his former university",
+   "summary": "Pichai, who studied at Stanford, spoke to graduates about optimism and taking on hard problems, ending with \"Set your heart ablaze.\" Forbes noted that he did not mention AI.",
+   "status": "Stated",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Stanford News",
+     "url": "https://news.stanford.edu/stories/2026/06/commencement-address-google-ceo-sundar-pichai",
+     "primary": true
+    },
+    {
+     "name": "Forbes",
+     "url": "https://www.forbes.com/sites/courtney-connley-hampton/2026/06/15/in-speech-to-stanford-grads-alphabet-ceo-sundar-pichai-doesnt-mention-ai/"
+    }
+   ],
+   "added": "2026-12-07"
+  },
+  {
+   "date": "2026-07-22",
+   "dateLabel": "22 Jul 2026",
+   "phase": "market",
+   "title": "Raises spending plan again, to $195–205 billion, and rejects claims Google is falling behind in AI",
+   "summary": "Alphabet reported revenue of $119.8 billion for April–June, with Google Cloud up 82%, and raised its 2026 capital spending forecast to $195–205 billion. Pichai said \"there are many attributes on which we are still at the frontier\" but said Google's AI needed to improve at coding. He said Google had started its \"most ambitious pre-training run yet, for Gemini 4.\" The shares fell after hours.",
+   "status": "Official data · Alphabet",
+   "numbers": [
+    {
+     "k": "Quarter revenue",
+     "v": "$119.8 bn"
+    },
+    {
+     "k": "2026 spending plan",
+     "v": "$195–205 bn"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Reuters via The Star",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/07/23/pichai-pushes-back-on-claims-google-is-losing-ground-in-ai-race",
+     "primary": true
+    },
+    {
+     "name": "Google blog",
+     "url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2026/"
+    },
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/business/2026/07/22/alphabet-increases-spending-outlook-as-it-races-to-build-ai-data-centres/"
+    }
+   ],
+   "differs": "Reuters put the after-hours share fall at about 3%; The National at 4%.",
+   "added": "2026-12-07"
+  },
+  {
+   "date": "2026-07-23",
+   "dateLabel": "23 Jul 2026",
+   "phase": "law",
+   "title": "EU fines Google €890 million under its digital markets law",
+   "summary": "The European Commission fined Google €890 million for breaking the Digital Markets Act: €460 million for favouring its own services in search results and €430 million for Google Play rules that stop app makers pointing users to offers elsewhere.",
+   "status": "Confirmed · European Commission",
+   "numbers": [
+    {
+     "k": "Fine",
+     "v": "€890 m"
+    }
+   ],
+   "sources": [
+    {
+     "name": "European Commission",
+     "url": "https://digital-markets-act.ec.europa.eu/commission-fines-google-eur890-million-breaches-digital-markets-act-2026-07-23_en",
+     "primary": true
+    },
+    {
+     "name": "Bloomberg Law",
+     "url": "https://news.bloomberglaw.com/tech-and-telecom-law/google-fined-890-million-in-eu-over-search-app-store-breaches"
+    }
+   ],
+   "added": "2026-12-07"
+  },
+  {
+   "date": "2026-08-05",
+   "dateLabel": "5 Aug 2026",
+   "phase": "leadership",
+   "title": "Reshuffles Google's AI leadership; DeepMind's new head reports to him",
+   "summary": "Demis Hassabis stepped down as chief executive of Google DeepMind to become its chairman and Alphabet's chief scientist. Koray Kavukcuoglu took charge of DeepMind, reporting directly to Pichai, and Jeff Dean left to co-found a start-up backed by Alphabet. \"We've got amazing talent, world-class compute, and products that bring AI to more people than any other company,\" Pichai wrote in a memo. Alphabet's shares fell about 5%, per Fortune.",
+   "status": "Confirmed · Google",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/08/05/demis-hassabis-steps-down-google-deepmind-ai-shakeup/",
+     "primary": true
+    },
+    {
+     "name": "Axios",
+     "url": "https://axios.com/2026/08/05/google-deepmind-demis-hassabis-ai"
+    }
+   ],
+   "key": true,
+   "link": "google-gemini-2026",
+   "added": "2026-12-07"
+  },
+  {
+   "date": "2026-09-02",
+   "dateLabel": "2 Sep 2026",
+   "phase": "law",
+   "title": "Judge orders changes to Google's ad business but rejects a break-up",
+   "summary": "In the US government's case over Google's advertising technology, Judge Leonie Brinkema ordered Google to change how its ad system works but rejected the Justice Department's request to force it to sell parts of the business, AP reported. Google said it was \"very pleased\" the break-up was rejected. The full opinion was initially sealed.",
+   "status": "Confirmed · court",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "AP via NY1",
+     "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/09/02/judge-orders-changes-to-googles-digital-ads-business-but-spares-it-from-a-breakup",
+     "primary": true
+    }
+   ],
+   "key": true,
+   "added": "2026-12-07"
+  },
+  {
+   "date": "2026-09-30",
+   "dateLabel": "30 Sep 2026",
+   "phase": "ai",
+   "title": "Google announces Gemini 4 after months of delays",
+   "summary": "Google announced its Gemini 4 'Argon' model, first only for selected cybersecurity partners, and dropped plans to release Gemini 3.5 Pro, which Pichai had said in May would come the following month. The Gemini story has the details.",
+   "status": "Confirmed · Google",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Axios",
+     "url": "https://axios.com/2026/09/30/google-gemini-4",
+     "primary": true
+    },
+    {
+     "name": "Reuters via Khaleej Times",
+     "url": "https://www.khaleejtimes.com/business/google-announces-gemini-4-flagship-ai-model-after-months-of-delays-2"
+    }
+   ],
+   "link": "google-gemini-2026",
+   "added": "2026-12-07"
+  },
+  {
+   "date": "2026-10-28",
+   "dateLabel": "28 Oct 2026",
+   "phase": "market",
+   "title": "Cloud sales double, but revenue misses forecasts and shares drop over 10% after hours",
+   "summary": "Alphabet reported revenue of $127.6 billion for July–September, up 25% but just below analysts' forecasts, AP reported. Google Cloud grew 103% to $30.7 billion. Profit fell to $26.17 billion from $34.98 billion after an $8.7 billion loss on investments. The company kept its 2026 spending plan of $195–205 billion, and its finance chief said spending will \"increase significantly in 2027\". Pichai said the Gemini app \"is now at one billion users\". The shares fell more than 10% in after-hours trading.",
+   "status": "Official data · Alphabet",
+   "numbers": [
+    {
+     "k": "Quarter revenue",
+     "v": "$127.6 bn"
+    },
+    {
+     "k": "Cloud revenue",
+     "v": "$30.7 bn"
+    },
+    {
+     "k": "Gemini app users",
+     "v": "1 bn"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Alphabet (call transcript)",
+     "url": "https://s206.q4cdn.com/479360582/files/doc_events/2026/Oct/28/2026_Q3_Earnings_Transcript.pdf",
+     "primary": true
+    },
+    {
+     "name": "AP via NY1",
+     "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/10/28/google-misses-revenue-expectations-alphabet-stock-sinks-in-early-after-hours-trading"
+    },
+    {
+     "name": "9to5Google",
+     "url": "https://9to5google.com/2026/10/28/alphabet-q3-2026-earnings/"
+    }
+   ],
+   "key": true,
+   "added": "2026-12-07"
+  },
+  {
+   "date": "2026-11-12",
+   "dateLabel": "12 Nov 2026",
+   "phase": "life",
+   "title": "Tops a ranking of influential Indian-origin business leaders",
+   "summary": "Pichai came first on the HSBC Hurun Global Indians List 2026, which ranks Indian-origin leaders by the value of the companies they run, overtaking Microsoft's Satya Nadella, per India New England News. The list put Alphabet's value at $4.2 trillion.",
+   "status": "Reported",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "India New England News",
+     "url": "https://indianewengland.com/sundar-pichai-surpasses-satya-nadella-to-lead-hsbc-hurun-global-indians-list-2026/",
+     "primary": true
+    }
+   ],
+   "added": "2026-12-07"
+  },
+  {
+   "date": "2026-11-30",
+   "dateLabel": "30 Nov 2026",
+   "phase": "tech",
+   "title": "Says Google will widen text-message checks for users wrongly locked out of accounts",
+   "summary": "After reports that Google's systems had locked some users out of Gmail, Photos and Drive by mistake, a post on X attributed to Pichai by TechRadar said: \"Starting tomorrow, we're expanding the usage of SMS verification in situations like this.\" Text-message checks let a user prove who they are and get back in faster.",
+   "status": "Stated",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "TechRadar",
+     "url": "https://www.techradar.com/computing/google-admits-its-been-banning-accounts-by-mistake-ceo-sundar-pichai-says-sms-fix-will-stop-lengthy-false-positive-lockouts-for-gmail-photos-and-drive",
+     "primary": true
+    }
+   ],
+   "added": "2026-12-07"
+  }
+ ]
+}

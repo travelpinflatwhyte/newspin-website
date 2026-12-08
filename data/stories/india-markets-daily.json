@@ -9,43 +9,43 @@
   "dek": "How the Nifty 50 and Sensex opened and closed each trading day, the overnight gap, and the reasons reporters gave.",
   "seoTitle": "Sensex and Nifty today: open, close and gap, day by day",
   "importance": 4,
-  "status": "Nifty rises 0.87% as IT shares rally",
+  "status": "Nifty ends flat as early gains fade",
   "tone": "live",
-  "big": "25,921.20",
-  "delta": "▲ 222.30 (0.87%)",
-  "bigLabel": "Nifty 50 close on 7 Dec",
-  "updated": "2026-12-07",
+  "big": "25,935.35",
+  "delta": "▲ 14.15 (0.05%)",
+  "bigLabel": "Nifty 50 close on 8 Dec",
+  "updated": "2026-12-08",
   "market": {
     "index": "Nifty 50",
     "second": "Sensex",
     "tz": "IST, closes 3:30 pm"
   },
   "glance": {
-    "what": "The Nifty 50 closed at 25,921.20 on 7 December, up 222.30 points (0.87%), its second straight rise. The Sensex rose 681.19 points to 84,478.13.",
-    "why": "IT shares jumped about 4.6% even as other Asian markets fell on worries about AI spending. Property and some bank shares fell.",
-    "next": "Markets reopen on Tuesday 8 December. The US Federal Reserve's rate decision is due on 9 December."
+    "what": "The Nifty 50 closed at 25,935.35 on 8 December, up 14.15 points (0.05%), its third straight small rise. The Sensex fell 71.19 points to 84,406.94.",
+    "why": "Markets rose early but gave up most of the gain. Reports pointed to profit-taking and caution before the US Federal Reserve's decision; consumer durables and property shares rose while banks fell.",
+    "next": "The US Federal Reserve's rate decision is due on 9 December. Markets reopen on Wednesday 9 December."
   },
   "keyNumbers": [
     {
-      "label": "Nifty 50, 7 Dec",
-      "value": "25,921.20",
-      "note": "+222.30 (0.87%)",
+      "label": "Nifty 50, 8 Dec",
+      "value": "25,935.35",
+      "note": "+14.15 (0.05%)",
       "hot": true
     },
     {
-      "label": "Sensex, 7 Dec",
-      "value": "84,478.13",
-      "note": "+681.19 (0.81%)"
+      "label": "Sensex, 8 Dec",
+      "value": "84,406.94",
+      "note": "−71.19 (0.08%)"
     },
     {
-      "label": "Nifty IT, 7 Dec",
-      "value": "+4.62%",
-      "note": "strongest sector"
+      "label": "Nifty Realty, 8 Dec",
+      "value": "+2.00%",
+      "note": "among the strongest sectors"
     },
     {
-      "label": "India VIX, 7 Dec",
-      "value": "14.96",
-      "note": "−0.66%; a gauge of expected swings"
+      "label": "Bank Nifty, 8 Dec",
+      "value": "64,155.65",
+      "note": "−0.17%"
     }
   ],
   "forYou": "If you own an index fund or ETF that tracks the Nifty 50 or Sensex, its value moves roughly in step with these numbers. A gap at the open usually reflects news that broke while Indian markets were shut, such as overnight moves on Wall Street. This is information, not investment advice.",
@@ -1045,6 +1045,63 @@
         }
       ],
       "added": "2026-12-07"
+    },
+    {
+      "date": "2026-12-08",
+      "dateLabel": "8 Dec 2026",
+      "phase": "market",
+      "title": "Nifty ends almost flat at 25,935.35 after giving up most of an early rise",
+      "summary": "The Nifty opened 36 points lower at 25,885 on Tuesday and rose as high as 26,142 before closing at 25,935.35, up 14.15 points (0.05%), per Liquide; HDFC Sky and Kotak Neo give the same close. The Sensex fell 71.19 points (0.08%) to 84,406.94, per Liquide, HDFC Sky and Kotak Neo. Kotak Neo said the indices \"significantly pared the day's gains\" by the close, and HDFC Sky said profit-taking and caution before the US Federal Reserve's rate decision held markets back. Consumer durables and property shares rose most: Nifty Realty gained 2.00% (Kotak Neo) and Nifty Consumer Durables 2.19% (Liquide). Titan (+3.43%), HCL Technologies (+2.84%) and UltraTech Cement (+1.96%) gained the most, while BEL (−2.77%), NTPC (−1.90%) and Axis Bank (−1.86%) fell the most, per Liquide. Bank Nifty fell 0.17%. Business Today said selling in banking and financial shares offset gains elsewhere. Smaller companies did better than the big ones: the Nifty Midcap 100 rose 0.82%, per Kotak Neo.",
+      "status": "Market data · Liquide, HDFC Sky, Kotak Neo",
+      "differs": "Business Today wrote that the Nifty 'slipped 14 points'; Liquide, HDFC Sky and Kotak Neo give a rise of about 14 points (0.05%) to the same close. Only Liquide gives the open (25,885) and high (26,142). Nifty Realty is given as +2.00% (Kotak Neo), +2.03% (Liquide) and +1.2% (HDFC Sky). Titan's gain is given as 3.43% (Liquide) and 3.13–3.54% (HDFC Sky).",
+      "numbers": [
+        {
+          "k": "Sensex close",
+          "v": "84,406.94 (−71.19)"
+        },
+        {
+          "k": "Bank Nifty",
+          "v": "64,155.65 (−0.17%)"
+        },
+        {
+          "k": "Nifty Midcap 100",
+          "v": "+0.82%"
+        },
+        {
+          "k": "Titan",
+          "v": "+3.43%"
+        },
+        {
+          "k": "BEL",
+          "v": "−2.77%"
+        }
+      ],
+      "session": {
+        "prev": 25921.2,
+        "open": 25885.0,
+        "close": 25935.35,
+        "high": 26142.0
+      },
+      "sources": [
+        {
+          "name": "Liquide",
+          "url": "https://blog.liquide.life/share-market-today-nifty-gains-14-points-to-25-935-sensex-slips-71-points-as-consumer-durables-and-realty-stocks-lead-gains/",
+          "primary": true
+        },
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/market-close-report-today-december-8-2026-benchmarks-end-flat-ahead-of-fed"
+        },
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/closing-bell-8-december-2026-benchmark-indices-finish-mixed-pare-days-gains-significantly-upon-close/"
+        },
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-close-flat-on-weekly-expiry-heres-what-analysts-says-571953-2026-12-08"
+        }
+      ],
+      "added": "2026-12-08"
     }
   ]
 }

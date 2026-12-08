@@ -59,11 +59,6 @@
  "forYou": "Booked on SpiceJet? Check your flight status on the day and keep proof of any cancellation or long delay. If SpiceJet cancels your flight, ask for a refund or a seat on another flight; DGCA rules set deadlines for airlines to pay refunds.",
  "upcoming": [
   {
-   "date": "2026-12-07",
-   "label": "7 Dec",
-   "text": "Deadline for SpiceJet to file its overdue March and June quarter results"
-  },
-  {
    "date": "2026-12-10",
    "label": "10 Dec",
    "text": "BSE to suspend trading in SpiceJet shares if the results are not filed"

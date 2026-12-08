@@ -9,16 +9,16 @@
   "dek": "Smog and fog delays at Delhi, a six-hour shutdown at Mumbai on 19 November, and the refund rules every flyer should know.",
   "seoTitle": "Flying in India winter 2026: fog delays, Mumbai closure",
   "importance": 3,
-  "status": "Saudi flights suspended; fog season under way",
+  "status": "IndiGo, Air India Saudi suspensions run to 31 Dec",
   "tone": "live",
   "big": "6 hrs",
   "delta": "Mumbai shut 19 Nov",
   "bigLabel": "Both runways at Mumbai airport close from 11 am to 5 pm on Thursday 19 November for annual maintenance, says the airport operator",
-  "updated": "2026-12-02",
+  "updated": "2026-12-08",
   "glance": {
     "what": "Winter is the hardest season for flying in north India. Smog and fog cut visibility, and airports switch to slower low-visibility procedures. Delhi's airport used them for the first time this season on Diwali night, and close to half of its departures were delayed the next day.",
     "why": "Delays at Delhi spread across the country because so many flights pass through it. Mumbai, India's second-busiest airport, will also stop all flights for six hours on 19 November for runway repairs after the monsoon.",
-    "next": "Air India has suspended flights to Jeddah, Riyadh and Dammam until 31 December after attacks on Saudi airports and energy sites; affected passengers can change dates free or get a refund. Dense fog usually peaks in December and January."
+    "next": "IndiGo has extended its Riyadh and Dammam cancellations to 31 December, the same date as Air India's Saudi suspension; affected passengers can get a refund or another flight. Dense fog usually peaks in December and January."
   },
   "keyNumbers": [
     {
@@ -45,17 +45,12 @@
   "forYou": "Flying on 19 November via Mumbai? Check with your airline whether your flight has moved. In fog season, check flight status before leaving home, especially for early-morning flights in north India. Under DGCA rules in force since 26 March 2026, you can cancel or change a ticket within 48 hours of booking without a cancellation charge (conditions apply); after that, normal charges apply. If the airline cancels your flight, you can ask for a refund or another flight.",
   "upcoming": [
     {
-      "date": "2026-12-07",
-      "label": "7 Dec",
-      "text": "IndiGo Riyadh and Dammam cancellations due to end"
-    },
-    {
       "date": "2026-12-31",
       "label": "31 Dec",
-      "text": "Air India Saudi Arabia suspension due to end"
+      "text": "IndiGo Riyadh and Dammam suspension and Air India Saudi suspension due to end"
     }
   ],
-  "next": "Air India's Saudi suspension runs to 31 December and IndiGo's Riyadh and Dammam cancellations to 7 December; fog-season delays at Delhi, which usually peak in December and January.",
+  "next": "IndiGo's Riyadh and Dammam suspension and Air India's Saudi suspension both run to 31 December; fog-season delays at Delhi usually peak in December and January.",
   "links": [
     "us-flights-ground-stop",
     "delhi-air-2026",
@@ -314,6 +309,33 @@
         }
       ],
       "added": "2026-12-02"
+    },
+    {
+      "date": "2026-12-07",
+      "dateLabel": "7 Dec 2026",
+      "phase": "world",
+      "title": "IndiGo extends Riyadh and Dammam cancellations to 31 December",
+      "summary": "IndiGo said on Monday, 7 December, that its flights to and from Riyadh and Dammam in Saudi Arabia will stay suspended until 31 December 2026, per Siasat and Aviation Jeta. The cancellations had been due to end on 7 December. The airline cited the security situation in the region and operational reasons; the reports note that a projectile or drone hit a tower in Riyadh on 6 December. Passengers on cancelled flights can take a full refund or move to another flight, subject to seats, through IndiGo's website or app. IndiGo's Jeddah and Madinah flights, restarted on 27 November, are not affected. Air India's Saudi suspension also runs to 31 December, per Siasat.",
+      "status": "Confirmed · IndiGo",
+      "differs": "Siasat calls the 6 December Riyadh strike a 'projectile'; Aviation Jeta calls it a 'drone strike'.",
+      "numbers": [
+        {
+          "k": "Suspended until",
+          "v": "31 Dec 2026"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Siasat",
+          "url": "https://www.siasat.com/indigo-extends-flight-cancellations-to-riyadh-dammam-3595708/",
+          "primary": true
+        },
+        {
+          "name": "Aviation Jeta",
+          "url": "https://aviationjeta.com/indigo-news-airline-extends-riyadh-and-dammam-flight-suspension-until-december-31/"
+        }
+      ],
+      "added": "2026-12-08"
     }
   ]
 }

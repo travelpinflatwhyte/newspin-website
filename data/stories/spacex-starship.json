@@ -106,13 +106,7 @@
     }
   ],
   "forYou": "Starship is how SpaceX plans to launch its next-generation Starlink internet satellites, which are bigger and faster than today's. If both stages can be caught and flown again quickly, the cost of getting things into space could fall sharply, which affects everything from satellite internet to Moon missions.",
-  "upcoming": [
-    {
-      "date": "2026-12-07",
-      "label": "7 Dec",
-      "text": "Public comments close on SpaceX's request to the FAA for up to 456 Starship launches a year from Starbase"
-    }
-  ],
+  "upcoming": [],
   "next": "Flight 16: a likely attempt to catch both stages, and Starship's first launch from Florida; no date announced. FAA public comments on SpaceX's plan for up to 456 launches a year from Starbase close on 7 December. Mexico has asked the US for a joint working group on launches and has raised moving the launch site.",
   "links": [
     "xai-grok-2026",

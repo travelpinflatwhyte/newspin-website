@@ -11,10 +11,10 @@
  "importance": 3,
  "tone": "hot",
  "status": "2 confirmed deaths; more suspected; toddy banned in Jagtial",
- "big": "452",
+ "big": "588",
  "delta": "contacts traced in Jagtial",
  "deltaTone": "neutral",
- "bigLabel": "People traced after contact with patients in Jagtial district, per its bulletin as of 8 pm on 8 December (via ANI). Two deaths are confirmed as Nipah; reports of further suspected deaths differ. Counts may change.",
+ "bigLabel": "Contacts traced in Jagtial and Karimnagar as of 9 December (PTI). Two deaths are confirmed as Nipah; totals of suspected deaths differ. No new cases were reported on 9 December. Counts may change.",
  "updated": "2026-12-09",
  "glance": {
   "what": "Nipah virus has killed two people in Telangana's Jagtial district, confirmed on 7 December, and officials are testing more suspected cases and deaths in Jagtial and Karimnagar. Officials link the infections to palm toddy, and Jagtial has banned tapping, selling and drinking it. A central outbreak team and a mobile lab are in the state.",
@@ -223,6 +223,49 @@
    ],
    "differs": "Death counts differ. The Jagtial bulletin (ANI) and Reuters give four deaths, two of them confirmed as Nipah. IANS and Daijiworld give six: two confirmed and two suspected in Jagtial, and two suspected in Karimnagar. IANS also gives higher contact figures (564 traced, 75 in isolation centres).",
    "key": true,
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-12-09",
+   "dateLabel": "9 Dec 2026",
+   "phase": "data",
+   "title": "Health Minister says no new Nipah cases; 30 people test negative",
+   "summary": "Telangana's Health Minister C. Damodar Raja Narasimha said no fresh Nipah cases had been reported in Jagtial or Karimnagar, and that 30 people under observation had tested negative, per PTI (via Jagran) and Siasat. Officials have traced 588 contacts: 452 in Jagtial and 136 in Karimnagar, per PTI. In Karimnagar, 32 people are being watched in the critical care unit of the government hospital. Telangana Today reported district officials as saying on 8 December that no Nipah death had been confirmed in Karimnagar; two deaths there are suspected. Medical staff leave has been cancelled, per Siasat. Reported death totals differ (see below) and may change as test results come in.",
+   "status": "Stated · Telangana Health Minister; death counts not all confirmed",
+   "differs": "PTI (via Jagran) and Deccan Chronicle put the total at six deaths, two of them confirmed as Nipah. Siasat's headline and text give seven. Telangana Today reported no confirmed Nipah death in Karimnagar as of 8 December.",
+   "numbers": [
+    {
+     "k": "New cases reported",
+     "v": "0"
+    },
+    {
+     "k": "Tested negative",
+     "v": "30"
+    },
+    {
+     "k": "Contacts traced",
+     "v": "588 (452 Jagtial, 136 Karimnagar)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "PTI (via Jagran)",
+     "url": "https://www.thedailyjagran.com/india/news/telangana-nipah-scare-two-more-suspected-virus-deaths-in-karimnagar-no-new-cases-reported-updates-10339221",
+     "primary": true
+    },
+    {
+     "name": "Siasat",
+     "url": "https://www.siasat.com/telanganas-karimnagar-sees-2-nipah-virus-deaths-toll-rises-to-7-3596706/"
+    },
+    {
+     "name": "Telangana Today",
+     "url": "https://telanganatoday.com/no-nipah-deaths-in-karimnagar"
+    },
+    {
+     "name": "Deccan Chronicle",
+     "url": "https://www.deccanchronicle.com/southern-states/telangana/three-more-suspected-nipah-deaths-reported-toll-rises-to-six-in-erstwhile-karimnagar-district-2012163"
+    }
+   ],
    "added": "2026-12-09"
   }
  ]

@@ -9,43 +9,43 @@
   "dek": "How the Nifty 50 and Sensex opened and closed each trading day, the overnight gap, and the reasons reporters gave.",
   "seoTitle": "Sensex and Nifty today: open, close and gap, day by day",
   "importance": 4,
-  "status": "Nifty ends flat as early gains fade",
+  "status": "Nifty edges higher for a fourth day as IT shares rise",
   "tone": "live",
-  "big": "25,935.35",
-  "delta": "▲ 14.15 (0.05%)",
-  "bigLabel": "Nifty 50 close on 8 Dec",
-  "updated": "2026-12-08",
+  "big": "25,963.35",
+  "delta": "▲ 28.00 (0.11%)",
+  "bigLabel": "Nifty 50 close on 9 Dec",
+  "updated": "2026-12-09",
   "market": {
     "index": "Nifty 50",
     "second": "Sensex",
     "tz": "IST, closes 3:30 pm"
   },
   "glance": {
-    "what": "The Nifty 50 closed at 25,935.35 on 8 December, up 14.15 points (0.05%), its third straight small rise. The Sensex fell 71.19 points to 84,406.94.",
-    "why": "Markets rose early but gave up most of the gain. Reports pointed to profit-taking and caution before the US Federal Reserve's decision; consumer durables and property shares rose while banks fell.",
-    "next": "The US Federal Reserve's rate decision is due on 9 December. Markets reopen on Wednesday 9 December."
+    "what": "The Nifty 50 closed at 25,963.35 on 9 December, up 28 points (0.11%), its fourth straight small rise. The Sensex rose 105.51 points to 84,512.45.",
+    "why": "IT and state-run bank shares rose, while realty, FMCG and energy shares fell. DSIJ said foreign investor selling and high crude oil prices held back bigger gains.",
+    "next": "The US Federal Reserve announces its rate decision late on 9 December, US time (early on 10 December in India). Markets reopen on Thursday 10 December."
   },
   "keyNumbers": [
     {
-      "label": "Nifty 50, 8 Dec",
-      "value": "25,935.35",
-      "note": "+14.15 (0.05%)",
+      "label": "Nifty 50, 9 Dec",
+      "value": "25,963.35",
+      "note": "+28.00 (0.11%)",
       "hot": true
     },
     {
-      "label": "Sensex, 8 Dec",
-      "value": "84,406.94",
-      "note": "−71.19 (0.08%)"
+      "label": "Sensex, 9 Dec",
+      "value": "84,512.45",
+      "note": "+105.51 (0.13%)"
     },
     {
-      "label": "Nifty Realty, 8 Dec",
-      "value": "+2.00%",
-      "note": "among the strongest sectors"
+      "label": "Nifty IT, 9 Dec",
+      "value": "+1.41%",
+      "note": "strongest sector"
     },
     {
-      "label": "Bank Nifty, 8 Dec",
-      "value": "64,155.65",
-      "note": "−0.17%"
+      "label": "Bank Nifty, 9 Dec",
+      "value": "64,295.95",
+      "note": "+0.22%"
     }
   ],
   "forYou": "If you own an index fund or ETF that tracks the Nifty 50 or Sensex, its value moves roughly in step with these numbers. A gap at the open usually reflects news that broke while Indian markets were shut, such as overnight moves on Wall Street. This is information, not investment advice.",
@@ -1102,6 +1102,68 @@
         }
       ],
       "added": "2026-12-08"
+    },
+    {
+      "date": "2026-12-09",
+      "dateLabel": "9 Dec 2026",
+      "phase": "market",
+      "title": "Nifty edges up 28 points to 25,963.35 as IT and state-run bank shares rise",
+      "summary": "The Nifty opened at 25,937.90 on Wednesday, swung between 25,840.20 and 26,041.85, and closed at 25,963.35, up 28 points (0.11%), per DSIJ; Liquide, Kotak Neo and Business Today give the same close. It was the Nifty's fourth straight daily rise. The Sensex rose 105.51 points (0.13%) to 84,512.45, per Liquide and Business Today. Kotak Neo called it \"a choppy session\". IT shares led: Nifty IT rose 1.41% and Nifty PSU Bank 1.36% (DSIJ, Kotak Neo), while realty, FMCG, energy and auto shares fell. DSIJ said foreign investor selling and high crude oil prices held back further gains. Eternal (+6.05%), HCL Technologies (+3.19%) and Power Grid (+2.44%) gained the most, while Adani Enterprises (−2.06%), ONGC (−1.52%) and NTPC (−1.46%) fell the most, per Liquide. Bank Nifty rose 0.22%. Among smaller companies, the Nifty Smallcap 100 rose 0.78% and the Nifty Midcap 100 fell 0.13% (DSIJ, Kotak Neo). More shares fell than rose: 1,946 against 1,666, per DSIJ.",
+      "status": "Market data · DSIJ, Liquide, Kotak Neo, Business Today",
+      "differs": "Kotak Neo gives the Sensex close as 84,507.89 (+0.12%); Liquide, Business Today and DSIJ give 84,512.45 (+0.13%). Liquide gives the open as 25,937 and the high as 26,041; DSIJ gives 25,937.90 and 26,041.85. Liquide names Consumer Durables (−1.68%) as the weakest sector; DSIJ names Realty (−1.24%, or −1.25% per Liquide).",
+      "numbers": [
+        {
+          "k": "Sensex close",
+          "v": "84,512.45 (+105.51)"
+        },
+        {
+          "k": "Bank Nifty",
+          "v": "64,295.95 (+0.22%)"
+        },
+        {
+          "k": "Nifty IT",
+          "v": "+1.41%"
+        },
+        {
+          "k": "Nifty Smallcap 100",
+          "v": "+0.78%"
+        },
+        {
+          "k": "Eternal",
+          "v": "+6.05%"
+        },
+        {
+          "k": "Adani Enterprises",
+          "v": "−2.06%"
+        }
+      ],
+      "session": {
+        "prev": 25935.35,
+        "open": 25937.9,
+        "close": 25963.35,
+        "low": 25840.2,
+        "high": 26041.85
+      },
+      "sources": [
+        {
+          "name": "DSIJ",
+          "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-50-extends-winning-streak-to-4-sessions-sensex-gains-105-points-60881",
+          "primary": true
+        },
+        {
+          "name": "Liquide",
+          "url": "https://blog.liquide.life/share-market-today-nifty-gains-28-points-to-25-963-sensex-rises-106-points-as-it-stocks-lead-gains/"
+        },
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/closing-bell-9-december-2026-markets-witness-choppy-session-bse-sensex-and-nifty-50-end-in-green/"
+        },
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-rise-it-psu-bank-stocks-lead-market-gains-572176-2026-12-09"
+        }
+      ],
+      "added": "2026-12-09"
     }
   ]
 }

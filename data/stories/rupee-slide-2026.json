@@ -9,13 +9,13 @@
   "dek": "From near 89 to the dollar in January to a record low near 96.90, then a rebound in November. What moved the rupee this year.",
   "seoTitle": "Rupee vs dollar 2026: record lows and the rebound",
   "importance": 4,
-  "status": "Stronger at 92.72 per dollar",
+  "status": "Stronger at 92.54 per dollar",
   "tone": "live",
-  "big": "92.72",
-  "delta": "▲ about 25–31 paise on 7 Dec",
+  "big": "92.54",
+  "delta": "▲ 18 paise on 8 Dec",
   "deltaTone": "bad",
-  "bigLabel": "Rupees per US dollar at the close on 7 Dec (HDFC Sky, Business Today, The Week). Eight-month high of 92.20 on 25 Nov; record closing low 96.88 on 8 Oct.",
-  "updated": "2026-12-07",
+  "bigLabel": "Rupees per US dollar at the close on 8 Dec (PTI, provisional; Free Press Journal). Eight-month high of 92.20 on 25 Nov; record closing low 96.88 on 8 Oct.",
+  "updated": "2026-12-09",
   "glance": {
     "what": "The rupee hit a string of record lows in 2026, with a record closing low of 96.88 per dollar on 8 October. It strengthened for most of November, closing at an eight-month high of 92.20 on 25 November. After slipping to 93.00 on 27 November, it rose 60 paise to 92.40 on 30 November on foreign inflows and closed unchanged on 1 December, per PTI. It fell 53 paise to 92.95 on 2 December and ended little changed at 92.97 on 3 December. On 4 December it closed at 93.00 (PTI; Reuters 92.97) after the RBI raised its repo rate by half a point to 6%.",
     "why": "A weaker rupee makes imports like oil, electronics and foreign travel or education more expensive, and adds to inflation.",
@@ -23,9 +23,9 @@
   },
   "keyNumbers": [
     {
-      "label": "Rupee per $, 4 Dec",
-      "value": "93.00",
-      "note": "close (PTI), −3 paise; Reuters 92.97",
+      "label": "Rupee per $, 8 Dec",
+      "value": "92.54",
+      "note": "close, +18 paise (PTI, provisional)",
       "hot": true
     },
     {
@@ -46,7 +46,7 @@
   ],
   "forYou": "Anything priced in dollars costs more: foreign trips, overseas tuition, imported gadgets. Families receiving money from abroad get more rupees per dollar or dirham.",
   "upcoming": [],
-  "next": "Watch oil prices, the US Fed's decision on 9 December and foreign investor flows. Markets reopen on Monday 7 December.",
+  "next": "Watch the US Fed's decision on 9 December, oil prices and foreign investor flows.",
   "links": [
     "west-asia-oil",
     "rbi-rate-cycle"
@@ -870,6 +870,37 @@
         }
       ],
       "added": "2026-12-07"
+    },
+    {
+      "date": "2026-12-08",
+      "dateLabel": "8 Dec 2026",
+      "phase": "market",
+      "title": "Rupee rises 18 paise to 92.54 per dollar before the Fed decision",
+      "summary": "The rupee rose 18 paise to 92.54 per US dollar on Tuesday, from 92.72 on Monday, per PTI and the Free Press Journal. It opened at 92.57 and moved between 92.46 and 92.68 during the day. Dealers credited steady oil prices and a steady dollar, and said traders were cautious before the US Federal Reserve's decision on 9 December. Foreign investors sold Indian shares worth ₹683.64 crore on Monday, per exchange data cited by PTI.",
+      "status": "Market data · PTI, Free Press Journal",
+      "numbers": [
+        {
+          "k": "Close, 8 Dec",
+          "v": "92.54 per $ (+18 paise)"
+        },
+        {
+          "k": "Day's range",
+          "v": "92.46–92.68"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/business/rupee-strengthens-18-paise-despite-foreign-outflows-will-us-fed-decision-sustain-the-momentum",
+          "primary": true
+        },
+        {
+          "name": "PTI (via Daily Pioneer)",
+          "url": "https://dailypioneer.com/business/rupee-rises-18-paise-to-9254-against-us-dollar-ahead-of-fed-policy-decision"
+        }
+      ],
+      "differs": "PTI labels 92.54 a provisional close; the Free Press Journal reports it as the close.",
+      "added": "2026-12-09"
     }
   ]
 }

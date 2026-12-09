@@ -14,17 +14,17 @@
  "dek": "Three US shutdowns in a year, a stopgap that runs out on 11 December, and a fight over money for the Iran war.",
  "seoTitle": "US government shutdown deadline: 11 Dec timeline",
  "importance": 3,
- "status": "Funded to 11 Dec; no bill text yet, Senate vote planned early next week",
+ "status": "House stopgap to 19 March published; Senate wants more; deadline 11 Dec",
  "tone": "live",
  "big": "11 Dec",
  "delta": "funding runs out",
  "deltaTone": "neutral",
  "bigLabel": "Current US government funding ends at 11:59 pm US Eastern time on 11 December (10:29 am IST on 12 December) unless Congress passes a new law.",
- "updated": "2026-12-06",
+ "updated": "2026-12-09",
  "glance": {
   "what": "Most of the US government is funded by a stopgap law that runs out on 11 December. In the past year the US has had a 43-day full shutdown and a record 76-day shutdown of Homeland Security.",
   "why": "In a shutdown, unfunded agencies stop non-essential work and many federal workers go unpaid, including air traffic controllers and airport screeners, which has meant flight cuts and long security queues before.",
-  "next": "Congress must pass another stopgap or full-year spending bills by 11 December. Democrats want limits on money for offensive operations against Iran without approval from Congress; Senate leaders are working on a deal that pairs limits with some war funding, and Majority Leader John Thune says text is needed by the weekend. A stopgap needs 60 Senate votes. The new Congress meets in January."
+  "next": "House Republicans published a stopgap bill on 8 December to fund the government to 19 March 2027. Senate Republicans want a bigger package, and Thune has left a one-week stopgap open. Congress must pass something by 11:59 pm US Eastern time on 11 December (10:29 am IST on 12 December) to avoid a shutdown."
  },
  "keyNumbers": [
   {
@@ -62,7 +62,7 @@
    "text": "New Congress meets"
   }
  ],
- "next": "Whether bill text is released by the weekend of 5–6 December; whether the stopgap runs to March or only a week; whether it includes limits on Iran war funding and money for air traffic control. Funding runs out on 11 December.",
+ "next": "Whether the House votes on the stopgap to 19 March; whether the Senate accepts it, adds more, or passes a one-week bill instead; funding runs out on 11 December.",
  "links": [
   "us-midterms-2026",
   "west-asia-oil",
@@ -448,6 +448,51 @@
     }
    ],
    "added": "2026-12-06"
+  },
+  {
+   "date": "2026-12-07",
+   "dateLabel": "7 Dec 2026",
+   "phase": "policy",
+   "title": "Senate postpones its first test vote on the funding package; Trump warns about troops abroad",
+   "summary": "The Senate put off a procedural vote planned for Monday evening on the bill meant to carry the government funding package, because no final text had been released, per US News America and GSM Global News. No new date was set. Majority Leader John Thune said: \"Over here, it takes a lot of time to process any of those things.\" President Trump posted that in a shutdown \"We will be forced to move our Troops from Asia, Europe (including Ukraine and NATO), Africa, and other parts of the World,\" per Yahoo News.",
+   "status": "Reported · US News America, GSM Global News; Stated · Trump",
+   "sources": [
+    {
+     "name": "US News America",
+     "url": "https://usnewsamerica.com/senate-postpones-shutdown-test-vote-on-monday-evening-as-december-11-funding-deadline-nears/",
+     "primary": true
+    },
+    {
+     "name": "GSM Global News",
+     "url": "https://gsmglobalnews.com/article/d20261207-sub10766-senatefund1.html"
+    },
+    {
+     "name": "Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/article/with-a-government-shutdown-looming-congress-remains-divided-over-key-issues-180815287.html"
+    }
+   ],
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-12-08",
+   "dateLabel": "8 Dec 2026",
+   "phase": "policy",
+   "title": "House Republicans publish a stopgap bill to fund the government to 19 March",
+   "summary": "House Appropriations Committee chair Tom Cole released a stopgap bill that would keep most agencies funded at current levels until 19 March 2027, per Political.org and Wisevoter. It also includes two full-year bills, for Congress's own budget and for military construction and veterans' affairs, and leaves out limits on Iran war funding, the farm bill and extra defence money. Speaker Mike Johnson said it would \"take the bullet out of the gun\". Senate Republicans want a bigger package, and Thune has left open a one-week stopgap instead. No House vote date has been announced. Funding runs out at 11:59 pm US Eastern time on Friday 11 December.",
+   "status": "Reported · Political.org, Wisevoter",
+   "sources": [
+    {
+     "name": "Political.org",
+     "url": "https://political.org/2026/12/08/house-gop-unveils-stopgap-funding-bill-through-march-19-as-senate-pursues-a-bigger-deal-with-friday-deadline-looming/",
+     "primary": true
+    },
+    {
+     "name": "Wisevoter",
+     "url": "https://wisevoter.com/world/us/2026/12/08/congress-appropriators-spending-framework-stopgap"
+    }
+   ],
+   "key": true,
+   "added": "2026-12-09"
   }
  ]
 }

@@ -13,17 +13,17 @@
   "dek": "Netanyahu's bloc lost its majority in October. On 6 December Gadi Eisenkot said he had formed a minority government; it still needs a Knesset vote.",
   "seoTitle": "Israel coalition talks 2026: Eisenkot vs Netanyahu",
   "importance": 3,
-  "status": "Eisenkot says he has a government; Knesset vote due",
+  "status": "Confidence vote due by 14 Dec; UTJ opens talks",
   "tone": "hot",
   "big": "47",
   "delta": "seats in Eisenkot's bloc; Ra'am and Joint List (19) to back it",
   "deltaTone": "neutral",
   "bigLabel": "Seats held by the parties in Gadi Eisenkot's planned minority government, of 120 in the Knesset (Times of Israel, ANI). It relies on outside support from the Arab-majority Ra'am and, if needed, the Joint List, which hold 19 seats between them. The confidence vote needs a simple majority (more yes than no votes), not 61.",
-  "updated": "2026-12-07",
+  "updated": "2026-12-09",
   "glance": {
     "what": "Israel voted on 27 October. Neither Benjamin Netanyahu's bloc nor that of his rival Gadi Eisenkot won the 61 seats needed for a majority. President Herzog gave Eisenkot the mandate on 8 November. Unity talks with Netanyahu failed, and on Sunday 6 December, less than three hours before his deadline, Eisenkot told Herzog he has formed a government. It is a minority government of 47 seats that relies on Arab-majority parties voting for it from outside.",
     "why": "Israel and the US attacked Iran on 28 February (AP), starting the war that has disrupted oil shipping and pushed up fuel prices worldwide. A change of prime minister after Netanyahu's long time in office could shift Israel's approach to Iran, Gaza and the US.",
-    "next": "Knesset Speaker Matan Kahana must tell the Knesset; it then has seven days to hold a confidence vote, which needs a simple majority (Times of Israel). If the government wins it, Netanyahu leaves office. United Torah Judaism (UTJ) has not joined; its chair says its MKs will vote against a minority government if no deal is reached first."
+    "next": "The Knesset must hold the confidence vote by 14 December; the Jerusalem Post reports a swearing-in slated for 10 December. It needs a simple majority (Times of Israel). If the government wins it, Netanyahu leaves office. United Torah Judaism's spiritual leader has told it to advance talks with Eisenkot, but no deal has been signed."
   },
   "keyNumbers": [
     {
@@ -51,12 +51,17 @@
   "forYou": "Who governs Israel affects the course of the war with Iran, and so oil prices, fuel costs and flights over West Asia, including for Indian travellers and workers in the Gulf.",
   "upcoming": [
     {
-      "date": "2026-12-09",
-      "label": "9 Dec",
-      "text": "New government could be sworn in after a Knesset confidence vote (Channel 12, via Anadolu)"
+      "date": "2026-12-10",
+      "label": "10 Dec",
+      "text": "Swearing-in slated, per the Jerusalem Post (not confirmed)"
+    },
+    {
+      "date": "2026-12-14",
+      "label": "14 Dec",
+      "text": "Latest date for the Knesset confidence vote (Knesset spokesperson)"
     }
   ],
-  "next": "The date of the Knesset confidence vote (within seven days of the Speaker telling the Knesset); whether UTJ's rabbis approve the military-service deal and UTJ joins; whether any of Eisenkot's own MKs vote against.",
+  "next": "The Knesset confidence vote, due by 14 December (possibly 10 December); whether UTJ agrees a deal and joins; whether any of Eisenkot's own MKs vote against.",
   "links": [
     "west-asia-oil"
   ],
@@ -513,6 +518,35 @@
         }
       ],
       "added": "2026-12-07"
+    },
+    {
+      "date": "2026-12-07",
+      "dateLabel": "7 Dec 2026",
+      "phase": "world",
+      "title": "Knesset must vote on Eisenkot's government by 14 December; UTJ's rabbi lets talks go ahead",
+      "summary": "Knesset Speaker Matan Kahana formally told the Knesset of Gadi Eisenkot's government, starting a seven-day clock; a Knesset spokesperson said the vote would be held \"by Monday, December 14, 2026\", per the Times of Israel. The Jerusalem Post reports a swearing-in is slated for Thursday 10 December. Separately, Rabbi Dov Lando, spiritual leader of United Torah Judaism's Degel HaTorah faction, told the party to advance coalition talks with Eisenkot's Yashar party, per ANI and The Media Line. No deal has been signed; a senior UTJ official told Walla: \"There is still a lot of work to do.\" Netanyahu urged lawmakers to \"vote against this dangerous phenomenon.\"",
+      "status": "Confirmed · Knesset spokesperson (via Times of Israel); Reported · ANI, The Media Line",
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/knesset-speaker-says-vote-on-eisenkot-government-to-take-place-within-week/",
+          "primary": true
+        },
+        {
+          "name": "Jerusalem Post",
+          "url": "https://www.jpost.com/israel-election-2026/2026-12-08/live-updates-917460"
+        },
+        {
+          "name": "Tribune (ANI)",
+          "url": "https://www.tribuneindia.com/news/world/utj-spiritual-leader-instructs-lawmakers-to-advance-coalition-talks-with-eisenkots-yashar-party"
+        },
+        {
+          "name": "The Media Line",
+          "url": "https://themedialine.org/headlines/rabbi-lando-clears-way-for-united-torah-judaism-to-advance-coalition-talks-with-eisenkot/"
+        }
+      ],
+      "differs": "The New Arab says Rabbi Lando gave his instruction on 7 December; The Media Line says 8 December.",
+      "added": "2026-12-09"
     }
   ]
 }

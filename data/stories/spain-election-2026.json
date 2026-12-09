@@ -12,13 +12,13 @@
   "dek": "Pedro Sánchez called an early election after parliament rejected his housing plans. Polls put the conservative PP ahead, with the far-right Vox third.",
   "seoTitle": "Spain snap election 2026: timeline",
   "importance": 3,
-  "status": "PP–Vox talks under way; PP expects a government by January",
+  "status": "Feijóo open to a full coalition with Vox",
   "tone": "hot",
   "big": "184",
   "delta": "PP + Vox seats",
   "deltaTone": "neutral",
   "bigLabel": "Seats for the PP (132) and Vox (52) together after votes from abroad were added, per the provisional count reported by El Español on 4 December. 176 of 350 is a majority. Election-night figures from Reuters (99% counted) gave 187 (PP 135). The count is official only after provincial boards finish by 7 December.",
-  "updated": "2026-12-06",
+  "updated": "2026-12-09",
   "glance": {
     "what": "Spain votes on 29 November in a general election called early by Socialist (PSOE) prime minister Pedro Sánchez. He dissolved parliament on 5 October after it rejected two of his government's bills to protect renters from eviction, amid large protests over housing costs. Most polls put the conservative People's Party (PP), led by Alberto Núñez Feijóo, first and the far-right Vox, led by Santiago Abascal, third.",
     "why": "Spain is the European Union's fourth-largest economy. Some polls project that the PP and Vox together could win a majority, which could bring Vox into national government talks for the first time. Housing costs, corruption cases around the Socialists, and migration are the main campaign issues.",
@@ -50,7 +50,7 @@
       "text": "New Cortes due to convene (reported)"
     }
   ],
-  "next": "Talks between PP and Vox negotiators; the official count with votes from abroad finishes by 7 December; the new parliament meets on 23 December; an investiture vote is aimed for 15–20 January (Senate speaker).",
+  "next": "A PP–Vox programme deal, aimed for before 23 December when the new parliament meets; an investiture vote, which Feijóo says is unlikely before 6 January.",
   "links": [],
   "events": [
     {
@@ -430,6 +430,26 @@
         }
       ],
       "added": "2026-12-06"
+    },
+    {
+      "date": "2026-12-06",
+      "dateLabel": "6 Dec 2026",
+      "phase": "world",
+      "title": "Feijóo opens the door to a full coalition government with Vox",
+      "summary": "PP leader Alberto Núñez Feijóo said \"a well-founded and agreed coalition theoretically provides greater stability,\" opening the way for Vox to join a government, per Demócrata and EFE (via Infobae). He said a programme agreement must come first, before ministries are shared out, and that the talks would have \"discretion, but not opacity.\" The PP and Vox aim to agree a programme before the new parliament meets on 23 December. Feijóo said an investiture vote before 6 January would be difficult.",
+      "status": "Stated · Feijóo (PP)",
+      "sources": [
+        {
+          "name": "Demócrata",
+          "url": "https://www.democrata.es/en/politics/feijoo-opens-the-door-to-a-coalition-government-with-vox-and-finds-it-difficult-to-secure-an-investiture-before-reyes/",
+          "primary": true
+        },
+        {
+          "name": "Infobae (EFE)",
+          "url": "https://www.infobae.com/espana/2026/12/06/el-pp-y-vox-esperan-cerrar-un-acuerdo-programatico-antes-del-23-de-diciembre-como-primer-paso-para-acordar-un-gobierno-de-coalicion/"
+        }
+      ],
+      "added": "2026-12-09"
     }
   ]
 }

@@ -19,17 +19,17 @@
  "dek": "Musk runs Tesla and SpaceX, which now owns xAI and X. His year: a record share sale, a lost OpenAI case, merger talks and new lawsuits.",
  "seoTitle": "Elon Musk in 2026: timeline",
  "importance": 4,
- "status": "Re-elected to Tesla board · merger talks",
+ "status": "Tesla–SpaceX merger talks ended",
  "tone": "hot",
  "big": "$820bn",
  "delta": "▼ from $1.33tn peak (16 Jun)",
  "deltaTone": "neutral",
  "bigLabel": "Musk's net worth on the Bloomberg Billionaires Index, as reported on 26 Nov 2026. About $650 billion of it is SpaceX stock.",
- "updated": "2026-12-04",
+ "updated": "2026-12-09",
  "glance": {
   "what": "Elon Musk is chief executive of Tesla and of SpaceX, which bought his AI company xAI (and with it X, formerly Twitter) in February and listed on Nasdaq in June. The listing briefly made him the first person worth $1 trillion. Tesla and SpaceX have set up committees of independent directors to study merging the two companies.",
   "why": "His companies build rockets, satellite internet, electric cars and AI. He was the biggest known donor in the 2026 US midterm elections, and his decisions on Starlink have affected Ukraine's front line and the satellite internet market in India.",
-  "next": "Tesla's chair says merger talks with SpaceX are making progress but there is no agreement yet; CNBC reports the companies are aiming to agree terms before Christmas. A deal would need the backing of at least half of all Tesla shares. Musk has said he will appeal the OpenAI verdict, and lawsuits by New Mexico, Virginia and Oregon over Grok images are at an early stage."
+  "next": "Tesla and SpaceX ended their merger talks on 7 December after failing to agree on price, and both say they will carry on separately. Musk has said he will appeal the OpenAI verdict, and lawsuits over Grok continue, including a new copyright case from The New York Times."
  },
  "keyNumbers": [
   {
@@ -56,7 +56,7 @@
  ],
  "forYou": "If you own Tesla or SpaceX shares, or a fund that holds them, a merger of the two would need the backing of at least half of all Tesla shares, not just of the votes cast. US children with an active Trump Account are due two SpaceX shares under the November pledge; no date has been set.",
  "links": [],
- "next": "Tesla–SpaceX merger terms, which CNBC reports the companies want agreed before Christmas; Musk's planned OpenAI appeal; Grok lawsuits.",
+ "next": "Musk's planned OpenAI appeal; Grok lawsuits, including the New York Times copyright case; SpaceX's next Starship flight.",
  "upcoming": [],
  "events": [
   {
@@ -646,6 +646,47 @@
     }
    ],
    "added": "2026-12-04"
+  },
+  {
+   "date": "2026-12-07",
+   "dateLabel": "7 Dec 2026",
+   "phase": "market",
+   "title": "Tesla and SpaceX end merger talks over price; Tesla shares fall 10%",
+   "summary": "Tesla and SpaceX said on Monday they had ended talks on combining the two companies, in filings made before US markets opened. Tesla said the committees set up to negotiate \"have been unable to reach agreement on the terms,\" including the valuation. SpaceX said the companies \"were unable to reach agreement on price and other terms\" and that it \"will continue to focus on executing its stand-alone strategy and mission.\" Tesla shares closed down 10.4%, per Reuters and AP. Musk, who leads both companies, later posted on X: \"That Elon guy is really difficult to deal with\", per Teslarati. SpaceX shares rose 5.4% the next day, per Vista Partners.",
+   "status": "Confirmed · Tesla and SpaceX filings (via ABC News, Reuters)",
+   "numbers": [
+    {
+     "k": "Tesla shares, 7 Dec",
+     "v": "−10.4% (close)"
+    },
+    {
+     "k": "SpaceX shares, 8 Dec",
+     "v": "+5.4%"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Business/spacex-tesla-end-merger-discussions-sec-filing/story?id=138718160",
+     "primary": true
+    },
+    {
+     "name": "Reuters (via Investing.com)",
+     "url": "https://www.investing.com/news/stock-market-news/tesla-spacex-suddenly-end-megamerger-talks-over-valuation-deadlock-5073403"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/tesla-spacex-call-off-merger-discussions/"
+    },
+    {
+     "name": "Teslarati",
+     "url": "https://teslarati.com/elon-musk-hilariously-breaks-silence-tesla-spacex-merger-termination"
+    }
+   ],
+   "differs": "Reuters values Tesla at $1.62 trillion and SpaceX at $1.79 trillion; CBS rounds these to about $1.6 trillion and $1.8 trillion.",
+   "key": true,
+   "link": "us-markets-daily",
+   "added": "2026-12-09"
   }
  ]
 }

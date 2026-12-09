@@ -10,48 +10,48 @@
   "dek": "How the S&P 500, Dow and Nasdaq opened and closed each trading day, the gap at the open, and the reasons reporters gave. Dates are US dates; the close comes at 2:30 am IST.",
   "seoTitle": "S&P 500, Dow and Nasdaq today: open, close and gap, day by day",
   "importance": 4,
-  "status": "S&P 500 falls 1.47% as Nvidia slides and the US loses jobs",
+  "status": "S&P 500 up 0.48% ahead of the Fed's rate decision",
   "tone": "live",
-  "big": "7,297.07",
-  "delta": "▼ 1.47%",
-  "bigLabel": "S&P 500 close on Friday 4 Dec (US time), per AP and Reuters",
-  "updated": "2026-12-05",
+  "big": "7,257.08",
+  "delta": "▲ 0.48%",
+  "bigLabel": "S&P 500 close on Tuesday 8 Dec (US time), per Yahoo Finance and Vista Partners",
+  "updated": "2026-12-09",
   "market": {
     "index": "S&P 500",
     "second": "Dow and Nasdaq",
     "tz": "US time; closes 2:30 am IST"
   },
   "glance": {
-    "what": "The S&P 500 fell 1.47% to 7,297.07 on Friday 4 December, ending the week roughly where it started. Nvidia fell 7.81% after delaying its quarterly report and disclosing weaknesses in its financial controls, and a report on OpenAI's revenue hit other AI shares. US employers cut 6,000 jobs in November, and the 10-year Treasury yield fell to 5.01%.",
+    "what": "The S&P 500 rose 0.48% to 7,257.08 on Tuesday 8 December, after falling 1.02% on Monday when Tesla dropped 10.4% on the end of its merger talks with SpaceX. Software shares led Tuesday's rebound; chip shares, including Nvidia, are still under pressure after Nvidia delayed its quarterly report.",
     "why": "Doubts about AI spending, new US tariff proposals and expectations of a Fed rate rise in December are weighing on tech shares. Big US moves often set the tone for Indian markets the next trading day.",
-    "next": "The Fed meets on 8–9 December; traders expect a quarter-point rate rise, and bets on a larger one have nearly gone, per Reuters."
+    "next": "The Fed announces its rate decision on Wednesday 9 December (US time, early Thursday in India); traders expect a quarter-point rise. US consumer price data follow later in the week."
   },
   "keyNumbers": [
     {
-      "label": "S&P 500, 4 Dec",
-      "value": "7,297.07",
-      "note": "−1.47%",
+      "label": "S&P 500, 8 Dec",
+      "value": "7,257.08",
+      "note": "+0.48%",
       "hot": true
     },
     {
       "label": "Dow",
-      "value": "50,760.79",
-      "note": "−0.77%"
+      "value": "50,738.80",
+      "note": "+0.63%"
     },
     {
       "label": "Nasdaq",
-      "value": "24,186.78",
-      "note": "−2.37%"
+      "value": "24,026.11",
+      "note": "+0.84%"
     },
     {
       "label": "10-year yield",
-      "value": "5.01%",
-      "note": "AP"
+      "value": "≈ 5.00%",
+      "note": "Vista Partners"
     }
   ],
   "forYou": "Indian IT companies earn much of their money in the US, and foreign investors move money between the two markets, so a sharp Wall Street fall often shows up in Indian shares the next morning. This is information, not investment advice.",
   "upcoming": [],
-  "next": "Next session: Monday 7 December. The Fed meets on 8–9 December; after the jobs report, traders still expect a quarter-point rate rise, per Reuters.",
+  "next": "Next session: Wednesday 9 December, when the Fed announces its rate decision; traders expect a quarter-point rise, per Reuters and Yahoo Finance.",
   "links": [
     "india-markets-daily",
     "nvidia-huang-investigation",
@@ -992,6 +992,106 @@
       ],
       "link": "nvidia-huang-investigation",
       "added": "2026-12-05"
+    },
+    {
+      "date": "2026-12-07",
+      "dateLabel": "7 Dec 2026",
+      "phase": "market",
+      "title": "S&P 500 falls 1.02% as Tesla drops on ended SpaceX merger talks and Nvidia slides again",
+      "summary": "The S&P 500 fell 1.02% to 7,222.54 on Monday, per Reuters and AP. The Dow fell 0.67% to 50,420.61 and the Nasdaq fell 1.49% to 23,826.04. Tesla fell 10.4% after it and SpaceX said they had ended talks on a merger. Nvidia fell 5.7%, after delaying its quarterly report last week, and an index of chip shares fell close to 4%. \"Today we're getting certainly a double whammy,\" Mona Mahajan of Edward Jones told Reuters. Traders largely expect the Fed to raise rates by a quarter point on Wednesday, per LSEG data cited by Reuters. Monday was also the first day of 23-hour trading on Nasdaq and NYSE Arca, five days a week, per Vista Partners; normal hours are unchanged. No report gave the opening level.",
+      "status": "Market data · Reuters, AP, Zacks",
+      "numbers": [
+        {
+          "k": "S&P 500",
+          "v": "7,222.54 (−74.53, −1.02%)"
+        },
+        {
+          "k": "Dow",
+          "v": "50,420.61 (−340.18, −0.67%)"
+        },
+        {
+          "k": "Nasdaq",
+          "v": "23,826.04 (−360.74, −1.49%)"
+        },
+        {
+          "k": "Tesla",
+          "v": "−10.4%"
+        },
+        {
+          "k": "Nvidia",
+          "v": "−5.7%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html",
+          "primary": true
+        },
+        {
+          "name": "AP (via GSM Global News)",
+          "url": "https://gsmglobalnews.com/article/d20261207-sub11020-stocks1.html"
+        },
+        {
+          "name": "Zacks (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-8-132700991.html"
+        },
+        {
+          "name": "Vista Partners",
+          "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
+        }
+      ],
+      "differs": "The VIX 'fear index' is given as 23.96 (Reuters) and 23.29 (Vista Partners). US crude is given as $81.29 (Vista Partners) and $81.59 (STL.News).",
+      "link": "elon-musk-2026",
+      "added": "2026-12-09"
+    },
+    {
+      "date": "2026-12-08",
+      "dateLabel": "8 Dec 2026",
+      "phase": "market",
+      "title": "S&P 500 rises 0.48% as software shares rebound before the Fed decision",
+      "summary": "The S&P 500 rose 0.48% to 7,257.08 on Tuesday, per Yahoo Finance and Vista Partners. The Dow rose 0.63% to 50,738.80, ending three days of losses, and the Nasdaq rose 0.84% to 24,026.11. Software and cybersecurity shares recovered: Microsoft rose nearly 4% after proposing an AI safety framework to Congress, per The Motley Fool. Chip shares tried to recover but \"lost steam throughout the session\", per Yahoo Finance; Nvidia closed just below flat. The market \"overwhelmingly anticipates\" a quarter-point Fed rate rise on Wednesday, Yahoo Finance reported. The 10-year Treasury yield was about 5.00%. No report gave the opening level.",
+      "status": "Market data · Yahoo Finance, Vista Partners, The Motley Fool",
+      "numbers": [
+        {
+          "k": "S&P 500",
+          "v": "7,257.08 (+34.54, +0.48%)"
+        },
+        {
+          "k": "Dow",
+          "v": "50,738.80 (+318.19, +0.63%)"
+        },
+        {
+          "k": "Nasdaq",
+          "v": "24,026.11 (+200.07, +0.84%)"
+        },
+        {
+          "k": "10-year yield",
+          "v": "5.00%"
+        },
+        {
+          "k": "Microsoft",
+          "v": "+≈ 4%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html",
+          "primary": true
+        },
+        {
+          "name": "Vista Partners",
+          "url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
+        },
+        {
+          "name": "The Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-nasdaq-rebounds-as-microsoft-surges-4-and-ai-stocks-find-their-footing/"
+        }
+      ],
+      "differs": "The 10-year yield is given as 5.00% (Vista Partners) and 5.01% (The Motley Fool). The Motley Fool's article text rounds the S&P 500 to 7,253 (+0.43%); its own price data and the other reports give 7,257.08.",
+      "link": "nvidia-huang-investigation",
+      "added": "2026-12-09"
     }
   ]
 }

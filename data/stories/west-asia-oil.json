@@ -13,12 +13,12 @@
   "dek": "How the US–Iran conflict disrupted the world’s most important oil route, and why it matters so much to India.",
   "seoTitle": "Strait of Hormuz crisis 2026: oil and India",
   "importance": 4,
-  "status": "Houthi drone hits Riyadh tower; no injuries reported",
+  "status": "Drone hits Saudi gas facility; Brent at $90.75",
   "tone": "live",
-  "big": "$91.63",
-  "delta": "▼ 1.4% on 4 Dec",
-  "bigLabel": "Brent settlement price on 4 Dec, per Bloomberg (via Rigzone) and EnergyNow",
-  "updated": "2026-12-07",
+  "big": "$90.75",
+  "delta": "▲ 0.96% on 8 Dec",
+  "bigLabel": "Brent settlement price on 8 Dec, per Reuters (via The Circuitry) and Eurasia Business News",
+  "updated": "2026-12-09",
   "glance": {
     "what": "Since the war began, shipping through the Strait of Hormuz has been disrupted. Brent peaked near $118 in late October, then fell sharply in November as Qatar mediated talks between Iran and the US, before rebounding on fresh attacks.",
     "why": "India imports most of its crude oil, and a large share of its oil, LNG and almost all its LPG has passed through Hormuz. The government says it absorbed ₹43 of a needed ₹50-a-litre diesel increase.",
@@ -26,9 +26,9 @@
   },
   "keyNumbers": [
     {
-      "label": "Brent, 3 Dec",
-      "value": "≈ $93",
-      "note": "during trading, −2.2%",
+      "label": "Brent, 8 Dec",
+      "value": "$90.75",
+      "note": "settlement, +0.96%",
       "hot": true
     },
     {
@@ -1664,6 +1664,49 @@
         }
       ],
       "added": "2026-12-07"
+    },
+    {
+      "date": "2026-12-08",
+      "dateLabel": "8 Dec 2026",
+      "phase": "conflict",
+      "title": "Drone hits a Saudi gas facility, injuring four; Houthis name a Riyadh tower as a target",
+      "summary": "A drone hit the Al-Ahliya gas facility in Khamis Mushait, in Saudi Arabia's Asir province, injuring four people and starting a fire that was brought under control, per the Saudi-led coalition and the Saudi Press Agency citing an energy ministry official (via Reuters and Political.org). Operations were briefly halted. The Houthis made no immediate comment on the strike, but their spokesman Yahya Saree said Riyadh's Kingdom Tower \"has become a legitimate target for our forces\". Brent crude settled at $90.75 a barrel, up 0.96%, ending three days of falls, per Reuters (via The Circuitry) and Eurasia Business News.",
+      "status": "Confirmed · Saudi energy ministry (via Reuters); Stated · Houthis; Market data · Reuters",
+      "numbers": [
+        {
+          "k": "Brent, 8 Dec",
+          "v": "$90.75 (+0.96%)"
+        },
+        {
+          "k": "Brent, 7 Dec",
+          "v": "$89.89"
+        },
+        {
+          "k": "Injured",
+          "v": "4"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/articles/houthi-drone-hits-saudi-gas-195438634.html",
+          "primary": true
+        },
+        {
+          "name": "Political.org",
+          "url": "https://political.org/2026/12/08/houthi-drone-hits-saudi-gas-facility-in-khamis-mushait-as-group-names-riyadhs-kingdom-tower-a-target/"
+        },
+        {
+          "name": "The Circuitry (Reuters)",
+          "url": "https://thecircuitry.to/article/oil-rises-as-wti-settles-at-8229-and-brent-at-9075-mxf7uxcc"
+        },
+        {
+          "name": "Eurasia Business News",
+          "url": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-u-s-stocks-edge-higher-before-the-fed-as-teslas-slide-deepens-oil-price-at-82/"
+        }
+      ],
+      "key": true,
+      "added": "2026-12-09"
     }
   ],
   "deltaTone": "neutral"

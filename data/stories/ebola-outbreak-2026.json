@@ -9,13 +9,13 @@
  "dek": "An Ebola strain with no approved vaccine has spread across eastern Congo and into four other countries, and fighting is slowing the response.",
  "seoTitle": "Ebola outbreak in Congo 2026: timeline",
  "importance": 4,
- "status": "First volunteers vaccinated in Congo trial",
+ "status": "WHO warns of a surge as fighting spreads",
  "tone": "live",
- "big": "6,209",
- "delta": "deaths, 2 Dec (Congo data)",
+ "big": "6,388",
+ "delta": "deaths, 6 Dec (CDC)",
  "deltaTone": "bad",
- "bigLabel": "Ebola deaths in Congo counted by its public health institute as of 2 December, with 12,550 confirmed cases (Anadolu Agency). Counts may change.",
- "updated": "2026-12-05",
+ "bigLabel": "Confirmed Ebola deaths in all countries as of 6 December, with 12,871 confirmed cases, per the US CDC. Counts may change.",
+ "updated": "2026-12-09",
  "glance": {
   "what": "An outbreak of the Bundibugyo strain of Ebola, declared in May, has infected 12,021 confirmed people and killed 5,904 as of 24 November, per Congo's National Institute of Public Health. Almost all cases are in the Democratic Republic of the Congo, across 8 of its 26 provinces. Uganda, Kenya, Nigeria and France have also had cases. WHO has declared it a global health emergency.",
   "why": "Ebola spreads through contact with an infected person's body fluids and often kills. This strain has no approved vaccine or treatment. Fighting by armed groups in eastern Congo is hampering health workers, and travellers have carried the virus to other countries, which has led to airport screening and travel rules.",
@@ -23,15 +23,15 @@
  },
  "keyNumbers": [
   {
-   "label": "Confirmed cases, 28 Nov",
-   "value": "12,254",
-   "note": "Congo government",
+   "label": "Confirmed cases, 6 Dec",
+   "value": "12,871",
+   "note": "all countries, CDC",
    "hot": true
   },
   {
-   "label": "Deaths, 28 Nov",
-   "value": "6,025",
-   "note": "Congo government"
+   "label": "Deaths, 6 Dec",
+   "value": "6,388",
+   "note": "all countries, CDC"
   },
   {
    "label": "Congo provinces affected",
@@ -516,6 +516,50 @@
     }
    ],
    "added": "2026-12-05"
+  },
+  {
+   "date": "2026-12-08",
+   "dateLabel": "8 Dec 2026",
+   "phase": "world",
+   "title": "WHO warns the outbreak will worsen as fighting spreads; two supply workers killed",
+   "summary": "WHO said fighting in eastern Congo is making the outbreak harder to contain and expects it to get worse. Director-General Tedros said on 7 December the conflict makes containment \"nearly impossible\", and WHO's Ebola incident manager Catherine Smallwood said: \"What we expect to see is a surge in these areas that had previously come under control,\" referring to Ituri, per Al Jazeera and UN News. Two workers taking Ebola supplies to a treatment centre being built in Biakato were killed over the weekend; the attackers were not identified. About 450 to 480 new cases are being reported a week, 96% of them in North Kivu and Ituri, and more than 1,000 contacts of patients have been lost to follow-up. The US CDC counted 12,871 confirmed cases and 6,388 confirmed deaths across all countries as of 6 December.",
+   "status": "Stated · WHO; Official data · US CDC",
+   "numbers": [
+    {
+     "k": "Confirmed cases, all countries (6 Dec)",
+     "v": "12,871"
+    },
+    {
+     "k": "Confirmed deaths (6 Dec)",
+     "v": "6,388"
+    },
+    {
+     "k": "Congo cases / deaths",
+     "v": "12,840 / 6,384"
+    },
+    {
+     "k": "New cases a week",
+     "v": "≈ 450–480"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns",
+     "primary": true
+    },
+    {
+     "name": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1168959"
+    },
+    {
+     "name": "US CDC",
+     "url": "https://www.cdc.gov/ebola/situation-summary/index.html"
+    }
+   ],
+   "differs": "UN News says only 2 of 20 health facilities in Nizi still work; Al Jazeera says 18 facilities were shut entirely.",
+   "key": true,
+   "added": "2026-12-09"
   }
  ]
 }

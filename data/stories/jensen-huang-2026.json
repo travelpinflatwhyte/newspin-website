@@ -16,13 +16,13 @@
   "dek": "Nvidia's founder sold chips at record pace, then resigned over a spy report and affairs, returned 11 days later and testified to Congress under oath.",
   "seoTitle": "Jensen Huang in 2026: timeline",
   "importance": 3,
-  "status": "Nvidia CEO again · under congressional scrutiny",
+  "status": "Nvidia CEO · closed-door House testimony on 10 Dec",
   "tone": "hot",
   "big": "$133bn",
   "delta": "▼ $44bn since Nov",
   "deltaTone": "neutral",
   "bigLabel": "Huang's net worth in Forbes's 1 December ranking, down from about $177 billion in November (via IBTimes UK)",
-  "updated": "2026-12-05",
+  "updated": "2026-12-09",
   "glance": {
     "what": "Jensen Huang co-founded Nvidia in 1993 and runs it as president and chief executive. He resigned on 12 November after reports that a Megaspeed executive he had a close relationship with was passing information to Beijing, and after reports of two affairs. Nvidia's board reinstated him on 23 November.",
     "why": "Nvidia's sales and share price move global markets, and Huang has pushed to sell chips in China while saying it should not get the newest ones. In December he testified under oath to House and Senate committees, where he said Nvidia chips are being smuggled into China.",
@@ -63,12 +63,17 @@
     "elon-musk-2026",
     "sam-altman-2026"
   ],
-  "next": "Nvidia's delayed quarterly report, due by 9 December; the Nvidia board's investigation; possible subpoenas for Nvidia board members; further questions from Congress.",
+  "next": "Nvidia's delayed quarterly report, due by 9 December; Huang's closed-door House Intelligence Committee session on 10 December; the Nvidia board's investigation; possible subpoenas for Nvidia board members.",
   "upcoming": [
     {
       "date": "2026-12-09",
       "label": "9 Dec",
       "text": "Last day for Nvidia to file its delayed quarterly report within the SEC's five-day extension"
+    },
+    {
+      "date": "2026-12-10",
+      "label": "10 Dec",
+      "text": "More testimony to a closed-door House Intelligence Committee session (per CBS News, The National)"
     }
   ],
   "events": [
@@ -424,6 +429,27 @@
         }
       ],
       "added": "2026-12-05"
+    },
+    {
+      "date": "2026-12-08",
+      "dateLabel": "8 Dec 2026",
+      "phase": "law",
+      "title": "US prosecutors add charges against an executive accused of sending Nvidia-based servers to China",
+      "summary": "The Justice Department filed a new, expanded indictment in Manhattan federal court charging a Chinese executive with conspiring to divert servers containing Nvidia technology to China, per CBS News and The National. Prosecutors allege the executive \"primarily works with Megaspeed to finance its procurement of servers and co-ordinate the servers' shipments to China.\" The charges are conspiracy to break US export-control law, to smuggle goods and to defraud the US. CBS puts the orders in this filing at $500 million to $1.5 billion. The indictment does not name Nvidia or Jensen Huang, per The National. Megaspeed has denied wrongdoing, per CBS. Nvidia said: \"We are co-operating with the US government and law enforcement to aid its work on this matter.\" These are charges, not findings of guilt.",
+      "status": "Allegation · US Justice Department (indictment)",
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/",
+          "primary": true
+        },
+        {
+          "name": "The National",
+          "url": "https://thenationalnews.com/future/technology/2026/12/08/doj-nvidia-indictment-liaw-chang-shao"
+        }
+      ],
+      "key": true,
+      "added": "2026-12-09"
     }
   ]
 }

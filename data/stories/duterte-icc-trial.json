@@ -12,13 +12,13 @@
  "dek": "The former Philippine president faces crimes-against-humanity charges over drug-war killings. His ICC trial opened on 30 November 2026.",
  "seoTitle": "Duterte ICC trial: charges and timeline",
  "importance": 3,
- "status": "Third witness cross-examined; judge queries figures",
+ "status": "Fourth witness, a photojournalist, testifies",
  "tone": "hot",
  "big": "3",
  "delta": "counts of crimes against humanity",
  "deltaTone": "neutral",
  "bigLabel": "Counts Duterte faces at the ICC: murder and attempted murder as crimes against humanity, covering 2011 to 2019 (Coalition for the ICC, Human Rights Watch). He pleaded not guilty on 30 November.",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "glance": {
   "what": "Rodrigo Duterte, president of the Philippines from 2016 to 2022, was arrested in Manila in March 2025 on an International Criminal Court warrant and taken to The Hague. Judges confirmed three counts of crimes against humanity in April 2026, covering killings during his time as Davao City mayor and as president. His trial opened on 30 November 2026 and he pleaded not guilty.",
   "why": "Thousands of people were killed in his anti-drug campaign: more than 6,000 according to Philippine police, and up to 30,000 according to human rights groups (AP, Al Jazeera). It is the first ICC trial of a former Asian head of state, and a test of whether the court can try a former leader of a country that has left it.",
@@ -344,6 +344,22 @@
     }
    ],
    "added": "2026-12-08"
+  },
+  {
+   "date": "2026-12-08",
+   "dateLabel": "8 Dec 2026",
+   "phase": "law",
+   "title": "Fourth prosecution witness, a photojournalist, describes drug-war crime scenes",
+   "summary": "After the third witness finished, photojournalist Raffy Lerma took the stand as the fourth prosecution witness, per GMA News. Describing his first drug-war crime scene, he said: \"I heard people in my surroundings, they are cursing at the bodies.\" He told the court police reports became harder for journalists to get as criticism grew. His testimony continues on 9 December.",
+   "status": "Reported · GMA News",
+   "sources": [
+    {
+     "name": "GMA News",
+     "url": "https://www.gmanetwork.com/news/topstories/nation/1012061/rodrigo-duterte-icc-trial-dec-8-2026-third-prosecution-witness-concludes-testimony-fourth-takes-stand/story/",
+     "primary": true
+    }
+   ],
+   "added": "2026-12-09"
   }
  ]
 }

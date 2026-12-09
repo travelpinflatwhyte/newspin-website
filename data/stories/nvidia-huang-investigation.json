@@ -17,12 +17,12 @@
  "dek": "A report that Nvidia's founder was targeted by Chinese intelligence led to his resignation, a share slide, regulator inquiries and, 11 days later, his return.",
  "seoTitle": "Jensen Huang reinstated as Nvidia CEO: timeline",
  "importance": 4,
- "status": "Files late; flags weaknesses in its financial controls",
+ "status": "New charges in China server case; filing deadline 9 Dec",
  "tone": "hot",
  "big": "$138.81",
  "delta": "▼ 7.8% on 4 Dec",
  "bigLabel": "Nvidia share close on 4 Dec, per The Motley Fool (another source gives $138.54)",
- "updated": "2026-12-05",
+ "updated": "2026-12-09",
  "glance": {
   "what": "Nvidia's board unanimously reinstated Jensen Huang as CEO on 23 November, 11 days after he resigned. He left after The New York Times reported that US intelligence found he had a close relationship with a Megaspeed executive they concluded was working for Beijing, and a second relationship, with a senior Nvidia executive, was reported. Since then California's attorney general has subpoenaed Nvidia, Reuters and the Times have reported an SEC inquiry into its accounting, and the US has put Megaspeed and six other companies on its trade blacklist. Reuters reported on 25 November that the Justice Department never opened a formal investigation into Huang himself. The Washington Post reported that Pentagon leaders discussed using a wartime law as leverage on Nvidia's board; the Pentagon denies it. On 27 November Bloomberg reported that Nvidia Blackwell servers had turned up at a Shanghai data centre linked to Megaspeed; how they got there is not clear. On 1 December Huang told two House committees under oath that he did not believe he had passed on secrets, and Semafor reported that Trump is considering a government stake in Nvidia. Lawmakers said on 2 December that Huang had acknowledged chips were smuggled into China. On 3 December Huang apologised to the Senate Banking Committee, said computers with Nvidia chips are being smuggled into China, and faced doubts from senators of both parties.",
   "why": "Nvidia makes the chips behind most of the world's AI and is one of the most valuable companies on earth. The board says senior US officials told it Huang's return poses no national security risk, but it has not named them, and several investigations are still open.",
@@ -64,12 +64,17 @@
    "text": "Last day for Nvidia to file its delayed quarterly report within the SEC's five-day extension"
   },
   {
+   "date": "2026-12-10",
+   "label": "10 Dec",
+   "text": "Huang gives more testimony to a closed-door House Intelligence Committee session (per CBS News)"
+  },
+  {
    "date": "2026-12-17",
    "label": "17 Dec",
    "text": "Commerce Secretary Lutnick at a public Senate Banking Committee hearing (per CBS News)"
   }
  ],
- "next": "Nvidia's delayed quarterly report, due by 9 December; Lutnick's Senate Banking hearing on 17 December; possible subpoenas for Nvidia board members.",
+ "next": "Whether Nvidia files its delayed quarterly report by 9 December; Huang's closed-door House Intelligence Committee session on 10 December; Lutnick's Senate Banking hearing on 17 December.",
  "links": [
   "india-us-trade-deal",
   "apple-story"
@@ -1673,10 +1678,58 @@
     }
    ],
    "added": "2026-12-05"
+  },
+  {
+   "date": "2026-12-08",
+   "dateLabel": "8 Dec 2026",
+   "phase": "law",
+   "title": "US prosecutors add charges against an executive accused of sending Nvidia-based servers to China",
+   "summary": "The Justice Department filed a new, expanded indictment in Manhattan federal court charging a Chinese executive with conspiring to divert servers containing Nvidia technology to China, per CBS News and The National. Prosecutors allege the executive \"primarily works with Megaspeed to finance its procurement of servers and co-ordinate the servers' shipments to China.\" The charges are conspiracy to break US export-control law, to smuggle goods and to defraud the US. CBS puts the orders in this filing at $500 million to $1.5 billion. The indictment does not name Nvidia or Jensen Huang, per The National. Megaspeed has denied wrongdoing, per CBS. Nvidia said: \"We are co-operating with the US government and law enforcement to aid its work on this matter.\" These are charges, not findings of guilt.",
+   "status": "Allegation · US Justice Department (indictment)",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/",
+     "primary": true
+    },
+    {
+     "name": "The National",
+     "url": "https://thenationalnews.com/future/technology/2026/12/08/doj-nvidia-indictment-liaw-chang-shao"
+    }
+   ],
+   "key": true,
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-12-08",
+   "dateLabel": "8 Dec 2026",
+   "phase": "market",
+   "title": "Some Nvidia directors want more time before filing the late quarterly report, Semafor reports",
+   "summary": "Some Nvidia board members would rather take longer than file the delayed quarterly report by Wednesday 9 December, the last day of its extension, to \"fully address questions about its financial reporting and governance,\" Semafor reported, citing unnamed sources (via Yahoo Finance and StockAnalysis). The finance team still expects to file on Wednesday, the report said. Filing after the extension would make Nvidia's report legally late. Nvidia shares fell 5.7% on 7 December and closed just below flat on 8 December, per Reuters and Yahoo Finance.",
+   "status": "Reported · Semafor (unnamed sources)",
+   "numbers": [
+    {
+     "k": "Nvidia, 7 Dec",
+     "v": "−5.7%"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Semafor (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-directors-want-more-time-032745864.html",
+     "primary": true
+    },
+    {
+     "name": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/nvidia-directors-weigh-further-10-q-delay/"
+    }
+   ],
+   "link": "us-markets-daily",
+   "added": "2026-12-09"
   }
  ],
- "heroTitle": "Nvidia files its quarterly report late and admits weaknesses in its controls",
- "heroDek": "Nvidia said senior managers failed to report relationships as its rules require, tied to the investigation of Jensen Huang. It plans to file by 9 December. Its shares fell about 8%.",
- "heroAsOf": "2026-12-05",
+ "heroTitle": "Prosecutors widen the China server case as Nvidia's filing deadline arrives",
+ "heroDek": "A new indictment accuses an executive who worked with Megaspeed of sending Nvidia-based servers to China; it does not name Nvidia or Huang. Nvidia's late quarterly report is due by 9 December.",
+ "heroAsOf": "2026-12-09",
  "deltaTone": "neutral"
 }

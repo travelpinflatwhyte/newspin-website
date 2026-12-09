@@ -14,17 +14,17 @@
  "dek": "A plan to enlarge the Lok Sabha and assemblies by half and add seats for women failed in April. A revised version passed both Houses in December.",
  "seoTitle": "Delimitation bill 2026: Lok Sabha seats explained",
  "importance": 4,
- "status": "Passed by Parliament; first states approve it",
+ "status": "Six states approve; 14 needed",
  "tone": "hot",
  "big": "850",
  "delta": "proposed Lok Sabha maximum",
  "deltaTone": "neutral",
  "bigLabel": "Proposed maximum size of the Lok Sabha under the Constitution (132nd Amendment) Bill, up from the current limit of 550 (The Wire). The Lok Sabha has 543 seats now.",
- "updated": "2026-12-07",
+ "updated": "2026-12-09",
  "glance": {
   "what": "Parliament has passed bills that would raise every state's number of Lok Sabha and assembly seats by 50% and bring in seats reserved for women. The Lok Sabha voted 363 to 166 on 1 December and the Rajya Sabha 177 to 65 on 3 December, both above the two-thirds needed. A similar package failed on 17 April 2026, 298 to 230.",
   "why": "Delimitation decides how many MPs and MLAs each state gets and where constituency lines fall. Since 1976 each state's share of Lok Sabha seats has been frozen on 1971 population figures. Southern states, whose populations grew more slowly, have feared losing seats to northern states if seats were redrawn by today's population. Raising every state's seats by the same proportion keeps each state's share as it is. The bills would also bring in the one-third quota for women passed in 2023.",
-  "next": "At least half the state legislatures (14 of 28) must approve the constitutional amendment. Assam, Bihar and Manipur approved it on 7 December, and Madhya Pradesh and Andhra Pradesh were reported to have done so. Then the President must sign it, and a delimitation commission would redraw constituencies."
+  "next": "At least half the state legislatures (14 of 28) must approve the constitutional amendment. Six had done so by 8 December: Andhra Pradesh, Assam, Bihar, Madhya Pradesh, Manipur and Maharashtra. More states are due to vote from 9 to 11 December. Then the President must sign it, and a delimitation commission would redraw constituencies."
  },
  "keyNumbers": [
   {
@@ -64,20 +64,20 @@
   {
    "date": "2026-12-09",
    "label": "9 Dec",
-   "text": "Meghalaya's one-day special sitting; Chhattisgarh's resolution expected, per Daily Jagran"
+   "text": "Chhattisgarh, Rajasthan and Meghalaya expected to vote (ThePrint)"
   },
   {
    "date": "2026-12-10",
    "label": "10 Dec",
-   "text": "Odisha Assembly sitting; Gujarat special sitting, per Daily Jagran"
+   "text": "Gujarat, Odisha and West Bengal expected to vote (ThePrint)"
   },
   {
    "date": "2026-12-11",
    "label": "11 Dec",
-   "text": "Uttar Pradesh session likely to begin, per Daily Jagran"
+   "text": "Nagaland, Sikkim and Tripura expected to vote (ThePrint)"
   }
  ],
- "next": "Approval by at least 14 of the 28 state legislatures; more states sit between 9 and 12 December. Then the President's signature, and a delimitation commission to redraw the map. Kapil Sibal has said the bills will be challenged in court.",
+ "next": "Approval by at least 14 of the 28 state legislatures; six had approved by 8 December and more sit from 9 to 11 December. Then the President's signature, and a delimitation commission to redraw the map. Kapil Sibal has said the bills will be challenged in court.",
  "links": [],
  "events": [
   {
@@ -739,6 +739,37 @@
     }
    ],
    "added": "2026-12-07"
+  },
+  {
+   "date": "2026-12-08",
+   "dateLabel": "8 Dec 2026",
+   "phase": "policy",
+   "title": "Six states have now approved the amendment, with Maharashtra the latest",
+   "summary": "Maharashtra's Assembly approved the constitutional amendment by voice vote on 8 December, the sixth state to do so, per PTI (via ThePrint) and India TV. Congress and Shiv Sena (UBT) opposed it. On 7 December five states approved it: Andhra Pradesh (both Houses, unanimously), Assam, Bihar (Assembly and Council; the RJD opposed), Madhya Pradesh (by voice vote after a Congress walkout) and Manipur, per PTI. At least 14 of the 28 states must approve. Chief Minister Devendra Fadnavis said Congress and Shiv Sena (UBT) \"lost a historic opportunity to back the resolution.\"",
+   "status": "Reported · PTI (via ThePrint), India TV",
+   "numbers": [
+    {
+     "k": "States approved",
+     "v": "6 of 28 (14 needed)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ThePrint (PTI), 8 Dec",
+     "url": "https://theprint.in/india/maharashtra-assembly-passes-resolution-to-ratify-bill-linked-to-delimitation-and-womens-quota/3120913/",
+     "primary": true
+    },
+    {
+     "name": "ThePrint (PTI), 7 Dec",
+     "url": "https://theprint.in/india/five-states-ratify-delimitation-linked-womens-quota-amendment-more-in-line/3120158/"
+    },
+    {
+     "name": "India TV",
+     "url": "https://www.indiatvnews.com/maharashtra/maharashtra-assembly-ratifies-delimitation-linked-women-s-reservation-bill-becomes-sixth-state-to-back-it-2026-12-08-1061373"
+    }
+   ],
+   "differs": "Sitting dates differ: ThePrint lists Chhattisgarh, Rajasthan and Meghalaya on 9 December and Gujarat, Odisha and West Bengal on 10 December; Deccan Herald had Chhattisgarh on 7 December.",
+   "added": "2026-12-09"
   }
  ]
 }

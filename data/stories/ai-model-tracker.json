@@ -12,10 +12,10 @@
   "importance": 4,
   "status": "Updated with each release",
   "tone": "live",
-  "big": "48",
+  "big": "49",
   "delta": "releases tracked",
   "bigLabel": "Major model launches from the leading AI companies since January 2025",
-  "updated": "2026-12-05",
+  "updated": "2026-12-09",
   "glance": {
     "what": "Since January 2025, the leading labs have released a major model roughly every two weeks. OpenAI moved from GPT-4.5 to GPT-6, Anthropic from Claude 4 to Fable 5.2, Google from Gemini 3 to Gemini 4, Meta from Llama to Muse, and Chinese labs closed much of the gap with open models.",
     "why": "Each release changes which AI tools are best and cheapest for writing, coding, search and work. Launches often land within days of each other as companies compete.",
@@ -1156,6 +1156,27 @@
       ],
       "link": "china-ai-labs",
       "added": "2026-12-04"
+    },
+    {
+      "date": "2026-12-08",
+      "dateLabel": "8 Dec 2026",
+      "phase": "ai",
+      "title": "Google: Nano Banana 3",
+      "summary": "Google's new image model, which it calls \"our best and most precise image model yet.\" It edits single objects, splits images into layers, makes transparent backgrounds and SVG files, and upscales to 4K and 8K. Available worldwide in the Gemini app, Search, the paid Gemini API, Adobe and Figma.",
+      "status": "Released",
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "primary": true
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+        }
+      ],
+      "link": "google-gemini-2026",
+      "added": "2026-12-09"
     }
   ],
   "order": "desc"

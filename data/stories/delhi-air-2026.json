@@ -9,29 +9,28 @@
   "dek": "From a clean October day to Diwali smog, Stage III curbs and their lifting. How Delhi's air turned this season, and what the rules mean for you.",
   "seoTitle": "Delhi AQI and GRAP 2026: winter pollution timeline",
   "importance": 4,
-  "status": "Very poor · Stage II; 'poor' forecast Sun–Tue",
+  "status": "Moderate at 130, cleanest December day since 2015; 'poor' forecast",
   "tone": "hot",
-  "big": "314",
-  "delta": "very poor",
-  "bigLabel": "Delhi's 24-hour average AQI on 5 Dec (CPCB, via PTI), a third straight 'very poor' day after 310 on 3 Dec and 308 on 4 Dec. November's average of 299 was the lowest for the month since 2015.",
-  "updated": "2026-12-06",
+  "big": "130",
+  "delta": "▼ moderate",
+  "bigLabel": "Delhi's 24-hour average AQI on 8 Dec (CPCB, via PTI), the lowest December reading since 2015. It was 344 on 6 Dec and 194 on 7 Dec.",
+  "updated": "2026-12-09",
   "glance": {
     "what": "Delhi's air turned 'severe' on 13 November, with AQI at 403, then eased into the 'poor' band: 214 at 7 am on 18 November, 289 at 8:30 am on 19 November, 269 at 8 am on 20 November, the season's coldest morning so far, 278 on 21 November, with 25 of 57 stations 'very poor', 237 at 9 am on 22 November, a daily average of 227 on 24 November, 220 on 25 November, 224 on 26 November, 226 on 27 November and 293 for 28 November as a whole, the highest since 14 November, with 29 of 59 stations 'very poor'. On the morning of 29 November it reached 329 ('very poor'), with Chandni Chowk 'severe' at 428. Curbs moved from Stage I on 21 October to Stage III on 6 November; the air commission lifted Stage III on 17 November, leaving Stage I and II in force. Diwali brought the worst festival-day air since 2021.",
     "why": "Air in the 'very poor' and 'severe' bands harms everyone's lungs, especially children, older people and anyone with asthma or heart disease. Each GRAP stage adds limits on construction, vehicles and burning.",
-    "next": "Delhi's air was 'very poor' for three days in a row: 310 on 3 December, 308 on 4 December and 314 on 5 December. The official forecast expects 'poor' air from Sunday to Tuesday. Stage I and II curbs stay. The air commission wants Delhi and nearby states to cut pollution by 15–20% in 2027."
+    "next": "Delhi's air improved sharply to 'moderate' (130) on 8 December, the cleanest December day since 2015. The official forecast expects it to slip back to 'poor' from 9 December. Stage I and II curbs stay. Delhi's construction ban starts on 10 December."
   },
   "keyNumbers": [
     {
-      "label": "Daily AQI, 5 Dec",
-      "value": "314",
-      "note": "very poor; DTU 'severe' at 410",
+      "label": "Daily AQI, 8 Dec",
+      "value": "130",
+      "note": "moderate; lowest December reading since 2015",
       "hot": true
     },
     {
-      "label": "Daily AQI, 4 Dec",
-      "value": "308",
-      "note": "very poor; 35 of 57 stations 'very poor'",
-      "hot": false
+      "label": "Daily AQI, 7 Dec",
+      "value": "194",
+      "note": "poor (IANS)"
     },
     {
       "label": "November average",
@@ -42,16 +41,6 @@
       "label": "AQI, 13 Nov 6 am",
       "value": "403",
       "note": "first 'severe' of the season"
-    },
-    {
-      "label": "GRAP stage",
-      "value": "II",
-      "note": "Stage III lifted 17 Nov"
-    },
-    {
-      "label": "Diwali, 4 pm",
-      "value": "376",
-      "note": "worst since 2021"
     }
   ],
   "forYou": "Check the AQI before going out and limit outdoor exercise on 'very poor' and 'severe' days. Stage III is lifted, so Delhi-registered BS-III petrol and BS-IV diesel cars can drive again and Delhi schools are back to in-person classes. If your car is registered outside Delhi and is not BS-VI, it can still be turned back at the border until 31 January.",
@@ -67,7 +56,7 @@
       "text": "Entry curbs on non-BS-VI outside vehicles end"
     }
   ],
-  "next": "The official forecast expects pollution to ease from Monday, 7 December; whether GRAP restrictions change; Delhi's construction ban from 10 December; the fog season.",
+  "next": "The official forecast expects 'poor' air from 9 to 11 December, with light rain possible on 11 December; whether GRAP restrictions change; Delhi's construction ban from 10 December; the fog season.",
   "links": [
     "west-asia-oil"
   ],
@@ -1216,7 +1205,46 @@
         }
       ],
       "added": "2026-12-06"
+    },
+    {
+      "date": "2026-12-08",
+      "dateLabel": "8 Dec 2026",
+      "phase": "data",
+      "title": "Daily AQI falls to 130, 'moderate', the cleanest December day since 2015",
+      "summary": "Delhi's 24-hour average AQI was 130, in the 'moderate' band, on Tuesday 8 December, per PTI citing the Central Pollution Control Board (CPCB). PTI called it the lowest December reading since 2015; the previous low was 139 on 28 December 2024. Of 58 monitoring stations, 43 were 'moderate', 13 'satisfactory' and 2 'poor'. The air had already improved from 344 ('very poor') on 6 December to 194 ('poor') on 7 December, per IANS. The official early warning system forecasts 'poor' air from 9 to 11 December and light rain is possible on 11 December. Stage II curbs under GRAP remained in force on the morning of 8 December, per Business Standard.",
+      "status": "Official data · CPCB (via PTI, IANS)",
+      "numbers": [
+        {
+          "k": "Daily AQI, 8 Dec",
+          "v": "130 (moderate)"
+        },
+        {
+          "k": "Daily AQI, 7 Dec",
+          "v": "194 (poor)"
+        },
+        {
+          "k": "Daily AQI, 6 Dec",
+          "v": "344 (very poor)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Standard (PTI)",
+          "url": "https://www.business-standard.com/amp/india-news/delhi-sees-best-dec-air-quality-in-11-years-but-return-to-poor-aqi-looms-126120801057_1.html",
+          "primary": true
+        },
+        {
+          "name": "IANS (via SocialNews)",
+          "url": "https://www.socialnews.xyz/2026/12/07/delhis-aqi-improves-to-moderate-category-at-129-best-reading-since-nov-15/"
+        },
+        {
+          "name": "Business Standard (morning report)",
+          "url": "https://business-standard.com/amp/india-news/delhi-aqi-crosses-300-as-city-wakes-up-to-another-polluted-morning-126120800109_1.html"
+        }
+      ],
+      "differs": "The 8 December figure of 130 comes from PTI only. IANS gave 129 for the 24 hours to 9 pm on 7 December, which is not the official daily bulletin.",
+      "added": "2026-12-09"
     }
   ],
-  "deltaTone": "neutral"
+  "deltaTone": "good"
 }

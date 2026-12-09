@@ -1,0 +1,229 @@
+{
+ "slug": "nipah-telangana-2026",
+ "short": "Nipah",
+ "category": "Policy",
+ "regions": [
+  "India"
+ ],
+ "title": "Nipah virus in Telangana: the 2026 outbreak",
+ "dek": "A deadly virus carried by fruit bats has killed at least two people in Telangana, linked to palm toddy. Officials are tracing hundreds of contacts.",
+ "seoTitle": "Nipah virus Telangana 2026: timeline",
+ "importance": 3,
+ "tone": "hot",
+ "status": "2 confirmed deaths; more suspected; toddy banned in Jagtial",
+ "big": "452",
+ "delta": "contacts traced in Jagtial",
+ "deltaTone": "neutral",
+ "bigLabel": "People traced after contact with patients in Jagtial district, per its bulletin as of 8 pm on 8 December (via ANI). Two deaths are confirmed as Nipah; reports of further suspected deaths differ. Counts may change.",
+ "updated": "2026-12-09",
+ "glance": {
+  "what": "Nipah virus has killed two people in Telangana's Jagtial district, confirmed on 7 December, and officials are testing more suspected cases and deaths in Jagtial and Karimnagar. Officials link the infections to palm toddy, and Jagtial has banned tapping, selling and drinking it. A central outbreak team and a mobile lab are in the state.",
+  "why": "Nipah kills 40% to 75% of people it infects, per WHO, and there is no vaccine or specific treatment. It spreads from fruit bats, often through raw palm sap, and can pass between people, so tracing contacts early is how outbreaks are stopped.",
+  "next": "Test results for suspected patients in Jagtial and Karimnagar; a door-to-door health survey across Karimnagar district from 10 December (The Hans India); bat samples being collected. The toddy ban stays \"until further orders\"."
+ },
+ "keyNumbers": [
+  {
+   "label": "Confirmed Nipah deaths",
+   "value": "2",
+   "note": "Jagtial, 7 Dec",
+   "hot": true
+  },
+  {
+   "label": "Contacts traced",
+   "value": "452",
+   "note": "Jagtial, 8 Dec (ANI)"
+  },
+  {
+   "label": "Death rate",
+   "value": "40–75%",
+   "note": "WHO estimate"
+  },
+  {
+   "label": "Vaccine",
+   "value": "None",
+   "note": "approved (WHO)"
+  }
+ ],
+ "forYou": "In Telangana, the state asks people not to drink raw palm sap, neera or toddy, to avoid fruit that has fallen or been bitten, and to stay away from abandoned wells. The state helpline is 7330733166. WHO says carers and health workers are at higher risk because the virus can pass between people.",
+ "upcoming": [
+  {
+   "date": "2026-12-10",
+   "label": "10 Dec",
+   "text": "Door-to-door health survey begins across Karimnagar district (The Hans India)"
+  }
+ ],
+ "next": "Test results for suspected patients in Jagtial and Karimnagar; Karimnagar's door-to-door survey from 10 December; whether new cases appear beyond the toddy-linked cluster.",
+ "links": [
+  "ebola-outbreak-2026"
+ ],
+ "events": [
+  {
+   "date": "1998-01-01",
+   "dateLabel": "1998–99",
+   "phase": "data",
+   "title": "Nipah virus is first identified, in Malaysia",
+   "summary": "Nipah was first identified during an outbreak among pig farmers in Malaysia, per the World Health Organization. Fruit bats carry it naturally. People catch it from infected animals or from food contaminated by bats, such as raw date or palm sap, and it can also pass between people, especially to carers and health workers. WHO estimates it kills 40% to 75% of those infected. There is no approved vaccine or specific treatment; early supportive care improves survival. India's first outbreak was in 2001.",
+   "status": "Official data · WHO",
+   "sources": [
+    {
+     "name": "WHO fact sheet",
+     "url": "https://www.who.int/news-room/fact-sheets/detail/nipah-virus",
+     "primary": true
+    }
+   ],
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-01-28",
+   "dateLabel": "Jan 2026",
+   "phase": "data",
+   "title": "West Bengal has two confirmed Nipah cases earlier in 2026",
+   "summary": "Two suspected Nipah cases were found at AIIMS Kalyani in West Bengal in January, and the Centre sent its National Joint Outbreak Response Team, per All India Radio. On 28 January the National Centre for Disease Control said only two cases had been confirmed in West Bengal since December 2025, and all 196 of their contacts had tested negative.",
+   "status": "Official data · NCDC (via All India Radio)",
+   "sources": [
+    {
+     "name": "All India Radio, 28 Jan",
+     "url": "https://www.newsonair.gov.in/ncdc-confirms-only-two-nipah-virus-cases-reported-in-west-bengal-since-december",
+     "primary": true
+    },
+    {
+     "name": "All India Radio, Jan",
+     "url": "https://www.newsonair.gov.in/centre-deploys-national-joint-outbreak-response-team-in-west-bengal-after-suspected-nipah-cases/"
+    }
+   ],
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-12-02",
+   "dateLabel": "2 Dec 2026",
+   "phase": "policy",
+   "title": "Nipah cases confirmed in Telangana; the Centre activates its outbreak team",
+   "summary": "The first Nipah cases in Telangana's Jagtial district were confirmed on 2 December, and the Centre activated its National Joint Outbreak Response Team the same day, per the Health Ministry. The team brings together the National Centre for Disease Control, two Indian Council of Medical Research institutes including the National Institute of Virology in Pune, and the animal husbandry and environment ministries. Reuters, citing local media, reports it is the first Nipah outbreak recorded in Telangana.",
+   "status": "Confirmed · Union Health Ministry (PIB)",
+   "sources": [
+    {
+     "name": "PIB (Health Ministry)",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346644&reg=48&lang=2",
+     "primary": true
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/india-news/telangana-nipah-outbreak-centre-steps-up-surveillance-testing-efforts-126120800145_1.html"
+    },
+    {
+     "name": "The Tribune",
+     "url": "https://www.tribuneindia.com/news/india/centre-steps-up-response-to-nipah-cases-in-telangana-nadda-reviews-situation/"
+    }
+   ],
+   "key": true,
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-12-06",
+   "dateLabel": "6 Dec 2026",
+   "phase": "policy",
+   "title": "Telangana tells people to avoid raw palm sap and toddy",
+   "summary": "Telangana's Director of Public Health issued an advisory telling people to avoid raw palm sap, neera and toddy, fruit that has fallen or been bitten, and abandoned wells. \"The consumption of contaminated palm sap or toddy is noticed to be the primary source of infection,\" it said, per South First. A 10-member central team is in the state and a mobile high-security lab (BSL-3) has been set up near Hyderabad, per South First and Telangana Today. Union Health Minister J P Nadda spoke to the Chief Minister the same day.",
+   "status": "Stated · Telangana Directorate of Public Health",
+   "sources": [
+    {
+     "name": "South First (advisory)",
+     "url": "https://thesouthfirst.com/telangana/telangana-issues-nipah-virus-advisory-in-jagtial-after-illnesses-linked-to-palm-toddy-consumption/",
+     "primary": true
+    },
+    {
+     "name": "Telangana Today",
+     "url": "https://telanganatoday.com/telangana-on-high-alert-after-nipah-case-centre-deploys-outbreak-response-team"
+    },
+    {
+     "name": "PIB (Health Ministry)",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346644&reg=48&lang=2"
+    }
+   ],
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-12-07",
+   "dateLabel": "7 Dec 2026",
+   "phase": "policy",
+   "title": "Two Nipah deaths confirmed; Jagtial bans toddy and the Health Minister reviews the response",
+   "summary": "Telangana confirmed two Nipah cases, both of whom died, in Jagtial district, per South First and ANI. The district suspended climbing palm trees for sap, tapping, selling and drinking toddy \"until further orders\". About 350 people who drank toddy between 15 and 20 November are being tracked, the district collector said; a preliminary central team inquiry links the infections to toddy near Oddelingapur village. Union Health Minister J P Nadda chaired a review and directed \"technical, logistical and public health assistance\", per the Health Ministry. The state set up six committees and a 24-hour control room.",
+   "status": "Confirmed · Telangana government, Union Health Ministry",
+   "numbers": [
+    {
+     "k": "Confirmed Nipah deaths",
+     "v": "2"
+    },
+    {
+     "k": "Toddy drinkers tracked",
+     "v": "≈ 350"
+    }
+   ],
+   "sources": [
+    {
+     "name": "South First",
+     "url": "https://thesouthfirst.com/health/two-confirmed-nipah-deaths-in-telanganas-jagtial-toddy-sales-halted-350-people-under-surveillance/",
+     "primary": true
+    },
+    {
+     "name": "PIB (Health Ministry)",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346644&reg=48&lang=2"
+    },
+    {
+     "name": "ANI (via WebIndia123)",
+     "url": "https://news.webindia123.com/news/Articles/India/20261209/4530186.html"
+    }
+   ],
+   "key": true,
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-12-08",
+   "dateLabel": "8 Dec 2026",
+   "phase": "data",
+   "title": "Suspected deaths rise and more than 450 contacts are traced",
+   "summary": "Health officials are investigating more suspected Nipah deaths in Jagtial and neighbouring Karimnagar district. \"The consumption of palm toddy could be a possible reason in all these cases,\" Telangana's Health Commissioner told Reuters, which reports two more men tested positive and are being treated. Jagtial's district bulletin, as of 8 pm on 8 December, counted 452 contacts traced, 30 people in isolation centres and 421 isolating at home, per ANI. In Karimnagar, 12 suspected patients were moved to the district hospital's isolation ward, with test results pending, per ANI and IANS. Counts are changing day to day.",
+   "status": "Official data · Jagtial district (via ANI); Stated · Telangana Health Commissioner (via Reuters); suspected cases not confirmed",
+   "numbers": [
+    {
+     "k": "Contacts traced (Jagtial)",
+     "v": "452"
+    },
+    {
+     "k": "In isolation centres",
+     "v": "30"
+    },
+    {
+     "k": "Home isolation",
+     "v": "421"
+    },
+    {
+     "k": "Suspected patients, Karimnagar",
+     "v": "12"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ANI (via WebIndia123)",
+     "url": "https://news.webindia123.com/news/Articles/India/20261209/4530186.html",
+     "primary": true
+    },
+    {
+     "name": "Reuters (via The Daily Star)",
+     "url": "https://www.thedailystar.net/news/world/india/news/two-die-nipah-southern-india-4356226"
+    },
+    {
+     "name": "IANS (via Morung Express)",
+     "url": "https://www.morungexpress.com/nipah-virus-four-suspected-deaths-push-telangana-toll-to-six"
+    },
+    {
+     "name": "Daijiworld",
+     "url": "https://daijiworld.com/news/newsDisplay?newsID=1337471"
+    }
+   ],
+   "differs": "Death counts differ. The Jagtial bulletin (ANI) and Reuters give four deaths, two of them confirmed as Nipah. IANS and Daijiworld give six: two confirmed and two suspected in Jagtial, and two suspected in Karimnagar. IANS also gives higher contact figures (564 traced, 75 in isolation centres).",
+   "key": true,
+   "added": "2026-12-09"
+  }
+ ]
+}

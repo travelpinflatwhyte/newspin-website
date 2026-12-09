@@ -10,12 +10,12 @@
   "dek": "New models, money, lawsuits and leadership changes at OpenAI, Anthropic, Google, Meta, Nvidia and others. The AI news worth knowing, updated with each refresh.",
   "seoTitle": "AI news this week: timeline of key developments",
   "importance": 4,
-  "status": "Anthropic and OpenAI say encryption flaws are no immediate threat",
+  "status": "Anthropic bans Claude from encryption-breaking research",
   "tone": "live",
   "big": "5",
   "delta": "AI firms sued",
   "bigLabel": "Companies named in a lawsuit filed on 12 Nov that asks a court to freeze advanced AI development",
-  "updated": "2026-12-06",
+  "updated": "2026-12-09",
   "glance": {
     "what": "In the past two weeks OpenAI, Google, Meta, Anthropic, Alibaba, Zhipu and Microsoft released new models. Nvidia forced out its founder, reported doubled sales, then brought Jensen Huang back, and the US blacklisted Megaspeed, the firm at the centre of the reports. Anthropic listed on Nasdaq, dipped below its IPO price, then rose to a record on 3 December. Nonprofits asked a court to freeze frontier AI, and California sued OpenAI over AI safety. Anthropic and OpenAI have both posted AI-made maths proofs that outside mathematicians have not yet checked. Axios reported that some staff at both firms doubt some unreleased models can be released safely; Dario Amodei called a related Axios claim about him \"absurd\". The FCC approved SpaceX's plan for up to a million AI computing satellites, and Reuters reported that US limits are delaying Chinese models. Amazon released its first open-weight model, Ergo, and the FT reported that OpenAI is struggling to raise $20 billion. On 2 December US security agencies urged a faster move to quantum-safe encryption after AI firms disclosed new findings.",
     "why": "AI is now in phones, offices and government services. Who builds it, who pays for it and what rules apply decide what you can use, what it costs and how safe it is.",
@@ -46,7 +46,7 @@
   ],
   "forYou": "Most of this week's launches need nothing from you. Free AI video tools and new models bring a wave of scam apps and fake 'premium' offers, so download only from official app stores and company sites.",
   "upcoming": [],
-  "next": "Nvidia's delayed quarterly report, due by 9 December; how AI shares trade after the sell-off; Anthropic joins the Nasdaq-100 on 21 December.",
+  "next": "Nvidia's delayed quarterly report, due by 9 December; the Fed's rate decision on 9 December; Anthropic joins the Nasdaq-100 on 21 December.",
   "links": [
     "ai-model-tracker",
     "openai-2026",
@@ -1278,6 +1278,70 @@
       ],
       "added": "2026-12-06",
       "link": "anthropic-2026"
+    },
+    {
+      "date": "2026-12-07",
+      "dateLabel": "7 Dec 2026",
+      "phase": "law",
+      "title": "The New York Times sues SpaceX's AI unit over Grok",
+      "summary": "The New York Times sued SpaceX Super Intelligence, the SpaceX unit that runs the Grok chatbot, in a federal court in California, per Bloomberg and StockAnalysis. The Times alleges its articles were used without permission to train Grok and that Grok repeats them to users. A Times spokesman said \"we object to SpaceXSI's unlicensed and unlawful use of Times content.\" The company did not reply to requests for comment. These are allegations; no court has ruled.",
+      "status": "Allegation · The New York Times (lawsuit)",
+      "sources": [
+        {
+          "name": "Bloomberg (via Claims Journal)",
+          "url": "https://www.claimsjournal.com/news/national/2026/12/08/341704.htm",
+          "primary": true
+        },
+        {
+          "name": "StockAnalysis (citing Reuters)",
+          "url": "https://stockanalysis.com/news/nyt-sues-spacexsi-grok-copyright/"
+        }
+      ],
+      "differs": "Bloomberg says the suit was filed on 7 December; StockAnalysis says it was filed on 8 December with a complaint dated 7 December. StockAnalysis, citing Reuters, says it seeks billions of dollars; Bloomberg gives no amount.",
+      "link": "xai-grok-2026",
+      "added": "2026-12-09"
+    },
+    {
+      "date": "2026-12-08",
+      "dateLabel": "8 Dec 2026",
+      "phase": "policy",
+      "title": "Anthropic bars using Claude to find new ways to break widely used encryption",
+      "summary": "Anthropic changed its usage policy to ban \"using Claude to develop novel or improved methods to break widely used cryptography,\" or to solve the maths problems that such encryption relies on, per TechCrunch and AP. It said the change responds to \"the accelerating mathematical capabilities of advanced models.\" The rule took effect at once and covers all users, including those in its programme for vetted security researchers, per TechCrunch. Anthropic warned it may block \"some non-violative work\", including some maths research. The same day Microsoft president Brad Smith wrote that it is \"imperative that governments and countries put dangerous AI capabilities off limits,\" AP reported.",
+      "status": "Confirmed · Anthropic (via TechCrunch, AP)",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+          "primary": true
+        },
+        {
+          "name": "AP (via KSAT)",
+          "url": "https://www.ksat.com/business/2026/12/08/anthropic-restricts-claudes-cryptography-work-as-concerns-mount-over-ais-rapid-development/"
+        }
+      ],
+      "key": true,
+      "added": "2026-12-09"
+    },
+    {
+      "date": "2026-12-08",
+      "dateLabel": "8 Dec 2026",
+      "phase": "tech",
+      "title": "Google releases Nano Banana 3, an image model that edits pictures in layers",
+      "summary": "Google released Nano Banana 3, which it calls \"our best and most precise image model yet.\" It lets users edit single objects by tapping, doodling or typing, split pictures into layers, make transparent backgrounds and export SVG files, per Google and TechCrunch. It is rolling out worldwide in the Gemini app and Search, to paying developers, and in Adobe and Figma. Every image carries Google's SynthID watermark and C2PA content labels, which mark it as AI-made.",
+      "status": "Confirmed · Google",
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "primary": true
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+        }
+      ],
+      "link": "google-gemini-2026",
+      "added": "2026-12-09"
     }
   ]
 }

@@ -17,7 +17,7 @@
  "dek": "Elon Musk's AI company shipped Grok 3 to Grok 4.7, merged into SpaceX and bought Cursor. Grok 5 has slipped past every promised date.",
  "seoTitle": "xAI Grok timeline 2025–2026: Grok 4.7, SpaceX, Grok 5",
  "importance": 3,
- "status": "New Mexico sues Musk and xAI over Grok images",
+ "status": "New York Times sues over Grok",
  "tone": "wait",
  "big": "Grok 4.7",
  "delta": "latest model",
@@ -25,7 +25,7 @@
  "glance": {
   "what": "xAI released Grok 3 in February 2025 and Grok 4 in July 2025, then a run of Grok 4.x models through 2026. SpaceX acquired xAI in February 2026, and the company now uses SpaceX branding.",
   "why": "Grok is built into X and Tesla products, and xAI's huge Colossus computers make it one of the few labs able to train the largest models.",
-  "next": "Grok 5: xAI said in January it was in training; SpaceX has pointed to before the end of 2026. Cursor users must switch to the new Grok Build name in their tools by 7 December. Virginia and Oregon's lawsuits over Grok deepfakes are at an early stage. SpaceX's Starmind computing satellites, approved by the FCC on 25 November, must start operating by 2033."
+  "next": "Grok 5: xAI said in January it was in training; SpaceX has pointed to before the end of 2026. The New York Times copyright suit and state lawsuits over Grok deepfakes are at an early stage. Tesla and SpaceX ended their merger talks on 7 December."
  },
  "keyNumbers": [
   {
@@ -474,7 +474,50 @@
    ],
    "added": "2026-12-03",
    "link": "openai-2026"
+  },
+  {
+   "date": "2026-12-07",
+   "dateLabel": "7 Dec 2026",
+   "phase": "law",
+   "title": "The New York Times sues SpaceX's AI unit for copyright infringement over Grok",
+   "summary": "The New York Times sued SpaceX Super Intelligence (SpaceXSI), the SpaceX unit that runs Grok, in the US District Court for the Northern District of California, per Bloomberg and StockAnalysis. The Times alleges its articles were used without permission to train Grok and that Grok recites them back to users. Times spokesman Graham James said \"we object to SpaceXSI's unlicensed and unlawful use of Times content.\" SpaceXSI did not reply to requests for comment. These are allegations; no court has ruled.",
+   "status": "Allegation · The New York Times (lawsuit)",
+   "sources": [
+    {
+     "name": "Bloomberg (via Claims Journal)",
+     "url": "https://www.claimsjournal.com/news/national/2026/12/08/341704.htm",
+     "primary": true
+    },
+    {
+     "name": "StockAnalysis (citing Reuters)",
+     "url": "https://stockanalysis.com/news/nyt-sues-spacexsi-grok-copyright/"
+    }
+   ],
+   "differs": "Bloomberg says the suit was filed on 7 December; StockAnalysis says it was filed on 8 December with a complaint dated 7 December. StockAnalysis, citing Reuters, says it seeks billions of dollars; Bloomberg gives no amount.",
+   "key": true,
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-12-07",
+   "dateLabel": "7 Dec 2026",
+   "phase": "tech",
+   "title": "Tesla and SpaceX, which owns xAI, end their merger talks",
+   "summary": "Tesla and SpaceX said they had ended talks on merging after failing to agree on price and other terms, per filings reported by ABC News and Reuters. xAI, the maker of Grok, is part of SpaceX. SpaceX said it will continue with its \"stand-alone strategy\". Tesla shares closed down 10.4%.",
+   "status": "Confirmed · Tesla and SpaceX filings (via ABC News, Reuters)",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Business/spacex-tesla-end-merger-discussions-sec-filing/story?id=138718160",
+     "primary": true
+    },
+    {
+     "name": "Reuters (via Investing.com)",
+     "url": "https://www.investing.com/news/stock-market-news/tesla-spacex-suddenly-end-megamerger-talks-over-valuation-deadlock-5073403"
+    }
+   ],
+   "link": "elon-musk-2026",
+   "added": "2026-12-09"
   }
  ],
- "updated": "2026-12-03"
+ "updated": "2026-12-09"
 }

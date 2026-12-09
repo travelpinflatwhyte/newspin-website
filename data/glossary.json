@@ -335,6 +335,17 @@
       "term": "KYC",
       "case": true,
       "def": "Short for 'know your customer': identity checks a company must run on a customer, such as verifying an ID document and address, before giving them service."
+    },
+    {
+      "term": "Nipah",
+      "def": "A virus carried by fruit bats that can cause severe brain swelling. People catch it from infected animals, contaminated food such as raw palm sap, or close contact with patients."
+    },
+    {
+      "term": "toddy",
+      "also": [
+        "neera"
+      ],
+      "def": "Sap tapped from palm trees. Neera is the fresh, unfermented sap; toddy is the fermented, mildly alcoholic drink made from it."
     }
   ]
 }

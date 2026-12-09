@@ -12,16 +12,16 @@
  "dek": "How one of India's oldest budget airlines came to cancel one in five flights, what it owes, and how it plans to raise up to ₹5,500 crore.",
  "seoTitle": "SpiceJet crisis 2026: cancellations, dues, fundraising",
  "importance": 3,
- "status": "Scheduled flights paused 5–10 Dec; restart planned 11 Dec",
+ "status": "Auditor resigns; government deadline 10 Dec",
  "tone": "hot",
  "big": "6 days",
  "delta": "scheduled flights paused, 5–10 Dec",
  "bigLabel": "SpiceJet says it will run no scheduled flights from 5 to 10 December and restart on 11 December on a revised schedule; charter flights continue. It had flown two scheduled flights on 4 December and none on 3 December, PTI reports.",
- "updated": "2026-12-07",
+ "updated": "2026-12-09",
  "glance": {
   "what": "SpiceJet has paused all its scheduled flights from 5 to 10 December and says it will restart on 11 December with a smaller schedule, adding flights gradually; it keeps flying charters. It had run almost no scheduled flights since 2 December. The airline says it is in talks with investors; none of the up to ₹5,500 crore its board approved on 18 November has been raised. It is reported to be flying about six aircraft, and the DGCA had already capped it at 20 flights a day, down from 66.",
   "why": "Passengers face last-minute cancellations, long delays and slow refunds. The aviation minister said in September that the regulator was reviewing SpiceJet's operations and finances.",
-  "next": "SpiceJet ran no scheduled flights from the afternoon of 2 December through the morning of 4 December, according to reports citing industry and airport sources, though it kept selling tickets; it has not said when flights will restart. The DGCA had already capped it at 20 flights a day, down from 66. None of the ₹5,500 crore approved by its board on 18 November has been raised, Business Standard reports. Its board is reported to meet on 5 December on its audited 2025–26 results; the BSE will suspend trading in its shares from 10 December unless it files overdue results by 7 December."
+  "next": "The government has given SpiceJet until 10 December to restructure and set up a cell to handle refunds. Its auditor resigned on 5 December. SpiceJet plans to restart scheduled flights on 11 December and says it hopes to raise about ₹250 crore this week."
  },
  "keyNumbers": [
   {
@@ -61,6 +61,11 @@
   {
    "date": "2026-12-10",
    "label": "10 Dec",
+   "text": "Government's deadline for SpiceJet to restructure (civil aviation minister)"
+  },
+  {
+   "date": "2026-12-10",
+   "label": "10 Dec",
    "text": "BSE to suspend trading in SpiceJet shares if the results are not filed"
   },
   {
@@ -69,7 +74,7 @@
    "text": "SpiceJet plans to restart scheduled flights on a revised schedule"
   }
  ],
- "next": "Whether SpiceJet's June-quarter results are filed in time to avoid a BSE trading suspension from 10 December; its planned restart on 11 December on a revised schedule; talks with investors on the ₹5,500 crore fundraise, which its auditor says its survival depends on.",
+ "next": "The government's 10 December deadline for SpiceJet to restructure; whether its June-quarter results are filed in time to avoid a BSE trading suspension from 10 December; its planned restart on 11 December; whether it raises about ₹250 crore this week.",
  "links": [
   "india-flying-winter-2026",
   "airfares-jet-fuel-2026"
@@ -841,6 +846,66 @@
    ],
    "differs": "Headlines give the yearly loss as ₹1,843 crore (SpiceJet alone, Business Standard) or ₹1,810 crore (the group including subsidiaries); both figures are in the filing.",
    "added": "2026-12-07"
+  },
+  {
+   "date": "2026-12-07",
+   "dateLabel": "7 Dec 2026",
+   "phase": "market",
+   "title": "SpiceJet's auditor resigns, citing delays in getting information",
+   "summary": "SpiceJet's statutory auditor, Kalyaniwalla & Mistry, resigned, the airline disclosed on 7 December. The auditor's letter, dated 5 December and accepted by the board that day, cites \"recurring and significant delays in receipt of information, explanations and supporting documentation\" and a \"persistent inability to obtain sufficient appropriate audit evidence,\" per Business Standard and The Daily Guardian. SpiceJet said it is in talks with an accountancy firm to appoint a new auditor.",
+   "status": "Confirmed · SpiceJet stock exchange filing (via Business Standard)",
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/industry/aviation/resigned-after-persistent-delays-in-getting-info-from-spicejet-auditor-126120701081_1.html",
+     "primary": true
+    },
+    {
+     "name": "The Daily Guardian",
+     "url": "https://thedailyguardian.com/national/spicejet-crisis-deepens-auditor-resigns-after-flagging-unverifiable-transactions-781624/"
+    }
+   ],
+   "key": true,
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-12-08",
+   "dateLabel": "8 Dec 2026",
+   "phase": "policy",
+   "title": "Government gives SpiceJet until 10 December to restructure and sets up a refund cell",
+   "summary": "Civil Aviation Minister Ram Mohan Naidu said the government has given SpiceJet until 10 December to reorganise. \"We have given SpiceJet some time, as requested, to reorganise and revamp amid financial stress,\" he said, adding: \"Protecting passenger interest is our priority.\" The ministry is setting up a special cell to handle cancellations and refunds, per Nation Press and the Free Press Journal. SpiceJet told the stock exchange its problems are \"primarily attributable to its prevailing financial constraints\", per IANS, and its shares fell about 5%. It aims to raise about ₹250 crore from a prospective investor by the end of the week, per the Economic Times (via NewsBytes) and Nation Press.",
+   "status": "Stated · Civil aviation minister; Stated · SpiceJet; Reported · Economic Times, Nation Press",
+   "numbers": [
+    {
+     "k": "Restructuring deadline",
+     "v": "10 Dec"
+    },
+    {
+     "k": "Funds sought this week",
+     "v": "≈ ₹250 crore"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nation Press",
+     "url": "https://www.nationpress.com/national/spicejet-gets-dec-10-deadline-to-restructure",
+     "primary": true
+    },
+    {
+     "name": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/business/spicejet-gets-until-december-10-to-revamp-operations-ministry-sets-up-refund-cell"
+    },
+    {
+     "name": "IANS (via SocialNews)",
+     "url": "https://www.socialnews.xyz/2026/12/08/spicejet-blames-financial-constraints-for-operational-issues-shares-slip-5-pc/"
+    },
+    {
+     "name": "NewsBytes (citing Economic Times)",
+     "url": "https://www.newsbytesapp.com/news/business/spicejet-seeks-around-250cr-funding-amid-financial-challenges/story"
+    }
+   ],
+   "key": true,
+   "added": "2026-12-09"
   }
  ],
  "deltaTone": "bad"

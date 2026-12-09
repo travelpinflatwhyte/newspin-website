@@ -16,7 +16,7 @@
   "dek": "From Claude 4 to the Mythos-class models, a pause under US export controls, and a Nasdaq listing on 19 November 2026.",
   "seoTitle": "Anthropic timeline 2025–2026: Claude models, IPO",
   "importance": 4,
-  "status": "Confirmed for the Nasdaq-100 on 21 December",
+  "status": "Bans using Claude to find new ways to break encryption",
   "tone": "hot",
   "big": "≈ $121",
   "delta": "▲ ≈ 8% on 3 Dec",
@@ -1269,7 +1269,28 @@
         }
       ],
       "added": "2026-12-06"
+    },
+    {
+      "date": "2026-12-08",
+      "dateLabel": "8 Dec 2026",
+      "phase": "policy",
+      "title": "Anthropic bars using Claude to find new ways to break widely used encryption",
+      "summary": "Anthropic changed its usage policy to ban \"using Claude to develop novel or improved methods to break widely used cryptography,\" or to solve the maths problems that such encryption relies on, per TechCrunch and AP. It said the change responds to \"the accelerating mathematical capabilities of advanced models.\" The rule took effect at once and covers all users, including those in its programme for vetted security researchers, per TechCrunch. Anthropic warned it may block \"some non-violative work\", including some maths research. The same day Microsoft president Brad Smith wrote that it is \"imperative that governments and countries put dangerous AI capabilities off limits,\" AP reported.",
+      "status": "Confirmed · Anthropic (via TechCrunch, AP)",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+          "primary": true
+        },
+        {
+          "name": "AP (via KSAT)",
+          "url": "https://www.ksat.com/business/2026/12/08/anthropic-restricts-claudes-cryptography-work-as-concerns-mount-over-ais-rapid-development/"
+        }
+      ],
+      "key": true,
+      "added": "2026-12-09"
     }
   ],
-  "updated": "2026-12-06"
+  "updated": "2026-12-09"
 }

@@ -13,7 +13,7 @@
   "dek": "Google went from Gemini 3 to three Gemini 4 models in under a year, while pushing AI into Search, Android and free video tools.",
   "seoTitle": "Google Gemini timeline 2025–2026: Gemini 3 to 4",
   "importance": 4,
-  "status": "DeepMind claims a maths proof found with Gemini 4",
+  "status": "Nano Banana 3 image model released",
   "tone": "live",
   "big": "Gemini 4",
   "delta": "Argon, Carbon, Hydrogen, Neon",
@@ -516,7 +516,28 @@
         }
       ],
       "added": "2026-12-05"
+    },
+    {
+      "date": "2026-12-08",
+      "dateLabel": "8 Dec 2026",
+      "phase": "ai",
+      "title": "Google releases Nano Banana 3, its new image model",
+      "summary": "Google released Nano Banana 3, which it calls \"our best and most precise image model yet.\" Users can edit single objects by tapping, doodling or typing, split pictures into layers, make transparent backgrounds, export SVG files and recolour by exact colour code. It makes images at 1K and 2K resolution and can upscale them to 4K and 8K. It is rolling out worldwide in the Gemini app, Search and Gemini Notebook for everyone, in Docs and Slides for AI Pro and Ultra subscribers, in the paid Gemini API and AI Studio, and in Adobe and Figma. All images carry Google's SynthID watermark and C2PA content labels. TechCrunch reports users have made more than 50 billion images with Nano Banana models.",
+      "status": "Confirmed · Google",
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "primary": true
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+        }
+      ],
+      "link": "ai-model-tracker",
+      "added": "2026-12-09"
     }
   ],
-  "updated": "2026-12-05"
+  "updated": "2026-12-09"
 }

@@ -9,16 +9,16 @@
  "dek": "India chose light-touch AI guidelines in 2025. A year later the government is preparing draft rules, funding homegrown models and asking where Indians' data goes.",
  "seoTitle": "India AI regulation 2026: MeitY rules timeline",
  "importance": 3,
- "status": "Draft rules expected",
+ "status": "Consultation paper delayed; no new date",
  "tone": "wait",
  "big": "₹10,372 cr",
  "delta": "IndiaAI outlay",
  "bigLabel": "Five-year budget of the IndiaAI Mission; MeitY told Parliament only a fraction has been released",
- "updated": "2026-11-13",
+ "updated": "2026-12-09",
  "glance": {
   "what": "India published voluntary AI governance guidelines in November 2025 and hosted a global AI summit in February 2026. In October, IT Minister Ashwini Vaishnaw promised a consultation paper on AI rules covering safety and deepfakes, and the government is backing 20 homegrown AI models.",
   "why": "The rules will decide how deepfakes are handled, what AI apps must tell you, how your data can be used to train AI, and how easily Indian startups can compete.",
-  "next": "The consultation paper was promised within a month of 8 October and is expected in November. Draft rules are open to public comment once published."
+  "next": "MeitY's consultation paper, promised within a month of 8 October, has been held back with no new date, per reports on 6 December. Draft rules are open to public comment once published."
  },
  "keyNumbers": [
   {
@@ -39,13 +39,13 @@
   },
   {
    "label": "Draft AI rules",
-   "value": "Due",
-   "note": "expected Nov"
+   "value": "Delayed",
+   "note": "no new date"
   }
  ],
  "forYou": "Once the consultation paper is out, anyone can send comments. Rules on deepfakes and AI labels could change what platforms must remove and what they must tell you.",
  "upcoming": [],
- "next": "MeitY's consultation paper, expected in November.",
+ "next": "A new date for MeitY's consultation paper, which has been held back; draft rules would then be open to public comment.",
  "links": [
   "ai-this-week"
  ],
@@ -210,6 +210,26 @@
     }
    ],
    "added": "2026-11-13"
+  },
+  {
+   "date": "2026-12-06",
+   "dateLabel": "6 Dec 2026",
+   "phase": "policy",
+   "title": "Government holds back its AI consultation paper, citing new developments in advanced AI",
+   "summary": "The IT ministry (MeitY) has held back its consultation paper on AI rules and given no new date, according to reports that draw on the Hindustan Times. An unnamed ministry official said: \"Some developments have happened over the last three to four days,\" in advanced AI models and encryption. IT Minister Ashwini Vaishnaw had promised the paper \"within a month\" on 8 October. Options reportedly being considered, none adopted, include asking foreign AI firms to appoint representatives in India and safety tests before advanced models reach Indian users. The ministry has also asked CERT-In and other agencies to work on moving to post-quantum encryption, per the reports.",
+   "status": "Reported · Hindustan Times (via RNA Media, The420)",
+   "sources": [
+    {
+     "name": "RNA Media",
+     "url": "https://www.rnamedia.in/top-story/too-fast-to-regulate-indias-ai-rulebook-stalls-as-frontier-models-shake-global-encryption/28123",
+     "primary": true
+    },
+    {
+     "name": "The420",
+     "url": "https://the420.in/india-delays-ai-regulation-paper-as-advanced-models-raise-fresh-security-concerns/"
+    }
+   ],
+   "added": "2026-12-09"
   }
  ]
 }

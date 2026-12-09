@@ -21,11 +21,11 @@
   "big": "15",
   "delta": "test flights",
   "bigLabel": "Starship test flights since April 2023: 10 counted as successes and 5 as failures, as of 14 November 2026",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "glance": {
     "what": "Starship is SpaceX's giant two-stage rocket: a Super Heavy booster and the Starship spacecraft on top, both meant to be reused. On Flight 15 the spacecraft was caught by the arms of its launch tower in Texas after about 22.5 hours in space, the first time a rocket's upper stage has been recovered this way. The booster's catch was called off and it came down in the Gulf of Mexico.",
     "why": "Reusing both stages, like an aircraft, could make launches much cheaper. Starship is central to SpaceX's next-generation Starlink satellites and to NASA's plan to land astronauts on the Moon.",
-    "next": "SpaceX is expected to try catching both stages on the next flight, and to begin launching from Florida; no date has been announced. Mexico has asked the US, through its embassy, for a joint working group on launches and has raised moving the launch site; its environment agency is weighing sanctions over suspected debris, which SpaceX says is not clearly its own. NASA's Moon plans need a demonstration of refuelling in orbit, planned for 2027."
+    "next": "SpaceX is expected to try catching both stages on the next flight; launch notices point to no earlier than 16 December, with no official date. Musk said on 7 December that the first launch from Florida will be in January 2027. Mexico has asked the US, through its embassy, for a joint working group on launches and has raised moving the launch site; its environment agency is weighing sanctions over suspected debris, which SpaceX says is not clearly its own. NASA's Moon plans need a demonstration of refuelling in orbit, planned for 2027."
   },
   "keyNumbers": [
     {
@@ -107,7 +107,7 @@
   ],
   "forYou": "Starship is how SpaceX plans to launch its next-generation Starlink internet satellites, which are bigger and faster than today's. If both stages can be caught and flown again quickly, the cost of getting things into space could fall sharply, which affects everything from satellite internet to Moon missions.",
   "upcoming": [],
-  "next": "Flight 16: a likely attempt to catch both stages, and Starship's first launch from Florida; no date announced. FAA public comments on SpaceX's plan for up to 456 launches a year from Starbase close on 7 December. Mexico has asked the US for a joint working group on launches and has raised moving the launch site.",
+  "next": "Flight 16 from Texas, with launch notices pointing to no earlier than 16 December (Starlust; no official date), and a likely attempt to catch both stages. Musk says the first Florida launch is in January 2027. Mexico has asked the US for a joint working group on launches and has raised moving the launch site.",
   "links": [
     "xai-grok-2026",
     "us-flights-ground-stop"
@@ -541,6 +541,23 @@
         }
       ],
       "added": "2026-12-04"
+    },
+    {
+      "date": "2026-12-07",
+      "dateLabel": "7 Dec 2026",
+      "phase": "tech",
+      "title": "Musk says Starship will launch from Florida for the first time in January",
+      "summary": "Elon Musk said on X on 7 December that \"Starship launches from Cape Canaveral for the first time next month\", Space Coast Daily reported. The launch would be from Launch Complex 39A at NASA's Kennedy Space Center. No date has been announced. A Super Heavy booster is being shipped from Texas by barge, and crews plan to test the pad's fuelling systems and fire the booster's 33 engines on the pad before launch.",
+      "status": "Stated · Elon Musk",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Space Coast Daily",
+          "url": "https://spacecoastdaily.com/2026/12/spacex-targets-january-2027-for-first-starship-launch-from-floridas-space-coast-mission-will-bring-worlds-most-powerful-rocket-to-kennedy-space-center/",
+          "primary": true
+        }
+      ],
+      "added": "2026-12-09"
     }
   ]
 }

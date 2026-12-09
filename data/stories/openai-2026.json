@@ -943,7 +943,24 @@
     }
    ],
    "added": "2026-12-06"
+  },
+  {
+   "date": "2026-12-08",
+   "dateLabel": "8 Dec 2026",
+   "phase": "tech",
+   "title": "OpenAI plans a service that scans device software for hidden security flaws",
+   "summary": "OpenAI president Greg Brockman said at Fortune's Brainstorm AI conference that the company plans to start a \"binary scanning service\", Fortune reported. It would use OpenAI's cybersecurity model, GPT-6.2 Cyber, to check the built-in software of hardware devices for weaknesses, not just source code. In a demonstration, Brockman said the model broke into his own travel router within hours and then fixed the flaw. No price, launch date or partners were given.",
+   "status": "Stated · OpenAI",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/12/08/openai-is-launching-a-binary-scanning-service-to-help-businesses-find-hidden-security-flaws-in-hardware-devices/",
+     "primary": true
+    }
+   ],
+   "added": "2026-12-09"
   }
  ],
- "updated": "2026-12-06"
+ "updated": "2026-12-09"
 }

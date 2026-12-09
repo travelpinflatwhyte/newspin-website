@@ -1,0 +1,598 @@
+{
+ "slug": "satya-nadella-2026",
+ "short": "Satya Nadella",
+ "category": "People",
+ "regions": [
+  "US",
+  "India",
+  "World"
+ ],
+ "people": [
+  "Satya Nadella"
+ ],
+ "companies": [
+  "Microsoft"
+ ],
+ "title": "Satya Nadella in 2026: Azure's surge, a new OpenAI deal and 60,000 buyout offers",
+ "dek": "Microsoft's chairman and chief executive rewrote the OpenAI partnership, reshaped his top team, saw cloud growth speed up and offered buyouts to about a quarter of staff.",
+ "seoTitle": "Satya Nadella in 2026: timeline",
+ "importance": 3,
+ "status": "Microsoft chairman and CEO · Azure growth 48%",
+ "tone": "quiet",
+ "big": "48%",
+ "delta": "▲ from 43% in Apr–Jun",
+ "deltaTone": "neutral",
+ "bigLabel": "Growth in Microsoft's Azure cloud revenue in July–September 2026 compared with a year earlier, up from 43% the quarter before (Microsoft, 28 Oct)",
+ "updated": "2026-12-09",
+ "glance": {
+  "what": "Satya Nadella joined Microsoft in 1992, became its chief executive in 2014 and also chairman of its board in 2021. In 2026 he has rewritten Microsoft's deal with OpenAI, replaced much of his senior team and kept raising spending on AI data centres.",
+  "why": "Microsoft's Windows, Office, Teams, LinkedIn and Azure cloud are used by hundreds of millions of people and most large companies. Its spending on data centres, over $45 billion in a single quarter, is among the largest of any company. Regulators in the US and UK are looking at how it sells business software, and its buyout offer to about 60,000 staff is one of the biggest workforce changes in tech this year.",
+  "next": "Staff who accept the buyout leave on 31 December, and Ryan Roslansky leaves at the end of 2026. The UK competition regulator plans to decide by February 2027 whether to set special rules for Microsoft."
+ },
+ "keyNumbers": [
+  {
+   "label": "Azure growth",
+   "value": "48%",
+   "note": "Jul–Sep 2026, Microsoft",
+   "hot": true
+  },
+  {
+   "label": "Quarterly capital spending",
+   "value": "$45.2bn",
+   "note": "Jul–Sep 2026, incl. leases"
+  },
+  {
+   "label": "Revenue, year to June",
+   "value": "$331.8bn",
+   "note": "up 18%"
+  },
+  {
+   "label": "Staff offered buyouts",
+   "value": "about 60,000",
+   "note": "Oct 2026"
+  },
+  {
+   "label": "India investment",
+   "value": "$17.5bn",
+   "note": "2026–2029, announced Dec 2025"
+  },
+  {
+   "label": "Pay, year to June",
+   "value": "$90.6m",
+   "note": "down about 6%"
+  }
+ ],
+ "forYou": "If you use Windows, Office, Teams or LinkedIn, Microsoft's AI push is changing those products, and UK and US regulators are examining how Microsoft bundles them. Microsoft's $17.5 billion India plan includes data centres and a goal to train 20 million people in AI skills by 2030. Microsoft shares are held by many index funds, including international funds sold in India. This is information, not investment advice.",
+ "links": [
+  "openai-2026",
+  "sundar-pichai-2026",
+  "sam-altman-2026",
+  "jensen-huang-2026"
+ ],
+ "next": "Buyout departures on 31 December; Roslansky's exit at the end of 2026; the UK CMA's decision by February 2027; the US FTC probe, where no case has been filed.",
+ "upcoming": [
+  {
+   "date": "2026-12-31",
+   "label": "31 Dec",
+   "text": "Staff who accepted Microsoft's buyout leave (Fortune)"
+  }
+ ],
+ "events": [
+  {
+   "date": "1992-01-01",
+   "dateLabel": "1992",
+   "phase": "life",
+   "title": "Joins Microsoft",
+   "summary": "Satya Nadella joined Microsoft in 1992. Microsoft says he is originally from Hyderabad, India. He holds an electrical engineering degree from Mangalore University, a master's in computer science from the University of Wisconsin–Milwaukee and an MBA from the University of Chicago.",
+   "status": "Confirmed · Microsoft",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Microsoft (executive bio)",
+     "url": "https://news.microsoft.com/source/exec/satya-nadella/",
+     "primary": true
+    },
+    {
+     "name": "Microsoft (2014 CEO release)",
+     "url": "https://news.microsoft.com/source/2014/02/04/microsoft-board-names-satya-nadella-as-ceo/"
+    }
+   ],
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2014-02-04",
+   "dateLabel": "4 Feb 2014",
+   "phase": "leadership",
+   "title": "Microsoft's board names him chief executive",
+   "summary": "Microsoft's board named Nadella CEO. He had been running the company's Cloud and Enterprise group. He replaced Steve Ballmer, who had said in August 2013 that he would retire. Bill Gates left the chairman role and became a technology adviser on the board.",
+   "status": "Confirmed · Microsoft",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Microsoft",
+     "url": "https://news.microsoft.com/source/2014/02/04/microsoft-board-names-satya-nadella-as-ceo/",
+     "primary": true
+    },
+    {
+     "name": "Microsoft (executive bio)",
+     "url": "https://news.microsoft.com/source/exec/satya-nadella/"
+    }
+   ],
+   "key": true,
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2021-06-16",
+   "dateLabel": "16 Jun 2021",
+   "phase": "leadership",
+   "title": "Also becomes chairman of the board",
+   "summary": "Microsoft named Nadella chairman of its board, so he holds both the chairman and CEO jobs. He took over from John Thompson, who returned to the role of lead independent director.",
+   "status": "Confirmed · Microsoft",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2021/06/16/microsoft-ceo-satya-nadella-chairman/",
+     "primary": true
+    },
+    {
+     "name": "Microsoft (executive bio)",
+     "url": "https://news.microsoft.com/source/exec/satya-nadella/"
+    }
+   ],
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2025-10-01",
+   "dateLabel": "1 Oct 2025",
+   "phase": "leadership",
+   "title": "Hands day-to-day sales work to a new commercial CEO",
+   "summary": "Nadella named sales chief Judson Althoff to a new job, CEO of Microsoft's commercial business, running day-to-day work with business customers. Nadella said this frees him to work with engineers on long-term technology, including AI. \"This isn't just evolution, it's reinvention,\" he wrote.",
+   "status": "Confirmed · Microsoft",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "GeekWire",
+     "url": "https://www.geekwire.com/2025/microsoft-ceo-satya-nadella-shakes-up-his-own-job-taps-veteran-exec-as-ceo-of-commercial-business/",
+     "primary": true
+    }
+   ],
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2025-12-09",
+   "dateLabel": "9 Dec 2025",
+   "phase": "world",
+   "title": "Announces $17.5 billion for India, Microsoft's largest investment in Asia",
+   "summary": "After meeting Prime Minister Narendra Modi in New Delhi, Nadella announced that Microsoft will invest $17.5 billion in India from 2026 to 2029, in cloud and AI data centres, skills training and its operations. Microsoft called it its largest investment in Asia. It builds on $3 billion announced in January 2025. Microsoft also doubled its India skills-training goal to 20 million people by 2030.",
+   "status": "Confirmed · Microsoft",
+   "numbers": [
+    {
+     "k": "Investment",
+     "v": "$17.5bn (2026–2029)"
+    },
+    {
+     "k": "Skills goal",
+     "v": "20 million people by 2030"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Microsoft",
+     "url": "https://news.microsoft.com/source/asia/2025/12/09/microsoft-invests-us17-5-billion-in-india-to-drive-ai-diffusion-at-population-scale/",
+     "primary": true
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2025/12/09/microsoft-to-invest-17-5b-in-india-by-2029-as-ai-race-accelerates"
+    }
+   ],
+   "key": true,
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-01-20",
+   "dateLabel": "20 Jan 2026",
+   "phase": "world",
+   "title": "At Davos, says AI's benefits must spread widely for it not to be a bubble",
+   "summary": "Speaking with BlackRock's Larry Fink at the World Economic Forum in Davos, Nadella said: \"For this not to be a bubble by definition, it requires that the benefits of this are much more evenly spread.\" He said the industry risks losing its \"social permission to take something like energy\" if AI does not do something useful.",
+   "status": "Stated",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "The Irish Times",
+     "url": "https://www.irishtimes.com/business/2026/01/20/ai-boom-could-falter-without-wider-adoption-microsoft-chief-satya-nadella-warns",
+     "primary": true
+    },
+    {
+     "name": "Windows Central",
+     "url": "https://www.windowscentral.com/artificial-intelligence/satya-nadella-microsoft-could-lose-social-permission-to-burn-electricity-for-ai"
+    }
+   ],
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-01-28",
+   "dateLabel": "28 Jan 2026",
+   "phase": "market",
+   "title": "AI spending jumps 66% in a quarter; shares fall sharply the next day",
+   "summary": "In October–December 2025, Microsoft's revenue rose 17% to about $81.3 billion. Azure, its cloud computing service, grew 39%, down from 40% the quarter before. Spending on data centres and equipment (capital spending, including leases) rose 66% to $37.5 billion. Nadella said Microsoft \"added nearly 1 gigawatt of total capacity in this quarter alone.\" On 29 January the shares fell as much as 12.6% during trading.",
+   "status": "Official data",
+   "numbers": [
+    {
+     "k": "Revenue",
+     "v": "$81.3bn, +17%"
+    },
+    {
+     "k": "Azure growth",
+     "v": "39%"
+    },
+    {
+     "k": "Capital spending",
+     "v": "$37.5bn, +66%"
+    }
+   ],
+   "sources": [
+    {
+     "name": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/01/28/microsofts-stock-declines-cloud-growth-dips-40/",
+     "primary": true
+    },
+    {
+     "name": "The Motley Fool",
+     "url": "https://www.fool.com/investing/2026/01/29/why-microsoft-stock-plunged-on-thursday"
+    }
+   ],
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-02-13",
+   "dateLabel": "13 Feb 2026",
+   "phase": "law",
+   "title": "US regulator widens its antitrust probe of Microsoft, Bloomberg reports",
+   "summary": "Bloomberg reported that the US Federal Trade Commission (FTC) had sent formal demands for information to at least six of Microsoft's business software and cloud rivals. The FTC is examining whether the way Microsoft licenses and bundles its cloud, AI, security and sign-in software locks customers in. Antitrust laws are meant to stop companies from unfairly using market power. The probe began in 2024. No case has been filed.",
+   "status": "Reported · Bloomberg",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Bloomberg Law",
+     "url": "https://news.bloomberglaw.com/antitrust/ftc-ratchets-up-microsoft-probe-queries-rivals-on-cloud-ai",
+     "primary": true
+    },
+    {
+     "name": "Spokesman-Review",
+     "url": "https://www.spokesman.com/stories/2026/feb/13/ftc-ramps-up-scrutiny-of-microsoft-over-ai-cloud-p/"
+    }
+   ],
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-02-20",
+   "dateLabel": "20 Feb 2026",
+   "phase": "leadership",
+   "title": "Puts an AI executive in charge of Xbox as Phil Spencer retires",
+   "summary": "Phil Spencer, head of Microsoft Gaming, retired after 38 years at the company. Asha Sharma, until then president of Microsoft's CoreAI product, became CEO of Microsoft Gaming. Xbox president Sarah Bond also left. \"I am long on gaming and its role at the centre of our consumer ambition,\" Nadella told staff.",
+   "status": "Confirmed · Microsoft",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Dawn (AFP/Reuters)",
+     "url": "https://www.dawn.com/news/1974788",
+     "primary": true
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://www.thewrap.com/industry-news/business/microsoft-gaming-xbox-head-phil-spencer-retirement"
+    }
+   ],
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-04-27",
+   "dateLabel": "27 Apr 2026",
+   "phase": "leadership",
+   "title": "Microsoft and OpenAI rewrite their partnership",
+   "summary": "Microsoft's licence to OpenAI's technology became non-exclusive. Microsoft keeps access to OpenAI's models and products through 2032 and stops paying OpenAI a share of revenue. OpenAI keeps paying Microsoft a capped share of revenue through 2030 and can now sell its products through any cloud provider, though Microsoft stays its main cloud partner.",
+   "status": "Confirmed · Microsoft",
+   "numbers": [
+    {
+     "k": "Microsoft's access to OpenAI tech",
+     "v": "through 2032"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Microsoft",
+     "url": "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/",
+     "primary": true
+    },
+    {
+     "name": "The Register",
+     "url": "https://www.theregister.com/2026/04/27/microsofts_and_openai_change_relationship/"
+    }
+   ],
+   "link": "openai-2026",
+   "key": true,
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-04-29",
+   "dateLabel": "29 Apr 2026",
+   "phase": "market",
+   "title": "Says Microsoft plans to \"fully\" use its new OpenAI deal as Azure grows 40%",
+   "summary": "In January–March, Microsoft's revenue rose 18% to $82.9 billion and Azure grew 40%. Nadella said Microsoft's AI business had passed $37 billion a year in revenue, up 123%. Referring to Microsoft's rights to OpenAI's models through 2032, he told analysts: \"We fully plan to exploit it.\" TechCrunch reported that Microsoft owns 27% of OpenAI.",
+   "status": "Official data",
+   "numbers": [
+    {
+     "k": "Revenue",
+     "v": "$82.9bn, +18%"
+    },
+    {
+     "k": "Azure growth",
+     "v": "40%"
+    },
+    {
+     "k": "AI revenue pace",
+     "v": "over $37bn a year"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Microsoft",
+     "url": "https://news.microsoft.com/source/2026/04/29/microsoft-cloud-and-ai-strength-fuels-third-quarter-results/",
+     "primary": true
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/04/29/satya-nadella-says-hes-ready-to-exploit-the-new-openai-deal/"
+    }
+   ],
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-05-14",
+   "dateLabel": "14 May 2026",
+   "phase": "law",
+   "title": "UK regulator opens an investigation into Microsoft's business software",
+   "summary": "Britain's Competition and Markets Authority (CMA) began investigating whether Microsoft has 'strategic market status' in business software. That label would let the regulator set rules for Microsoft, for example on bundling, default settings and how rival products, including AI tools, connect to its software. The review covers Office-type software, Windows, databases and security software. The CMA said a designation 'does not assume wrongdoing' and plans to decide by February 2027.",
+   "status": "Official data",
+   "numbers": [
+    {
+     "k": "Decision due",
+     "v": "by Feb 2027"
+    }
+   ],
+   "sources": [
+    {
+     "name": "UK CMA (gov.uk)",
+     "url": "https://www.gov.uk/government/news/cma-launches-strategic-market-status-investigation-into-microsofts-business-software-ecosystem",
+     "primary": true
+    },
+    {
+     "name": "TechRadar",
+     "url": "https://www.techradar.com/pro/microsoft-set-to-face-another-major-uk-probe-this-time-over-cloud-and-software-licensing-and-if-it-should-get-strategic-market-status"
+    }
+   ],
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-05-22",
+   "dateLabel": "22 May 2026",
+   "phase": "leadership",
+   "title": "Business Insider: Nadella replaces Microsoft's long-standing top team",
+   "summary": "Business Insider reported, citing internal documents, that Nadella had retired the senior leadership team of executives who reported to him. It said a group of five (Nadella, Brad Smith, Amy Hood, Amy Coleman and Judson Althoff) now meets weekly, alongside about 35 engineering leaders. Microsoft has not publicly confirmed the new structure.",
+   "status": "Reported · Business Insider",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "The Next Web (citing Business Insider)",
+     "url": "https://thenextweb.com/news/microsoft-nadella-ai-reboot-leadership-restructure-slt",
+     "primary": true
+    },
+    {
+     "name": "Asia Business Daily (citing Business Insider)",
+     "url": "https://view.asiae.co.kr/en/article/2026052310120640848"
+    }
+   ],
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-07-29",
+   "dateLabel": "29 Jul 2026",
+   "phase": "market",
+   "title": "Azure passes $100 billion in a year for the first time",
+   "summary": "In April–June, Microsoft's revenue rose 18% to $90.0 billion and Azure grew 43%. Revenue for the year to June was $331.8 billion, up 18%. \"This year, Azure revenue surpassed $100 billion for the first time,\" Nadella said. Capital spending was $41 billion in the quarter, and Microsoft said it expected more than $50 billion the next quarter.",
+   "status": "Official data",
+   "numbers": [
+    {
+     "k": "Quarter revenue",
+     "v": "$90.0bn, +18%"
+    },
+    {
+     "k": "Azure growth",
+     "v": "43%"
+    },
+    {
+     "k": "Year to June revenue",
+     "v": "$331.8bn"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Microsoft",
+     "url": "https://news.microsoft.com/source/2026/07/29/microsoft-cloud-and-ai-strength-fuels-fourth-quarter-results-4",
+     "primary": true
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/07/29/microsoft-azure-100-billion-annual-revenue-earnings-revenue-cloud-ai/"
+    }
+   ],
+   "key": true,
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-07-30",
+   "dateLabel": "30 Jul 2026",
+   "phase": "market",
+   "title": "Microsoft adds about $450 billion in market value in a day",
+   "summary": "Microsoft shares closed up more than 15% after it forecast about 45% Azure growth for the next quarter. Reuters, using LSEG data, called the gain of nearly $450 billion the largest one-day rise in market value for any company, leaving Microsoft worth about $3.35 trillion. Before the jump, the shares had been down more than 18% for the year.",
+   "status": "Market data",
+   "numbers": [
+    {
+     "k": "One-day gain",
+     "v": "nearly $450bn"
+    },
+    {
+     "k": "Market value",
+     "v": "about $3.35tn"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Honolulu Star-Advertiser (Reuters)",
+     "url": "https://www.staradvertiser.com/2026/07/30/breaking-news/microsoft-sets-record-with-near-450b-single-day-gain-in-market-value/",
+     "primary": true
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/07/30/microsoft-stock-biggest-one-day-gain-since-2008-480-billion-market-value-cloud-growth/"
+    }
+   ],
+   "differs": "Reuters gives the closing gain as more than 15%, nearly $450 billion. Fortune, writing during trading, reported a rise of as much as 17% and about $483 billion.",
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-10-01",
+   "dateLabel": "1 Oct 2026",
+   "phase": "leadership",
+   "title": "Says Microsoft 365 and LinkedIn chief Ryan Roslansky will leave",
+   "summary": "In a memo to staff, Nadella said Ryan Roslansky, who leads Microsoft 365 and LinkedIn, will leave at the end of 2026 after nearly 18 years. His teams move under existing leaders, and Dan Shapero stays as LinkedIn's CEO. \"I'm deeply grateful for everything Ryan has built,\" Nadella wrote.",
+   "status": "Confirmed · Microsoft",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Microsoft",
+     "url": "https://blogs.microsoft.com/blog/2026/10/01/microsoft-365-and-linkedin-leadership-update/",
+     "primary": true
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/articles/ryan-roslansky-leaving-microsoft-amid-170416313.html"
+    }
+   ],
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-10-21",
+   "dateLabel": "21 Oct 2026",
+   "phase": "life",
+   "title": "His pay falls about 6% to $90.6 million",
+   "summary": "Microsoft's annual filing to shareholders showed Nadella's total pay for the year to June 2026 was about $90.6 million, down about 6% from about $96.5 million. Most of it, $77.6 million, was in shares. The rest was a $2.5 million salary and a $10.3 million cash bonus.",
+   "status": "Official data",
+   "numbers": [
+    {
+     "k": "Total pay",
+     "v": "$90.6m"
+    },
+    {
+     "k": "Year before",
+     "v": "$96.5m"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Register",
+     "url": "https://www.theregister.com/a/5305737",
+     "primary": true
+    },
+    {
+     "name": "FourWeekMBA",
+     "url": "https://fourweekmba.com/ai-microsoft-ceo-nadellas-pay-falls-6-to-90-6-million/"
+    }
+   ],
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-10-26",
+   "dateLabel": "26 Oct 2026",
+   "phase": "leadership",
+   "title": "Microsoft offers voluntary buyouts to about 60,000 staff",
+   "summary": "Microsoft offered voluntary exit packages to about 60,000 employees in the US, UK, Canada and India, roughly a quarter of its workforce, in a memo from its chief people officer. In the US, packages include at least eight weeks' pay. Fortune reported that staff who accept leave on 31 December.",
+   "status": "Confirmed · Microsoft",
+   "numbers": [
+    {
+     "k": "Employees offered",
+     "v": "about 60,000"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/10/26/microsoft-offers-buyouts-to-nearly-30-of-workforce-in-ongoing-ai-shift/",
+     "primary": true
+    },
+    {
+     "name": "OPB",
+     "url": "https://www.opb.org/article/2026/10/27/microsoft-offers-voluntary-buyouts-to-quarter-of-its-workforce/"
+    }
+   ],
+   "key": true,
+   "differs": "Fortune puts the share of the workforce at about 27% (its headline says nearly 30%); OPB says roughly a quarter.",
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-10-28",
+   "dateLabel": "28 Oct 2026",
+   "phase": "market",
+   "title": "Azure growth speeds up to 48% as spending passes $45 billion a quarter",
+   "summary": "In July–September, Microsoft's revenue rose 19% to $92.3 billion and profit rose 32% to $36.6 billion. Azure grew 48%. Capital spending, including leases, was $45.2 billion, and Microsoft said it expects more than $50 billion next quarter. Nadella said Microsoft is helping organisations \"build and own their own intelligence\".",
+   "status": "Official data",
+   "numbers": [
+    {
+     "k": "Revenue",
+     "v": "$92.3bn, +19%"
+    },
+    {
+     "k": "Azure growth",
+     "v": "48%"
+    },
+    {
+     "k": "Capital spending",
+     "v": "$45.2bn"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Microsoft Investor Relations",
+     "url": "https://microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast",
+     "primary": true
+    },
+    {
+     "name": "Redmond Magazine",
+     "url": "https://redmondmag.com/articles/2026/10/30/microsoft-revenue-jumps-as-azure-and-ai-demand--fuel-growth.aspx"
+    }
+   ],
+   "key": true,
+   "differs": "24/7 Wall St gives capital spending of $39.4 billion, which leaves out finance leases; with them the total is $45.2 billion (Redmond Magazine, Nasdaq/Zacks).",
+   "added": "2026-12-09"
+  },
+  {
+   "date": "2026-11-18",
+   "dateLabel": "18 Nov 2026",
+   "phase": "world",
+   "title": "Explains the buyouts and says AI is changing how software is built",
+   "summary": "At the New York Times DealBook Summit, Nadella said the buyout offer was meant \"to make sure that at least everyone felt like they had agency in making choices.\" He described one Microsoft team of 11 developers that builds \"a software factory that builds the product.\" On the pace of change, he said: \"It's going to take a bit more time than anyone expects.\"",
+   "status": "Stated",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-explains-why-he-asked-60k-employees-to-quit/",
+     "primary": true
+    }
+   ],
+   "added": "2026-12-09"
+  }
+ ]
+}

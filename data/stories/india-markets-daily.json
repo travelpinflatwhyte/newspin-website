@@ -9,43 +9,43 @@
   "dek": "How the Nifty 50 and Sensex opened and closed each trading day, the overnight gap, and the reasons reporters gave.",
   "seoTitle": "Sensex and Nifty today: open, close and gap, day by day",
   "importance": 4,
-  "status": "Nifty edges higher for a fourth day as IT shares rise",
+  "status": "Nifty falls 0.94% after a US rate rise, ending a four-day run",
   "tone": "live",
-  "big": "25,963.35",
-  "delta": "▲ 28.00 (0.11%)",
-  "bigLabel": "Nifty 50 close on 9 Dec",
-  "updated": "2026-12-09",
+  "big": "25,719.45",
+  "delta": "▼ 243.90 (0.94%)",
+  "bigLabel": "Nifty 50 close on 10 Dec",
+  "updated": "2026-12-10",
   "market": {
     "index": "Nifty 50",
     "second": "Sensex",
     "tz": "IST, closes 3:30 pm"
   },
   "glance": {
-    "what": "The Nifty 50 closed at 25,963.35 on 9 December, up 28 points (0.11%), its fourth straight small rise. The Sensex rose 105.51 points to 84,512.45.",
-    "why": "IT and state-run bank shares rose, while realty, FMCG and energy shares fell. DSIJ said foreign investor selling and high crude oil prices held back bigger gains.",
-    "next": "The US Federal Reserve announces its rate decision late on 9 December, US time (early on 10 December in India). Markets reopen on Thursday 10 December."
+    "what": "The Nifty 50 closed at 25,719.45 on 10 December, down 243.90 points (0.94%), ending four straight small rises. The Sensex fell 672.68 points to 83,839.77. All main sector indices fell.",
+    "why": "Reports linked the fall to the US Federal Reserve raising its rate by a quarter point and signalling two more rises in 2027. IT shares, which had risen for four days, fell most, and Reliance Industries fell about 3.5%.",
+    "next": "Markets reopen on Friday 11 December. India's November retail inflation figure is due on 14 December."
   },
   "keyNumbers": [
     {
-      "label": "Nifty 50, 9 Dec",
-      "value": "25,963.35",
-      "note": "+28.00 (0.11%)",
+      "label": "Nifty 50, 10 Dec",
+      "value": "25,719.45",
+      "note": "−243.90 (0.94%)",
       "hot": true
     },
     {
-      "label": "Sensex, 9 Dec",
-      "value": "84,512.45",
-      "note": "+105.51 (0.13%)"
+      "label": "Sensex, 10 Dec",
+      "value": "83,839.77",
+      "note": "−672.68 (0.80%)"
     },
     {
-      "label": "Nifty IT, 9 Dec",
-      "value": "+1.41%",
-      "note": "strongest sector"
+      "label": "Nifty IT, 10 Dec",
+      "value": "−1.85%",
+      "note": "weakest major sector"
     },
     {
-      "label": "Bank Nifty, 9 Dec",
-      "value": "64,295.95",
-      "note": "+0.22%"
+      "label": "Bank Nifty, 10 Dec",
+      "value": "63,869.55",
+      "note": "−0.66%"
     }
   ],
   "forYou": "If you own an index fund or ETF that tracks the Nifty 50 or Sensex, its value moves roughly in step with these numbers. A gap at the open usually reflects news that broke while Indian markets were shut, such as overnight moves on Wall Street. This is information, not investment advice.",
@@ -1164,6 +1164,71 @@
         }
       ],
       "added": "2026-12-09"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "10 Dec 2026",
+      "phase": "market",
+      "title": "Nifty falls 243.90 points to 25,719.45 after a US rate rise, ending a four-day run",
+      "summary": "The Nifty opened lower on Thursday at about 25,891, rose as high as about 26,008, then fell through the afternoon to close at 25,719.45, down 243.90 points (0.94%), per Liquide, DSIJ, Kotak Neo and Business Standard. That ended a run of four small daily gains. The Sensex fell 672.68 points (0.80%) to 83,839.77. All the main sector indices fell. Business Standard linked the fall to the US Federal Reserve's quarter-point rate rise overnight, to a range of 4.00–4.25%, and its signal of two more rises in 2027; Kotak Neo called it \"a hawkish decision by the US Fed\". IT shares fell most: Nifty IT dropped 1.85% (Liquide, Kotak Neo), after rising for four sessions. Reliance Industries fell about 3.5%, per HDFC Sky, and was the biggest drag. JSW Steel (−3.21%), HCL Technologies (−3.00%) and Infosys (−1.98%) fell the most, while BEL (+1.85%), Mahindra & Mahindra (+1.19%) and Maruti Suzuki (+1.18%) gained the most, per Liquide. Bank Nifty fell 0.66% to 63,869.55, and the Nifty Midcap 100 and Smallcap 100 each fell about 0.88% (DSIJ, Kotak Neo).",
+      "status": "Market data · Liquide, DSIJ, Kotak Neo, Business Standard",
+      "differs": "Only Liquide gives the opening level (25,891) and the day's high (26,008), both rounded; no source read gives the day's low. DSIJ's headline says the Sensex fell \"over 60 points\"; its own text and all other reports give about 673. DSIJ gives the Sensex close as 83,839.78 (−672.67); others give 83,839.77 (−672.68). HDFC Sky's list gives Reliance −3.62% and BEL +1.74%.",
+      "numbers": [
+        {
+          "k": "Sensex close",
+          "v": "83,839.77 (−672.68)"
+        },
+        {
+          "k": "Bank Nifty",
+          "v": "63,869.55 (−0.66%)"
+        },
+        {
+          "k": "Nifty IT",
+          "v": "−1.85%"
+        },
+        {
+          "k": "Nifty Smallcap 100",
+          "v": "−0.88%"
+        },
+        {
+          "k": "JSW Steel",
+          "v": "−3.21%"
+        },
+        {
+          "k": "BEL",
+          "v": "+1.85%"
+        }
+      ],
+      "session": {
+        "prev": 25963.35,
+        "open": 25891,
+        "close": 25719.45,
+        "high": 26008
+      },
+      "sources": [
+        {
+          "name": "Liquide",
+          "url": "https://blog.liquide.life/share-market-today-nifty-falls-244-points-to-25-719-sensex-declines-673-points-amid-broad-based-selling/",
+          "primary": true
+        },
+        {
+          "name": "DSIJ",
+          "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-falls-over-60-points-nifty-50-snap-4-day-streak-as-us-fed-rate-outlook-hits-market-sentiment-60921"
+        },
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/closing-bell-10-december-2026-domestic-and-global-headwinds-drag-benchmarks-down-at-the-end-of-todays-trade/"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html"
+        },
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/market-close-report-today-december-10-2026-nifty-sensex-slide-as-fed-fear-grips-markets"
+        }
+      ],
+      "added": "2026-12-10"
     }
   ]
 }

@@ -6,32 +6,32 @@
   "India"
  ],
  "title": "Nipah virus in Telangana: the 2026 outbreak",
- "dek": "A virus carried by fruit bats has killed at least four people in Telangana, per reports, linked first to palm toddy. Hundreds of contacts are being traced.",
+ "dek": "A virus carried by fruit bats has killed five people in Telangana, per the state health bulletin, linked first to palm toddy. Hundreds of contacts are being watched.",
  "seoTitle": "Nipah virus Telangana 2026: timeline",
  "importance": 3,
  "tone": "hot",
- "status": "4 deaths confirmed as Nipah (reported); more suspected",
- "big": "588",
- "delta": "contacts traced in Jagtial",
+ "status": "5 deaths confirmed as Nipah; 6 tested positive",
+ "big": "692",
+ "delta": "people under watch",
  "deltaTone": "neutral",
- "bigLabel": "Contacts traced in Jagtial and Karimnagar as of 9 December (PTI). Four deaths are reported as confirmed Nipah; totals of suspected deaths differ. Counts may change.",
+ "bigLabel": "People under watch in Telangana, per the state health bulletin of 9 December. Five deaths are confirmed as Nipah; two more are suspected. Counts may change.",
  "updated": "2026-12-10",
  "glance": {
-  "what": "Nipah virus has killed at least four people in Telangana, per reports citing health officials: two in Jagtial district, confirmed on 7 December, and two in neighbouring Karimnagar, confirmed by Karimnagar officials on 9 December, one of them a nurse. More suspected cases and deaths are being tested. Officials link the infections to palm toddy, and Jagtial has banned tapping, selling and drinking it. A central outbreak team and a mobile lab are in the state.",
+  "what": "Nipah virus has killed five people in Telangana, three in Jagtial district and two in neighbouring Karimnagar, one of them a nurse, per the state health bulletin of 9 December. Six people have tested positive; one is being treated. Two more deaths in Jagtial are suspected. 692 people are under watch. Officials link the infections to palm toddy, which is banned for now. A central outbreak team says the situation is \"under control\".",
   "why": "Nipah kills 40% to 75% of people it infects, per WHO, and there is no vaccine or specific treatment. It spreads from fruit bats, often through raw palm sap, and can pass between people, so tracing contacts early is how outbreaks are stopped.",
-  "next": "Test results for suspected patients in Jagtial and Karimnagar; a door-to-door health survey across Karimnagar district from 10 December (The Hans India); bat samples being collected. The toddy ban stays \"until further orders\"."
+  "next": "Test results for suspected cases; whether officials confirm how the nurse was infected; when the toddy ban is lifted."
  },
  "keyNumbers": [
   {
    "label": "Confirmed Nipah deaths",
-   "value": "4",
-   "note": "2 Jagtial, 2 Karimnagar (reported, 9 Dec)",
+   "value": "5",
+   "note": "3 Jagtial, 2 Karimnagar (state bulletin, 9 Dec)",
    "hot": true
   },
   {
-   "label": "Contacts traced",
-   "value": "588",
-   "note": "Jagtial and Karimnagar, 9 Dec (PTI)"
+   "label": "Under watch",
+   "value": "692",
+   "note": "398 home quarantine, 294 isolation (9 Dec)"
   },
   {
    "label": "Death rate",
@@ -45,14 +45,8 @@
   }
  ],
  "forYou": "In Telangana, the state asks people not to drink raw palm sap, neera or toddy, to avoid fruit that has fallen or been bitten, and to stay away from abandoned wells. The state helpline is 7330733166. WHO says carers and health workers are at higher risk because the virus can pass between people.",
- "upcoming": [
-  {
-   "date": "2026-12-10",
-   "label": "10 Dec",
-   "text": "Door-to-door health survey begins across Karimnagar district (The Hans India)"
-  }
- ],
- "next": "Test results for suspected patients in Jagtial and Karimnagar (24 Karimnagar samples pending); Karimnagar's door-to-door survey from 10 December; whether officials confirm how the nurse was infected.",
+ "upcoming": [],
+ "next": "Test results for suspected cases; whether officials confirm how the nurse was infected; when the toddy ban ends.",
  "links": [
   "ebola-outbreak-2026"
  ],
@@ -301,6 +295,49 @@
     }
    ],
    "differs": "Counts differ. The Health Minister said on 9 December there were no fresh cases, and some reports still give two confirmed deaths out of six. Telangana Today earlier reported no confirmed Nipah death in Karimnagar as of 8 December.",
+   "added": "2026-12-10"
+  },
+  {
+   "date": "2026-12-10",
+   "dateLabel": "10 Dec 2026",
+   "phase": "data",
+   "title": "State bulletin: five Nipah deaths confirmed, six people tested positive",
+   "summary": "Telangana's health bulletin for 9 December, reported on 10 December, counts six people who tested positive for Nipah. Five of them died, three in Jagtial and two in Karimnagar, and one is being treated, per The Statesman, The News Minute and PTI (via The Tribune). Of 64 people tested in the bulletin, 58 were negative. 692 people are under watch: 398 in home quarantine and 294 in hospital isolation, per The News Minute. Two more deaths in Jagtial are suspected but not confirmed. The Centre's National Joint Outbreak Response Team said the situation was \"under control\", per The Statesman. Health Minister C. Damodar Raja Narasimha said on 10 December that no new case had been reported, per PTI. A ban on palm toddy continues; PTI reports it covers Jagtial and Karimnagar.",
+   "status": "Official data · Telangana health bulletin (via The Statesman, The News Minute, PTI); Stated · Health Minister",
+   "differs": "PTI (via The Tribune) also gives a total of 125 samples tested, 119 negative, without a date; the 9 December bulletin gives 64 and 58. The Statesman and The News Minute describe the toddy ban as covering Jagtial district; PTI says Jagtial and Karimnagar.",
+   "numbers": [
+    {
+     "k": "Confirmed Nipah deaths",
+     "v": "5 (3 Jagtial, 2 Karimnagar)"
+    },
+    {
+     "k": "Tested positive",
+     "v": "6"
+    },
+    {
+     "k": "Under watch",
+     "v": "692"
+    },
+    {
+     "k": "Tested negative (bulletin)",
+     "v": "58 of 64"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Statesman",
+     "url": "https://www.thestatesman.com/india/nipah-virus-claims-five-lives-in-telangana-692-under-surveillance-centres-team-says-situation-under-control-1503672792.html",
+     "primary": true
+    },
+    {
+     "name": "The News Minute",
+     "url": "https://www.thenewsminute.com/telangana/telangana-nipah-outbreak-claims-five-lives-nearly-700-under-surveillance"
+    },
+    {
+     "name": "PTI (via The Tribune)",
+     "url": "https://www.tribuneindia.com/news/india/no-fresh-nipah-cases-reported-in-telangana-says-state-govt/"
+    }
+   ],
    "added": "2026-12-10"
   }
  ]

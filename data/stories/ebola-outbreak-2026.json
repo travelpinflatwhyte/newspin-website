@@ -15,7 +15,7 @@
  "delta": "deaths, 6 Dec (CDC)",
  "deltaTone": "bad",
  "bigLabel": "Confirmed Ebola deaths in all countries as of 6 December, with 12,871 confirmed cases, per the US CDC. Counts may change.",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "glance": {
   "what": "An outbreak of the Bundibugyo strain of Ebola, declared in May, has infected 12,021 confirmed people and killed 5,904 as of 24 November, per Congo's National Institute of Public Health. Almost all cases are in the Democratic Republic of the Congo, across 8 of its 26 provinces. Uganda, Kenya, Nigeria and France have also had cases. WHO has declared it a global health emergency.",
   "why": "Ebola spreads through contact with an infected person's body fluids and often kills. This strain has no approved vaccine or treatment. Fighting by armed groups in eastern Congo is hampering health workers, and travellers have carried the virus to other countries, which has led to airport screening and travel rules.",
@@ -516,6 +516,36 @@
     }
    ],
    "added": "2026-12-05"
+  },
+  {
+   "date": "2026-12-07",
+   "dateLabel": "7 Dec 2026",
+   "phase": "data",
+   "title": "Congo says 46 of 69 affected health zones still report new cases; 17 have had none for 42 days",
+   "summary": "Congo's health ministry said 69 health zones have had Ebola cases. Of these, 46 are still reporting new infections, 6 have had no new case for 21 to 42 days, and 17 have had none for at least 42 days, per Daily News Egypt, citing the ministry's 7 December update. Forty-two days is twice the longest time between catching Ebola and falling ill, the usual mark for saying spread has stopped in an area. Four provinces, South Kivu, South Ubangi, Bas-Uele and North Ubangi, have had no new case for more than 42 days. Ituri and North Kivu account for 94.1% of cases reported in the last 21 days.",
+   "status": "Official data · Congo health ministry (via Daily News Egypt)",
+   "numbers": [
+    {
+     "k": "Health zones still reporting cases",
+     "v": "46 of 69"
+    },
+    {
+     "k": "Zones clear for 42+ days",
+     "v": "17"
+    },
+    {
+     "k": "Ituri and North Kivu share of recent cases",
+     "v": "94.1%"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Daily News Egypt",
+     "url": "https://africa.dailynewsegypt.com/dr-congo-ebola-health-zones/",
+     "primary": true
+    }
+   ],
+   "added": "2026-12-10"
   },
   {
    "date": "2026-12-08",

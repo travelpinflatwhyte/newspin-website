@@ -15,11 +15,11 @@
  "delta": "▲ above RBI's 6% limit",
  "deltaTone": "bad",
  "bigLabel": "Retail inflation, October 2026",
- "updated": "2026-12-04",
+ "updated": "2026-12-10",
  "glance": {
   "what": "Retail inflation rose to 6.09% in October 2026, above the RBI's 6% upper tolerance limit for the first time in two years. Food inflation reached 8.94%. Wholesale inflation rose to 12.29%, pushed up by fuel and power prices.",
   "why": "Higher prices for food and fuel squeeze household budgets. Inflation above 6% puts pressure on the RBI to raise rates again.",
-  "next": "The RBI raised its repo rate to 6% on 4 December and, per A2Z Taxcorp citing the Economic Times, expects inflation of about 6.3% in October–December. HSBC and Nomura expect November inflation of about 6.4%. November figures are due on 12 December."
+  "next": "The RBI raised its repo rate to 6% on 4 December and, per A2Z Taxcorp citing the Economic Times, expects inflation of about 6.3% in October–December. Economists polled by Reuters expect November inflation of 6.30%; HSBC and Nomura expect about 6.4%. Reuters says November figures are due on 14 December (earlier reports said 12 December)."
  },
  "keyNumbers": [
   {
@@ -52,9 +52,9 @@
  "forYou": "Food and fuel are driving the rise, so household grocery and transport bills feel it first. Rural inflation is running higher than urban.",
  "upcoming": [
   {
-   "date": "2026-12-12",
-   "label": "12 Dec",
-   "text": "November inflation data released"
+   "date": "2026-12-14",
+   "label": "14 Dec",
+   "text": "November retail (CPI) inflation released, per Reuters (earlier reports said 12 Dec)"
   },
   {
    "date": "2026-12-14",
@@ -62,7 +62,7 @@
    "text": "November wholesale (WPI) inflation"
   }
  ],
- "next": "November inflation out 12 Dec; the RBI raised its rate to 6% on 4 Dec.",
+ "next": "November inflation due 14 Dec, per Reuters; economists expect about 6.3%. The RBI raised its rate to 6% on 4 Dec.",
  "links": [
   "rbi-rate-cycle",
   "west-asia-oil"
@@ -416,6 +416,37 @@
    ],
    "link": "rbi-rate-cycle",
    "added": "2026-12-04"
+  },
+  {
+   "date": "2026-12-09",
+   "dateLabel": "9 Dec 2026",
+   "phase": "forecast",
+   "title": "Economists polled by Reuters expect November inflation of 6.3%",
+   "summary": "Retail inflation probably rose to 6.30% in November from 6.09% in October, according to the middle forecast of 36 economists polled by Reuters from 3 to 9 December, per Business Standard. Forecasts ranged from 5.50% to 6.60%. Food inflation is expected to rise to 9.20% from 8.94%; bad weather has roughly doubled onion prices since the start of the year, and milk, eggs and sugar have also become dearer. \"We are expecting the momentum in food prices to continue,\" said Indranil Pan of Yes Bank. These are forecasts, not official data. Reuters says the official figures are due on 14 December.",
+   "status": "Stated · Reuters poll",
+   "numbers": [
+    {
+     "k": "Poll forecast, Nov",
+     "v": "6.30% (range 5.50–6.60%)"
+    },
+    {
+     "k": "Food inflation forecast, Nov",
+     "v": "9.20%"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Reuters (via Business Standard)",
+     "url": "https://www.business-standard.com/amp/economy/news/india-s-retail-inflation-likely-rose-to-6-3-in-nov-above-rbi-target-poll-126120900305_1.html",
+     "primary": true
+    },
+    {
+     "name": "IUX24",
+     "url": "https://www.iux24.com/news/india-consumer-inflation-expected-to-rise-in-november-due-to-higher-food-prices-20261209/"
+    }
+   ],
+   "differs": "Reuters gives the release date of November's figures as 14 December; earlier reports, including the 1 December HSBC report, said 12 December.",
+   "added": "2026-12-10"
   }
  ],
  "chart": {

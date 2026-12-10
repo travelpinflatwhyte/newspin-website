@@ -16,10 +16,10 @@
   "delta": "chance it lasts to March 2027",
   "deltaTone": "neutral",
   "bigLabel": "The World Meteorological Organization's forecast, 3 Dec 2026, that El Niño conditions continue through March 2027",
-  "updated": "2026-12-04",
+  "updated": "2026-12-10",
   "glance": {
     "what": "El Niño is a natural warming of the surface of the central and eastern Pacific Ocean that shifts rain and heat around the world. The US weather agency NOAA declared one in June 2026. On 3 December the World Meteorological Organization (WMO) said it is the strongest since modern records began in 1950, and that it will almost certainly last until at least March 2027.",
-    "why": "El Niño years tend to bring drought to some regions and floods to others, and push up global temperatures. India's 2026 monsoon ended 12.6% below normal, its weakest since 2015. Peru and Ecuador have declared emergencies over heavy rain and floods.",
+    "why": "El Niño years tend to bring drought to some regions and floods to others, and push up global temperatures. India's 2026 monsoon ended 12.6% below normal, its weakest since 2015. Peru and Ecuador have declared emergencies over heavy rain and floods; in Ecuador at least 45 people have died in rain-related disasters since late August.",
     "next": "The WMO expects El Niño to peak in December–January and its effects to be felt well into 2027. NOAA, whose own analysis does not yet call the event a record, is due to publish its next monthly update."
   },
   "keyNumbers": [
@@ -150,6 +150,41 @@
         }
       ],
       "added": "2026-12-04"
+    },
+    {
+      "date": "2026-12-06",
+      "dateLabel": "6 Dec 2026",
+      "phase": "world",
+      "title": "Ecuador's rain death toll since August rises to at least 45 as storms hit over the weekend",
+      "summary": "Heavy rain over the weekend of 5–6 December caused floods and landslides in Ecuador, which has been on red alert for El Niño since 29 August. Ecuador's government counted 45 deaths and 26 injuries between 29 August and 6 December, per El País Cali; Primicias, citing the national risk management agency, gave 46. Five children died when a landslide hit a home in Santo Domingo de los Tsáchilas, and San Vicente in Manabí province also had deaths. The UN migration agency IOM said more than 144,000 people had been affected by the rain since August and more than 38,000 homes damaged, with more than 4,000 more people affected each day, per Al Jazeera. \"We know the risks, and the window for action is closing,\" said IOM regional director Juan Francisco Espinosa.",
+      "status": "Official data · Ecuador government, risk management agency; Stated · IOM",
+      "numbers": [
+        {
+          "k": "Deaths since 29 Aug",
+          "v": "45–46"
+        },
+        {
+          "k": "People affected (IOM)",
+          "v": "more than 144,000"
+        }
+      ],
+      "sources": [
+        {
+          "name": "El País (Cali)",
+          "url": "https://www.elpais.com.co/mundo/fenomeno-de-el-nino-en-ecuador-van-45-muertos-en-ecuador-y-mas-de-165000-damnificadas-tras-intensas-lluvias-0632.html",
+          "primary": true
+        },
+        {
+          "name": "Primicias",
+          "url": "https://www.primicias.ec/sociedad/elnino-balance-muertos-ecuador-santo-domingo-sanvicente-riesgos-138806/"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies"
+        }
+      ],
+      "differs": "El País Cali gives 45 deaths (government, to 6 December); Primicias gives 46 (risk management agency) and its later headline 47. For people affected, Primicias says more than 178,000, El País Cali 93,346 affected plus 72,534 who lost homes or belongings, and the IOM more than 144,000.",
+      "added": "2026-12-10"
     }
   ]
 }

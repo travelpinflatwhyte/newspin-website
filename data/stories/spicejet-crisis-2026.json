@@ -12,16 +12,16 @@
  "dek": "How one of India's oldest budget airlines came to cancel one in five flights, what it owes, and how it plans to raise up to ₹5,500 crore.",
  "seoTitle": "SpiceJet crisis 2026: cancellations, dues, fundraising",
  "importance": 3,
- "status": "Auditor resigns; government deadline 10 Dec",
+ "status": "Staff dues ≈₹450 cr reported; deadline 10 Dec",
  "tone": "hot",
  "big": "6 days",
  "delta": "scheduled flights paused, 5–10 Dec",
  "bigLabel": "SpiceJet says it will run no scheduled flights from 5 to 10 December and restart on 11 December on a revised schedule; charter flights continue. It had flown two scheduled flights on 4 December and none on 3 December, PTI reports.",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "glance": {
   "what": "SpiceJet has paused all its scheduled flights from 5 to 10 December and says it will restart on 11 December with a smaller schedule, adding flights gradually; it keeps flying charters. It had run almost no scheduled flights since 2 December. The airline says it is in talks with investors; none of the up to ₹5,500 crore its board approved on 18 November has been raised. It is reported to be flying about six aircraft, and the DGCA had already capped it at 20 flights a day, down from 66.",
   "why": "Passengers face last-minute cancellations, long delays and slow refunds. The aviation minister said in September that the regulator was reviewing SpiceJet's operations and finances.",
-  "next": "The government has given SpiceJet until 10 December to restructure and set up a cell to handle refunds. Its auditor resigned on 5 December. SpiceJet plans to restart scheduled flights on 11 December and says it hopes to raise about ₹250 crore this week."
+  "next": "The government has given SpiceJet until 10 December to restructure and set up a cell to handle refunds. Its auditor resigned on 5 December, and staff dues of about ₹450 crore are reported. SpiceJet plans to restart scheduled flights on 11 December and says it hopes to raise about ₹250 crore this week."
  },
  "keyNumbers": [
   {
@@ -29,6 +29,11 @@
    "value": "0",
    "note": "reported, industry and airport sources",
    "hot": true
+  },
+  {
+   "label": "Staff dues",
+   "value": "≈₹450 cr",
+   "note": "reported, 9 Dec (salaries, TDS, provident fund)"
   },
   {
    "label": "Daily flights allowed",
@@ -906,6 +911,53 @@
    ],
    "key": true,
    "added": "2026-12-09"
+  },
+  {
+   "date": "2026-12-09",
+   "dateLabel": "9 Dec 2026",
+   "phase": "market",
+   "title": "Staff dues of about ₹450 crore reported; shares rise 5% after the minister's comments",
+   "summary": "SpiceJet owes its staff nearly ₹450 crore, including more than six months of unpaid salaries, 21 months of tax deducted from pay (TDS) that has not been paid to the government, and 14 months of provident fund (retirement savings) contributions, Business Standard reports, citing the Hindustan Times; The Pioneer reports the same estimate, citing Times Now and sources familiar with the matter. SpiceJet did not respond to Business Standard. Some employees told Business Standard they are borrowing money or taking other work, and several pilots have left in recent months. SpiceJet's audited 2025–26 results disclose delays in depositing TDS, and the company says it has received notices from regulators and is fixing the lapses, per Business Standard. Separately, SpiceJet's shares rose 5% to ₹8.02 at their highest on 9 December, ending four days of falls, after Civil Aviation Minister Ram Mohan Naidu said the government was giving the airline time to reorganise, per Business Today and IIFL.",
+   "status": "Reported · Hindustan Times, Times Now (via Business Standard, The Pioneer); Market data · BSE (via Business Today, IIFL)",
+   "numbers": [
+    {
+     "k": "Staff dues",
+     "v": "≈ ₹450 crore (reported)"
+    },
+    {
+     "k": "Unpaid salaries",
+     "v": "6+ months (reported)"
+    },
+    {
+     "k": "Day's high",
+     "v": "₹8.02 (+5%)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/india-news/spicejet-faces-450-cr-in-staff-dues-as-financial-troubles-deepen-report-126120900308_1.html",
+     "primary": true
+    },
+    {
+     "name": "The Pioneer",
+     "url": "https://dailypioneer.com/india/spicejet-employee-dues-estimated-at-rs-450-crore-pf-pending-for-14-months-says-report"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/companies/news/spicejet-employees-borrow-money-seek-alternative-jobs-amid-salary-delays-126120901201_1.html"
+    },
+    {
+     "name": "Business Today",
+     "url": "https://www.businesstoday.in/markets/stocks/story/spicejet-shares-snap-4-session-losing-streak-climb-5-heres-why-572126-2026-12-09"
+    },
+    {
+     "name": "IIFL",
+     "url": "https://www.indiainfoline.com/news/companies/spicejet-share-price-rises-5-after-government-signals-more-time-for-airline-to-stabilise-operations"
+    }
+   ],
+   "differs": "The Pioneer (citing Times Now) puts unpaid salaries at over ₹200 crore of the total; Business Standard does not give a salary figure.",
+   "added": "2026-12-10"
   }
  ],
  "deltaTone": "bad"

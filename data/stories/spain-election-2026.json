@@ -12,13 +12,13 @@
   "dek": "Pedro Sánchez called an early election after parliament rejected his housing plans. Polls put the conservative PP ahead, with the far-right Vox third.",
   "seoTitle": "Spain snap election 2026: timeline",
   "importance": 3,
-  "status": "Feijóo open to a full coalition with Vox",
+  "status": "PP: Vox talks 'serious', nothing concrete yet",
   "tone": "hot",
   "big": "184",
   "delta": "PP + Vox seats",
   "deltaTone": "neutral",
   "bigLabel": "Seats for the PP (132) and Vox (52) together after votes from abroad were added, per the provisional count reported by El Español on 4 December. 176 of 350 is a majority. Election-night figures from Reuters (99% counted) gave 187 (PP 135). The count is official only after provincial boards finish by 7 December.",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "glance": {
     "what": "Spain votes on 29 November in a general election called early by Socialist (PSOE) prime minister Pedro Sánchez. He dissolved parliament on 5 October after it rejected two of his government's bills to protect renters from eviction, amid large protests over housing costs. Most polls put the conservative People's Party (PP), led by Alberto Núñez Feijóo, first and the far-right Vox, led by Santiago Abascal, third.",
     "why": "Spain is the European Union's fourth-largest economy. Some polls project that the PP and Vox together could win a majority, which could bring Vox into national government talks for the first time. Housing costs, corruption cases around the Socialists, and migration are the main campaign issues.",
@@ -450,6 +450,26 @@
         }
       ],
       "added": "2026-12-09"
+    },
+    {
+      "date": "2026-12-09",
+      "dateLabel": "9 Dec 2026",
+      "phase": "world",
+      "title": "PP says talks with Vox are 'serious' but nothing is concrete yet; both deny a report on cabinet posts",
+      "summary": "PP national spokesman Borja Sémper called the negotiations with Vox \"reasonable\" and \"serious\" but said \"there is still nothing concrete\", per Europa Press (via PressDigital). PP parliamentary spokeswoman Ester Muñoz asked for discretion, said the policy programme comes before the \"structure of government\", and said the PP is working to close a deal before parliament meets on 23 December. She said an investiture before 6 January is very difficult. Argentina's Perfil reported a leaked offer of a deputy prime minister post for Vox leader Santiago Abascal and four ministries; both the PP and Vox denied it.",
+      "status": "Stated · PP; Reported · Perfil (denied by PP and Vox)",
+      "sources": [
+        {
+          "name": "PressDigital (Europa Press)",
+          "url": "https://www.pressdigital.es/articulo/politica/2026-12-09/6125769-pp-apela-discrecion-buena-negociacion-vox-estamos-poniendo-toda-carne-asador",
+          "primary": true
+        },
+        {
+          "name": "Perfil",
+          "url": "https://www.perfil.com/mas-perfil/rdc-feijoo-y-abascal-negocian-una-coalicion-con-una-vicepresidencia-y-cuatro-ministerios-para-vox-aSnqy1B9GZfG"
+        }
+      ],
+      "added": "2026-12-10"
     }
   ]
 }

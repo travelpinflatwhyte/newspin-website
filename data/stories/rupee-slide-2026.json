@@ -9,23 +9,23 @@
   "dek": "From near 89 to the dollar in January to a record low near 96.90, then a rebound in November. What moved the rupee this year.",
   "seoTitle": "Rupee vs dollar 2026: record lows and the rebound",
   "importance": 4,
-  "status": "Stronger at 92.54 per dollar",
+  "status": "Flat at 92.53 per dollar; Fed raises US rates",
   "tone": "live",
-  "big": "92.54",
-  "delta": "▲ 18 paise on 8 Dec",
-  "deltaTone": "bad",
-  "bigLabel": "Rupees per US dollar at the close on 8 Dec (PTI, provisional; Free Press Journal). Eight-month high of 92.20 on 25 Nov; record closing low 96.88 on 8 Oct.",
-  "updated": "2026-12-09",
+  "big": "92.53",
+  "delta": "Flat on 9 Dec",
+  "deltaTone": "neutral",
+  "bigLabel": "Rupees per US dollar at the close on 9 Dec (Reuters, via Business Recorder; IUX24). Eight-month high of 92.20 on 25 Nov; record closing low 96.88 on 8 Oct.",
+  "updated": "2026-12-10",
   "glance": {
     "what": "The rupee hit a string of record lows in 2026, with a record closing low of 96.88 per dollar on 8 October. It strengthened for most of November, closing at an eight-month high of 92.20 on 25 November. After slipping to 93.00 on 27 November, it rose 60 paise to 92.40 on 30 November on foreign inflows and closed unchanged on 1 December, per PTI. It fell 53 paise to 92.95 on 2 December and ended little changed at 92.97 on 3 December. On 4 December it closed at 93.00 (PTI; Reuters 92.97) after the RBI raised its repo rate by half a point to 6%.",
     "why": "A weaker rupee makes imports like oil, electronics and foreign travel or education more expensive, and adds to inflation.",
-    "next": "Oil refiners buying dollars in the market again, oil prices and the RBI's policy decision on 4 December are the near-term factors. A stronger dollar on US rate-rise bets would add pressure."
+    "next": "The US Fed raised rates by a quarter point on 9 December, after Indian markets closed, and signalled more rises in 2027; a stronger dollar would add pressure. Oil prices and foreign investor flows are the other near-term factors."
   },
   "keyNumbers": [
     {
-      "label": "Rupee per $, 8 Dec",
-      "value": "92.54",
-      "note": "close, +18 paise (PTI, provisional)",
+      "label": "Rupee per $, 9 Dec",
+      "value": "92.53",
+      "note": "close, flat (Reuters)",
       "hot": true
     },
     {
@@ -46,7 +46,7 @@
   ],
   "forYou": "Anything priced in dollars costs more: foreign trips, overseas tuition, imported gadgets. Families receiving money from abroad get more rupees per dollar or dirham.",
   "upcoming": [],
-  "next": "Watch the US Fed's decision on 9 December, oil prices and foreign investor flows.",
+  "next": "How the rupee reacts to the Fed's 9 December rate rise and its signal of more rises in 2027; oil prices and foreign investor flows.",
   "links": [
     "west-asia-oil",
     "rbi-rate-cycle"
@@ -901,6 +901,33 @@
       ],
       "differs": "PTI labels 92.54 a provisional close; the Free Press Journal reports it as the close.",
       "added": "2026-12-09"
+    },
+    {
+      "date": "2026-12-09",
+      "dateLabel": "9 Dec 2026",
+      "phase": "market",
+      "title": "Rupee ends flat at 92.53 per dollar before the Fed's rate rise",
+      "summary": "The rupee closed almost unchanged at 92.53 per US dollar on Wednesday, against 92.535 on Tuesday, per Reuters (via Business Recorder) and IUX24. Steady dollar sales by a British-based bank lifted it in the morning, but money leaving the country after a large share sale (a block deal) erased the gains, Reuters reported. Traders were cautious before the US Federal Reserve's decision. After Indian markets closed, the Fed raised US rates by a quarter point to 4%–4.25% and signalled more rises in 2027 (see US markets). Higher US rates tend to strengthen the dollar against currencies like the rupee.",
+      "status": "Market data · Reuters, IUX24",
+      "numbers": [
+        {
+          "k": "Close, 9 Dec",
+          "v": "92.53 per $ (flat)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters (via Business Recorder)",
+          "url": "https://www.brecorder.com/news/40452806/indian-rupee-ends-flat-forward-premiums-slip-with-focus-turning-to-fed-decision",
+          "primary": true
+        },
+        {
+          "name": "IUX24",
+          "url": "https://www.iux24.com/news/indian-rupee-ends-flat-as-forward-premiums-slip-ahead-of-fed-rate-decision-20261209/"
+        }
+      ],
+      "link": "us-markets-daily",
+      "added": "2026-12-10"
     }
   ]
 }

@@ -16,7 +16,7 @@
  "dek": "From GPT-4.5 to GPT-6 in 19 months, plus a confidential IPO filing, billions in losses and a race with Anthropic.",
  "seoTitle": "OpenAI timeline 2025–2026: GPT-5 to GPT-6, IPO",
  "importance": 4,
- "status": "WSJ: sales running nearly 20% below target",
+ "status": "ChatGPT adds violence warnings and account pauses",
  "tone": "live",
  "big": "≈ $50 bn",
  "delta": "annualised, end-Nov",
@@ -960,7 +960,33 @@
     }
    ],
    "added": "2026-12-09"
+  },
+  {
+   "date": "2026-12-09",
+   "dateLabel": "9 Dec 2026",
+   "phase": "policy",
+   "title": "ChatGPT will warn, end chats and pause accounts for 24 hours when users seem fixated on violence",
+   "summary": "OpenAI said it is adding earlier steps to stop harmful conversations, built with Moonshot, a violence-prevention group. ChatGPT may show warnings when someone seems fixated on violence, end a chat that raises concerns about others' safety, and pause an account for 24 hours if this continues across chats. Talking about violence in the news is not enough to trigger them, OpenAI said. Parents with linked teen accounts may be notified. OpenAI estimates about 60% of accounts that reached review by its safety staff would have been warned, cut off or paused first. The changes are rolling out gradually. They came a day after a court filing in lawsuits over a February shooting in Tumbler Ridge, Canada, said ChatGPT had produced violent scenarios for the attacker, AI Lookout reported; OpenAI has asked the court to dismiss those suits.",
+   "status": "Confirmed · OpenAI",
+   "numbers": [
+    {
+     "k": "Account pause",
+     "v": "24 hours"
+    }
+   ],
+   "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+     "primary": true
+    },
+    {
+     "name": "AI Lookout",
+     "url": "https://ailookout.news/blog/openai-moonshot-violence-interventions-chatgpt"
+    }
+   ],
+   "added": "2026-12-10"
   }
  ],
- "updated": "2026-12-09"
+ "updated": "2026-12-10"
 }

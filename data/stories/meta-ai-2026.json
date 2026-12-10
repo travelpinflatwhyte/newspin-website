@@ -16,7 +16,7 @@
  "dek": "After Llama 4 disappointed, Meta spent billions on a new superintelligence lab, dropped the Llama name and shipped the Muse models.",
  "seoTitle": "Meta AI timeline 2025–2026: Llama 4 to Muse",
  "importance": 3,
- "status": "Weighs a phone-like Muse device",
+ "status": "Releases Muse Ember 1.1, a cheaper worker model",
  "tone": "live",
  "big": "6",
  "delta": "releases in 6 months",
@@ -403,7 +403,38 @@
     }
    ],
    "added": "2026-12-05"
+  },
+  {
+   "date": "2026-12-07",
+   "dateLabel": "7 Dec 2026",
+   "phase": "ai",
+   "title": "Meta releases Muse Ember 1.1, a cheaper update to its low-cost worker model",
+   "summary": "Meta released Muse Ember 1.1, an update to the low-cost model it uses for coding and for 'worker' agents that carry out steps planned by a bigger model. Meta says it is better at multi-step tool tasks and faster with long inputs. It costs $0.07 per million input tokens and $0.35 per million output tokens (tokens are chunks of text), about 30% less than Muse Ember 1.0, and Meta dropped its extra charge for long prompts. It is free on Muse Code and the Meta Model API until 15 December (US Pacific time). SiliconANGLE reports it scored 54% on a coding test where Anthropic's Claude Haiku 5.5 scored 33.3%; that comparison was not checked independently.",
+   "status": "Confirmed · Meta",
+   "numbers": [
+    {
+     "k": "Input price",
+     "v": "$0.07 per m tokens"
+    },
+    {
+     "k": "Cheaper than 1.0",
+     "v": "≈ 30%"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Meta",
+     "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
+     "primary": true
+    },
+    {
+     "name": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/08/meta-launches-muse-ember-1-1-with-major-efficiency-improvements/"
+    }
+   ],
+   "differs": "Meta's blog is dated 7 December; SiliconANGLE reports the announcement on 8 December.",
+   "added": "2026-12-10"
   }
  ],
- "updated": "2026-12-05"
+ "updated": "2026-12-10"
 }

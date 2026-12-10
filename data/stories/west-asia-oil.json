@@ -13,22 +13,22 @@
   "dek": "How the US–Iran conflict disrupted the world’s most important oil route, and why it matters so much to India.",
   "seoTitle": "Strait of Hormuz crisis 2026: oil and India",
   "importance": 4,
-  "status": "Drone hits Saudi gas facility; Brent at $90.75",
+  "status": "Houthi strike hits Riyadh's Kingdom Tower; Brent at $89.70",
   "tone": "live",
-  "big": "$90.75",
-  "delta": "▲ 0.96% on 8 Dec",
-  "bigLabel": "Brent settlement price on 8 Dec, per Reuters (via The Circuitry) and Eurasia Business News",
-  "updated": "2026-12-09",
+  "big": "$89.70",
+  "delta": "▼ 1.16% on 9 Dec",
+  "bigLabel": "Brent settlement price on 9 Dec, per Reuters (via The Circuitry) and The Library market report",
+  "updated": "2026-12-10",
   "glance": {
     "what": "Since the war began, shipping through the Strait of Hormuz has been disrupted. Brent peaked near $118 in late October, then fell sharply in November as Qatar mediated talks between Iran and the US, before rebounding on fresh attacks.",
     "why": "India imports most of its crude oil, and a large share of its oil, LNG and almost all its LPG has passed through Hormuz. The government says it absorbed ₹43 of a needed ₹50-a-litre diesel increase.",
-    "next": "Brent fell just under 19% in November, its first monthly fall since June, then jumped nearly 5% on 1 December after Iran's Revolutionary Guards claimed more tankers hit mines near Hormuz (unconfirmed). It fell about 2% on 3 December as US stockpiles grew. The US says the main shipping lanes are clear of mines. Iran says it will keep restricting the strait until the US accepts its terms; Qatar says contacts continue to revive talks. OPEC+ put off decisions on later 2027 quotas to 6 June 2027. On 5 December the Indian-flagged tanker Desh Viraat was hit by an unknown projectile off Fujairah; all 33 Indian crew are safe."
+    "next": "Brent fell just under 19% in November, its first monthly fall since June, then jumped nearly 5% on 1 December after Iran's Revolutionary Guards claimed more tankers hit mines near Hormuz (unconfirmed). It fell about 2% on 3 December as US stockpiles grew. The US says the main shipping lanes are clear of mines. Iran says it will keep restricting the strait until the US accepts its terms; Qatar says contacts continue to revive talks. OPEC+ put off decisions on later 2027 quotas to 6 June 2027. On 5 December the Indian-flagged tanker Desh Viraat was hit by an unknown projectile off Fujairah; all 33 Indian crew are safe. On 7 December a Qatari gas tanker was hit in the strait; Qatar blamed Iran. On 9 December a Houthi strike hit Riyadh's Kingdom Tower, injuring 13, but Brent fell to $89.70 as US fuel stocks rose."
   },
   "keyNumbers": [
     {
-      "label": "Brent, 8 Dec",
-      "value": "$90.75",
-      "note": "settlement, +0.96%",
+      "label": "Brent, 9 Dec",
+      "value": "$89.70",
+      "note": "settlement, −1.16%",
       "hot": true
     },
     {
@@ -1666,6 +1666,32 @@
       "added": "2026-12-07"
     },
     {
+      "date": "2026-12-07",
+      "dateLabel": "7 Dec 2026",
+      "phase": "conflict",
+      "title": "Qatari LNG tanker hit in the Strait of Hormuz; Qatar blames Iran",
+      "summary": "The Qatari gas tanker Umm Slal, owned by Qatar's shipping company Nakilat, was hit by an unknown projectile and caught fire about 9 nautical miles north of Khasab in the Strait of Hormuz on Monday, per the UK maritime agency UKMTO (via Seatrade Maritime). Nakilat said the crew were unharmed. Qatar's Foreign Ministry blamed Iran, calling it \"a serious escalation\", and urged Iran to stop attacks on neighbouring countries, per Al-Monitor and Seatrade Maritime. It was the second attack on a gas (LNG) tanker in the strait in about a week, Seatrade Maritime reported. No Iranian response was reported.",
+      "status": "Confirmed · Nakilat, UKMTO; Allegation · Qatar (Iran responsible)",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Al-Monitor",
+          "url": "https://www.al-monitor.com/originals/2026/12/qatar-blames-iran-lng-tanker-attack-strait-hormuz-exports-lag",
+          "primary": true
+        },
+        {
+          "name": "Seatrade Maritime",
+          "url": "https://www.seatrade-maritime.com/security/qatar-calls-attack-on-lng-carrier-umm-slal-a-dangerous-escalation-"
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
+        }
+      ],
+      "differs": "Outlets translate Qatar's statement differently: \"a serious escalation\" (Al-Monitor), \"a dangerous escalation\" (Seatrade Maritime) and \"a grave escalation\" (ABC News).",
+      "added": "2026-12-10"
+    },
+    {
       "date": "2026-12-08",
       "dateLabel": "8 Dec 2026",
       "phase": "conflict",
@@ -1707,6 +1733,54 @@
       ],
       "key": true,
       "added": "2026-12-09"
+    },
+    {
+      "date": "2026-12-09",
+      "dateLabel": "9 Dec 2026",
+      "phase": "conflict",
+      "title": "Houthi strike hits Riyadh's Kingdom Tower, injuring 13; Brent falls to $89.70",
+      "summary": "A projectile hit the lower part of Kingdom Tower, a 99-storey skyscraper in Riyadh, at about 1:20 am on Wednesday, a day after the Houthis said the tower was a target and told people to leave, per AFP (via CBS News) and Al Jazeera. Saudi Civil Defence said 13 people were injured, seven Saudis and six foreign residents, including one from India, and reported material damage. The Saudi-led coalition said its air defences destroyed missiles fired at Riyadh. A Houthi official said the group had targeted the tower after a warning. Qatar and Egypt condemned the attack, per Gulf News. Oil prices still fell: Brent settled at $89.70 a barrel, down 1.16% and its lowest close in more than two weeks, as US stocks of crude and fuel rose more than expected and the Fed's rate rise lifted the dollar, per Reuters (via The Circuitry).",
+      "status": "Confirmed · Saudi Civil Defence; Stated · Houthis; Market data · Reuters",
+      "numbers": [
+        {
+          "k": "Injured",
+          "v": "13"
+        },
+        {
+          "k": "Brent, 9 Dec",
+          "v": "$89.70 (−$1.05, −1.16%)"
+        },
+        {
+          "k": "US crude stocks",
+          "v": "+2.4 million barrels (EIA)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
+          "primary": true
+        },
+        {
+          "name": "AFP (via CBS News)",
+          "url": "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/"
+        },
+        {
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/uae/middle-east-war-8-things-uae-residents-need-to-know-tonight-december-9-1.500777389"
+        },
+        {
+          "name": "The Circuitry (Reuters)",
+          "url": "https://thecircuitry.to/article/oil-falls-as-wti-settles-at-8201-and-brent-at-8970-mxgnsm2j"
+        },
+        {
+          "name": "The Library (market report)",
+          "url": "https://thelibraryestate.com/futures-options-market-report-oil-settles-lower-as-u-s-stock-builds-beat-forecasts-on-fed-hike-day-dec-9-2026/"
+        }
+      ],
+      "differs": "Coalition statements differ on what was shot down: two ballistic missiles (Al Jazeera) or two cruise missiles plus at least two ballistic missiles (CBS News). The time is given as about 1:20 am (AFP, via CBS News) and 1:27 am (Cornerstone Futures).",
+      "key": true,
+      "added": "2026-12-10"
     }
   ],
   "deltaTone": "neutral"

@@ -14,17 +14,17 @@
  "dek": "A plan to enlarge the Lok Sabha and assemblies by half and add seats for women failed in April. A revised version passed both Houses in December.",
  "seoTitle": "Delimitation bill 2026: Lok Sabha seats explained",
  "importance": 4,
- "status": "Six states approve; 14 needed",
+ "status": "Ten states approve; 14 needed",
  "tone": "hot",
  "big": "850",
  "delta": "proposed Lok Sabha maximum",
  "deltaTone": "neutral",
  "bigLabel": "Proposed maximum size of the Lok Sabha under the Constitution (132nd Amendment) Bill, up from the current limit of 550 (The Wire). The Lok Sabha has 543 seats now.",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "glance": {
   "what": "Parliament has passed bills that would raise every state's number of Lok Sabha and assembly seats by 50% and bring in seats reserved for women. The Lok Sabha voted 363 to 166 on 1 December and the Rajya Sabha 177 to 65 on 3 December, both above the two-thirds needed. A similar package failed on 17 April 2026, 298 to 230.",
   "why": "Delimitation decides how many MPs and MLAs each state gets and where constituency lines fall. Since 1976 each state's share of Lok Sabha seats has been frozen on 1971 population figures. Southern states, whose populations grew more slowly, have feared losing seats to northern states if seats were redrawn by today's population. Raising every state's seats by the same proportion keeps each state's share as it is. The bills would also bring in the one-third quota for women passed in 2023.",
-  "next": "At least half the state legislatures (14 of 28) must approve the constitutional amendment. Six had done so by 8 December: Andhra Pradesh, Assam, Bihar, Madhya Pradesh, Manipur and Maharashtra. More states are due to vote from 9 to 11 December. Then the President must sign it, and a delimitation commission would redraw constituencies."
+  "next": "At least half the state legislatures (14 of 28) must approve the constitutional amendment. Ten had done so by the night of 9 December: Andhra Pradesh, Arunachal Pradesh, Assam, Bihar, Chhattisgarh, Madhya Pradesh, Maharashtra, Manipur, Meghalaya and Mizoram. More states are due to vote on 10 and 11 December. Then the President must sign it, and a delimitation commission would redraw constituencies."
  },
  "keyNumbers": [
   {
@@ -62,11 +62,6 @@
  "forYou": "If the bills become law, your state would get more MPs and MLAs, and constituency boundaries would be redrawn, so your constituency may change. One in three seats would be reserved for women. Nothing changes for voters until a delimitation commission redraws the map.",
  "upcoming": [
   {
-   "date": "2026-12-09",
-   "label": "9 Dec",
-   "text": "Chhattisgarh, Rajasthan and Meghalaya expected to vote (ThePrint)"
-  },
-  {
    "date": "2026-12-10",
    "label": "10 Dec",
    "text": "Gujarat, Odisha and West Bengal expected to vote (ThePrint)"
@@ -74,10 +69,10 @@
   {
    "date": "2026-12-11",
    "label": "11 Dec",
-   "text": "Nagaland, Sikkim and Tripura expected to vote (ThePrint)"
+   "text": "Nagaland, Sikkim and Tripura expected to vote (ThePrint); Rajasthan's Assembly resumes debate (Nation Press)"
   }
  ],
- "next": "Approval by at least 14 of the 28 state legislatures; six had approved by 8 December and more sit from 9 to 11 December. Then the President's signature, and a delimitation commission to redraw the map. Kapil Sibal has said the bills will be challenged in court.",
+ "next": "Approval by at least 14 of the 28 state legislatures; ten had approved by 9 December and more sit on 10 and 11 December. Then the President's signature, and a delimitation commission to redraw the map. Kapil Sibal has said the bills will be challenged in court.",
  "links": [],
  "events": [
   {
@@ -770,6 +765,57 @@
    ],
    "differs": "Sitting dates differ: ThePrint lists Chhattisgarh, Rajasthan and Meghalaya on 9 December and Gujarat, Odisha and West Bengal on 10 December; Deccan Herald had Chhattisgarh on 7 December.",
    "added": "2026-12-09"
+  },
+  {
+   "date": "2026-12-09",
+   "dateLabel": "9 Dec 2026",
+   "phase": "policy",
+   "title": "Arunachal, Meghalaya, Mizoram and Chhattisgarh approve; ten states have now ratified",
+   "summary": "Four more state legislatures approved the Constitution (132nd Amendment) Bill on Wednesday, 9 December. Meghalaya adopted the resolution by voice vote, per its Speaker; the VPP and Trinamool Congress members opposed it, per ETV Bharat. Arunachal Pradesh approved it by voice vote in a special session, per ETV Bharat. In Mizoram the resolution passed with 23 votes (21 from the ruling ZPM and two from the BJP), per Nation Press; nine of the ten MNF members walked out. PTI counted nine states after these three votes. Late that night Chhattisgarh's Assembly passed the resolution 51 to 36 after more than 12 hours of debate, per PTI and IBC24; Congress demanded a recorded count (a division). Congress leader Bhupesh Baghel said he does not oppose women's reservation but questioned how it and delimitation would be carried out. That takes the total to ten of the 14 states needed. Rajasthan's Assembly took up the bill on 9 December and adjourned until 11 December; Congress MLAs there have said they will oppose it.",
+   "status": "Reported · PTI, ETV Bharat, Nation Press, IBC24",
+   "numbers": [
+    {
+     "k": "States approved",
+     "v": "10 of 28 (14 needed)"
+    },
+    {
+     "k": "Chhattisgarh vote",
+     "v": "51–36"
+    },
+    {
+     "k": "Mizoram votes in favour",
+     "v": "23 of 40 members"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Navhind Times (PTI), 10 Dec",
+     "url": "https://navhindtimes.in/national-news/3-northeastern-states-ratify-delimitation-bill/",
+     "primary": true
+    },
+    {
+     "name": "ETV Bharat",
+     "url": "https://www.etvbharat.com/en/state/meghalaya-assembly-passes-resolution-to-ratify-132nd-constitutional-amendment-enn26120903702"
+    },
+    {
+     "name": "Nation Press (Mizoram)",
+     "url": "https://www.nationpress.com/national/mizoram-ratifies-132nd-amendment-amid-walkout"
+    },
+    {
+     "name": "Prabhasakshi (PTI-Bhasha, Chhattisgarh)",
+     "url": "https://prabhasakshi.com/national/chhattisgarh-assembly-passes-resolution-approving-women-reservation-constitution-amendment-bill"
+    },
+    {
+     "name": "IBC24 (Chhattisgarh)",
+     "url": "https://ibc24.in/chhattisgarh/raipur/chhattisgarh-assembly-passes-women-reservation-delimitation-resolution-cm-vishnu-deo-sai-3857428.html"
+    },
+    {
+     "name": "Nation Press (Rajasthan)",
+     "url": "https://www.nationpress.com/national/rajasthan-tables-delimitation-bill-calf-in-house"
+    }
+   ],
+   "differs": "Nation Press reports the lone Congress MLA in Mizoram abstained but also says Congress walked out.",
+   "added": "2026-12-10"
   }
  ]
 }

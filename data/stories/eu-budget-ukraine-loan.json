@@ -9,13 +9,13 @@
   "dek": "All 27 EU countries must agree the bloc's 2028–2034 budget and a new loan to keep Ukraine funded in 2027. A first summit ended without a deal.",
   "seoTitle": "EU budget 2028–2034 and €45bn Ukraine loan: timeline",
   "importance": 3,
-  "status": "Summit ends without a deal",
+  "status": "Costa weighs crisis-fund option for Ukraine",
   "tone": "live",
   "big": "€45bn",
   "delta": "no deal yet",
   "deltaTone": "neutral",
   "bigLabel": "Proposed EU loan to cover Ukraine's 2027 wartime budget, per Euronews; AP and Al Jazeera give it as $49bn. EU leaders did not agree it at their 26 Nov summit.",
-  "updated": "2026-12-05",
+  "updated": "2026-12-10",
   "glance": {
     "what": "EU leaders met in Brussels on 26 November to agree the bloc's long-term budget for 2028–2034 and a new loan for Ukraine. After more than 12 hours of talks they had no deal on either, per AP. Some countries want a smaller budget, others want more money for farming and poorer regions, and four countries oppose using EU money for military aid to Ukraine.",
     "why": "The EU budget pays for farm subsidies, help for poorer regions, research and more across 27 countries. Ukraine depends on European money to keep its government and army running while the war with Russia goes on. Every country must agree, so one government can hold up the deal.",
@@ -130,6 +130,33 @@
       ],
       "link": "ukraine-peace-talks-2026",
       "added": "2026-11-27"
+    },
+    {
+      "date": "2026-12-09",
+      "dateLabel": "9 Dec 2026",
+      "phase": "policy",
+      "title": "Costa considers letting Ukraine use the EU's €395bn crisis fund, Politico reports",
+      "summary": "European Council President António Costa is considering giving Ukraine access to the EU's €395 billion crisis fund as part of a deal on the 2028–2034 budget, Politico reported, citing three diplomats, per Meduza and UNI. The fund was set up to help member states deal with unexpected crises. Diplomats said the idea would secure money for Kyiv until 2034. It is not a formal proposal and needs the backing of all 27 countries; Hungary and Slovakia, which are sceptical of aid to Kyiv, are expected to oppose it.",
+      "status": "Reported · Politico (via Meduza, UNI)",
+      "numbers": [
+        {
+          "k": "EU crisis fund",
+          "v": "€395bn"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Meduza (citing Politico)",
+          "url": "https://meduza.io/en/news/2026/12/09/european-council-proposes-giving-ukraine-access-to-eu-s-crisis-fund",
+          "primary": true
+        },
+        {
+          "name": "UNI India",
+          "url": "https://uniindia.com/international/finacial-aid-ukraine-eu/271270"
+        }
+      ],
+      "link": "ukraine-peace-talks-2026",
+      "added": "2026-12-10"
     }
   ]
 }

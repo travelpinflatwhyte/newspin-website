@@ -13,16 +13,16 @@
   "dek": "A tariff cut was announced with fanfare. Nine months later, courts, new duties and a sanctions law have kept it in limbo.",
   "seoTitle": "India–US trade deal 2026: tariffs timeline",
   "importance": 4,
-  "status": "Delhi round ends; no deal yet",
+  "status": "Goyal: deal likely 'in coming days'",
   "tone": "hot",
   "big": "10%",
   "delta": "deal unsigned",
   "bigLabel": "US duty on most Indian goods since 24 Jul",
-  "updated": "2026-12-04",
+  "updated": "2026-12-10",
   "glance": {
     "what": "The US and India announced a deal in February to cut US tariffs on Indian goods to 18% from 50%. On 18 November India's Commerce Secretary said the deal is \"more or less finalised\" but cannot be signed until the US sets its new tariff structure.",
     "why": "US tariffs decide how competitive Indian exports like textiles, gems, engineering goods and pharma are in India’s biggest export market.",
-    "next": "The foreign ministry said on 1 December that the deal is at an \"advanced stage\". A three-day round of talks in New Delhi was due to end on 2 December; no signing date has been given. Prime Minister Modi is due in the US for the G20 summit on 14–15 December, but it is not clear whether a deal will be announced there. The US has proposed a tariff of up to 25% on Indian goods, cut to 17% with a trade deal; comments are due by 5 January."
+    "next": "Piyush Goyal said on 8 December the deal is likely to be concluded \"in the coming days\", with most key points settled; no signing date has been given. Prime Minister Modi is due in the US for the G20 summit on 14–15 December, but it is not clear whether a deal will be announced there. The US has proposed a tariff of up to 25% on Indian goods, cut to 17% with a trade deal; comments are due by 5 January."
   },
   "keyNumbers": [
     {
@@ -501,6 +501,30 @@
         }
       ],
       "added": "2026-12-04"
+    },
+    {
+      "date": "2026-12-08",
+      "dateLabel": "8 Dec 2026",
+      "phase": "trade",
+      "title": "Goyal says the deal is likely to be concluded 'in the coming days'",
+      "summary": "Commerce Minister Piyush Goyal said on 8 December that the India-US trade deal is likely to be concluded in the coming days, with most of its key points finalised and the finer details \"nearing the final stages\", per PTI (via Nagaland Post) and The Pioneer. Speaking at the Agenda Aaj Tak event in New Delhi, he said India does not negotiate trade deals against a deadline. He said India will not cut duties on rice, dairy, poultry, wheat, corn, soybean or sugar. He said the planned $500 billion of purchases of US goods is an \"intention\", not a commitment. Prime Minister Modi starts a four-nation trip on 10 December that includes the G20 summit in the US on 14–15 December, per PTI. No signing date has been announced.",
+      "status": "Stated · Piyush Goyal",
+      "sources": [
+        {
+          "name": "Nagaland Post (PTI)",
+          "url": "https://nagalandpost.com/india-us-trade-deal-likely-to-be-concluded-in-coming-days-goyal/",
+          "primary": true
+        },
+        {
+          "name": "The Pioneer",
+          "url": "https://dailypioneer.com/world/india-us-trade-pact-nears-conclusion-goyal-says-most-key-points-finalised"
+        },
+        {
+          "name": "Nation Press",
+          "url": "https://www.nationpress.com/business/india-us-trade-deal-nears-finish-line-goyal"
+        }
+      ],
+      "added": "2026-12-10"
     }
   ]
 }

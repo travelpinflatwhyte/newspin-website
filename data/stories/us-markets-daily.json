@@ -10,48 +10,53 @@
   "dek": "How the S&P 500, Dow and Nasdaq opened and closed each trading day, the gap at the open, and the reasons reporters gave. Dates are US dates; the close comes at 2:30 am IST.",
   "seoTitle": "S&P 500, Dow and Nasdaq today: open, close and gap, day by day",
   "importance": 4,
-  "status": "S&P 500 up 0.48% ahead of the Fed's rate decision",
+  "status": "Fed raises rates; S&P 500 flat",
   "tone": "live",
-  "big": "7,257.08",
-  "delta": "▲ 0.48%",
-  "bigLabel": "S&P 500 close on Tuesday 8 Dec (US time), per Yahoo Finance and Vista Partners",
-  "updated": "2026-12-09",
+  "big": "7,258.07",
+  "delta": "▲ 0.01%",
+  "bigLabel": "S&P 500 close on Wednesday 9 Dec (US time), per AP and Vista Partners",
+  "updated": "2026-12-10",
   "market": {
     "index": "S&P 500",
     "second": "Dow and Nasdaq",
     "tz": "US time; closes 2:30 am IST"
   },
   "glance": {
-    "what": "The S&P 500 rose 0.48% to 7,257.08 on Tuesday 8 December, after falling 1.02% on Monday when Tesla dropped 10.4% on the end of its merger talks with SpaceX. Software shares led Tuesday's rebound; chip shares, including Nvidia, are still under pressure after Nvidia delayed its quarterly report.",
-    "why": "Doubts about AI spending, new US tariff proposals and expectations of a Fed rate rise in December are weighing on tech shares. Big US moves often set the tone for Indian markets the next trading day.",
-    "next": "The Fed announces its rate decision on Wednesday 9 December (US time, early Thursday in India); traders expect a quarter-point rise. US consumer price data follow later in the week."
+    "what": "The Fed raised its main rate by a quarter point to 4%–4.25% on Wednesday 9 December, its second rise this year, and its projections point to more rises in 2027. The S&P 500 dipped after the decision but closed almost unchanged at 7,258.07. Micron jumped 11%; Microsoft fell 4%.",
+    "why": "Higher US interest rates make borrowing dearer and tend to weigh on share prices, especially tech. Doubts about AI spending and new US tariff proposals are also weighing on tech shares. Big US moves often set the tone for Indian markets the next trading day.",
+    "next": "US consumer price data for November are due this week; traders will watch them for signs of how far the Fed may go in 2027."
   },
   "keyNumbers": [
     {
-      "label": "S&P 500, 8 Dec",
-      "value": "7,257.08",
-      "note": "+0.48%",
+      "label": "S&P 500, 9 Dec",
+      "value": "7,258.07",
+      "note": "+0.01%",
       "hot": true
     },
     {
       "label": "Dow",
-      "value": "50,738.80",
-      "note": "+0.63%"
+      "value": "50,735.17",
+      "note": "−0.01%"
     },
     {
       "label": "Nasdaq",
-      "value": "24,026.11",
-      "note": "+0.84%"
+      "value": "24,063.38",
+      "note": "+0.16%"
+    },
+    {
+      "label": "Fed funds rate",
+      "value": "4.00–4.25%",
+      "note": "+0.25 pt, 9 Dec"
     },
     {
       "label": "10-year yield",
-      "value": "≈ 5.00%",
+      "value": "≈ 4.94%",
       "note": "Vista Partners"
     }
   ],
   "forYou": "Indian IT companies earn much of their money in the US, and foreign investors move money between the two markets, so a sharp Wall Street fall often shows up in Indian shares the next morning. This is information, not investment advice.",
   "upcoming": [],
-  "next": "Next session: Wednesday 9 December, when the Fed announces its rate decision; traders expect a quarter-point rise, per Reuters and Yahoo Finance.",
+  "next": "Next session: Thursday 10 December. US consumer price data for November are due this week.",
   "links": [
     "india-markets-daily",
     "nvidia-huang-investigation",
@@ -1092,6 +1097,67 @@
       "differs": "The 10-year yield is given as 5.00% (Vista Partners) and 5.01% (The Motley Fool). The Motley Fool's article text rounds the S&P 500 to 7,253 (+0.43%); its own price data and the other reports give 7,257.08.",
       "link": "nvidia-huang-investigation",
       "added": "2026-12-09"
+    },
+    {
+      "date": "2026-12-09",
+      "dateLabel": "9 Dec 2026",
+      "phase": "market",
+      "title": "Fed raises rates to 4%–4.25%; S&P 500 ends flat after an afternoon dip",
+      "summary": "The US Federal Reserve raised its main interest rate by a quarter point to a range of 4% to 4.25% on Wednesday, its second rise this year, in a unanimous 12-0 vote, per Reuters and Stocktitan. Its statement said inflation \"remains elevated\". New projections show at least another half point of rises in 2027, and 8 of 18 officials see a third quarter-point rise, per Reuters. Fed Chair Kevin Warsh said the committee \"will deliver price stability\", per Vista Partners. Shares fell after the projections came out, then recovered. The S&P 500 closed at 7,258.07, up 0.99 points (under 0.1%), per AP and Vista Partners. The Dow fell 3.63 points to 50,735.17 and the Nasdaq rose 0.16% to 24,063.38. Micron rose 11.1% and Microsoft fell 4.0%, per Vista Partners; bitcoin rose above $50,000. The 10-year Treasury yield fell to about 4.94%. No report gave the opening level. What it means: higher US rates tend to lift the dollar, which can weigh on the rupee and on foreign money flowing into Indian shares.",
+      "status": "Confirmed · US Federal Reserve (via Reuters); Market data · AP, Vista Partners",
+      "numbers": [
+        {
+          "k": "Fed funds target",
+          "v": "4.00%–4.25% (+0.25 pt)"
+        },
+        {
+          "k": "S&P 500",
+          "v": "7,258.07 (+0.99, +0.01%)"
+        },
+        {
+          "k": "Dow",
+          "v": "50,735.17 (−3.63, −0.01%)"
+        },
+        {
+          "k": "Nasdaq",
+          "v": "24,063.38 (+37.28, +0.16%)"
+        },
+        {
+          "k": "10-year yield",
+          "v": "≈ 4.94%"
+        },
+        {
+          "k": "Micron",
+          "v": "+11.1%"
+        },
+        {
+          "k": "Microsoft",
+          "v": "−4.0%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AP (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211912648.html",
+          "primary": true
+        },
+        {
+          "name": "Reuters (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/economy/policy/articles/instant-view-fed-unanimously-raises-191427709.html"
+        },
+        {
+          "name": "Vista Partners",
+          "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
+        },
+        {
+          "name": "Stocktitan",
+          "url": "https://stocktitan.net/articles/stock-market-today-live-december-9-2026"
+        }
+      ],
+      "differs": "How far shares fell during the afternoon differs: AP says the S&P 500 fell as much as 1.4% after the announcement; Vista Partners says the Dow fell as much as 0.9%. The Russell 2000 close is given as 2,734.85 (AP) and 2,734.86 (Vista Partners). The 10-year yield was 4.95% during the Fed chair's news conference (Reuters) and 4.937% at the close (Vista Partners).",
+      "key": true,
+      "added": "2026-12-10"
     }
-  ]
+  ],
+  "deltaTone": "neutral"
 }

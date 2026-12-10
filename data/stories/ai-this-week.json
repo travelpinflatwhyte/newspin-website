@@ -10,12 +10,12 @@
   "dek": "New models, money, lawsuits and leadership changes at OpenAI, Anthropic, Google, Meta, Nvidia and others. The AI news worth knowing, updated with each refresh.",
   "seoTitle": "AI news this week: timeline of key developments",
   "importance": 4,
-  "status": "Anthropic bans Claude from encryption-breaking research",
+  "status": "ChatGPT adds violence safeguards; Gemini agent goes global",
   "tone": "live",
   "big": "5",
   "delta": "AI firms sued",
   "bigLabel": "Companies named in a lawsuit filed on 12 Nov that asks a court to freeze advanced AI development",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "glance": {
     "what": "In the past two weeks OpenAI, Google, Meta, Anthropic, Alibaba, Zhipu and Microsoft released new models. Nvidia forced out its founder, reported doubled sales, then brought Jensen Huang back, and the US blacklisted Megaspeed, the firm at the centre of the reports. Anthropic listed on Nasdaq, dipped below its IPO price, then rose to a record on 3 December. Nonprofits asked a court to freeze frontier AI, and California sued OpenAI over AI safety. Anthropic and OpenAI have both posted AI-made maths proofs that outside mathematicians have not yet checked. Axios reported that some staff at both firms doubt some unreleased models can be released safely; Dario Amodei called a related Axios claim about him \"absurd\". The FCC approved SpaceX's plan for up to a million AI computing satellites, and Reuters reported that US limits are delaying Chinese models. Amazon released its first open-weight model, Ergo, and the FT reported that OpenAI is struggling to raise $20 billion. On 2 December US security agencies urged a faster move to quantum-safe encryption after AI firms disclosed new findings.",
     "why": "AI is now in phones, offices and government services. Who builds it, who pays for it and what rules apply decide what you can use, what it costs and how safe it is.",
@@ -46,7 +46,7 @@
   ],
   "forYou": "Most of this week's launches need nothing from you. Free AI video tools and new models bring a wave of scam apps and fake 'premium' offers, so download only from official app stores and company sites.",
   "upcoming": [],
-  "next": "Nvidia's delayed quarterly report, due by 9 December; the Fed's rate decision on 9 December; Anthropic joins the Nasdaq-100 on 21 December.",
+  "next": "Anthropic joins the Nasdaq-100 on 21 December; OpenAI models due in Google's Gemini agent in preview; California's AI safety bills begin moving through the legislature.",
   "links": [
     "ai-model-tracker",
     "openai-2026",
@@ -1302,6 +1302,26 @@
       "added": "2026-12-09"
     },
     {
+      "date": "2026-12-07",
+      "dateLabel": "7 Dec 2026",
+      "phase": "policy",
+      "title": "California lawmakers propose bills that could let the state pause risky AI models",
+      "summary": "On the first day of California's new legislative session, lawmakers introduced two AI safety bills, StateScoop reported. AB 1, the ASSURE Act, would place state-assigned safety checkers inside large AI labs, require testing before a model is used even internally, cut the deadline to report serious incidents from 15 days to 24 hours, and let the state's emergency office order a model's training or release paused. SB 27 would require monthly reports on how labs split computing power between safety and other work, and let the state limit it. Attorney General Rob Bonta sponsors AB 1. Anthropic chief Dario Amodei said the company is \"very glad to see these efforts\" but that it is \"too early\" to take a position. These are proposals; they must pass both houses and be signed to become law.",
+      "status": "Filed · not ruled on",
+      "sources": [
+        {
+          "name": "StateScoop",
+          "url": "https://statescoop.com/california-lawmakers-propose-sweeping-new-safeguards-for-advanced-ai-systems/",
+          "primary": true
+        },
+        {
+          "name": "Contra Costa News (Bauer-Kahan release)",
+          "url": "https://contracosta.news/2026/12/07/asm-bauer-kahan-introduces-ab-1-the-ai-safety-standards-uniform-review-and-enforcement-assure-act/"
+        }
+      ],
+      "added": "2026-12-10"
+    },
+    {
       "date": "2026-12-08",
       "dateLabel": "8 Dec 2026",
       "phase": "policy",
@@ -1342,6 +1362,85 @@
       ],
       "link": "google-gemini-2026",
       "added": "2026-12-09"
+    },
+    {
+      "date": "2026-12-08",
+      "dateLabel": "8 Dec 2026",
+      "phase": "tech",
+      "title": "Anthropic says a researcher using Claude found a possible new dwarf planet",
+      "summary": "A University of Toronto PhD student asked Claude to search public NASA TESS telescope images for Planet Nine, Anthropic said. Claude wrote its own search software and, in just under five hours, flagged a bright object beyond Neptune. Anthropic estimates it is 700 to 900 km across, about a third of Pluto's width, depending on how much light its surface reflects. It is still a candidate, not a recognised dwarf planet; measurements have gone to the Minor Planet Center, which logs such objects. A team at MIT found the same object on its own and named it TESS TNO-2; the student's extra telescope sightings made its orbit about four times more precise. Planet Nine was not found. The Next Web notes the account of Claude's role comes mainly from Anthropic's own write-up.",
+      "status": "Stated · Anthropic",
+      "numbers": [
+        {
+          "k": "Estimated size",
+          "v": "700–900 km"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+          "primary": true
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/claude-dwarf-planet-candidate-tess-anthropic"
+        }
+      ],
+      "added": "2026-12-10",
+      "link": "anthropic-2026"
+    },
+    {
+      "date": "2026-12-09",
+      "dateLabel": "9 Dec 2026",
+      "phase": "ai",
+      "title": "Google rolls out its Gemini agent for work worldwide, with Claude inside it",
+      "summary": "Google Cloud began a phased global rollout of the Gemini agent, which takes a goal and carries out the steps across Gmail, Docs, Sheets, Calendar and other work tools. Tasks run in Google's cloud, so they keep going after a laptop is closed. New self-service Workspace business customers get it first; existing customers follow over the coming weeks. Google also previewed 'minis', smaller helper agents for one person or a team; team minis get their own work account and see only what colleagues share with them. The agent mainly uses Gemini 4 Neon. Administrators can also switch on Anthropic's Claude Opus 5.5 and Sonnet 5.5, and Google said OpenAI models will arrive in preview the following week. Education and personal Google One accounts are not included at first.",
+      "status": "Confirmed · Google",
+      "sources": [
+        {
+          "name": "Google Cloud",
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+          "primary": true
+        },
+        {
+          "name": "Unite.AI",
+          "url": "https://www.unite.ai/google-begins-phased-global-rollout-of-gemini-agent-for-work/"
+        },
+        {
+          "name": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/google-launches-gemini-minis-workspace/"
+        }
+      ],
+      "added": "2026-12-10",
+      "link": "google-gemini-2026"
+    },
+    {
+      "date": "2026-12-09",
+      "dateLabel": "9 Dec 2026",
+      "phase": "policy",
+      "title": "ChatGPT adds warnings, chat shutdowns and 24-hour pauses for users fixated on violence",
+      "summary": "OpenAI said it is adding earlier steps to stop harmful conversations, built with Moonshot, a violence-prevention group. ChatGPT may show warnings when someone seems fixated on violence, end a chat that raises concerns about others' safety, and pause an account for 24 hours if this continues across chats. Talking about violence in the news is not enough to trigger them, OpenAI said. Parents with linked teen accounts may be notified. OpenAI estimates about 60% of accounts that reached review by its safety staff would have been warned, cut off or paused first. The changes are rolling out gradually. They came a day after a court filing in lawsuits over a February shooting in Tumbler Ridge, Canada, said ChatGPT had produced violent scenarios for the attacker, AI Lookout reported; OpenAI has asked the court to dismiss those suits.",
+      "status": "Confirmed · OpenAI",
+      "numbers": [
+        {
+          "k": "Account pause",
+          "v": "24 hours"
+        }
+      ],
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+          "primary": true
+        },
+        {
+          "name": "AI Lookout",
+          "url": "https://ailookout.news/blog/openai-moonshot-violence-interventions-chatgpt"
+        }
+      ],
+      "added": "2026-12-10",
+      "link": "openai-2026"
     }
   ]
 }

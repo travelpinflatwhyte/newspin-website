@@ -15,13 +15,13 @@
  "dek": "The Supreme Court threw out Trump's emergency tariffs in February. Washington has been rebuilding them, law by law, ever since. Here is where they stand.",
  "seoTitle": "US tariffs 2026: Supreme Court ruling, Section 122 and Section 301 explained",
  "importance": 4,
- "status": "Solar tariffs take effect; Mexico eyes interim deal",
+ "status": "Mexico deal not yet agreed before G20",
  "tone": "hot",
  "big": "25%",
  "delta": "proposed for India",
  "deltaTone": "neutral",
  "bigLabel": "Highest proposed US tariff on Indian goods under the 25 Nov plan (now 10%)",
- "updated": "2026-12-05",
+ "updated": "2026-12-10",
  "glance": {
   "what": "In February the US Supreme Court ruled that Trump's emergency tariffs were illegal. The US replaced them with a temporary 10% tariff, then in July with 10% or 12.5% tariffs on 60 economies. On 25 November it proposed further tariffs on 14 economies, up to 25% for India and 35% for Vietnam. China, Japan, the EU and Singapore objected; China said it would take \"necessary measures\".",
   "why": "Tariffs are taxes paid by US importers on foreign goods. Higher rates make exports such as Indian textiles, gems and engineering goods dearer in the US, and can raise prices for US shoppers.",
@@ -55,7 +55,7 @@
   {
    "date": "2026-12-14",
    "label": "14–15 Dec",
-   "text": "G20 summit; possible US–Mexico interim trade deal (per Mexico's ambassador)"
+   "text": "G20 summit in Florida; a Trump–Sheinbaum meeting depends on an interim US–Mexico trade deal (Sheinbaum, via Reuters)"
   },
   {
    "date": "2027-01-05",
@@ -478,6 +478,26 @@
     }
    ],
    "added": "2026-12-05"
+  },
+  {
+   "date": "2026-12-09",
+   "dateLabel": "9 Dec 2026",
+   "phase": "trade",
+   "title": "Sheinbaum says a G20 meeting with Trump depends on an interim trade deal",
+   "summary": "Mexican President Claudia Sheinbaum said a meeting with President Trump at next week's G20 summit in Florida depends on reaching an interim trade agreement that would ease US tariffs on Mexican goods, per Reuters. \"We're very far along, but there are still some issues which we are not in agreement on,\" she said on 9 December. Mexico wants relief from US tariffs on cars, steel and aluminium. Sheinbaum said on 8 December that talks would continue if there is no deal at the summit. The deal is separate from the wider review of the USMCA, the North American trade pact. Mexico's carmakers' association, AMIA, said on 8 December it now seeks a cut in the US tariff on Mexican-made vehicles from 25% to 15%, rather than its removal, per Reuters and The Rio Times. Neither government has published terms.",
+   "status": "Stated · Claudia Sheinbaum; Reported · Reuters",
+   "sources": [
+    {
+     "name": "Reuters (via KRRO)",
+     "url": "https://krro.com/2026/12/09/us-mexico-meeting-at-g20-hinges-on-trade-deal-sheinbaum-says/",
+     "primary": true
+    },
+    {
+     "name": "The Rio Times",
+     "url": "https://riotimesonline.com/the-big-read-mexico-9-december-2026"
+    }
+   ],
+   "added": "2026-12-10"
   }
  ]
 }

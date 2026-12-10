@@ -1,0 +1,218 @@
+{
+  "slug": "afd-saxony-anhalt-2026",
+  "short": "AfD in power",
+  "category": "World",
+  "regions": [
+    "World"
+  ],
+  "people": [
+    "Ulrich Siegmund",
+    "Friedrich Merz"
+  ],
+  "title": "The AfD takes power in a German state: Saxony-Anhalt, from the vote to the premier",
+  "dek": "The far right won Saxony-Anhalt's election in September. In December lawmakers made the AfD's Ulrich Siegmund premier, a first for the party.",
+  "seoTitle": "AfD Saxony-Anhalt premier 2026: timeline",
+  "importance": 3,
+  "status": "Siegmund (AfD) sworn in as state premier",
+  "tone": "hot",
+  "big": "44",
+  "delta": "votes of 83",
+  "deltaTone": "neutral",
+  "bigLabel": "Votes for Ulrich Siegmund in the second round of the secret ballot on 8 December, two more than the 42 needed. The AfD holds 39 of the 83 seats, so at least five members of other parties backed him (Al Jazeera, RTÉ).",
+  "updated": "2026-12-10",
+  "glance": {
+    "what": "Saxony-Anhalt, an eastern German state of about 2.1 million people, now has a premier from the Alternative for Germany (AfD). The party won 43.8% in the 6 September state election but fell short of a majority of seats. On 8 December lawmakers elected AfD candidate Ulrich Siegmund, 36, in a second round of a secret ballot. A premier (minister-president) is roughly like a US state governor.",
+    "why": "It is the first time a far-right party has led a German state government since World War II. Other parties had long refused to work with the AfD, a policy called the \"firewall\"; at least five lawmakers from other parties voted for Siegmund against their parties' orders. The state's domestic intelligence agency classifies the AfD's Saxony-Anhalt branch as right-wing extremist; the party rejects this. Nationally the AfD leads polls, at 28% per RTÉ.",
+    "next": "Siegmund has been sworn in and named a cabinet. His AfD holds 39 of 83 seats, short of the 42 needed for a majority. He has promised faster deportations of failed asylum seekers and action to limit the state's intelligence agency. The AfD is challenging the extremist classification in court. Germany's next federal election is due in 2029."
+  },
+  "keyNumbers": [
+    {
+      "label": "Votes for Siegmund",
+      "value": "44 of 83",
+      "note": "second round, 8 Dec; 42 needed",
+      "hot": true
+    },
+    {
+      "label": "AfD vote share",
+      "value": "43.8%",
+      "note": "6 Sep 2026 state election (20.8% in 2021)"
+    },
+    {
+      "label": "AfD seats",
+      "value": "39 of 83",
+      "note": "3 short of a majority"
+    },
+    {
+      "label": "AfD in national polls",
+      "value": "28%",
+      "note": "CDU/CSU 21% (RTÉ, 8 Dec)"
+    }
+  ],
+  "forYou": "Nothing changes for people outside Saxony-Anhalt right away. German states run schools, culture and policing and carry out immigration rules; foreign and defence policy stay with the federal government in Berlin, where state governments have no say (deutschland.de).",
+  "upcoming": [],
+  "next": "How the new AfD government governs without a majority of seats; the AfD's court challenge to its extremist classification.",
+  "links": [],
+  "events": [
+    {
+      "date": "2026-01-27",
+      "dateLabel": "27 Jan 2026",
+      "phase": "leadership",
+      "title": "Long-serving premier Haseloff steps down before the election",
+      "summary": "Reiner Haseloff of the centre-right CDU, Germany's longest-serving state premier, stepped down after leading Saxony-Anhalt since 2011. Sven Schulze, also CDU, was due to be sworn in on 28 January. The early handover was meant to give Schulze the advantage of being in office before the 6 September election. The latest state poll then, from October, had the AfD at 40%.",
+      "status": "Reported",
+      "numbers": [
+        {
+          "k": "Haseloff in office since",
+          "v": "2011"
+        },
+        {
+          "k": "AfD in latest poll (Oct)",
+          "v": "40%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "dpa (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/articles/veteran-german-state-leader-steps-111331466.html",
+          "primary": true
+        },
+        {
+          "name": "deutschland.de",
+          "url": "https://www.deutschland.de/en/topic/politics/saxony-anhalt-state-premier-siegmund-afd-election"
+        }
+      ],
+      "added": "2026-12-10"
+    },
+    {
+      "date": "2026-09-06",
+      "dateLabel": "6 Sep 2026",
+      "phase": "world",
+      "key": true,
+      "title": "AfD wins 43.8% in the state election, but no majority of seats",
+      "summary": "The AfD won 43.8% of the vote in Saxony-Anhalt, more than double its 2021 share of 20.8% and its best result in the party's history. The CDU fell to 17.2% from 37.1%. The AfD took 39 of 83 seats, three short of a majority. All other parties in the state parliament ruled out a coalition with it.",
+      "status": "Reported",
+      "numbers": [
+        {
+          "k": "AfD",
+          "v": "43.8% · 39 seats"
+        },
+        {
+          "k": "CDU",
+          "v": "17.2% · 15 seats"
+        },
+        {
+          "k": "SPD / Greens / Left",
+          "v": "8 seats each"
+        },
+        {
+          "k": "BSW",
+          "v": "5 seats"
+        }
+      ],
+      "sources": [
+        {
+          "name": "deutschland.de",
+          "url": "https://www.deutschland.de/en/topic/politics/saxony-anhalt-state-premier-siegmund-afd-election",
+          "primary": true
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/germany-afd-ulrich-siegmund-saxony-anhalt-premier-victory-far-right/"
+        },
+        {
+          "name": "Wikipedia: 2026 Saxony-Anhalt state election",
+          "url": "https://en.wikipedia.org/wiki/2026_Saxony-Anhalt_state_election"
+        }
+      ],
+      "added": "2026-12-10"
+    },
+    {
+      "date": "2026-12-08",
+      "dateLabel": "8 Dec 2026",
+      "phase": "leadership",
+      "key": true,
+      "title": "State parliament elects the AfD's Ulrich Siegmund as premier",
+      "summary": "Saxony-Anhalt's parliament elected Ulrich Siegmund, 36, as premier in a second round of a secret ballot. He got 44 votes, two more than the 42 needed, after falling one vote short in the first round. The AfD holds 39 seats, so at least five members of other parties voted for him against their parties' orders. CDU candidate Tamara Zieschang got 25 votes and the Left's Eva von Angern nine; five members abstained. It is the first time a far-right party has led a German state government since World War II.",
+      "status": "Confirmed · Saxony-Anhalt state parliament vote",
+      "numbers": [
+        {
+          "k": "Round 1",
+          "v": "41 votes (42 needed)"
+        },
+        {
+          "k": "Round 2",
+          "v": "44 votes"
+        },
+        {
+          "k": "Zieschang (CDU)",
+          "v": "25"
+        },
+        {
+          "k": "von Angern (Left)",
+          "v": "9"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt",
+          "primary": true
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/germany-afd-ulrich-siegmund-saxony-anhalt-premier-victory-far-right/"
+        },
+        {
+          "name": "RTÉ",
+          "url": "https://www.rte.ie/news/europe/2026/1208/1602118-germany-politics/"
+        },
+        {
+          "name": "deutschland.de",
+          "url": "https://www.deutschland.de/en/topic/politics/saxony-anhalt-state-premier-siegmund-afd-election"
+        }
+      ],
+      "added": "2026-12-10"
+    },
+    {
+      "date": "2026-12-08",
+      "dateLabel": "8 Dec 2026",
+      "phase": "world",
+      "title": "Merz calls it 'a profound turning point'; protests in Magdeburg",
+      "summary": "Chancellor Friedrich Merz called the vote \"a profound turning point for our country\" and said the state's institutions are \"vigilant and capable of defending themselves.\" President Frank-Walter Steinmeier wrote that Siegmund must respect the constitution, which \"applies to everyone and in every German state.\" AfD co-leader Alice Weidel called it \"a historic moment.\" Outgoing premier Sven Schulze criticised the lawmakers who broke ranks. Protesters gathered outside the state parliament in Magdeburg, and some clashed with police, per Al Jazeera.",
+      "status": "Stated · Merz, Steinmeier, Weidel",
+      "differs": "Al Jazeera reports hundreds of protesters; RTÉ reports thousands.",
+      "sources": [
+        {
+          "name": "RTÉ",
+          "url": "https://www.rte.ie/news/europe/2026/1208/1602118-germany-politics/",
+          "primary": true
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt"
+        }
+      ],
+      "added": "2026-12-10"
+    },
+    {
+      "date": "2026-12-08",
+      "dateLabel": "8 Dec 2026",
+      "phase": "policy",
+      "title": "Siegmund is sworn in and sets out his plans",
+      "summary": "Siegmund was sworn in, after a fire alarm delayed his oath by several minutes, and named his cabinet. He said: \"There is nothing to fear. We are democrats.\" His plans, per Al Jazeera, include deporting failed asylum seekers, \"citizen patrols\" to support the police and changing how school history books cover the Nazi era. He has also promised action to limit the state intelligence agency, which he accuses of political interference.",
+      "status": "Stated · Siegmund",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt",
+          "primary": true
+        },
+        {
+          "name": "RTÉ",
+          "url": "https://www.rte.ie/news/europe/2026/1208/1602118-germany-politics/"
+        }
+      ],
+      "added": "2026-12-10"
+    }
+  ]
+}

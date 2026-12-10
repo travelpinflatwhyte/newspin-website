@@ -13,7 +13,7 @@
   "dek": "Google went from Gemini 3 to three Gemini 4 models in under a year, while pushing AI into Search, Android and free video tools.",
   "seoTitle": "Google Gemini timeline 2025–2026: Gemini 3 to 4",
   "importance": 4,
-  "status": "Nano Banana 3 image model released",
+  "status": "Gemini agent for work rolls out worldwide",
   "tone": "live",
   "big": "Gemini 4",
   "delta": "Argon, Carbon, Hydrogen, Neon",
@@ -48,7 +48,7 @@
   ],
   "forYou": "Many Gemini features arrive free on Android phones and in Google apps. The most capable models usually go first to paid Google AI Ultra subscribers and developers.",
   "upcoming": [],
-  "next": "Wider Gemini 4 rollout; the AI-training opt-out reaching users; outside review of the Cohen–Lenstra proof.",
+  "next": "Wider Gemini 4 rollout; OpenAI models arriving in the Gemini agent; the AI-training opt-out reaching users; outside review of the Cohen–Lenstra proof.",
   "links": [
     "ai-model-tracker",
     "ai-this-week"
@@ -537,7 +537,31 @@
       ],
       "link": "ai-model-tracker",
       "added": "2026-12-09"
+    },
+    {
+      "date": "2026-12-09",
+      "dateLabel": "9 Dec 2026",
+      "phase": "ai",
+      "title": "Google starts a worldwide rollout of its Gemini agent for work, with Claude available inside it",
+      "summary": "Google Cloud began a phased global rollout of the Gemini agent, which takes a goal and carries out the steps across Gmail, Docs, Sheets, Calendar and other work tools. Tasks run in Google's cloud, so they keep going after a laptop is closed. New self-service Workspace business customers get it first; existing customers follow over the coming weeks. Google also previewed 'minis', smaller helper agents for one person or a team; team minis get their own work account and see only what colleagues share with them. The agent mainly uses Gemini 4 Neon. Administrators can also switch on Anthropic's Claude Opus 5.5 and Sonnet 5.5, and Google said OpenAI models will arrive in preview the following week. Education and personal Google One accounts are not included at first.",
+      "status": "Confirmed · Google",
+      "sources": [
+        {
+          "name": "Google Cloud",
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+          "primary": true
+        },
+        {
+          "name": "Unite.AI",
+          "url": "https://www.unite.ai/google-begins-phased-global-rollout-of-gemini-agent-for-work/"
+        },
+        {
+          "name": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/google-launches-gemini-minis-workspace/"
+        }
+      ],
+      "added": "2026-12-10"
     }
   ],
-  "updated": "2026-12-09"
+  "updated": "2026-12-10"
 }

@@ -12,17 +12,17 @@
  "dek": "The former Philippine president faces crimes-against-humanity charges over drug-war killings. His ICC trial opened on 30 November 2026.",
  "seoTitle": "Duterte ICC trial: charges and timeline",
  "importance": 3,
- "status": "Fourth witness, a photojournalist, testifies",
+ "status": "Judge faults prosecution as fifth witness is delayed",
  "tone": "hot",
  "big": "3",
  "delta": "counts of crimes against humanity",
  "deltaTone": "neutral",
  "bigLabel": "Counts Duterte faces at the ICC: murder and attempted murder as crimes against humanity, covering 2011 to 2019 (Coalition for the ICC, Human Rights Watch). He pleaded not guilty on 30 November.",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "glance": {
   "what": "Rodrigo Duterte, president of the Philippines from 2016 to 2022, was arrested in Manila in March 2025 on an International Criminal Court warrant and taken to The Hague. Judges confirmed three counts of crimes against humanity in April 2026, covering killings during his time as Davao City mayor and as president. His trial opened on 30 November 2026 and he pleaded not guilty.",
   "why": "Thousands of people were killed in his anti-drug campaign: more than 6,000 according to Philippine police, and up to 30,000 according to human rights groups (AP, Al Jazeera). It is the first ICC trial of a former Asian head of state, and a test of whether the court can try a former leader of a country that has left it.",
-  "next": "Prosecutors expect to finish the first part of their evidence by 11 December. The court's winter recess begins on 18 December and the trial resumes on 12 January 2027. No ruling on the defence's request to dismiss the case has been reported."
+  "next": "The fifth prosecution witness is due on 10 December, closing the first block of evidence. The court's winter recess begins on 18 December and hearings resume on 12 January 2027. No ruling on the defence's request to dismiss the case has been reported."
  },
  "keyNumbers": [
   {
@@ -65,7 +65,7 @@
    "text": "Trial resumes after the winter break (Philstar)"
   }
  ],
- "next": "Prosecutors expect to finish the first part of their evidence by 11 December, with a possible extra hearing on 14 December, per Philstar. The trial then breaks for winter and resumes on 12 January 2027. Any verdict is likely far off.",
+ "next": "The fifth prosecution witness is due to testify on 10 December; if that testimony ends, the first block of prosecution evidence closes, per GMA News. Astig.ph reports the judge gave prosecutors until 14 December to finish their first five witnesses. The winter recess begins on 18 December and the trial resumes on 12 January 2027. Any verdict is likely far off.",
  "links": [],
  "events": [
   {
@@ -360,6 +360,30 @@
     }
    ],
    "added": "2026-12-09"
+  },
+  {
+   "date": "2026-12-09",
+   "dateLabel": "9 Dec 2026",
+   "phase": "law",
+   "title": "Photojournalist ends his testimony; judge criticises prosecution for not having the fifth witness ready",
+   "summary": "Photojournalist Raffy Lerma, the fourth prosecution witness, finished testifying, per GMA News. Shown a photo of a body still in handcuffs, he said: \"This is the first time I've seen someone killed with handcuffs on.\" In cross-examination, defence counsel Havneet Sethi questioned him about entries on the Inquirer's \"Kill List\" that she argued were not linked to the drug campaign; Lerma said those cases came from provinces he did not cover. Presiding Judge Joanna Korner then halted proceedings because the prosecution's fifth witness was not ready. She called the lost court time unacceptable and asked the prosecution to explain, per GMA News and Astig.ph. The prosecution cut the time it wants for that witness, and the judge asked the defence and victims' lawyers to keep their questioning short.",
+   "status": "Reported · GMA News, Astig.ph",
+   "sources": [
+    {
+     "name": "GMA News",
+     "url": "https://gmanetwork.com/news/topstories/nation/1012170/rodrigo-duterte-icc-trial-december-9-2026-photojournalist-recounts-pictures-of-drug-war-deaths/story",
+     "primary": true
+    },
+    {
+     "name": "GMA News (Day 9 preview)",
+     "url": "https://www.gmanetwork.com/news/topstories/nation/1012182/what-to-expect-rodrigo-duterte-in-icc-day-9-dec-10-2026/story/"
+    },
+    {
+     "name": "Astig.ph",
+     "url": "https://astig.ph/icc-fifth-witness-delay-korner-lerma-testimony-2026/"
+    }
+   ],
+   "added": "2026-12-10"
   }
  ]
 }

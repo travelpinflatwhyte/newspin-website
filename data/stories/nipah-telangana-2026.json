@@ -6,32 +6,32 @@
   "India"
  ],
  "title": "Nipah virus in Telangana: the 2026 outbreak",
- "dek": "A deadly virus carried by fruit bats has killed at least two people in Telangana, linked to palm toddy. Officials are tracing hundreds of contacts.",
+ "dek": "A virus carried by fruit bats has killed at least four people in Telangana, per reports, linked first to palm toddy. Hundreds of contacts are being traced.",
  "seoTitle": "Nipah virus Telangana 2026: timeline",
  "importance": 3,
  "tone": "hot",
- "status": "2 confirmed deaths; more suspected; toddy banned in Jagtial",
+ "status": "4 deaths confirmed as Nipah (reported); more suspected",
  "big": "588",
  "delta": "contacts traced in Jagtial",
  "deltaTone": "neutral",
- "bigLabel": "Contacts traced in Jagtial and Karimnagar as of 9 December (PTI). Two deaths are confirmed as Nipah; totals of suspected deaths differ. No new cases were reported on 9 December. Counts may change.",
- "updated": "2026-12-09",
+ "bigLabel": "Contacts traced in Jagtial and Karimnagar as of 9 December (PTI). Four deaths are reported as confirmed Nipah; totals of suspected deaths differ. Counts may change.",
+ "updated": "2026-12-10",
  "glance": {
-  "what": "Nipah virus has killed two people in Telangana's Jagtial district, confirmed on 7 December, and officials are testing more suspected cases and deaths in Jagtial and Karimnagar. Officials link the infections to palm toddy, and Jagtial has banned tapping, selling and drinking it. A central outbreak team and a mobile lab are in the state.",
+  "what": "Nipah virus has killed at least four people in Telangana, per reports citing health officials: two in Jagtial district, confirmed on 7 December, and two in neighbouring Karimnagar, confirmed by Karimnagar officials on 9 December, one of them a nurse. More suspected cases and deaths are being tested. Officials link the infections to palm toddy, and Jagtial has banned tapping, selling and drinking it. A central outbreak team and a mobile lab are in the state.",
   "why": "Nipah kills 40% to 75% of people it infects, per WHO, and there is no vaccine or specific treatment. It spreads from fruit bats, often through raw palm sap, and can pass between people, so tracing contacts early is how outbreaks are stopped.",
   "next": "Test results for suspected patients in Jagtial and Karimnagar; a door-to-door health survey across Karimnagar district from 10 December (The Hans India); bat samples being collected. The toddy ban stays \"until further orders\"."
  },
  "keyNumbers": [
   {
    "label": "Confirmed Nipah deaths",
-   "value": "2",
-   "note": "Jagtial, 7 Dec",
+   "value": "4",
+   "note": "2 Jagtial, 2 Karimnagar (reported, 9 Dec)",
    "hot": true
   },
   {
    "label": "Contacts traced",
-   "value": "452",
-   "note": "Jagtial, 8 Dec (ANI)"
+   "value": "588",
+   "note": "Jagtial and Karimnagar, 9 Dec (PTI)"
   },
   {
    "label": "Death rate",
@@ -52,7 +52,7 @@
    "text": "Door-to-door health survey begins across Karimnagar district (The Hans India)"
   }
  ],
- "next": "Test results for suspected patients in Jagtial and Karimnagar; Karimnagar's door-to-door survey from 10 December; whether new cases appear beyond the toddy-linked cluster.",
+ "next": "Test results for suspected patients in Jagtial and Karimnagar (24 Karimnagar samples pending); Karimnagar's door-to-door survey from 10 December; whether officials confirm how the nurse was infected.",
  "links": [
   "ebola-outbreak-2026"
  ],
@@ -267,6 +267,41 @@
     }
    ],
    "added": "2026-12-09"
+  },
+  {
+   "date": "2026-12-09",
+   "dateLabel": "9 Dec 2026",
+   "phase": "data",
+   "title": "Karimnagar health officials confirm two Nipah deaths there, one of them a nurse",
+   "summary": "Karimnagar's district health department said two Nipah-related deaths had been reported in the district so far, both confirmed by lab reports that arrived after the patients died, per The Hindu. One was a staff nurse at a private hospital in Karimnagar who reportedly caught the infection while treating a patient from Jagtial. The other was a man from the district who fell ill in Jagtial and died in Hyderabad. If the nurse was infected by a patient, that would be spread between people, not through toddy; officials have not said this. With Jagtial's two confirmed deaths, that makes four confirmed Nipah deaths, and Deccan Chronicle reports the state health department said four of the dead had tested positive. In Karimnagar, 82 contacts are in quarantine; of 34 samples, 10 tested negative and 24 results are pending, per The Hindu. The private hospital has been quarantined, per Deccan Chronicle. A new suspected death was reported in Jagtial on 9 December; it is not confirmed.",
+   "status": "Reported · The Hindu, Deccan Chronicle (citing district and state health officials); hospital spread not confirmed",
+   "numbers": [
+    {
+     "k": "Deaths confirmed as Nipah",
+     "v": "4 (2 Jagtial, 2 Karimnagar)"
+    },
+    {
+     "k": "Karimnagar samples pending",
+     "v": "24 of 34"
+    },
+    {
+     "k": "Karimnagar contacts quarantined",
+     "v": "82"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Hindu (via Beloud)",
+     "url": "https://www.beloud.com/news/151574160",
+     "primary": true
+    },
+    {
+     "name": "Deccan Chronicle",
+     "url": "https://www.deccanchronicle.com/southern-states/telangana/three-more-suspected-nipah-deaths-reported-toll-rises-to-six-in-erstwhile-karimnagar-district-2012163"
+    }
+   ],
+   "differs": "Counts differ. The Health Minister said on 9 December there were no fresh cases, and some reports still give two confirmed deaths out of six. Telangana Today earlier reported no confirmed Nipah death in Karimnagar as of 8 December.",
+   "added": "2026-12-10"
   }
  ]
 }

@@ -13,17 +13,17 @@
   "dek": "Netanyahu's bloc lost its majority in October. On 6 December Gadi Eisenkot said he had formed a minority government; it still needs a Knesset vote.",
   "seoTitle": "Israel coalition talks 2026: Eisenkot vs Netanyahu",
   "importance": 3,
-  "status": "Confidence vote due by 14 Dec; UTJ opens talks",
+  "status": "UTJ signs on; confidence vote set for 10 Dec",
   "tone": "hot",
   "big": "47",
-  "delta": "seats in Eisenkot's bloc; Ra'am and Joint List (19) to back it",
+  "delta": "seats in Eisenkot's bloc; UTJ (7) signs a deal",
   "deltaTone": "neutral",
-  "bigLabel": "Seats held by the parties in Gadi Eisenkot's planned minority government, of 120 in the Knesset (Times of Israel, ANI). It relies on outside support from the Arab-majority Ra'am and, if needed, the Joint List, which hold 19 seats between them. The confidence vote needs a simple majority (more yes than no votes), not 61.",
-  "updated": "2026-12-09",
+  "bigLabel": "Seats held by the parties in Gadi Eisenkot's planned government, of 120 in the Knesset (Times of Israel, Reuters). On 9 December the ultra-Orthodox UTJ (7 seats) signed a coalition deal; the Arab-majority Ra'am is expected to back it from outside. The confidence vote needs a simple majority (more yes than no votes), not 61.",
+  "updated": "2026-12-10",
   "glance": {
     "what": "Israel voted on 27 October. Neither Benjamin Netanyahu's bloc nor that of his rival Gadi Eisenkot won the 61 seats needed for a majority. President Herzog gave Eisenkot the mandate on 8 November. Unity talks with Netanyahu failed, and on Sunday 6 December, less than three hours before his deadline, Eisenkot told Herzog he has formed a government. It is a minority government of 47 seats that relies on Arab-majority parties voting for it from outside.",
     "why": "Israel and the US attacked Iran on 28 February (AP), starting the war that has disrupted oil shipping and pushed up fuel prices worldwide. A change of prime minister after Netanyahu's long time in office could shift Israel's approach to Iran, Gaza and the US.",
-    "next": "The Knesset must hold the confidence vote by 14 December; the Jerusalem Post reports a swearing-in slated for 10 December. It needs a simple majority (Times of Israel). If the government wins it, Netanyahu leaves office. United Torah Judaism's spiritual leader has told it to advance talks with Eisenkot, but no deal has been signed."
+    "next": "The Knesset confidence vote is set for Thursday 10 December at 2 pm, per a letter from the speaker's office (Reuters). It needs a simple majority (Times of Israel). If the government wins it, Netanyahu leaves office. UTJ signed a coalition deal with Eisenkot on 9 December, but reports differ on how many of its seven members will vote for the government."
   },
   "keyNumbers": [
     {
@@ -35,7 +35,7 @@
     {
       "label": "Eisenkot's bloc",
       "value": "47",
-      "note": "minority government (Times of Israel)"
+      "note": "Netanyahu's bloc: 46 (Reuters)"
     },
     {
       "label": "Likud",
@@ -46,6 +46,11 @@
       "label": "Outside support",
       "value": "19",
       "note": "Ra'am and Joint List seats"
+    },
+    {
+      "label": "UTJ",
+      "value": "7",
+      "note": "seats; signed a deal on 9 Dec"
     }
   ],
   "forYou": "Who governs Israel affects the course of the war with Iran, and so oil prices, fuel costs and flights over West Asia, including for Indian travellers and workers in the Gulf.",
@@ -53,7 +58,7 @@
     {
       "date": "2026-12-10",
       "label": "10 Dec",
-      "text": "Swearing-in slated, per the Jerusalem Post (not confirmed)"
+      "text": "Knesset confidence vote, 2 pm Israel time (speaker's office letter, via Reuters)"
     },
     {
       "date": "2026-12-14",
@@ -61,7 +66,7 @@
       "text": "Latest date for the Knesset confidence vote (Knesset spokesperson)"
     }
   ],
-  "next": "The Knesset confidence vote, due by 14 December (possibly 10 December); whether UTJ agrees a deal and joins; whether any of Eisenkot's own MKs vote against.",
+  "next": "The Knesset confidence vote on 10 December; how many UTJ members vote for the government; whether any of Eisenkot's own MKs abstain or vote against.",
   "links": [
     "west-asia-oil"
   ],
@@ -547,6 +552,42 @@
       ],
       "differs": "The New Arab says Rabbi Lando gave his instruction on 7 December; The Media Line says 8 December.",
       "added": "2026-12-09"
+    },
+    {
+      "date": "2026-12-09",
+      "dateLabel": "9 Dec 2026",
+      "phase": "world",
+      "key": true,
+      "title": "UTJ signs a coalition deal with Eisenkot; Knesset confidence vote set for 10 December",
+      "summary": "Gadi Eisenkot's Yashar party reached a coalition deal with the ultra-Orthodox United Torah Judaism (UTJ) party, Reuters reported. UTJ said it signed on the instruction of its senior rabbis. It said it held to three principles: the status of yeshiva (religious seminary) students, the independence of the Haredi school system, and existing religion-and-state arrangements. Haaretz reports UTJ gets several government posts and three Knesset committee chairs, per Israel.com. A letter from the Knesset speaker's office set the confidence vote for Thursday 10 December at 2 pm (1200 GMT), pending approval by the committee that sets the agenda, per Reuters. Eisenkot's bloc holds 47 seats and Netanyahu's 46; Reuters said some members of Eisenkot's bloc might abstain or vote against, and the result could come down to one member.",
+      "status": "Reported · Reuters; Stated · UTJ",
+      "numbers": [
+        {
+          "k": "Eisenkot's bloc",
+          "v": "47 seats"
+        },
+        {
+          "k": "Netanyahu's bloc",
+          "v": "46 seats"
+        },
+        {
+          "k": "UTJ",
+          "v": "7 seats"
+        }
+      ],
+      "differs": "The Times of Israel adds UTJ's 7 seats and Ra'am's 8 to Eisenkot's 47 for 62, a majority of the 120 seats. Ynet reports only 5 UTJ members will back the government, with two leaning against, per Israel.com.",
+      "sources": [
+        {
+          "name": "Reuters via Express Tribune",
+          "url": "https://tribune.com.pk/story/2644711/israels-knesset-set-to-hold-confidence-vote-on-new-eisenkot-government-on-thursday",
+          "primary": true
+        },
+        {
+          "name": "Israel.com (citing Haaretz, Times of Israel, Ynet)",
+          "url": "https://www.israel.com/news/eisenkots-yashar-signs-coalition-deal-with-utj-a-day-before-knesset-vote"
+        }
+      ],
+      "added": "2026-12-10"
     }
   ]
 }

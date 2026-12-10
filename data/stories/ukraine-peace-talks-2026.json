@@ -14,22 +14,22 @@
   "dek": "US-brokered talks resumed in November and agreed a prisoner swap. Since then Ukraine has hit the Crimean bridge and Russia has kept striking Kyiv and the grid.",
   "seoTitle": "Russia–Ukraine peace talks 2026: timeline",
   "importance": 4,
-  "status": "Kremlin: no new talks planned before New Year",
+  "status": "US wants big prisoner swap done before Christmas",
   "tone": "live",
   "big": "1,000+",
   "delta": "prisoners per side",
-  "bigLabel": "Size of the prisoner exchange agreed in Abu Dhabi on 11 Nov, per a Russian general quoted by TASS. Kyiv says the first prisoners could return in late November or early December; the final number is not set.",
-  "updated": "2026-12-09",
+  "bigLabel": "Size of the prisoner exchange agreed in Abu Dhabi on 11 Nov, per a Russian general quoted by TASS. On 8 December US envoy Jared Kushner said the sides want it completed before Christmas; the final number is not set.",
+  "updated": "2026-12-10",
   "glance": {
     "what": "The US brokered three-way talks with Russia and Ukraine in Abu Dhabi in January and February 2026, then they stalled for nine months. They resumed on 10–11 November and agreed a large prisoner exchange, but not the main dispute: Russia wants all of Ukraine's Donbas region. In the week after, Ukraine struck the bridge linking Russia to occupied Crimea three times. On 20 November Russia hit three bridges in Kyiv; Ukraine said eight people were killed.",
     "why": "It is Europe's largest war since 1945. Its course affects energy and food prices, sanctions on Russia (including on the oil India buys) and European security.",
-    "next": "On 29 November Zelenskyy offered a ceasefire along the current front line, calling it a \"very big compromise\", while saying Ukraine will not recognise annexed land. On 7 December the Kremlin said no new round of talks is agreed before the New Year. Lists for a large prisoner exchange are being drawn up; Kyiv expects the first stage in late November or early December. Russian strikes on Ukraine's energy grid continue: on 1 December six people were killed and nine regions lost power. The Kremlin has not said whether Putin will attend the G20 summit in Florida on 14–15 December."
+    "next": "On 29 November Zelenskyy offered a ceasefire along the current front line, calling it a \"very big compromise\", while saying Ukraine will not recognise annexed land. On 7 December the Kremlin said no new round of talks is agreed before the New Year. Lists for a large prisoner exchange are being drawn up; on 8 December US envoy Jared Kushner said the sides want it completed before Christmas. US, Ukrainian and European military officials are to meet in Brussels. Russian strikes on Ukraine's energy grid continue: on 1 December six people were killed and nine regions lost power. The Kremlin has not said whether Putin will attend the G20 summit in Florida on 14–15 December."
   },
   "keyNumbers": [
     {
       "label": "Prisoner swap agreed",
       "value": "1,000+",
-      "note": "per side, per TASS; first stage due late Nov–early Dec (Kyiv)",
+      "note": "per side, per TASS; US wants it done before Christmas (Kushner)",
       "hot": true
     },
     {
@@ -49,8 +49,14 @@
     }
   ],
   "forYou": "The war affects global oil and grain prices, and US sanctions policy on Russian oil, which India buys in large amounts.",
-  "upcoming": [],
-  "next": "Whether a date for a new round is set; the Kremlin said on 7 December none is agreed before the New Year. Whether Europeans get a seat; whether the first stage of the prisoner swap happens.",
+  "upcoming": [
+    {
+      "date": "2026-12-25",
+      "label": "By 25 Dec",
+      "text": "US aims for the large prisoner exchange to be completed before Christmas (Kushner)"
+    }
+  ],
+  "next": "Whether a date for a new round is set; the Kremlin said on 7 December none is agreed before the New Year. Whether the prisoner swap happens before Christmas, as the US wants; the Brussels meeting of US, Ukrainian and European military officials; whether Europeans get a seat.",
   "links": [
     "russian-oil",
     "russia-nato-eastern-flank"
@@ -970,6 +976,44 @@
       ],
       "key": true,
       "added": "2026-12-09"
+    },
+    {
+      "date": "2026-12-08",
+      "dateLabel": "8 Dec 2026",
+      "phase": "world",
+      "title": "Kushner says the sides want the large prisoner exchange done before Christmas",
+      "summary": "US envoy Jared Kushner said on X that he and Steve Witkoff spoke with Kremlin aide Yuri Ushakov, per Meduza. He said the sides want the prisoner exchange completed before Christmas, and that they discussed \"ideas for a post-war security architecture that could address the concerns of all parties.\" He added that military representatives from the US, Ukraine, the UK, France, Germany, Italy, Poland, the EU and NATO would meet in Brussels \"in the coming days\" to discuss support for Ukraine and its security after the war, per Meduza and the Kyiv Post.",
+      "status": "Stated · Kushner (US envoy)",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/08/trump-envoy-jared-kushner-says-big-russia-ukraine-prisoner-swap-is-planned-before-christmas",
+          "primary": true
+        },
+        {
+          "name": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/92521"
+        }
+      ],
+      "added": "2026-12-10"
+    },
+    {
+      "date": "2026-12-09",
+      "dateLabel": "9 Dec 2026",
+      "phase": "world",
+      "title": "Ukraine, the US and European allies agree positions for further talks",
+      "summary": "Ukraine's chief negotiator Rustem Umerov held a weekly video call with US and European officials, including the UK, France, Germany, Italy, Poland, NATO, the European Commission and the European Council, per the Kyiv Post. \"We have agreed on positions regarding the further negotiations process,\" Umerov said. They reviewed draft documents on security guarantees for Ukraine and its post-war recovery plan. Technical teams are to meet in Brussels in the coming days. Kremlin spokesman Dmitry Peskov said Russia hopes for another US-mediated round by the end of the year or \"at the beginning of the next year.\"",
+      "status": "Stated · Umerov (Ukraine)",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/92521",
+          "primary": true
+        }
+      ],
+      "added": "2026-12-10"
     }
   ]
 }

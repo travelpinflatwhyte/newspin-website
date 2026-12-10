@@ -15,12 +15,12 @@
   "big": "5,366",
   "delta": "deaths in Nepal",
   "deltaTone": "bad",
-  "bigLabel": "Nepal's official flood death toll after 3,915 missing people were declared dead on 3 December (AFP)",
-  "updated": "2026-12-05",
+  "bigLabel": "Nepal's official flood death toll after 3,915 missing people were declared dead on 3 December (AFP); AP gives 4,027",
+  "updated": "2026-12-10",
   "glance": {
     "what": "On 26 August 2026 a flash flood, which experts cited by Reuters linked to part of a glacier breaking off, swept down the Bhote Koshi river from the Tibetan side of the border into northern Nepal. On 3 December Nepal declared 3,915 missing people dead, raising its death toll to 5,366, including 623 foreigners from 19 countries (AFP).",
     "why": "Reuters calls it Nepal's worst disaster since the 2015 earthquake. Rebuilding is estimated at about $5 billion, nearly a tenth of Nepal's economy. Declaring the missing dead lets families get the death certificates they need for compensation, pensions and insurance.",
-    "next": "Death certificates and relief payments for families; rebuilding; how India's $1.6 billion package is spent; families still in tents as winter sets in."
+    "next": "Relief and rebuilding payments: the government has paid 480 million rupees so far and plans 800,000 rupees per family to rebuild (AP); housing construction in Rasuwa; how India's $1.6 billion package is spent; families still in tents as winter sets in."
   },
   "keyNumbers": [
     {
@@ -41,13 +41,13 @@
     },
     {
       "label": "Rebuilding estimate",
-      "value": "≈ $5 bn",
-      "note": "Reuters"
+      "value": "$4.77 bn",
+      "note": "Nepal government (AP)"
     }
   ],
   "forYou": "India pledged about $1.6 billion for Nepal's recovery, as grants and a loan for energy projects. For families, a death certificate unlocks relief payments: the government's policy gives Rs 200,000 (Nepali rupees) for one death in a family, per Peoples' Review.",
   "upcoming": [],
-  "next": "Death certificates and compensation for families; rebuilding, estimated at about $5 billion; how India's $1.6 billion package is spent.",
+  "next": "Relief payments and death certificates for families; housing construction in Rasuwa; rebuilding, estimated at $4.77 billion; how India's $1.6 billion package is spent.",
   "links": [],
   "events": [
     {
@@ -224,6 +224,49 @@
         }
       ],
       "added": "2026-12-05"
+    },
+    {
+      "date": "2026-12-05",
+      "dateLabel": "5 Dec 2026",
+      "phase": "world",
+      "title": "100 days on, survivors say aid is slow; Nepal has paid out 480 million rupees so far",
+      "summary": "One hundred days after the flood, survivors say government help has been slow, AP reports. Nepal's disaster management agency said the government has paid 480 million rupees (about $3.2 million) to flood victims, with another 740 million rupees (about $5 million) being handed out. The government aims to give each family 800,000 rupees (about $5,400) to rebuild, but has not said when or how. It estimates reconstruction at $4.77 billion. Nearly 33,000 people were affected and about 7,500 homes damaged or destroyed. The International Organization for Migration (IOM) said none of the tents housing displaced people were designed for winter, and 67% of displacement sites had no safe heating where people sleep, per Al Jazeera. Separately, officials said on 4 December that building homes in Rasuwa would begin within days; the disaster authority has verified 2,522 households needing new homes and expects the total could pass 4,000, per Republica.",
+      "status": "Official data · Nepal disaster authority (via AP); Stated · IOM",
+      "numbers": [
+        {
+          "k": "Aid paid so far",
+          "v": "480m rupees (≈$3.2m)"
+        },
+        {
+          "k": "Planned grant per family",
+          "v": "800,000 rupees (≈$5,400)"
+        },
+        {
+          "k": "Reconstruction estimate",
+          "v": "$4.77 bn"
+        },
+        {
+          "k": "Homes damaged or destroyed",
+          "v": "≈7,500"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AP via KSAT",
+          "url": "https://www.ksat.com/news/world/2026/12/05/nepal-flood-survivors-seethe-as-aid-lags-100-days-after-thousands-killed/",
+          "primary": true
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/7/nepal-flood-survivors-wait-for-aid-as-winter-sets-in"
+        },
+        {
+          "name": "Republica",
+          "url": "https://myrepublica.nagariknetwork.com/news/housing-construction-for-flood-victims-in-rasuwa-to-begin-within-days-69-28.html"
+        }
+      ],
+      "differs": "AP gives the death toll on the Nepal side as 4,027 after the missing were declared dead; AFP gave 5,366. Al Jazeera says authorities began returning the remains of 13 Nepali victims on 4 December after the first confirmed DNA matches, while earlier reports said 112 bodies had been identified by DNA.",
+      "added": "2026-12-10"
     }
   ]
 }

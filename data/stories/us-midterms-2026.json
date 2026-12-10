@@ -13,16 +13,16 @@
  "dek": "The results so far, the races still being counted, and what changes when the new Congress meets in January.",
  "seoTitle": "US midterm elections 2026: results timeline",
  "importance": 4,
- "status": "Minnesota recount challenges dropped; Louisiana runoffs next",
+ "status": "Minnesota recount result certified; Louisiana runoffs on 12 Dec",
  "tone": "live",
  "big": "255",
  "delta": "House seats, Democrats",
  "bigLabel": "Democratic House seats won in AP's count as of 13 Nov, 1:16 pm IST, against 169 for Republicans. Counts may change.",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "glance": {
   "what": "Americans voted on 3 November for all 435 House seats and 35 Senate seats. As of 13 November, AP's count shows Democrats with 255 House seats won and Republicans with 169, and 55 Senate seats for Democrats (including 2 who caucus with them) against 44 for Republicans.",
   "why": "Congress writes US spending and trade laws and confirms judges and officials, so the result shapes the last two years of President Trump's term, including tariff fights that matter to Indian exporters.",
-  "next": "All Senate races have been called by AP, and Senate Democrats kept Chuck Schumer as their leader on 1 December. A hand recount confirmed Democrat Jake Johnson's win in Minnesota's 1st district on 3 December, and AP called the race; the state canvassing board reviews the result on 8 December. Two Louisiana House seats go to runoffs on 12 December. The new Congress is due to meet in early January 2027."
+  "next": "All Senate races have been called by AP, and Senate Democrats kept Chuck Schumer as their leader on 1 December. Minnesota's State Canvassing Board certified Democrat Jake Johnson's win in the state's 1st district on 8 December after a hand recount. Two Louisiana House seats go to runoffs on 12 December. The new Congress is due to meet in early January 2027."
  },
  "keyNumbers": [
   {
@@ -373,9 +373,9 @@
    "date": "2026-12-08",
    "dateLabel": "8 Dec 2026",
    "phase": "world",
-   "title": "Both candidates drop ballot challenges in Minnesota's 1st district, clearing the way for Johnson",
-   "summary": "Republican Rep. Brad Finstad and Democrat Jake Johnson both withdrew their challenges to disputed ballots before Minnesota's State Canvassing Board met, clearing the way for the board to certify Johnson's win, per FOX 9 and KAAL. In the hand recount Johnson gained 89 votes and Finstad 96, so Johnson's lead fell from 324 to 317 votes, per FOX 9. Finstad said: \"While my term ends on January 3, I remain committed to serving southern Minnesota through my final day in office.\"",
-   "status": "Confirmed · candidates' statements (via FOX 9, KAAL); recount figures per FOX 9",
+   "title": "Minnesota certifies Johnson's win in the 1st district after both candidates drop ballot challenges",
+   "summary": "Republican Rep. Brad Finstad and Democrat Jake Johnson both withdrew their challenges to disputed ballots before Minnesota's State Canvassing Board met, per FOX 9 and KAAL. The board then certified the recount results on the afternoon of 8 December, confirming Johnson as the winner, per KTTC and Minneapolimedia. In the hand recount Johnson gained 89 votes and Finstad 96, so Johnson's lead fell from 324 to 317 votes, per FOX 9. Finstad said: \"While my term ends on January 3, I remain committed to serving southern Minnesota through my final day in office.\"",
+   "status": "Confirmed · Minnesota State Canvassing Board (via KTTC, Minneapolimedia); candidates' statements (via FOX 9, KAAL)",
    "numbers": [
     {
      "k": "Johnson's lead after recount",
@@ -391,9 +391,16 @@
     {
      "name": "KAAL",
      "url": "https://www.kaaltv.com/news/finstad-johnson-drop-ballot-challenges-clearing-way-for-johnson-to-win-cd-1-race-finstad-releases-statement/"
+    },
+    {
+     "name": "KTTC",
+     "url": "https://www.kttc.com/video/2026/12/09/cd-1-recount-results-certified-johnson-certified-winner/"
+    },
+    {
+     "name": "Minneapolimedia",
+     "url": "https://minneapolimedia.town.news/g/coon-rapids-mn/n/400429/minneapolimedia-news-minnesota-certifies-closely-contested-election"
     }
    ],
-   "differs": "FOX 9's summary says the board certified the result on Tuesday; its article text and KAAL, written before the meeting, say only that the withdrawals allowed the board to certify.",
    "added": "2026-12-09"
   }
  ]

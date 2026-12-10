@@ -14,17 +14,17 @@
  "dek": "Three US shutdowns in a year, a stopgap that runs out on 11 December, and a fight over money for the Iran war.",
  "seoTitle": "US government shutdown deadline: 11 Dec timeline",
  "importance": 3,
- "status": "House stopgap to 19 March published; Senate wants more; deadline 11 Dec",
+ "status": "House passed stopgap to 19 March; Senate stalled; deadline 11 Dec",
  "tone": "live",
  "big": "11 Dec",
  "delta": "funding runs out",
  "deltaTone": "neutral",
  "bigLabel": "Current US government funding ends at 11:59 pm US Eastern time on 11 December (10:29 am IST on 12 December) unless Congress passes a new law.",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "glance": {
   "what": "Most of the US government is funded by a stopgap law that runs out on 11 December. In the past year the US has had a 43-day full shutdown and a record 76-day shutdown of Homeland Security.",
   "why": "In a shutdown, unfunded agencies stop non-essential work and many federal workers go unpaid, including air traffic controllers and airport screeners, which has meant flight cuts and long security queues before.",
-  "next": "House Republicans published a stopgap bill on 8 December to fund the government to 19 March 2027. Senate Republicans want a bigger package, and Thune has left a one-week stopgap open. Congress must pass something by 11:59 pm US Eastern time on 11 December (10:29 am IST on 12 December) to avoid a shutdown."
+  "next": "The House passed a stopgap bill on 9 December, 344–74, to fund most of the government to 19 March 2027. The Senate put off a test vote on a bigger package after Democrats objected. The Senate must pass a bill, and the House must agree to any changes, by 11:59 pm US Eastern time on 11 December (10:29 am IST on 12 December) to avoid a shutdown."
  },
  "keyNumbers": [
   {
@@ -62,7 +62,7 @@
    "text": "New Congress meets"
   }
  ],
- "next": "Whether the House votes on the stopgap to 19 March; whether the Senate accepts it, adds more, or passes a one-week bill instead; funding runs out on 11 December.",
+ "next": "Whether the Senate passes the House stopgap to 19 March, changes it, or tries a bigger package; funding runs out on 11 December.",
  "links": [
   "us-midterms-2026",
   "west-asia-oil",
@@ -493,6 +493,37 @@
    ],
    "key": true,
    "added": "2026-12-09"
+  },
+  {
+   "date": "2026-12-09",
+   "dateLabel": "9 Dec 2026",
+   "phase": "policy",
+   "key": true,
+   "title": "House passes the stopgap to 19 March, 344–74; Senate test vote put off as Democrats object",
+   "summary": "The House passed a stopgap bill by 344 votes to 74 that would keep most federal agencies funded until 19 March, per Sinclair's national desk (via ABC 45) and Newsmax Wires (via Yahoo News). Fifty Democrats and 24 Republicans voted against it, per Newsmax. It also gives full-year funding for veterans' affairs, military construction and Congress's own budget. Speaker Mike Johnson said: \"We'll have done our work to have something sitting over there.\" In the Senate, Majority Leader John Thune postponed a procedural vote on a bigger year-end package, which would add a farm bill, the yearly defence policy bill, extra Pentagon money and an extension of a surveillance law (FISA). Democrats refused to move ahead without seeing the final text; Senator Richard Blumenthal said: \"I'm not voting for a shell without knowing what's in it.\" Several Senate Democrats also want limits on money for offensive military operations against Iran unless Congress approves them. Senator John Cornyn said: \"If they won't vote for it, looks like we're headed toward a CR,\" meaning a stopgap (continuing resolution). If the Senate changes the House bill, the House must vote again before it goes to President Trump. Funding runs out at 11:59 pm US Eastern time on Friday 11 December.",
+   "status": "Confirmed · House vote (via ABC 45, Newsmax/Yahoo News)",
+   "numbers": [
+    {
+     "k": "House vote",
+     "v": "344–74"
+    },
+    {
+     "k": "Stopgap runs to",
+     "v": "19 March 2027"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ABC 45 (Sinclair national desk)",
+     "url": "https://abc45.com/news/nation-world/house-passes-stopgap-bill-as-congress-races-to-avoid-shutdown-lawmakers-republicans-democrats-senate-speaker-mike-johnson",
+     "primary": true
+    },
+    {
+     "name": "Newsmax Wires via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/senate-shutdown-deal-stalls-despite-200446395.html"
+    }
+   ],
+   "added": "2026-12-10"
   }
  ]
 }

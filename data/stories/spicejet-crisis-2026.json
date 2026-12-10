@@ -12,16 +12,16 @@
  "dek": "How one of India's oldest budget airlines came to cancel one in five flights, what it owes, and how it plans to raise up to ₹5,500 crore.",
  "seoTitle": "SpiceJet crisis 2026: cancellations, dues, fundraising",
  "importance": 3,
- "status": "Staff dues ≈₹450 cr reported; deadline 10 Dec",
+ "status": "BSE suspends SpiceJet shares; SAT hearing 11 Dec",
  "tone": "hot",
- "big": "6 days",
- "delta": "scheduled flights paused, 5–10 Dec",
- "bigLabel": "SpiceJet says it will run no scheduled flights from 5 to 10 December and restart on 11 December on a revised schedule; charter flights continue. It had flown two scheduled flights on 4 December and none on 3 December, PTI reports.",
+ "big": "Suspended",
+ "delta": "BSE trading halted from 10 Dec",
+ "bigLabel": "The BSE suspended trading in SpiceJet's shares from 10 December because its March and June quarter results have not been filed (Business Standard, NewsBytes). SpiceJet has appealed to the Securities Appellate Tribunal, which hears the case on 11 December.",
  "updated": "2026-12-10",
  "glance": {
   "what": "SpiceJet has paused all its scheduled flights from 5 to 10 December and says it will restart on 11 December with a smaller schedule, adding flights gradually; it keeps flying charters. It had run almost no scheduled flights since 2 December. The airline says it is in talks with investors; none of the up to ₹5,500 crore its board approved on 18 November has been raised. It is reported to be flying about six aircraft, and the DGCA had already capped it at 20 flights a day, down from 66.",
   "why": "Passengers face last-minute cancellations, long delays and slow refunds. The aviation minister said in September that the regulator was reviewing SpiceJet's operations and finances.",
-  "next": "The government has given SpiceJet until 10 December to restructure and set up a cell to handle refunds. Its auditor resigned on 5 December, and staff dues of about ₹450 crore are reported. SpiceJet plans to restart scheduled flights on 11 December and says it hopes to raise about ₹250 crore this week."
+  "next": "The BSE suspended trading in SpiceJet's shares on 10 December because two quarters' results are unfiled; SpiceJet's appeal is heard at the Securities Appellate Tribunal on 11 December. The airline's auditor resigned on 5 December, staff dues of about ₹450 crore are reported, and it plans to restart scheduled flights on 11 December."
  },
  "keyNumbers": [
   {
@@ -64,14 +64,9 @@
  "forYou": "Booked on SpiceJet? Check your flight status on the day and keep proof of any cancellation or long delay. If SpiceJet cancels your flight, ask for a refund or a seat on another flight; DGCA rules set deadlines for airlines to pay refunds.",
  "upcoming": [
   {
-   "date": "2026-12-10",
-   "label": "10 Dec",
-   "text": "Government's deadline for SpiceJet to restructure (civil aviation minister)"
-  },
-  {
-   "date": "2026-12-10",
-   "label": "10 Dec",
-   "text": "BSE to suspend trading in SpiceJet shares if the results are not filed"
+   "date": "2026-12-11",
+   "label": "11 Dec",
+   "text": "Securities Appellate Tribunal hears SpiceJet's appeal against the BSE suspension (SpiceJet, via Business Standard)"
   },
   {
    "date": "2026-12-11",
@@ -79,7 +74,7 @@
    "text": "SpiceJet plans to restart scheduled flights on a revised schedule"
   }
  ],
- "next": "The government's 10 December deadline for SpiceJet to restructure; whether its June-quarter results are filed in time to avoid a BSE trading suspension from 10 December; its planned restart on 11 December; whether it raises about ₹250 crore this week.",
+ "next": "The Securities Appellate Tribunal hears SpiceJet's appeal against the BSE suspension on 11 December; SpiceJet's planned restart of scheduled flights on 11 December; whether it files its pending results and appoints a new auditor; whether it raises fresh money.",
  "links": [
   "india-flying-winter-2026",
   "airfares-jet-fuel-2026"
@@ -957,6 +952,41 @@
     }
    ],
    "differs": "The Pioneer (citing Times Now) puts unpaid salaries at over ₹200 crore of the total; Business Standard does not give a salary figure.",
+   "added": "2026-12-10"
+  },
+  {
+   "date": "2026-12-10",
+   "dateLabel": "10 Dec 2026",
+   "phase": "market",
+   "key": true,
+   "title": "BSE suspends trading in SpiceJet shares over unfiled results; SpiceJet appeals",
+   "summary": "The BSE suspended trading in SpiceJet's shares from Thursday 10 December because the airline has not filed its results for the March and June 2026 quarters, Business Standard and NewsBytes report. Seven other companies were suspended for the same reason, per NewsBytes. SpiceJet said it has challenged the suspension at the Securities Appellate Tribunal (SAT), which will hear the case on Friday 11 December. It said: \"In parallel, SpiceJet is expediting the process of appointing a new statutory auditor,\" and that it is working to file its pending results \"very soon\", per Business Standard. While the suspension lasts, shares held by the promoters (the controlling shareholders) are frozen. Public shareholders held 75.81% of the company as of the March quarter. For ordinary shareholders, a suspension means the shares cannot be bought or sold on the BSE.",
+   "status": "Confirmed · BSE (via Business Standard, NewsBytes); Stated · SpiceJet",
+   "numbers": [
+    {
+     "k": "Quarters not filed",
+     "v": "Mar and Jun 2026"
+    },
+    {
+     "k": "Public shareholding",
+     "v": "75.81%"
+    },
+    {
+     "k": "Market value, 9 Dec close",
+     "v": "₹1,222 crore"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/markets/news/spicejet-shares-suspended-from-trading-on-bse-for-non-compliance-126121000196_1.html",
+     "primary": true
+    },
+    {
+     "name": "NewsBytes",
+     "url": "https://www.newsbytesapp.com/news/business/spicejet-shares-suspended-from-trading-on-bse-over-non-compliance/story"
+    }
+   ],
    "added": "2026-12-10"
   }
  ],

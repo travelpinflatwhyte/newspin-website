@@ -19,7 +19,7 @@ Most of these people also appear in a company timeline (openai-2026, anthropic-2
 - [x] Mark Zuckerberg (mark-zuckerberg-2026, 2026-12-06)
 - [x] Sundar Pichai (sundar-pichai-2026, 2026-12-07)
 - [x] Satya Nadella (satya-nadella-2026, 2026-12-09)
-- [ ] Dario Amodei
+- [x] Dario Amodei (dario-amodei-2026, 2026-12-10)
 - [ ] Tim Cook
 - [ ] Demis Hassabis
 - [ ] Lisa Su

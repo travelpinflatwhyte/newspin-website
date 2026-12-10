@@ -14,7 +14,7 @@
  "dek": "Three US shutdowns in a year, a stopgap that runs out on 11 December, and a fight over money for the Iran war.",
  "seoTitle": "US government shutdown deadline: 11 Dec timeline",
  "importance": 3,
- "status": "House passed stopgap to 19 March; Senate stalled; deadline 11 Dec",
+ "status": "Senate package fails 45–50; House stopgap waits; deadline 11 Dec",
  "tone": "live",
  "big": "11 Dec",
  "delta": "funding runs out",
@@ -24,7 +24,7 @@
  "glance": {
   "what": "Most of the US government is funded by a stopgap law that runs out on 11 December. In the past year the US has had a 43-day full shutdown and a record 76-day shutdown of Homeland Security.",
   "why": "In a shutdown, unfunded agencies stop non-essential work and many federal workers go unpaid, including air traffic controllers and airport screeners, which has meant flight cuts and long security queues before.",
-  "next": "The House passed a stopgap bill on 9 December, 344–74, to fund most of the government to 19 March 2027. The Senate put off a test vote on a bigger package after Democrats objected. The Senate must pass a bill, and the House must agree to any changes, by 11:59 pm US Eastern time on 11 December (10:29 am IST on 12 December) to avoid a shutdown."
+  "next": "The House passed a stopgap on 9 December, 344–74, to fund most of the government to 19 March 2027. The same day a Senate test vote on a bigger package failed 45–50, with Democrats seeking limits on the Iran war. The Senate must pass a bill, and the House must agree to any changes, by 11:59 pm US Eastern time on 11 December (10:29 am IST on 12 December) to avoid a shutdown."
  },
  "keyNumbers": [
   {
@@ -62,7 +62,7 @@
    "text": "New Congress meets"
   }
  ],
- "next": "Whether the Senate passes the House stopgap to 19 March, changes it, or tries a bigger package; funding runs out on 11 December.",
+ "next": "Whether the Senate passes the House stopgap to 19 March or revives its bigger package; funding runs out at the end of 11 December, US Eastern time.",
  "links": [
   "us-midterms-2026",
   "west-asia-oil",
@@ -521,6 +521,33 @@
     {
      "name": "Newsmax Wires via Yahoo News",
      "url": "https://www.yahoo.com/news/politics/articles/senate-shutdown-deal-stalls-despite-200446395.html"
+    }
+   ],
+   "added": "2026-12-10"
+  },
+  {
+   "date": "2026-12-09",
+   "dateLabel": "9 Dec 2026",
+   "phase": "policy",
+   "key": true,
+   "title": "Senate test vote on the year-end package fails 45–50 as Democrats demand Iran war limits",
+   "summary": "A procedural vote to start debate on the Senate's bigger year-end package failed by 45 votes to 50 on Wednesday 9 December; 60 were needed, per reports collected by Archyde and World Today News, which cite Reuters, NPR and others. Democrats said they wanted to see the final text and wanted limits on money for offensive military action against Iran; six Republicans also voted no, per Reuters (via World Today News). Majority Leader John Thune said: \"This shouldn't be that complicated. It is simply a vote to proceed.\" Democratic leader Chuck Schumer said: \"Republicans' inability to reach an agreement among themselves should not come at the expense of the American people.\" The House-passed stopgap to 19 March is still waiting in the Senate; neither report gives a date for a Senate vote on it.",
+   "status": "Reported · Reuters, NPR (via Archyde, World Today News)",
+   "numbers": [
+    {
+     "k": "Senate vote",
+     "v": "45–50 (60 needed)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Archyde",
+     "url": "https://www.archyde.com/house-passes-stopgap-funding-bill-344-74-senate-cloture-vote-fails-45-50-on-sweeping-package-with-iran-limits/",
+     "primary": true
+    },
+    {
+     "name": "World Today News (citing Reuters)",
+     "url": "https://www.world-today-news.com/senate-fails-to-advance-funding-bill-as-democrats-demand-iran-war-limits/"
     }
    ],
    "added": "2026-12-10"

@@ -1,0 +1,587 @@
+{
+ "slug": "dario-amodei-2026",
+ "short": "Dario Amodei",
+ "category": "People",
+ "regions": [
+  "US",
+  "World"
+ ],
+ "people": [
+  "Dario Amodei"
+ ],
+ "companies": [
+  "Anthropic"
+ ],
+ "title": "Dario Amodei in 2026: a fight with the Pentagon, a Nasdaq listing and calls to slow AI down",
+ "dek": "Anthropic's chief executive refused Pentagon terms, won a court ruling, took the company public and paused training of its next model for safety work.",
+ "seoTitle": "Dario Amodei in 2026: timeline",
+ "importance": 3,
+ "status": "Anthropic co-founder and CEO · next-model training delayed",
+ "tone": "quiet",
+ "big": "6+ weeks",
+ "delta": "training delay, to January",
+ "deltaTone": "neutral",
+ "bigLabel": "Amodei said on 30 November that Anthropic would delay training its next AI model by at least six weeks, to January, for safety and security work, and extend the delay if progress is not good enough (AP, KTVU).",
+ "updated": "2026-12-10",
+ "glance": {
+  "what": "Dario Amodei co-founded Anthropic, the maker of the Claude AI models, in 2021 after leaving OpenAI, and is its chief executive. In 2026 he refused Pentagon terms on military use of Claude, fought the resulting government ban in court, raised tens of billions of dollars, took Anthropic public on Nasdaq and called for the AI industry to slow down.",
+  "why": "Anthropic is one of the few companies building the most powerful AI systems, and its listing valued it at well over $1 trillion. Amodei's positions on AI safety, military use and jobs feed into how governments in the US, India and elsewhere regulate AI, and his warning that AI could cut many entry-level office jobs is widely debated.",
+  "next": "Anthropic has said it will review its training delay in January 2027 and extend it if safety progress falls short. The court fight with the Pentagon is not over: the government was expected to appeal the August ruling against it, and Anthropic is considering further review of the September appeals ruling."
+ },
+ "keyNumbers": [
+  {
+   "label": "Training delay",
+   "value": "at least 6 weeks",
+   "note": "announced 30 Nov 2026",
+   "hot": true
+  },
+  {
+   "label": "IPO price",
+   "value": "$83",
+   "note": "Nasdaq, 19 Nov 2026"
+  },
+  {
+   "label": "Valuation, May funding round",
+   "value": "$965bn",
+   "note": "Anthropic, 28 May 2026"
+  },
+  {
+   "label": "Run-rate revenue",
+   "value": "> $47bn",
+   "note": "May 2026, Anthropic"
+  },
+  {
+   "label": "Disputed Pentagon contract",
+   "value": "up to $200m",
+   "note": "Feb 2026, NPR"
+  }
+ ],
+ "forYou": "If you use Claude, or apps built on it, Amodei's decisions on safety limits and model releases shape what those tools can do and when new versions arrive. India is Claude's second-largest market, and Anthropic has an office in Bengaluru. Anthropic shares are listed on Nasdaq; this is information, not investment advice.",
+ "links": [
+  "anthropic-2026",
+  "sam-altman-2026",
+  "ai-this-week"
+ ],
+ "next": "Anthropic's review of its training delay in January 2027; the government's expected appeal of the August court ruling; whether Anthropic seeks further review of the September appeals ruling.",
+ "upcoming": [],
+ "events": [
+  {
+   "date": "2016-01-01",
+   "dateLabel": "2016",
+   "phase": "life",
+   "title": "Joins OpenAI, later becoming its vice president of research",
+   "summary": "Dario Amodei joined OpenAI in 2016 and later became its vice president of research. He left at the end of 2020 to start a new company.",
+   "status": "Reported",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Dario_Amodei",
+     "primary": true
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/11/19/anthropic-ipo-first-day-trading-nasdaq-record-valuation?sfmc_id=70727528"
+    }
+   ],
+   "added": "2026-12-10"
+  },
+  {
+   "date": "2021-01-01",
+   "dateLabel": "2021",
+   "phase": "leadership",
+   "title": "Co-founds Anthropic with his sister Daniela and other former OpenAI staff",
+   "summary": "Amodei co-founded Anthropic in 2021 with his sister Daniela Amodei, now the company's president, and other former OpenAI employees. He became its chief executive.",
+   "status": "Reported",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/11/19/anthropic-ipo-first-day-trading-nasdaq-record-valuation?sfmc_id=70727528",
+     "primary": true
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Dario_Amodei"
+    }
+   ],
+   "key": true,
+   "added": "2026-12-10"
+  },
+  {
+   "date": "2024-10-11",
+   "dateLabel": "11 Oct 2024",
+   "phase": "world",
+   "title": "Publishes 'Machines of Loving Grace', an essay on what AI could do for the world",
+   "summary": "In an essay of about 14,000 words, Amodei wrote that \"powerful AI\" could arrive as early as 2026, describing it as a \"country of geniuses in a datacenter\". He wrote that AI could \"compress the progress that human biologists would have achieved over the next 50-100 years into 5-10 years\".",
+   "status": "Stated",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "EDRM",
+     "url": "https://edrm.net/2024/10/dario-amodeis-essay-on-ai-machines-of-loving-grace-is-like-a-breath-of-fresh-air/",
+     "primary": true
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Dario_Amodei"
+    }
+   ],
+   "added": "2026-12-10"
+  },
+  {
+   "date": "2026-01-26",
+   "dateLabel": "26 Jan 2026",
+   "phase": "world",
+   "title": "Essay 'The Adolescence of Technology' warns AI will test humanity",
+   "summary": "In an essay of about 20,000 words on his blog, Amodei wrote that \"humanity is about to be handed almost unimaginable power\" and that AI will \"test who we are as a species\". He repeated his prediction that AI could eliminate half of entry-level white-collar jobs within one to five years. Fortune notes that Anthropic's co-founders have pledged to give away 80% of their wealth.",
+   "status": "Stated",
+   "numbers": [
+    {
+     "k": "Entry-level office jobs at risk (his estimate)",
+     "v": "50% within 1–5 years"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/01/27/anthropic-ceo-dario-amodei-essay-warning-ai-adolescence-test-humanity-risks-remedies/",
+     "primary": true
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/01/26/anthropic-ai-dario-amodei-humanity"
+    }
+   ],
+   "added": "2026-12-10"
+  },
+  {
+   "date": "2026-02-12",
+   "dateLabel": "12 Feb 2026",
+   "phase": "market",
+   "title": "Anthropic raises $30 billion at a $380 billion valuation",
+   "summary": "Anthropic said it raised $30 billion in a funding round led by Singapore's GIC and Coatue, valuing it at $380 billion. It gave its annualised (run-rate) revenue as $14 billion.",
+   "status": "Confirmed · Anthropic",
+   "numbers": [
+    {
+     "k": "Raised",
+     "v": "$30bn"
+    },
+    {
+     "k": "Valuation",
+     "v": "$380bn"
+    },
+    {
+     "k": "Run-rate revenue",
+     "v": "$14bn"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Anthropic",
+     "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
+     "primary": true
+    },
+    {
+     "name": "Orrick",
+     "url": "https://www.orrick.com/en/news/2026/02/anthropic-raises-30b-series-g-at-380b-post-money-valuation"
+    }
+   ],
+   "link": "anthropic-2026",
+   "added": "2026-12-10"
+  },
+  {
+   "date": "2026-02-19",
+   "dateLabel": "19 Feb 2026",
+   "phase": "world",
+   "title": "Tells the AI Impact Summit in New Delhi that India has a 'central role'",
+   "summary": "Speaking in New Delhi, Amodei said: \"India has an absolutely central role to play in these questions and challenges,\" and called India \"the world's largest democracy\" that \"can be a partner and leader\". He said AI \"may lead to a time of disruption\". Business Today reported that Anthropic opened an office in Bengaluru, its second in Asia after Tokyo, and that India is Claude's second-largest market, with about 5.8% of global use.",
+   "status": "Stated",
+   "numbers": [
+    {
+     "k": "India's share of Claude use",
+     "v": "≈ 5.8% (Business Today)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Business Today",
+     "url": "https://www.businesstoday.in/technology/news/story/india-ai-impact-summit-2026-anthropic-ceo-dario-amodei-says-india-key-to-managing-ais-promise-and-risks-as-firm-expands-presence-516876-2026-02-19",
+     "primary": true
+    },
+    {
+     "name": "Deccan Herald",
+     "url": "https://www.deccanherald.com/technology/artificial-intelligence/india-has-central-role-to-play-amid-challenges-around-ais-potential-misuse-anthropic-ceo-dario-amodei-3904108"
+    }
+   ],
+   "added": "2026-12-10"
+  },
+  {
+   "date": "2026-02-26",
+   "dateLabel": "26 Feb 2026",
+   "phase": "law",
+   "title": "Refuses the Pentagon's demand to drop limits on military use of Claude",
+   "summary": "The Pentagon wanted to use Anthropic's AI \"for all lawful purposes\", which Anthropic said could include mass surveillance of Americans and fully autonomous weapons. Amodei said: \"we cannot in good conscience accede to their request,\" calling those uses \"simply outside the bounds of what today's technology can safely and reliably do\". The contract was worth up to $200 million. The Pentagon threatened to label Anthropic a \"supply chain risk\".",
+   "status": "Stated",
+   "numbers": [
+    {
+     "k": "Contract value",
+     "v": "up to $200m"
+    }
+   ],
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/02/26/nx-s1-5727847/anthropic-defense-hegseth-ai-weapons-surveillance",
+     "primary": true
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/02/27/dario-amodei-says-he-cannot-in-good-conscience-bow-to-pentagons-demands-over-ai-use-in-military/"
+    }
+   ],
+   "key": true,
+   "added": "2026-12-10"
+  },
+  {
+   "date": "2026-02-27",
+   "dateLabel": "27 Feb 2026",
+   "phase": "law",
+   "title": "Trump orders federal agencies to stop using Anthropic's technology",
+   "summary": "President Trump wrote that he was \"directing EVERY Federal Agency in the United States Government to IMMEDIATELY CEASE all use of Anthropic's technology\", with six months to phase it out. A senior Pentagon official, Under Secretary Emil Michael, attacked Amodei personally in posts on X.",
+   "status": "Stated · Trump",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/02/27/anthropic-pentagon-supply-chain-risk-claude",
+     "primary": true
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/02/27/pentagon-brands-anthropic-ceo-dario-amodei-a-liar-with-a-god-complex-as-deadline-looms-over-ai-use-in-weapons-and-surveillance/"
+    }
+   ],
+   "added": "2026-12-10"
+  },
+  {
+   "date": "2026-03-05",
+   "dateLabel": "5 Mar 2026",
+   "phase": "law",
+   "title": "Pentagon labels Anthropic a supply chain risk; Amodei says he will go to court",
+   "summary": "The Pentagon designated Anthropic a supply chain risk, \"effective immediately\". Amodei said: \"we do not believe this action is legally sound, and we see no choice but to challenge it in court.\" He also said \"Anthropic has much more in common with the Department of War than we have differences,\" and apologised for an internal memo that criticised OpenAI.",
+   "status": "Confirmed · Pentagon; Stated · Amodei",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/tech/tech-news/anthropic-says-pentagon-declared-national-security-risk-rcna262013",
+     "primary": true
+    },
+    {
+     "name": "Anchorage Daily News (AP)",
+     "url": "https://www.adn.com/nation-world/2026/03/05/pentagon-is-labeling-ai-company-anthropic-a-supply-chain-risk-effective-immediately/"
+    }
+   ],
+   "differs": "NPR quotes the memo as containing \"dictator-like praise\"; Al Jazeera has \"dictator-style praise\".",
+   "added": "2026-12-10"
+  },
+  {
+   "date": "2026-03-09",
+   "dateLabel": "9 Mar 2026",
+   "phase": "law",
+   "title": "Anthropic sues the Trump administration over the ban",
+   "summary": "Anthropic filed cases in a federal court in California and in the appeals court in Washington, DC, arguing the government's actions breached its rights to free speech and due process. It said: \"These actions are unprecedented and unlawful.\"",
+   "status": "Filed · not ruled on (at the time)",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/3/9/anthropic-sues-trump-administration-to-undo-us-supply-chain-risk-tag",
+     "primary": true
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/03/09/nx-s1-5742548/anthropic-pentagon-lawsuit-amodei-hegseth"
+    }
+   ],
+   "added": "2026-12-10"
+  },
+  {
+   "date": "2026-03-26",
+   "dateLabel": "26 Mar 2026",
+   "phase": "law",
+   "title": "Judge temporarily blocks the ban",
+   "summary": "Judge Rita F. Lin in San Francisco issued a preliminary injunction, pausing both the supply chain risk label and Trump's directive while the case continues. She wrote: \"This appears to be classic First Amendment retaliation.\"",
+   "status": "Confirmed · court",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/03/26/nx-s1-5762971/judge-temporarily-blocks-anthropic-ban",
+     "primary": true
+    },
+    {
+     "name": "Fortune",
+     "url": "https://dc.fortune.com/2026/03/26/us-judge-blocks-anthropic-ban-supply-chain-risk-orwellian-notion"
+    }
+   ],
+   "added": "2026-12-10"
+  },
+  {
+   "date": "2026-05-28",
+   "dateLabel": "28 May 2026",
+   "phase": "market",
+   "title": "Anthropic raises $65 billion at a $965 billion valuation",
+   "summary": "Anthropic said it raised $65 billion, valuing the company at $965 billion, and that its run-rate revenue passed $47 billion earlier in May. Al Jazeera noted the valuation was above OpenAI's $852 billion from March.",
+   "status": "Confirmed · Anthropic",
+   "numbers": [
+    {
+     "k": "Raised",
+     "v": "$65bn"
+    },
+    {
+     "k": "Valuation",
+     "v": "$965bn"
+    },
+    {
+     "k": "Run-rate revenue",
+     "v": "> $47bn"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Anthropic",
+     "url": "https://www.anthropic.com/news/series-h",
+     "primary": true
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://aljazeera.com/economy/2026/5/29/anthropic-soars-to-965bn-valuation-leapfrogging-openai"
+    }
+   ],
+   "link": "anthropic-2026",
+   "added": "2026-12-10"
+  },
+  {
+   "date": "2026-06-10",
+   "dateLabel": "10 Jun 2026",
+   "phase": "world",
+   "title": "Calls for governments to have power to block dangerous AI models",
+   "summary": "In a new essay, Amodei proposed compulsory outside audits of AI companies and a computing-power threshold that would trigger safety checks before a model is released. He also floated taxes on AI companies to share the gains. He told ABC: \"the onus primarily falls on us.\" ABC reported that Anthropic announced $200 million for research on AI's effects on society.",
+   "status": "Stated",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "ABC News (Good Morning America)",
+     "url": "https://www.goodmorningamerica.com/news/story/exclusive-anthropic-ceo-calls-stronger-regulation-ai-133753620",
+     "primary": true
+    },
+    {
+     "name": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/06/10/anthropics-dario-amodei-wants-governments-power-block-dangerous-ai-systems/"
+    }
+   ],
+   "added": "2026-12-10"
+  },
+  {
+   "date": "2026-08-27",
+   "dateLabel": "27 Aug 2026",
+   "phase": "law",
+   "title": "Judge rules the Pentagon's measures against Anthropic were illegal",
+   "summary": "In a 59-page order, Judge Lin found the government's actions were \"based on a desire to make a public example out of Anthropic\". The government was expected to appeal.",
+   "status": "Confirmed · court",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "OPB (AP)",
+     "url": "https://www.opb.org/article/2026/08/28/judge-says-pentagon-s-measures-against-anthropic-were-illegal-and-baseless/",
+     "primary": true
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/8/28/us-judge-blocks-pentagon-blacklisting-of-ai-firm-anthropic"
+    }
+   ],
+   "key": true,
+   "added": "2026-12-10"
+  },
+  {
+   "date": "2026-09-12",
+   "dateLabel": "12 Sep 2026",
+   "phase": "world",
+   "title": "Essay 'We Must Pace the Frontier' calls for an industry-wide slowdown",
+   "summary": "Amodei proposed giving outside evaluators \"employee-like access\" to AI companies, letting companies coordinate on safety without breaking competition law, and working with China. He warned that within six to 12 months AI could be able to run a swarm of agents capable of taking over the internet, and wrote: \"we owe it to humanity to try.\" OpenAI's Sam Altman posted: \"I agree with Dario that we need to pace the frontier.\"",
+   "status": "Stated",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "OPB (AP)",
+     "url": "https://www.opb.org/article/2026/09/12/anthropic-ceo-dario-amodei-says-ai-industry-needs-to-slow-down-for-safety/",
+     "primary": true
+    },
+    {
+     "name": "NYU Shanghai RITS",
+     "url": "https://rits.shanghai.nyu.edu/ai/amodei-calls-to-pace-the-frontier-altman-and-musk-agree/"
+    }
+   ],
+   "key": true,
+   "link": "sam-altman-2026",
+   "added": "2026-12-10"
+  },
+  {
+   "date": "2026-09-25",
+   "dateLabel": "25 Sep 2026",
+   "phase": "law",
+   "title": "Appeals court upholds the Pentagon's supply chain risk label in a separate case",
+   "summary": "In a narrower case decided under government purchasing rules, an appeals court upheld the Pentagon's label. Anthropic said: \"We respectfully disagree with the court's decision,\" and that it was considering further review.",
+   "status": "Confirmed · court",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://aljazeera.com/economy/2026/9/25/us-court-upholds-pentagons-blacklisting-of-anthropic",
+     "primary": true
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/amodei-trump-white-house-dinner-critics-brief"
+    }
+   ],
+   "added": "2026-12-10"
+  },
+  {
+   "date": "2026-09-27",
+   "dateLabel": "27 Sep 2026",
+   "phase": "world",
+   "title": "Has dinner with Trump at the White House",
+   "summary": "Amodei and President Trump met over dinner at the White House, their first one-on-one meeting, per Axios as cited by Al Jazeera. Beforehand Trump said: \"We're going to talk about it… I'm for, 'Let's go and let's win.'\" What was discussed was not reported.",
+   "status": "Reported",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/9/28/anthropic-ceo-amodei-to-have-dinner-with-trump-at-white-house",
+     "primary": true
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/amodei-trump-white-house-dinner-critics-brief"
+    }
+   ],
+   "added": "2026-12-10"
+  },
+  {
+   "date": "2026-11-19",
+   "dateLabel": "19 Nov 2026",
+   "phase": "market",
+   "title": "Rings the Nasdaq bell as Anthropic's shares start trading",
+   "summary": "Dario and Daniela Amodei rang the opening bell as Anthropic listed on Nasdaq under the ticker ANT. Shares were priced at $83, opened at $111.50 and closed at $97.17, up 17%. Amodei said: \"This moment is bigger than any one company, or any one country.\"",
+   "status": "Market data · Nasdaq (via Fortune, Al Jazeera); Stated · Amodei",
+   "numbers": [
+    {
+     "k": "IPO price",
+     "v": "$83"
+    },
+    {
+     "k": "First-day close",
+     "v": "$97.17 (+17%)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/11/19/anthropic-ipo-first-day-trading-nasdaq-record-valuation?sfmc_id=70727528",
+     "primary": true
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/amp/economy/2026/11/19/anthropic-starts-trading-in-the-us-after-blockbuster-ipo"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/anthropic-ipo-amodei-nasdaq-bell-ant-debut-needham-staff-sales"
+    }
+   ],
+   "key": true,
+   "differs": "Fortune puts the amount raised at $79 billion ($81.4 billion with sales by existing holders); Al Jazeera says $81.3 billion.",
+   "link": "anthropic-2026",
+   "added": "2026-12-10"
+  },
+  {
+   "date": "2026-11-25",
+   "dateLabel": "25 Nov 2026",
+   "phase": "world",
+   "title": "Rejects a report that he wants AI to take over human decisions",
+   "summary": "Axios reported, citing unnamed sources, that some people inside Anthropic think very advanced AI should eventually take over some decisions now made by humans. Amodei replied on X: \"I do not believe that we should 'surrender human free will' to AI systems,\" adding that \"turning over governance to AI is a terrible idea.\"",
+   "status": "Stated",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Forbes",
+     "url": "https://www.forbes.com/sites/alisondurkee/2026/11/25/dario-amodei-rejects-idea-he-wants-to-surrender-human-free-will-to-ai/",
+     "primary": true
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://aljazeera.com/economy/2026/11/26/anthropic-ceo-amodei-denies-wanting-humanity-to-surrender-free-will-to-ai"
+    }
+   ],
+   "link": "anthropic-2026",
+   "added": "2026-12-10"
+  },
+  {
+   "date": "2026-11-30",
+   "dateLabel": "30 Nov 2026",
+   "phase": "leadership",
+   "title": "Delays training of Anthropic's next model by at least six weeks",
+   "summary": "In an essay, 'We Must Pace the Frontier, Part 2', Amodei said Anthropic would push back training its next model by at least six weeks, to January, to improve security and safety work, and would extend the delay if not satisfied with progress. He said no specific incident prompted it, and that \"stopping or pausing AI development is both infeasible and undesirable\".",
+   "status": "Stated",
+   "numbers": [
+    {
+     "k": "Training delay",
+     "v": "at least 6 weeks"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Dario Amodei",
+     "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+     "primary": true
+    },
+    {
+     "name": "Times Free Press (AP)",
+     "url": "https://www.timesfreepress.com/news/2026/nov/30/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/"
+    },
+    {
+     "name": "KTVU",
+     "url": "https://www.ktvu.com/news/anthropic-ceo-announces-delay-training-companys-latest-ai-model-over-concerns-safety"
+    }
+   ],
+   "key": true,
+   "link": "anthropic-2026",
+   "added": "2026-12-10"
+  },
+  {
+   "date": "2026-12-07",
+   "dateLabel": "7 Dec 2026",
+   "phase": "world",
+   "title": "Says the US should not pause AI alone, but would back a global pause that includes China",
+   "summary": "On X, Amodei wrote: \"Anthropic should not unilaterally pause, and the US AI industry should not unilaterally pause.\" He said that \"if there was a truly global, verifiable pause that included China, then yes, we should do it,\" but that \"the chances of that happening are very low\". He said a global slowdown could give \"at least an extra year or two\".",
+   "status": "Stated",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/amodei-global-ai-pause-only-if-china-joins",
+     "primary": true
+    },
+    {
+     "name": "Stocktwits",
+     "url": "https://stocktwits.com/news-articles/markets/equity/dario-amodei-opposes-us-only-ai-pause-says-china-must-join-global-halt-slowdown-could-buy-time-for-safety-research/cN5WWQZR9M2"
+    }
+   ],
+   "added": "2026-12-10"
+  }
+ ]
+}

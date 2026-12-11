@@ -9,43 +9,43 @@
   "dek": "How the Nifty 50 and Sensex opened and closed each trading day, the overnight gap, and the reasons reporters gave.",
   "seoTitle": "Sensex and Nifty today: open, close and gap, day by day",
   "importance": 4,
-  "status": "Nifty falls 0.94% after a US rate rise, ending a four-day run",
+  "status": "Nifty recovers from a weak open to gain 0.79%",
   "tone": "live",
-  "big": "25,719.45",
-  "delta": "▼ 243.90 (0.94%)",
-  "bigLabel": "Nifty 50 close on 10 Dec",
-  "updated": "2026-12-10",
+  "big": "25,921.80",
+  "delta": "▲ 202.35 (0.79%)",
+  "bigLabel": "Nifty 50 close on 11 Dec",
+  "updated": "2026-12-11",
   "market": {
     "index": "Nifty 50",
     "second": "Sensex",
     "tz": "IST, closes 3:30 pm"
   },
   "glance": {
-    "what": "The Nifty 50 closed at 25,719.45 on 10 December, down 243.90 points (0.94%), ending four straight small rises. The Sensex fell 672.68 points to 83,839.77. All main sector indices fell.",
-    "why": "Reports linked the fall to the US Federal Reserve raising its rate by a quarter point and signalling two more rises in 2027. IT shares, which had risen for four days, fell most, and Reliance Industries fell about 3.5%.",
-    "next": "Markets reopen on Friday 11 December. India's November retail inflation figure is due on 14 December."
+    "what": "The Nifty 50 closed at 25,921.80 on 11 December, up 202.35 points (0.79%), after opening 129 points lower. The Sensex rose 765.42 points to 84,605.19.",
+    "why": "Markets opened lower after Wall Street fell about 3% on Thursday. Reports linked the recovery to value buying, buying by foreign investors, and a fall of about 4.5% in Brent crude. Banking and car shares led; IT shares fell again.",
+    "next": "Markets reopen on Monday 14 December. India's November retail inflation figure is due on 14 December."
   },
   "keyNumbers": [
     {
-      "label": "Nifty 50, 10 Dec",
-      "value": "25,719.45",
-      "note": "−243.90 (0.94%)",
+      "label": "Nifty 50, 11 Dec",
+      "value": "25,921.80",
+      "note": "+202.35 (0.79%)",
       "hot": true
     },
     {
-      "label": "Sensex, 10 Dec",
-      "value": "83,839.77",
-      "note": "−672.68 (0.80%)"
+      "label": "Sensex, 11 Dec",
+      "value": "84,605.19",
+      "note": "+765.42 (0.91%)"
     },
     {
-      "label": "Nifty IT, 10 Dec",
-      "value": "−1.85%",
-      "note": "weakest major sector"
+      "label": "Nifty open, 11 Dec",
+      "value": "25,590.35",
+      "note": "−129.10 gap down"
     },
     {
-      "label": "Bank Nifty, 10 Dec",
-      "value": "63,869.55",
-      "note": "−0.66%"
+      "label": "Nifty IT, 11 Dec",
+      "value": "−0.88%",
+      "note": "weakest group with metals"
     }
   ],
   "forYou": "If you own an index fund or ETF that tracks the Nifty 50 or Sensex, its value moves roughly in step with these numbers. A gap at the open usually reflects news that broke while Indian markets were shut, such as overnight moves on Wall Street. This is information, not investment advice.",
@@ -1229,6 +1229,70 @@
         }
       ],
       "added": "2026-12-10"
+    },
+    {
+      "date": "2026-12-11",
+      "dateLabel": "11 Dec 2026",
+      "phase": "market",
+      "title": "Nifty recovers from a lower open to close up 202.35 points at 25,921.80",
+      "summary": "The Nifty opened 129.10 points lower on Friday at 25,590.35, after Wall Street fell about 3% on Thursday, per India TV and Outlook Money; HDFC Sky gives the Nasdaq −3.03%, the S&P 500 −2.91% and the Dow −3.13%. The Nifty then recovered to close at 25,921.80, up 202.35 points (0.79%), per Kotak Neo and HDFC Sky. The Sensex opened at 83,547.40 and closed at 84,605.19, up 765.42 points (0.91%). Kotak Neo said \"value buying coupled with purchases of Indian equities from foreign institutional investors (FIIs) propelled benchmarks\". HDFC Sky pointed to buying in banking, car and property shares, a fall of about 4.5% in Brent crude to around $86 a barrel on signs of easing tension in the Middle East, and a \"rotation\" of money towards markets such as India during a global tech selloff. Lower oil prices help India, which imports most of its oil. Tata Motors PV (+3.18%), Axis Bank (+2.89%) and InterGlobe Aviation (+2.44%) gained the most, while Dr. Reddy's (−2.97%), Infosys (−1.63%) and Adani Enterprises (−1.42%) fell the most, per HDFC Sky. IT shares fell again: Nifty IT −0.88% (Kotak Neo). The Nifty Smallcap 100 fell 0.40%.",
+      "status": "Market data · Kotak Neo, HDFC Sky, India TV, Outlook Money",
+      "differs": "Kotak Neo gives Nifty Consumer Durables −0.05%, while HDFC Sky says every sector index except IT, media and metal ended higher. Kotak Neo gives the Nifty Midcap 100 +0.13%; HDFC Sky calls it \"largely flat\". The point changes are worked out from the previous day's closes; the reports give the Sensex rise as \"760\" (HDFC Sky) and \"765\" (Business Standard headline). No report read gives the day's high or final low.",
+      "numbers": [
+        {
+          "k": "Sensex close",
+          "v": "84,605.19 (+765.42)"
+        },
+        {
+          "k": "Nifty open",
+          "v": "25,590.35 (−129.10)"
+        },
+        {
+          "k": "Nifty IT",
+          "v": "−0.88%"
+        },
+        {
+          "k": "Nifty Smallcap 100",
+          "v": "−0.40%"
+        },
+        {
+          "k": "Tata Motors PV",
+          "v": "+3.18%"
+        },
+        {
+          "k": "Dr. Reddy's",
+          "v": "−2.97%"
+        }
+      ],
+      "session": {
+        "prev": 25719.45,
+        "open": 25590.35,
+        "close": 25921.8
+      },
+      "sources": [
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/closing-bell-11-december-2026-benchmarks-recover-from-early-selling-pressure-close-in-positive-territory/",
+          "primary": true
+        },
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/market-close-report-today-december-11-2026-sensex-nifty-stage-strong-recovery-amid-ai-rotation-oil-slide"
+        },
+        {
+          "name": "India TV",
+          "url": "https://www.indiatvnews.com/business/markets/11-december-2026-stock-market-updates-sensex-nifty-fall-amid-sharp-weakness-in-global-risk-sentiment-2026-12-11-1061564"
+        },
+        {
+          "name": "Outlook Money",
+          "url": "https://www.outlookmoney.com/invest/nifty-sensex-opened-negative-after-asian-markets-plunged-following-the-wall-street"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"
+        }
+      ],
+      "added": "2026-12-11"
     }
   ]
 }

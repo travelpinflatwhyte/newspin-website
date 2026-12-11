@@ -1,862 +1,890 @@
 {
- "slug": "delimitation-lok-sabha-bills",
- "short": "Delimitation bills",
- "category": "Policy",
- "regions": [
-  "India"
- ],
- "people": [
-  "Narendra Modi",
-  "M.K. Stalin",
-  "Arjun Ram Meghwal"
- ],
- "title": "More Lok Sabha seats and a women's quota: the delimitation bills, from defeat to passage by Parliament",
- "dek": "A plan to enlarge the Lok Sabha and assemblies by half and add seats for women failed in April. A revised version passed both Houses in December.",
- "seoTitle": "Delimitation bill 2026: Lok Sabha seats explained",
- "importance": 4,
- "status": "14 states approve, enough for the President's assent",
- "tone": "hot",
- "big": "14 of 28",
- "delta": "states approved",
- "deltaTone": "neutral",
- "bigLabel": "State assemblies that had approved the Constitution (132nd Amendment) Bill by 10 December, the half needed. Kerala rejected it (Deccan Herald, The Tribune).",
- "updated": "2026-12-11",
- "glance": {
-  "what": "Parliament has passed bills that would raise every state's number of Lok Sabha and assembly seats by 50% and bring in seats reserved for women. The Lok Sabha voted 363 to 166 on 1 December and the Rajya Sabha 177 to 65 on 3 December, both above the two-thirds needed. A similar package failed on 17 April 2026, 298 to 230.",
-  "why": "Delimitation decides how many MPs and MLAs each state gets and where constituency lines fall. Since 1976 each state's share of Lok Sabha seats has been frozen on 1971 population figures. Southern states, whose populations grew more slowly, have feared losing seats to northern states if seats were redrawn by today's population. Raising every state's seats by the same proportion keeps each state's share as it is. The bills would also bring in the one-third quota for women passed in 2023.",
-  "next": "West Bengal became the 14th state to approve on 10 December, so the Bill has the state support it needs and can go to the President for her assent. Kerala rejected it. More states vote on 11 December; The Tribune, citing unnamed sources, reported that up to 21 states may approve by 12 December and the Bill may reach the President by 13 December. After assent, a delimitation commission would redraw the map. Kapil Sibal has said the bills will be challenged in court."
- },
- "keyNumbers": [
-  {
-   "label": "States approved",
-   "value": "14 of 28",
-   "note": "half needed; Kerala rejected",
-   "hot": true
+  "slug": "delimitation-lok-sabha-bills",
+  "short": "Delimitation bills",
+  "category": "Policy",
+  "regions": [
+    "India"
+  ],
+  "people": [
+    "Narendra Modi",
+    "M.K. Stalin",
+    "Arjun Ram Meghwal"
+  ],
+  "title": "More Lok Sabha seats and a women's quota: the delimitation bills, from defeat to passage by Parliament",
+  "dek": "A plan to enlarge the Lok Sabha and assemblies by half and add seats for women failed in April. A revised version passed both Houses in December.",
+  "seoTitle": "Delimitation bill 2026: Lok Sabha seats explained",
+  "importance": 4,
+  "status": "Sikkim ratifies; Bill heads to the President",
+  "tone": "hot",
+  "big": "15+",
+  "delta": "states approved",
+  "deltaTone": "neutral",
+  "bigLabel": "State assemblies confirmed to have approved the Constitution (132nd Amendment) Bill by 11 December, counting Sikkim; 14, half of India's 28 states, were needed. Kerala rejected it. Results from other assemblies that sat on 11 December were not yet confirmed.",
+  "updated": "2026-12-11",
+  "glance": {
+    "what": "Parliament has passed bills that would raise every state's number of Lok Sabha and assembly seats by 50% and bring in seats reserved for women. The Lok Sabha voted 363 to 166 on 1 December and the Rajya Sabha 177 to 65 on 3 December, both above the two-thirds needed. A similar package failed on 17 April 2026, 298 to 230.",
+    "why": "Delimitation decides how many MPs and MLAs each state gets and where constituency lines fall. Since 1976 each state's share of Lok Sabha seats has been frozen on 1971 population figures. Southern states, whose populations grew more slowly, have feared losing seats to northern states if seats were redrawn by today's population. Raising every state's seats by the same proportion keeps each state's share as it is. The bills would also bring in the one-third quota for women passed in 2023.",
+    "next": "Fourteen states, the half needed, had approved by 10 December, and Sikkim followed on 11 December. Kerala rejected it. The Bill now goes to President Droupadi Murmu; The Daily Pioneer, citing unnamed sources, reported her assent is likely by 16 December. After assent, a delimitation commission would redraw the map. Kapil Sibal has said the bills will be challenged in court."
   },
-  {
-   "label": "Proposed Lok Sabha maximum",
-   "value": "850",
-   "note": "now 550; 543 seats filled by election"
-  },
-  {
-   "label": "Lok Sabha vote, 1 Dec",
-   "value": "363–166",
-   "note": "353 needed; passed"
-  },
-  {
-   "label": "Rajya Sabha vote, 3 Dec",
-   "value": "177–65",
-   "note": "two-thirds needed; passed"
-  },
-  {
-   "label": "Seat increase per state",
-   "value": "50%",
-   "note": "Lok Sabha and assemblies"
-  },
-  {
-   "label": "Women's quota",
-   "value": "one-third",
-   "note": "of seats"
-  },
-  {
-   "label": "April vote",
-   "value": "298–230",
-   "note": "352 needed; failed"
-  }
- ],
- "forYou": "If the bills become law, your state would get more MPs and MLAs, and constituency boundaries would be redrawn, so your constituency may change. One in three seats would be reserved for women. Nothing changes for voters until a delimitation commission redraws the map.",
- "upcoming": [
-  {
-   "date": "2026-12-11",
-   "label": "11 Dec",
-   "text": "Assemblies in Goa, Haryana, Rajasthan, Sikkim, Tripura, Uttar Pradesh and Delhi scheduled to meet to ratify (Deccan Herald)"
-  },
-  {
-   "date": "2026-12-12",
-   "label": "12 Dec",
-   "text": "Nagaland's Assembly to vote on ratifying, after Chief Minister Neiphiu Rio moved the resolution on 11 Dec (PTI, via Deccan Herald)"
-  }
- ],
- "next": "The President's assent; more state votes on 11 December; then a delimitation commission to redraw the map. Kapil Sibal has said the bills will be challenged in court.",
- "links": [],
- "events": [
-  {
-   "date": "2026-04-17",
-   "dateLabel": "17 Apr 2026",
-   "phase": "law",
-   "key": true,
-   "title": "Lok Sabha defeats the first delimitation bill; it falls 54 votes short",
-   "summary": "During a special session from 16 to 18 April, the Lok Sabha voted on the Constitution (131st Amendment) Bill, 2026, which would have expanded the house from 543 seats to as many as 850 and was linked to bringing in the women's quota. Of 528 members present, 298 voted for it and 230 against. A constitutional amendment needs two-thirds of those present and voting, which was 352, so it failed. The government then withdrew the linked Delimitation Bill and a bill on union territories. Opposition parties, including the DMK, had opposed the package.",
-   "status": "Confirmed",
-   "numbers": [
+  "keyNumbers": [
     {
-     "k": "For",
-     "v": "298"
+      "label": "States approved",
+      "value": "15+",
+      "note": "14 needed; Kerala rejected",
+      "hot": true
     },
     {
-     "k": "Against",
-     "v": "230"
+      "label": "Proposed Lok Sabha maximum",
+      "value": "850",
+      "note": "now 550; 543 seats filled by election"
     },
     {
-     "k": "Needed",
-     "v": "352"
+      "label": "Lok Sabha vote, 1 Dec",
+      "value": "363–166",
+      "note": "353 needed; passed"
+    },
+    {
+      "label": "Rajya Sabha vote, 3 Dec",
+      "value": "177–65",
+      "note": "two-thirds needed; passed"
+    },
+    {
+      "label": "Seat increase per state",
+      "value": "50%",
+      "note": "Lok Sabha and assemblies"
+    },
+    {
+      "label": "Women's quota",
+      "value": "one-third",
+      "note": "of seats"
+    },
+    {
+      "label": "April vote",
+      "value": "298–230",
+      "note": "352 needed; failed"
     }
-   ],
-   "sources": [
+  ],
+  "forYou": "If the bills become law, your state would get more MPs and MLAs, and constituency boundaries would be redrawn, so your constituency may change. One in three seats would be reserved for women. Nothing changes for voters until a delimitation commission redraws the map.",
+  "upcoming": [
     {
-     "name": "LawStreet",
-     "url": "https://lawstreet.co/executive/lok-sabha-rejects-constitution-131st-amendment-bill-2026-delimitation-package-falls-short-of-two-thirds-majority",
-     "primary": true
+      "date": "2026-12-12",
+      "label": "12 Dec",
+      "text": "Nagaland's Assembly to vote on ratifying, after Chief Minister Neiphiu Rio moved the resolution on 11 Dec (PTI, via Deccan Herald)"
     },
     {
-     "name": "ISAS, National University of Singapore",
-     "url": "https://www.isas.nus.edu.sg/papers/womens-quota-bill-defeated-in-india-amid-row-over-delimitation/"
+      "date": "2026-12-16",
+      "label": "By 16 Dec",
+      "text": "President's assent reported likely (unnamed sources, via The Daily Pioneer)"
     }
-   ],
-   "added": "2026-11-29"
-  },
-  {
-   "date": "2026-11-27",
-   "dateLabel": "27 Nov 2026",
-   "phase": "law",
-   "key": true,
-   "title": "Cabinet approves a new bill to raise every state's seats by 50% and freeze shares until 2051",
-   "summary": "The Union Cabinet, chaired by Prime Minister Narendra Modi, approved the Constitution (132nd Amendment) Bill, 2026 and the Delimitation (Second) Bill, 2026 on 27 November. The amendment would give every state and union territory 50% more Lok Sabha and assembly seats, raise the Lok Sabha's maximum size from 550 to 850 and the limit for state assemblies from 500 to 650, and extend the freeze on each state's share of Lok Sabha seats by 25 years, to 2051, The Wire reports. A three-member commission would redraw constituencies. The bills also bring in seats reserved for women. The earlier bills are to be formally withdrawn first, IANS reports.",
-   "status": "Confirmed · Union Cabinet",
-   "numbers": [
+  ],
+  "next": "The President's assent, reported likely by 16 December; Nagaland votes on 12 December; then a delimitation commission to redraw the map. Kapil Sibal has said the bills will be challenged in court.",
+  "links": [],
+  "events": [
     {
-     "k": "Lok Sabha maximum",
-     "v": "550 → 850"
+      "date": "2026-04-17",
+      "dateLabel": "17 Apr 2026",
+      "phase": "law",
+      "key": true,
+      "title": "Lok Sabha defeats the first delimitation bill; it falls 54 votes short",
+      "summary": "During a special session from 16 to 18 April, the Lok Sabha voted on the Constitution (131st Amendment) Bill, 2026, which would have expanded the house from 543 seats to as many as 850 and was linked to bringing in the women's quota. Of 528 members present, 298 voted for it and 230 against. A constitutional amendment needs two-thirds of those present and voting, which was 352, so it failed. The government then withdrew the linked Delimitation Bill and a bill on union territories. Opposition parties, including the DMK, had opposed the package.",
+      "status": "Confirmed",
+      "numbers": [
+        {
+          "k": "For",
+          "v": "298"
+        },
+        {
+          "k": "Against",
+          "v": "230"
+        },
+        {
+          "k": "Needed",
+          "v": "352"
+        }
+      ],
+      "sources": [
+        {
+          "name": "LawStreet",
+          "url": "https://lawstreet.co/executive/lok-sabha-rejects-constitution-131st-amendment-bill-2026-delimitation-package-falls-short-of-two-thirds-majority",
+          "primary": true
+        },
+        {
+          "name": "ISAS, National University of Singapore",
+          "url": "https://www.isas.nus.edu.sg/papers/womens-quota-bill-defeated-in-india-amid-row-over-delimitation/"
+        }
+      ],
+      "added": "2026-11-29"
     },
     {
-     "k": "Assembly maximum",
-     "v": "500 → 650"
+      "date": "2026-11-27",
+      "dateLabel": "27 Nov 2026",
+      "phase": "law",
+      "key": true,
+      "title": "Cabinet approves a new bill to raise every state's seats by 50% and freeze shares until 2051",
+      "summary": "The Union Cabinet, chaired by Prime Minister Narendra Modi, approved the Constitution (132nd Amendment) Bill, 2026 and the Delimitation (Second) Bill, 2026 on 27 November. The amendment would give every state and union territory 50% more Lok Sabha and assembly seats, raise the Lok Sabha's maximum size from 550 to 850 and the limit for state assemblies from 500 to 650, and extend the freeze on each state's share of Lok Sabha seats by 25 years, to 2051, The Wire reports. A three-member commission would redraw constituencies. The bills also bring in seats reserved for women. The earlier bills are to be formally withdrawn first, IANS reports.",
+      "status": "Confirmed · Union Cabinet",
+      "numbers": [
+        {
+          "k": "Lok Sabha maximum",
+          "v": "550 → 850"
+        },
+        {
+          "k": "Assembly maximum",
+          "v": "500 → 650"
+        },
+        {
+          "k": "Seat shares frozen until",
+          "v": "2051"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Wire",
+          "url": "https://m.thewire.in/article/politics/new-delimitation-linked-lok-sabha-expansion-bill-50-pc-increase-freeze-proportions",
+          "primary": true
+        },
+        {
+          "name": "The Hans India (IANS)",
+          "url": "https://www.thehansindia.com/news/cities/new-delhi/arjun-ram-meghwal-to-introduce-delimitation-bill-in-lok-sabha-on-monday-1146682"
+        }
+      ],
+      "added": "2026-11-29"
     },
     {
-     "k": "Seat shares frozen until",
-     "v": "2051"
+      "date": "2026-11-27",
+      "dateLabel": "27 Nov 2026",
+      "phase": "policy",
+      "title": "NCP (SP) gives mixed signals: one leader says it will back the bill, Supriya Sule says no decision yet",
+      "summary": "After meeting party chief Sharad Pawar on 27 November, NCP (SP) MLA Jitendra Awhad said the party would support the delimitation bill. Working president Supriya Sule called this a \"miscommunication\", Deccan Chronicle reports, and said no decision would be taken without reading the draft bill; she said the party would state its stand in the Lok Sabha on 30 November. Chief whip Amol Kolhe also said no decision had been taken. Sule had earlier set three conditions: the women's quota, the same 50% increase for every state, and enough opposition members on the delimitation commission. The party has issued a whip telling its eight Lok Sabha MPs to be present from 30 November.",
+      "status": "Stated · NCP (SP) leaders",
+      "numbers": [
+        {
+          "k": "NCP (SP) Lok Sabha MPs",
+          "v": "8"
+        }
+      ],
+      "differs": "The Week reported that NCP (SP) had announced its support, without Sule's statement; Outlook and Deccan Chronicle report that the party has not decided.",
+      "sources": [
+        {
+          "name": "Outlook",
+          "url": "https://www.outlookindia.com/national/sharad-pawars-ncpsp-to-support-delimitation-bill",
+          "primary": true
+        },
+        {
+          "name": "Deccan Chronicle",
+          "url": "https://www.deccanchronicle.com/nation/ncp-sp-divided-over-delimitation-bill-2008650"
+        },
+        {
+          "name": "The Week",
+          "url": "https://www.theweek.in/news/india/2026/11/27/opposition-unity-under-strain-ncpsp-backs-delimitation-ahead-of-special-parliament-session.html"
+        }
+      ],
+      "added": "2026-11-29"
+    },
+    {
+      "date": "2026-11-28",
+      "dateLabel": "28 Nov 2026",
+      "phase": "policy",
+      "title": "DMK switches to support the bill; the INDIA bloc opposes it",
+      "summary": "The DMK, which has 22 Lok Sabha MPs and voted against the April bill, said it would support the new one. DMK leader M.K. Stalin wrote on X on 28 November that it gives \"a 50 per cent increase in constituencies for all states based on the 1971 population.\" The Congress-led INDIA bloc opposes the bill: Congress wants the Lok Sabha kept at its present size, with the women's quota applied within it, Outlook reports. Trinamool Congress MP Saket Gokhale called it \"an eyewash\". The JMM had not decided its position.",
+      "status": "Stated · DMK, opposition parties",
+      "numbers": [
+        {
+          "k": "DMK Lok Sabha MPs",
+          "v": "22"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Outlook",
+          "url": "https://www.outlookindia.com/national/breaking-news-india-world-live-updates-parliament-session-delimitation-thiruparankundram-deepam-pm-modi-up-election-november-28",
+          "primary": true
+        },
+        {
+          "name": "Daily Jagran",
+          "url": "https://www.thedailyjagran.com/india/news/delimitation-bill-congress-gains-tamil-nadu-power-loses-crucial-lok-sabha-backing-as-dmk-supports-centre-10338018"
+        }
+      ],
+      "added": "2026-11-29"
+    },
+    {
+      "date": "2026-11-29",
+      "dateLabel": "29 Nov 2026",
+      "phase": "law",
+      "title": "Lok Sabha business list puts the bills on Monday's agenda",
+      "summary": "The Lok Sabha's list of business for 30 November, circulated to MPs, shows law minister Arjun Ram Meghwal introducing the Constitution (132nd Amendment) Bill and the Delimitation (Second) Bill on the first day of the special sitting, IBTimes reports. Home minister Amit Shah is to introduce a bill bringing the laws for Delhi, Jammu and Kashmir and Puducherry into line with the amendment. The earlier bills, which did not pass in April, are to be withdrawn first. Parliamentary affairs minister Kiren Rijiju had also said the bills would come on Monday, the Free Press Journal reports.",
+      "status": "Confirmed · Lok Sabha list of business (via IBTimes)",
+      "sources": [
+        {
+          "name": "IBTimes India",
+          "url": "https://www.ibtimes.co.in/arjun-ram-meghwal-introduce-delimitation-bill-lok-sabha-monday-908767",
+          "primary": true
+        },
+        {
+          "name": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/delimitation-bill-all-eyes-on-ncp-sp-as-india-bloc-unity-faces-test"
+        }
+      ],
+      "added": "2026-11-29"
+    },
+    {
+      "date": "2026-11-29",
+      "dateLabel": "29 Nov 2026",
+      "phase": "policy",
+      "title": "NCP (SP) MPs say the party has not decided its stand and will meet Supriya Sule before the bills are introduced",
+      "summary": "The NCP (SP)'s eight Lok Sabha MPs planned to meet working president Supriya Sule in Delhi on Monday morning, before the bills are introduced. MP Dhairyashil Mohite Patil said: \"No stand of the NCP has been decided yet.\" MP Amol Kolhe said the draft reached MPs on Friday night: \"Whatever our decision is, we will place it on the floor of Parliament.\" Sule had earlier set three conditions: women's reservation, a uniform 50% rise in seats for every state, and adequate opposition representation on the Delimitation Commission. Shiv Sena (UBT) MP Sanjay Raut alleged that MPs were offered money to back the bill; an NCP (SP) MP called the claim unfounded.",
+      "status": "Stated; Allegation · Sanjay Raut",
+      "numbers": [
+        {
+          "k": "NCP (SP) Lok Sabha MPs",
+          "v": "8"
+        }
+      ],
+      "sources": [
+        {
+          "name": "NewsBytes",
+          "url": "https://www.newsbytesapp.com/news/politics/ncp-sp-mps-to-discuss-delimitation-bill/story",
+          "primary": true
+        },
+        {
+          "name": "The CSR Journal",
+          "url": "https://thecsrjournal.in/ncp-sp-mps-deny-decision-delimitation-bill-meet-sule-monday"
+        },
+        {
+          "name": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/delimitation-bill-all-eyes-on-ncp-sp-as-india-bloc-unity-faces-test"
+        }
+      ],
+      "added": "2026-11-30"
+    },
+    {
+      "date": "2026-11-30",
+      "dateLabel": "30 Nov 2026",
+      "phase": "law",
+      "key": true,
+      "title": "Revised bills introduced in the Lok Sabha; vote reported for Tuesday",
+      "summary": "Law minister Arjun Ram Meghwal moved the Constitution (132nd Amendment) Bill and the Delimitation (Second) Bill in the Lok Sabha on 30 November, Business Today reports; the earlier bills were withdrawn by voice vote. The bills would raise the Lok Sabha's maximum to 850 seats (up to 815 from states and 35 from Union Territories). The House was adjourned until noon amid opposition protests over the revision of electoral rolls, and resumed shortly after 12. ETV Bharat reports that voting is set for Tuesday, 1 December, at 4 pm. Congress MP Priyanka Gandhi Vadra called it a \"bill for the destruction of democracy\". Samajwadi Party chief Akhilesh Yadav said: \"We support women's reservation, but oppose delimitation.\" Home minister Amit Shah thanked Sharad Pawar's NCP for its support, but Dynamite News reports that the NCP (SP) is divided and working president Supriya Sule held talks with seven party MPs.",
+      "status": "Reported; Stated · party leaders",
+      "differs": "ETV Bharat reports 16 hours set aside for the Lok Sabha debate; Telangana Today (IANS) reports 14 hours.",
+      "numbers": [
+        {
+          "k": "Proposed Lok Sabha maximum",
+          "v": "850"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/india/story/delimitation-bill-2026-tabled-in-lok-sabha-house-adjourned-till-noon-amid-opposition-uproar-570217-2026-11-30",
+          "primary": true
+        },
+        {
+          "name": "ETV Bharat",
+          "url": "https://www.etvbharat.com/en/bharat/live-blog--parliament-special-session-2026-live-lok-sabha-rajya-sabha-constitution-amendment-bill-delimitation-womens-reservation-bjp-congress-nda-opposition-india-bloc-enn26113000607"
+        },
+        {
+          "name": "Dynamite News",
+          "url": "https://www.dynamitenews.com/national/parliament-special-session-2026-live-centre-plans-major-lok-sabha-expansion-to-850-seats-3-key-bills-on-agenda"
+        },
+        {
+          "name": "Telangana Today (IANS)",
+          "url": "https://telanganatoday.com/parliament-s-special-sitting-begins-14-hours-debate-likely"
+        }
+      ],
+      "added": "2026-11-30"
+    },
+    {
+      "date": "2026-11-30",
+      "dateLabel": "30 Nov 2026",
+      "phase": "law",
+      "title": "Before the vote: DMK to back the bills, Samajwadi Party whips against, Trinamool issues rival whips",
+      "summary": "DMK leader M.K. Stalin said after an INDIA bloc meeting that there was \"no alternative\" but to support the bill, and the Samajwadi Party issued a whip to vote against it, per Outlook and The Wire. In the Trinamool Congress, Lok Sabha leader Abhishek Banerjee issued a whip telling MPs to follow the party line against the bills, while a group of 20 rebel MPs issued its own whip to vote for them, per BOOM and Daily Jagran; disqualification petitions against the 20 are pending with the Speaker. NCP (SP) leader Supriya Sule urged the party's MPs to back the bills, but no final stand was announced. In April the earlier bill got 298 votes, short of the two-thirds needed.",
+      "status": "Stated · party leaders; Reported",
+      "sources": [
+        {
+          "name": "Outlook",
+          "url": "https://www.outlookindia.com/national/delimitation-bill-2026-india-bloc-divided-dmk-ncp-sp-congress-opposition",
+          "primary": true
+        },
+        {
+          "name": "The Wire",
+          "url": "https://m.thewire.in/article/politics/india-bloc-outreach-dmk-ncp-sharad-pawar-rahul-gandhi-sonia-delimitation-bill"
+        },
+        {
+          "name": "BOOM",
+          "url": "https://www.boomlive.in/explainers/dastidar-vs-banerjee-what-we-know-about-tmcs-delimitation-bill-whips-32589"
+        },
+        {
+          "name": "Daily Jagran",
+          "url": "https://www.thedailyjagran.com/india/news/tmc-or-ncpi-double-whip-dilemma-deepens-crisis-as-20-mps-face-disqualification-threat-amid-delimitation-bid-10338207"
+        }
+      ],
+      "added": "2026-12-01"
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "1 Dec 2026",
+      "phase": "politics",
+      "title": "Amit Shah closes the Lok Sabha debate and asks Congress to vote for the bills",
+      "summary": "Home Minister Amit Shah replied to the debate on 1 December, ahead of a vote scheduled for 4 pm. Monday's sitting ran to about 1 am, per ANI. Shah said \"Not a single Dalit or Adivasi in this country will lose a seat\" and that the government would not interfere in how constituencies are redrawn. He said each state's share of seats stays based on the 1971 Census until 2051, and that the change also needs approval from at least half the state legislatures. He asked Congress MP KC Venugopal to vote for the bills and thanked MK Stalin, Sharad Pawar, YS Jagan Mohan Reddy and K Chandrashekar Rao for their support. Rahul Gandhi had argued that a bigger House would help the BJP redraw the map, per ANI. Minister Piyush Goyal said the government had about 20 more votes than it needed, per ANI.",
+      "status": "Stated · Amit Shah",
+      "differs": "Open Magazine (ANI) calls the main bill the Constitution (132nd Amendment) Bill; Wikipedia's page names the April bill the 131st Amendment Bill.",
+      "sources": [
+        {
+          "name": "IANS via Social News XYZ",
+          "url": "https://www.socialnews.xyz/2026/12/01/hm-shah-urges-cong-to-vote-in-favour-of-delimitation-bill-explains-in-detail/",
+          "primary": true
+        },
+        {
+          "name": "ANI via Open Magazine",
+          "url": "https://openthemagazine.com/politics/forget-2029-you-wont-win-in-2034-either-amit-shah-taunts-rahul-gandhi-over-delimitation"
+        },
+        {
+          "name": "NationPress",
+          "url": "https://www.nationpress.com/all/shah-no-govt-role-in-redrawing-constituencies"
+        }
+      ],
+      "added": "2026-12-01"
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "1 Dec 2026",
+      "phase": "politics",
+      "key": true,
+      "title": "Lok Sabha passes the delimitation bills, 363 to 166",
+      "summary": "The Lok Sabha passed the revised delimitation bills on the evening of 1 December, with 363 MPs voting for and 166 against, Speaker Om Birla announced, per ANI, Business Today and WION. Voting took place after 6 pm. Two-thirds of the 529 votes is 353, so the bills cleared the two-thirds mark that a change to the Constitution needs; Daily Jagran and Tupaki report the required majority was met. WION says the bills passed were the Constitution (132nd Amendment) Bill, the Delimitation (Second) Bill and a related bill for Union Territories. They would raise the Lok Sabha's maximum size to 850 and bring in one-third of seats for women. The DMK and the NCP (SP), both opposition parties, backed the bills; Congress voted against. In April a similar bill got 298 votes to 230 and failed. Before the vote, Rahul Gandhi said NCP (SP) MP Supriya Sule had told him she was being threatened; Sule replied, \"Rahul ji, That's not true,\" per Daily Excelsior. SP MP Dimple Yadav alleged that some opposition parties backed the bills under pressure from the CBI and ED; she gave no evidence in the reports. The bills now go to the Rajya Sabha, which is due to take them up on 2 December, and the constitutional change then needs approval from at least half the state legislatures.",
+      "status": "Confirmed · Lok Sabha (Speaker's announcement)",
+      "differs": "WION reports an electronic tally of 316 for and 148 against, with one abstention, before paper-slip votes were added; some headlines carried those figures. Daily Excelsior also reports one abstention; Business Today and The News Minute give 529 votes in total. Business Today and ANI name only the Delimitation (Second) Bill with the 363–166 count; WION and The News Minute say all three bills passed. No report read gives separate counts for each bill.",
+      "numbers": [
+        {
+          "k": "For",
+          "v": "363"
+        },
+        {
+          "k": "Against",
+          "v": "166"
+        },
+        {
+          "k": "Two-thirds of 529",
+          "v": "353"
+        },
+        {
+          "k": "April vote",
+          "v": "298–230 (failed)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/india/story/delimitation-bill-passed-in-lok-sabha-with-363-votes-in-favour-166-mps-vote-in-against-570585-2026-12-01",
+          "primary": true
+        },
+        {
+          "name": "WION",
+          "url": "https://www.wionews.com/india-news/lok-sabha-passes-3-key-bills-on-delimitation-women-s-quota-and-ut-amendments-1796129453414"
+        },
+        {
+          "name": "The News Minute",
+          "url": "https://www.thenewsminute.com/news/delimitation-bills-clear-lok-sabha-hurdle-head-to-rajya-sabha"
+        },
+        {
+          "name": "Daily Jagran (with ANI)",
+          "url": "https://www.thedailyjagran.com/india/news/delimitation-bill-passed-in-lok-sabha-voting-parliament-vote-count-bjp-congress-women-reservation-act-delimitation-commission-updates-10338346"
+        },
+        {
+          "name": "Daily Excelsior",
+          "url": "https://www.dailyexcelsior.com/constitution-132nd-amendment-bill-passed-with-363-votes-166-mps-voted-against-it"
+        }
+      ],
+      "added": "2026-12-01"
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "1 Dec 2026",
+      "phase": "politics",
+      "title": "Rajya Sabha vote: the government is reported to be a few votes short of two-thirds without BJD and YSRCP",
+      "summary": "The Rajya Sabha is due to take up the three bills on 2 December, in a two-day sitting, per ETV Bharat. It has 244 members, with one seat vacant. A change to the Constitution needs a majority of all members (123) and two-thirds of those present and voting; if all 244 vote, that is 163. ETV Bharat estimates the ruling NDA's support at about 151, or 159 with the DMK's eight MPs, about four short. Asian Mirror puts the NDA at 153 to 154. Both say the BJD (five MPs) and YSRCP (four), which are in neither alliance, could decide the vote. These are estimates; the actual count depends on who attends and votes.",
+      "status": "Reported",
+      "numbers": [
+        {
+          "k": "Rajya Sabha members",
+          "v": "244 (1 vacancy)"
+        },
+        {
+          "k": "Needed if all vote",
+          "v": "163"
+        }
+      ],
+      "differs": "ETV Bharat estimates NDA support at about 151 (141 NDA MPs plus about 10 nominated and independent members); Asian Mirror gives 153–154.",
+      "sources": [
+        {
+          "name": "ETV Bharat",
+          "url": "https://www.etvbharat.com/en/bharat/delimitation-bill-next-test-in-rajya-sabha-as-nda-closes-in-on-two-third-majority-in-upper-house-enn26120105651",
+          "primary": true
+        },
+        {
+          "name": "Asian Mirror",
+          "url": "https://www.asianmirror.us/delimitation-bills-rajya-sabha-dec-2/"
+        },
+        {
+          "name": "Outlook",
+          "url": "https://www.outlookindia.com/national/delimitation-bill-passes-lok-sabha-rajya-sabha-what-happens-next-in-rajya-sabha-and-beyond"
+        }
+      ],
+      "added": "2026-12-02"
+    },
+    {
+      "date": "2026-12-02",
+      "dateLabel": "2 Dec 2026",
+      "phase": "politics",
+      "title": "Rajya Sabha begins debate on the delimitation bills",
+      "summary": "Law Minister Arjun Ram Meghwal moved the bills in the Rajya Sabha at 2 pm on 2 December, with Prime Minister Narendra Modi present, per Argus News. The House had first adjourned until 2 pm in memory of a member who died in November, per ANI. Sixteen hours have been set aside for the debate. Leader of the Opposition Mallikarjun Kharge said he had written to Modi four times since April and that his request for an all-party meeting was turned down, ANI reported. Home Minister Amit Shah said the opposition's \"anti-woman mindset has been exposed\". The bills need two-thirds of members present and voting; no vote had been reported by the evening.",
+      "status": "Reported",
+      "differs": "Estimates of support differ. Argus News puts the NDA at 154 MPs and says the BJD has announced support while the YSRCP has not made its position clear. ETV Bharat puts NDA-side support at about 159 including the DMK, and calls the BJD and YSRCP unaligned. ANI says the government counts on 178 with the DMK, BJD, YSRCP and BRS. Argus speaks of two bills, ANI of three.",
+      "numbers": [
+        {
+          "k": "Debate time",
+          "v": "16 hours"
+        },
+        {
+          "k": "Two-thirds if all 244 vote",
+          "v": "163"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Argus News",
+          "url": "https://argusenglish.in/national/delimitation-and-womens-reservation-bills-introduced-in-rajya-sabha-16-hour-debate-scheduled",
+          "primary": true
+        },
+        {
+          "name": "ANI via Asianet Newsable",
+          "url": "https://newsable.asianetnews.com/india/amit-shah-and-mallikarjun-kharge-clash-over-delimitation-legislation-articleshow-wvy4fc3"
+        },
+        {
+          "name": "ETV Bharat",
+          "url": "https://www.etvbharat.com/en/bharat/live-blog--parliament-session-live-updates-december-2-rajya-sabha-womens-reservation-delimitation-bill-lok-sabha-clears-bills-bjp-nda-congress-india-bloc-discussion-enn26120200655"
+        }
+      ],
+      "added": "2026-12-02"
+    },
+    {
+      "date": "2026-12-02",
+      "dateLabel": "2 Dec 2026",
+      "phase": "politics",
+      "title": "Rajya Sabha debates past 2 am; BJD and YSRCP back the bills; vote due on 3 December",
+      "summary": "Prime Minister Narendra Modi spoke for nearly an hour in the Rajya Sabha on 2 December, per the Free Press Journal. \"When we did not succeed in April, many believed that PM Modi had been defeated,\" he said, per IANS, and he called the women's quota \"an attempt to win everyone's hearts\", per ETV Bharat. Finance Minister Nirmala Sitharaman said \"Every state's share will increase by 50 per cent\" and that the change takes effect only after half the states back it, per Open magazine. Leader of the Opposition Mallikarjun Kharge asked \"What is the basis for increasing the number of seats to 850?\" and said the Prime Minister never replied to his four letters, per The Week; he asked for the bills to be withdrawn. The BJD, with five Rajya Sabha MPs, said it would support the constitutional amendment after, it said, the Centre agreed to raise Odisha's Lok Sabha seats to 32, per The Open Press and NationPress. The YSRCP backed the bills and asked for three safeguards, per Telangana Today; AAP said it would oppose them, per ANI. Shiv Sena (UBT) MP Sanjay Raut alleged that money was used to win votes; the chair kept the remark off the record, per ANI. The House adjourned at 2:04 am on 3 December and meets again at 11 am.",
+      "status": "Confirmed · Rajya Sabha proceedings (as reported); Allegation · Sanjay Raut (Shiv Sena UBT)",
+      "differs": "Outlets word Modi's remark about the opposition calling people 'traitors' differently, probably because it was translated from Hindi.",
+      "sources": [
+        {
+          "name": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/india/modi-in-rajya-sabha-in-nearly-one-hour-speech-pm-urges-opposition-to-make-amends-on-womens-quota",
+          "primary": true
+        },
+        {
+          "name": "IANS",
+          "url": "https://ianslive.in/i-failed-but-never-called-anyone-a-traitor-pm-modi-targets-dynasty-politics-during-womens-reservation-debate--20261202190031"
+        },
+        {
+          "name": "Open magazine",
+          "url": "https://openthemagazine.com/politics/congress-does-not-want-new-women-mps-and-mlas-says-sitharaman-defends-delimitation-formula"
+        },
+        {
+          "name": "The Week",
+          "url": "https://www.theweek.in/news/india/2026/12/02/delimitation-bill-fiery-clash-in-rajya-sabha-as-kharge-alleges-manufactured-majority-amit-shah-praful-patel-counter-him.html"
+        },
+        {
+          "name": "The Open Press",
+          "url": "https://theopenpress.in/article/bjd-backs-delimitation-womens-quota-bills-rajya-sabha"
+        },
+        {
+          "name": "NationPress",
+          "url": "https://www.nationpress.com/national/bjd-backs-delimitation-bill-says-no-to-bjp"
+        },
+        {
+          "name": "Telangana Today",
+          "url": "https://telanganatoday.com/ysrcp-backs-delimitation-women-s-quota-bills-seeks-three-safeguards"
+        },
+        {
+          "name": "ANI via webindia123",
+          "url": "https://news.webindia123.com/news/Articles/India/20261203/4527573.html"
+        }
+      ],
+      "added": "2026-12-03"
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "3 Dec 2026",
+      "phase": "politics",
+      "title": "AAP suspends an MP who voted for the bills in the Lok Sabha",
+      "summary": "The Aam Aadmi Party suspended its Lok Sabha MP for Anandpur Sahib, Malvinder Singh Kang, for voting for the delimitation bill, PTI reports. Punjab AAP said on X that Kang 'betrayed the people of Punjab and the country in collusion with the BJP'. Punjab minister Harpal Singh Cheema said the party would soon ask the Lok Sabha Speaker to end Kang's membership. Scroll reports that the Akali Dal (Waris Punjab De) expelled Faridkot MP Sarabjeet Singh Khalsa, and that other opposition parties said they would act against members who broke party instructions. Kang's response was not reported. The Rajya Sabha vote is expected on the evening of 3 December.",
+      "status": "Stated · AAP; Reported (other parties)",
+      "numbers": [
+        {
+          "k": "Lok Sabha vote, 1 Dec",
+          "v": "363 for, 166 against"
+        }
+      ],
+      "sources": [
+        {
+          "name": "ThePrint (PTI)",
+          "url": "https://theprint.in/india/betrayed-people-of-punjab-aap-mp-kang-suspended-from-party-for-voting-in-favour-of-delimitation-bill/3116257/",
+          "primary": true
+        },
+        {
+          "name": "Scroll",
+          "url": "https://scroll.in/latest/1097499/delimitation-updates-rajya-sabha-continues-debate-on-bill"
+        }
+      ],
+      "added": "2026-12-03"
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "3 Dec 2026",
+      "phase": "law",
+      "title": "Supreme Court rejects a plea to void votes of MPs facing disqualification; Sibal says he will go to court",
+      "summary": "A Supreme Court bench of Justices Vikram Nath, Sandeep Mehta and Aparesh Kumar Singh dismissed a public interest petition that asked it to stop MPs facing pending disqualification cases for switching parties from voting on the delimitation bills, or to cancel their votes, per Bar and Bench and LawBeat. The court gave no reasons. The petitioner's lawyer had said \"There are 74 disputed MPs\", per LawBeat. The same bench declined an urgent hearing of AAP MP Sanjay Singh's plea against seven Rajya Sabha MPs who moved from AAP to the BJP; Justice Nath told the lawyer to raise the issue in the House, per LawBeat and Nation Press. During the Rajya Sabha debate, MP Kapil Sibal said: \"You have hit all the federal structures. And we will take this to court\", per LawChakra. No court challenge to the bills had been reported as filed.",
+      "status": "Confirmed · Supreme Court order (reported); Stated · Sibal",
+      "sources": [
+        {
+          "name": "LawBeat",
+          "url": "https://lawbeat.in/top-stories/supreme-court-refuses-to-stop-mps-facing-disqualification-from-voting-on-delimitation-bills-1657432",
+          "primary": true
+        },
+        {
+          "name": "Bar and Bench",
+          "url": "https://www.barandbench.com/news/supreme-court-dismisses-pil-flagging-passage-of-delimitation-bills-with-the-votes-of-turncoat-mps"
+        },
+        {
+          "name": "Nation Press",
+          "url": "https://www.nationpress.com/national/sc-junks-plea-on-rebel-mps-delimitation-votes"
+        },
+        {
+          "name": "LawChakra",
+          "url": "https://lawchakra.in/legal-updates/sibal-delimitation-bill-court/"
+        }
+      ],
+      "added": "2026-12-04"
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "3 Dec 2026",
+      "phase": "politics",
+      "key": true,
+      "title": "Rajya Sabha passes the delimitation bills 177 to 65; Parliament has now approved them",
+      "summary": "The Rajya Sabha passed the Constitution (132nd Amendment) Bill, the Delimitation (Second) Bill and the Union Territories Laws (Amendment) Second Bill on 3 December, with 177 votes for and 65 against, after more than 16 hours of debate, per The Week, Business Standard and the Daily Pioneer. The Week reports 242 votes cast and no abstentions. The constitutional amendment got the two-thirds of members present and voting that it needed, per the Daily Pioneer. The Week says the BJD, DMK, BRS and YSRCP voted with the ruling NDA. Moves to send the bills to a select committee were rejected by voice vote. Home Minister Amit Shah said every state would get 50% more seats and that seats reserved for Scheduled Castes and Scheduled Tribes would also rise by 50%. Business Standard reports that each state's share of seats stays fixed until 2051. The Lok Sabha passed the bills on 1 December. Before the constitutional amendment goes to the President, at least half the state legislatures must approve it.",
+      "status": "Confirmed · Rajya Sabha vote (as reported)",
+      "differs": "Business Standard says the Lok Sabha would grow from 543 to 815 seats; The Week says 850. The bill sets 850 as the maximum size, per earlier reports, while a 50% rise on 543 seats gives about 815. The Week says the vote cleared a '163-vote' threshold; two-thirds of 242 votes cast is 162.",
+      "numbers": [
+        {
+          "k": "Rajya Sabha vote",
+          "v": "177 for, 65 against"
+        },
+        {
+          "k": "Lok Sabha vote, 1 Dec",
+          "v": "363 for, 166 against"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Week",
+          "url": "https://www.theweek.in/news/india/2026/12/03/rajya-sabha-passes-landmark-delimitation-bills-177-ayes-to-65-noes.html",
+          "primary": true
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/india-news/rajya-sabha-passes-the-delimitation-bill-with-177-votes-in-favour-126120300735_1.html"
+        },
+        {
+          "name": "The Pioneer",
+          "url": "https://dailypioneer.com/india/rajya-sabha-passes-delimitation-and-womens-quota-bills-with-177-votes-in-favour"
+        }
+      ],
+      "added": "2026-12-03"
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "3 Dec 2026",
+      "phase": "politics",
+      "title": "Stalin defends DMK's vote for the bills after Rahul Gandhi criticises allies",
+      "summary": "Congress leader Rahul Gandhi called cross-voting by allies of the opposition INDIA bloc \"a completely disgraceful act\" at a press conference, per ANI, and India TV reports he said he was \"hurt\" by the DMK's decision. DMK chief and Tamil Nadu Chief Minister M.K. Stalin replied on X: \"We have only supported a Bill that incorporated our demands and have not extended any political support to the BJP.\" He asked why the DMK should back the Congress's call for delimitation based on the 2027 Census, \"which could seriously undermine our political representation\". The DMK voted for the bills in the Rajya Sabha on 3 December.",
+      "status": "Stated · Rahul Gandhi, M.K. Stalin",
+      "sources": [
+        {
+          "name": "ANI via Asianet Newsable",
+          "url": "https://newsable.asianetnews.com/india/dmk-chief-stalin-defends-delimitation-bill-support-against-criticism-articleshow-e2ia0e8",
+          "primary": true
+        },
+        {
+          "name": "India TV",
+          "url": "https://www.indiatvnews.com/tamil-nadu/chennai-sad-and-shameful-stalin-calls-out-congress-political-gains-irony-as-rahul-slams-dmk-over-delimitation-bill-2026-12-03-1061019"
+        }
+      ],
+      "added": "2026-12-04"
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "phase": "policy",
+      "title": "Chhattisgarh calls a special Assembly session on 7–8 December to approve the bills",
+      "summary": "Chhattisgarh will hold a special two-day Assembly session on 7 and 8 December to approve the constitutional amendment on delimitation and the women's quota, Chief Minister Vishnu Deo Sai confirmed on Friday. \"Yes, definitely, it has to be ratified and approved,\" he told ANI. Because the amendment affects the states, at least half the state legislatures (14 of 28) must approve it before the President can sign it. The Congress in Chhattisgarh has questioned the need for a separate sitting, reports say; the government says it is needed to finish the process without delay. Chhattisgarh's regular winter session runs 14 to 17 December.",
+      "status": "Stated",
+      "numbers": [
+        {
+          "k": "Special session",
+          "v": "7–8 Dec"
+        },
+        {
+          "k": "States needed",
+          "v": "at least 14 of 28"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Asianet Newsable (ANI)",
+          "url": "https://newsable.asianetnews.com/india/chhattisgarh-to-convene-special-session-for-women-reservation-bill-articleshow-remi21g",
+          "primary": true
+        },
+        {
+          "name": "ITDC India ePress",
+          "url": "https://itdcindia.com/chhattisgarh-assembly-hold-two-day-special-session/"
+        },
+        {
+          "name": "Organiser",
+          "url": "https://organiser.org/2026/12/04/430680/bharat/chhattisgarh/delimitation-bill-2026-chhattisgarh-set-to-become-first-state-to-ratify-womens-quota-linked-constitutional-amendment/"
+        }
+      ],
+      "added": "2026-12-05"
+    },
+    {
+      "date": "2026-12-05",
+      "dateLabel": "5 Dec 2026",
+      "phase": "policy",
+      "title": "At least 13 states plan Assembly sittings from 7 December to approve the amendment",
+      "summary": "At least 13 states plan special sittings, or are bringing forward Assembly sessions, to approve the Constitution (132nd Amendment) Bill, per India TV, Daijiworld and Daily Jagran: Uttar Pradesh, Chhattisgarh, Assam, Andhra Pradesh, Rajasthan, Odisha, Madhya Pradesh, Bihar, Manipur, Meghalaya, Arunachal Pradesh, Nagaland and Tripura. Daily Jagran reports Assam has moved its winter session forward a week to open on 7 December, Andhra Pradesh's Governor has called a special sitting on 7 December, Madhya Pradesh will move a proposal during its 7–11 December session, Meghalaya will sit on 9 December and Odisha on 10 December; Uttar Pradesh's session is likely to start on 11 December. Parliamentary Affairs Minister Kiren Rijiju said the Rajya Sabha Secretariat has asked state legislatures to ratify the bill, per India TV. At least 14 of the 28 state legislatures must approve it before it goes to the President; the BJP and its NDA allies govern 20 states, per India TV and Daily Jagran.",
+      "status": "Reported; Stated · state leaders and Assembly officials",
+      "differs": "India TV and Daijiworld say Bihar's Chief Minister announced a special session on 7 December; Daily Jagran quotes Bihar's Speaker as saying dates are still being finalised for a session next week.",
+      "numbers": [
+        {
+          "k": "States planning sittings",
+          "v": "at least 13 (reported)"
+        },
+        {
+          "k": "States needed",
+          "v": "at least 14 of 28"
+        },
+        {
+          "k": "States run by NDA",
+          "v": "20"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Daily Jagran",
+          "url": "https://www.thedailyjagran.com/india/news/up-assam-bihar-among-13-states-to-hold-special-sessions-for-constitution-132nd-amendment-bill-ratification-10338761",
+          "primary": true
+        },
+        {
+          "name": "India TV",
+          "url": "https://www.indiatvnews.com/news/india/uttar-pradesh-andhra-bihar-among-13-states-to-call-special-session-to-ratify-women-s-quota-bill-2026-12-05-1061122"
+        },
+        {
+          "name": "Daijiworld",
+          "url": "https://daijiworld.com/news/newsDisplay?newsID=1337153"
+        }
+      ],
+      "added": "2026-12-05"
+    },
+    {
+      "date": "2026-12-07",
+      "dateLabel": "7 Dec 2026",
+      "phase": "policy",
+      "key": true,
+      "title": "First states approve the amendment: Assam, Bihar and Manipur by voice vote",
+      "summary": "The Assam, Bihar and Manipur Assemblies approved resolutions ratifying the Constitution (132nd Amendment) Bill by voice vote on Monday, per PTI and Daily Jagran. The Thursday Times reports that Madhya Pradesh, where it says the vote was also by voice, and Andhra Pradesh ratified it the same day. In Maharashtra, Chief Minister Devendra Fadnavis tabled the resolution in Nagpur; Daily Jagran did not report a vote. Opposition members in Bihar demanded a recorded vote, per Daily Jagran, and Congress members in Madhya Pradesh walked out, per The Thursday Times. In Assam, Leader of the Opposition Wazed Ali Choudhury said Congress was not against women's reservation but wanted it without raising the number of seats, per PTI. In Manipur, Congress leader K Meghachandra Singh said his party strongly opposed it, per PTI. At least half the state legislatures (14 of 28) must approve the amendment before it goes to the President.",
+      "status": "Reported · PTI, Daily Jagran, The Thursday Times",
+      "differs": "Daily Jagran's headline lists Maharashtra among the states that approved it, but its report says only that the resolution was tabled. Only The Thursday Times reports the Madhya Pradesh and Andhra Pradesh votes as passed.",
+      "numbers": [
+        {
+          "k": "Approved by voice vote (two sources)",
+          "v": "Assam, Bihar, Manipur"
+        },
+        {
+          "k": "Also reported approved",
+          "v": "Madhya Pradesh, Andhra Pradesh"
+        },
+        {
+          "k": "States needed",
+          "v": "at least 14 of 28"
+        }
+      ],
+      "sources": [
+        {
+          "name": "PTI via Siasat",
+          "url": "https://www.siasat.com/assam-assembly-ratifies-132nd-constitutional-amendment-3595285/",
+          "primary": true
+        },
+        {
+          "name": "Daily Jagran",
+          "url": "https://www.thedailyjagran.com/india/news/delimitation-bill-ratified-in-state-assemblies-bihar-mp-assam-andhra-maharashtra-women-quota-act-10338948"
+        },
+        {
+          "name": "PTI via Awaz The Voice",
+          "url": "https://www.awazthevoice.in/india-news/manipur-assembly-votes-to-ratify-nd-constitutional-amendment-72226.html"
+        },
+        {
+          "name": "The Thursday Times",
+          "url": "https://thursdaytimes.com/2026/12/07/news/international/four-states-led-by-assam-and-bihar-ratify-indias-delimitation-amendment/"
+        }
+      ],
+      "added": "2026-12-07"
+    },
+    {
+      "date": "2026-12-08",
+      "dateLabel": "8 Dec 2026",
+      "phase": "policy",
+      "title": "Six states have now approved the amendment, with Maharashtra the latest",
+      "summary": "Maharashtra's Assembly approved the constitutional amendment by voice vote on 8 December, the sixth state to do so, per PTI (via ThePrint) and India TV. Congress and Shiv Sena (UBT) opposed it. On 7 December five states approved it: Andhra Pradesh (both Houses, unanimously), Assam, Bihar (Assembly and Council; the RJD opposed), Madhya Pradesh (by voice vote after a Congress walkout) and Manipur, per PTI. At least 14 of the 28 states must approve. Chief Minister Devendra Fadnavis said Congress and Shiv Sena (UBT) \"lost a historic opportunity to back the resolution.\"",
+      "status": "Reported · PTI (via ThePrint), India TV",
+      "numbers": [
+        {
+          "k": "States approved",
+          "v": "6 of 28 (14 needed)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "ThePrint (PTI), 8 Dec",
+          "url": "https://theprint.in/india/maharashtra-assembly-passes-resolution-to-ratify-bill-linked-to-delimitation-and-womens-quota/3120913/",
+          "primary": true
+        },
+        {
+          "name": "ThePrint (PTI), 7 Dec",
+          "url": "https://theprint.in/india/five-states-ratify-delimitation-linked-womens-quota-amendment-more-in-line/3120158/"
+        },
+        {
+          "name": "India TV",
+          "url": "https://www.indiatvnews.com/maharashtra/maharashtra-assembly-ratifies-delimitation-linked-women-s-reservation-bill-becomes-sixth-state-to-back-it-2026-12-08-1061373"
+        }
+      ],
+      "differs": "Sitting dates differ: ThePrint lists Chhattisgarh, Rajasthan and Meghalaya on 9 December and Gujarat, Odisha and West Bengal on 10 December; Deccan Herald had Chhattisgarh on 7 December.",
+      "added": "2026-12-09"
+    },
+    {
+      "date": "2026-12-09",
+      "dateLabel": "9 Dec 2026",
+      "phase": "policy",
+      "title": "Arunachal, Meghalaya, Mizoram and Chhattisgarh approve; ten states have now ratified",
+      "summary": "Four more state legislatures approved the Constitution (132nd Amendment) Bill on Wednesday, 9 December. Meghalaya adopted the resolution by voice vote, per its Speaker; the VPP and Trinamool Congress members opposed it, per ETV Bharat. Arunachal Pradesh approved it by voice vote in a special session, per ETV Bharat. In Mizoram the resolution passed with 23 votes (21 from the ruling ZPM and two from the BJP), per Nation Press; nine of the ten MNF members walked out. PTI counted nine states after these three votes. Late that night Chhattisgarh's Assembly passed the resolution 51 to 36 after more than 12 hours of debate, per PTI and IBC24; Congress demanded a recorded count (a division). Congress leader Bhupesh Baghel said he does not oppose women's reservation but questioned how it and delimitation would be carried out. That takes the total to ten of the 14 states needed. Rajasthan's Assembly took up the bill on 9 December and adjourned until 11 December; Congress MLAs there have said they will oppose it.",
+      "status": "Reported · PTI, ETV Bharat, Nation Press, IBC24",
+      "numbers": [
+        {
+          "k": "States approved",
+          "v": "10 of 28 (14 needed)"
+        },
+        {
+          "k": "Chhattisgarh vote",
+          "v": "51–36"
+        },
+        {
+          "k": "Mizoram votes in favour",
+          "v": "23 of 40 members"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Navhind Times (PTI), 10 Dec",
+          "url": "https://navhindtimes.in/national-news/3-northeastern-states-ratify-delimitation-bill/",
+          "primary": true
+        },
+        {
+          "name": "ETV Bharat",
+          "url": "https://www.etvbharat.com/en/state/meghalaya-assembly-passes-resolution-to-ratify-132nd-constitutional-amendment-enn26120903702"
+        },
+        {
+          "name": "Nation Press (Mizoram)",
+          "url": "https://www.nationpress.com/national/mizoram-ratifies-132nd-amendment-amid-walkout"
+        },
+        {
+          "name": "Prabhasakshi (PTI-Bhasha, Chhattisgarh)",
+          "url": "https://prabhasakshi.com/national/chhattisgarh-assembly-passes-resolution-approving-women-reservation-constitution-amendment-bill"
+        },
+        {
+          "name": "IBC24 (Chhattisgarh)",
+          "url": "https://ibc24.in/chhattisgarh/raipur/chhattisgarh-assembly-passes-women-reservation-delimitation-resolution-cm-vishnu-deo-sai-3857428.html"
+        },
+        {
+          "name": "Nation Press (Rajasthan)",
+          "url": "https://www.nationpress.com/national/rajasthan-tables-delimitation-bill-calf-in-house"
+        }
+      ],
+      "differs": "Nation Press reports the lone Congress MLA in Mizoram abstained but also says Congress walked out.",
+      "added": "2026-12-10"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "10 Dec 2026",
+      "phase": "law",
+      "title": "Odisha, Gujarat, Uttarakhand and Bengal approve, reaching the 14 states needed; Kerala rejects",
+      "summary": "Four more state assemblies approved the Constitution (132nd Amendment) Bill on Thursday: Odisha, Gujarat, Uttarakhand and West Bengal, per Deccan Herald. West Bengal was the 14th, the half of India's 28 states the Constitution requires, so the Bill can now go to President Droupadi Murmu for her assent. Kerala's assembly rejected it, the first and only state so far to do so; both the Congress-led UDF and the Left Democratic Front opposed it, per The Tribune. In Odisha the Congress walked out; in Gujarat the AAP opposed it; in West Bengal Trinamool Congress members opposed it on a voice vote (The Tribune, Deccan Herald). More assemblies sit on 11 December. After assent, a delimitation commission led by a current or retired Supreme Court judge would redraw constituencies.",
+      "status": "Confirmed · state assemblies (via Deccan Herald, The Tribune)",
+      "numbers": [
+        {
+          "k": "States approved",
+          "v": "14 of 28"
+        },
+        {
+          "k": "Needed",
+          "v": "14"
+        },
+        {
+          "k": "Rejected",
+          "v": "1 (Kerala)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Herald",
+          "url": "https://www.deccanherald.com/india/delimitation-bill-centre-fulfils-constitutional-requirement-to-be-sent-to-president-for-assent-4249782",
+          "primary": true
+        },
+        {
+          "name": "The Tribune",
+          "url": "https://www.tribuneindia.com/news/india/delimitation-bill-clears-14-state-ratification-test/"
+        }
+      ],
+      "added": "2026-12-11",
+      "differs": "The Tribune lists Chhattisgarh among the states that voted on 10 December; Deccan Herald and earlier reports have it approving on 9 December. Both give a total of 14.",
+      "key": true
+    },
+    {
+      "date": "2026-12-11",
+      "dateLabel": "11 Dec 2026",
+      "phase": "law",
+      "title": "Sikkim ratifies and asks for its community seats to be protected; President's assent reported likely by 16 December",
+      "summary": "Sikkim's Assembly unanimously ratified the Constitution (132nd Amendment) Bill at a one-day special session on Friday, per ANI (via Asianet Newsable and Awaz The Voice). Chief Minister Prem Singh Tamang moved the resolution. The Assembly also passed a resolution asking for seats for the Sikkimese Bhutia-Lepcha and Sikkimese Scheduled Castes communities to be protected, and for seats to be reserved for the Sikkimese Limboo-Tamang and Sikkimese Nepali communities, during delimitation; it will be sent to the central government. Sikkim's vote adds to the 14 states that had already approved the Bill. Assemblies in Goa, Haryana, Rajasthan, Tripura and Uttar Pradesh were also scheduled to sit on 11 December; their results were not confirmed in reports read for this update. The Bill now goes to President Droupadi Murmu. The Daily Pioneer, citing unnamed sources, reported that her assent is likely by 16 December and that a delimitation commission could be set up by the end of December; Outlook India said a notification is expected next week, citing media reports.",
+      "status": "Confirmed · Sikkim Legislative Assembly (via ANI); assent timing Reported",
+      "sources": [
+        {
+          "name": "Asianet Newsable (ANI)",
+          "url": "https://newsable.asianetnews.com/india/sikkim-assembly-ratifies-132nd-amendment-bill-for-women-reservation-articleshow-qkgbaaz",
+          "primary": true
+        },
+        {
+          "name": "Awaz The Voice (ANI)",
+          "url": "https://awazthevoice.in/india-news/sikkim-assembly-ratifies-nd-amendment-bill-demands-seat-safeguards-72429.html"
+        },
+        {
+          "name": "The Daily Pioneer",
+          "url": "https://dailypioneer.com/india/delimitation-bill-crosses-14-state-ratification-threshold-presidential-assent-likely-by-dec-16"
+        },
+        {
+          "name": "Outlook India",
+          "url": "https://www.outlookindia.com/national/delimitation-bill-ratification-state-assembly-14-states-president-droupadi-murmu-assent"
+        }
+      ],
+      "added": "2026-12-11"
     }
-   ],
-   "sources": [
-    {
-     "name": "The Wire",
-     "url": "https://m.thewire.in/article/politics/new-delimitation-linked-lok-sabha-expansion-bill-50-pc-increase-freeze-proportions",
-     "primary": true
-    },
-    {
-     "name": "The Hans India (IANS)",
-     "url": "https://www.thehansindia.com/news/cities/new-delhi/arjun-ram-meghwal-to-introduce-delimitation-bill-in-lok-sabha-on-monday-1146682"
-    }
-   ],
-   "added": "2026-11-29"
-  },
-  {
-   "date": "2026-11-27",
-   "dateLabel": "27 Nov 2026",
-   "phase": "policy",
-   "title": "NCP (SP) gives mixed signals: one leader says it will back the bill, Supriya Sule says no decision yet",
-   "summary": "After meeting party chief Sharad Pawar on 27 November, NCP (SP) MLA Jitendra Awhad said the party would support the delimitation bill. Working president Supriya Sule called this a \"miscommunication\", Deccan Chronicle reports, and said no decision would be taken without reading the draft bill; she said the party would state its stand in the Lok Sabha on 30 November. Chief whip Amol Kolhe also said no decision had been taken. Sule had earlier set three conditions: the women's quota, the same 50% increase for every state, and enough opposition members on the delimitation commission. The party has issued a whip telling its eight Lok Sabha MPs to be present from 30 November.",
-   "status": "Stated · NCP (SP) leaders",
-   "numbers": [
-    {
-     "k": "NCP (SP) Lok Sabha MPs",
-     "v": "8"
-    }
-   ],
-   "differs": "The Week reported that NCP (SP) had announced its support, without Sule's statement; Outlook and Deccan Chronicle report that the party has not decided.",
-   "sources": [
-    {
-     "name": "Outlook",
-     "url": "https://www.outlookindia.com/national/sharad-pawars-ncpsp-to-support-delimitation-bill",
-     "primary": true
-    },
-    {
-     "name": "Deccan Chronicle",
-     "url": "https://www.deccanchronicle.com/nation/ncp-sp-divided-over-delimitation-bill-2008650"
-    },
-    {
-     "name": "The Week",
-     "url": "https://www.theweek.in/news/india/2026/11/27/opposition-unity-under-strain-ncpsp-backs-delimitation-ahead-of-special-parliament-session.html"
-    }
-   ],
-   "added": "2026-11-29"
-  },
-  {
-   "date": "2026-11-28",
-   "dateLabel": "28 Nov 2026",
-   "phase": "policy",
-   "title": "DMK switches to support the bill; the INDIA bloc opposes it",
-   "summary": "The DMK, which has 22 Lok Sabha MPs and voted against the April bill, said it would support the new one. DMK leader M.K. Stalin wrote on X on 28 November that it gives \"a 50 per cent increase in constituencies for all states based on the 1971 population.\" The Congress-led INDIA bloc opposes the bill: Congress wants the Lok Sabha kept at its present size, with the women's quota applied within it, Outlook reports. Trinamool Congress MP Saket Gokhale called it \"an eyewash\". The JMM had not decided its position.",
-   "status": "Stated · DMK, opposition parties",
-   "numbers": [
-    {
-     "k": "DMK Lok Sabha MPs",
-     "v": "22"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Outlook",
-     "url": "https://www.outlookindia.com/national/breaking-news-india-world-live-updates-parliament-session-delimitation-thiruparankundram-deepam-pm-modi-up-election-november-28",
-     "primary": true
-    },
-    {
-     "name": "Daily Jagran",
-     "url": "https://www.thedailyjagran.com/india/news/delimitation-bill-congress-gains-tamil-nadu-power-loses-crucial-lok-sabha-backing-as-dmk-supports-centre-10338018"
-    }
-   ],
-   "added": "2026-11-29"
-  },
-  {
-   "date": "2026-11-29",
-   "dateLabel": "29 Nov 2026",
-   "phase": "law",
-   "title": "Lok Sabha business list puts the bills on Monday's agenda",
-   "summary": "The Lok Sabha's list of business for 30 November, circulated to MPs, shows law minister Arjun Ram Meghwal introducing the Constitution (132nd Amendment) Bill and the Delimitation (Second) Bill on the first day of the special sitting, IBTimes reports. Home minister Amit Shah is to introduce a bill bringing the laws for Delhi, Jammu and Kashmir and Puducherry into line with the amendment. The earlier bills, which did not pass in April, are to be withdrawn first. Parliamentary affairs minister Kiren Rijiju had also said the bills would come on Monday, the Free Press Journal reports.",
-   "status": "Confirmed · Lok Sabha list of business (via IBTimes)",
-   "sources": [
-    {
-     "name": "IBTimes India",
-     "url": "https://www.ibtimes.co.in/arjun-ram-meghwal-introduce-delimitation-bill-lok-sabha-monday-908767",
-     "primary": true
-    },
-    {
-     "name": "Free Press Journal",
-     "url": "https://www.freepressjournal.in/mumbai/delimitation-bill-all-eyes-on-ncp-sp-as-india-bloc-unity-faces-test"
-    }
-   ],
-   "added": "2026-11-29"
-  },
-  {
-   "date": "2026-11-29",
-   "dateLabel": "29 Nov 2026",
-   "phase": "policy",
-   "title": "NCP (SP) MPs say the party has not decided its stand and will meet Supriya Sule before the bills are introduced",
-   "summary": "The NCP (SP)'s eight Lok Sabha MPs planned to meet working president Supriya Sule in Delhi on Monday morning, before the bills are introduced. MP Dhairyashil Mohite Patil said: \"No stand of the NCP has been decided yet.\" MP Amol Kolhe said the draft reached MPs on Friday night: \"Whatever our decision is, we will place it on the floor of Parliament.\" Sule had earlier set three conditions: women's reservation, a uniform 50% rise in seats for every state, and adequate opposition representation on the Delimitation Commission. Shiv Sena (UBT) MP Sanjay Raut alleged that MPs were offered money to back the bill; an NCP (SP) MP called the claim unfounded.",
-   "status": "Stated; Allegation · Sanjay Raut",
-   "numbers": [
-    {
-     "k": "NCP (SP) Lok Sabha MPs",
-     "v": "8"
-    }
-   ],
-   "sources": [
-    {
-     "name": "NewsBytes",
-     "url": "https://www.newsbytesapp.com/news/politics/ncp-sp-mps-to-discuss-delimitation-bill/story",
-     "primary": true
-    },
-    {
-     "name": "The CSR Journal",
-     "url": "https://thecsrjournal.in/ncp-sp-mps-deny-decision-delimitation-bill-meet-sule-monday"
-    },
-    {
-     "name": "Free Press Journal",
-     "url": "https://www.freepressjournal.in/mumbai/delimitation-bill-all-eyes-on-ncp-sp-as-india-bloc-unity-faces-test"
-    }
-   ],
-   "added": "2026-11-30"
-  },
-  {
-   "date": "2026-11-30",
-   "dateLabel": "30 Nov 2026",
-   "phase": "law",
-   "key": true,
-   "title": "Revised bills introduced in the Lok Sabha; vote reported for Tuesday",
-   "summary": "Law minister Arjun Ram Meghwal moved the Constitution (132nd Amendment) Bill and the Delimitation (Second) Bill in the Lok Sabha on 30 November, Business Today reports; the earlier bills were withdrawn by voice vote. The bills would raise the Lok Sabha's maximum to 850 seats (up to 815 from states and 35 from Union Territories). The House was adjourned until noon amid opposition protests over the revision of electoral rolls, and resumed shortly after 12. ETV Bharat reports that voting is set for Tuesday, 1 December, at 4 pm. Congress MP Priyanka Gandhi Vadra called it a \"bill for the destruction of democracy\". Samajwadi Party chief Akhilesh Yadav said: \"We support women's reservation, but oppose delimitation.\" Home minister Amit Shah thanked Sharad Pawar's NCP for its support, but Dynamite News reports that the NCP (SP) is divided and working president Supriya Sule held talks with seven party MPs.",
-   "status": "Reported; Stated · party leaders",
-   "differs": "ETV Bharat reports 16 hours set aside for the Lok Sabha debate; Telangana Today (IANS) reports 14 hours.",
-   "numbers": [
-    {
-     "k": "Proposed Lok Sabha maximum",
-     "v": "850"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Business Today",
-     "url": "https://www.businesstoday.in/india/story/delimitation-bill-2026-tabled-in-lok-sabha-house-adjourned-till-noon-amid-opposition-uproar-570217-2026-11-30",
-     "primary": true
-    },
-    {
-     "name": "ETV Bharat",
-     "url": "https://www.etvbharat.com/en/bharat/live-blog--parliament-special-session-2026-live-lok-sabha-rajya-sabha-constitution-amendment-bill-delimitation-womens-reservation-bjp-congress-nda-opposition-india-bloc-enn26113000607"
-    },
-    {
-     "name": "Dynamite News",
-     "url": "https://www.dynamitenews.com/national/parliament-special-session-2026-live-centre-plans-major-lok-sabha-expansion-to-850-seats-3-key-bills-on-agenda"
-    },
-    {
-     "name": "Telangana Today (IANS)",
-     "url": "https://telanganatoday.com/parliament-s-special-sitting-begins-14-hours-debate-likely"
-    }
-   ],
-   "added": "2026-11-30"
-  },
-  {
-   "date": "2026-11-30",
-   "dateLabel": "30 Nov 2026",
-   "phase": "law",
-   "title": "Before the vote: DMK to back the bills, Samajwadi Party whips against, Trinamool issues rival whips",
-   "summary": "DMK leader M.K. Stalin said after an INDIA bloc meeting that there was \"no alternative\" but to support the bill, and the Samajwadi Party issued a whip to vote against it, per Outlook and The Wire. In the Trinamool Congress, Lok Sabha leader Abhishek Banerjee issued a whip telling MPs to follow the party line against the bills, while a group of 20 rebel MPs issued its own whip to vote for them, per BOOM and Daily Jagran; disqualification petitions against the 20 are pending with the Speaker. NCP (SP) leader Supriya Sule urged the party's MPs to back the bills, but no final stand was announced. In April the earlier bill got 298 votes, short of the two-thirds needed.",
-   "status": "Stated · party leaders; Reported",
-   "sources": [
-    {
-     "name": "Outlook",
-     "url": "https://www.outlookindia.com/national/delimitation-bill-2026-india-bloc-divided-dmk-ncp-sp-congress-opposition",
-     "primary": true
-    },
-    {
-     "name": "The Wire",
-     "url": "https://m.thewire.in/article/politics/india-bloc-outreach-dmk-ncp-sharad-pawar-rahul-gandhi-sonia-delimitation-bill"
-    },
-    {
-     "name": "BOOM",
-     "url": "https://www.boomlive.in/explainers/dastidar-vs-banerjee-what-we-know-about-tmcs-delimitation-bill-whips-32589"
-    },
-    {
-     "name": "Daily Jagran",
-     "url": "https://www.thedailyjagran.com/india/news/tmc-or-ncpi-double-whip-dilemma-deepens-crisis-as-20-mps-face-disqualification-threat-amid-delimitation-bid-10338207"
-    }
-   ],
-   "added": "2026-12-01"
-  },
-  {
-   "date": "2026-12-01",
-   "dateLabel": "1 Dec 2026",
-   "phase": "politics",
-   "title": "Amit Shah closes the Lok Sabha debate and asks Congress to vote for the bills",
-   "summary": "Home Minister Amit Shah replied to the debate on 1 December, ahead of a vote scheduled for 4 pm. Monday's sitting ran to about 1 am, per ANI. Shah said \"Not a single Dalit or Adivasi in this country will lose a seat\" and that the government would not interfere in how constituencies are redrawn. He said each state's share of seats stays based on the 1971 Census until 2051, and that the change also needs approval from at least half the state legislatures. He asked Congress MP KC Venugopal to vote for the bills and thanked MK Stalin, Sharad Pawar, YS Jagan Mohan Reddy and K Chandrashekar Rao for their support. Rahul Gandhi had argued that a bigger House would help the BJP redraw the map, per ANI. Minister Piyush Goyal said the government had about 20 more votes than it needed, per ANI.",
-   "status": "Stated · Amit Shah",
-   "differs": "Open Magazine (ANI) calls the main bill the Constitution (132nd Amendment) Bill; Wikipedia's page names the April bill the 131st Amendment Bill.",
-   "sources": [
-    {
-     "name": "IANS via Social News XYZ",
-     "url": "https://www.socialnews.xyz/2026/12/01/hm-shah-urges-cong-to-vote-in-favour-of-delimitation-bill-explains-in-detail/",
-     "primary": true
-    },
-    {
-     "name": "ANI via Open Magazine",
-     "url": "https://openthemagazine.com/politics/forget-2029-you-wont-win-in-2034-either-amit-shah-taunts-rahul-gandhi-over-delimitation"
-    },
-    {
-     "name": "NationPress",
-     "url": "https://www.nationpress.com/all/shah-no-govt-role-in-redrawing-constituencies"
-    }
-   ],
-   "added": "2026-12-01"
-  },
-  {
-   "date": "2026-12-01",
-   "dateLabel": "1 Dec 2026",
-   "phase": "politics",
-   "key": true,
-   "title": "Lok Sabha passes the delimitation bills, 363 to 166",
-   "summary": "The Lok Sabha passed the revised delimitation bills on the evening of 1 December, with 363 MPs voting for and 166 against, Speaker Om Birla announced, per ANI, Business Today and WION. Voting took place after 6 pm. Two-thirds of the 529 votes is 353, so the bills cleared the two-thirds mark that a change to the Constitution needs; Daily Jagran and Tupaki report the required majority was met. WION says the bills passed were the Constitution (132nd Amendment) Bill, the Delimitation (Second) Bill and a related bill for Union Territories. They would raise the Lok Sabha's maximum size to 850 and bring in one-third of seats for women. The DMK and the NCP (SP), both opposition parties, backed the bills; Congress voted against. In April a similar bill got 298 votes to 230 and failed. Before the vote, Rahul Gandhi said NCP (SP) MP Supriya Sule had told him she was being threatened; Sule replied, \"Rahul ji, That's not true,\" per Daily Excelsior. SP MP Dimple Yadav alleged that some opposition parties backed the bills under pressure from the CBI and ED; she gave no evidence in the reports. The bills now go to the Rajya Sabha, which is due to take them up on 2 December, and the constitutional change then needs approval from at least half the state legislatures.",
-   "status": "Confirmed · Lok Sabha (Speaker's announcement)",
-   "differs": "WION reports an electronic tally of 316 for and 148 against, with one abstention, before paper-slip votes were added; some headlines carried those figures. Daily Excelsior also reports one abstention; Business Today and The News Minute give 529 votes in total. Business Today and ANI name only the Delimitation (Second) Bill with the 363–166 count; WION and The News Minute say all three bills passed. No report read gives separate counts for each bill.",
-   "numbers": [
-    {
-     "k": "For",
-     "v": "363"
-    },
-    {
-     "k": "Against",
-     "v": "166"
-    },
-    {
-     "k": "Two-thirds of 529",
-     "v": "353"
-    },
-    {
-     "k": "April vote",
-     "v": "298–230 (failed)"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Business Today",
-     "url": "https://www.businesstoday.in/india/story/delimitation-bill-passed-in-lok-sabha-with-363-votes-in-favour-166-mps-vote-in-against-570585-2026-12-01",
-     "primary": true
-    },
-    {
-     "name": "WION",
-     "url": "https://www.wionews.com/india-news/lok-sabha-passes-3-key-bills-on-delimitation-women-s-quota-and-ut-amendments-1796129453414"
-    },
-    {
-     "name": "The News Minute",
-     "url": "https://www.thenewsminute.com/news/delimitation-bills-clear-lok-sabha-hurdle-head-to-rajya-sabha"
-    },
-    {
-     "name": "Daily Jagran (with ANI)",
-     "url": "https://www.thedailyjagran.com/india/news/delimitation-bill-passed-in-lok-sabha-voting-parliament-vote-count-bjp-congress-women-reservation-act-delimitation-commission-updates-10338346"
-    },
-    {
-     "name": "Daily Excelsior",
-     "url": "https://www.dailyexcelsior.com/constitution-132nd-amendment-bill-passed-with-363-votes-166-mps-voted-against-it"
-    }
-   ],
-   "added": "2026-12-01"
-  },
-  {
-   "date": "2026-12-01",
-   "dateLabel": "1 Dec 2026",
-   "phase": "politics",
-   "title": "Rajya Sabha vote: the government is reported to be a few votes short of two-thirds without BJD and YSRCP",
-   "summary": "The Rajya Sabha is due to take up the three bills on 2 December, in a two-day sitting, per ETV Bharat. It has 244 members, with one seat vacant. A change to the Constitution needs a majority of all members (123) and two-thirds of those present and voting; if all 244 vote, that is 163. ETV Bharat estimates the ruling NDA's support at about 151, or 159 with the DMK's eight MPs, about four short. Asian Mirror puts the NDA at 153 to 154. Both say the BJD (five MPs) and YSRCP (four), which are in neither alliance, could decide the vote. These are estimates; the actual count depends on who attends and votes.",
-   "status": "Reported",
-   "numbers": [
-    {
-     "k": "Rajya Sabha members",
-     "v": "244 (1 vacancy)"
-    },
-    {
-     "k": "Needed if all vote",
-     "v": "163"
-    }
-   ],
-   "differs": "ETV Bharat estimates NDA support at about 151 (141 NDA MPs plus about 10 nominated and independent members); Asian Mirror gives 153–154.",
-   "sources": [
-    {
-     "name": "ETV Bharat",
-     "url": "https://www.etvbharat.com/en/bharat/delimitation-bill-next-test-in-rajya-sabha-as-nda-closes-in-on-two-third-majority-in-upper-house-enn26120105651",
-     "primary": true
-    },
-    {
-     "name": "Asian Mirror",
-     "url": "https://www.asianmirror.us/delimitation-bills-rajya-sabha-dec-2/"
-    },
-    {
-     "name": "Outlook",
-     "url": "https://www.outlookindia.com/national/delimitation-bill-passes-lok-sabha-rajya-sabha-what-happens-next-in-rajya-sabha-and-beyond"
-    }
-   ],
-   "added": "2026-12-02"
-  },
-  {
-   "date": "2026-12-02",
-   "dateLabel": "2 Dec 2026",
-   "phase": "politics",
-   "title": "Rajya Sabha begins debate on the delimitation bills",
-   "summary": "Law Minister Arjun Ram Meghwal moved the bills in the Rajya Sabha at 2 pm on 2 December, with Prime Minister Narendra Modi present, per Argus News. The House had first adjourned until 2 pm in memory of a member who died in November, per ANI. Sixteen hours have been set aside for the debate. Leader of the Opposition Mallikarjun Kharge said he had written to Modi four times since April and that his request for an all-party meeting was turned down, ANI reported. Home Minister Amit Shah said the opposition's \"anti-woman mindset has been exposed\". The bills need two-thirds of members present and voting; no vote had been reported by the evening.",
-   "status": "Reported",
-   "differs": "Estimates of support differ. Argus News puts the NDA at 154 MPs and says the BJD has announced support while the YSRCP has not made its position clear. ETV Bharat puts NDA-side support at about 159 including the DMK, and calls the BJD and YSRCP unaligned. ANI says the government counts on 178 with the DMK, BJD, YSRCP and BRS. Argus speaks of two bills, ANI of three.",
-   "numbers": [
-    {
-     "k": "Debate time",
-     "v": "16 hours"
-    },
-    {
-     "k": "Two-thirds if all 244 vote",
-     "v": "163"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Argus News",
-     "url": "https://argusenglish.in/national/delimitation-and-womens-reservation-bills-introduced-in-rajya-sabha-16-hour-debate-scheduled",
-     "primary": true
-    },
-    {
-     "name": "ANI via Asianet Newsable",
-     "url": "https://newsable.asianetnews.com/india/amit-shah-and-mallikarjun-kharge-clash-over-delimitation-legislation-articleshow-wvy4fc3"
-    },
-    {
-     "name": "ETV Bharat",
-     "url": "https://www.etvbharat.com/en/bharat/live-blog--parliament-session-live-updates-december-2-rajya-sabha-womens-reservation-delimitation-bill-lok-sabha-clears-bills-bjp-nda-congress-india-bloc-discussion-enn26120200655"
-    }
-   ],
-   "added": "2026-12-02"
-  },
-  {
-   "date": "2026-12-02",
-   "dateLabel": "2 Dec 2026",
-   "phase": "politics",
-   "title": "Rajya Sabha debates past 2 am; BJD and YSRCP back the bills; vote due on 3 December",
-   "summary": "Prime Minister Narendra Modi spoke for nearly an hour in the Rajya Sabha on 2 December, per the Free Press Journal. \"When we did not succeed in April, many believed that PM Modi had been defeated,\" he said, per IANS, and he called the women's quota \"an attempt to win everyone's hearts\", per ETV Bharat. Finance Minister Nirmala Sitharaman said \"Every state's share will increase by 50 per cent\" and that the change takes effect only after half the states back it, per Open magazine. Leader of the Opposition Mallikarjun Kharge asked \"What is the basis for increasing the number of seats to 850?\" and said the Prime Minister never replied to his four letters, per The Week; he asked for the bills to be withdrawn. The BJD, with five Rajya Sabha MPs, said it would support the constitutional amendment after, it said, the Centre agreed to raise Odisha's Lok Sabha seats to 32, per The Open Press and NationPress. The YSRCP backed the bills and asked for three safeguards, per Telangana Today; AAP said it would oppose them, per ANI. Shiv Sena (UBT) MP Sanjay Raut alleged that money was used to win votes; the chair kept the remark off the record, per ANI. The House adjourned at 2:04 am on 3 December and meets again at 11 am.",
-   "status": "Confirmed · Rajya Sabha proceedings (as reported); Allegation · Sanjay Raut (Shiv Sena UBT)",
-   "differs": "Outlets word Modi's remark about the opposition calling people 'traitors' differently, probably because it was translated from Hindi.",
-   "sources": [
-    {
-     "name": "Free Press Journal",
-     "url": "https://www.freepressjournal.in/india/modi-in-rajya-sabha-in-nearly-one-hour-speech-pm-urges-opposition-to-make-amends-on-womens-quota",
-     "primary": true
-    },
-    {
-     "name": "IANS",
-     "url": "https://ianslive.in/i-failed-but-never-called-anyone-a-traitor-pm-modi-targets-dynasty-politics-during-womens-reservation-debate--20261202190031"
-    },
-    {
-     "name": "Open magazine",
-     "url": "https://openthemagazine.com/politics/congress-does-not-want-new-women-mps-and-mlas-says-sitharaman-defends-delimitation-formula"
-    },
-    {
-     "name": "The Week",
-     "url": "https://www.theweek.in/news/india/2026/12/02/delimitation-bill-fiery-clash-in-rajya-sabha-as-kharge-alleges-manufactured-majority-amit-shah-praful-patel-counter-him.html"
-    },
-    {
-     "name": "The Open Press",
-     "url": "https://theopenpress.in/article/bjd-backs-delimitation-womens-quota-bills-rajya-sabha"
-    },
-    {
-     "name": "NationPress",
-     "url": "https://www.nationpress.com/national/bjd-backs-delimitation-bill-says-no-to-bjp"
-    },
-    {
-     "name": "Telangana Today",
-     "url": "https://telanganatoday.com/ysrcp-backs-delimitation-women-s-quota-bills-seeks-three-safeguards"
-    },
-    {
-     "name": "ANI via webindia123",
-     "url": "https://news.webindia123.com/news/Articles/India/20261203/4527573.html"
-    }
-   ],
-   "added": "2026-12-03"
-  },
-  {
-   "date": "2026-12-03",
-   "dateLabel": "3 Dec 2026",
-   "phase": "politics",
-   "title": "AAP suspends an MP who voted for the bills in the Lok Sabha",
-   "summary": "The Aam Aadmi Party suspended its Lok Sabha MP for Anandpur Sahib, Malvinder Singh Kang, for voting for the delimitation bill, PTI reports. Punjab AAP said on X that Kang 'betrayed the people of Punjab and the country in collusion with the BJP'. Punjab minister Harpal Singh Cheema said the party would soon ask the Lok Sabha Speaker to end Kang's membership. Scroll reports that the Akali Dal (Waris Punjab De) expelled Faridkot MP Sarabjeet Singh Khalsa, and that other opposition parties said they would act against members who broke party instructions. Kang's response was not reported. The Rajya Sabha vote is expected on the evening of 3 December.",
-   "status": "Stated · AAP; Reported (other parties)",
-   "numbers": [
-    {
-     "k": "Lok Sabha vote, 1 Dec",
-     "v": "363 for, 166 against"
-    }
-   ],
-   "sources": [
-    {
-     "name": "ThePrint (PTI)",
-     "url": "https://theprint.in/india/betrayed-people-of-punjab-aap-mp-kang-suspended-from-party-for-voting-in-favour-of-delimitation-bill/3116257/",
-     "primary": true
-    },
-    {
-     "name": "Scroll",
-     "url": "https://scroll.in/latest/1097499/delimitation-updates-rajya-sabha-continues-debate-on-bill"
-    }
-   ],
-   "added": "2026-12-03"
-  },
-  {
-   "date": "2026-12-03",
-   "dateLabel": "3 Dec 2026",
-   "phase": "law",
-   "title": "Supreme Court rejects a plea to void votes of MPs facing disqualification; Sibal says he will go to court",
-   "summary": "A Supreme Court bench of Justices Vikram Nath, Sandeep Mehta and Aparesh Kumar Singh dismissed a public interest petition that asked it to stop MPs facing pending disqualification cases for switching parties from voting on the delimitation bills, or to cancel their votes, per Bar and Bench and LawBeat. The court gave no reasons. The petitioner's lawyer had said \"There are 74 disputed MPs\", per LawBeat. The same bench declined an urgent hearing of AAP MP Sanjay Singh's plea against seven Rajya Sabha MPs who moved from AAP to the BJP; Justice Nath told the lawyer to raise the issue in the House, per LawBeat and Nation Press. During the Rajya Sabha debate, MP Kapil Sibal said: \"You have hit all the federal structures. And we will take this to court\", per LawChakra. No court challenge to the bills had been reported as filed.",
-   "status": "Confirmed · Supreme Court order (reported); Stated · Sibal",
-   "sources": [
-    {
-     "name": "LawBeat",
-     "url": "https://lawbeat.in/top-stories/supreme-court-refuses-to-stop-mps-facing-disqualification-from-voting-on-delimitation-bills-1657432",
-     "primary": true
-    },
-    {
-     "name": "Bar and Bench",
-     "url": "https://www.barandbench.com/news/supreme-court-dismisses-pil-flagging-passage-of-delimitation-bills-with-the-votes-of-turncoat-mps"
-    },
-    {
-     "name": "Nation Press",
-     "url": "https://www.nationpress.com/national/sc-junks-plea-on-rebel-mps-delimitation-votes"
-    },
-    {
-     "name": "LawChakra",
-     "url": "https://lawchakra.in/legal-updates/sibal-delimitation-bill-court/"
-    }
-   ],
-   "added": "2026-12-04"
-  },
-  {
-   "date": "2026-12-03",
-   "dateLabel": "3 Dec 2026",
-   "phase": "politics",
-   "key": true,
-   "title": "Rajya Sabha passes the delimitation bills 177 to 65; Parliament has now approved them",
-   "summary": "The Rajya Sabha passed the Constitution (132nd Amendment) Bill, the Delimitation (Second) Bill and the Union Territories Laws (Amendment) Second Bill on 3 December, with 177 votes for and 65 against, after more than 16 hours of debate, per The Week, Business Standard and the Daily Pioneer. The Week reports 242 votes cast and no abstentions. The constitutional amendment got the two-thirds of members present and voting that it needed, per the Daily Pioneer. The Week says the BJD, DMK, BRS and YSRCP voted with the ruling NDA. Moves to send the bills to a select committee were rejected by voice vote. Home Minister Amit Shah said every state would get 50% more seats and that seats reserved for Scheduled Castes and Scheduled Tribes would also rise by 50%. Business Standard reports that each state's share of seats stays fixed until 2051. The Lok Sabha passed the bills on 1 December. Before the constitutional amendment goes to the President, at least half the state legislatures must approve it.",
-   "status": "Confirmed · Rajya Sabha vote (as reported)",
-   "differs": "Business Standard says the Lok Sabha would grow from 543 to 815 seats; The Week says 850. The bill sets 850 as the maximum size, per earlier reports, while a 50% rise on 543 seats gives about 815. The Week says the vote cleared a '163-vote' threshold; two-thirds of 242 votes cast is 162.",
-   "numbers": [
-    {
-     "k": "Rajya Sabha vote",
-     "v": "177 for, 65 against"
-    },
-    {
-     "k": "Lok Sabha vote, 1 Dec",
-     "v": "363 for, 166 against"
-    }
-   ],
-   "sources": [
-    {
-     "name": "The Week",
-     "url": "https://www.theweek.in/news/india/2026/12/03/rajya-sabha-passes-landmark-delimitation-bills-177-ayes-to-65-noes.html",
-     "primary": true
-    },
-    {
-     "name": "Business Standard",
-     "url": "https://www.business-standard.com/india-news/rajya-sabha-passes-the-delimitation-bill-with-177-votes-in-favour-126120300735_1.html"
-    },
-    {
-     "name": "The Pioneer",
-     "url": "https://dailypioneer.com/india/rajya-sabha-passes-delimitation-and-womens-quota-bills-with-177-votes-in-favour"
-    }
-   ],
-   "added": "2026-12-03"
-  },
-  {
-   "date": "2026-12-03",
-   "dateLabel": "3 Dec 2026",
-   "phase": "politics",
-   "title": "Stalin defends DMK's vote for the bills after Rahul Gandhi criticises allies",
-   "summary": "Congress leader Rahul Gandhi called cross-voting by allies of the opposition INDIA bloc \"a completely disgraceful act\" at a press conference, per ANI, and India TV reports he said he was \"hurt\" by the DMK's decision. DMK chief and Tamil Nadu Chief Minister M.K. Stalin replied on X: \"We have only supported a Bill that incorporated our demands and have not extended any political support to the BJP.\" He asked why the DMK should back the Congress's call for delimitation based on the 2027 Census, \"which could seriously undermine our political representation\". The DMK voted for the bills in the Rajya Sabha on 3 December.",
-   "status": "Stated · Rahul Gandhi, M.K. Stalin",
-   "sources": [
-    {
-     "name": "ANI via Asianet Newsable",
-     "url": "https://newsable.asianetnews.com/india/dmk-chief-stalin-defends-delimitation-bill-support-against-criticism-articleshow-e2ia0e8",
-     "primary": true
-    },
-    {
-     "name": "India TV",
-     "url": "https://www.indiatvnews.com/tamil-nadu/chennai-sad-and-shameful-stalin-calls-out-congress-political-gains-irony-as-rahul-slams-dmk-over-delimitation-bill-2026-12-03-1061019"
-    }
-   ],
-   "added": "2026-12-04"
-  },
-  {
-   "date": "2026-12-04",
-   "dateLabel": "4 Dec 2026",
-   "phase": "policy",
-   "title": "Chhattisgarh calls a special Assembly session on 7–8 December to approve the bills",
-   "summary": "Chhattisgarh will hold a special two-day Assembly session on 7 and 8 December to approve the constitutional amendment on delimitation and the women's quota, Chief Minister Vishnu Deo Sai confirmed on Friday. \"Yes, definitely, it has to be ratified and approved,\" he told ANI. Because the amendment affects the states, at least half the state legislatures (14 of 28) must approve it before the President can sign it. The Congress in Chhattisgarh has questioned the need for a separate sitting, reports say; the government says it is needed to finish the process without delay. Chhattisgarh's regular winter session runs 14 to 17 December.",
-   "status": "Stated",
-   "numbers": [
-    {
-     "k": "Special session",
-     "v": "7–8 Dec"
-    },
-    {
-     "k": "States needed",
-     "v": "at least 14 of 28"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Asianet Newsable (ANI)",
-     "url": "https://newsable.asianetnews.com/india/chhattisgarh-to-convene-special-session-for-women-reservation-bill-articleshow-remi21g",
-     "primary": true
-    },
-    {
-     "name": "ITDC India ePress",
-     "url": "https://itdcindia.com/chhattisgarh-assembly-hold-two-day-special-session/"
-    },
-    {
-     "name": "Organiser",
-     "url": "https://organiser.org/2026/12/04/430680/bharat/chhattisgarh/delimitation-bill-2026-chhattisgarh-set-to-become-first-state-to-ratify-womens-quota-linked-constitutional-amendment/"
-    }
-   ],
-   "added": "2026-12-05"
-  },
-  {
-   "date": "2026-12-05",
-   "dateLabel": "5 Dec 2026",
-   "phase": "policy",
-   "title": "At least 13 states plan Assembly sittings from 7 December to approve the amendment",
-   "summary": "At least 13 states plan special sittings, or are bringing forward Assembly sessions, to approve the Constitution (132nd Amendment) Bill, per India TV, Daijiworld and Daily Jagran: Uttar Pradesh, Chhattisgarh, Assam, Andhra Pradesh, Rajasthan, Odisha, Madhya Pradesh, Bihar, Manipur, Meghalaya, Arunachal Pradesh, Nagaland and Tripura. Daily Jagran reports Assam has moved its winter session forward a week to open on 7 December, Andhra Pradesh's Governor has called a special sitting on 7 December, Madhya Pradesh will move a proposal during its 7–11 December session, Meghalaya will sit on 9 December and Odisha on 10 December; Uttar Pradesh's session is likely to start on 11 December. Parliamentary Affairs Minister Kiren Rijiju said the Rajya Sabha Secretariat has asked state legislatures to ratify the bill, per India TV. At least 14 of the 28 state legislatures must approve it before it goes to the President; the BJP and its NDA allies govern 20 states, per India TV and Daily Jagran.",
-   "status": "Reported; Stated · state leaders and Assembly officials",
-   "differs": "India TV and Daijiworld say Bihar's Chief Minister announced a special session on 7 December; Daily Jagran quotes Bihar's Speaker as saying dates are still being finalised for a session next week.",
-   "numbers": [
-    {
-     "k": "States planning sittings",
-     "v": "at least 13 (reported)"
-    },
-    {
-     "k": "States needed",
-     "v": "at least 14 of 28"
-    },
-    {
-     "k": "States run by NDA",
-     "v": "20"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Daily Jagran",
-     "url": "https://www.thedailyjagran.com/india/news/up-assam-bihar-among-13-states-to-hold-special-sessions-for-constitution-132nd-amendment-bill-ratification-10338761",
-     "primary": true
-    },
-    {
-     "name": "India TV",
-     "url": "https://www.indiatvnews.com/news/india/uttar-pradesh-andhra-bihar-among-13-states-to-call-special-session-to-ratify-women-s-quota-bill-2026-12-05-1061122"
-    },
-    {
-     "name": "Daijiworld",
-     "url": "https://daijiworld.com/news/newsDisplay?newsID=1337153"
-    }
-   ],
-   "added": "2026-12-05"
-  },
-  {
-   "date": "2026-12-07",
-   "dateLabel": "7 Dec 2026",
-   "phase": "policy",
-   "key": true,
-   "title": "First states approve the amendment: Assam, Bihar and Manipur by voice vote",
-   "summary": "The Assam, Bihar and Manipur Assemblies approved resolutions ratifying the Constitution (132nd Amendment) Bill by voice vote on Monday, per PTI and Daily Jagran. The Thursday Times reports that Madhya Pradesh, where it says the vote was also by voice, and Andhra Pradesh ratified it the same day. In Maharashtra, Chief Minister Devendra Fadnavis tabled the resolution in Nagpur; Daily Jagran did not report a vote. Opposition members in Bihar demanded a recorded vote, per Daily Jagran, and Congress members in Madhya Pradesh walked out, per The Thursday Times. In Assam, Leader of the Opposition Wazed Ali Choudhury said Congress was not against women's reservation but wanted it without raising the number of seats, per PTI. In Manipur, Congress leader K Meghachandra Singh said his party strongly opposed it, per PTI. At least half the state legislatures (14 of 28) must approve the amendment before it goes to the President.",
-   "status": "Reported · PTI, Daily Jagran, The Thursday Times",
-   "differs": "Daily Jagran's headline lists Maharashtra among the states that approved it, but its report says only that the resolution was tabled. Only The Thursday Times reports the Madhya Pradesh and Andhra Pradesh votes as passed.",
-   "numbers": [
-    {
-     "k": "Approved by voice vote (two sources)",
-     "v": "Assam, Bihar, Manipur"
-    },
-    {
-     "k": "Also reported approved",
-     "v": "Madhya Pradesh, Andhra Pradesh"
-    },
-    {
-     "k": "States needed",
-     "v": "at least 14 of 28"
-    }
-   ],
-   "sources": [
-    {
-     "name": "PTI via Siasat",
-     "url": "https://www.siasat.com/assam-assembly-ratifies-132nd-constitutional-amendment-3595285/",
-     "primary": true
-    },
-    {
-     "name": "Daily Jagran",
-     "url": "https://www.thedailyjagran.com/india/news/delimitation-bill-ratified-in-state-assemblies-bihar-mp-assam-andhra-maharashtra-women-quota-act-10338948"
-    },
-    {
-     "name": "PTI via Awaz The Voice",
-     "url": "https://www.awazthevoice.in/india-news/manipur-assembly-votes-to-ratify-nd-constitutional-amendment-72226.html"
-    },
-    {
-     "name": "The Thursday Times",
-     "url": "https://thursdaytimes.com/2026/12/07/news/international/four-states-led-by-assam-and-bihar-ratify-indias-delimitation-amendment/"
-    }
-   ],
-   "added": "2026-12-07"
-  },
-  {
-   "date": "2026-12-08",
-   "dateLabel": "8 Dec 2026",
-   "phase": "policy",
-   "title": "Six states have now approved the amendment, with Maharashtra the latest",
-   "summary": "Maharashtra's Assembly approved the constitutional amendment by voice vote on 8 December, the sixth state to do so, per PTI (via ThePrint) and India TV. Congress and Shiv Sena (UBT) opposed it. On 7 December five states approved it: Andhra Pradesh (both Houses, unanimously), Assam, Bihar (Assembly and Council; the RJD opposed), Madhya Pradesh (by voice vote after a Congress walkout) and Manipur, per PTI. At least 14 of the 28 states must approve. Chief Minister Devendra Fadnavis said Congress and Shiv Sena (UBT) \"lost a historic opportunity to back the resolution.\"",
-   "status": "Reported · PTI (via ThePrint), India TV",
-   "numbers": [
-    {
-     "k": "States approved",
-     "v": "6 of 28 (14 needed)"
-    }
-   ],
-   "sources": [
-    {
-     "name": "ThePrint (PTI), 8 Dec",
-     "url": "https://theprint.in/india/maharashtra-assembly-passes-resolution-to-ratify-bill-linked-to-delimitation-and-womens-quota/3120913/",
-     "primary": true
-    },
-    {
-     "name": "ThePrint (PTI), 7 Dec",
-     "url": "https://theprint.in/india/five-states-ratify-delimitation-linked-womens-quota-amendment-more-in-line/3120158/"
-    },
-    {
-     "name": "India TV",
-     "url": "https://www.indiatvnews.com/maharashtra/maharashtra-assembly-ratifies-delimitation-linked-women-s-reservation-bill-becomes-sixth-state-to-back-it-2026-12-08-1061373"
-    }
-   ],
-   "differs": "Sitting dates differ: ThePrint lists Chhattisgarh, Rajasthan and Meghalaya on 9 December and Gujarat, Odisha and West Bengal on 10 December; Deccan Herald had Chhattisgarh on 7 December.",
-   "added": "2026-12-09"
-  },
-  {
-   "date": "2026-12-09",
-   "dateLabel": "9 Dec 2026",
-   "phase": "policy",
-   "title": "Arunachal, Meghalaya, Mizoram and Chhattisgarh approve; ten states have now ratified",
-   "summary": "Four more state legislatures approved the Constitution (132nd Amendment) Bill on Wednesday, 9 December. Meghalaya adopted the resolution by voice vote, per its Speaker; the VPP and Trinamool Congress members opposed it, per ETV Bharat. Arunachal Pradesh approved it by voice vote in a special session, per ETV Bharat. In Mizoram the resolution passed with 23 votes (21 from the ruling ZPM and two from the BJP), per Nation Press; nine of the ten MNF members walked out. PTI counted nine states after these three votes. Late that night Chhattisgarh's Assembly passed the resolution 51 to 36 after more than 12 hours of debate, per PTI and IBC24; Congress demanded a recorded count (a division). Congress leader Bhupesh Baghel said he does not oppose women's reservation but questioned how it and delimitation would be carried out. That takes the total to ten of the 14 states needed. Rajasthan's Assembly took up the bill on 9 December and adjourned until 11 December; Congress MLAs there have said they will oppose it.",
-   "status": "Reported · PTI, ETV Bharat, Nation Press, IBC24",
-   "numbers": [
-    {
-     "k": "States approved",
-     "v": "10 of 28 (14 needed)"
-    },
-    {
-     "k": "Chhattisgarh vote",
-     "v": "51–36"
-    },
-    {
-     "k": "Mizoram votes in favour",
-     "v": "23 of 40 members"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Navhind Times (PTI), 10 Dec",
-     "url": "https://navhindtimes.in/national-news/3-northeastern-states-ratify-delimitation-bill/",
-     "primary": true
-    },
-    {
-     "name": "ETV Bharat",
-     "url": "https://www.etvbharat.com/en/state/meghalaya-assembly-passes-resolution-to-ratify-132nd-constitutional-amendment-enn26120903702"
-    },
-    {
-     "name": "Nation Press (Mizoram)",
-     "url": "https://www.nationpress.com/national/mizoram-ratifies-132nd-amendment-amid-walkout"
-    },
-    {
-     "name": "Prabhasakshi (PTI-Bhasha, Chhattisgarh)",
-     "url": "https://prabhasakshi.com/national/chhattisgarh-assembly-passes-resolution-approving-women-reservation-constitution-amendment-bill"
-    },
-    {
-     "name": "IBC24 (Chhattisgarh)",
-     "url": "https://ibc24.in/chhattisgarh/raipur/chhattisgarh-assembly-passes-women-reservation-delimitation-resolution-cm-vishnu-deo-sai-3857428.html"
-    },
-    {
-     "name": "Nation Press (Rajasthan)",
-     "url": "https://www.nationpress.com/national/rajasthan-tables-delimitation-bill-calf-in-house"
-    }
-   ],
-   "differs": "Nation Press reports the lone Congress MLA in Mizoram abstained but also says Congress walked out.",
-   "added": "2026-12-10"
-  },
-  {
-   "date": "2026-12-10",
-   "dateLabel": "10 Dec 2026",
-   "phase": "law",
-   "title": "Odisha, Gujarat, Uttarakhand and Bengal approve, reaching the 14 states needed; Kerala rejects",
-   "summary": "Four more state assemblies approved the Constitution (132nd Amendment) Bill on Thursday: Odisha, Gujarat, Uttarakhand and West Bengal, per Deccan Herald. West Bengal was the 14th, the half of India's 28 states the Constitution requires, so the Bill can now go to President Droupadi Murmu for her assent. Kerala's assembly rejected it, the first and only state so far to do so; both the Congress-led UDF and the Left Democratic Front opposed it, per The Tribune. In Odisha the Congress walked out; in Gujarat the AAP opposed it; in West Bengal Trinamool Congress members opposed it on a voice vote (The Tribune, Deccan Herald). More assemblies sit on 11 December. After assent, a delimitation commission led by a current or retired Supreme Court judge would redraw constituencies.",
-   "status": "Confirmed · state assemblies (via Deccan Herald, The Tribune)",
-   "numbers": [
-    {
-     "k": "States approved",
-     "v": "14 of 28"
-    },
-    {
-     "k": "Needed",
-     "v": "14"
-    },
-    {
-     "k": "Rejected",
-     "v": "1 (Kerala)"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Deccan Herald",
-     "url": "https://www.deccanherald.com/india/delimitation-bill-centre-fulfils-constitutional-requirement-to-be-sent-to-president-for-assent-4249782",
-     "primary": true
-    },
-    {
-     "name": "The Tribune",
-     "url": "https://www.tribuneindia.com/news/india/delimitation-bill-clears-14-state-ratification-test/"
-    }
-   ],
-   "added": "2026-12-11",
-   "differs": "The Tribune lists Chhattisgarh among the states that voted on 10 December; Deccan Herald and earlier reports have it approving on 9 December. Both give a total of 14.",
-   "key": true
-  }
- ]
+  ]
 }

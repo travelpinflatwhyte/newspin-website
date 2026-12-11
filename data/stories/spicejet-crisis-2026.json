@@ -1,1020 +1,1040 @@
 {
- "slug": "spicejet-crisis-2026",
- "short": "SpiceJet",
- "category": "Travel",
- "regions": [
-  "India"
- ],
- "companies": [
-  "SpiceJet"
- ],
- "title": "SpiceJet's troubles: cancellations, unpaid dues and a search for money",
- "dek": "How one of India's oldest budget airlines came to cancel one in five flights, what it owes, and how it plans to raise up to ₹5,500 crore.",
- "seoTitle": "SpiceJet crisis 2026: cancellations, dues, fundraising",
- "importance": 3,
- "status": "Scheduled flights paused to 17 Dec; shares suspended on BSE",
- "tone": "hot",
- "big": "Suspended",
- "delta": "BSE trading halted from 10 Dec",
- "bigLabel": "The BSE suspended trading in SpiceJet's shares from 10 December because its March and June quarter results have not been filed (Business Standard, NewsBytes). SpiceJet has appealed to the Securities Appellate Tribunal, which hears the case on 11 December.",
- "updated": "2026-12-11",
- "glance": {
-  "what": "SpiceJet has paused all its scheduled flights and has extended the pause to 17 December, The Statesman and Live From A Lounge report; it had planned to restart on 11 December. It keeps flying charters. The BSE suspended trading in its shares from 10 December because its March and June quarter results have not been filed, and SpiceJet has appealed. The airline says it is in talks with investors; none of the up to ₹5,500 crore its board approved on 18 November has been raised. The DGCA had already capped it at 20 flights a day, down from 66.",
-  "why": "Passengers face last-minute cancellations, long delays and slow refunds. The aviation minister said in September that the regulator was reviewing SpiceJet's operations and finances.",
-  "next": "The BSE suspended trading in SpiceJet's shares on 10 December because two quarters' results are unfiled; SpiceJet's appeal is heard at the Securities Appellate Tribunal on 11 December. The airline's auditor resigned on 5 December, staff dues of about ₹450 crore are reported, and it plans to restart scheduled flights on 11 December."
- },
- "keyNumbers": [
-  {
-   "label": "Scheduled flights, 3–4 Dec",
-   "value": "0",
-   "note": "reported, industry and airport sources",
-   "hot": true
+  "slug": "spicejet-crisis-2026",
+  "short": "SpiceJet",
+  "category": "Travel",
+  "regions": [
+    "India"
+  ],
+  "companies": [
+    "SpiceJet"
+  ],
+  "title": "SpiceJet's troubles: cancellations, unpaid dues and a search for money",
+  "dek": "How one of India's oldest budget airlines came to cancel one in five flights, what it owes, and how it plans to raise up to ₹5,500 crore.",
+  "seoTitle": "SpiceJet crisis 2026: cancellations, dues, fundraising",
+  "importance": 3,
+  "status": "Tribunal reserves order on share suspension; flights paused to 17 Dec",
+  "tone": "hot",
+  "big": "Suspended",
+  "delta": "BSE trading halted from 10 Dec",
+  "bigLabel": "The BSE suspended trading in SpiceJet's shares from 10 December because its quarterly results were not filed on time (Business Standard, NewsBytes). The Securities Appellate Tribunal heard SpiceJet's appeal on 11 December and reserved its order (IANS).",
+  "updated": "2026-12-11",
+  "glance": {
+    "what": "SpiceJet has paused all its scheduled flights and has extended the pause to 17 December, The Statesman and Live From A Lounge report; it had planned to restart on 11 December. It keeps flying charters. The BSE suspended trading in its shares from 10 December because its March and June quarter results have not been filed, and SpiceJet has appealed. The airline says it is in talks with investors; none of the up to ₹5,500 crore its board approved on 18 November has been raised. The DGCA had already capped it at 20 flights a day, down from 66.",
+    "why": "Passengers face last-minute cancellations, long delays and slow refunds. The aviation minister said in September that the regulator was reviewing SpiceJet's operations and finances.",
+    "next": "The Securities Appellate Tribunal heard SpiceJet's appeal against the BSE share suspension on 11 December and will rule later. SpiceJet asked for time until 31 December to fix compliance gaps. Its scheduled flights are paused until at least 17 December, as reported."
   },
-  {
-   "label": "Staff dues",
-   "value": "≈₹450 cr",
-   "note": "reported, 9 Dec (salaries, TDS, provident fund)"
-  },
-  {
-   "label": "Daily flights allowed",
-   "value": "20",
-   "note": "down from 66, DGCA order 30 Nov (reported)"
-  },
-  {
-   "label": "Fundraise approved",
-   "value": "₹5,500 cr",
-   "note": "board, 18 Nov; needs shareholder approval"
-  },
-  {
-   "label": "Market share",
-   "value": "0.6%",
-   "note": "domestic, September (DGCA)"
-  },
-  {
-   "label": "On time",
-   "value": "16.6%",
-   "note": "September, at 10 major airports"
-  },
-  {
-   "label": "Aircraft",
-   "value": "6",
-   "note": "flying, reported (Nov)"
-  }
- ],
- "forYou": "Booked on SpiceJet? Check your flight status on the day and keep proof of any cancellation or long delay. If SpiceJet cancels your flight, ask for a refund or a seat on another flight; DGCA rules set deadlines for airlines to pay refunds.",
- "upcoming": [
-  {
-   "date": "2026-12-11",
-   "label": "11 Dec",
-   "text": "Securities Appellate Tribunal hears SpiceJet's appeal against the BSE suspension (SpiceJet, via Business Standard)"
-  },
-  {
-   "date": "2026-12-17",
-   "label": "17 Dec",
-   "text": "End of SpiceJet's extended pause on scheduled flights (reported, The Statesman)"
-  }
- ],
- "next": "The Securities Appellate Tribunal hears SpiceJet's appeal against the BSE suspension on 11 December; whether scheduled flights restart after 17 December, as reported; whether it files its pending results and appoints a new auditor; whether it raises fresh money.",
- "links": [
-  "india-flying-winter-2026",
-  "airfares-jet-fuel-2026"
- ],
- "events": [
-  {
-   "date": "2026-01-31",
-   "dateLabel": "January 2026",
-   "phase": "travel",
-   "title": "A normal month: 1 in 70 flights cancelled",
-   "summary": "Background: in January, SpiceJet cancelled 1.44% of its flights and 56.8% were on time, according to DGCA data. It carried about 592,000 domestic passengers.",
-   "status": "Official data · DGCA",
-   "numbers": [
+  "keyNumbers": [
     {
-     "k": "Cancelled",
-     "v": "1.44%"
+      "label": "Scheduled flights, 3–4 Dec",
+      "value": "0",
+      "note": "reported, industry and airport sources",
+      "hot": true
     },
     {
-     "k": "On time",
-     "v": "56.8%"
+      "label": "Staff dues",
+      "value": "≈₹450 cr",
+      "note": "reported, 9 Dec (salaries, TDS, provident fund)"
+    },
+    {
+      "label": "Daily flights allowed",
+      "value": "20",
+      "note": "down from 66, DGCA order 30 Nov (reported)"
+    },
+    {
+      "label": "Fundraise approved",
+      "value": "₹5,500 cr",
+      "note": "board, 18 Nov; needs shareholder approval"
+    },
+    {
+      "label": "Market share",
+      "value": "0.6%",
+      "note": "domestic, September (DGCA)"
+    },
+    {
+      "label": "On time",
+      "value": "16.6%",
+      "note": "September, at 10 major airports"
+    },
+    {
+      "label": "Aircraft",
+      "value": "6",
+      "note": "flying, reported (Nov)"
     }
-   ],
-   "sources": [
+  ],
+  "forYou": "Booked on SpiceJet? Check your flight status on the day and keep proof of any cancellation or long delay. If SpiceJet cancels your flight, ask for a refund or a seat on another flight; DGCA rules set deadlines for airlines to pay refunds.",
+  "upcoming": [
     {
-     "name": "Mint",
-     "url": "https://www.tradingview.com/news/moodys:565f58065430e:0-spicejet-is-running-late-on-three-fronts-flights-supplier-payments-salaries/",
-     "primary": true
+      "date": "2026-12-17",
+      "label": "17 Dec",
+      "text": "End of SpiceJet's extended pause on scheduled flights (reported, The Statesman)"
     }
-   ],
-   "added": "2026-11-14"
-  },
-  {
-   "date": "2026-04-15",
-   "dateLabel": "April 2026",
-   "phase": "travel",
-   "title": "Credit rating cut",
-   "summary": "CareEdge Ratings lowers SpiceJet's long-term bank rating to B+, citing continuing losses, a weak financial position and tight cash flow.",
-   "status": "Reported",
-   "numbers": [],
-   "sources": [
+  ],
+  "next": "The Securities Appellate Tribunal's order on the BSE suspension; whether scheduled flights restart after 17 December, as reported; whether SpiceJet files its pending results and appoints a new auditor; whether it raises fresh money.",
+  "links": [
+    "india-flying-winter-2026",
+    "airfares-jet-fuel-2026"
+  ],
+  "events": [
     {
-     "name": "Mint",
-     "url": "https://www.tradingview.com/news/moodys:565f58065430e:0-spicejet-is-running-late-on-three-fronts-flights-supplier-payments-salaries/",
-     "primary": true
+      "date": "2026-01-31",
+      "dateLabel": "January 2026",
+      "phase": "travel",
+      "title": "A normal month: 1 in 70 flights cancelled",
+      "summary": "Background: in January, SpiceJet cancelled 1.44% of its flights and 56.8% were on time, according to DGCA data. It carried about 592,000 domestic passengers.",
+      "status": "Official data · DGCA",
+      "numbers": [
+        {
+          "k": "Cancelled",
+          "v": "1.44%"
+        },
+        {
+          "k": "On time",
+          "v": "56.8%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Mint",
+          "url": "https://www.tradingview.com/news/moodys:565f58065430e:0-spicejet-is-running-late-on-three-fronts-flights-supplier-payments-salaries/",
+          "primary": true
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "date": "2026-04-15",
+      "dateLabel": "April 2026",
+      "phase": "travel",
+      "title": "Credit rating cut",
+      "summary": "CareEdge Ratings lowers SpiceJet's long-term bank rating to B+, citing continuing losses, a weak financial position and tight cash flow.",
+      "status": "Reported",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Mint",
+          "url": "https://www.tradingview.com/news/moodys:565f58065430e:0-spicejet-is-running-late-on-three-fronts-flights-supplier-payments-salaries/",
+          "primary": true
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "date": "2026-07-13",
+      "dateLabel": "13 Jul",
+      "phase": "travel",
+      "title": "Lessors move to take back four grounded jets",
+      "summary": "The DGCA publishes notices to remove four grounded Boeing 737 MAX planes from SpiceJet's records after the companies that lease them asked for them back on 9 July. The planes had been idle for over a year.",
+      "status": "Reported",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "InsideFlyer",
+          "url": "https://www.insideflyer.com/posts/spicejet-cancellations-remained-above-20-in-september/",
+          "primary": true
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "date": "2026-08-31",
+      "dateLabel": "August 2026",
+      "phase": "travel",
+      "title": "One in five flights cancelled",
+      "summary": "DGCA data shows SpiceJet cancelled 20.92% of its scheduled flights in August, against an industry average of 1.04%.",
+      "status": "Official data · DGCA",
+      "numbers": [
+        {
+          "k": "Cancelled",
+          "v": "20.92%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "InsideFlyer",
+          "url": "https://www.insideflyer.com/posts/spicejet-cancellations-remained-above-20-in-september/",
+          "primary": true
+        },
+        {
+          "name": "Live From A Lounge",
+          "url": "https://livefromalounge.com/?p=45395"
+        }
+      ],
+      "added": "2026-11-14",
+      "key": true
+    },
+    {
+      "date": "2026-09-22",
+      "dateLabel": "22 Sep",
+      "phase": "travel",
+      "title": "Minister: regulator reviewing SpiceJet",
+      "summary": "Civil Aviation Minister K. Rammohan Naidu says the DGCA is carrying out an operational and financial review of SpiceJet, with safety and passenger disruption as priorities.",
+      "status": "Stated · Civil Aviation Minister",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "InsideFlyer",
+          "url": "https://www.insideflyer.com/posts/spicejet-cancellations-remained-above-20-in-september/",
+          "primary": true
+        },
+        {
+          "name": "Mint",
+          "url": "https://www.tradingview.com/news/moodys:565f58065430e:0-spicejet-is-running-late-on-three-fronts-flights-supplier-payments-salaries/"
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "date": "2026-09-30",
+      "dateLabel": "September 2026",
+      "phase": "travel",
+      "title": "Market share falls to 0.6%",
+      "summary": "In September, SpiceJet cancels 20.29% of flights and only 16.6% are on time at 10 major airports. Nearly two in five flights are delayed by more than two hours. Its domestic market share falls to 0.6%, below the regional airline Star Air.",
+      "status": "Official data · DGCA",
+      "numbers": [
+        {
+          "k": "Cancelled",
+          "v": "20.29%"
+        },
+        {
+          "k": "Market share",
+          "v": "0.6%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Mint",
+          "url": "https://www.tradingview.com/news/moodys:565f58065430e:0-spicejet-is-running-late-on-three-fronts-flights-supplier-payments-salaries/",
+          "primary": true
+        },
+        {
+          "name": "The Week",
+          "url": "https://www.theweek.in/news/biz-tech/2026/11/13/spicejet-dubai-unpaid-dues.html"
+        }
+      ],
+      "added": "2026-11-14",
+      "key": true,
+      "differs": "Mint reports about 73,000 passengers in September; The Week reports 7.3 lakh (730,000)."
+    },
+    {
+      "date": "2026-10-30",
+      "dateLabel": "30 Oct",
+      "phase": "travel",
+      "title": "Filing shows small suppliers waiting to be paid",
+      "summary": "In a half-yearly filing, SpiceJet reports that ₹63 crore of the ₹123 crore it owed to small businesses between April and September was unpaid for more than 45 days. The airline gave \"invoice received late\" as the reason for nearly every overdue entry.",
+      "status": "Filed · Corporate affairs ministry",
+      "numbers": [
+        {
+          "k": "Overdue to small suppliers",
+          "v": "₹63 crore"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Mint",
+          "url": "https://www.tradingview.com/news/moodys:565f58065430e:0-spicejet-is-running-late-on-three-fronts-flights-supplier-payments-salaries/",
+          "primary": true
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "date": "2026-11-09",
+      "dateLabel": "5–9 Nov",
+      "phase": "travel",
+      "title": "A wave of cancellations",
+      "summary": "Passengers report cancellations on routes including Mumbai–Bengaluru and Delhi–Pune. SpiceJet is reported to be cancelling 15 to 20 of about 65 daily flights, with delays of three to five hours.",
+      "status": "Reported",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/business/spicejet-crisis-deepens-20-daily-flight-cancellations-as-fleet-shrinks-to-just-12-aircraft-amid-mounting-dues",
+          "primary": true
+        },
+        {
+          "name": "The Week",
+          "url": "https://www.theweek.in/news/biz-tech/2026/11/13/spicejet-dubai-unpaid-dues.html"
+        }
+      ],
+      "added": "2026-11-14",
+      "differs": "The Week reports that nearly a third of daily flights were cancelled in recent days."
+    },
+    {
+      "date": "2026-11-12",
+      "dateLabel": "12 Nov",
+      "phase": "travel",
+      "title": "Nine of 12 planes flying; staff say salaries are late",
+      "summary": "Mint reports that only nine of SpiceJet's 12 aircraft are flying, with three grounded because the airline is struggling to pay lessors. Two employees tell Mint that salaries are delayed, some by more than four months; Mint says it could not verify this. SpiceJet has not commented.",
+      "status": "Reported",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Mint",
+          "url": "https://www.tradingview.com/news/moodys:565f58065430e:0-spicejet-is-running-late-on-three-fronts-flights-supplier-payments-salaries/",
+          "primary": true
+        },
+        {
+          "name": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/business/spicejet-crisis-2026-reports-claim-unpaid-salaries-grounded-aircraft-widespread-flight-disruptions"
+        }
+      ],
+      "added": "2026-11-14",
+      "differs": "Free Press Journal, citing sources, reports that salaries have been unpaid since June 2026."
+    },
+    {
+      "date": "2026-11-12",
+      "dateLabel": "12 Nov (Thursday)",
+      "phase": "travel",
+      "title": "Dubai flights cancelled over unpaid dues",
+      "summary": "Reports say SpiceJet passengers in Dubai were refused check-in over unpaid dues, reported at ₹36 crore, and four SpiceJet flights from Dubai were cancelled. SpiceJet says it has \"adequate bank guarantee cover in place\" and is in talks with Dubai authorities.",
+      "status": "Reported · SpiceJet responds",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "The Week",
+          "url": "https://www.theweek.in/news/biz-tech/2026/11/13/spicejet-dubai-unpaid-dues.html",
+          "primary": true
+        }
+      ],
+      "added": "2026-11-14"
+    },
+    {
+      "date": "2026-11-13",
+      "dateLabel": "13 Nov",
+      "phase": "travel",
+      "title": "Board to consider raising money",
+      "summary": "SpiceJet tells the stock exchanges that its board will meet on 18 November to consider raising fresh capital through shares, preference shares, debt or a share sale to institutional investors.",
+      "status": "Confirmed · SpiceJet filing",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "The Week",
+          "url": "https://www.theweek.in/news/biz-tech/2026/11/13/spicejet-dubai-unpaid-dues.html",
+          "primary": true
+        }
+      ],
+      "added": "2026-11-14",
+      "key": true
+    },
+    {
+      "date": "2026-11-13",
+      "dateLabel": "13 Nov",
+      "phase": "travel",
+      "title": "Stock exchange warns of a trading halt; SpiceJet promises results by 7 December",
+      "summary": "The BSE (Bombay Stock Exchange) says in a notice issued on Monday that it will suspend trading in SpiceJet shares from 10 December, because the airline has not filed its results for the March and June 2026 quarters. The suspension will not happen if SpiceJet meets the listing rules by 7 December. On Friday SpiceJet says it will publish the overdue results by that deadline. A spokesperson tells Reuters: \"The completion of audit has taken longer time and hence caused delay in filing of results.\" SpiceJet's last results, published in February, covered October to December 2025.",
+      "status": "Confirmed · BSE notice, SpiceJet statement",
+      "numbers": [
+        {
+          "k": "Deadline to file",
+          "v": "7 Dec"
+        },
+        {
+          "k": "Suspension from",
+          "v": "10 Dec"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Standard (Reuters)",
+          "url": "https://www.business-standard.com/companies/news/spicejet-to-file-overdue-financial-results-after-bse-warns-of-suspension-126111300636_1.html",
+          "primary": true
+        },
+        {
+          "name": "Daily Excelsior (UNI)",
+          "url": "https://www.dailyexcelsior.com/spicejet-must-file-pending-financial-results-by-dec-7-gets-bse-warning"
+        }
+      ],
+      "added": "2026-11-15"
+    },
+    {
+      "date": "2026-11-17",
+      "dateLabel": "17–18 Nov",
+      "phase": "travel",
+      "title": "No SpiceJet departures from Mumbai for more than 12 hours",
+      "summary": "No SpiceJet flight left Mumbai airport from 7 pm on Tuesday, and the halt was still going on more than 12 hours later, according to Aviation Jeta, Amar Ujala and Dynamite News. Hundreds of passengers, on domestic and international routes, were stuck overnight, and some protested at the airline's counter. Aviation Jeta, citing airport sources, says 12 scheduled departures from Mumbai had been cancelled by Tuesday. SpiceJet had not issued a statement or given a reason by Wednesday morning. Passengers say they were not told about the delays or new departure times.",
+      "status": "Reported",
+      "differs": "Only Aviation Jeta gives a number of cancelled flights (12, from airport sources); the other reports say only 'hundreds' of passengers were affected.",
+      "numbers": [
+        {
+          "k": "Departures halted from",
+          "v": "7 pm, 17 Nov"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Aviation Jeta",
+          "url": "https://aviationjeta.com/mumbai-airport-news-no-spicejet-departures-for-12-hours-hundreds-stranded/",
+          "primary": true
+        },
+        {
+          "name": "Amar Ujala (Hindi)",
+          "url": "https://www.amarujala.com/india-news/spicejet-chaos-hundreds-of-passengers-stranded-overnight-as-no-flights-take-off-mumbai-patna-hindi-updates-2026-11-18"
+        },
+        {
+          "name": "Dynamite News",
+          "url": "https://www.dynamitenews.com/national/spicejet-flight-cancel-hundred-of-passengers-stranded-is-indias-aviation-industry-heading-towards-a-major-crisis"
+        }
+      ],
+      "added": "2026-11-18"
+    },
+    {
+      "date": "2026-11-18",
+      "dateLabel": "18 Nov 2026",
+      "phase": "travel",
+      "key": true,
+      "title": "Board approves raising up to ₹5,500 crore",
+      "summary": "SpiceJet's board approved raising up to ₹5,500 crore, in one or more rounds, through new shares, debt with warrants or other securities, the airline said in an exchange filing reported by Business Today, Angel One and Upstox. Routes could include a share sale to institutions (QIP), a rights issue or a preferential allotment. The board also approved raising the company's authorised share capital, the maximum it can issue, from ₹2,000 crore to ₹7,500 crore. Both need shareholder and regulatory approval. Chairman Ajay Singh said the fundraise is 'an important opportunity to rebuild the airline'. The board was told about talks with possible new investors and asked management to close them quickly; no investors were named. The shares rose 5% to ₹9.97, the daily limit.",
+      "status": "Confirmed · SpiceJet filing",
+      "numbers": [
+        {
+          "k": "Fundraise approved",
+          "v": "up to ₹5,500 crore"
+        },
+        {
+          "k": "Authorised capital",
+          "v": "₹2,000 cr → ₹7,500 cr"
+        },
+        {
+          "k": "Share price",
+          "v": "₹9.97 (+4.95%)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/stocks/story/spicejet-board-approves-rs-5500-crore-fundraise-stock-closes-5-higher-568182-2026-11-18",
+          "primary": true
+        },
+        {
+          "name": "Angel One",
+          "url": "https://www.angelone.in/news/stocks/spicejet-board-approves-fundraising-up-to-5-500-crore-and-authorised-share-capital-increase"
+        },
+        {
+          "name": "Upstox",
+          "url": "https://upstox.com/news/market-news/stocks/spice-jet-board-approves-fundraise-up-to-5-500-crore-shares-rise-5/article-203639/"
+        },
+        {
+          "name": "The Tribune (ANI)",
+          "url": "https://www.tribuneindia.com/news/airline-revival/spicejet-board-approves-plans-to-raise-upto-rs-5500-crore-amid-financial-crisis-flight-disruptions-and-passenger-woes"
+        }
+      ],
+      "added": "2026-11-18"
+    },
+    {
+      "date": "2026-11-19",
+      "dateLabel": "19 Nov 2026",
+      "phase": "travel",
+      "title": "About three in four SpiceJet flights at the top three airports don't operate",
+      "summary": "Of 42 SpiceJet flights scheduled on Thursday at Delhi, Mumbai and Bengaluru, 31 were cancelled or did not operate, about 74%, according to Business Standard's analysis of airport data. Delhi airport posted that 'due to operational challenges being faced by SpiceJet airline, some flights may be impacted'. Business Standard says SpiceJet carried about 73,000 domestic passengers in September, down from about 592,000 in January. SpiceJet and the DGCA did not respond to the paper.",
+      "status": "Reported · Business Standard",
+      "numbers": [
+        {
+          "k": "Flights not operated, 19 Nov",
+          "v": "31 of 42"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/industry/aviation/74-spicejet-flights-cancelled-at-top-3-airports-amid-cash-crunch-126111901045_1.html",
+          "primary": true
+        }
+      ],
+      "added": "2026-11-20"
+    },
+    {
+      "date": "2026-11-20",
+      "dateLabel": "20 Nov 2026",
+      "phase": "travel",
+      "key": true,
+      "title": "DGCA issues a show-cause notice; shares hit the lower limit",
+      "summary": "India's aviation regulator, the DGCA, has asked SpiceJet to explain why action should not be taken against it, PTI reports, citing a notice dated 17 November. A show-cause notice is a formal warning that gives a company a chance to respond before any penalty. According to the reports, the notice says SpiceJet 'has failed to submit a credible plan for return to service of the grounded aircraft' and that most of its fleet is grounded. It also cites cancellations, poor on-time performance, not flying its approved schedule, uncertainty over renewing mandatory insurance, and concerns raised by overseas regulators about unpaid service providers. SpiceJet has seven days to reply. Its shares fell 5%, the most allowed in a day, to ₹9.74 on the BSE, per Upstox. SpiceJet had not commented, and the BSE asked it for clarification.",
+      "status": "Reported · PTI",
+      "differs": "Reports based on PTI put SpiceJet's domestic market share at 0.6% in September against 1.2% in August; an earlier Business Standard report compares the September figure with 3.9% in January.",
+      "numbers": [
+        {
+          "k": "Days to reply",
+          "v": "7"
+        },
+        {
+          "k": "Share price, 20 Nov",
+          "v": "₹9.74 (−5%)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Standard (PTI)",
+          "url": "https://www.business-standard.com/amp/industry/aviation/dgca-issues-show-cause-notice-to-spicejet-over-flight-cancellations-delays-126112000561_1.html",
+          "primary": true
+        },
+        {
+          "name": "Upstox",
+          "url": "https://upstox.com/news/market-news/stocks/spice-jet-shares-hit-5-lower-circuit-as-dgca-issues-show-cause-notice-on-flight-cancellations-violations/article-203781/"
+        }
+      ],
+      "added": "2026-11-20"
+    },
+    {
+      "date": "2026-11-22",
+      "dateLabel": "21–22 Nov 2026",
+      "phase": "policy",
+      "title": "SpiceJet reported to be flying 10–15 flights a day, while tickets stay on sale for cancelled routes",
+      "summary": "SpiceJet is flying about 10–15 flights a day, against about 66 a day in its winter schedule, the Free Press Journal reports. At least eight Delhi–Mumbai flights each way were cancelled from 19 to 21 November, and a Mumbai–Dubai flight that had not flown for about a week was still on sale, it says. Passengers quoted by the paper say refunds have not arrived 20 days after cancellation; DGCA rules require card refunds within seven days. More than 7,000 complaints are on the government's AirSewa portal, PTI reports, per Millennium Post. SpiceJet has not commented on the ticket sales. No public reply to the DGCA's show-cause notice had been reported by 23 November.",
+      "status": "Reported · Free Press Journal, Millennium Post (PTI); passenger claims are allegations",
+      "numbers": [
+        {
+          "k": "Flights a day",
+          "v": "≈ 10–15 of ≈ 66 scheduled (reported)"
+        },
+        {
+          "k": "AirSewa complaints",
+          "v": "7,000+ (PTI)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/india/spicejet-continues-selling-tickets-on-routes-it-cannot-operate-amid-cash-crunch-passengers-stranded",
+          "primary": true
+        },
+        {
+          "name": "Millennium Post",
+          "url": "https://www.millenniumpost.in/big-stories/spicejet-takes-off-with-tickets-not-flights-passengers-allege-refunds-remain-stuck-684130"
+        },
+        {
+          "name": "TravelersToday",
+          "url": "https://www.travelerstoday.com/articles/61380/20261123/spicejet-passengers-face-mass-cancellations-indias-regulator-demands-answers-what-refund-rules.htm"
+        }
+      ],
+      "added": "2026-11-24"
+    },
+    {
+      "date": "2026-11-24",
+      "dateLabel": "23–26 Nov 2026",
+      "phase": "policy",
+      "title": "SpiceJet reported to be down to six aircraft and just over 20 flights a day",
+      "summary": "SpiceJet is flying six aircraft, two Q400 turboprops and four Boeing 737s, and just over 20 flights a day, BusinessLine reports, citing sources. Its main routes are Delhi–Mumbai, Delhi–Srinagar, Delhi–Dharamshala and Patna–Darbhanga, per Live New Age. Promoter Ajay Singh met civil aviation ministry officials, BusinessLine says. The airline is reported to be paying airports and fuel suppliers in cash upfront. The government's AirSewa portal listed 8,671 complaints against SpiceJet as of 22 November, up from 7,674 on 19 November. The pilots' union ALPA India has raised safety concerns linked to delayed salaries. SpiceJet has not publicly commented on the fleet figure.",
+      "status": "Reported · BusinessLine, NewsBytes, Live New Age",
+      "differs": "The Free Press Journal reported 10–15 flights a day on 21–22 November; BusinessLine and NewsBytes report just over 20.",
+      "numbers": [
+        {
+          "k": "Aircraft flying",
+          "v": "6 (reported)"
+        },
+        {
+          "k": "Flights a day",
+          "v": "just over 20 (reported)"
+        },
+        {
+          "k": "AirSewa complaints",
+          "v": "8,671 (to 22 Nov)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "BusinessLine (via TradingView)",
+          "url": "https://www.tradingview.com/news/moodys:8dc8737c761fa:0-spicejet-operations-shrink-to-six-aircraft-just-over-20-daily-flights/",
+          "primary": true
+        },
+        {
+          "name": "NewsBytes",
+          "url": "https://newsbytesapp.com/news/business/spicejet-down-to-6-planes-amid-dgca-demands-for-answers/tldr"
+        },
+        {
+          "name": "Live New Age",
+          "url": "https://livenewage.com/spicejet-struggles-amid-financial-crunch-daily-services-limited-to-just-over-20-3g6k"
+        }
+      ],
+      "added": "2026-11-26"
+    },
+    {
+      "date": "2026-11-30",
+      "dateLabel": "30 Nov–1 Dec 2026",
+      "phase": "policy",
+      "key": true,
+      "title": "DGCA cuts SpiceJet to 20 flights a day, down from 66",
+      "summary": "India's aviation regulator, the DGCA, has cut the number of daily flights SpiceJet may operate from 66 to 20, a fall of nearly 70%, CNBC-TV18 and the Free Press Journal report, citing sources and an order dated 30 November. SpiceJet replied to the regulator's show-cause notice on 27 November, but the DGCA found the reply inadequate, the reports say. SpiceJet flew between 12 and 22 flights a day from 26 to 30 November, with six aircraft, per CNBC-TV18. The DGCA will review the airline every 15 days and restore flights only if it runs its schedule reliably and brings more aircraft back into service, the Free Press Journal says. The cap is meant to stop SpiceJet selling tickets for flights it cannot fly. Business Today reports the airline must file a revised winter schedule, give full refunds, and may face a further cut to fewer than 15 flights a day. Neither the DGCA nor SpiceJet had commented publicly in the reports. For passengers, it means fewer SpiceJet flights; anyone holding a ticket should check that the flight is still running.",
+      "status": "Reported · CNBC-TV18, Free Press Journal (sources)",
+      "numbers": [
+        {
+          "k": "Daily flights allowed",
+          "v": "66 → 20 (reported)"
+        },
+        {
+          "k": "Flights flown, 26–30 Nov",
+          "v": "22, 17, 12, 13, 18 (CNBC-TV18)"
+        },
+        {
+          "k": "Review",
+          "v": "every 15 days"
+        }
+      ],
+      "differs": "CNBC-TV18 and the Free Press Journal say the DGCA issued the order; Business Today, citing official sources, attributes the cut to the government and says a further cut to fewer than 15 daily flights is being considered. Business Today also says nearly 70% of SpiceJet's flights were cancelled in the past 10 days.",
+      "sources": [
+        {
+          "name": "CNBC-TV18 (via TradingView)",
+          "url": "https://www.tradingview.com/news/cnbctv:7c4a3255e094b:0/",
+          "primary": true
+        },
+        {
+          "name": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/mumbai/dgca-slashes-spicejets-daily-schedule-to-20-flights-amid-operational-crisis-fortnightly-reviews-ordered"
+        },
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/latest/corporate/story/spicejets-daily-flights-may-be-cut-from-66-to-fewer-than-15-570571-2026-12-01"
+        }
+      ],
+      "added": "2026-12-02"
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "1 Dec",
+      "phase": "policy",
+      "title": "Delhi Airport warns of SpiceJet cancellations",
+      "summary": "Delhi Airport said in a post on X on 1 December that some SpiceJet flights had been cancelled because of \"operational challenges\", IANS reports. It asked passengers to contact SpiceJet directly for the latest information. The advisory did not say how many flights or which routes were affected. One passenger told IANS his 5:40 am Delhi–Mumbai flight that day was cancelled. SpiceJet had not commented in the report.",
+      "status": "Stated · Delhi Airport",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "IANS via Punjab Kesari",
+          "url": "https://english.punjabkesari.com/business/delhi-airport-flags-spicejet-flight-cancellations-asks-flyers-to-check-status",
+          "primary": true
+        },
+        {
+          "name": "IANS via Social News XYZ",
+          "url": "https://www.socialnews.xyz/2026/12/01/delhi-airport-flags-spicejet-flight-cancellations-asks-flyers-to-check-status"
+        }
+      ],
+      "added": "2026-12-01"
+    },
+    {
+      "date": "2026-12-02",
+      "dateLabel": "2 Dec 2026",
+      "phase": "travel",
+      "title": "Government tells SpiceJet to sell tickets only for approved flights; Dubai departures cancelled",
+      "summary": "After a meeting on 30 November between Aviation Minister Ram Mohan Naidu, officials and SpiceJet's management, the government told SpiceJet to sell tickets only for flights in its DGCA-approved schedule and to run them without cancellations, Business Standard reports, citing The Times of India. It also asked the airline to restart Dubai flights immediately. Dubai Airports' departure board showed four SpiceJet flights from Dubai, to Kochi, Ahmedabad, Amritsar and New Delhi, cancelled on 2 December, per Gulf News, and Kochi airport issued a SpiceJet advisory. SpiceJet shares fell 4.92% to ₹8.75 on the BSE on 1 December, per Business Standard. Passengers with SpiceJet bookings should check flight status with the airline before going to the airport.",
+      "status": "Reported",
+      "numbers": [
+        {
+          "k": "SpiceJet share, 1 Dec",
+          "v": "₹8.75 (−4.92%)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/industry/aviation/dgca-asks-spicejet-to-cut-winter-flights-amid-cancellations-safety-vigil-126120200315_1.html",
+          "primary": true
+        },
+        {
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/business/aviation/spicejet-crisis-deepens-indian-airports-issue-travel-alerts-dubai-flights-cancelled-1.500768811"
+        }
+      ],
+      "added": "2026-12-03"
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "3 Dec 2026",
+      "phase": "travel",
+      "key": true,
+      "title": "SpiceJet runs no scheduled flights for more than a day",
+      "summary": "SpiceJet operated no scheduled flights from the afternoon of Wednesday, 2 December, through Thursday, 3 December, Business Standard and the Free Press Journal report, citing aviation industry and airport sources and flight-tracking data. Gulf News reports it flew six flights on 2 December. A source told Reuters the airline would operate no more than two flights on 3 December; one charter flight, Delhi–Udaipur–Patna–Delhi, was expected, but Business Standard could not confirm it flew. At Mumbai airport the SpiceJet counter told passengers \"all flights are cancelled\", and Business Standard reports staff had allegedly stopped coming to work over unpaid salaries. Business Standard says SpiceJet owes money to aircraft lessors, airports, oil companies and other suppliers, and that none of the ₹5,500 crore approved by its board on 18 November had been raised. SpiceJet, the DGCA and the aviation ministry had not commented. The Free Press Journal reports SpiceJet's board will meet on 5 December to consider its audited results for 2025–26. Passengers holding SpiceJet tickets should contact the airline before travelling and can ask for a refund for a cancelled flight.",
+      "status": "Reported",
+      "numbers": [
+        {
+          "k": "Scheduled flights, 3 Dec",
+          "v": "0 (reported)"
+        },
+        {
+          "k": "Flights, 2 Dec",
+          "v": "6 (Gulf News)"
+        },
+        {
+          "k": "Allowed by DGCA",
+          "v": "20 a day"
+        }
+      ],
+      "differs": "Business Standard says the last scheduled flight left around 5 pm on 2 December; the Free Press Journal says around 3 pm. Reuters, citing a source, said SpiceJet would fly no more than two flights on 3 December.",
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/news/spicejet-operates-no-scheduled-flights-on-thursday-as-financial-woes-deepen-126120301293_1.html",
+          "primary": true
+        },
+        {
+          "name": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/business/spicejet-operations-near-halt-as-airline-operates-zero-scheduled-flights-for-over-26-hours-amid-cash-crisis"
+        },
+        {
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/business/aviation/spicejet-operates-zero-flights-as-cash-crisis-deepens-reports-1.500770535"
+        },
+        {
+          "name": "Reuters via ThePrint",
+          "url": "https://theprint.in/world/indias-spicejet-to-operate-no-more-than-two-flights-on-thursday-source-says/3117091/"
+        }
+      ],
+      "added": "2026-12-04"
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "phase": "travel",
+      "title": "No scheduled SpiceJet flights take off on Friday morning; tickets still on sale",
+      "summary": "No scheduled SpiceJet flight took off on the morning of Friday, 4 December, PTI reports, citing sources who said the airline could not make required payments. Business Today reports SpiceJet flew no flights that day although its website listed seven, and that it kept taking bookings on major routes. Delhi airport's operator posted on X: \"due to operational challenges being faced by SpiceJet Airlines, some flights have been cancelled\", including flights to Kolkata and Leh per the airport's website. SpiceJet's shares fell nearly 5% to ₹8.46 in morning trade on the BSE, PTI reports. SpiceJet has not commented on the cancellations; on 2 December it said it was in regular contact with the DGCA. Business Today reports the DGCA has asked the airline for a weekly report. Under DGCA rules, passengers on a cancelled flight can ask for a full refund, due within seven working days for card or UPI payments, or for a seat on another flight.",
+      "status": "Reported",
+      "numbers": [
+        {
+          "k": "Flights listed, 4 Dec",
+          "v": "7 (Business Today)"
+        },
+        {
+          "k": "Flown, 4 Dec",
+          "v": "0 scheduled (reported)"
+        },
+        {
+          "k": "Share price",
+          "v": "₹8.46, down nearly 5% (morning)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Tribune (PTI)",
+          "url": "https://www.tribuneindia.com/news/business/spicejets-scheduled-flight-operations-remain-uncertain",
+          "primary": true
+        },
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/latest/corporate/story/grounded-and-stranded-spicejet-flies-nowhere-yet-keeps-selling-tickets-leaving-passengers-in-the-dark-571217-2026-12-04"
+        }
+      ],
+      "added": "2026-12-04"
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "phase": "travel",
+      "key": true,
+      "title": "SpiceJet pauses all scheduled flights from 5 to 10 December; plans to restart on 11 December",
+      "summary": "SpiceJet said on Friday evening it will suspend its scheduled flights from 5 to 10 December and restart on 11 December on a revised schedule, adding flights step by step. It said it had asked the government for permission to pause, to \"regroup, realign its operations\", and that it will keep flying charter flights. The airline said it is \"actively engaged with potential investors\" and blamed the West Asia crisis, which it said has more than doubled jet fuel costs. PTI, citing sources, reports SpiceJet flew two scheduled flights on Friday, both Delhi–Dharamsala, and about six aircraft are operational. Reuters reports its domestic market share fell to 1% in October from nearly 15% in 2019, and that a British court has ruled for four units of lessor ICBC Leasing in a dispute over more than $114 million in unpaid rent and dues on seven Boeing jets. None of the up to ₹5,500 crore approved by its board on 18 November has been raised so far, according to Reuters. Passengers booked for 5–10 December should check with the airline; under DGCA rules a cancelled flight entitles you to a full refund or another flight.",
+      "status": "Confirmed · SpiceJet",
+      "numbers": [
+        {
+          "k": "Scheduled flights paused",
+          "v": "5–10 Dec"
+        },
+        {
+          "k": "Planned restart",
+          "v": "11 Dec, revised schedule"
+        },
+        {
+          "k": "Scheduled flights flown, 4 Dec",
+          "v": "2 (PTI, sources)"
+        },
+        {
+          "k": "Domestic market share, Oct",
+          "v": "1% (Reuters)"
+        },
+        {
+          "k": "Share price, 4 Dec close",
+          "v": "₹8.46, down nearly 5% (lower circuit)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Chronicle (PTI)",
+          "url": "https://www.deccanchronicle.com/lifestyle/travel/spicejet-suspends-flights-until-dec-10-seeks-funds-from-investors-2010881",
+          "primary": true
+        },
+        {
+          "name": "The Express Tribune (Reuters)",
+          "url": "https://tribune.com.pk/story/2643980/indias-spicejet-suspends-scheduled-flights"
+        },
+        {
+          "name": "Oneindia",
+          "url": "https://www.oneindia.com/india/spicejet-suspends-regular-flights-from-dec-5-to-10-amid-financial-crisis-months-after-taking-bookin-8279829.html"
+        }
+      ],
+      "differs": "PTI and Reuters say SpiceJet flew two scheduled flights on Friday 4 December (Delhi–Dharamsala per PTI); earlier on 4 December PTI and Business Today reported no scheduled flights had taken off that morning.",
+      "added": "2026-12-05"
+    },
+    {
+      "date": "2026-12-05",
+      "dateLabel": "5 Dec 2026",
+      "phase": "travel",
+      "title": "SpiceJet's board approves its overdue 2025–26 results; auditor declines to give an opinion",
+      "summary": "SpiceJet's board approved its audited results for the January–March quarter and the year to 31 March 2026 at a meeting on 5 December that ran late into the night, according to summaries of its stock-exchange filing. The auditor issued a 'disclaimer of opinion', meaning it could not say whether the accounts give a true picture. It pointed to serious doubt over whether SpiceJet can keep operating (a 'going concern' doubt), which depends on plans including the up to ₹5,500 crore fundraise its board approved in November. The auditor also said the value of leased aircraft and of its SpiceXpress cargo unit had not been tested for impairment. Q4 revenue was about ₹1,362 crore. PTI, which reported the filing, said SpiceJet posted a standalone net loss of ₹1,842.76 crore for 2025–26, against a profit of ₹58 crore a year earlier, and a loss of ₹704.61 crore in the January–March quarter. It said current liabilities exceed current assets by more than ₹5,006 crore.",
+      "status": "Reported (PTI and summaries of SpiceJet's BSE filing)",
+      "numbers": [
+        {
+          "k": "Auditor's opinion",
+          "v": "Disclaimer (going-concern doubt)"
+        },
+        {
+          "k": "Q4 revenue (Jan–Mar 2026)",
+          "v": "≈ ₹1,362 crore"
+        },
+        {
+          "k": "FY26 standalone net loss",
+          "v": "₹1,842.76 crore (PTI)"
+        },
+        {
+          "k": "Q4 net loss",
+          "v": "₹704.61 crore (PTI)"
+        }
+      ],
+      "differs": "Tulsian put the Q4 standalone net loss at about ₹698 crore; PTI and Perivis give about ₹705 crore. Tulsian says the disclaimer covers both standalone and consolidated results, Multibagg says standalone only.",
+      "sources": [
+        {
+          "name": "Tulsian (BSE filing summary)",
+          "url": "https://news.tulsian.ai/news/company-results/spicejet-fy26-net-loss-18-4b-auditor-disclaimer.html",
+          "primary": true
+        },
+        {
+          "name": "PTI via The Tribune",
+          "url": "https://www.tribuneindia.com/news/business/spicejet-posts-rs-705-crore-march-quarter-loss-auditor-flags-doubts-over-its-ability-to-continue"
+        },
+        {
+          "name": "Perivis (BSE filing summary)",
+          "url": "https://blog.perivis.com/2026/12/05/spicejet-fy26-results-and-board-meeting-highlights/"
+        },
+        {
+          "name": "Multibagg",
+          "url": "https://www.multibagg.ai/market-pulse/articles/spicejet-fy26-results-audit-disclaimer-cmxaytedn001f2rpnwaffnd8d"
+        }
+      ],
+      "added": "2026-12-06"
+    },
+    {
+      "date": "2026-12-07",
+      "dateLabel": "7 Dec 2026",
+      "phase": "market",
+      "title": "SpiceJet shares fall 5% to their daily limit after the auditor's warning",
+      "summary": "SpiceJet's shares fell 5% to ₹8.04, the lowest they were allowed to fall in a day (the 'lower circuit'), on Monday 7 December, IANS and the Free Press Journal report. It was the first trading day after the airline published its 2025–26 results, which showed a loss of about ₹1,810 crore for the group, and its auditor's 'disclaimer of opinion'. The shares are down about 73% this year. Monday was also the BSE's deadline for its overdue results; the March quarter results are out, but no report seen so far says the June quarter results have been filed.",
+      "status": "Market data",
+      "numbers": [
+        {
+          "k": "Share price",
+          "v": "₹8.04"
+        },
+        {
+          "k": "Day's fall",
+          "v": "5%"
+        },
+        {
+          "k": "FY26 loss (group)",
+          "v": "≈₹1,810 crore"
+        }
+      ],
+      "sources": [
+        {
+          "name": "IANS via Social News XYZ",
+          "url": "https://www.socialnews.xyz/2026/12/07/spicejet-hits-lower-circuit-after-fy26-loss-auditor-flags-survival-concerns/",
+          "primary": true
+        },
+        {
+          "name": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/business/spicejet-shares-plunge-73-in-2026-1810-crore-annual-loss-auditor-warning-rattle-investors"
+        }
+      ],
+      "differs": "Headlines give the yearly loss as ₹1,843 crore (SpiceJet alone, Business Standard) or ₹1,810 crore (the group including subsidiaries); both figures are in the filing.",
+      "added": "2026-12-07"
+    },
+    {
+      "date": "2026-12-07",
+      "dateLabel": "7 Dec 2026",
+      "phase": "market",
+      "title": "SpiceJet's auditor resigns, citing delays in getting information",
+      "summary": "SpiceJet's statutory auditor, Kalyaniwalla & Mistry, resigned, the airline disclosed on 7 December. The auditor's letter, dated 5 December and accepted by the board that day, cites \"recurring and significant delays in receipt of information, explanations and supporting documentation\" and a \"persistent inability to obtain sufficient appropriate audit evidence,\" per Business Standard and The Daily Guardian. SpiceJet said it is in talks with an accountancy firm to appoint a new auditor.",
+      "status": "Confirmed · SpiceJet stock exchange filing (via Business Standard)",
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/industry/aviation/resigned-after-persistent-delays-in-getting-info-from-spicejet-auditor-126120701081_1.html",
+          "primary": true
+        },
+        {
+          "name": "The Daily Guardian",
+          "url": "https://thedailyguardian.com/national/spicejet-crisis-deepens-auditor-resigns-after-flagging-unverifiable-transactions-781624/"
+        }
+      ],
+      "key": true,
+      "added": "2026-12-09"
+    },
+    {
+      "date": "2026-12-08",
+      "dateLabel": "8 Dec 2026",
+      "phase": "policy",
+      "title": "Government gives SpiceJet until 10 December to restructure and sets up a refund cell",
+      "summary": "Civil Aviation Minister Ram Mohan Naidu said the government has given SpiceJet until 10 December to reorganise. \"We have given SpiceJet some time, as requested, to reorganise and revamp amid financial stress,\" he said, adding: \"Protecting passenger interest is our priority.\" The ministry is setting up a special cell to handle cancellations and refunds, per Nation Press and the Free Press Journal. SpiceJet told the stock exchange its problems are \"primarily attributable to its prevailing financial constraints\", per IANS, and its shares fell about 5%. It aims to raise about ₹250 crore from a prospective investor by the end of the week, per the Economic Times (via NewsBytes) and Nation Press.",
+      "status": "Stated · Civil aviation minister; Stated · SpiceJet; Reported · Economic Times, Nation Press",
+      "numbers": [
+        {
+          "k": "Restructuring deadline",
+          "v": "10 Dec"
+        },
+        {
+          "k": "Funds sought this week",
+          "v": "≈ ₹250 crore"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Nation Press",
+          "url": "https://www.nationpress.com/national/spicejet-gets-dec-10-deadline-to-restructure",
+          "primary": true
+        },
+        {
+          "name": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/business/spicejet-gets-until-december-10-to-revamp-operations-ministry-sets-up-refund-cell"
+        },
+        {
+          "name": "IANS (via SocialNews)",
+          "url": "https://www.socialnews.xyz/2026/12/08/spicejet-blames-financial-constraints-for-operational-issues-shares-slip-5-pc/"
+        },
+        {
+          "name": "NewsBytes (citing Economic Times)",
+          "url": "https://www.newsbytesapp.com/news/business/spicejet-seeks-around-250cr-funding-amid-financial-challenges/story"
+        }
+      ],
+      "key": true,
+      "added": "2026-12-09"
+    },
+    {
+      "date": "2026-12-09",
+      "dateLabel": "9 Dec 2026",
+      "phase": "market",
+      "title": "Staff dues of about ₹450 crore reported; shares rise 5% after the minister's comments",
+      "summary": "SpiceJet owes its staff nearly ₹450 crore, including more than six months of unpaid salaries, 21 months of tax deducted from pay (TDS) that has not been paid to the government, and 14 months of provident fund (retirement savings) contributions, Business Standard reports, citing the Hindustan Times; The Pioneer reports the same estimate, citing Times Now and sources familiar with the matter. SpiceJet did not respond to Business Standard. Some employees told Business Standard they are borrowing money or taking other work, and several pilots have left in recent months. SpiceJet's audited 2025–26 results disclose delays in depositing TDS, and the company says it has received notices from regulators and is fixing the lapses, per Business Standard. Separately, SpiceJet's shares rose 5% to ₹8.02 at their highest on 9 December, ending four days of falls, after Civil Aviation Minister Ram Mohan Naidu said the government was giving the airline time to reorganise, per Business Today and IIFL.",
+      "status": "Reported · Hindustan Times, Times Now (via Business Standard, The Pioneer); Market data · BSE (via Business Today, IIFL)",
+      "numbers": [
+        {
+          "k": "Staff dues",
+          "v": "≈ ₹450 crore (reported)"
+        },
+        {
+          "k": "Unpaid salaries",
+          "v": "6+ months (reported)"
+        },
+        {
+          "k": "Day's high",
+          "v": "₹8.02 (+5%)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/amp/india-news/spicejet-faces-450-cr-in-staff-dues-as-financial-troubles-deepen-report-126120900308_1.html",
+          "primary": true
+        },
+        {
+          "name": "The Pioneer",
+          "url": "https://dailypioneer.com/india/spicejet-employee-dues-estimated-at-rs-450-crore-pf-pending-for-14-months-says-report"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/amp/companies/news/spicejet-employees-borrow-money-seek-alternative-jobs-amid-salary-delays-126120901201_1.html"
+        },
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/stocks/story/spicejet-shares-snap-4-session-losing-streak-climb-5-heres-why-572126-2026-12-09"
+        },
+        {
+          "name": "IIFL",
+          "url": "https://www.indiainfoline.com/news/companies/spicejet-share-price-rises-5-after-government-signals-more-time-for-airline-to-stabilise-operations"
+        }
+      ],
+      "differs": "The Pioneer (citing Times Now) puts unpaid salaries at over ₹200 crore of the total; Business Standard does not give a salary figure.",
+      "added": "2026-12-10"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "10 Dec 2026",
+      "phase": "market",
+      "key": true,
+      "title": "BSE suspends trading in SpiceJet shares over unfiled results; SpiceJet appeals",
+      "summary": "The BSE suspended trading in SpiceJet's shares from Thursday 10 December because the airline has not filed its results for the March and June 2026 quarters, Business Standard and NewsBytes report. Seven other companies were suspended for the same reason, per NewsBytes. SpiceJet said it has challenged the suspension at the Securities Appellate Tribunal (SAT), which will hear the case on Friday 11 December. It said: \"In parallel, SpiceJet is expediting the process of appointing a new statutory auditor,\" and that it is working to file its pending results \"very soon\", per Business Standard. While the suspension lasts, shares held by the promoters (the controlling shareholders) are frozen. Public shareholders held 75.81% of the company as of the March quarter. For ordinary shareholders, a suspension means the shares cannot be bought or sold on the BSE.",
+      "status": "Confirmed · BSE (via Business Standard, NewsBytes); Stated · SpiceJet",
+      "numbers": [
+        {
+          "k": "Quarters not filed",
+          "v": "Mar and Jun 2026"
+        },
+        {
+          "k": "Public shareholding",
+          "v": "75.81%"
+        },
+        {
+          "k": "Market value, 9 Dec close",
+          "v": "₹1,222 crore"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/markets/news/spicejet-shares-suspended-from-trading-on-bse-for-non-compliance-126121000196_1.html",
+          "primary": true
+        },
+        {
+          "name": "NewsBytes",
+          "url": "https://www.newsbytesapp.com/news/business/spicejet-shares-suspended-from-trading-on-bse-over-non-compliance/story"
+        }
+      ],
+      "added": "2026-12-10"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "10 Dec 2026",
+      "phase": "travel",
+      "title": "SpiceJet extends its pause on scheduled flights to 17 December",
+      "summary": "SpiceJet has extended the suspension of its scheduled flights until 17 December, The Statesman and Live From A Lounge reported on 10 December. It had earlier said it would restart scheduled flights on 11 December with a smaller schedule. Charter flights continue, per Live From A Lounge. Sources told The Statesman the airline is waiting for funds. For passengers, it means no scheduled SpiceJet flights for about another week.",
+      "status": "Reported",
+      "numbers": [
+        {
+          "k": "Scheduled flights paused until",
+          "v": "17 Dec 2026"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Statesman",
+          "url": "https://www.thestatesman.com/business/spicejet-shares-suspended-on-bse-flight-operations-halted-till-december-17-1503673047.html",
+          "primary": true
+        },
+        {
+          "name": "Live From A Lounge",
+          "url": "https://livefromalounge.com/spicejet-extends-suspension-of-flight-operations-until-december-17-bse-suspends-trading-in-its-shares-as-financial-crisis-deepens/"
+        }
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "date": "2026-12-11",
+      "dateLabel": "11 Dec 2026",
+      "phase": "travel",
+      "title": "Appeals tribunal reserves its order on SpiceJet's plea to lift the BSE trading suspension",
+      "summary": "The Securities Appellate Tribunal heard SpiceJet, the BSE and the market regulator SEBI on Friday and reserved its order, meaning it will rule later, per IANS (via Punjab Kesari and Social News XYZ). SpiceJet asked for trading in its shares to restart and for time until 31 December to fix its compliance gaps, including appointing a new auditor. It said the suspension hurt nearly 4.5 lakh shareholders and its ability to raise money, and that it was not given a hearing. The BSE said SpiceJet had admitted several listing rule breaches and had not filed required disclosures, including its annual report. SEBI opposed the plea, saying investors need timely financial reports and that SpiceJet had been without a chief financial officer for nearly six months. The Week reported that more than 4.3 lakh small investors cannot buy or sell the shares while the suspension lasts.",
+      "status": "Filed · not ruled on",
+      "differs": "IANS gives the number of shareholders affected as \"nearly 4.5 lakh\"; The Week says more than 4.3 lakh small retail investors.",
+      "sources": [
+        {
+          "name": "Punjab Kesari (IANS)",
+          "url": "https://english.punjabkesari.com/business/why-kill-the-airline-spicejet-urges-sat-to-lift-trading-suspension",
+          "primary": true
+        },
+        {
+          "name": "Social News XYZ (IANS)",
+          "url": "https://www.socialnews.xyz/2026/12/11/why-kill-the-airline-spicejet-urges-sat-to-lift-trading-suspension"
+        },
+        {
+          "name": "The Week",
+          "url": "https://www.theweek.in/news/biz-tech/2026/12/10/spicejet-sat-appeal-bse-suspension.html"
+        }
+      ],
+      "added": "2026-12-11"
     }
-   ],
-   "added": "2026-11-14"
-  },
-  {
-   "date": "2026-07-13",
-   "dateLabel": "13 Jul",
-   "phase": "travel",
-   "title": "Lessors move to take back four grounded jets",
-   "summary": "The DGCA publishes notices to remove four grounded Boeing 737 MAX planes from SpiceJet's records after the companies that lease them asked for them back on 9 July. The planes had been idle for over a year.",
-   "status": "Reported",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "InsideFlyer",
-     "url": "https://www.insideflyer.com/posts/spicejet-cancellations-remained-above-20-in-september/",
-     "primary": true
-    }
-   ],
-   "added": "2026-11-14"
-  },
-  {
-   "date": "2026-08-31",
-   "dateLabel": "August 2026",
-   "phase": "travel",
-   "title": "One in five flights cancelled",
-   "summary": "DGCA data shows SpiceJet cancelled 20.92% of its scheduled flights in August, against an industry average of 1.04%.",
-   "status": "Official data · DGCA",
-   "numbers": [
-    {
-     "k": "Cancelled",
-     "v": "20.92%"
-    }
-   ],
-   "sources": [
-    {
-     "name": "InsideFlyer",
-     "url": "https://www.insideflyer.com/posts/spicejet-cancellations-remained-above-20-in-september/",
-     "primary": true
-    },
-    {
-     "name": "Live From A Lounge",
-     "url": "https://livefromalounge.com/?p=45395"
-    }
-   ],
-   "added": "2026-11-14",
-   "key": true
-  },
-  {
-   "date": "2026-09-22",
-   "dateLabel": "22 Sep",
-   "phase": "travel",
-   "title": "Minister: regulator reviewing SpiceJet",
-   "summary": "Civil Aviation Minister K. Rammohan Naidu says the DGCA is carrying out an operational and financial review of SpiceJet, with safety and passenger disruption as priorities.",
-   "status": "Stated · Civil Aviation Minister",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "InsideFlyer",
-     "url": "https://www.insideflyer.com/posts/spicejet-cancellations-remained-above-20-in-september/",
-     "primary": true
-    },
-    {
-     "name": "Mint",
-     "url": "https://www.tradingview.com/news/moodys:565f58065430e:0-spicejet-is-running-late-on-three-fronts-flights-supplier-payments-salaries/"
-    }
-   ],
-   "added": "2026-11-14"
-  },
-  {
-   "date": "2026-09-30",
-   "dateLabel": "September 2026",
-   "phase": "travel",
-   "title": "Market share falls to 0.6%",
-   "summary": "In September, SpiceJet cancels 20.29% of flights and only 16.6% are on time at 10 major airports. Nearly two in five flights are delayed by more than two hours. Its domestic market share falls to 0.6%, below the regional airline Star Air.",
-   "status": "Official data · DGCA",
-   "numbers": [
-    {
-     "k": "Cancelled",
-     "v": "20.29%"
-    },
-    {
-     "k": "Market share",
-     "v": "0.6%"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Mint",
-     "url": "https://www.tradingview.com/news/moodys:565f58065430e:0-spicejet-is-running-late-on-three-fronts-flights-supplier-payments-salaries/",
-     "primary": true
-    },
-    {
-     "name": "The Week",
-     "url": "https://www.theweek.in/news/biz-tech/2026/11/13/spicejet-dubai-unpaid-dues.html"
-    }
-   ],
-   "added": "2026-11-14",
-   "key": true,
-   "differs": "Mint reports about 73,000 passengers in September; The Week reports 7.3 lakh (730,000)."
-  },
-  {
-   "date": "2026-10-30",
-   "dateLabel": "30 Oct",
-   "phase": "travel",
-   "title": "Filing shows small suppliers waiting to be paid",
-   "summary": "In a half-yearly filing, SpiceJet reports that ₹63 crore of the ₹123 crore it owed to small businesses between April and September was unpaid for more than 45 days. The airline gave \"invoice received late\" as the reason for nearly every overdue entry.",
-   "status": "Filed · Corporate affairs ministry",
-   "numbers": [
-    {
-     "k": "Overdue to small suppliers",
-     "v": "₹63 crore"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Mint",
-     "url": "https://www.tradingview.com/news/moodys:565f58065430e:0-spicejet-is-running-late-on-three-fronts-flights-supplier-payments-salaries/",
-     "primary": true
-    }
-   ],
-   "added": "2026-11-14"
-  },
-  {
-   "date": "2026-11-09",
-   "dateLabel": "5–9 Nov",
-   "phase": "travel",
-   "title": "A wave of cancellations",
-   "summary": "Passengers report cancellations on routes including Mumbai–Bengaluru and Delhi–Pune. SpiceJet is reported to be cancelling 15 to 20 of about 65 daily flights, with delays of three to five hours.",
-   "status": "Reported",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "Free Press Journal",
-     "url": "https://www.freepressjournal.in/business/spicejet-crisis-deepens-20-daily-flight-cancellations-as-fleet-shrinks-to-just-12-aircraft-amid-mounting-dues",
-     "primary": true
-    },
-    {
-     "name": "The Week",
-     "url": "https://www.theweek.in/news/biz-tech/2026/11/13/spicejet-dubai-unpaid-dues.html"
-    }
-   ],
-   "added": "2026-11-14",
-   "differs": "The Week reports that nearly a third of daily flights were cancelled in recent days."
-  },
-  {
-   "date": "2026-11-12",
-   "dateLabel": "12 Nov",
-   "phase": "travel",
-   "title": "Nine of 12 planes flying; staff say salaries are late",
-   "summary": "Mint reports that only nine of SpiceJet's 12 aircraft are flying, with three grounded because the airline is struggling to pay lessors. Two employees tell Mint that salaries are delayed, some by more than four months; Mint says it could not verify this. SpiceJet has not commented.",
-   "status": "Reported",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "Mint",
-     "url": "https://www.tradingview.com/news/moodys:565f58065430e:0-spicejet-is-running-late-on-three-fronts-flights-supplier-payments-salaries/",
-     "primary": true
-    },
-    {
-     "name": "Free Press Journal",
-     "url": "https://www.freepressjournal.in/business/spicejet-crisis-2026-reports-claim-unpaid-salaries-grounded-aircraft-widespread-flight-disruptions"
-    }
-   ],
-   "added": "2026-11-14",
-   "differs": "Free Press Journal, citing sources, reports that salaries have been unpaid since June 2026."
-  },
-  {
-   "date": "2026-11-12",
-   "dateLabel": "12 Nov (Thursday)",
-   "phase": "travel",
-   "title": "Dubai flights cancelled over unpaid dues",
-   "summary": "Reports say SpiceJet passengers in Dubai were refused check-in over unpaid dues, reported at ₹36 crore, and four SpiceJet flights from Dubai were cancelled. SpiceJet says it has \"adequate bank guarantee cover in place\" and is in talks with Dubai authorities.",
-   "status": "Reported · SpiceJet responds",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "The Week",
-     "url": "https://www.theweek.in/news/biz-tech/2026/11/13/spicejet-dubai-unpaid-dues.html",
-     "primary": true
-    }
-   ],
-   "added": "2026-11-14"
-  },
-  {
-   "date": "2026-11-13",
-   "dateLabel": "13 Nov",
-   "phase": "travel",
-   "title": "Board to consider raising money",
-   "summary": "SpiceJet tells the stock exchanges that its board will meet on 18 November to consider raising fresh capital through shares, preference shares, debt or a share sale to institutional investors.",
-   "status": "Confirmed · SpiceJet filing",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "The Week",
-     "url": "https://www.theweek.in/news/biz-tech/2026/11/13/spicejet-dubai-unpaid-dues.html",
-     "primary": true
-    }
-   ],
-   "added": "2026-11-14",
-   "key": true
-  },
-  {
-   "date": "2026-11-13",
-   "dateLabel": "13 Nov",
-   "phase": "travel",
-   "title": "Stock exchange warns of a trading halt; SpiceJet promises results by 7 December",
-   "summary": "The BSE (Bombay Stock Exchange) says in a notice issued on Monday that it will suspend trading in SpiceJet shares from 10 December, because the airline has not filed its results for the March and June 2026 quarters. The suspension will not happen if SpiceJet meets the listing rules by 7 December. On Friday SpiceJet says it will publish the overdue results by that deadline. A spokesperson tells Reuters: \"The completion of audit has taken longer time and hence caused delay in filing of results.\" SpiceJet's last results, published in February, covered October to December 2025.",
-   "status": "Confirmed · BSE notice, SpiceJet statement",
-   "numbers": [
-    {
-     "k": "Deadline to file",
-     "v": "7 Dec"
-    },
-    {
-     "k": "Suspension from",
-     "v": "10 Dec"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Business Standard (Reuters)",
-     "url": "https://www.business-standard.com/companies/news/spicejet-to-file-overdue-financial-results-after-bse-warns-of-suspension-126111300636_1.html",
-     "primary": true
-    },
-    {
-     "name": "Daily Excelsior (UNI)",
-     "url": "https://www.dailyexcelsior.com/spicejet-must-file-pending-financial-results-by-dec-7-gets-bse-warning"
-    }
-   ],
-   "added": "2026-11-15"
-  },
-  {
-   "date": "2026-11-17",
-   "dateLabel": "17–18 Nov",
-   "phase": "travel",
-   "title": "No SpiceJet departures from Mumbai for more than 12 hours",
-   "summary": "No SpiceJet flight left Mumbai airport from 7 pm on Tuesday, and the halt was still going on more than 12 hours later, according to Aviation Jeta, Amar Ujala and Dynamite News. Hundreds of passengers, on domestic and international routes, were stuck overnight, and some protested at the airline's counter. Aviation Jeta, citing airport sources, says 12 scheduled departures from Mumbai had been cancelled by Tuesday. SpiceJet had not issued a statement or given a reason by Wednesday morning. Passengers say they were not told about the delays or new departure times.",
-   "status": "Reported",
-   "differs": "Only Aviation Jeta gives a number of cancelled flights (12, from airport sources); the other reports say only 'hundreds' of passengers were affected.",
-   "numbers": [
-    {
-     "k": "Departures halted from",
-     "v": "7 pm, 17 Nov"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Aviation Jeta",
-     "url": "https://aviationjeta.com/mumbai-airport-news-no-spicejet-departures-for-12-hours-hundreds-stranded/",
-     "primary": true
-    },
-    {
-     "name": "Amar Ujala (Hindi)",
-     "url": "https://www.amarujala.com/india-news/spicejet-chaos-hundreds-of-passengers-stranded-overnight-as-no-flights-take-off-mumbai-patna-hindi-updates-2026-11-18"
-    },
-    {
-     "name": "Dynamite News",
-     "url": "https://www.dynamitenews.com/national/spicejet-flight-cancel-hundred-of-passengers-stranded-is-indias-aviation-industry-heading-towards-a-major-crisis"
-    }
-   ],
-   "added": "2026-11-18"
-  },
-  {
-   "date": "2026-11-18",
-   "dateLabel": "18 Nov 2026",
-   "phase": "travel",
-   "key": true,
-   "title": "Board approves raising up to ₹5,500 crore",
-   "summary": "SpiceJet's board approved raising up to ₹5,500 crore, in one or more rounds, through new shares, debt with warrants or other securities, the airline said in an exchange filing reported by Business Today, Angel One and Upstox. Routes could include a share sale to institutions (QIP), a rights issue or a preferential allotment. The board also approved raising the company's authorised share capital, the maximum it can issue, from ₹2,000 crore to ₹7,500 crore. Both need shareholder and regulatory approval. Chairman Ajay Singh said the fundraise is 'an important opportunity to rebuild the airline'. The board was told about talks with possible new investors and asked management to close them quickly; no investors were named. The shares rose 5% to ₹9.97, the daily limit.",
-   "status": "Confirmed · SpiceJet filing",
-   "numbers": [
-    {
-     "k": "Fundraise approved",
-     "v": "up to ₹5,500 crore"
-    },
-    {
-     "k": "Authorised capital",
-     "v": "₹2,000 cr → ₹7,500 cr"
-    },
-    {
-     "k": "Share price",
-     "v": "₹9.97 (+4.95%)"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Business Today",
-     "url": "https://www.businesstoday.in/markets/stocks/story/spicejet-board-approves-rs-5500-crore-fundraise-stock-closes-5-higher-568182-2026-11-18",
-     "primary": true
-    },
-    {
-     "name": "Angel One",
-     "url": "https://www.angelone.in/news/stocks/spicejet-board-approves-fundraising-up-to-5-500-crore-and-authorised-share-capital-increase"
-    },
-    {
-     "name": "Upstox",
-     "url": "https://upstox.com/news/market-news/stocks/spice-jet-board-approves-fundraise-up-to-5-500-crore-shares-rise-5/article-203639/"
-    },
-    {
-     "name": "The Tribune (ANI)",
-     "url": "https://www.tribuneindia.com/news/airline-revival/spicejet-board-approves-plans-to-raise-upto-rs-5500-crore-amid-financial-crisis-flight-disruptions-and-passenger-woes"
-    }
-   ],
-   "added": "2026-11-18"
-  },
-  {
-   "date": "2026-11-19",
-   "dateLabel": "19 Nov 2026",
-   "phase": "travel",
-   "title": "About three in four SpiceJet flights at the top three airports don't operate",
-   "summary": "Of 42 SpiceJet flights scheduled on Thursday at Delhi, Mumbai and Bengaluru, 31 were cancelled or did not operate, about 74%, according to Business Standard's analysis of airport data. Delhi airport posted that 'due to operational challenges being faced by SpiceJet airline, some flights may be impacted'. Business Standard says SpiceJet carried about 73,000 domestic passengers in September, down from about 592,000 in January. SpiceJet and the DGCA did not respond to the paper.",
-   "status": "Reported · Business Standard",
-   "numbers": [
-    {
-     "k": "Flights not operated, 19 Nov",
-     "v": "31 of 42"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Business Standard",
-     "url": "https://www.business-standard.com/industry/aviation/74-spicejet-flights-cancelled-at-top-3-airports-amid-cash-crunch-126111901045_1.html",
-     "primary": true
-    }
-   ],
-   "added": "2026-11-20"
-  },
-  {
-   "date": "2026-11-20",
-   "dateLabel": "20 Nov 2026",
-   "phase": "travel",
-   "key": true,
-   "title": "DGCA issues a show-cause notice; shares hit the lower limit",
-   "summary": "India's aviation regulator, the DGCA, has asked SpiceJet to explain why action should not be taken against it, PTI reports, citing a notice dated 17 November. A show-cause notice is a formal warning that gives a company a chance to respond before any penalty. According to the reports, the notice says SpiceJet 'has failed to submit a credible plan for return to service of the grounded aircraft' and that most of its fleet is grounded. It also cites cancellations, poor on-time performance, not flying its approved schedule, uncertainty over renewing mandatory insurance, and concerns raised by overseas regulators about unpaid service providers. SpiceJet has seven days to reply. Its shares fell 5%, the most allowed in a day, to ₹9.74 on the BSE, per Upstox. SpiceJet had not commented, and the BSE asked it for clarification.",
-   "status": "Reported · PTI",
-   "differs": "Reports based on PTI put SpiceJet's domestic market share at 0.6% in September against 1.2% in August; an earlier Business Standard report compares the September figure with 3.9% in January.",
-   "numbers": [
-    {
-     "k": "Days to reply",
-     "v": "7"
-    },
-    {
-     "k": "Share price, 20 Nov",
-     "v": "₹9.74 (−5%)"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Business Standard (PTI)",
-     "url": "https://www.business-standard.com/amp/industry/aviation/dgca-issues-show-cause-notice-to-spicejet-over-flight-cancellations-delays-126112000561_1.html",
-     "primary": true
-    },
-    {
-     "name": "Upstox",
-     "url": "https://upstox.com/news/market-news/stocks/spice-jet-shares-hit-5-lower-circuit-as-dgca-issues-show-cause-notice-on-flight-cancellations-violations/article-203781/"
-    }
-   ],
-   "added": "2026-11-20"
-  },
-  {
-   "date": "2026-11-22",
-   "dateLabel": "21–22 Nov 2026",
-   "phase": "policy",
-   "title": "SpiceJet reported to be flying 10–15 flights a day, while tickets stay on sale for cancelled routes",
-   "summary": "SpiceJet is flying about 10–15 flights a day, against about 66 a day in its winter schedule, the Free Press Journal reports. At least eight Delhi–Mumbai flights each way were cancelled from 19 to 21 November, and a Mumbai–Dubai flight that had not flown for about a week was still on sale, it says. Passengers quoted by the paper say refunds have not arrived 20 days after cancellation; DGCA rules require card refunds within seven days. More than 7,000 complaints are on the government's AirSewa portal, PTI reports, per Millennium Post. SpiceJet has not commented on the ticket sales. No public reply to the DGCA's show-cause notice had been reported by 23 November.",
-   "status": "Reported · Free Press Journal, Millennium Post (PTI); passenger claims are allegations",
-   "numbers": [
-    {
-     "k": "Flights a day",
-     "v": "≈ 10–15 of ≈ 66 scheduled (reported)"
-    },
-    {
-     "k": "AirSewa complaints",
-     "v": "7,000+ (PTI)"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Free Press Journal",
-     "url": "https://www.freepressjournal.in/india/spicejet-continues-selling-tickets-on-routes-it-cannot-operate-amid-cash-crunch-passengers-stranded",
-     "primary": true
-    },
-    {
-     "name": "Millennium Post",
-     "url": "https://www.millenniumpost.in/big-stories/spicejet-takes-off-with-tickets-not-flights-passengers-allege-refunds-remain-stuck-684130"
-    },
-    {
-     "name": "TravelersToday",
-     "url": "https://www.travelerstoday.com/articles/61380/20261123/spicejet-passengers-face-mass-cancellations-indias-regulator-demands-answers-what-refund-rules.htm"
-    }
-   ],
-   "added": "2026-11-24"
-  },
-  {
-   "date": "2026-11-24",
-   "dateLabel": "23–26 Nov 2026",
-   "phase": "policy",
-   "title": "SpiceJet reported to be down to six aircraft and just over 20 flights a day",
-   "summary": "SpiceJet is flying six aircraft, two Q400 turboprops and four Boeing 737s, and just over 20 flights a day, BusinessLine reports, citing sources. Its main routes are Delhi–Mumbai, Delhi–Srinagar, Delhi–Dharamshala and Patna–Darbhanga, per Live New Age. Promoter Ajay Singh met civil aviation ministry officials, BusinessLine says. The airline is reported to be paying airports and fuel suppliers in cash upfront. The government's AirSewa portal listed 8,671 complaints against SpiceJet as of 22 November, up from 7,674 on 19 November. The pilots' union ALPA India has raised safety concerns linked to delayed salaries. SpiceJet has not publicly commented on the fleet figure.",
-   "status": "Reported · BusinessLine, NewsBytes, Live New Age",
-   "differs": "The Free Press Journal reported 10–15 flights a day on 21–22 November; BusinessLine and NewsBytes report just over 20.",
-   "numbers": [
-    {
-     "k": "Aircraft flying",
-     "v": "6 (reported)"
-    },
-    {
-     "k": "Flights a day",
-     "v": "just over 20 (reported)"
-    },
-    {
-     "k": "AirSewa complaints",
-     "v": "8,671 (to 22 Nov)"
-    }
-   ],
-   "sources": [
-    {
-     "name": "BusinessLine (via TradingView)",
-     "url": "https://www.tradingview.com/news/moodys:8dc8737c761fa:0-spicejet-operations-shrink-to-six-aircraft-just-over-20-daily-flights/",
-     "primary": true
-    },
-    {
-     "name": "NewsBytes",
-     "url": "https://newsbytesapp.com/news/business/spicejet-down-to-6-planes-amid-dgca-demands-for-answers/tldr"
-    },
-    {
-     "name": "Live New Age",
-     "url": "https://livenewage.com/spicejet-struggles-amid-financial-crunch-daily-services-limited-to-just-over-20-3g6k"
-    }
-   ],
-   "added": "2026-11-26"
-  },
-  {
-   "date": "2026-11-30",
-   "dateLabel": "30 Nov–1 Dec 2026",
-   "phase": "policy",
-   "key": true,
-   "title": "DGCA cuts SpiceJet to 20 flights a day, down from 66",
-   "summary": "India's aviation regulator, the DGCA, has cut the number of daily flights SpiceJet may operate from 66 to 20, a fall of nearly 70%, CNBC-TV18 and the Free Press Journal report, citing sources and an order dated 30 November. SpiceJet replied to the regulator's show-cause notice on 27 November, but the DGCA found the reply inadequate, the reports say. SpiceJet flew between 12 and 22 flights a day from 26 to 30 November, with six aircraft, per CNBC-TV18. The DGCA will review the airline every 15 days and restore flights only if it runs its schedule reliably and brings more aircraft back into service, the Free Press Journal says. The cap is meant to stop SpiceJet selling tickets for flights it cannot fly. Business Today reports the airline must file a revised winter schedule, give full refunds, and may face a further cut to fewer than 15 flights a day. Neither the DGCA nor SpiceJet had commented publicly in the reports. For passengers, it means fewer SpiceJet flights; anyone holding a ticket should check that the flight is still running.",
-   "status": "Reported · CNBC-TV18, Free Press Journal (sources)",
-   "numbers": [
-    {
-     "k": "Daily flights allowed",
-     "v": "66 → 20 (reported)"
-    },
-    {
-     "k": "Flights flown, 26–30 Nov",
-     "v": "22, 17, 12, 13, 18 (CNBC-TV18)"
-    },
-    {
-     "k": "Review",
-     "v": "every 15 days"
-    }
-   ],
-   "differs": "CNBC-TV18 and the Free Press Journal say the DGCA issued the order; Business Today, citing official sources, attributes the cut to the government and says a further cut to fewer than 15 daily flights is being considered. Business Today also says nearly 70% of SpiceJet's flights were cancelled in the past 10 days.",
-   "sources": [
-    {
-     "name": "CNBC-TV18 (via TradingView)",
-     "url": "https://www.tradingview.com/news/cnbctv:7c4a3255e094b:0/",
-     "primary": true
-    },
-    {
-     "name": "Free Press Journal",
-     "url": "https://www.freepressjournal.in/mumbai/dgca-slashes-spicejets-daily-schedule-to-20-flights-amid-operational-crisis-fortnightly-reviews-ordered"
-    },
-    {
-     "name": "Business Today",
-     "url": "https://www.businesstoday.in/latest/corporate/story/spicejets-daily-flights-may-be-cut-from-66-to-fewer-than-15-570571-2026-12-01"
-    }
-   ],
-   "added": "2026-12-02"
-  },
-  {
-   "date": "2026-12-01",
-   "dateLabel": "1 Dec",
-   "phase": "policy",
-   "title": "Delhi Airport warns of SpiceJet cancellations",
-   "summary": "Delhi Airport said in a post on X on 1 December that some SpiceJet flights had been cancelled because of \"operational challenges\", IANS reports. It asked passengers to contact SpiceJet directly for the latest information. The advisory did not say how many flights or which routes were affected. One passenger told IANS his 5:40 am Delhi–Mumbai flight that day was cancelled. SpiceJet had not commented in the report.",
-   "status": "Stated · Delhi Airport",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "IANS via Punjab Kesari",
-     "url": "https://english.punjabkesari.com/business/delhi-airport-flags-spicejet-flight-cancellations-asks-flyers-to-check-status",
-     "primary": true
-    },
-    {
-     "name": "IANS via Social News XYZ",
-     "url": "https://www.socialnews.xyz/2026/12/01/delhi-airport-flags-spicejet-flight-cancellations-asks-flyers-to-check-status"
-    }
-   ],
-   "added": "2026-12-01"
-  },
-  {
-   "date": "2026-12-02",
-   "dateLabel": "2 Dec 2026",
-   "phase": "travel",
-   "title": "Government tells SpiceJet to sell tickets only for approved flights; Dubai departures cancelled",
-   "summary": "After a meeting on 30 November between Aviation Minister Ram Mohan Naidu, officials and SpiceJet's management, the government told SpiceJet to sell tickets only for flights in its DGCA-approved schedule and to run them without cancellations, Business Standard reports, citing The Times of India. It also asked the airline to restart Dubai flights immediately. Dubai Airports' departure board showed four SpiceJet flights from Dubai, to Kochi, Ahmedabad, Amritsar and New Delhi, cancelled on 2 December, per Gulf News, and Kochi airport issued a SpiceJet advisory. SpiceJet shares fell 4.92% to ₹8.75 on the BSE on 1 December, per Business Standard. Passengers with SpiceJet bookings should check flight status with the airline before going to the airport.",
-   "status": "Reported",
-   "numbers": [
-    {
-     "k": "SpiceJet share, 1 Dec",
-     "v": "₹8.75 (−4.92%)"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Business Standard",
-     "url": "https://www.business-standard.com/industry/aviation/dgca-asks-spicejet-to-cut-winter-flights-amid-cancellations-safety-vigil-126120200315_1.html",
-     "primary": true
-    },
-    {
-     "name": "Gulf News",
-     "url": "https://gulfnews.com/business/aviation/spicejet-crisis-deepens-indian-airports-issue-travel-alerts-dubai-flights-cancelled-1.500768811"
-    }
-   ],
-   "added": "2026-12-03"
-  },
-  {
-   "date": "2026-12-03",
-   "dateLabel": "3 Dec 2026",
-   "phase": "travel",
-   "key": true,
-   "title": "SpiceJet runs no scheduled flights for more than a day",
-   "summary": "SpiceJet operated no scheduled flights from the afternoon of Wednesday, 2 December, through Thursday, 3 December, Business Standard and the Free Press Journal report, citing aviation industry and airport sources and flight-tracking data. Gulf News reports it flew six flights on 2 December. A source told Reuters the airline would operate no more than two flights on 3 December; one charter flight, Delhi–Udaipur–Patna–Delhi, was expected, but Business Standard could not confirm it flew. At Mumbai airport the SpiceJet counter told passengers \"all flights are cancelled\", and Business Standard reports staff had allegedly stopped coming to work over unpaid salaries. Business Standard says SpiceJet owes money to aircraft lessors, airports, oil companies and other suppliers, and that none of the ₹5,500 crore approved by its board on 18 November had been raised. SpiceJet, the DGCA and the aviation ministry had not commented. The Free Press Journal reports SpiceJet's board will meet on 5 December to consider its audited results for 2025–26. Passengers holding SpiceJet tickets should contact the airline before travelling and can ask for a refund for a cancelled flight.",
-   "status": "Reported",
-   "numbers": [
-    {
-     "k": "Scheduled flights, 3 Dec",
-     "v": "0 (reported)"
-    },
-    {
-     "k": "Flights, 2 Dec",
-     "v": "6 (Gulf News)"
-    },
-    {
-     "k": "Allowed by DGCA",
-     "v": "20 a day"
-    }
-   ],
-   "differs": "Business Standard says the last scheduled flight left around 5 pm on 2 December; the Free Press Journal says around 3 pm. Reuters, citing a source, said SpiceJet would fly no more than two flights on 3 December.",
-   "sources": [
-    {
-     "name": "Business Standard",
-     "url": "https://www.business-standard.com/companies/news/spicejet-operates-no-scheduled-flights-on-thursday-as-financial-woes-deepen-126120301293_1.html",
-     "primary": true
-    },
-    {
-     "name": "Free Press Journal",
-     "url": "https://www.freepressjournal.in/business/spicejet-operations-near-halt-as-airline-operates-zero-scheduled-flights-for-over-26-hours-amid-cash-crisis"
-    },
-    {
-     "name": "Gulf News",
-     "url": "https://gulfnews.com/business/aviation/spicejet-operates-zero-flights-as-cash-crisis-deepens-reports-1.500770535"
-    },
-    {
-     "name": "Reuters via ThePrint",
-     "url": "https://theprint.in/world/indias-spicejet-to-operate-no-more-than-two-flights-on-thursday-source-says/3117091/"
-    }
-   ],
-   "added": "2026-12-04"
-  },
-  {
-   "date": "2026-12-04",
-   "dateLabel": "4 Dec 2026",
-   "phase": "travel",
-   "title": "No scheduled SpiceJet flights take off on Friday morning; tickets still on sale",
-   "summary": "No scheduled SpiceJet flight took off on the morning of Friday, 4 December, PTI reports, citing sources who said the airline could not make required payments. Business Today reports SpiceJet flew no flights that day although its website listed seven, and that it kept taking bookings on major routes. Delhi airport's operator posted on X: \"due to operational challenges being faced by SpiceJet Airlines, some flights have been cancelled\", including flights to Kolkata and Leh per the airport's website. SpiceJet's shares fell nearly 5% to ₹8.46 in morning trade on the BSE, PTI reports. SpiceJet has not commented on the cancellations; on 2 December it said it was in regular contact with the DGCA. Business Today reports the DGCA has asked the airline for a weekly report. Under DGCA rules, passengers on a cancelled flight can ask for a full refund, due within seven working days for card or UPI payments, or for a seat on another flight.",
-   "status": "Reported",
-   "numbers": [
-    {
-     "k": "Flights listed, 4 Dec",
-     "v": "7 (Business Today)"
-    },
-    {
-     "k": "Flown, 4 Dec",
-     "v": "0 scheduled (reported)"
-    },
-    {
-     "k": "Share price",
-     "v": "₹8.46, down nearly 5% (morning)"
-    }
-   ],
-   "sources": [
-    {
-     "name": "The Tribune (PTI)",
-     "url": "https://www.tribuneindia.com/news/business/spicejets-scheduled-flight-operations-remain-uncertain",
-     "primary": true
-    },
-    {
-     "name": "Business Today",
-     "url": "https://www.businesstoday.in/latest/corporate/story/grounded-and-stranded-spicejet-flies-nowhere-yet-keeps-selling-tickets-leaving-passengers-in-the-dark-571217-2026-12-04"
-    }
-   ],
-   "added": "2026-12-04"
-  },
-  {
-   "date": "2026-12-04",
-   "dateLabel": "4 Dec 2026",
-   "phase": "travel",
-   "key": true,
-   "title": "SpiceJet pauses all scheduled flights from 5 to 10 December; plans to restart on 11 December",
-   "summary": "SpiceJet said on Friday evening it will suspend its scheduled flights from 5 to 10 December and restart on 11 December on a revised schedule, adding flights step by step. It said it had asked the government for permission to pause, to \"regroup, realign its operations\", and that it will keep flying charter flights. The airline said it is \"actively engaged with potential investors\" and blamed the West Asia crisis, which it said has more than doubled jet fuel costs. PTI, citing sources, reports SpiceJet flew two scheduled flights on Friday, both Delhi–Dharamsala, and about six aircraft are operational. Reuters reports its domestic market share fell to 1% in October from nearly 15% in 2019, and that a British court has ruled for four units of lessor ICBC Leasing in a dispute over more than $114 million in unpaid rent and dues on seven Boeing jets. None of the up to ₹5,500 crore approved by its board on 18 November has been raised so far, according to Reuters. Passengers booked for 5–10 December should check with the airline; under DGCA rules a cancelled flight entitles you to a full refund or another flight.",
-   "status": "Confirmed · SpiceJet",
-   "numbers": [
-    {
-     "k": "Scheduled flights paused",
-     "v": "5–10 Dec"
-    },
-    {
-     "k": "Planned restart",
-     "v": "11 Dec, revised schedule"
-    },
-    {
-     "k": "Scheduled flights flown, 4 Dec",
-     "v": "2 (PTI, sources)"
-    },
-    {
-     "k": "Domestic market share, Oct",
-     "v": "1% (Reuters)"
-    },
-    {
-     "k": "Share price, 4 Dec close",
-     "v": "₹8.46, down nearly 5% (lower circuit)"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Deccan Chronicle (PTI)",
-     "url": "https://www.deccanchronicle.com/lifestyle/travel/spicejet-suspends-flights-until-dec-10-seeks-funds-from-investors-2010881",
-     "primary": true
-    },
-    {
-     "name": "The Express Tribune (Reuters)",
-     "url": "https://tribune.com.pk/story/2643980/indias-spicejet-suspends-scheduled-flights"
-    },
-    {
-     "name": "Oneindia",
-     "url": "https://www.oneindia.com/india/spicejet-suspends-regular-flights-from-dec-5-to-10-amid-financial-crisis-months-after-taking-bookin-8279829.html"
-    }
-   ],
-   "differs": "PTI and Reuters say SpiceJet flew two scheduled flights on Friday 4 December (Delhi–Dharamsala per PTI); earlier on 4 December PTI and Business Today reported no scheduled flights had taken off that morning.",
-   "added": "2026-12-05"
-  },
-  {
-   "date": "2026-12-05",
-   "dateLabel": "5 Dec 2026",
-   "phase": "travel",
-   "title": "SpiceJet's board approves its overdue 2025–26 results; auditor declines to give an opinion",
-   "summary": "SpiceJet's board approved its audited results for the January–March quarter and the year to 31 March 2026 at a meeting on 5 December that ran late into the night, according to summaries of its stock-exchange filing. The auditor issued a 'disclaimer of opinion', meaning it could not say whether the accounts give a true picture. It pointed to serious doubt over whether SpiceJet can keep operating (a 'going concern' doubt), which depends on plans including the up to ₹5,500 crore fundraise its board approved in November. The auditor also said the value of leased aircraft and of its SpiceXpress cargo unit had not been tested for impairment. Q4 revenue was about ₹1,362 crore. PTI, which reported the filing, said SpiceJet posted a standalone net loss of ₹1,842.76 crore for 2025–26, against a profit of ₹58 crore a year earlier, and a loss of ₹704.61 crore in the January–March quarter. It said current liabilities exceed current assets by more than ₹5,006 crore.",
-   "status": "Reported (PTI and summaries of SpiceJet's BSE filing)",
-   "numbers": [
-    {
-     "k": "Auditor's opinion",
-     "v": "Disclaimer (going-concern doubt)"
-    },
-    {
-     "k": "Q4 revenue (Jan–Mar 2026)",
-     "v": "≈ ₹1,362 crore"
-    },
-    {
-     "k": "FY26 standalone net loss",
-     "v": "₹1,842.76 crore (PTI)"
-    },
-    {
-     "k": "Q4 net loss",
-     "v": "₹704.61 crore (PTI)"
-    }
-   ],
-   "differs": "Tulsian put the Q4 standalone net loss at about ₹698 crore; PTI and Perivis give about ₹705 crore. Tulsian says the disclaimer covers both standalone and consolidated results, Multibagg says standalone only.",
-   "sources": [
-    {
-     "name": "Tulsian (BSE filing summary)",
-     "url": "https://news.tulsian.ai/news/company-results/spicejet-fy26-net-loss-18-4b-auditor-disclaimer.html",
-     "primary": true
-    },
-    {
-     "name": "PTI via The Tribune",
-     "url": "https://www.tribuneindia.com/news/business/spicejet-posts-rs-705-crore-march-quarter-loss-auditor-flags-doubts-over-its-ability-to-continue"
-    },
-    {
-     "name": "Perivis (BSE filing summary)",
-     "url": "https://blog.perivis.com/2026/12/05/spicejet-fy26-results-and-board-meeting-highlights/"
-    },
-    {
-     "name": "Multibagg",
-     "url": "https://www.multibagg.ai/market-pulse/articles/spicejet-fy26-results-audit-disclaimer-cmxaytedn001f2rpnwaffnd8d"
-    }
-   ],
-   "added": "2026-12-06"
-  },
-  {
-   "date": "2026-12-07",
-   "dateLabel": "7 Dec 2026",
-   "phase": "market",
-   "title": "SpiceJet shares fall 5% to their daily limit after the auditor's warning",
-   "summary": "SpiceJet's shares fell 5% to ₹8.04, the lowest they were allowed to fall in a day (the 'lower circuit'), on Monday 7 December, IANS and the Free Press Journal report. It was the first trading day after the airline published its 2025–26 results, which showed a loss of about ₹1,810 crore for the group, and its auditor's 'disclaimer of opinion'. The shares are down about 73% this year. Monday was also the BSE's deadline for its overdue results; the March quarter results are out, but no report seen so far says the June quarter results have been filed.",
-   "status": "Market data",
-   "numbers": [
-    {
-     "k": "Share price",
-     "v": "₹8.04"
-    },
-    {
-     "k": "Day's fall",
-     "v": "5%"
-    },
-    {
-     "k": "FY26 loss (group)",
-     "v": "≈₹1,810 crore"
-    }
-   ],
-   "sources": [
-    {
-     "name": "IANS via Social News XYZ",
-     "url": "https://www.socialnews.xyz/2026/12/07/spicejet-hits-lower-circuit-after-fy26-loss-auditor-flags-survival-concerns/",
-     "primary": true
-    },
-    {
-     "name": "Free Press Journal",
-     "url": "https://www.freepressjournal.in/business/spicejet-shares-plunge-73-in-2026-1810-crore-annual-loss-auditor-warning-rattle-investors"
-    }
-   ],
-   "differs": "Headlines give the yearly loss as ₹1,843 crore (SpiceJet alone, Business Standard) or ₹1,810 crore (the group including subsidiaries); both figures are in the filing.",
-   "added": "2026-12-07"
-  },
-  {
-   "date": "2026-12-07",
-   "dateLabel": "7 Dec 2026",
-   "phase": "market",
-   "title": "SpiceJet's auditor resigns, citing delays in getting information",
-   "summary": "SpiceJet's statutory auditor, Kalyaniwalla & Mistry, resigned, the airline disclosed on 7 December. The auditor's letter, dated 5 December and accepted by the board that day, cites \"recurring and significant delays in receipt of information, explanations and supporting documentation\" and a \"persistent inability to obtain sufficient appropriate audit evidence,\" per Business Standard and The Daily Guardian. SpiceJet said it is in talks with an accountancy firm to appoint a new auditor.",
-   "status": "Confirmed · SpiceJet stock exchange filing (via Business Standard)",
-   "sources": [
-    {
-     "name": "Business Standard",
-     "url": "https://www.business-standard.com/industry/aviation/resigned-after-persistent-delays-in-getting-info-from-spicejet-auditor-126120701081_1.html",
-     "primary": true
-    },
-    {
-     "name": "The Daily Guardian",
-     "url": "https://thedailyguardian.com/national/spicejet-crisis-deepens-auditor-resigns-after-flagging-unverifiable-transactions-781624/"
-    }
-   ],
-   "key": true,
-   "added": "2026-12-09"
-  },
-  {
-   "date": "2026-12-08",
-   "dateLabel": "8 Dec 2026",
-   "phase": "policy",
-   "title": "Government gives SpiceJet until 10 December to restructure and sets up a refund cell",
-   "summary": "Civil Aviation Minister Ram Mohan Naidu said the government has given SpiceJet until 10 December to reorganise. \"We have given SpiceJet some time, as requested, to reorganise and revamp amid financial stress,\" he said, adding: \"Protecting passenger interest is our priority.\" The ministry is setting up a special cell to handle cancellations and refunds, per Nation Press and the Free Press Journal. SpiceJet told the stock exchange its problems are \"primarily attributable to its prevailing financial constraints\", per IANS, and its shares fell about 5%. It aims to raise about ₹250 crore from a prospective investor by the end of the week, per the Economic Times (via NewsBytes) and Nation Press.",
-   "status": "Stated · Civil aviation minister; Stated · SpiceJet; Reported · Economic Times, Nation Press",
-   "numbers": [
-    {
-     "k": "Restructuring deadline",
-     "v": "10 Dec"
-    },
-    {
-     "k": "Funds sought this week",
-     "v": "≈ ₹250 crore"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Nation Press",
-     "url": "https://www.nationpress.com/national/spicejet-gets-dec-10-deadline-to-restructure",
-     "primary": true
-    },
-    {
-     "name": "Free Press Journal",
-     "url": "https://www.freepressjournal.in/business/spicejet-gets-until-december-10-to-revamp-operations-ministry-sets-up-refund-cell"
-    },
-    {
-     "name": "IANS (via SocialNews)",
-     "url": "https://www.socialnews.xyz/2026/12/08/spicejet-blames-financial-constraints-for-operational-issues-shares-slip-5-pc/"
-    },
-    {
-     "name": "NewsBytes (citing Economic Times)",
-     "url": "https://www.newsbytesapp.com/news/business/spicejet-seeks-around-250cr-funding-amid-financial-challenges/story"
-    }
-   ],
-   "key": true,
-   "added": "2026-12-09"
-  },
-  {
-   "date": "2026-12-09",
-   "dateLabel": "9 Dec 2026",
-   "phase": "market",
-   "title": "Staff dues of about ₹450 crore reported; shares rise 5% after the minister's comments",
-   "summary": "SpiceJet owes its staff nearly ₹450 crore, including more than six months of unpaid salaries, 21 months of tax deducted from pay (TDS) that has not been paid to the government, and 14 months of provident fund (retirement savings) contributions, Business Standard reports, citing the Hindustan Times; The Pioneer reports the same estimate, citing Times Now and sources familiar with the matter. SpiceJet did not respond to Business Standard. Some employees told Business Standard they are borrowing money or taking other work, and several pilots have left in recent months. SpiceJet's audited 2025–26 results disclose delays in depositing TDS, and the company says it has received notices from regulators and is fixing the lapses, per Business Standard. Separately, SpiceJet's shares rose 5% to ₹8.02 at their highest on 9 December, ending four days of falls, after Civil Aviation Minister Ram Mohan Naidu said the government was giving the airline time to reorganise, per Business Today and IIFL.",
-   "status": "Reported · Hindustan Times, Times Now (via Business Standard, The Pioneer); Market data · BSE (via Business Today, IIFL)",
-   "numbers": [
-    {
-     "k": "Staff dues",
-     "v": "≈ ₹450 crore (reported)"
-    },
-    {
-     "k": "Unpaid salaries",
-     "v": "6+ months (reported)"
-    },
-    {
-     "k": "Day's high",
-     "v": "₹8.02 (+5%)"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Business Standard",
-     "url": "https://www.business-standard.com/amp/india-news/spicejet-faces-450-cr-in-staff-dues-as-financial-troubles-deepen-report-126120900308_1.html",
-     "primary": true
-    },
-    {
-     "name": "The Pioneer",
-     "url": "https://dailypioneer.com/india/spicejet-employee-dues-estimated-at-rs-450-crore-pf-pending-for-14-months-says-report"
-    },
-    {
-     "name": "Business Standard",
-     "url": "https://www.business-standard.com/amp/companies/news/spicejet-employees-borrow-money-seek-alternative-jobs-amid-salary-delays-126120901201_1.html"
-    },
-    {
-     "name": "Business Today",
-     "url": "https://www.businesstoday.in/markets/stocks/story/spicejet-shares-snap-4-session-losing-streak-climb-5-heres-why-572126-2026-12-09"
-    },
-    {
-     "name": "IIFL",
-     "url": "https://www.indiainfoline.com/news/companies/spicejet-share-price-rises-5-after-government-signals-more-time-for-airline-to-stabilise-operations"
-    }
-   ],
-   "differs": "The Pioneer (citing Times Now) puts unpaid salaries at over ₹200 crore of the total; Business Standard does not give a salary figure.",
-   "added": "2026-12-10"
-  },
-  {
-   "date": "2026-12-10",
-   "dateLabel": "10 Dec 2026",
-   "phase": "market",
-   "key": true,
-   "title": "BSE suspends trading in SpiceJet shares over unfiled results; SpiceJet appeals",
-   "summary": "The BSE suspended trading in SpiceJet's shares from Thursday 10 December because the airline has not filed its results for the March and June 2026 quarters, Business Standard and NewsBytes report. Seven other companies were suspended for the same reason, per NewsBytes. SpiceJet said it has challenged the suspension at the Securities Appellate Tribunal (SAT), which will hear the case on Friday 11 December. It said: \"In parallel, SpiceJet is expediting the process of appointing a new statutory auditor,\" and that it is working to file its pending results \"very soon\", per Business Standard. While the suspension lasts, shares held by the promoters (the controlling shareholders) are frozen. Public shareholders held 75.81% of the company as of the March quarter. For ordinary shareholders, a suspension means the shares cannot be bought or sold on the BSE.",
-   "status": "Confirmed · BSE (via Business Standard, NewsBytes); Stated · SpiceJet",
-   "numbers": [
-    {
-     "k": "Quarters not filed",
-     "v": "Mar and Jun 2026"
-    },
-    {
-     "k": "Public shareholding",
-     "v": "75.81%"
-    },
-    {
-     "k": "Market value, 9 Dec close",
-     "v": "₹1,222 crore"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Business Standard",
-     "url": "https://www.business-standard.com/markets/news/spicejet-shares-suspended-from-trading-on-bse-for-non-compliance-126121000196_1.html",
-     "primary": true
-    },
-    {
-     "name": "NewsBytes",
-     "url": "https://www.newsbytesapp.com/news/business/spicejet-shares-suspended-from-trading-on-bse-over-non-compliance/story"
-    }
-   ],
-   "added": "2026-12-10"
-  },
-  {
-   "date": "2026-12-10",
-   "dateLabel": "10 Dec 2026",
-   "phase": "travel",
-   "title": "SpiceJet extends its pause on scheduled flights to 17 December",
-   "summary": "SpiceJet has extended the suspension of its scheduled flights until 17 December, The Statesman and Live From A Lounge reported on 10 December. It had earlier said it would restart scheduled flights on 11 December with a smaller schedule. Charter flights continue, per Live From A Lounge. Sources told The Statesman the airline is waiting for funds. For passengers, it means no scheduled SpiceJet flights for about another week.",
-   "status": "Reported",
-   "numbers": [
-    {
-     "k": "Scheduled flights paused until",
-     "v": "17 Dec 2026"
-    }
-   ],
-   "sources": [
-    {
-     "name": "The Statesman",
-     "url": "https://www.thestatesman.com/business/spicejet-shares-suspended-on-bse-flight-operations-halted-till-december-17-1503673047.html",
-     "primary": true
-    },
-    {
-     "name": "Live From A Lounge",
-     "url": "https://livefromalounge.com/spicejet-extends-suspension-of-flight-operations-until-december-17-bse-suspends-trading-in-its-shares-as-financial-crisis-deepens/"
-    }
-   ],
-   "added": "2026-12-11"
-  }
- ],
- "deltaTone": "bad"
+  ],
+  "deltaTone": "bad"
 }

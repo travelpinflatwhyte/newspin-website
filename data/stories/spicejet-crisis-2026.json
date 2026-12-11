@@ -12,14 +12,14 @@
  "dek": "How one of India's oldest budget airlines came to cancel one in five flights, what it owes, and how it plans to raise up to ₹5,500 crore.",
  "seoTitle": "SpiceJet crisis 2026: cancellations, dues, fundraising",
  "importance": 3,
- "status": "BSE suspends SpiceJet shares; SAT hearing 11 Dec",
+ "status": "Scheduled flights paused to 17 Dec; shares suspended on BSE",
  "tone": "hot",
  "big": "Suspended",
  "delta": "BSE trading halted from 10 Dec",
  "bigLabel": "The BSE suspended trading in SpiceJet's shares from 10 December because its March and June quarter results have not been filed (Business Standard, NewsBytes). SpiceJet has appealed to the Securities Appellate Tribunal, which hears the case on 11 December.",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "glance": {
-  "what": "SpiceJet has paused all its scheduled flights from 5 to 10 December and says it will restart on 11 December with a smaller schedule, adding flights gradually; it keeps flying charters. It had run almost no scheduled flights since 2 December. The airline says it is in talks with investors; none of the up to ₹5,500 crore its board approved on 18 November has been raised. It is reported to be flying about six aircraft, and the DGCA had already capped it at 20 flights a day, down from 66.",
+  "what": "SpiceJet has paused all its scheduled flights and has extended the pause to 17 December, The Statesman and Live From A Lounge report; it had planned to restart on 11 December. It keeps flying charters. The BSE suspended trading in its shares from 10 December because its March and June quarter results have not been filed, and SpiceJet has appealed. The airline says it is in talks with investors; none of the up to ₹5,500 crore its board approved on 18 November has been raised. The DGCA had already capped it at 20 flights a day, down from 66.",
   "why": "Passengers face last-minute cancellations, long delays and slow refunds. The aviation minister said in September that the regulator was reviewing SpiceJet's operations and finances.",
   "next": "The BSE suspended trading in SpiceJet's shares on 10 December because two quarters' results are unfiled; SpiceJet's appeal is heard at the Securities Appellate Tribunal on 11 December. The airline's auditor resigned on 5 December, staff dues of about ₹450 crore are reported, and it plans to restart scheduled flights on 11 December."
  },
@@ -69,12 +69,12 @@
    "text": "Securities Appellate Tribunal hears SpiceJet's appeal against the BSE suspension (SpiceJet, via Business Standard)"
   },
   {
-   "date": "2026-12-11",
-   "label": "11 Dec",
-   "text": "SpiceJet plans to restart scheduled flights on a revised schedule"
+   "date": "2026-12-17",
+   "label": "17 Dec",
+   "text": "End of SpiceJet's extended pause on scheduled flights (reported, The Statesman)"
   }
  ],
- "next": "The Securities Appellate Tribunal hears SpiceJet's appeal against the BSE suspension on 11 December; SpiceJet's planned restart of scheduled flights on 11 December; whether it files its pending results and appoints a new auditor; whether it raises fresh money.",
+ "next": "The Securities Appellate Tribunal hears SpiceJet's appeal against the BSE suspension on 11 December; whether scheduled flights restart after 17 December, as reported; whether it files its pending results and appoints a new auditor; whether it raises fresh money.",
  "links": [
   "india-flying-winter-2026",
   "airfares-jet-fuel-2026"
@@ -988,6 +988,32 @@
     }
    ],
    "added": "2026-12-10"
+  },
+  {
+   "date": "2026-12-10",
+   "dateLabel": "10 Dec 2026",
+   "phase": "travel",
+   "title": "SpiceJet extends its pause on scheduled flights to 17 December",
+   "summary": "SpiceJet has extended the suspension of its scheduled flights until 17 December, The Statesman and Live From A Lounge reported on 10 December. It had earlier said it would restart scheduled flights on 11 December with a smaller schedule. Charter flights continue, per Live From A Lounge. Sources told The Statesman the airline is waiting for funds. For passengers, it means no scheduled SpiceJet flights for about another week.",
+   "status": "Reported",
+   "numbers": [
+    {
+     "k": "Scheduled flights paused until",
+     "v": "17 Dec 2026"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Statesman",
+     "url": "https://www.thestatesman.com/business/spicejet-shares-suspended-on-bse-flight-operations-halted-till-december-17-1503673047.html",
+     "primary": true
+    },
+    {
+     "name": "Live From A Lounge",
+     "url": "https://livefromalounge.com/spicejet-extends-suspension-of-flight-operations-until-december-17-bse-suspends-trading-in-its-shares-as-financial-crisis-deepens/"
+    }
+   ],
+   "added": "2026-12-11"
   }
  ],
  "deltaTone": "bad"

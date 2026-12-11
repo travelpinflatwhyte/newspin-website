@@ -20,6 +20,7 @@ Most of these people also appear in a company timeline (openai-2026, anthropic-2
 - [x] Sundar Pichai (sundar-pichai-2026, 2026-12-07)
 - [x] Satya Nadella (satya-nadella-2026, 2026-12-09)
 - [x] Dario Amodei (dario-amodei-2026, 2026-12-10)
+- [x] Gadi Eisenkot (gadi-eisenkot-2026, 2026-12-11; covered first: became Israel's prime minister on 10 Dec)
 - [ ] Tim Cook
 - [ ] Demis Hassabis
 - [ ] Lisa Su

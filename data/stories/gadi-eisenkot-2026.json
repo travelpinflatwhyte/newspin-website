@@ -1,0 +1,300 @@
+{
+  "slug": "gadi-eisenkot-2026",
+  "short": "Gadi Eisenkot",
+  "category": "People",
+  "regions": [
+    "World"
+  ],
+  "people": [
+    "Gadi Eisenkot",
+    "Benjamin Netanyahu"
+  ],
+  "title": "Gadi Eisenkot in 2026: from new party to Israel's prime minister",
+  "dek": "The former army chief started his own party in 2025, came second in October's election and has now replaced Benjamin Netanyahu as prime minister.",
+  "seoTitle": "Gadi Eisenkot in 2026: timeline",
+  "importance": 3,
+  "status": "Prime Minister of Israel since 10 Dec 2026",
+  "tone": "hot",
+  "big": "58–50",
+  "delta": "Knesset confidence vote, 10 Dec",
+  "deltaTone": "neutral",
+  "bigLabel": "The Knesset approved Eisenkot's government by 58 votes to 50 on 10 December, and he was sworn in as prime minister the same night (Times of Israel, Axios, Al Jazeera).",
+  "updated": "2026-12-11",
+  "glance": {
+    "what": "Gadi Eisenkot is a former chief of staff of Israel's military. He left Benny Gantz's National Unity party in 2025, launched his own party, Yashar, and came second to Netanyahu's Likud in the October 2026 election. On 10 December the Knesset approved his coalition government, ending Benjamin Netanyahu's time as prime minister.",
+    "why": "Israel's prime minister shapes the wars and ceasefires in Gaza and the wider region, relations with the US and Iran, and oil and shipping routes through the Middle East. Eisenkot has said he will carry out Trump's Gaza plan and set up an inquiry into the 7 October 2023 attack.",
+    "next": "Eisenkot has said a state commission of inquiry into 7 October will be set up in the government's first week. He has said he will try to widen his coalition, which depends on outside support from the Arab-led Ra'am party. Netanyahu has said he will try to return."
+  },
+  "keyNumbers": [
+    {
+      "label": "Confidence vote",
+      "value": "58–50",
+      "note": "10 Dec 2026",
+      "hot": true
+    },
+    {
+      "label": "Yashar seats won",
+      "value": "21",
+      "note": "of 120, election 27 Oct 2026"
+    },
+    {
+      "label": "Likud seats won",
+      "value": "27",
+      "note": "election 27 Oct 2026"
+    },
+    {
+      "label": "Election turnout",
+      "value": "77.9%",
+      "note": "Times of Israel"
+    }
+  ],
+  "forYou": "Who leads Israel affects the Gaza ceasefire, tensions with Iran and the security of Middle East shipping and oil routes, which feed into fuel prices around the world.",
+  "links": [
+    "israel-coalition-talks-2026",
+    "west-asia-oil"
+  ],
+  "next": "A state commission of inquiry into 7 October, promised for the government's first week; efforts to widen the coalition; Netanyahu's next moves as opposition leader.",
+  "upcoming": [],
+  "events": [
+    {
+      "date": "2023-12-01",
+      "dateLabel": "Dec 2023",
+      "phase": "life",
+      "title": "Eisenkot's son is killed fighting in Gaza",
+      "summary": "Gadi Eisenkot, a former chief of staff of Israel's military, lost a son who was killed fighting in Gaza in December 2023, the Times of Israel reports. Axios reports that his son's death was the main reason he went on to run for prime minister.",
+      "status": "Reported",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/in-political-shakeup-national-unity-no-2-eisenkot-set-to-leave-party-quit-knesset/",
+          "primary": true
+        },
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in"
+        }
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "date": "2025-06-30",
+      "dateLabel": "30 Jun 2025",
+      "phase": "leadership",
+      "title": "Eisenkot quits Benny Gantz's National Unity party and says he will leave the Knesset",
+      "summary": "Eisenkot, the No. 2 in Benny Gantz's National Unity party, told Gantz he was leaving the party and would give up his seat in the Knesset, Israel's parliament. Gantz cited \"significant ideological and conceptual gaps\", per the Times of Israel.",
+      "status": "Confirmed · National Unity (via Times of Israel)",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/in-political-shakeup-national-unity-no-2-eisenkot-set-to-leave-party-quit-knesset/",
+          "primary": true
+        },
+        {
+          "name": "Wikipedia (Yashar)",
+          "url": "https://en.wikipedia.org/wiki/Yashar_(political_party)"
+        }
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "date": "2025-09-16",
+      "dateLabel": "16 Sep 2025",
+      "phase": "leadership",
+      "key": true,
+      "title": "Eisenkot launches his own party, Yashar",
+      "summary": "Eisenkot launched a new party, Yashar, with a group of public figures including former minister Matan Kahana. He said it \"will work for repair, healing and hope for Israeli society\", per Ynet. Its platform includes a state inquiry into the 7 October 2023 attack and term limits for prime ministers.",
+      "status": "Confirmed · Yashar (via Ynet)",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Ynet",
+          "url": "https://www.ynetnews.com/article/ryhasrloxg",
+          "primary": true
+        },
+        {
+          "name": "Wikipedia (Yashar)",
+          "url": "https://en.wikipedia.org/wiki/Yashar_(political_party)"
+        }
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "date": "2026-10-27",
+      "dateLabel": "27 Oct 2026",
+      "phase": "leadership",
+      "key": true,
+      "title": "Election: Yashar comes second with 21 seats; no bloc wins a majority",
+      "summary": "In Israel's election, Netanyahu's Likud won 27 of the Knesset's 120 seats and Eisenkot's Yashar 21, according to final results reported by the Times of Israel. Netanyahu's bloc won 53 seats, the bloc opposed to him 48 and Arab-led parties 19, so neither side reached the 61 needed for a majority. Turnout was 77.9%.",
+      "status": "Official result (as reported)",
+      "numbers": [
+        {
+          "k": "Yashar seats",
+          "v": "21"
+        },
+        {
+          "k": "Likud seats",
+          "v": "27"
+        },
+        {
+          "k": "Turnout",
+          "v": "77.9%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/with-all-votes-counted-netanyahus-bloc-at-53-seats-eisenkots-48-arab-parties-19/",
+          "primary": true
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+        }
+      ],
+      "link": "israel-coalition-talks-2026",
+      "added": "2026-12-11"
+    },
+    {
+      "date": "2026-11-08",
+      "dateLabel": "8 Nov 2026",
+      "phase": "leadership",
+      "title": "President Herzog asks Eisenkot to form a government",
+      "summary": "President Isaac Herzog gave Eisenkot the task of forming a government.",
+      "status": "Confirmed · President of Israel (as reported)",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-says-hell-let-eisenkot-serve-as-first-prime-minister-in-rotation-deal-for-unity-government/",
+          "primary": true
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now"
+        }
+      ],
+      "link": "israel-coalition-talks-2026",
+      "added": "2026-12-11"
+    },
+    {
+      "date": "2026-11-29",
+      "dateLabel": "29 Nov 2026",
+      "phase": "leadership",
+      "title": "Talks with Netanyahu on a unity government end without a deal",
+      "summary": "Netanyahu had offered a rotation deal in which Eisenkot would serve as prime minister first. The talks ended without agreement, and Eisenkot said he would try to form a government without Likud.",
+      "status": "Reported",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "AP (via ABC News)",
+          "url": "https://abcnews.com/International/wireStory/israel-unity-government-prospect-fizzles-netanyahu-eisenkot-talks-138511807",
+          "primary": true
+        },
+        {
+          "name": "Jerusalem Post (via Yahoo)",
+          "url": "https://www.yahoo.com/news/politics/articles/eisenkot-netanyahu-meet-idfs-kirya-100238080.html"
+        }
+      ],
+      "link": "israel-coalition-talks-2026",
+      "added": "2026-12-11"
+    },
+    {
+      "date": "2026-12-06",
+      "dateLabel": "6 Dec 2026",
+      "phase": "leadership",
+      "title": "Eisenkot tells Herzog he has formed a government, hours before his deadline",
+      "summary": "After deals with Naftali Bennett's former lawmakers and other parties, Eisenkot told the President he had formed a government, shortly before his mandate expired.",
+      "status": "Confirmed · President's Residence (via JNS, Israel National News)",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/with-hours-to-spare-eisenkot-announces-he-has-formed-a-government-paving-the-way-to-oust-netanyahu",
+          "primary": true
+        },
+        {
+          "name": "Israel National News",
+          "url": "https://www.israelnationalnews.com/news/437998"
+        },
+        {
+          "name": "JNS",
+          "url": "https://www.jns.org/news/israel-news/eisenkot-notifies-herzog-he-formed-government-presidents-residence-tells-jns"
+        },
+        {
+          "name": "The Tribune (ANI)",
+          "url": "https://www.tribuneindia.com/news/arab-parties/netanyahus-likud-calls-eisenkots-minority-govt-dangerous-urges-lawmakers-to-vote-no"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
+        }
+      ],
+      "link": "israel-coalition-talks-2026",
+      "added": "2026-12-11"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "10 Dec 2026",
+      "phase": "leadership",
+      "key": true,
+      "title": "Eisenkot becomes Israel's prime minister after a 58–50 Knesset vote, ending Netanyahu's tenure",
+      "summary": "The Knesset approved Eisenkot's government by 58 votes to 50, and he and his ministers were sworn in that night. The Times of Israel calls him Israel's 15th prime minister. His coalition includes his Yashar party, Yair Lapid's Yesh Atid, the Democrats, Avigdor Lieberman's Yisrael Beytenu and the ultra-Orthodox United Torah Judaism; the Arab-led Ra'am party voted in favour and the Joint List abstained. Al Jazeera reports Lapid becomes foreign minister, Lieberman defence minister and Yair Golan national security minister. Eisenkot, 66, said: \"We are opening a new page,\" per Axios. Netanyahu called it \"the fraud and cheat government\" and said he would return, per Axios and the Times of Israel.",
+      "status": "Confirmed · Knesset vote",
+      "numbers": [
+        {
+          "k": "Confidence vote",
+          "v": "58–50"
+        }
+      ],
+      "differs": "Outlets differ on Ra'am: the Times of Israel lists it as backing the government from outside, Axios says it is set to join the coalition in the coming weeks, and TIME says both Arab-led parties remain outside the coalition.",
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era",
+          "primary": true
+        },
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in"
+        },
+        {
+          "name": "TIME",
+          "url": "https://time.com/article/2026/12/10/gadi-eisenkot-ousts-netanyahu-winning-key-vote-to-become-israeli-prime-minister/"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+        }
+      ],
+      "link": "israel-coalition-talks-2026",
+      "added": "2026-12-11"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "10 Dec 2026",
+      "phase": "world",
+      "title": "New prime minister promises an inquiry into 7 October and backs Trump's Gaza plan",
+      "summary": "In his first speech as prime minister, Eisenkot said a state commission of inquiry into the 7 October 2023 attack would be set up in the government's first week, per Al Jazeera. He said he would carry out US President Donald Trump's Gaza peace plan, that Israel's goals in Gaza \"remain unmet\" and that he would work with Washington to stop Iran getting a nuclear weapon, per Axios. He called a two-state solution \"a mistake\", per Al Jazeera. Trump said: \"I think he'll be excellent,\" per TIME.",
+      "status": "Stated · Eisenkot",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+          "primary": true
+        },
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in"
+        },
+        {
+          "name": "TIME",
+          "url": "https://time.com/article/2026/12/10/gadi-eisenkot-ousts-netanyahu-winning-key-vote-to-become-israeli-prime-minister/"
+        }
+      ],
+      "added": "2026-12-11"
+    }
+  ]
+}

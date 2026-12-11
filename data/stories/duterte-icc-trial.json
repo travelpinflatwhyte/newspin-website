@@ -12,17 +12,17 @@
  "dek": "The former Philippine president faces crimes-against-humanity charges over drug-war killings. His ICC trial opened on 30 November 2026.",
  "seoTitle": "Duterte ICC trial: charges and timeline",
  "importance": 3,
- "status": "Judge faults prosecution as fifth witness is delayed",
- "tone": "hot",
+ "status": "Hearings end for the year; trial resumes 12 Jan",
+ "tone": "wait",
  "big": "3",
  "delta": "counts of crimes against humanity",
  "deltaTone": "neutral",
  "bigLabel": "Counts Duterte faces at the ICC: murder and attempted murder as crimes against humanity, covering 2011 to 2019 (Coalition for the ICC, Human Rights Watch). He pleaded not guilty on 30 November.",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "glance": {
   "what": "Rodrigo Duterte, president of the Philippines from 2016 to 2022, was arrested in Manila in March 2025 on an International Criminal Court warrant and taken to The Hague. Judges confirmed three counts of crimes against humanity in April 2026, covering killings during his time as Davao City mayor and as president. His trial opened on 30 November 2026 and he pleaded not guilty.",
   "why": "Thousands of people were killed in his anti-drug campaign: more than 6,000 according to Philippine police, and up to 30,000 according to human rights groups (AP, Al Jazeera). It is the first ICC trial of a former Asian head of state, and a test of whether the court can try a former leader of a country that has left it.",
-  "next": "The fifth prosecution witness is due on 10 December, closing the first block of evidence. The court's winter recess begins on 18 December and hearings resume on 12 January 2027. No ruling on the defence's request to dismiss the case has been reported."
+  "next": "The prosecution's fifth and last witness of the year finished on 10 December. Hearings resume on 12 January 2027. No ruling on the defence's request to dismiss the case has been reported. Any verdict is likely far off."
  },
  "keyNumbers": [
   {
@@ -50,22 +50,12 @@
  "forYou": "The case is being watched by families of people killed in the Philippines' drug war, and by other countries weighing how far international courts can hold former leaders to account.",
  "upcoming": [
   {
-   "date": "2026-12-11",
-   "label": "11 Dec",
-   "text": "Prosecutors expect to finish the first part of their evidence (Philstar)"
-  },
-  {
-   "date": "2026-12-18",
-   "label": "18 Dec",
-   "text": "ICC winter recess begins; first prosecution witnesses expected before it (GMA News)"
-  },
-  {
    "date": "2027-01-12",
    "label": "12 Jan 2027",
    "text": "Trial resumes after the winter break (Philstar)"
   }
  ],
- "next": "The fifth prosecution witness is due to testify on 10 December; if that testimony ends, the first block of prosecution evidence closes, per GMA News. Astig.ph reports the judge gave prosecutors until 14 December to finish their first five witnesses. The winter recess begins on 18 December and the trial resumes on 12 January 2027. Any verdict is likely far off.",
+ "next": "Hearings resume on 12 January 2027 with more prosecution witnesses. Any verdict is likely far off.",
  "links": [],
  "events": [
   {
@@ -384,6 +374,40 @@
     }
    ],
    "added": "2026-12-10"
+  },
+  {
+   "date": "2026-12-10",
+   "dateLabel": "10 Dec 2026",
+   "phase": "law",
+   "title": "Fifth witness, a photojournalist, says he photographed 900 drug-war crime scenes; hearings end for the year",
+   "summary": "Photojournalist Vincent Go, the prosecution's fifth witness and the last of the year, testified on Thursday that he photographed about 900 crime scenes of drug-war killings, which he described as systematic, per GMA News and Rappler. Prosecutors showed his photographs and a video. Under cross-examination the defence asked about killings in Manila before Duterte's presidency and about deaths after it; Go said later killings were gang revenge attacks, per GMA News. Both sides finished much sooner than planned, and Presiding Judge Joanna Korner criticised them for overestimating their time, saying another witness could have testified. Hearings resume on 12 January 2027 (GMA News).",
+   "status": "Reported",
+   "numbers": [
+    {
+     "k": "Crime scenes photographed",
+     "v": "about 900 (testimony)"
+    },
+    {
+     "k": "Witnesses so far",
+     "v": "5"
+    },
+    {
+     "k": "Trial resumes",
+     "v": "12 Jan 2027"
+    }
+   ],
+   "sources": [
+    {
+     "name": "GMA News",
+     "url": "https://www.gmanetwork.com/news/topstories/nation/1012281/rodrigo-duterte-icc-trial-december-10-2026-killings-relived-through-photos/story/",
+     "primary": true
+    },
+    {
+     "name": "Rappler",
+     "url": "https://www.rappler.com/philippines/filipino-photojournalist-vincent-go-5th-witness-rodrigo-duterte-icc-case/"
+    }
+   ],
+   "added": "2026-12-11"
   }
  ]
 }

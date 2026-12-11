@@ -16,17 +16,17 @@
   "dek": "Nvidia's founder sold chips at record pace, then resigned over a spy report and affairs, returned 11 days later and testified to Congress under oath.",
   "seoTitle": "Jensen Huang in 2026: timeline",
   "importance": 3,
-  "status": "Nvidia CEO · closed-door House testimony on 10 Dec",
+  "status": "Nvidia CEO · classified House testimony on 10 Dec",
   "tone": "hot",
   "big": "$133bn",
   "delta": "▼ $44bn since Nov",
   "deltaTone": "neutral",
   "bigLabel": "Huang's net worth in Forbes's 1 December ranking, down from about $177 billion in November (via IBTimes UK)",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "glance": {
     "what": "Jensen Huang co-founded Nvidia in 1993 and runs it as president and chief executive. He resigned on 12 November after reports that a Megaspeed executive he had a close relationship with was passing information to Beijing, and after reports of two affairs. Nvidia's board reinstated him on 23 November.",
     "why": "Nvidia's sales and share price move global markets, and Huang has pushed to sell chips in China while saying it should not get the newest ones. In December he testified under oath to House and Senate committees, where he said Nvidia chips are being smuggled into China.",
-    "next": "Huang gives closed-door testimony to the House Intelligence Committee on 10 December. The board's independent investigation continues, and Nvidia faces eight shareholder lawsuits disclosed in its 9 December filing. Senators have discussed subpoenas for Nvidia's board members."
+    "next": "Huang gave classified testimony to the House Intelligence Committee on 10 December; its chair said he was disappointed by some answers. The board's independent investigation continues, and Nvidia faces eight shareholder lawsuits disclosed in its 9 December filing. Senators have discussed subpoenas for Nvidia's board members."
   },
   "keyNumbers": [
     {
@@ -63,14 +63,8 @@
     "elon-musk-2026",
     "sam-altman-2026"
   ],
-  "next": "Huang's closed-door House Intelligence Committee session on 10 December; the Nvidia board's investigation; eight shareholder lawsuits; possible subpoenas for Nvidia board members.",
-  "upcoming": [
-    {
-      "date": "2026-12-10",
-      "label": "10 Dec",
-      "text": "More testimony to a closed-door House Intelligence Committee session (per CBS News, The National)"
-    }
-  ],
+  "next": "The Nvidia board's investigation; eight shareholder lawsuits; possible subpoenas for Nvidia board members; Lutnick's Senate hearing on 17 December.",
+  "upcoming": [],
   "events": [
     {
       "date": "1993-04-05",
@@ -480,6 +474,41 @@
       ],
       "link": "nvidia-huang-investigation",
       "added": "2026-12-10"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "10 Dec 2026",
+      "phase": "law",
+      "title": "Huang gives classified testimony to the House Intelligence Committee; its chair says he is disappointed",
+      "summary": "Jensen Huang testified to the House Intelligence Committee in a classified session on Thursday, his third appearance before Congress since the previous week, per AP. In a prepared statement reported by ABC News, he called the affair \"a serious personal mistake\" that \"also reflected poor judgment about security\", and said Nvidia will now sell partners complete systems and keep ownership of them, so a cloud provider \"cannot resell systems it does not own.\" Committee chair Rick Crawford said afterwards that he was disappointed that Huang did not answer some questions, per Crypto Briefing; Nvidia had not responded publicly. The committee said it would not release a transcript (ABC News). Nvidia shares fell 5.5% on a day the whole market fell, per AP.",
+      "status": "Reported",
+      "numbers": [
+        {
+          "k": "Appearances before Congress",
+          "v": "3 since 1 Dec (AP)"
+        },
+        {
+          "k": "Nvidia shares, 10 Dec",
+          "v": "−5.5%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AP (via Spectrum News)",
+          "url": "https://spectrumlocalnews.com/us/snplus/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
+          "primary": true
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/nvidia-ceo-jensen-huang-returning-house-classified-hearing/story?id=138757435"
+        },
+        {
+          "name": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/crawford-disappointed-nvidia-ceo-huang-answers"
+        }
+      ],
+      "added": "2026-12-11",
+      "link": "nvidia-huang-investigation"
     }
   ]
 }

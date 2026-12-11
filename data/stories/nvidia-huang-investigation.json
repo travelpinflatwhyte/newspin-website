@@ -17,22 +17,22 @@
  "dek": "A report that Nvidia's founder was targeted by Chinese intelligence led to his resignation, a share slide, regulator inquiries and, 11 days later, his return.",
  "seoTitle": "Jensen Huang reinstated as Nvidia CEO: timeline",
  "importance": 4,
- "status": "Late report filed: 8 lawsuits, Huang's pay cut to $1",
+ "status": "Huang testifies in secret; committee chair 'disappointed'",
  "tone": "hot",
- "big": "$132.82",
- "delta": "After hours: reports differ",
- "bigLabel": "Nvidia close on 9 Dec, per Cestrian Capital Research; Benzinga Pro data showed $136.31 after the filing, Yahoo Finance said shares were flat",
- "updated": "2026-12-10",
+ "big": "−5.5%",
+ "delta": "Nvidia shares, 10 Dec",
+ "bigLabel": "Nvidia's share move on 10 December, the day of Huang's classified hearing, as the whole US market fell about 3% (AP, The Motley Fool)",
+ "updated": "2026-12-11",
  "glance": {
   "what": "Nvidia's board unanimously reinstated Jensen Huang as CEO on 23 November, 11 days after he resigned. He left after The New York Times reported that US intelligence found he had a close relationship with a Megaspeed executive they concluded was working for Beijing, and a second relationship, with a senior Nvidia executive, was reported. Since then California's attorney general has subpoenaed Nvidia, Reuters and the Times have reported an SEC inquiry into its accounting, and the US has put Megaspeed and six other companies on its trade blacklist. Reuters reported on 25 November that the Justice Department never opened a formal investigation into Huang himself. The Washington Post reported that Pentagon leaders discussed using a wartime law as leverage on Nvidia's board; the Pentagon denies it. On 27 November Bloomberg reported that Nvidia Blackwell servers had turned up at a Shanghai data centre linked to Megaspeed; how they got there is not clear. On 1 December Huang told two House committees under oath that he did not believe he had passed on secrets, and Semafor reported that Trump is considering a government stake in Nvidia. Lawmakers said on 2 December that Huang had acknowledged chips were smuggled into China. On 3 December Huang apologised to the Senate Banking Committee, said computers with Nvidia chips are being smuggled into China, and faced doubts from senators of both parties. On 9 December Nvidia filed its late quarterly report on the last day allowed. It disclosed eight shareholder lawsuits, said its financial controls were not effective, and cut Huang's base salary to $1.",
   "why": "Nvidia makes the chips behind most of the world's AI and is one of the most valuable companies on earth. The board says senior US officials told it Huang's return poses no national security risk, but it has not named them, and several investigations are still open.",
-  "next": "Commerce Secretary Howard Lutnick appears before the Senate Banking Committee on 17 December; the committee voted to subpoena him if he does not, and he says he will attend. Senators say they will seek subpoenas for Nvidia board members. No transcript of the closed-door House interviews has been released. The board's own investigation continues."
+  "next": "Huang gave classified testimony to the House Intelligence Committee on 10 December; its chair said he was disappointed by some answers, and no transcript will be released. Commerce Secretary Howard Lutnick appears before the Senate Banking Committee on 17 December. Senators say they will seek subpoenas for Nvidia board members. The board's own investigation continues."
  },
  "keyNumbers": [
   {
-   "label": "Shares, 9 Dec",
-   "value": "$132.82",
-   "note": "close, per Cestrian",
+   "label": "Shares, 10 Dec",
+   "value": "−5.5%",
+   "note": "market fell ≈ 3% (AP)",
    "hot": true
   },
   {
@@ -59,17 +59,12 @@
  "forYou": "If you hold Nvidia shares or tech funds, expect sharp swings while the investigations continue. No outlet has reported that Huang broke any law or that Nvidia secrets were lost; the espionage claims are allegations that China denies, and the board has not published findings. This is information, not investment advice.",
  "upcoming": [
   {
-   "date": "2026-12-10",
-   "label": "10 Dec",
-   "text": "Huang gives more testimony to a closed-door House Intelligence Committee session (per CBS News)"
-  },
-  {
    "date": "2026-12-17",
    "label": "17 Dec",
    "text": "Commerce Secretary Lutnick at a public Senate Banking Committee hearing (per CBS News)"
   }
  ],
- "next": "Huang's closed-door House Intelligence Committee session on 10 December; Lutnick's Senate Banking hearing on 17 December; the board's own investigation and the eight lawsuits.",
+ "next": "Lutnick's Senate Banking hearing on 17 December; possible subpoenas for board members; the board's own investigation and the eight lawsuits.",
  "links": [
   "india-us-trade-deal",
   "apple-story"
@@ -1773,10 +1768,44 @@
    ],
    "key": true,
    "added": "2026-12-10"
+  },
+  {
+   "date": "2026-12-10",
+   "dateLabel": "10 Dec 2026",
+   "phase": "law",
+   "title": "Huang gives classified testimony to the House Intelligence Committee; its chair says he is disappointed",
+   "summary": "Jensen Huang testified to the House Intelligence Committee in a classified session on Thursday, his third appearance before Congress since the previous week, per AP. In a prepared statement reported by ABC News, he called the affair \"a serious personal mistake\" that \"also reflected poor judgment about security\", and said Nvidia will now sell partners complete systems and keep ownership of them, so a cloud provider \"cannot resell systems it does not own.\" Committee chair Rick Crawford said afterwards that he was disappointed that Huang did not answer some questions, per Crypto Briefing; Nvidia had not responded publicly. The committee said it would not release a transcript (ABC News). Nvidia shares fell 5.5% on a day the whole market fell, per AP.",
+   "status": "Reported",
+   "numbers": [
+    {
+     "k": "Appearances before Congress",
+     "v": "3 since 1 Dec (AP)"
+    },
+    {
+     "k": "Nvidia shares, 10 Dec",
+     "v": "−5.5%"
+    }
+   ],
+   "sources": [
+    {
+     "name": "AP (via Spectrum News)",
+     "url": "https://spectrumlocalnews.com/us/snplus/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
+     "primary": true
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Politics/nvidia-ceo-jensen-huang-returning-house-classified-hearing/story?id=138757435"
+    },
+    {
+     "name": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/crawford-disappointed-nvidia-ceo-huang-answers"
+    }
+   ],
+   "added": "2026-12-11"
   }
  ],
- "heroTitle": "Nvidia files its late report, disclosing eight lawsuits and a $1 salary for Huang",
- "heroDek": "The filing made the 9 December deadline and did not change Nvidia's published figures, but says its financial controls were not effective. Huang gives closed-door testimony to the House Intelligence Committee on 10 December.",
- "heroAsOf": "2026-12-10",
+ "heroTitle": "Huang testifies in a classified hearing; the committee chair says he is disappointed",
+ "heroDek": "Jensen Huang answered House Intelligence Committee questions in secret on 10 December; no transcript will be released. Nvidia shares fell 5.5% on a day the whole market fell. Commerce Secretary Lutnick faces senators on 17 December.",
+ "heroAsOf": "2026-12-11",
  "deltaTone": "neutral"
 }

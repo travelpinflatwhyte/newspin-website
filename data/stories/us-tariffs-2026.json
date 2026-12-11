@@ -15,13 +15,13 @@
  "dek": "The Supreme Court threw out Trump's emergency tariffs in February. Washington has been rebuilding them, law by law, ever since. Here is where they stand.",
  "seoTitle": "US tariffs 2026: Supreme Court ruling, Section 122 and Section 301 explained",
  "importance": 4,
- "status": "Mexico deal not yet agreed before G20",
+ "status": "Trump says China truce will be extended",
  "tone": "hot",
  "big": "25%",
  "delta": "proposed for India",
  "deltaTone": "neutral",
  "bigLabel": "Highest proposed US tariff on Indian goods under the 25 Nov plan (now 10%)",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "glance": {
   "what": "In February the US Supreme Court ruled that Trump's emergency tariffs were illegal. The US replaced them with a temporary 10% tariff, then in July with 10% or 12.5% tariffs on 60 economies. On 25 November it proposed further tariffs on 14 economies, up to 25% for India and 35% for Vietnam. China, Japan, the EU and Singapore objected; China said it would take \"necessary measures\".",
   "why": "Tariffs are taxes paid by US importers on foreign goods. Higher rates make exports such as Indian textiles, gems and engineering goods dearer in the US, and can raise prices for US shoppers.",
@@ -55,7 +55,7 @@
   {
    "date": "2026-12-14",
    "label": "14–15 Dec",
-   "text": "G20 summit in Florida; a Trump–Sheinbaum meeting depends on an interim US–Mexico trade deal (Sheinbaum, via Reuters)"
+   "text": "G20 summit in Florida; a Trump–Sheinbaum meeting depends on an interim US–Mexico trade deal (Sheinbaum, via Reuters); Trump and Xi due to meet there (AP)"
   },
   {
    "date": "2027-01-05",
@@ -498,6 +498,32 @@
     }
    ],
    "added": "2026-12-10"
+  },
+  {
+   "date": "2026-12-10",
+   "dateLabel": "10 Dec 2026",
+   "phase": "trade",
+   "title": "Trump says the US–China trade truce due to end on 10 January will be extended",
+   "summary": "President Trump told reporters at the White House on Thursday that the US will extend its trade truce with China, which was due to expire on 10 January. \"We'll extend it, yeah, and we'll do better,\" he said, adding that China is \"going to buy a lot more soybeans and other things\" (AP, Al Jazeera). He did not say for how long. Under the truce, reached in Busan, South Korea, in 2025, the US cut tariffs on Chinese goods and eased some export limits, and China made it easier to get rare earths, per AP and Al Jazeera. Trump and Xi Jinping are due to meet at the G20 summit in Florida next week. The Chinese embassy did not immediately comment (AP).",
+   "status": "Stated · Donald Trump (via AP, Al Jazeera)",
+   "numbers": [
+    {
+     "k": "Truce was due to end",
+     "v": "10 Jan 2027"
+    }
+   ],
+   "sources": [
+    {
+     "name": "AP (via ClickOnDetroit)",
+     "url": "https://www.clickondetroit.com/business/2026/12/10/trump-says-us-and-china-will-extend-a-trade-truce-set-to-expire-jan-10-as-he-prepares-to-meet-xi/",
+     "primary": true
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china"
+    }
+   ],
+   "added": "2026-12-11"
   }
  ]
 }

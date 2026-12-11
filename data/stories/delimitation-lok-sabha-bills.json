@@ -14,24 +14,29 @@
  "dek": "A plan to enlarge the Lok Sabha and assemblies by half and add seats for women failed in April. A revised version passed both Houses in December.",
  "seoTitle": "Delimitation bill 2026: Lok Sabha seats explained",
  "importance": 4,
- "status": "Ten states approve; 14 needed",
+ "status": "14 states approve, enough for the President's assent",
  "tone": "hot",
- "big": "850",
- "delta": "proposed Lok Sabha maximum",
+ "big": "14 of 28",
+ "delta": "states approved",
  "deltaTone": "neutral",
- "bigLabel": "Proposed maximum size of the Lok Sabha under the Constitution (132nd Amendment) Bill, up from the current limit of 550 (The Wire). The Lok Sabha has 543 seats now.",
- "updated": "2026-12-10",
+ "bigLabel": "State assemblies that had approved the Constitution (132nd Amendment) Bill by 10 December, the half needed. Kerala rejected it (Deccan Herald, The Tribune).",
+ "updated": "2026-12-11",
  "glance": {
   "what": "Parliament has passed bills that would raise every state's number of Lok Sabha and assembly seats by 50% and bring in seats reserved for women. The Lok Sabha voted 363 to 166 on 1 December and the Rajya Sabha 177 to 65 on 3 December, both above the two-thirds needed. A similar package failed on 17 April 2026, 298 to 230.",
   "why": "Delimitation decides how many MPs and MLAs each state gets and where constituency lines fall. Since 1976 each state's share of Lok Sabha seats has been frozen on 1971 population figures. Southern states, whose populations grew more slowly, have feared losing seats to northern states if seats were redrawn by today's population. Raising every state's seats by the same proportion keeps each state's share as it is. The bills would also bring in the one-third quota for women passed in 2023.",
-  "next": "At least half the state legislatures (14 of 28) must approve the constitutional amendment. Ten had done so by the night of 9 December: Andhra Pradesh, Arunachal Pradesh, Assam, Bihar, Chhattisgarh, Madhya Pradesh, Maharashtra, Manipur, Meghalaya and Mizoram. More states are due to vote on 10 and 11 December. Then the President must sign it, and a delimitation commission would redraw constituencies."
+  "next": "West Bengal became the 14th state to approve on 10 December, so the Bill has the state support it needs and can go to the President for her assent. Kerala rejected it. More states vote on 11 December; The Tribune, citing unnamed sources, reported that up to 21 states may approve by 12 December and the Bill may reach the President by 13 December. After assent, a delimitation commission would redraw the map. Kapil Sibal has said the bills will be challenged in court."
  },
  "keyNumbers": [
   {
+   "label": "States approved",
+   "value": "14 of 28",
+   "note": "half needed; Kerala rejected",
+   "hot": true
+  },
+  {
    "label": "Proposed Lok Sabha maximum",
    "value": "850",
-   "note": "now 550; 543 seats filled by election",
-   "hot": true
+   "note": "now 550; 543 seats filled by election"
   },
   {
    "label": "Lok Sabha vote, 1 Dec",
@@ -62,17 +67,12 @@
  "forYou": "If the bills become law, your state would get more MPs and MLAs, and constituency boundaries would be redrawn, so your constituency may change. One in three seats would be reserved for women. Nothing changes for voters until a delimitation commission redraws the map.",
  "upcoming": [
   {
-   "date": "2026-12-10",
-   "label": "10 Dec",
-   "text": "Gujarat, Odisha and West Bengal expected to vote (ThePrint)"
-  },
-  {
    "date": "2026-12-11",
    "label": "11 Dec",
    "text": "Nagaland, Sikkim and Tripura expected to vote (ThePrint); Rajasthan's Assembly resumes debate (Nation Press)"
   }
  ],
- "next": "Approval by at least 14 of the 28 state legislatures; ten had approved by 9 December and more sit on 10 and 11 December. Then the President's signature, and a delimitation commission to redraw the map. Kapil Sibal has said the bills will be challenged in court.",
+ "next": "The President's assent; more state votes on 11 December; then a delimitation commission to redraw the map. Kapil Sibal has said the bills will be challenged in court.",
  "links": [],
  "events": [
   {
@@ -816,6 +816,42 @@
    ],
    "differs": "Nation Press reports the lone Congress MLA in Mizoram abstained but also says Congress walked out.",
    "added": "2026-12-10"
+  },
+  {
+   "date": "2026-12-10",
+   "dateLabel": "10 Dec 2026",
+   "phase": "law",
+   "title": "Odisha, Gujarat, Uttarakhand and Bengal approve, reaching the 14 states needed; Kerala rejects",
+   "summary": "Four more state assemblies approved the Constitution (132nd Amendment) Bill on Thursday: Odisha, Gujarat, Uttarakhand and West Bengal, per Deccan Herald. West Bengal was the 14th, the half of India's 28 states the Constitution requires, so the Bill can now go to President Droupadi Murmu for her assent. Kerala's assembly rejected it, the first and only state so far to do so; both the Congress-led UDF and the Left Democratic Front opposed it, per The Tribune. In Odisha the Congress walked out; in Gujarat the AAP opposed it; in West Bengal Trinamool Congress members opposed it on a voice vote (The Tribune, Deccan Herald). More assemblies sit on 11 December. After assent, a delimitation commission led by a current or retired Supreme Court judge would redraw constituencies.",
+   "status": "Confirmed · state assemblies (via Deccan Herald, The Tribune)",
+   "numbers": [
+    {
+     "k": "States approved",
+     "v": "14 of 28"
+    },
+    {
+     "k": "Needed",
+     "v": "14"
+    },
+    {
+     "k": "Rejected",
+     "v": "1 (Kerala)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Deccan Herald",
+     "url": "https://www.deccanherald.com/india/delimitation-bill-centre-fulfils-constitutional-requirement-to-be-sent-to-president-for-assent-4249782",
+     "primary": true
+    },
+    {
+     "name": "The Tribune",
+     "url": "https://www.tribuneindia.com/news/india/delimitation-bill-clears-14-state-ratification-test/"
+    }
+   ],
+   "added": "2026-12-11",
+   "differs": "The Tribune lists Chhattisgarh among the states that voted on 10 December; Deccan Herald and earlier reports have it approving on 9 December. Both give a total of 14.",
+   "key": true
   }
  ]
 }

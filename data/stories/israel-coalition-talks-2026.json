@@ -13,29 +13,29 @@
   "dek": "Netanyahu's bloc lost its majority in October. On 6 December Gadi Eisenkot said he had formed a minority government; it still needs a Knesset vote.",
   "seoTitle": "Israel coalition talks 2026: Eisenkot vs Netanyahu",
   "importance": 3,
-  "status": "UTJ signs on; confidence vote set for 10 Dec",
+  "status": "Eisenkot sworn in as PM; Netanyahu leaves office",
   "tone": "hot",
-  "big": "47",
-  "delta": "seats in Eisenkot's bloc; UTJ (7) signs a deal",
+  "big": "58–50",
+  "delta": "confidence vote, 10 Dec",
   "deltaTone": "neutral",
-  "bigLabel": "Seats held by the parties in Gadi Eisenkot's planned government, of 120 in the Knesset (Times of Israel, Reuters). On 9 December the ultra-Orthodox UTJ (7 seats) signed a coalition deal; the Arab-majority Ra'am is expected to back it from outside. The confidence vote needs a simple majority (more yes than no votes), not 61.",
-  "updated": "2026-12-10",
+  "bigLabel": "Knesset vote approving Gadi Eisenkot's government on 10 December, with 11 abstentions (Al Jazeera, GV Wire). A simple majority was needed.",
+  "updated": "2026-12-11",
   "glance": {
-    "what": "Israel voted on 27 October. Neither Benjamin Netanyahu's bloc nor that of his rival Gadi Eisenkot won the 61 seats needed for a majority. President Herzog gave Eisenkot the mandate on 8 November. Unity talks with Netanyahu failed, and on Sunday 6 December, less than three hours before his deadline, Eisenkot told Herzog he has formed a government. It is a minority government of 47 seats that relies on Arab-majority parties voting for it from outside.",
-    "why": "Israel and the US attacked Iran on 28 February (AP), starting the war that has disrupted oil shipping and pushed up fuel prices worldwide. A change of prime minister after Netanyahu's long time in office could shift Israel's approach to Iran, Gaza and the US.",
-    "next": "The Knesset session to approve and swear in Eisenkot's government is now set for Thursday 10 December at 5:30 pm Israel time, two hours later than first planned, after the Knesset Arrangements Committee approved a change (Times of Israel). It needs a simple majority. If the government wins it, Netanyahu leaves office. UTJ signed a coalition deal with Eisenkot on 9 December, but reports differ on how many of its seven members will vote for the government."
+    "what": "Israel voted on 27 October and neither bloc won the 61 seats for a majority. Gadi Eisenkot, a former army chief, formed a minority government that relies on the Arab-majority Ra'am party voting for it from outside. On 10 December the Knesset approved it 58–50, and Eisenkot was sworn in as prime minister, replacing Benjamin Netanyahu.",
+    "why": "Israel and the US attacked Iran on 28 February (AP), starting the war that has disrupted oil shipping and pushed up fuel prices worldwide. A new prime minister after Netanyahu's long time in office could shift Israel's approach to Iran, Gaza and the US.",
+    "next": "Eisenkot said his government would set up a committee to investigate the 7 October 2023 attack in its first week (Al Jazeera). His government does not hold a majority of seats on its own, so it depends on outside support to pass laws. Netanyahu has moved to the opposition and vowed to return to power."
   },
   "keyNumbers": [
     {
       "label": "Confidence vote",
-      "value": "Simple majority",
-      "note": "more yes than no votes; 61 is a full majority of 120",
+      "value": "58–50",
+      "note": "11 abstained, 10 Dec",
       "hot": true
     },
     {
       "label": "Eisenkot's bloc",
       "value": "47",
-      "note": "Netanyahu's bloc: 46 (Reuters)"
+      "note": "of 120 seats"
     },
     {
       "label": "Likud",
@@ -46,27 +46,11 @@
       "label": "Outside support",
       "value": "19",
       "note": "Ra'am and Joint List seats"
-    },
-    {
-      "label": "UTJ",
-      "value": "7",
-      "note": "seats; signed a deal on 9 Dec"
     }
   ],
   "forYou": "Who governs Israel affects the course of the war with Iran, and so oil prices, fuel costs and flights over West Asia, including for Indian travellers and workers in the Gulf.",
-  "upcoming": [
-    {
-      "date": "2026-12-10",
-      "label": "10 Dec",
-      "text": "Knesset session to approve and swear in the Eisenkot government, moved to 5:30 pm Israel time (9 pm IST) (Times of Israel)"
-    },
-    {
-      "date": "2026-12-14",
-      "label": "14 Dec",
-      "text": "Latest date for the Knesset confidence vote (Knesset spokesperson)"
-    }
-  ],
-  "next": "The Knesset confidence vote at 5:30 pm Israel time on 10 December; how many UTJ members vote for the government; whether any of Eisenkot's own MKs abstain or vote against.",
+  "upcoming": [],
+  "next": "Eisenkot's first week: the promised 7 October inquiry committee and his government's first votes without a majority of its own.",
   "links": [
     "west-asia-oil"
   ],
@@ -588,6 +572,50 @@
         }
       ],
       "added": "2026-12-10"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "10 Dec 2026",
+      "phase": "leadership",
+      "title": "Knesset approves Eisenkot's government 58–50; Netanyahu leaves office",
+      "summary": "Israel's parliament approved Gadi Eisenkot's government by 58 votes to 50 on Thursday, with 11 abstentions, per Al Jazeera and GV Wire. Al Jazeera said Eisenkot and his cabinet were sworn in straight after the vote, ending Benjamin Netanyahu's time as prime minister; it said he had held power for 19 years and was Israel's longest-serving leader. The Arab-majority Ra'am party backed the government from outside, and the Joint List's 11 members abstained (Al Jazeera). Former prime minister Naftali Bennett voted against, per GV Wire. Eisenkot said Avigdor Lieberman will be defence minister, Yair Lapid foreign minister and Yair Golan national security minister, and that he will also be interior minister (Al Jazeera). \"We must create unity in Israeli society,\" he said. Netanyahu, now in opposition, said the government was based on \"lies\" and vowed to return to power, per Al Jazeera.",
+      "status": "Confirmed · Knesset vote (via Al Jazeera, GV Wire)",
+      "numbers": [
+        {
+          "k": "For",
+          "v": "58"
+        },
+        {
+          "k": "Against",
+          "v": "50"
+        },
+        {
+          "k": "Abstained",
+          "v": "11"
+        },
+        {
+          "k": "Netanyahu in power",
+          "v": "19 years (Al Jazeera)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+          "primary": true
+        },
+        {
+          "name": "GV Wire",
+          "url": "https://gvwire.com/2026/12/10/israels-knesset-approves-eisenkot-government-in-58-50-vote-ending-netanyahus-tenure/"
+        },
+        {
+          "name": "JNS",
+          "url": "https://www.jns.org/news/israel-news/edit-hold-hold-knesset-approves-eisenkot-government-ousting-netanyahu"
+        }
+      ],
+      "added": "2026-12-11",
+      "differs": "GV Wire said the government was expected to be sworn in shortly after the vote; Al Jazeera reported that it was. JNS reported that two UTJ members, Eliakim Stark and Meir Porush, voted against despite their party's coalition deal; the other outlets read did not say how UTJ voted.",
+      "key": true
     }
   ]
 }

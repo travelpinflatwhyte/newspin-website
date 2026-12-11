@@ -16,7 +16,7 @@
   "dek": "From Claude 4 to the Mythos-class models, a pause under US export controls, and a Nasdaq listing on 19 November 2026.",
   "seoTitle": "Anthropic timeline 2025–2026: Claude models, IPO",
   "importance": 4,
-  "status": "Bans using Claude to find new ways to break encryption",
+  "status": "Nscale pauses a data-centre site meant for Anthropic",
   "tone": "hot",
   "big": "≈ $121",
   "delta": "▲ ≈ 8% on 3 Dec",
@@ -1316,7 +1316,37 @@
         }
       ],
       "added": "2026-12-10"
+    },
+    {
+      "date": "2026-12-09",
+      "dateLabel": "9 Dec 2026",
+      "phase": "ai",
+      "title": "Nscale pauses work on a West Virginia data-centre campus meant for Anthropic while it seeks financing",
+      "summary": "Nscale, a UK company building data centres, said on 9 December it is beginning a \"managed ramp-down\" of work at its Monarch Compute Campus in Mason County, West Virginia, while it arranges financing, per StockAnalysis and Bisnow. Anthropic agreed in August to rent computing power there for $45 billion. Nscale said work will pause in stages and expects financing to close in the first quarter of 2027, after which building will resume. Bisnow said Nscale's talks with Nvidia over a loan guarantee have taken longer than expected. Anthropic has not commented in the reports. The Motley Fool said the news added to doubts about AI spending as US shares fell on 10 December.",
+      "status": "Stated · Nscale (via StockAnalysis, Bisnow)",
+      "numbers": [
+        {
+          "k": "Anthropic contract",
+          "v": "$45 bn"
+        },
+        {
+          "k": "Financing expected",
+          "v": "Q1 2027 (Nscale)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/",
+          "primary": true
+        },
+        {
+          "name": "Bisnow",
+          "url": "https://www.bisnow.com/news/national/data-center-capital-markets/neocloud-company-pauses-work-on-anthropic-data-center-project"
+        }
+      ],
+      "added": "2026-12-11"
     }
   ],
-  "updated": "2026-12-10"
+  "updated": "2026-12-11"
 }

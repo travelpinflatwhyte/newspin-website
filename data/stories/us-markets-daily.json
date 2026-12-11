@@ -10,38 +10,43 @@
   "dek": "How the S&P 500, Dow and Nasdaq opened and closed each trading day, the gap at the open, and the reasons reporters gave. Dates are US dates; the close comes at 2:30 am IST.",
   "seoTitle": "S&P 500, Dow and Nasdaq today: open, close and gap, day by day",
   "importance": 4,
-  "status": "Fed raises rates; S&P 500 flat",
+  "status": "S&P 500 falls 2.9% as inflation stays at 3.7%",
   "tone": "live",
-  "big": "7,258.07",
-  "delta": "▲ 0.01%",
-  "bigLabel": "S&P 500 close on Wednesday 9 Dec (US time), per AP and Vista Partners",
-  "updated": "2026-12-10",
+  "big": "7,046.57",
+  "delta": "▼ 2.9%",
+  "bigLabel": "S&P 500 close on Thursday 10 Dec (US time), per AP; its worst day in nearly three weeks",
+  "updated": "2026-12-11",
   "market": {
     "index": "S&P 500",
     "second": "Dow and Nasdaq",
     "tz": "US time; closes 2:30 am IST"
   },
   "glance": {
-    "what": "The Fed raised its main rate by a quarter point to 4%–4.25% on Wednesday 9 December, its second rise this year, and its projections point to more rises in 2027. The S&P 500 dipped after the decision but closed almost unchanged at 7,258.07. Micron jumped 11%; Microsoft fell 4%.",
-    "why": "Higher US interest rates make borrowing dearer and tend to weigh on share prices, especially tech. Doubts about AI spending and new US tariff proposals are also weighing on tech shares. Big US moves often set the tone for Indian markets the next trading day.",
-    "next": "US consumer price data for November are due this week; traders will watch them for signs of how far the Fed may go in 2027."
+    "what": "US consumer prices were 3.7% higher in November than a year earlier, official figures showed on Thursday 10 December, a day after the Fed raised its main rate to 4%–4.25%. Shares fell across the board: the S&P 500 lost 2.9% to 7,046.57, the Dow 3.1% and the Nasdaq 3%. Nvidia fell 5.5%.",
+    "why": "Inflation that stays high makes more Fed rate rises likely, and higher rates tend to weigh on share prices, especially tech. Doubts about AI spending are also weighing on tech shares. Big US moves often set the tone for Indian markets the next trading day.",
+    "next": "Friday 11 December is the next session. US government funding runs out at the end of the day unless the Senate passes the House stopgap."
   },
   "keyNumbers": [
     {
-      "label": "S&P 500, 9 Dec",
-      "value": "7,258.07",
-      "note": "+0.01%",
+      "label": "S&P 500, 10 Dec",
+      "value": "7,046.57",
+      "note": "−2.9%",
       "hot": true
     },
     {
       "label": "Dow",
-      "value": "50,735.17",
-      "note": "−0.01%"
+      "value": "49,148.59",
+      "note": "−3.1%"
     },
     {
       "label": "Nasdaq",
-      "value": "24,063.38",
-      "note": "+0.16%"
+      "value": "23,334.34",
+      "note": "−3.0%"
+    },
+    {
+      "label": "US inflation, Nov",
+      "value": "3.7%",
+      "note": "core 2.9% (BLS)"
     },
     {
       "label": "Fed funds rate",
@@ -50,13 +55,13 @@
     },
     {
       "label": "10-year yield",
-      "value": "≈ 4.94%",
-      "note": "Vista Partners"
+      "value": "≈ 4.92%",
+      "note": "AP, The Motley Fool"
     }
   ],
   "forYou": "Indian IT companies earn much of their money in the US, and foreign investors move money between the two markets, so a sharp Wall Street fall often shows up in Indian shares the next morning. This is information, not investment advice.",
   "upcoming": [],
-  "next": "Next session: Thursday 10 December. US consumer price data for November are due this week.",
+  "next": "Next session: Friday 11 December. US government funding runs out at the end of that day unless Congress acts.",
   "links": [
     "india-markets-daily",
     "nvidia-huang-investigation",
@@ -1157,7 +1162,72 @@
       "differs": "How far shares fell during the afternoon differs: AP says the S&P 500 fell as much as 1.4% after the announcement; Vista Partners says the Dow fell as much as 0.9%. The Russell 2000 close is given as 2,734.85 (AP) and 2,734.86 (Vista Partners). The 10-year yield was 4.95% during the Fed chair's news conference (Reuters) and 4.937% at the close (Vista Partners).",
       "key": true,
       "added": "2026-12-10"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "10 Dec 2026",
+      "phase": "market",
+      "title": "S&P 500 falls 2.9% and the Dow 1,587 points as US inflation stays at 3.7%",
+      "summary": "US consumer prices were 3.7% higher in November than a year earlier, the Bureau of Labor Statistics said on Thursday; prices fell 0.1% from October as energy got cheaper. Core prices, which leave out food and energy, rose 0.2% in the month and 2.9% over the year. Stocktitan said the figures matched economists' forecasts. Shares then fell across the market, a day after the Fed's rate rise: the S&P 500 dropped 211.50 points, or 2.9%, to 7,046.57, its worst day in nearly three weeks, per AP. Nearly 95% of its stocks fell. The Dow fell 1,586.58 points (3.1%) to 49,148.59 and the Nasdaq 729.04 points (3%) to 23,334.34. AP said the S&P 500 is now 9.9% below its record. Nvidia fell 5.5% on the day of its chief executive's classified hearing in Congress; Broadcom rose 2% after strong results. The Motley Fool said a pause at a data-centre site being built for Anthropic added to doubts about AI spending. The 10-year Treasury yield touched 4.99% after the inflation report and ended near 4.92%. No report gave the opening level. What it means: a big Wall Street fall often weighs on Indian shares the next morning.",
+      "status": "Official data · US Bureau of Labor Statistics; Market data · AP, The Motley Fool",
+      "numbers": [
+        {
+          "k": "S&P 500",
+          "v": "7,046.57 (−211.50, −2.9%)"
+        },
+        {
+          "k": "Dow",
+          "v": "49,148.59 (−1,586.58, −3.1%)"
+        },
+        {
+          "k": "Nasdaq",
+          "v": "23,334.34 (−729.04, −3.0%)"
+        },
+        {
+          "k": "US inflation, Nov",
+          "v": "3.7% a year; −0.1% on the month"
+        },
+        {
+          "k": "Core inflation, Nov",
+          "v": "2.9% a year; +0.2% on the month"
+        },
+        {
+          "k": "10-year yield",
+          "v": "≈ 4.92%"
+        },
+        {
+          "k": "Nvidia",
+          "v": "−5.5%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AP (via Spectrum News)",
+          "url": "https://spectrumlocalnews.com/us/snplus/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
+          "primary": true
+        },
+        {
+          "name": "AP (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html"
+        },
+        {
+          "name": "US Bureau of Labor Statistics",
+          "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+        },
+        {
+          "name": "The Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/"
+        },
+        {
+          "name": "Stocktitan",
+          "url": "https://www.stocktitan.net/articles/november-2026-cpi-inflation-report"
+        }
+      ],
+      "added": "2026-12-11",
+      "differs": "The Motley Fool gives the falls as 2.91% (S&P 500), 3.13% (Dow) and 3.03% (Nasdaq); AP rounds them to 2.9%, 3.1% and 3%. The Motley Fool calls the inflation report \"hot\"; AP says it was roughly in line with forecasts.",
+      "key": true,
+      "link": "nvidia-huang-investigation"
     }
   ],
-  "deltaTone": "neutral"
+  "deltaTone": "bad"
 }

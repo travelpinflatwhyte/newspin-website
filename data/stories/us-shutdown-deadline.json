@@ -14,17 +14,17 @@
  "dek": "Three US shutdowns in a year, a stopgap that runs out on 11 December, and a fight over money for the Iran war.",
  "seoTitle": "US government shutdown deadline: 11 Dec timeline",
  "importance": 3,
- "status": "Senate package fails 45–50; House stopgap waits; deadline 11 Dec",
+ "status": "Senate to vote 11 Dec on House stopgap to 19 March",
  "tone": "live",
  "big": "11 Dec",
  "delta": "funding runs out",
  "deltaTone": "neutral",
  "bigLabel": "Current US government funding ends at 11:59 pm US Eastern time on 11 December (10:29 am IST on 12 December) unless Congress passes a new law.",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "glance": {
   "what": "Most of the US government is funded by a stopgap law that runs out on 11 December. In the past year the US has had a 43-day full shutdown and a record 76-day shutdown of Homeland Security.",
   "why": "In a shutdown, unfunded agencies stop non-essential work and many federal workers go unpaid, including air traffic controllers and airport screeners, which has meant flight cuts and long security queues before.",
-  "next": "The House passed a stopgap on 9 December, 344–74, to fund most of the government to 19 March 2027. The same day a Senate test vote on a bigger package failed 45–50, with Democrats seeking limits on the Iran war. The Senate must pass a bill, and the House must agree to any changes, by 11:59 pm US Eastern time on 11 December (10:29 am IST on 12 December) to avoid a shutdown."
+  "next": "Senate leader John Thune dropped the bigger Senate package on 10 December and set a vote on the House stopgap, which the House passed 344–74 and which funds most of the government to 19 March 2027. A final Senate vote is expected on Friday 11 December; CBS News said this makes a shutdown unlikely. Funding runs out at 11:59 pm US Eastern time on 11 December (10:29 am IST on 12 December)."
  },
  "keyNumbers": [
   {
@@ -62,7 +62,7 @@
    "text": "New Congress meets"
   }
  ],
- "next": "Whether the Senate passes the House stopgap to 19 March or revives its bigger package; funding runs out at the end of 11 December, US Eastern time.",
+ "next": "The Senate's vote on the House stopgap on 11 December; funding runs out at the end of that day, US Eastern time.",
  "links": [
   "us-midterms-2026",
   "west-asia-oil",
@@ -551,6 +551,36 @@
     }
    ],
    "added": "2026-12-10"
+  },
+  {
+   "date": "2026-12-10",
+   "dateLabel": "10 Dec 2026",
+   "phase": "policy",
+   "title": "Thune drops the Senate package and sets a Friday vote on the House stopgap",
+   "summary": "Senate Majority Leader John Thune said on Thursday the Senate would take up the House-passed stopgap, which funds most of the government to 19 March 2027, and set aside the bigger Senate package that Democrats blocked on Wednesday. \"We play the hand we're dealt, and we're going to keep the government open,\" he said, per CBS News. A final vote is expected on Friday 11 December unless senators agree to hold it sooner, per Newsmax. CBS News said the move makes a shutdown unlikely. Democrats had sought limits on Pentagon funds for offensive action in the Iran war; the stopgap does not include them. Funding runs out at midnight US Eastern time at the end of Friday.",
+   "status": "Stated · John Thune (via CBS News, Newsmax)",
+   "numbers": [
+    {
+     "k": "Stopgap runs to",
+     "v": "19 March 2027"
+    },
+    {
+     "k": "House vote, 9 Dec",
+     "v": "344–74"
+    }
+   ],
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/",
+     "primary": true
+    },
+    {
+     "name": "Newsmax (via Yahoo News)",
+     "url": "https://www.yahoo.com/news/politics/articles/thune-scuttles-megabill-senate-votes-210824299.html"
+    }
+   ],
+   "added": "2026-12-11"
   }
  ]
 }

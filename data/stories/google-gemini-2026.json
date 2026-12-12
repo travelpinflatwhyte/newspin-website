@@ -13,7 +13,7 @@
   "dek": "Google went from Gemini 3 to three Gemini 4 models in under a year, while pushing AI into Search, Android and free video tools.",
   "seoTitle": "Google Gemini timeline 2025–2026: Gemini 3 to 4",
   "importance": 4,
-  "status": "Gemini agent for work rolls out worldwide",
+  "status": "Releases Gemini Transcribe 1 speech-to-text models",
   "tone": "live",
   "big": "Gemini 4",
   "delta": "Argon, Carbon, Hydrogen, Neon",
@@ -561,7 +561,37 @@
         }
       ],
       "added": "2026-12-10"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "10 Dec 2026",
+      "phase": "ai",
+      "title": "Google releases Gemini Transcribe 1 and Transcribe Live 1, new speech-to-text models",
+      "summary": "Google released two models that turn speech into text, replacing its Gemini 3.5 transcription models. Transcribe Live 1 works in real time, for voice assistants and phone calls, in 88 languages. Transcribe 1 handles recordings of up to eight hours in 93 languages, marks when each word was said and can tell apart up to eight speakers in recordings under 15 minutes. Both accept up to 1,000 custom words, such as drug names, per request. Google says Transcribe 1 is about 30% faster than the model it replaces. Developers can use them now through the Gemini API; they also power automatic captions on YouTube and features in the Gemini app, with Chrome to follow. What it means: automatic captions and meeting transcripts from Google should get more accurate, especially for names and technical terms.",
+      "status": "Confirmed · Google (via TestingCatalog, Crypto Briefing)",
+      "numbers": [
+        {
+          "k": "Languages",
+          "v": "93 (Transcribe 1); 88 (Live 1)"
+        },
+        {
+          "k": "Longest recording",
+          "v": "8 hours"
+        }
+      ],
+      "sources": [
+        {
+          "name": "TestingCatalog",
+          "url": "https://www.testingcatalog.com/google-launches-gemini-transcribe-1-and-transcribe-live-1/",
+          "primary": true
+        },
+        {
+          "name": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/google-gemini-transcribe-live-1-launch/"
+        }
+      ],
+      "added": "2026-12-12"
     }
   ],
-  "updated": "2026-12-10"
+  "updated": "2026-12-12"
 }

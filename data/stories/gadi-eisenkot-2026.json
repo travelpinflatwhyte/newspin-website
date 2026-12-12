@@ -19,7 +19,7 @@
   "delta": "Knesset confidence vote, 10 Dec",
   "deltaTone": "neutral",
   "bigLabel": "The Knesset approved Eisenkot's government by 58 votes to 50 on 10 December, and he was sworn in as prime minister the same night (Times of Israel, Axios, Al Jazeera).",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "glance": {
     "what": "Gadi Eisenkot is a former chief of staff of Israel's military. He left Benny Gantz's National Unity party in 2025, launched his own party, Yashar, and came second to Netanyahu's Likud in the October 2026 election. On 10 December the Knesset approved his coalition government, ending Benjamin Netanyahu's time as prime minister.",
     "why": "Israel's prime minister shapes the wars and ceasefires in Gaza and the wider region, relations with the US and Iran, and oil and shipping routes through the Middle East. Eisenkot has said he will carry out Trump's Gaza plan and set up an inquiry into the 7 October 2023 attack.",
@@ -295,6 +295,32 @@
         }
       ],
       "added": "2026-12-11"
+    },
+    {
+      "date": "2026-12-11",
+      "dateLabel": "11 Dec 2026",
+      "phase": "leadership",
+      "title": "Eisenkot's first government decision sets up an eight-member security cabinet",
+      "summary": "In its first decision, Eisenkot's government approved an eight-member security cabinet, the small group of ministers that decides on war and security, per the Times of Israel and the Jewish Chronicle. It includes Eisenkot, Deputy Prime Minister Yoram Cohen, Defence Minister Avigdor Lieberman, Foreign Minister Yair Lapid, National Security Minister Yair Golan, Finance Minister Liran Avisar Ben Horin, Justice Minister Oded Forer and Transportation Minister Keren Terner. At his first cabinet meeting, held overnight after the swearing-in, Eisenkot said: \"We will do everything we can for all citizens of Israel.\" The government's programme includes a state commission of inquiry into 7 October, per the Jewish Chronicle; no commission had been formally set up in the reports read.",
+      "status": "Confirmed · Israeli government (via Times of Israel, Jewish Chronicle)",
+      "numbers": [
+        {
+          "k": "Security cabinet members",
+          "v": "8"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/in-first-decision-eisenkot-government-approves-8-member-national-security-cabinet/",
+          "primary": true
+        },
+        {
+          "name": "The Jewish Chronicle",
+          "url": "https://www.thejc.com/news/israel/eisenkot-approves-security-cabinet-and-vows-to-govern-for-all-israelis-e8ebmyo2"
+        }
+      ],
+      "added": "2026-12-12"
     }
   ]
 }

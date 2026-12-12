@@ -9,23 +9,23 @@
   "dek": "From near 89 to the dollar in January to a record low near 96.90, then a rebound in November. What moved the rupee this year.",
   "seoTitle": "Rupee vs dollar 2026: record lows and the rebound",
   "importance": 4,
-  "status": "Flat at 92.53 per dollar; Fed raises US rates",
+  "status": "Up to 92.43 per dollar as oil falls",
   "tone": "live",
-  "big": "92.53",
-  "delta": "Flat on 9 Dec",
+  "big": "92.43",
+  "delta": "▲ 0.37% on 11 Dec",
   "deltaTone": "neutral",
-  "bigLabel": "Rupees per US dollar at the close on 9 Dec (Reuters, via Business Recorder; IUX24). Eight-month high of 92.20 on 25 Nov; record closing low 96.88 on 8 Oct.",
-  "updated": "2026-12-10",
+  "bigLabel": "Rupees per US dollar at the close on 11 Dec (Business Standard; PTI 92.45). Eight-month high of 92.20 on 25 Nov; record closing low 96.88 on 8 Oct.",
+  "updated": "2026-12-12",
   "glance": {
     "what": "The rupee hit a string of record lows in 2026, with a record closing low of 96.88 per dollar on 8 October. It strengthened for most of November, closing at an eight-month high of 92.20 on 25 November. After slipping to 93.00 on 27 November, it rose 60 paise to 92.40 on 30 November on foreign inflows and closed unchanged on 1 December, per PTI. It fell 53 paise to 92.95 on 2 December and ended little changed at 92.97 on 3 December. On 4 December it closed at 93.00 (PTI; Reuters 92.97) after the RBI raised its repo rate by half a point to 6%.",
     "why": "A weaker rupee makes imports like oil, electronics and foreign travel or education more expensive, and adds to inflation.",
-    "next": "The US Fed raised rates by a quarter point on 9 December, after Indian markets closed, and signalled more rises in 2027; a stronger dollar would add pressure. Oil prices and foreign investor flows are the other near-term factors."
+    "next": "The rupee dipped to about 92.75 on 10 December after the US Fed raised rates, then rose to 92.43 on 11 December as oil prices fell and foreign investors bought Indian shares. The Fed has signalled more rises in 2027, which could strengthen the dollar."
   },
   "keyNumbers": [
     {
-      "label": "Rupee per $, 9 Dec",
-      "value": "92.53",
-      "note": "close, flat (Reuters)",
+      "label": "Rupee per $, 11 Dec",
+      "value": "92.43",
+      "note": "close (Business Standard)",
       "hot": true
     },
     {
@@ -46,7 +46,7 @@
   ],
   "forYou": "Anything priced in dollars costs more: foreign trips, overseas tuition, imported gadgets. Families receiving money from abroad get more rupees per dollar or dirham.",
   "upcoming": [],
-  "next": "How the rupee reacts to the Fed's 9 December rate rise and its signal of more rises in 2027; oil prices and foreign investor flows.",
+  "next": "Oil prices and foreign investor flows; the Fed's signal of more US rate rises in 2027.",
   "links": [
     "west-asia-oil",
     "rbi-rate-cycle"
@@ -928,6 +928,68 @@
       ],
       "link": "us-markets-daily",
       "added": "2026-12-10"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "10 Dec 2026",
+      "phase": "market",
+      "title": "Rupee falls to about 92.75 per dollar after the Fed's rate rise",
+      "summary": "The rupee weakened to about 92.75 per US dollar on Thursday, ending a run of gains, after the US Federal Reserve raised rates and signalled more rises in 2027, per PTI (via Daily Excelsior) and All India Radio. It opened at 92.52. Dealers cited strong dollar demand from importers and weaker Indian shares. Brent crude rose to $90.32 a barrel.",
+      "status": "Market data · PTI, All India Radio",
+      "numbers": [
+        {
+          "k": "Close, 10 Dec",
+          "v": "≈ 92.75 per $"
+        }
+      ],
+      "differs": "PTI gave a provisional close of 92.75 (down 17 paise) and later 92.73 (down 15 paise); All India Radio gave 92.77 (down 24 paise), the same closing level Business Standard uses.",
+      "sources": [
+        {
+          "name": "PTI (via Daily Excelsior)",
+          "url": "https://www.dailyexcelsior.com/rupee-falls-17-paise-to-close-at-92-75-against-us-dollar/",
+          "primary": true
+        },
+        {
+          "name": "All India Radio",
+          "url": "https://www.airnews.in/articles/a79668f4eb-rupee-falls-24-paise-to-92-77-as-fed-signals-bite"
+        },
+        {
+          "name": "Deccan Herald (PTI)",
+          "url": "https://www.deccanherald.com/business/rupee-falls-15-paise-to-close-at-9273-against-us-dollar-4249713"
+        }
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "date": "2026-12-11",
+      "dateLabel": "11 Dec 2026",
+      "phase": "market",
+      "title": "Rupee rises to 92.43 per dollar as oil prices fall",
+      "summary": "The rupee rose 0.37% to 92.43 per US dollar on Friday, from 92.77, per Business Standard. Brent crude fell about 4% to around $86 a barrel, which cuts dollar demand from oil importers, and foreign investors bought Indian shares, per Business Standard and PTI (via Deccan Herald). Foreign institutional investors bought shares worth ₹4,985.56 crore on Thursday, per exchange data cited by PTI. Business Standard reports the rupee gained about 0.6% over the week. What it means: a stronger rupee makes imports such as fuel and foreign travel slightly cheaper.",
+      "status": "Market data · Business Standard, PTI",
+      "numbers": [
+        {
+          "k": "Close, 11 Dec",
+          "v": "92.43 per $ (+0.37%)"
+        },
+        {
+          "k": "Brent crude",
+          "v": "≈ $86 (−4%)"
+        }
+      ],
+      "differs": "PTI reports a provisional close of 92.45, up 28 paise from 92.73.",
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://business-standard.com/economy/news/rupee-strengthens-to-92-43-per-dollar-on-softer-crude-foreign-inflows-126121101050_1.html",
+          "primary": true
+        },
+        {
+          "name": "Deccan Herald (PTI)",
+          "url": "https://www.deccanherald.com/business/markets/rupee-rebounds-to-9245-against-dollar-as-crude-oil-prices-slide-4250636"
+        }
+      ],
+      "added": "2026-12-12"
     }
   ]
 }

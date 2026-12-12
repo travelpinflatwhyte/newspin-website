@@ -13,16 +13,16 @@
   "dek": "A tariff cut was announced with fanfare. Nine months later, courts, new duties and a sanctions law have kept it in limbo.",
   "seoTitle": "India–US trade deal 2026: tariffs timeline",
   "importance": 4,
-  "status": "Goyal: deal likely 'in coming days'",
+  "status": "Rubio: no deal announcement set for G20",
   "tone": "hot",
   "big": "10%",
   "delta": "deal unsigned",
   "bigLabel": "US duty on most Indian goods since 24 Jul",
-  "updated": "2026-12-10",
+  "updated": "2026-12-12",
   "glance": {
     "what": "The US and India announced a deal in February to cut US tariffs on Indian goods to 18% from 50%. On 18 November India's Commerce Secretary said the deal is \"more or less finalised\" but cannot be signed until the US sets its new tariff structure.",
     "why": "US tariffs decide how competitive Indian exports like textiles, gems, engineering goods and pharma are in India’s biggest export market.",
-    "next": "Piyush Goyal said on 8 December the deal is likely to be concluded \"in the coming days\", with most key points settled; no signing date has been given. Prime Minister Modi is due in the US for the G20 summit on 14–15 December, but it is not clear whether a deal will be announced there. The US has proposed a tariff of up to 25% on Indian goods, cut to 17% with a trade deal; comments are due by 5 January."
+    "next": "Piyush Goyal said on 8 December the deal is likely to be concluded \"in the coming days\". On 9 December US Secretary of State Marco Rubio said the US is \"not scheduled to announce a trade deal with India\" at the G20 summit in Miami on 14–15 December, and the remaining obstacles need \"a few more weeks of attention\". The US has proposed a tariff of up to 25% on Indian goods, cut to 17% with a trade deal; comments are due by 5 January."
   },
   "keyNumbers": [
     {
@@ -57,7 +57,7 @@
     {
       "date": "2026-12-14",
       "label": "14–15 Dec",
-      "text": "G20 summit in the US; a possible moment to announce phase one"
+      "text": "G20 summit in Miami; Rubio said on 9 Dec no India deal announcement is scheduled there"
     },
     {
       "date": "2027-01-05",
@@ -65,7 +65,7 @@
       "text": "Comments due on the proposed US tariff"
     }
   ],
-  "next": "A possible announcement around the G20 summit on 14–15 December; comments on the proposed 25% US tariff by 5 January.",
+  "next": "Rubio says the remaining issues need \"a few more weeks\"; the G20 summit on 14–15 December; comments on the proposed 25% US tariff by 5 January.",
   "links": [
     "us-tariffs-2026",
     "russian-oil",
@@ -525,6 +525,26 @@
         }
       ],
       "added": "2026-12-10"
+    },
+    {
+      "date": "2026-12-09",
+      "dateLabel": "9 Dec 2026",
+      "phase": "trade",
+      "title": "Rubio says the US is not set to announce an India deal at the G20 summit",
+      "summary": "US Secretary of State Marco Rubio said on 9 December that the US is \"not scheduled to announce a trade deal with India\" at the G20 summit in Miami, per PTI (via Business Standard) and Reuters (via Business Recorder). \"We have made significant progress,\" he told reporters in Washington. He said the remaining obstacles \"are not insurmountable\" and \"just require a few more weeks of attention\". He also said: \"I'm not sure as I speak to you now that we are prepared to do an announcement on India at G20.\" No date for a deal has been set. What it means: US duties on most Indian goods stay at their current level for now.",
+      "status": "Stated · Marco Rubio",
+      "sources": [
+        {
+          "name": "Business Standard (PTI)",
+          "url": "https://www.business-standard.com/external-affairs-defence-security/news/not-set-to-announce-india-trade-deal-at-g20-summit-us-secy-of-state-rubio-126121000015_1.html",
+          "primary": true
+        },
+        {
+          "name": "Reuters (via Business Recorder)",
+          "url": "https://www.brecorder.com/news/40452985/india-us-unlikely-to-announce-trade-deal-at-miami-g20-summit-rubio-says"
+        }
+      ],
+      "added": "2026-12-12"
     }
   ]
 }

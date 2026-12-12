@@ -12,20 +12,20 @@
   "importance": 4,
   "status": "Updated with each release",
   "tone": "live",
-  "big": "49",
+  "big": "50",
   "delta": "releases tracked",
   "bigLabel": "Major model launches from the leading AI companies since January 2025",
-  "updated": "2026-12-09",
+  "updated": "2026-12-12",
   "glance": {
-    "what": "Since January 2025, the leading labs have released a major model roughly every two weeks. OpenAI moved from GPT-4.5 to GPT-6, Anthropic from Claude 4 to Fable 5.2, Google from Gemini 3 to Gemini 4, Meta from Llama to Muse, and Chinese labs closed much of the gap with open models.",
+    "what": "Since January 2025, the leading labs have released a major model roughly every two weeks. OpenAI moved from GPT-4.5 to GPT-6.3 Astra, Anthropic from Claude 4 to Fable 5.2, Google from Gemini 3 to Gemini 4, Meta from Llama to Muse, and Chinese labs closed much of the gap with open models.",
     "why": "Each release changes which AI tools are best and cheapest for writing, coding, search and work. Launches often land within days of each other as companies compete.",
     "next": "Grok 5 and DeepSeek V4.1 Pro are both promised without dates."
   },
   "keyNumbers": [
     {
       "label": "OpenAI latest",
-      "value": "GPT-6.2 Astra",
-      "note": "Nov 2026",
+      "value": "GPT-6.3 Astra",
+      "note": "Dec 2026",
       "hot": true
     },
     {
@@ -1177,6 +1177,33 @@
       ],
       "link": "google-gemini-2026",
       "added": "2026-12-09"
+    },
+    {
+      "date": "2026-12-11",
+      "dateLabel": "11 Dec 2026",
+      "phase": "ai",
+      "title": "OpenAI: GPT-6.3 Astra",
+      "summary": "OpenAI's new top model, less than a month after GPT-6.2 Astra. It takes in sound and video directly and has a 'persistent mode' that can work on one task for hours or more than a day. In ChatGPT and Codex for paid plans and in the API, at unchanged prices of $8/$40 per million input/output tokens. Artificial Analysis scores it 64, just behind Claude Fable 5.2 (65), per The Decoder.",
+      "status": "Released",
+      "numbers": [
+        {
+          "k": "API price (in / out)",
+          "v": "$8 / $40 per m tokens"
+        }
+      ],
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "primary": true
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/"
+        }
+      ],
+      "link": "openai-2026",
+      "added": "2026-12-12"
     }
   ],
   "order": "desc"

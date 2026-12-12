@@ -14,7 +14,7 @@
   "dek": "Cheap, open models from DeepSeek, Alibaba, Moonshot and Zhipu closed much of the gap with US labs, and sparked accusations of copying.",
   "seoTitle": "Chinese AI models 2025–2026: DeepSeek V4, Qwen, Kimi",
   "importance": 3,
-  "status": "MiniMax releases M4; DeepSeek sets limits on open releases",
+  "status": "Reuters: DeepSeek weighs a $250 bn Shanghai listing",
   "tone": "live",
   "big": "6",
   "delta": "releases in ~2 months",
@@ -22,7 +22,7 @@
   "glance": {
     "what": "DeepSeek's R1 shook the industry in January 2025. In 2026 Chinese labs released a wave of large open-weight models, including DeepSeek V4, Moonshot's Kimi K3, Alibaba's Qwen3.8-Max and Zhipu's GLM-5.2, often far cheaper than US rivals. In November Alibaba released Qwen4-Max and Zhipu GLM-5.4. On 4 December it released Qwen4-35B-A3B, the first Qwen4 model with downloadable weights.",
     "why": "Open, cheap models let anyone build AI products without paying US companies, and they sit at the centre of the US–China technology contest.",
-    "next": "DeepSeek has confirmed a V4.1 Pro, with no date; more open Qwen4 sizes may follow. Reuters reports that US computing limits could delay Zhipu's GLM-5.5 to 2027 and Moonshot's Kimi K4 to around mid-2027."
+    "next": "DeepSeek has confirmed a V4.1 Pro, with no date; more open Qwen4 sizes may follow. Reuters reports that US computing limits could delay Zhipu's GLM-5.5 to 2027 and Moonshot's Kimi K4 to around mid-2027. Reuters reports DeepSeek aims to file for a Shanghai listing by 6 February."
   },
   "keyNumbers": [
     {
@@ -49,7 +49,7 @@
   ],
   "forYou": "Chinese models are free to download and run, and some apps you use may be built on them. Their chatbots follow Chinese content rules, which shape answers on some political topics.",
   "upcoming": [],
-  "next": "DeepSeek V4.1 Pro, undated; MiniMax M4 downloadable weights, 'soon'; GLM-5.5, reportedly delayed.",
+  "next": "DeepSeek V4.1 Pro, undated; MiniMax M4 downloadable weights, 'soon'; GLM-5.5, reportedly delayed. DeepSeek IPO filing targeted by 6 February, per Reuters.",
   "links": [
     "ai-model-tracker",
     "anthropic-2026"
@@ -598,7 +598,41 @@
       ],
       "link": "ai-model-tracker",
       "added": "2026-12-04"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "10 Dec 2026",
+      "phase": "market",
+      "title": "Reuters: DeepSeek weighs a Shanghai stock market listing at about $250 billion",
+      "summary": "DeepSeek is weighing a stock market listing (IPO) that would value it at about $250 billion, Reuters reported, citing two unnamed people. It aims to file papers by 6 February, the start of Lunar New Year, and to list on Shanghai's STAR Market around mid-2027. That would be nearly three times the more than $90 billion it was valued at in an October funding round, per Reuters. The people said the valuation and timing are not final and could change. DeepSeek did not reply to requests for comment. Its revenue and profits are not public.",
+      "status": "Reported · Reuters",
+      "numbers": [
+        {
+          "k": "Valuation sought",
+          "v": "≈ $250 bn (Reuters)"
+        },
+        {
+          "k": "October round valuation",
+          "v": "> $90 bn"
+        },
+        {
+          "k": "Filing target",
+          "v": "by 6 Feb 2027"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters (via AOL)",
+          "url": "https://www.aol.com/articles/exclusive-deepseek-weighs-250-billion-091143000.html",
+          "primary": true
+        },
+        {
+          "name": "PYMNTS",
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/deepseek-plans-to-nearly-triple-valuation-to-250-billion-in-shanghai-ipo/"
+        }
+      ],
+      "added": "2026-12-12"
     }
   ],
-  "updated": "2026-12-05"
+  "updated": "2026-12-12"
 }

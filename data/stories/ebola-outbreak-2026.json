@@ -1,595 +1,668 @@
 {
- "slug": "ebola-outbreak-2026",
- "short": "Ebola",
- "category": "World",
- "regions": [
-  "World"
- ],
- "title": "Ebola in Congo: the 2026 outbreak",
- "dek": "An Ebola strain with no approved vaccine has spread across eastern Congo and into four other countries, and fighting is slowing the response.",
- "seoTitle": "Ebola outbreak in Congo 2026: timeline",
- "importance": 4,
- "status": "WHO warns of a surge as fighting spreads",
- "tone": "live",
- "big": "6,388",
- "delta": "deaths, 6 Dec (CDC)",
- "deltaTone": "bad",
- "bigLabel": "Confirmed Ebola deaths in all countries as of 6 December, with 12,871 confirmed cases, per the US CDC. Counts may change.",
- "updated": "2026-12-10",
- "glance": {
-  "what": "An outbreak of the Bundibugyo strain of Ebola, declared in May, has infected 12,021 confirmed people and killed 5,904 as of 24 November, per Congo's National Institute of Public Health. Almost all cases are in the Democratic Republic of the Congo, across 8 of its 26 provinces. Uganda, Kenya, Nigeria and France have also had cases. WHO has declared it a global health emergency.",
-  "why": "Ebola spreads through contact with an infected person's body fluids and often kills. This strain has no approved vaccine or treatment. Fighting by armed groups in eastern Congo is hampering health workers, and travellers have carried the virus to other countries, which has led to airport screening and travel rules.",
-  "next": "WHO and Africa CDC have a response plan to May 2027 that they say needs about $1.58 billion. WHO and ECDC publish regular updates on case numbers. The US rule that air passengers sign they have not been in Congo runs to 18 December unless changed. The first 200 trial volunteers in Congo began receiving an experimental vaccine on 30 November; WHO hopes for first results in January 2027."
- },
- "keyNumbers": [
-  {
-   "label": "Confirmed cases, 6 Dec",
-   "value": "12,871",
-   "note": "all countries, CDC",
-   "hot": true
+  "slug": "ebola-outbreak-2026",
+  "short": "Ebola",
+  "category": "World",
+  "regions": [
+    "World"
+  ],
+  "title": "Ebola in Congo: the 2026 outbreak",
+  "dek": "An Ebola strain with no approved vaccine has spread across eastern Congo and into four other countries, and fighting is slowing the response.",
+  "seoTitle": "Ebola outbreak in Congo 2026: timeline",
+  "importance": 4,
+  "status": "Cases pass 13,000; WHO asks for a truce",
+  "tone": "live",
+  "big": "6,495",
+  "delta": "deaths, 11 Dec (Congo)",
+  "deltaTone": "bad",
+  "bigLabel": "Ebola deaths counted by Congo's health ministry as of 11 December, with 13,037 confirmed cases. Counts may change.",
+  "updated": "2026-12-12",
+  "glance": {
+    "what": "An outbreak of the Bundibugyo strain of Ebola, declared in May, has infected 13,037 confirmed people in Congo and killed 6,495 as of 11 December, per Congo's health ministry. Almost all new cases are in North Kivu and Ituri provinces in the east, where fighting continues. Uganda, Kenya, Nigeria and France have also had cases. WHO has declared it a global health emergency.",
+    "why": "Ebola spreads through contact with an infected person's body fluids and often kills. This strain has no approved vaccine or treatment. Fighting by armed groups in eastern Congo is hampering health workers, and travellers have carried the virus to other countries, which has led to airport screening and travel rules.",
+    "next": "WHO chief Tedros has asked the UN Security Council to call for a truce of at least six months; the UN peacekeeping mission's mandate, which could include it, ends on 20 December. The US rule that air passengers sign they have not been in Congo runs to 18 December unless changed. The first 200 trial volunteers in Congo began receiving an experimental vaccine on 30 November; WHO hopes for first results in January 2027."
   },
-  {
-   "label": "Deaths, 6 Dec",
-   "value": "6,388",
-   "note": "all countries, CDC"
-  },
-  {
-   "label": "Congo provinces affected",
-   "value": "8 of 26"
-  },
-  {
-   "label": "Children's share of deaths",
-   "value": "35%",
-   "note": "UNICEF"
-  }
- ],
- "forYou": "The risk to people in India is low. India screens arrivals from Congo, Uganda and South Sudan and advises against non-essential travel there. Anyone flying to the US must sign that they have not been in Congo in the past 21 days.",
- "upcoming": [
-  {
-   "date": "2026-12-18",
-   "label": "18 Dec",
-   "text": "US rule on air passengers who have been in Congo is due to end unless extended"
-  }
- ],
- "next": "First vaccine trial results, hoped for in January (WHO); whether fighting in Ituri and North Kivu eases; whether the US extends its travel rule beyond 18 December.",
- "links": [],
- "events": [
-  {
-   "date": "2026-05-17",
-   "dateLabel": "17 May 2026",
-   "phase": "world",
-   "key": true,
-   "title": "WHO declares the Ebola outbreak in Congo and Uganda a global health emergency",
-   "summary": "The World Health Organization declared an outbreak of Ebola in the Democratic Republic of the Congo (DRC) and Uganda a public health emergency of international concern, its highest alarm. The outbreak is caused by the Bundibugyo strain, for which there is no approved vaccine or treatment. WHO said it was not a pandemic emergency and advised countries not to close borders. As of 16 May there were 8 laboratory-confirmed cases, 246 suspected cases and 80 suspected deaths in Congo's Ituri province, and 2 confirmed cases in Uganda among travellers from Congo, one of whom died.",
-   "status": "Confirmed · WHO",
-   "numbers": [
+  "keyNumbers": [
     {
-     "k": "Confirmed cases, 16 May",
-     "v": "8 in DRC, 2 in Uganda"
+      "label": "Confirmed cases, 11 Dec",
+      "value": "13,037",
+      "note": "Congo health ministry",
+      "hot": true
     },
     {
-     "k": "Suspected deaths, DRC",
-     "v": "80"
+      "label": "Deaths, 11 Dec",
+      "value": "6,495",
+      "note": "Congo health ministry"
+    },
+    {
+      "label": "Congo provinces affected",
+      "value": "8 of 26"
+    },
+    {
+      "label": "Children's share of deaths",
+      "value": "35%",
+      "note": "UNICEF"
     }
-   ],
-   "differs": "AP put the early toll at more than 300 suspected cases and 88 deaths; WHO's figures as of 16 May were 246 suspected cases and 80 suspected deaths.",
-   "sources": [
+  ],
+  "forYou": "The risk to people in India is low. India screens arrivals from Congo, Uganda and South Sudan and advises against non-essential travel there. Anyone flying to the US must sign that they have not been in Congo in the past 21 days.",
+  "upcoming": [
     {
-     "name": "WHO",
-     "url": "https://www.who.int/news/item/17-05-2026-epidemic-of-ebola-disease-in-the-democratic-republic-of-the-congo-and-uganda-determined-a-public-health-emergency-of-international-concern",
-     "primary": true
+      "date": "2026-12-18",
+      "label": "18 Dec",
+      "text": "US rule on air passengers who have been in Congo is due to end unless extended"
     },
     {
-     "name": "PBS NewsHour (AP)",
-     "url": "https://pbs.org/newshour/world/who-declares-ebola-outbreak-in-congo-and-uganda-a-global-health-emergency"
+      "date": "2026-12-20",
+      "label": "20 Dec",
+      "text": "Mandate of the UN peacekeeping mission in Congo ends; renewal could include a truce demand (AP)"
     }
-   ],
-   "added": "2026-11-25"
-  },
-  {
-   "date": "2026-05-23",
-   "dateLabel": "21–23 May 2026",
-   "phase": "policy",
-   "title": "India screens arrivals and advises against non-essential travel to Congo, Uganda and South Sudan",
-   "summary": "India's health services directorate issued an advisory, displayed at Delhi airport, for passengers arriving from the DRC, Uganda and South Sudan. They must report any symptoms before immigration, and anyone who falls ill within 21 days of arriving should seek care. On 23 May the Union health ministry advised Indians to avoid non-essential travel to the three countries.",
-   "status": "Confirmed · Union health ministry",
-   "sources": [
+  ],
+  "next": "Whether the Security Council backs WHO's call for a truce when the peacekeeping mandate ends on 20 December; first vaccine trial results, hoped for in January (WHO); whether the US extends its travel rule beyond 18 December.",
+  "links": [],
+  "events": [
     {
-     "name": "ThePrint",
-     "url": "https://theprint.in/india/india-issues-ebola-advisory-for-passengers-arriving-from-high-risk-african-nations/2937292/",
-     "primary": true
+      "date": "2026-05-17",
+      "dateLabel": "17 May 2026",
+      "phase": "world",
+      "key": true,
+      "title": "WHO declares the Ebola outbreak in Congo and Uganda a global health emergency",
+      "summary": "The World Health Organization declared an outbreak of Ebola in the Democratic Republic of the Congo (DRC) and Uganda a public health emergency of international concern, its highest alarm. The outbreak is caused by the Bundibugyo strain, for which there is no approved vaccine or treatment. WHO said it was not a pandemic emergency and advised countries not to close borders. As of 16 May there were 8 laboratory-confirmed cases, 246 suspected cases and 80 suspected deaths in Congo's Ituri province, and 2 confirmed cases in Uganda among travellers from Congo, one of whom died.",
+      "status": "Confirmed · WHO",
+      "numbers": [
+        {
+          "k": "Confirmed cases, 16 May",
+          "v": "8 in DRC, 2 in Uganda"
+        },
+        {
+          "k": "Suspected deaths, DRC",
+          "v": "80"
+        }
+      ],
+      "differs": "AP put the early toll at more than 300 suspected cases and 88 deaths; WHO's figures as of 16 May were 246 suspected cases and 80 suspected deaths.",
+      "sources": [
+        {
+          "name": "WHO",
+          "url": "https://www.who.int/news/item/17-05-2026-epidemic-of-ebola-disease-in-the-democratic-republic-of-the-congo-and-uganda-determined-a-public-health-emergency-of-international-concern",
+          "primary": true
+        },
+        {
+          "name": "PBS NewsHour (AP)",
+          "url": "https://pbs.org/newshour/world/who-declares-ebola-outbreak-in-congo-and-uganda-a-global-health-emergency"
+        }
+      ],
+      "added": "2026-11-25"
     },
     {
-     "name": "Scroll",
-     "url": "https://scroll.in/latest/1093058/scroll_in"
+      "date": "2026-05-23",
+      "dateLabel": "21–23 May 2026",
+      "phase": "policy",
+      "title": "India screens arrivals and advises against non-essential travel to Congo, Uganda and South Sudan",
+      "summary": "India's health services directorate issued an advisory, displayed at Delhi airport, for passengers arriving from the DRC, Uganda and South Sudan. They must report any symptoms before immigration, and anyone who falls ill within 21 days of arriving should seek care. On 23 May the Union health ministry advised Indians to avoid non-essential travel to the three countries.",
+      "status": "Confirmed · Union health ministry",
+      "sources": [
+        {
+          "name": "ThePrint",
+          "url": "https://theprint.in/india/india-issues-ebola-advisory-for-passengers-arriving-from-high-risk-african-nations/2937292/",
+          "primary": true
+        },
+        {
+          "name": "Scroll",
+          "url": "https://scroll.in/latest/1093058/scroll_in"
+        }
+      ],
+      "added": "2026-11-25"
+    },
+    {
+      "date": "2026-08-27",
+      "dateLabel": "27 Aug 2026",
+      "phase": "policy",
+      "title": "Congo starts vaccinating health workers with a vaccine made for a different Ebola strain",
+      "summary": "Congo began vaccinating health workers in Kisangani with Ervebo, a vaccine approved only for the Zaire strain of Ebola, not Bundibugyo. It is being given under compassionate use, meaning it is untested against this strain. WHO approved 70,000 doses: about 50,000 for front-line workers and about 20,000 for a trial. The government count at the time was 5,713 confirmed cases and 2,744 deaths.",
+      "status": "Confirmed · DRC health ministry",
+      "numbers": [
+        {
+          "k": "Doses approved",
+          "v": "70,000"
+        },
+        {
+          "k": "Confirmed cases",
+          "v": "5,713"
+        },
+        {
+          "k": "Deaths",
+          "v": "2,744"
+        }
+      ],
+      "sources": [
+        {
+          "name": "PBS NewsHour (AP)",
+          "url": "https://pbs.org/newshour/health/congo-begins-ebola-vaccinations-to-fight-countrys-worst-outbreak-in-history-health-minister-says",
+          "primary": true
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/health/2026/08/28/congo-begins-ebola-vaccinations-against-worlds-fastest-growing-outbreak"
+        }
+      ],
+      "added": "2026-11-25"
+    },
+    {
+      "date": "2026-10-06",
+      "dateLabel": "6 Oct 2026",
+      "phase": "world",
+      "title": "Kenya confirms its first case after a patient from Congo dies in Nairobi",
+      "summary": "Kenya's health ministry confirmed the country's first Ebola case. The patient, a Kenyan man who had lived in Congo, travelled by road to Uganda and flew to Nairobi on 3 October, where he died. Officials identified 28 contacts. Congo had passed 8,300 confirmed cases and 4,000 deaths, per Al Jazeera.",
+      "status": "Confirmed · Kenya health ministry",
+      "numbers": [
+        {
+          "k": "Contacts traced",
+          "v": "28"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/10/6/kenya-confirms-first-ebola-case-after-patient-from-dr-congo-dies-in-nairobi",
+          "primary": true
+        },
+        {
+          "name": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/africa/kenya-reports-1st-ebola-case-as-patient-dies-after-arriving-from-dr-congo/4079447"
+        }
+      ],
+      "added": "2026-11-25"
+    },
+    {
+      "date": "2026-10-20",
+      "dateLabel": "20 Oct 2026",
+      "phase": "world",
+      "key": true,
+      "title": "Nigeria confirms a case in Abuja, the first in West Africa",
+      "summary": "Nigeria's health ministry confirmed an Ebola case in Abuja in a woman who had arrived from Uganda. It was the outbreak's first spread to West Africa. Officials were tracing 44 contacts. AP put the outbreak at more than 9,000 infections and more than 4,300 deaths.",
+      "status": "Confirmed · Nigeria health ministry",
+      "numbers": [
+        {
+          "k": "Contacts traced",
+          "v": "44"
+        }
+      ],
+      "sources": [
+        {
+          "name": "OPB (AP/NPR)",
+          "url": "https://www.opb.org/article/2026/10/20/nigeria-confirms-first-ebola-case-in-woman-traveling-from-uganda/",
+          "primary": true
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/10/21/nigerias-first-ebola-case-matches-dr-congo-strain-health-officials-say"
+        }
+      ],
+      "added": "2026-11-25"
+    },
+    {
+      "date": "2026-11-03",
+      "dateLabel": "3 Nov 2026",
+      "phase": "policy",
+      "title": "US makes every air passenger sign that they have not been in Congo",
+      "summary": "A US CDC order took effect at 11:59 pm Eastern time. Every passenger flying to the US, from any country, must sign a statement that they have not been in the DRC in the previous 21 days. Airlines must refuse boarding to anyone who does not sign. The order runs to 18 December unless it is changed.",
+      "status": "Confirmed · US CDC",
+      "sources": [
+        {
+          "name": "BusinessDay (Reuters)",
+          "url": "https://www.businessday.co.za/world/americas/2026-10-23-us-tightens-ebola-screening-for-all-air-travellers/",
+          "primary": true
+        },
+        {
+          "name": "Newsweek",
+          "url": "https://newsweek.com/new-ebola-travel-rule-kicks-in-for-all-passengers-heading-to-us-12661056"
+        }
+      ],
+      "added": "2026-11-25"
+    },
+    {
+      "date": "2026-11-17",
+      "dateLabel": "15–17 Nov 2026",
+      "phase": "data",
+      "title": "Outbreak passes 11,600 confirmed cases and 5,600 deaths across eight Congo provinces",
+      "summary": "As of 17 November the US CDC counted 11,645 confirmed cases and 5,683 deaths, of which 11,613 cases and 5,678 deaths were in Congo. Europe's disease agency ECDC, citing Congo's health institute, said the outbreak covers 68 of 178 health zones in 8 provinces. UNICEF says children are 28% of cases and 35% of deaths. Cases have also been confirmed in Uganda (where the outbreak was declared over), Kenya, Nigeria and France. Suspected cases in Congo are temporarily left out of the count while data are standardised, so totals may change. AP reported that Africa CDC has raised concerns about more than $700 million in Ebola aid it cannot account for.",
+      "status": "Official data · CDC, ECDC",
+      "numbers": [
+        {
+          "k": "Confirmed cases",
+          "v": "11,645"
+        },
+        {
+          "k": "Deaths",
+          "v": "5,683"
+        },
+        {
+          "k": "Congo provinces affected",
+          "v": "8 of 26"
+        }
+      ],
+      "differs": "UN News gives 11,762 cases and 5,775 deaths as of 20 November. ECDC gave 11,376 cases and 5,568 deaths as of 15 November.",
+      "sources": [
+        {
+          "name": "Contagion Live (CDC data)",
+          "url": "https://www.contagionlive.com/view/ebola-outbreak-climbs-11-645-cases-deaths-near-5700",
+          "primary": true
+        },
+        {
+          "name": "ECDC",
+          "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-11-16"
+        },
+        {
+          "name": "PBS NewsHour (AP)",
+          "url": "https://www.pbs.org/newshour/world/ebola-outbreak-remains-out-of-control-in-congo-6-months-into-response"
+        }
+      ],
+      "added": "2026-11-25"
+    },
+    {
+      "date": "2026-11-23",
+      "dateLabel": "22–23 Nov 2026",
+      "phase": "world",
+      "title": "WHO says fighting in Ituri trapped health workers; its chief says \"the best medicine is peace\"",
+      "summary": "WHO chief Tedros Adhanom Ghebreyesus said fighting near a hospital in Ituri forced health workers to shelter in a maternity ward for more than 24 hours, putting the response at \"grave risk\". \"The best medicine is peace,\" he said. WHO has verified more than 87 attacks on health care in Congo this year. The UN's Ebola coordinator said fighters of the ADF armed group had recently killed more people than Ebola had.",
+      "status": "Stated · WHO, UN",
+      "numbers": [
+        {
+          "k": "Attacks on health care in DRC, 2026",
+          "v": "87+ (WHO)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNBC Africa (Reuters)",
+          "url": "https://www.cnbcafrica.com/2026/who-chief-says-fighting-near-congo-ebola-outbreak-area-disrupts-response-efforts",
+          "primary": true
+        },
+        {
+          "name": "UN News",
+          "url": "https://news.un.org/en/story/2026/11/1168858"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/23/who-chief-calls-for-peace-amid-heavy-fighting-in-ebola-hit-dr-congo-region"
+        }
+      ],
+      "added": "2026-11-25"
+    },
+    {
+      "date": "2026-11-24",
+      "dateLabel": "23–24 Nov 2026",
+      "phase": "world",
+      "title": "Trapped health workers evacuated from an Ituri hospital; confirmed cases near 12,000",
+      "summary": "About a dozen people, including two WHO staff and Congolese health officials, were evacuated to Bunia on 24 November after three days sheltering in a hospital in Akwe during fighting, per AP. \"They were caught really in the crossfire,\" said WHO's Ebola incident manager, Dr Catherine Smallwood. WHO also moved its team in Mongbwalu, where the outbreak was first detected, to Bunia for now. AP says the fighting has stopped teams reaching some communities and tracking people exposed to the virus. The armed group CRP said it was pausing its advance on Bunia. As of 23 November the US CDC counted 11,986 confirmed cases and 5,871 deaths, almost all in Congo. Counts may change.",
+      "status": "Confirmed · WHO (evacuation); Official data · CDC",
+      "differs": "WHO figures quoted by Arab News give 11,762 cases and 5,775 deaths; the CDC's newer count, as of 23 November, is 11,986 cases and 5,871 deaths.",
+      "numbers": [
+        {
+          "k": "Confirmed cases, 23 Nov",
+          "v": "11,986 (CDC)"
+        },
+        {
+          "k": "Deaths",
+          "v": "5,871 (CDC)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "KSAT (AP)",
+          "url": "https://ksat.com/news/world/2026/11/25/fighting-in-eastern-congo-forces-ebola-workers-to-evacuate-threatening-outbreak-response",
+          "primary": true
+        },
+        {
+          "name": "Arab News (AFP)",
+          "url": "https://arabnews.com/world/who-chief-says-staff-evacuated-from-dr-congo-hospital-3013939"
+        },
+        {
+          "name": "US CDC",
+          "url": "https://www.cdc.gov/ebola/situation-summary/index.html"
+        }
+      ],
+      "added": "2026-11-26"
+    },
+    {
+      "date": "2026-11-26",
+      "dateLabel": "24–26 Nov 2026",
+      "phase": "data",
+      "title": "Confirmed Ebola cases pass 12,000; WHO and Africa CDC seek about $1.58 billion",
+      "summary": "Congo's National Institute of Public Health counted 12,021 confirmed cases and 5,904 deaths as of 24 November, per Xinhua. New daily cases fell to 66 that day, from 109 a week earlier, per UPI. Ituri province accounts for about two-thirds of all cases. WHO said testing and contact tracing have improved but \"important gaps persist\": more than 80% of new infections were in people not on known contact lists. It rates the risk \"very high\" in Congo and \"high\" in Kenya and Nigeria. The UN mission in Congo said fighting with the armed group CRP has displaced thousands more people. WHO and Africa CDC published a joint response plan for November 2026 to May 2027 that estimates about $1.58 billion is needed. Counts may change.",
+      "status": "Official data · Congo health institute (INSP); Stated · WHO",
+      "differs": "The US CDC counted 11,986 cases and 5,871 deaths as of 23 November; Congo's INSP gives 12,021 and 5,904 as of 24 November.",
+      "numbers": [
+        {
+          "k": "Confirmed cases, 24 Nov",
+          "v": "12,021 (INSP)"
+        },
+        {
+          "k": "Deaths",
+          "v": "5,904 (INSP)"
+        },
+        {
+          "k": "Response plan, Nov–May",
+          "v": "≈ $1.58 billion"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Xinhua",
+          "url": "https://english.news.cn/africa/20261126/b64d784260af4b0ca81c2ecf0c822a1f/c.html",
+          "primary": true
+        },
+        {
+          "name": "Yahoo News (UPI)",
+          "url": "https://www.yahoo.com/news/world/articles/officials-ebola-cases-pass-12-185026815.html"
+        }
+      ],
+      "added": "2026-11-27"
+    },
+    {
+      "date": "2026-11-28",
+      "dateLabel": "28 Nov 2026",
+      "phase": "data",
+      "title": "Ebola deaths in Congo pass 6,000; vaccine trials start in Uganda",
+      "summary": "Congo government data published on Saturday, 28 November, show 6,025 deaths and 12,254 confirmed cases across eight provinces, most in Ituri and North Kivu, Reuters reports, a fatality ratio of 49%. Reuters says official data show the outbreak spreading and killing about twice as fast as before, and its satellite-image analysis suggests deaths may be undercounted in two of the worst-hit areas. Uganda began trials of an experimental Moderna mRNA vaccine on 27 November, and an Oxford/Serum Institute vaccine is due to enter trials in Congo on 30 November, Al Jazeera reports. Gavi has committed to buy 1.5 million doses if the trials succeed.",
+      "status": "Official data · Congo government",
+      "numbers": [
+        {
+          "k": "Deaths",
+          "v": "6,025"
+        },
+        {
+          "k": "Confirmed cases",
+          "v": "12,254"
+        },
+        {
+          "k": "Provinces",
+          "v": "8"
+        },
+        {
+          "k": "Gavi dose commitment",
+          "v": "1.5 million"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters (via Daily Maverick)",
+          "url": "https://www.dailymaverick.co.za/article/2026-11-29-ebola-deaths-in-congo-exceed-6000-government-data-show/",
+          "primary": true
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak"
+        }
+      ],
+      "added": "2026-11-30"
+    },
+    {
+      "date": "2026-11-30",
+      "dateLabel": "30 Nov 2026",
+      "phase": "world",
+      "key": true,
+      "title": "First efficacy trial of a vaccine for this Ebola strain starts in Congo; health centre attacked in Beni",
+      "summary": "The vaccine group CEPI said a mid-stage efficacy trial of the Oxford/Serum Institute vaccine against the Bundibugyo strain has begun in Congo, the first vaccine for this strain to reach efficacy testing, per Reuters and CIDRAP. Moderna's experimental vaccine is in Congo and expected to join the trial shortly. \"If either or both vaccines are safe and effective, they will help to bring this terrible epidemic under control,\" said CEPI chief Richard Hatchett. On 29 November a group attacked a health centre in Beni, North Kivu, after Ebola response staff visited; no casualties were reported, per AP. The WHO's emergency committee said insecurity makes \"every aspect of the response more difficult.\"",
+      "status": "Confirmed · CEPI; Reported (attack)",
+      "sources": [
+        {
+          "name": "Reuters via KELO",
+          "url": "https://kelo.com/2026/11/30/oxford-serum-ebola-vaccine-becomes-first-bundibugyo-shot-to-begin-efficacy-testing/",
+          "primary": true
+        },
+        {
+          "name": "CIDRAP",
+          "url": "https://www.cidrap.umn.edu/ebola/ebola-deaths-top-6000-dr-congo-vaccine-enters-new-phase-testing"
+        },
+        {
+          "name": "AP via PBS",
+          "url": "https://www.pbs.org/newshour/world/ebola-death-toll-in-congo-exceeds-6000-as-attacks-disrupt-health-response"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/11/30/ebola-outbreak-kills-more-than-6000-in-dr-congo-as-violence-slows-response"
+        }
+      ],
+      "added": "2026-12-01"
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "1 Dec 2026",
+      "phase": "world",
+      "title": "First volunteers get the trial vaccine in Bunia; WHO hopes for first results in January",
+      "summary": "Health workers gave the first doses of the Oxford/Serum Institute trial vaccine on Monday, 30 November, in Bunia, the capital of Ituri province, AFP reports. \"For now, we are going to vaccinate 200 volunteers, drawn from among the contacts of positive cases,\" said Steve Ahuka, a field manager for Congo's response. WHO's representative in Congo, Catherine Smallwood, said she hopes for first results on how well the vaccine works in January 2027, and that the trial's length depends on its effectiveness, per AFP and Euronews. Gavi has bought 1.5 million doses of this vaccine, Euronews reports.",
+      "status": "Stated · Congo response team, WHO (via AFP)",
+      "numbers": [
+        {
+          "k": "Trial volunteers",
+          "v": "200"
+        },
+        {
+          "k": "First results hoped",
+          "v": "January 2027 (WHO)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AFP via Yahoo News",
+          "url": "https://www.yahoo.com/news/science/articles/volunteers-ebola-candidate-vaccine-dr-014727227.html",
+          "primary": true
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/01/vaccine-trials-begin-against-ebola-strain-behind-dr-congos-worst-outbreak"
+        }
+      ],
+      "added": "2026-12-02"
+    },
+    {
+      "date": "2026-12-02",
+      "dateLabel": "2 Dec 2026",
+      "phase": "world",
+      "title": "Oxfam says aid cuts and neglected water systems gave the outbreak a two-month head start",
+      "summary": "An Oxfam report says aid cuts and years of neglect of water and sanitation systems in eastern Congo gave the outbreak a two-month head start, Reuters reports. Systems built during the 2018–2020 epidemic had largely fallen into disrepair. UN figures in the report show water and sanitation funding fell to $36.5 million in 2025 from nearly $81 million in 2024. A US health department spokesperson said Washington remains committed to fighting the outbreak. Separately, the US CDC counted 12,397 confirmed cases and 6,086 deaths as of 29 November, almost all in Congo.",
+      "status": "Stated · Oxfam; Official data · CDC",
+      "numbers": [
+        {
+          "k": "Confirmed cases (CDC, 29 Nov)",
+          "v": "12,397"
+        },
+        {
+          "k": "Deaths (CDC, 29 Nov)",
+          "v": "6,086"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters (via Arab News)",
+          "url": "https://www.arabnews.pk/world/aid-cuts-neglected-infrastructure-worsened-congo-ebola-outbreak-oxfam-says-3008783",
+          "primary": true
+        },
+        {
+          "name": "US CDC",
+          "url": "https://www.cdc.gov/ebola/situation-summary/index.html"
+        }
+      ],
+      "added": "2026-12-03"
+    },
+    {
+      "date": "2026-12-02",
+      "dateLabel": "2 Dec 2026",
+      "phase": "data",
+      "title": "Congo counts 12,550 confirmed cases and 6,209 deaths; contact tracing below target",
+      "summary": "Congo's public health institute (INSP) counted 12,550 confirmed Ebola cases and 6,209 deaths as of 2 December, per Anadolu Agency. That is 66 more cases and 47 more deaths than a day earlier. About half of confirmed cases have died. The outbreak has reached 69 health zones in eight provinces, 28 of them in Ituri and 18 in North Kivu. Health workers followed up 80.3% of known contacts of patients, below the 95% target the institute has set; following up contacts is how new cases are found early. Congo's communication ministry published the same totals on 4 December, per ABNews via Algérie Brèves News.",
+      "status": "Official data · INSP (Congo)",
+      "numbers": [
+        {
+          "k": "Confirmed cases (2 Dec)",
+          "v": "12,550"
+        },
+        {
+          "k": "Deaths (2 Dec)",
+          "v": "6,209"
+        },
+        {
+          "k": "Recovered",
+          "v": "3,512"
+        },
+        {
+          "k": "Contacts followed up",
+          "v": "80.3% (target 95%)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Anadolu Agency (French)",
+          "url": "https://www.aa.com.tr/fr/sante/ebola-en-rdc-le-bilan-atteint-6-209-morts-pour-12-550-cas-confirm%C3%A9s/4147542",
+          "primary": true
+        },
+        {
+          "name": "Algérie Brèves News (ABNews)",
+          "url": "https://algeriebrevesnews.dz/rd-congo-12-550-cas-confirmes-debola-dont-6-209-deces/"
+        }
+      ],
+      "added": "2026-12-05"
+    },
+    {
+      "date": "2026-12-07",
+      "dateLabel": "7 Dec 2026",
+      "phase": "data",
+      "title": "Congo says 46 of 69 affected health zones still report new cases; 17 have had none for 42 days",
+      "summary": "Congo's health ministry said 69 health zones have had Ebola cases. Of these, 46 are still reporting new infections, 6 have had no new case for 21 to 42 days, and 17 have had none for at least 42 days, per Daily News Egypt, citing the ministry's 7 December update. Forty-two days is twice the longest time between catching Ebola and falling ill, the usual mark for saying spread has stopped in an area. Four provinces, South Kivu, South Ubangi, Bas-Uele and North Ubangi, have had no new case for more than 42 days. Ituri and North Kivu account for 94.1% of cases reported in the last 21 days.",
+      "status": "Official data · Congo health ministry (via Daily News Egypt)",
+      "numbers": [
+        {
+          "k": "Health zones still reporting cases",
+          "v": "46 of 69"
+        },
+        {
+          "k": "Zones clear for 42+ days",
+          "v": "17"
+        },
+        {
+          "k": "Ituri and North Kivu share of recent cases",
+          "v": "94.1%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Daily News Egypt",
+          "url": "https://africa.dailynewsegypt.com/dr-congo-ebola-health-zones/",
+          "primary": true
+        }
+      ],
+      "added": "2026-12-10"
+    },
+    {
+      "date": "2026-12-08",
+      "dateLabel": "8 Dec 2026",
+      "phase": "world",
+      "title": "WHO warns the outbreak will worsen as fighting spreads; two supply workers killed",
+      "summary": "WHO said fighting in eastern Congo is making the outbreak harder to contain and expects it to get worse. Director-General Tedros said on 7 December the conflict makes containment \"nearly impossible\", and WHO's Ebola incident manager Catherine Smallwood said: \"What we expect to see is a surge in these areas that had previously come under control,\" referring to Ituri, per Al Jazeera and UN News. Two workers taking Ebola supplies to a treatment centre being built in Biakato were killed over the weekend; the attackers were not identified. About 450 to 480 new cases are being reported a week, 96% of them in North Kivu and Ituri, and more than 1,000 contacts of patients have been lost to follow-up. The US CDC counted 12,871 confirmed cases and 6,388 confirmed deaths across all countries as of 6 December.",
+      "status": "Stated · WHO; Official data · US CDC",
+      "numbers": [
+        {
+          "k": "Confirmed cases, all countries (6 Dec)",
+          "v": "12,871"
+        },
+        {
+          "k": "Confirmed deaths (6 Dec)",
+          "v": "6,388"
+        },
+        {
+          "k": "Congo cases / deaths",
+          "v": "12,840 / 6,384"
+        },
+        {
+          "k": "New cases a week",
+          "v": "≈ 450–480"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns",
+          "primary": true
+        },
+        {
+          "name": "UN News",
+          "url": "https://news.un.org/en/story/2026/12/1168959"
+        },
+        {
+          "name": "US CDC",
+          "url": "https://www.cdc.gov/ebola/situation-summary/index.html"
+        }
+      ],
+      "differs": "UN News says only 2 of 20 health facilities in Nizi still work; Al Jazeera says 18 facilities were shut entirely.",
+      "key": true,
+      "added": "2026-12-09"
+    },
+    {
+      "date": "2026-12-09",
+      "dateLabel": "9 Dec 2026",
+      "phase": "world",
+      "title": "WHO chief asks the UN Security Council for a truce of at least six months in eastern Congo",
+      "summary": "WHO Director-General Tedros Adhanom Ghebreyesus asked the UN Security Council to call for a truce of at least six months between all parties in the provinces hit by Ebola, AP and Actualite.cd report. Speaking by video from Geneva, he said the main obstacle is \"lack of security\", not money or vaccines, and that \"90 days is nowhere near enough\", referring to the 90-day pause the Council backed for COVID-19 in 2020. \"In the four provinces where there is no violence, we have been able to stop transmission,\" he said. He counted 119 verified attacks on health workers and facilities since May. The UN envoy for Congo, James Swan, backed a halt to fighting. The Council took no decision; AP says the mandate of the UN peacekeeping mission in Congo, which ends on 20 December, could include the demand if members agree. What it means: health teams cannot trace contacts or vaccinate in areas where fighting continues.",
+      "status": "Stated · Tedros (WHO)",
+      "numbers": [
+        {
+          "k": "Truce asked for",
+          "v": "at least 6 months"
+        },
+        {
+          "k": "Verified attacks on health care since May",
+          "v": "119"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AP via AJC",
+          "url": "https://www.ajc.com/news/2026/12/un-health-chief-urges-un-to-demand-a-truce-to-tackle-ebola-epidemic-in-congo/",
+          "primary": true
+        },
+        {
+          "name": "Actualite.cd",
+          "url": "https://actualite.cd/2026/12/09/ebola-en-rdc-tedros-demande-au-conseil-de-securite-une-treve-dau-moins-six-mois"
+        }
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "date": "2026-12-11",
+      "dateLabel": "11 Dec 2026",
+      "phase": "data",
+      "title": "Confirmed Ebola cases in Congo pass 13,000; deaths reach 6,495",
+      "summary": "Congo's health ministry has counted 13,037 confirmed Ebola cases and 6,495 deaths since May, per UN News and Euronews; AP also reports 13,037 cases. UN News says more than 80 new cases were reported in 24 hours, almost all in North Kivu and Ituri, which account for 98% of new infections. Five of the eight affected provinces reported no new cases. Julien Harneis, the UN's senior Ebola coordinator, said: \"Violence in the eastern DRC is one of the biggest obstacles to the Ebola response.\" OCHA says at least 156,000 people have fled fighting in Uvira, South Kivu, since 20 November. AP says it is the deadliest of Congo's 17 Ebola outbreaks. Kenya has had no new case since 19 October, per Euronews.",
+      "status": "Official data · Congo health ministry (via UN News, Euronews, AP)",
+      "numbers": [
+        {
+          "k": "Confirmed cases",
+          "v": "13,037"
+        },
+        {
+          "k": "Deaths",
+          "v": "6,495"
+        },
+        {
+          "k": "Share of new cases in North Kivu and Ituri",
+          "v": "98%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "UN News",
+          "url": "https://news.un.org/en/story/2026/12/1168991",
+          "primary": true
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/11/ebola-outbreak-in-congo-worsens-as-cases-top-13000"
+        },
+        {
+          "name": "AP via WSLS",
+          "url": "https://www.wsls.com/health/2026/12/11/ebola-outbreak-in-congo-tops-13000-confirmed-cases/"
+        }
+      ],
+      "added": "2026-12-12"
     }
-   ],
-   "added": "2026-11-25"
-  },
-  {
-   "date": "2026-08-27",
-   "dateLabel": "27 Aug 2026",
-   "phase": "policy",
-   "title": "Congo starts vaccinating health workers with a vaccine made for a different Ebola strain",
-   "summary": "Congo began vaccinating health workers in Kisangani with Ervebo, a vaccine approved only for the Zaire strain of Ebola, not Bundibugyo. It is being given under compassionate use, meaning it is untested against this strain. WHO approved 70,000 doses: about 50,000 for front-line workers and about 20,000 for a trial. The government count at the time was 5,713 confirmed cases and 2,744 deaths.",
-   "status": "Confirmed · DRC health ministry",
-   "numbers": [
-    {
-     "k": "Doses approved",
-     "v": "70,000"
-    },
-    {
-     "k": "Confirmed cases",
-     "v": "5,713"
-    },
-    {
-     "k": "Deaths",
-     "v": "2,744"
-    }
-   ],
-   "sources": [
-    {
-     "name": "PBS NewsHour (AP)",
-     "url": "https://pbs.org/newshour/health/congo-begins-ebola-vaccinations-to-fight-countrys-worst-outbreak-in-history-health-minister-says",
-     "primary": true
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/health/2026/08/28/congo-begins-ebola-vaccinations-against-worlds-fastest-growing-outbreak"
-    }
-   ],
-   "added": "2026-11-25"
-  },
-  {
-   "date": "2026-10-06",
-   "dateLabel": "6 Oct 2026",
-   "phase": "world",
-   "title": "Kenya confirms its first case after a patient from Congo dies in Nairobi",
-   "summary": "Kenya's health ministry confirmed the country's first Ebola case. The patient, a Kenyan man who had lived in Congo, travelled by road to Uganda and flew to Nairobi on 3 October, where he died. Officials identified 28 contacts. Congo had passed 8,300 confirmed cases and 4,000 deaths, per Al Jazeera.",
-   "status": "Confirmed · Kenya health ministry",
-   "numbers": [
-    {
-     "k": "Contacts traced",
-     "v": "28"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/10/6/kenya-confirms-first-ebola-case-after-patient-from-dr-congo-dies-in-nairobi",
-     "primary": true
-    },
-    {
-     "name": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/africa/kenya-reports-1st-ebola-case-as-patient-dies-after-arriving-from-dr-congo/4079447"
-    }
-   ],
-   "added": "2026-11-25"
-  },
-  {
-   "date": "2026-10-20",
-   "dateLabel": "20 Oct 2026",
-   "phase": "world",
-   "key": true,
-   "title": "Nigeria confirms a case in Abuja, the first in West Africa",
-   "summary": "Nigeria's health ministry confirmed an Ebola case in Abuja in a woman who had arrived from Uganda. It was the outbreak's first spread to West Africa. Officials were tracing 44 contacts. AP put the outbreak at more than 9,000 infections and more than 4,300 deaths.",
-   "status": "Confirmed · Nigeria health ministry",
-   "numbers": [
-    {
-     "k": "Contacts traced",
-     "v": "44"
-    }
-   ],
-   "sources": [
-    {
-     "name": "OPB (AP/NPR)",
-     "url": "https://www.opb.org/article/2026/10/20/nigeria-confirms-first-ebola-case-in-woman-traveling-from-uganda/",
-     "primary": true
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/10/21/nigerias-first-ebola-case-matches-dr-congo-strain-health-officials-say"
-    }
-   ],
-   "added": "2026-11-25"
-  },
-  {
-   "date": "2026-11-03",
-   "dateLabel": "3 Nov 2026",
-   "phase": "policy",
-   "title": "US makes every air passenger sign that they have not been in Congo",
-   "summary": "A US CDC order took effect at 11:59 pm Eastern time. Every passenger flying to the US, from any country, must sign a statement that they have not been in the DRC in the previous 21 days. Airlines must refuse boarding to anyone who does not sign. The order runs to 18 December unless it is changed.",
-   "status": "Confirmed · US CDC",
-   "sources": [
-    {
-     "name": "BusinessDay (Reuters)",
-     "url": "https://www.businessday.co.za/world/americas/2026-10-23-us-tightens-ebola-screening-for-all-air-travellers/",
-     "primary": true
-    },
-    {
-     "name": "Newsweek",
-     "url": "https://newsweek.com/new-ebola-travel-rule-kicks-in-for-all-passengers-heading-to-us-12661056"
-    }
-   ],
-   "added": "2026-11-25"
-  },
-  {
-   "date": "2026-11-17",
-   "dateLabel": "15–17 Nov 2026",
-   "phase": "data",
-   "title": "Outbreak passes 11,600 confirmed cases and 5,600 deaths across eight Congo provinces",
-   "summary": "As of 17 November the US CDC counted 11,645 confirmed cases and 5,683 deaths, of which 11,613 cases and 5,678 deaths were in Congo. Europe's disease agency ECDC, citing Congo's health institute, said the outbreak covers 68 of 178 health zones in 8 provinces. UNICEF says children are 28% of cases and 35% of deaths. Cases have also been confirmed in Uganda (where the outbreak was declared over), Kenya, Nigeria and France. Suspected cases in Congo are temporarily left out of the count while data are standardised, so totals may change. AP reported that Africa CDC has raised concerns about more than $700 million in Ebola aid it cannot account for.",
-   "status": "Official data · CDC, ECDC",
-   "numbers": [
-    {
-     "k": "Confirmed cases",
-     "v": "11,645"
-    },
-    {
-     "k": "Deaths",
-     "v": "5,683"
-    },
-    {
-     "k": "Congo provinces affected",
-     "v": "8 of 26"
-    }
-   ],
-   "differs": "UN News gives 11,762 cases and 5,775 deaths as of 20 November. ECDC gave 11,376 cases and 5,568 deaths as of 15 November.",
-   "sources": [
-    {
-     "name": "Contagion Live (CDC data)",
-     "url": "https://www.contagionlive.com/view/ebola-outbreak-climbs-11-645-cases-deaths-near-5700",
-     "primary": true
-    },
-    {
-     "name": "ECDC",
-     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-11-16"
-    },
-    {
-     "name": "PBS NewsHour (AP)",
-     "url": "https://www.pbs.org/newshour/world/ebola-outbreak-remains-out-of-control-in-congo-6-months-into-response"
-    }
-   ],
-   "added": "2026-11-25"
-  },
-  {
-   "date": "2026-11-23",
-   "dateLabel": "22–23 Nov 2026",
-   "phase": "world",
-   "title": "WHO says fighting in Ituri trapped health workers; its chief says \"the best medicine is peace\"",
-   "summary": "WHO chief Tedros Adhanom Ghebreyesus said fighting near a hospital in Ituri forced health workers to shelter in a maternity ward for more than 24 hours, putting the response at \"grave risk\". \"The best medicine is peace,\" he said. WHO has verified more than 87 attacks on health care in Congo this year. The UN's Ebola coordinator said fighters of the ADF armed group had recently killed more people than Ebola had.",
-   "status": "Stated · WHO, UN",
-   "numbers": [
-    {
-     "k": "Attacks on health care in DRC, 2026",
-     "v": "87+ (WHO)"
-    }
-   ],
-   "sources": [
-    {
-     "name": "CNBC Africa (Reuters)",
-     "url": "https://www.cnbcafrica.com/2026/who-chief-says-fighting-near-congo-ebola-outbreak-area-disrupts-response-efforts",
-     "primary": true
-    },
-    {
-     "name": "UN News",
-     "url": "https://news.un.org/en/story/2026/11/1168858"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/23/who-chief-calls-for-peace-amid-heavy-fighting-in-ebola-hit-dr-congo-region"
-    }
-   ],
-   "added": "2026-11-25"
-  },
-  {
-   "date": "2026-11-24",
-   "dateLabel": "23–24 Nov 2026",
-   "phase": "world",
-   "title": "Trapped health workers evacuated from an Ituri hospital; confirmed cases near 12,000",
-   "summary": "About a dozen people, including two WHO staff and Congolese health officials, were evacuated to Bunia on 24 November after three days sheltering in a hospital in Akwe during fighting, per AP. \"They were caught really in the crossfire,\" said WHO's Ebola incident manager, Dr Catherine Smallwood. WHO also moved its team in Mongbwalu, where the outbreak was first detected, to Bunia for now. AP says the fighting has stopped teams reaching some communities and tracking people exposed to the virus. The armed group CRP said it was pausing its advance on Bunia. As of 23 November the US CDC counted 11,986 confirmed cases and 5,871 deaths, almost all in Congo. Counts may change.",
-   "status": "Confirmed · WHO (evacuation); Official data · CDC",
-   "differs": "WHO figures quoted by Arab News give 11,762 cases and 5,775 deaths; the CDC's newer count, as of 23 November, is 11,986 cases and 5,871 deaths.",
-   "numbers": [
-    {
-     "k": "Confirmed cases, 23 Nov",
-     "v": "11,986 (CDC)"
-    },
-    {
-     "k": "Deaths",
-     "v": "5,871 (CDC)"
-    }
-   ],
-   "sources": [
-    {
-     "name": "KSAT (AP)",
-     "url": "https://ksat.com/news/world/2026/11/25/fighting-in-eastern-congo-forces-ebola-workers-to-evacuate-threatening-outbreak-response",
-     "primary": true
-    },
-    {
-     "name": "Arab News (AFP)",
-     "url": "https://arabnews.com/world/who-chief-says-staff-evacuated-from-dr-congo-hospital-3013939"
-    },
-    {
-     "name": "US CDC",
-     "url": "https://www.cdc.gov/ebola/situation-summary/index.html"
-    }
-   ],
-   "added": "2026-11-26"
-  },
-  {
-   "date": "2026-11-26",
-   "dateLabel": "24–26 Nov 2026",
-   "phase": "data",
-   "title": "Confirmed Ebola cases pass 12,000; WHO and Africa CDC seek about $1.58 billion",
-   "summary": "Congo's National Institute of Public Health counted 12,021 confirmed cases and 5,904 deaths as of 24 November, per Xinhua. New daily cases fell to 66 that day, from 109 a week earlier, per UPI. Ituri province accounts for about two-thirds of all cases. WHO said testing and contact tracing have improved but \"important gaps persist\": more than 80% of new infections were in people not on known contact lists. It rates the risk \"very high\" in Congo and \"high\" in Kenya and Nigeria. The UN mission in Congo said fighting with the armed group CRP has displaced thousands more people. WHO and Africa CDC published a joint response plan for November 2026 to May 2027 that estimates about $1.58 billion is needed. Counts may change.",
-   "status": "Official data · Congo health institute (INSP); Stated · WHO",
-   "differs": "The US CDC counted 11,986 cases and 5,871 deaths as of 23 November; Congo's INSP gives 12,021 and 5,904 as of 24 November.",
-   "numbers": [
-    {
-     "k": "Confirmed cases, 24 Nov",
-     "v": "12,021 (INSP)"
-    },
-    {
-     "k": "Deaths",
-     "v": "5,904 (INSP)"
-    },
-    {
-     "k": "Response plan, Nov–May",
-     "v": "≈ $1.58 billion"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Xinhua",
-     "url": "https://english.news.cn/africa/20261126/b64d784260af4b0ca81c2ecf0c822a1f/c.html",
-     "primary": true
-    },
-    {
-     "name": "Yahoo News (UPI)",
-     "url": "https://www.yahoo.com/news/world/articles/officials-ebola-cases-pass-12-185026815.html"
-    }
-   ],
-   "added": "2026-11-27"
-  },
-  {
-   "date": "2026-11-28",
-   "dateLabel": "28 Nov 2026",
-   "phase": "data",
-   "title": "Ebola deaths in Congo pass 6,000; vaccine trials start in Uganda",
-   "summary": "Congo government data published on Saturday, 28 November, show 6,025 deaths and 12,254 confirmed cases across eight provinces, most in Ituri and North Kivu, Reuters reports, a fatality ratio of 49%. Reuters says official data show the outbreak spreading and killing about twice as fast as before, and its satellite-image analysis suggests deaths may be undercounted in two of the worst-hit areas. Uganda began trials of an experimental Moderna mRNA vaccine on 27 November, and an Oxford/Serum Institute vaccine is due to enter trials in Congo on 30 November, Al Jazeera reports. Gavi has committed to buy 1.5 million doses if the trials succeed.",
-   "status": "Official data · Congo government",
-   "numbers": [
-    {
-     "k": "Deaths",
-     "v": "6,025"
-    },
-    {
-     "k": "Confirmed cases",
-     "v": "12,254"
-    },
-    {
-     "k": "Provinces",
-     "v": "8"
-    },
-    {
-     "k": "Gavi dose commitment",
-     "v": "1.5 million"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Reuters (via Daily Maverick)",
-     "url": "https://www.dailymaverick.co.za/article/2026-11-29-ebola-deaths-in-congo-exceed-6000-government-data-show/",
-     "primary": true
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak"
-    }
-   ],
-   "added": "2026-11-30"
-  },
-  {
-   "date": "2026-11-30",
-   "dateLabel": "30 Nov 2026",
-   "phase": "world",
-   "key": true,
-   "title": "First efficacy trial of a vaccine for this Ebola strain starts in Congo; health centre attacked in Beni",
-   "summary": "The vaccine group CEPI said a mid-stage efficacy trial of the Oxford/Serum Institute vaccine against the Bundibugyo strain has begun in Congo, the first vaccine for this strain to reach efficacy testing, per Reuters and CIDRAP. Moderna's experimental vaccine is in Congo and expected to join the trial shortly. \"If either or both vaccines are safe and effective, they will help to bring this terrible epidemic under control,\" said CEPI chief Richard Hatchett. On 29 November a group attacked a health centre in Beni, North Kivu, after Ebola response staff visited; no casualties were reported, per AP. The WHO's emergency committee said insecurity makes \"every aspect of the response more difficult.\"",
-   "status": "Confirmed · CEPI; Reported (attack)",
-   "sources": [
-    {
-     "name": "Reuters via KELO",
-     "url": "https://kelo.com/2026/11/30/oxford-serum-ebola-vaccine-becomes-first-bundibugyo-shot-to-begin-efficacy-testing/",
-     "primary": true
-    },
-    {
-     "name": "CIDRAP",
-     "url": "https://www.cidrap.umn.edu/ebola/ebola-deaths-top-6000-dr-congo-vaccine-enters-new-phase-testing"
-    },
-    {
-     "name": "AP via PBS",
-     "url": "https://www.pbs.org/newshour/world/ebola-death-toll-in-congo-exceeds-6000-as-attacks-disrupt-health-response"
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/11/30/ebola-outbreak-kills-more-than-6000-in-dr-congo-as-violence-slows-response"
-    }
-   ],
-   "added": "2026-12-01"
-  },
-  {
-   "date": "2026-12-01",
-   "dateLabel": "1 Dec 2026",
-   "phase": "world",
-   "title": "First volunteers get the trial vaccine in Bunia; WHO hopes for first results in January",
-   "summary": "Health workers gave the first doses of the Oxford/Serum Institute trial vaccine on Monday, 30 November, in Bunia, the capital of Ituri province, AFP reports. \"For now, we are going to vaccinate 200 volunteers, drawn from among the contacts of positive cases,\" said Steve Ahuka, a field manager for Congo's response. WHO's representative in Congo, Catherine Smallwood, said she hopes for first results on how well the vaccine works in January 2027, and that the trial's length depends on its effectiveness, per AFP and Euronews. Gavi has bought 1.5 million doses of this vaccine, Euronews reports.",
-   "status": "Stated · Congo response team, WHO (via AFP)",
-   "numbers": [
-    {
-     "k": "Trial volunteers",
-     "v": "200"
-    },
-    {
-     "k": "First results hoped",
-     "v": "January 2027 (WHO)"
-    }
-   ],
-   "sources": [
-    {
-     "name": "AFP via Yahoo News",
-     "url": "https://www.yahoo.com/news/science/articles/volunteers-ebola-candidate-vaccine-dr-014727227.html",
-     "primary": true
-    },
-    {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/01/vaccine-trials-begin-against-ebola-strain-behind-dr-congos-worst-outbreak"
-    }
-   ],
-   "added": "2026-12-02"
-  },
-  {
-   "date": "2026-12-02",
-   "dateLabel": "2 Dec 2026",
-   "phase": "world",
-   "title": "Oxfam says aid cuts and neglected water systems gave the outbreak a two-month head start",
-   "summary": "An Oxfam report says aid cuts and years of neglect of water and sanitation systems in eastern Congo gave the outbreak a two-month head start, Reuters reports. Systems built during the 2018–2020 epidemic had largely fallen into disrepair. UN figures in the report show water and sanitation funding fell to $36.5 million in 2025 from nearly $81 million in 2024. A US health department spokesperson said Washington remains committed to fighting the outbreak. Separately, the US CDC counted 12,397 confirmed cases and 6,086 deaths as of 29 November, almost all in Congo.",
-   "status": "Stated · Oxfam; Official data · CDC",
-   "numbers": [
-    {
-     "k": "Confirmed cases (CDC, 29 Nov)",
-     "v": "12,397"
-    },
-    {
-     "k": "Deaths (CDC, 29 Nov)",
-     "v": "6,086"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Reuters (via Arab News)",
-     "url": "https://www.arabnews.pk/world/aid-cuts-neglected-infrastructure-worsened-congo-ebola-outbreak-oxfam-says-3008783",
-     "primary": true
-    },
-    {
-     "name": "US CDC",
-     "url": "https://www.cdc.gov/ebola/situation-summary/index.html"
-    }
-   ],
-   "added": "2026-12-03"
-  },
-  {
-   "date": "2026-12-02",
-   "dateLabel": "2 Dec 2026",
-   "phase": "data",
-   "title": "Congo counts 12,550 confirmed cases and 6,209 deaths; contact tracing below target",
-   "summary": "Congo's public health institute (INSP) counted 12,550 confirmed Ebola cases and 6,209 deaths as of 2 December, per Anadolu Agency. That is 66 more cases and 47 more deaths than a day earlier. About half of confirmed cases have died. The outbreak has reached 69 health zones in eight provinces, 28 of them in Ituri and 18 in North Kivu. Health workers followed up 80.3% of known contacts of patients, below the 95% target the institute has set; following up contacts is how new cases are found early. Congo's communication ministry published the same totals on 4 December, per ABNews via Algérie Brèves News.",
-   "status": "Official data · INSP (Congo)",
-   "numbers": [
-    {
-     "k": "Confirmed cases (2 Dec)",
-     "v": "12,550"
-    },
-    {
-     "k": "Deaths (2 Dec)",
-     "v": "6,209"
-    },
-    {
-     "k": "Recovered",
-     "v": "3,512"
-    },
-    {
-     "k": "Contacts followed up",
-     "v": "80.3% (target 95%)"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Anadolu Agency (French)",
-     "url": "https://www.aa.com.tr/fr/sante/ebola-en-rdc-le-bilan-atteint-6-209-morts-pour-12-550-cas-confirm%C3%A9s/4147542",
-     "primary": true
-    },
-    {
-     "name": "Algérie Brèves News (ABNews)",
-     "url": "https://algeriebrevesnews.dz/rd-congo-12-550-cas-confirmes-debola-dont-6-209-deces/"
-    }
-   ],
-   "added": "2026-12-05"
-  },
-  {
-   "date": "2026-12-07",
-   "dateLabel": "7 Dec 2026",
-   "phase": "data",
-   "title": "Congo says 46 of 69 affected health zones still report new cases; 17 have had none for 42 days",
-   "summary": "Congo's health ministry said 69 health zones have had Ebola cases. Of these, 46 are still reporting new infections, 6 have had no new case for 21 to 42 days, and 17 have had none for at least 42 days, per Daily News Egypt, citing the ministry's 7 December update. Forty-two days is twice the longest time between catching Ebola and falling ill, the usual mark for saying spread has stopped in an area. Four provinces, South Kivu, South Ubangi, Bas-Uele and North Ubangi, have had no new case for more than 42 days. Ituri and North Kivu account for 94.1% of cases reported in the last 21 days.",
-   "status": "Official data · Congo health ministry (via Daily News Egypt)",
-   "numbers": [
-    {
-     "k": "Health zones still reporting cases",
-     "v": "46 of 69"
-    },
-    {
-     "k": "Zones clear for 42+ days",
-     "v": "17"
-    },
-    {
-     "k": "Ituri and North Kivu share of recent cases",
-     "v": "94.1%"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Daily News Egypt",
-     "url": "https://africa.dailynewsegypt.com/dr-congo-ebola-health-zones/",
-     "primary": true
-    }
-   ],
-   "added": "2026-12-10"
-  },
-  {
-   "date": "2026-12-08",
-   "dateLabel": "8 Dec 2026",
-   "phase": "world",
-   "title": "WHO warns the outbreak will worsen as fighting spreads; two supply workers killed",
-   "summary": "WHO said fighting in eastern Congo is making the outbreak harder to contain and expects it to get worse. Director-General Tedros said on 7 December the conflict makes containment \"nearly impossible\", and WHO's Ebola incident manager Catherine Smallwood said: \"What we expect to see is a surge in these areas that had previously come under control,\" referring to Ituri, per Al Jazeera and UN News. Two workers taking Ebola supplies to a treatment centre being built in Biakato were killed over the weekend; the attackers were not identified. About 450 to 480 new cases are being reported a week, 96% of them in North Kivu and Ituri, and more than 1,000 contacts of patients have been lost to follow-up. The US CDC counted 12,871 confirmed cases and 6,388 confirmed deaths across all countries as of 6 December.",
-   "status": "Stated · WHO; Official data · US CDC",
-   "numbers": [
-    {
-     "k": "Confirmed cases, all countries (6 Dec)",
-     "v": "12,871"
-    },
-    {
-     "k": "Confirmed deaths (6 Dec)",
-     "v": "6,388"
-    },
-    {
-     "k": "Congo cases / deaths",
-     "v": "12,840 / 6,384"
-    },
-    {
-     "k": "New cases a week",
-     "v": "≈ 450–480"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns",
-     "primary": true
-    },
-    {
-     "name": "UN News",
-     "url": "https://news.un.org/en/story/2026/12/1168959"
-    },
-    {
-     "name": "US CDC",
-     "url": "https://www.cdc.gov/ebola/situation-summary/index.html"
-    }
-   ],
-   "differs": "UN News says only 2 of 20 health facilities in Nizi still work; Al Jazeera says 18 facilities were shut entirely.",
-   "key": true,
-   "added": "2026-12-09"
-  }
- ]
+  ]
 }

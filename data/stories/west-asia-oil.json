@@ -13,22 +13,22 @@
   "dek": "How the US–Iran conflict disrupted the world’s most important oil route, and why it matters so much to India.",
   "seoTitle": "Strait of Hormuz crisis 2026: oil and India",
   "importance": 4,
-  "status": "Houthi strike hits Riyadh's Kingdom Tower; Brent at $89.70",
+  "status": "Brent falls 6% to lowest since August as Iran-war risk eases",
   "tone": "live",
-  "big": "$89.70",
-  "delta": "▼ 1.16% on 9 Dec",
-  "bigLabel": "Brent settlement price on 9 Dec, per Reuters (via The Circuitry) and The Library market report",
-  "updated": "2026-12-10",
+  "big": "$84.77",
+  "delta": "▼ 6.0% on 11 Dec",
+  "bigLabel": "Brent settlement price on 11 Dec, its lowest since August, per CNBC data and The Library market report",
+  "updated": "2026-12-12",
   "glance": {
     "what": "Since the war began, shipping through the Strait of Hormuz has been disrupted. Brent peaked near $118 in late October, then fell sharply in November as Qatar mediated talks between Iran and the US, before rebounding on fresh attacks.",
     "why": "India imports most of its crude oil, and a large share of its oil, LNG and almost all its LPG has passed through Hormuz. The government says it absorbed ₹43 of a needed ₹50-a-litre diesel increase.",
-    "next": "Brent fell just under 19% in November, its first monthly fall since June, then jumped nearly 5% on 1 December after Iran's Revolutionary Guards claimed more tankers hit mines near Hormuz (unconfirmed). It fell about 2% on 3 December as US stockpiles grew. The US says the main shipping lanes are clear of mines. Iran says it will keep restricting the strait until the US accepts its terms; Qatar says contacts continue to revive talks. OPEC+ put off decisions on later 2027 quotas to 6 June 2027. On 5 December the Indian-flagged tanker Desh Viraat was hit by an unknown projectile off Fujairah; all 33 Indian crew are safe. On 7 December a Qatari gas tanker was hit in the strait; Qatar blamed Iran. On 9 December a Houthi strike hit Riyadh's Kingdom Tower, injuring 13, but Brent fell to $89.70 as US fuel stocks rose."
+    "next": "Brent fell just under 19% in November, its first monthly fall since June, then jumped nearly 5% on 1 December after Iran's Revolutionary Guards claimed more tankers hit mines near Hormuz (unconfirmed). It fell about 2% on 3 December as US stockpiles grew. The US says the main shipping lanes are clear of mines. Iran says it will keep restricting the strait until the US accepts its terms; Qatar says contacts continue to revive talks. OPEC+ put off decisions on later 2027 quotas to 6 June 2027. On 5 December the Indian-flagged tanker Desh Viraat was hit by an unknown projectile off Fujairah; all 33 Indian crew are safe. On 7 December a Qatari gas tanker was hit in the strait; Qatar blamed Iran. On 9 December a Houthi strike hit Riyadh's Kingdom Tower, injuring 13, but Brent fell to $89.70 as US fuel stocks rose. On 10 December Gadi Eisenkot replaced Benjamin Netanyahu as Israel's prime minister, and the US House voted 213–208 to end the Iran war unless Congress authorises it. Brent fell 6% to $84.77 on 11 December, its lowest since August."
   },
   "keyNumbers": [
     {
-      "label": "Brent, 9 Dec",
-      "value": "$89.70",
-      "note": "settlement, −1.16%",
+      "label": "Brent, 11 Dec",
+      "value": "$84.77",
+      "note": "settlement, −6.0%; lowest since Aug",
       "hot": true
     },
     {
@@ -49,7 +49,7 @@
   ],
   "forYou": "Higher oil prices feed into petrol, diesel, cooking gas and airfares, and weaken the rupee.",
   "upcoming": [],
-  "next": "Whether Qatar's contacts revive US–Iran talks; whether Iran eases Hormuz restrictions; more attacks on tankers and on Saudi and Yemeni sites.",
+  "next": "Whether Israel's new government and the US Congress change the course of the Iran war; whether Qatar's contacts revive US–Iran talks; whether Iran eases Hormuz restrictions; more attacks on tankers and on Saudi and Yemeni sites.",
   "links": [
     "rupee-slide-2026",
     "russian-oil",
@@ -1781,6 +1781,87 @@
       "differs": "Coalition statements differ on what was shot down: two ballistic missiles (Al Jazeera) or two cruise missiles plus at least two ballistic missiles (CBS News). The time is given as about 1:20 am (AFP, via CBS News) and 1:27 am (Cornerstone Futures).",
       "key": true,
       "added": "2026-12-10"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "10 Dec 2026",
+      "phase": "world",
+      "title": "Eisenkot replaces Netanyahu as Israel's prime minister; US House votes to end the Iran war unless Congress approves it",
+      "summary": "Israel's parliament approved Gadi Eisenkot's government by 58 votes to 50, ending Benjamin Netanyahu's term, per Al Jazeera and The Times of Israel. Eisenkot, a former army chief, has said he sees no immediate need to restart US-Israeli attacks on Iran, while promising to stop Iran gaining nuclear weapons capability, per Al Jazeera. In Washington the House of Representatives passed, 213 to 208, a resolution directing US forces to stop hostilities against Iran unless Congress authorises them, per The Boston Report. It sets no deadline and does not cut funding; the White House opposed it, and the Senate rejected a similar measure in November. Brent crude settled at $90.18 a barrel, up 48 cents, as attacks on tankers led some ships to avoid the UAE port of Fujairah, per Reuters (via NewsBreak) and Nation Thailand.",
+      "status": "Confirmed · Knesset; Confirmed · US House vote; Market data · Reuters",
+      "numbers": [
+        {
+          "k": "Knesset vote",
+          "v": "58–50"
+        },
+        {
+          "k": "US House vote",
+          "v": "213–208"
+        },
+        {
+          "k": "Brent, 10 Dec",
+          "v": "$90.18 (+0.5%)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+          "primary": true
+        },
+        {
+          "name": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/gadi-eisenkot-voted-in-as-israels-15th-prime-minister-ousting-benjamin-netanyahu/"
+        },
+        {
+          "name": "The Boston Report",
+          "url": "https://thebostonreport.com/2026/12/11/house-iran-war-powers-vote-213-208"
+        },
+        {
+          "name": "Reuters (via NewsBreak)",
+          "url": "https://www.newsbreak.com/reuters-555486/5059397855501-oil-settles-higher-as-tanker-attacks-outweigh-oversupply-concerns"
+        },
+        {
+          "name": "Nation Thailand",
+          "url": "https://www.nationthailand.com/news/world/40074501"
+        }
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "date": "2026-12-11",
+      "dateLabel": "11 Dec 2026",
+      "phase": "market",
+      "key": true,
+      "title": "Brent falls 6% to $84.77, its lowest since August",
+      "summary": "Brent crude settled at $84.77 a barrel on Friday, down $5.41 or 6%, and US crude (WTI) at $77.20, down 5.75%, per CNBC data (via StockTitan) and The Library market report. Brent's close was its lowest since August, per The Library and Dhanshala. Traders cited the US House vote to curb the Iran war and Israel's change of prime minister, which reduced fears of a wider conflict, plus rising US crude stocks and an International Energy Agency forecast of a supply surplus. What it means: cheaper crude lowers India's import bill and can ease pressure on fuel prices and the rupee, if it lasts; flows through Hormuz are not yet back to normal.",
+      "status": "Market data · CNBC (via StockTitan), The Library",
+      "numbers": [
+        {
+          "k": "Brent, 11 Dec",
+          "v": "$84.77 (−$5.41, −6.0%)"
+        },
+        {
+          "k": "WTI, 11 Dec",
+          "v": "$77.20 (−5.75%)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Library (market report)",
+          "url": "https://thelibraryestate.com/futures-options-market-report-oil-settles-about-6-lower-lowest-since-august-as-iran-war-vote-and-israel-leadership-change-strip-out-the-risk-premium-dec-11-2026/",
+          "primary": true
+        },
+        {
+          "name": "StockTitan (CNBC data)",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-11-2026"
+        },
+        {
+          "name": "Dhanshala",
+          "url": "https://dhanshala.com/news/economy/brent-slides-to-august-lows-11-december-2026/en/"
+        }
+      ],
+      "added": "2026-12-12"
     }
   ],
   "deltaTone": "neutral"

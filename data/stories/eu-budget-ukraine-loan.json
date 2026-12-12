@@ -9,17 +9,17 @@
   "dek": "All 27 EU countries must agree the bloc's 2028–2034 budget and a new loan to keep Ukraine funded in 2027. A first summit ended without a deal.",
   "seoTitle": "EU budget 2028–2034 and €45bn Ukraine loan: timeline",
   "importance": 3,
-  "status": "Costa weighs crisis-fund option for Ukraine",
+  "status": "Budget and Ukraine loan talks pushed to January",
   "tone": "live",
   "big": "€45bn",
-  "delta": "no deal yet",
+  "delta": "talks moved to Jan 2027",
   "deltaTone": "neutral",
-  "bigLabel": "Proposed EU loan to cover Ukraine's 2027 wartime budget, per Euronews; AP and Al Jazeera give it as $49bn. EU leaders did not agree it at their 26 Nov summit.",
-  "updated": "2026-12-10",
+  "bigLabel": "Proposed EU loan to cover Ukraine's 2027 wartime budget, per Euronews; AP and Al Jazeera give it as $49bn. Talks on it were postponed on 10 December to a summit in the second half of January.",
+  "updated": "2026-12-12",
   "glance": {
-    "what": "EU leaders met in Brussels on 26 November to agree the bloc's long-term budget for 2028–2034 and a new loan for Ukraine. After more than 12 hours of talks they had no deal on either, per AP. Some countries want a smaller budget, others want more money for farming and poorer regions, and four countries oppose using EU money for military aid to Ukraine.",
+    "what": "EU leaders met in Brussels on 26 November to agree the bloc's long-term budget for 2028–2034 and a new loan for Ukraine, but after more than 12 hours had no deal on either, per AP. On 10 December Council President António Costa moved the talks to the second half of January, after Spain's caretaker prime minister said he could not sign a deal before a new government takes office.",
     "why": "The EU budget pays for farm subsidies, help for poorer regions, research and more across 27 countries. Ukraine depends on European money to keep its government and army running while the war with Russia goes on. Every country must agree, so one government can hold up the deal.",
-    "next": "Leaders meet again on 17–18 December. EU Council President António Costa wants a deal by the end of the year, and France's President Macron says it cannot come after 31 December."
+    "next": "A new summit in the second half of January 2027; the date is to be announced. Costa's new draft compromise is also put off until then. The EU says Ukraine's money for 2027 is not at risk, since an earlier €90 billion loan already covers €45 billion of it."
   },
   "keyNumbers": [
     {
@@ -47,22 +47,13 @@
   "forYou": "Little changes for people outside Europe right away. A long delay could leave Ukraine short of money in 2027, which could affect the war and, through it, energy and food markets that India and other countries watch closely.",
   "upcoming": [
     {
-      "date": "2026-12-11",
-      "label": "11 Dec",
-      "text": "Costa may present a new draft compromise on the 2028–2034 budget (reported, Agence Europe)"
-    },
-    {
-      "date": "2026-12-17",
-      "label": "17–18 Dec",
-      "text": "EU leaders' summit; another attempt at a budget and Ukraine loan deal"
-    },
-    {
-      "date": "2026-12-31",
-      "label": "31 Dec",
-      "text": "Deadline set by France's Macron and Costa for a deal"
+      "date": "2026-12-16",
+      "label": "16 Dec",
+      "text": "EU leaders' dinner with India's Modi; no budget talks (Euronews, Agence Europe)",
+      "minor": true
     }
   ],
-  "next": "Costa may present a new draft budget compromise on 11 December, with EU ambassadors possibly meeting on 12 December (Agence Europe); leaders try again at their 17–18 December summit. Costa wants a deal by the end of the year.",
+  "next": "The date of the January summit and Costa's new draft compromise; whether Spain's new government backs a deal.",
   "links": [
     "ukraine-peace-talks-2026",
     "russia-nato-eastern-flank"
@@ -157,6 +148,42 @@
       ],
       "link": "ukraine-peace-talks-2026",
       "added": "2026-12-10"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "10 Dec 2026",
+      "phase": "policy",
+      "key": true,
+      "title": "EU budget and Ukraine loan talks pushed to January after Spain's caretaker PM says he cannot sign",
+      "summary": "European Council President António Costa called off the budget talks planned for the 17–18 December summit and moved them to a new summit in the second half of January 2027, per Euronews and Agence Europe. Earlier that day Spain's caretaker prime minister Pedro Sánchez wrote to Costa that, after losing the 29 November election, he could not commit Spain to a deal. \"As prime minister, I must rigorously respect the law of my country and guarantee the transfer of power,\" he wrote (Euronews). Costa spoke with Spain's likely next prime minister, Alberto Núñez Feijóo, and other leaders. Costa's new draft compromise, expected on 11 December, was also put off, per Agence Europe and The Local. Talks on the €45 billion loan for Ukraine's 2027 budget are delayed too, since some countries link it to the budget. EU Commissioner Valdis Dombrovskis said Ukraine's finances are not at risk, because the €90 billion loan for 2026 and 2027 already provides €45 billion for next year (Agence Europe). Germany's Chancellor Friedrich Merz called the delay \"regrettable\" but \"responsible\" (Euronews). The December meeting is now a dinner with India's prime minister Narendra Modi. Costa's spokesperson said a deal \"remains as urgent as ever.\"",
+      "status": "Confirmed · European Council",
+      "numbers": [
+        {
+          "k": "Ukraine loan for 2027",
+          "v": "€45bn (delayed)"
+        },
+        {
+          "k": "Already covered for 2027",
+          "v": "€45bn of the €90bn loan (Dombrovskis)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/10/costa-cancels-key-eu-budget-talks-in-summit-after-caretaker-spanish-pm-sanchez-seeks-delay",
+          "primary": true
+        },
+        {
+          "name": "Agence Europe",
+          "url": "https://agenceurope.eu/en/bulletin/article/14001/1/mff-2028-2034-surprise-postponement-of-17-december-european-council-summit-deepens-uncertainty-over-budget-timetable"
+        },
+        {
+          "name": "The Local Spain",
+          "url": "https://www.thelocal.es/20261211/eu-postpones-budget-talks-to-january-due-to-spain-election"
+        }
+      ],
+      "link": "spain-election-2026",
+      "added": "2026-12-12"
     }
   ]
 }

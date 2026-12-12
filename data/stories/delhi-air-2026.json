@@ -9,28 +9,28 @@
   "dek": "From a clean October day to Diwali smog, Stage III curbs and their lifting. How Delhi's air turned this season, and what the rules mean for you.",
   "seoTitle": "Delhi AQI and GRAP 2026: winter pollution timeline",
   "importance": 4,
-  "status": "Moderate at 130, cleanest December day since 2015; 'poor' forecast",
+  "status": "Back to 'poor' at 294; 'moderate' forecast for 13 Dec",
   "tone": "hot",
-  "big": "130",
-  "delta": "▼ moderate",
-  "bigLabel": "Delhi's 24-hour average AQI on 8 Dec (CPCB, via PTI), the lowest December reading since 2015. It was 344 on 6 Dec and 194 on 7 Dec.",
-  "updated": "2026-12-09",
+  "big": "294",
+  "delta": "▲ poor",
+  "bigLabel": "Delhi's 24-hour average AQI on 11 Dec (CPCB, via The Federal and Millennium Post), just below 'very poor'. It was 130 on 8 Dec, the cleanest December day since 2015, then 171 on 9 Dec and 237 on 10 Dec.",
+  "updated": "2026-12-12",
   "glance": {
     "what": "Delhi's air turned 'severe' on 13 November, with AQI at 403, then eased into the 'poor' band: 214 at 7 am on 18 November, 289 at 8:30 am on 19 November, 269 at 8 am on 20 November, the season's coldest morning so far, 278 on 21 November, with 25 of 57 stations 'very poor', 237 at 9 am on 22 November, a daily average of 227 on 24 November, 220 on 25 November, 224 on 26 November, 226 on 27 November and 293 for 28 November as a whole, the highest since 14 November, with 29 of 59 stations 'very poor'. On the morning of 29 November it reached 329 ('very poor'), with Chandni Chowk 'severe' at 428. Curbs moved from Stage I on 21 October to Stage III on 6 November; the air commission lifted Stage III on 17 November, leaving Stage I and II in force. Diwali brought the worst festival-day air since 2021.",
     "why": "Air in the 'very poor' and 'severe' bands harms everyone's lungs, especially children, older people and anyone with asthma or heart disease. Each GRAP stage adds limits on construction, vehicles and burning.",
-    "next": "Delhi's air improved sharply to 'moderate' (130) on 8 December, the cleanest December day since 2015. The official forecast expects it to slip back to 'poor' from 9 December. Stage I and II curbs stay. Delhi's construction ban starts on 10 December."
+    "next": "After a 'moderate' 130 on 8 December, the cleanest December day since 2015, Delhi's air slipped back to 'poor': 237 on 10 December and 294 on 11 December. The official forecast expects 'moderate' air on 13 December and 'poor' again from 14 December."
   },
   "keyNumbers": [
     {
-      "label": "Daily AQI, 8 Dec",
-      "value": "130",
-      "note": "moderate; lowest December reading since 2015",
+      "label": "Daily AQI, 11 Dec",
+      "value": "294",
+      "note": "poor; 301 is 'very poor'",
       "hot": true
     },
     {
-      "label": "Daily AQI, 7 Dec",
-      "value": "194",
-      "note": "poor (IANS)"
+      "label": "Daily AQI, 8 Dec",
+      "value": "130",
+      "note": "moderate; lowest December reading since 2015"
     },
     {
       "label": "November average",
@@ -51,7 +51,7 @@
       "text": "Entry curbs on non-BS-VI outside vehicles end"
     }
   ],
-  "next": "The official forecast expects 'poor' air from 9 to 11 December, with light rain possible on 11 December; whether GRAP restrictions change; Delhi's construction ban from 10 December; the fog season.",
+  "next": "The official forecast expects 'poor' air on 12 December, 'moderate' on 13 December and 'poor' from 14 December; whether GRAP restrictions change; the fog season.",
   "links": [
     "west-asia-oil"
   ],
@@ -1239,7 +1239,49 @@
       ],
       "differs": "The 8 December figure of 130 comes from PTI only. IANS gave 129 for the 24 hours to 9 pm on 7 December, which is not the official daily bulletin.",
       "added": "2026-12-09"
+    },
+    {
+      "date": "2026-12-11",
+      "dateLabel": "11 Dec 2026",
+      "phase": "data",
+      "title": "Air slips back to 'poor': daily AQI 294 on Friday, up from 130 on Tuesday",
+      "summary": "Delhi's 24-hour average AQI rose to 294 on Friday, 11 December, just below the 'very poor' mark of 301, per The Federal and Millennium Post. It had been 171 on Wednesday and 237 ('poor') on Thursday, per PTI. On Friday, 28 of 59 monitoring stations were 'very poor', 28 'poor' and 3 'moderate'; Sonia Vihar was worst at 375. The city had its warmest December morning in 15 years: the minimum at Safdarjung was 15.2°C, 5.6 degrees above normal. The official forecast expects 'poor' air on 12 December, 'moderate' on 13 December and 'poor' again from 14 December, with light rain possible.",
+      "status": "Official data · CPCB (via PTI, The Federal, Millennium Post)",
+      "numbers": [
+        {
+          "k": "Daily AQI, 11 Dec",
+          "v": "294 (poor)"
+        },
+        {
+          "k": "Daily AQI, 10 Dec",
+          "v": "237 (poor)"
+        },
+        {
+          "k": "Daily AQI, 9 Dec",
+          "v": "171 (moderate)"
+        },
+        {
+          "k": "Stations 'very poor', 11 Dec",
+          "v": "28 of 59"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Federal",
+          "url": "https://thefederal.com/category/states/north/delhi/delhi-december-temperature-hits-15-year-high-pollution-levels-rise-265884",
+          "primary": true
+        },
+        {
+          "name": "Millennium Post",
+          "url": "https://www.millenniumpost.in/delhi/warm-december-worsening-air-686653"
+        },
+        {
+          "name": "ThePrint (PTI)",
+          "url": "https://theprint.in/india/delhi-sees-warmest-december-day-this-season-aqi-back-to-poor-light-rain-likely-friday/3123254/"
+        }
+      ],
+      "added": "2026-12-12"
     }
   ],
-  "deltaTone": "good"
+  "deltaTone": "bad"
 }

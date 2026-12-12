@@ -12,13 +12,13 @@
   "dek": "Pedro Sánchez called an early election after parliament rejected his housing plans. Polls put the conservative PP ahead, with the far-right Vox third.",
   "seoTitle": "Spain snap election 2026: timeline",
   "importance": 3,
-  "status": "PP: Vox talks 'serious', nothing concrete yet",
+  "status": "Vox: PP deal 'not even close' to being written",
   "tone": "hot",
   "big": "184",
   "delta": "PP + Vox seats",
   "deltaTone": "neutral",
   "bigLabel": "Seats for the PP (132) and Vox (52) together after votes from abroad were added, per the provisional count reported by El Español on 4 December. 176 of 350 is a majority. Election-night figures from Reuters (99% counted) gave 187 (PP 135). The count is official only after provincial boards finish by 7 December.",
-  "updated": "2026-12-10",
+  "updated": "2026-12-12",
   "glance": {
     "what": "Spain votes on 29 November in a general election called early by Socialist (PSOE) prime minister Pedro Sánchez. He dissolved parliament on 5 October after it rejected two of his government's bills to protect renters from eviction, amid large protests over housing costs. Most polls put the conservative People's Party (PP), led by Alberto Núñez Feijóo, first and the far-right Vox, led by Santiago Abascal, third.",
     "why": "Spain is the European Union's fourth-largest economy. Some polls project that the PP and Vox together could win a majority, which could bring Vox into national government talks for the first time. Housing costs, corruption cases around the Socialists, and migration are the main campaign issues.",
@@ -45,12 +45,17 @@
   "forYou": "Nothing changes for travellers or Spanish residents on election day itself. Policies on housing and migration, the main campaign issues, would change only after a new government is formed and passes new laws.",
   "upcoming": [
     {
+      "date": "2026-12-14",
+      "label": "14 Dec",
+      "text": "Sánchez and Feijóo meet at La Moncloa to begin the handover of power (PP sources, El Español)"
+    },
+    {
       "date": "2026-12-23",
       "label": "23 Dec",
       "text": "New Cortes due to convene (reported)"
     }
   ],
-  "next": "A PP–Vox programme deal, aimed for before 23 December when the new parliament meets; an investiture vote, which Feijóo says is unlikely before 6 January.",
+  "next": "Sánchez and Feijóo meet on 14 December to start the handover; a PP–Vox programme deal, which Vox says is far from drafted; the new parliament meets on 23 December; an investiture vote, likely in January.",
   "links": [],
   "events": [
     {
@@ -470,6 +475,51 @@
         }
       ],
       "added": "2026-12-10"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "10 Dec 2026",
+      "phase": "world",
+      "title": "Sánchez says as caretaker he cannot agree the EU budget; talks move to January",
+      "summary": "Caretaker prime minister Pedro Sánchez wrote to EU Council President António Costa that, while power is being handed over, he could not negotiate or commit Spain to a deal on the EU's 2028–2034 budget, per Euronews and The Local. Spanish law bars a caretaker government from taking extraordinary decisions. Costa then moved the budget talks from the 17–18 December summit to the second half of January. The PP backed the delay but complained it learned of Sánchez's request from the media, per Spain in English. Sánchez and PP leader Alberto Núñez Feijóo are to meet at La Moncloa, the prime minister's office, on 14 December to begin the handover, per PP sources quoted by El Español.",
+      "status": "Confirmed · European Council; Stated · Sánchez",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/10/costa-cancels-key-eu-budget-talks-in-summit-after-caretaker-spanish-pm-sanchez-seeks-delay",
+          "primary": true
+        },
+        {
+          "name": "Spain in English",
+          "url": "https://www.spainenglish.com/2026/12/10/eu-pushes-budget-talks-to-january-after-sanchez-asks-for-spains-incoming-government-to-negotiate/"
+        },
+        {
+          "name": "El Español",
+          "url": "https://www.elespanol.com/espana/politica/20261209/sanchez-reunira-feijoo-proximo-lunes-iniciar-traspaso-ningun-presidente-derrotado-tardado/1003744487945_0.html"
+        }
+      ],
+      "link": "eu-budget-ukraine-loan",
+      "added": "2026-12-12"
+    },
+    {
+      "date": "2026-12-11",
+      "dateLabel": "11 Dec 2026",
+      "phase": "world",
+      "title": "Vox says a deal with the PP is 'not even close' to being written",
+      "summary": "Vox economy spokesman José María Figaredo said the policy agreement with the PP \"is not even close to being drafted\" and is \"at a very early stage,\" per Infobae and Moncloa.com. Vox secretary general Ignacio Garriga said a deal cannot be reached \"in five days\" and that the new government could be running within about a month and a half. He said the parties have not yet discussed whether Vox joins the cabinet, and that Vox will supply technical experts either way. The PP and Vox said in a joint statement that the talks are going \"in the right direction.\"",
+      "status": "Stated · Vox; Stated · PP and Vox (joint statement)",
+      "sources": [
+        {
+          "name": "Infobae",
+          "url": "https://www.infobae.com/espana/2026/12/11/vox-informa-de-que-el-acuerdo-con-el-pp-no-esta-ni-siquiera-cerca-de-estar-redactado-y-que-aportara-perfiles-tecnicos-al-gobierno/",
+          "primary": true
+        },
+        {
+          "name": "Moncloa.com",
+          "url": "https://www.moncloa.com/2026/12/11/garriga-pacto-pp-gobierno-enero-3485107"
+        }
+      ],
+      "added": "2026-12-12"
     }
   ]
 }

@@ -13,13 +13,13 @@
   "dek": "The far right won Saxony-Anhalt's election in September. In December lawmakers made the AfD's Ulrich Siegmund premier, a first for the party.",
   "seoTitle": "AfD Saxony-Anhalt premier 2026: timeline",
   "importance": 3,
-  "status": "Siegmund (AfD) sworn in as state premier",
+  "status": "AfD moves to quit public broadcasting treaties",
   "tone": "hot",
   "big": "44",
   "delta": "votes of 83",
   "deltaTone": "neutral",
   "bigLabel": "Votes for Ulrich Siegmund in the second round of the secret ballot on 8 December, two more than the 42 needed. The AfD holds 39 of the 83 seats, so at least five members of other parties backed him (Al Jazeera, RTÉ).",
-  "updated": "2026-12-10",
+  "updated": "2026-12-12",
   "glance": {
     "what": "Saxony-Anhalt, an eastern German state of about 2.1 million people, now has a premier from the Alternative for Germany (AfD). The party won 43.8% in the 6 September state election but fell short of a majority of seats. On 8 December lawmakers elected AfD candidate Ulrich Siegmund, 36, in a second round of a secret ballot. A premier (minister-president) is roughly like a US state governor.",
     "why": "It is the first time a far-right party has led a German state government since World War II. Other parties had long refused to work with the AfD, a policy called the \"firewall\"; at least five lawmakers from other parties voted for Siegmund against their parties' orders. The state's domestic intelligence agency classifies the AfD's Saxony-Anhalt branch as right-wing extremist; the party rejects this. Nationally the AfD leads polls, at 28% per RTÉ.",
@@ -50,7 +50,7 @@
   ],
   "forYou": "Nothing changes for people outside Saxony-Anhalt right away. German states run schools, culture and policing and carry out immigration rules; foreign and defence policy stay with the federal government in Berlin, where state governments have no say (deutschland.de).",
   "upcoming": [],
-  "next": "How the new AfD government governs without a majority of seats; the AfD's court challenge to its extremist classification.",
+  "next": "State parliament debates the AfD motion to cancel the broadcasting treaties next week; how the government governs without a majority; the AfD's court challenge to its extremist classification.",
   "links": [],
   "events": [
     {
@@ -213,6 +213,40 @@
         }
       ],
       "added": "2026-12-10"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "10 Dec 2026",
+      "phase": "policy",
+      "title": "AfD moves to pull Saxony-Anhalt out of the public broadcasting treaties",
+      "summary": "The AfD group in Saxony-Anhalt's parliament filed a motion asking Siegmund's government to cancel all seven treaties under which German states run and fund public broadcasting, including those for ARD, ZDF, Deutschlandradio and the regional broadcaster MDR, per Apollo News and The Brussels Times. The cancellation would take effect at the end of 2029. The motion also calls for the licence fee that households pay for public broadcasting to be abolished. Parliament must approve, and the AfD lacks a majority; the BSW party's group leader said it would \"probably\" agree if cancelling is needed for reform, per Apollo News. Parliament is due to debate it next week. Public broadcasting is protected by Germany's constitution, so the state would have to arrange an alternative, per The Brussels Times. The same day Siegmund attended his first meeting of state premiers with Chancellor Friedrich Merz, where he argued for ending aid to Ukraine, according to participants cited by Reuters (via Der Tagesspiegel).",
+      "status": "Filed · not voted on",
+      "numbers": [
+        {
+          "k": "Treaties targeted",
+          "v": "7"
+        },
+        {
+          "k": "Would take effect",
+          "v": "end of 2029"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Apollo News",
+          "url": "https://apollo-news.net/afd-legt-antrag-zur-kuendigung-saemtlicher-rundfunkstaatsvertraege-vor/",
+          "primary": true
+        },
+        {
+          "name": "The Brussels Times",
+          "url": "https://www.brusselstimes.com/news-contents/world-news/2444781/germany-afd-launches-process-to-end-public-broadcasting-contracts-in-saxony-anhalt/"
+        },
+        {
+          "name": "Der Tagesspiegel",
+          "url": "https://tagesspiegel.de/politik/liveblog/geeignete-massnahmen-verfassungsschutz-reagiert-auf-afd-amtsantritt-in-magdeburg-16376138.html"
+        }
+      ],
+      "added": "2026-12-12"
     }
   ]
 }

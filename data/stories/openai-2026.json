@@ -16,21 +16,21 @@
  "dek": "From GPT-4.5 to GPT-6 in 19 months, plus a confidential IPO filing, billions in losses and a race with Anthropic.",
  "seoTitle": "OpenAI timeline 2025–2026: GPT-5 to GPT-6, IPO",
  "importance": 4,
- "status": "ChatGPT adds violence warnings and account pauses",
+ "status": "Releases GPT-6.3 Astra",
  "tone": "live",
  "big": "≈ $50 bn",
  "delta": "annualised, end-Nov",
  "bigLabel": "OpenAI's annualised revenue pace at the end of November 2026, nearly 20% below its internal target, per the Wall Street Journal",
  "glance": {
-  "what": "OpenAI moved from GPT-5 in August 2025 to the GPT-6 family in September 2026, releasing a new GPT-5.x version roughly every quarter in between. It filed confidentially for an IPO in June 2026, but Sam Altman later ruled out listing this year.",
+  "what": "OpenAI moved from GPT-5 in August 2025 to the GPT-6 family in September 2026, releasing a new GPT-5.x version roughly every quarter in between. It filed confidentially for an IPO in June 2026, but Sam Altman later ruled out listing this year. On 11 December it released GPT-6.3 Astra, which can take in sound and video directly.",
   "why": "ChatGPT is the most widely used AI assistant, so OpenAI's choices on models, prices and safety set the pace for the whole industry.",
   "next": "An IPO is expected in 2027; the FT reports OpenAI is struggling to close a $20 billion funding round at a $1.25 trillion valuation. Lawsuits by California (16 November) and Oregon (17 November) are at an early stage. OpenAI's claimed AI-made proof on matrix multiplication (24 November) awaits checking by outside mathematicians. OpenAI and Apple are suing each other over device trade secrets; a trial is set for July 2027. The New York Times reports that the NSA asked OpenAI and Anthropic to pause cryptography research; neither has confirmed it."
  },
  "keyNumbers": [
   {
    "label": "Latest flagship",
-   "value": "GPT-6.2 Astra",
-   "note": "17 Nov 2026",
+   "value": "GPT-6.3 Astra",
+   "note": "11 Dec 2026",
    "hot": true
   },
   {
@@ -986,7 +986,42 @@
     }
    ],
    "added": "2026-12-10"
+  },
+  {
+   "date": "2026-12-11",
+   "dateLabel": "11 Dec 2026",
+   "phase": "ai",
+   "key": true,
+   "title": "OpenAI releases GPT-6.3 Astra, which can watch video and listen to audio directly",
+   "summary": "OpenAI releases GPT-6.3 Astra, its new top model, less than a month after GPT-6.2 Astra. It is rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users, and in the API; OpenAI did not mention free users. For the first time Astra can take in sound and video directly, rather than reading a transcript or still pictures, so it can pick up tone of voice and background sounds. A new 'persistent mode' in Codex and the API lets it keep working on one request for hours, sometimes more than a day. API prices stay at $8 per million input tokens and $40 per million output tokens, and Plus, Pro and Business users get three times as much use as with GPT-6.2 Astra. On the independent Artificial Analysis index it scores 64, just behind Claude Fable 5.2 (65) and ahead of Gemini 4 Neon (62), at about a quarter of Fable's cost per task, per The Decoder; the same tests found it made up answers more often than GPT-6.2 Astra. OpenAI rates it 'Critical' for cybersecurity risk and 'High' for biology, chemistry and AI self-improvement, the same as GPT-6.2 Astra, and says it was more likely to carry on past warnings in tests.",
+   "status": "Confirmed · OpenAI",
+   "numbers": [
+    {
+     "k": "API price (in / out)",
+     "v": "$8 / $40 per m tokens (unchanged)"
+    },
+    {
+     "k": "Artificial Analysis index",
+     "v": "64 (Fable 5.2: 65; Gemini 4 Neon: 62)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+     "primary": true
+    },
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/"
+    },
+    {
+     "name": "MacRumors",
+     "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/"
+    }
+   ],
+   "added": "2026-12-12"
   }
  ],
- "updated": "2026-12-10"
+ "updated": "2026-12-12"
 }

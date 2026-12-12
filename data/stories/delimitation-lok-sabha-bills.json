@@ -14,23 +14,23 @@
   "dek": "A plan to enlarge the Lok Sabha and assemblies by half and add seats for women failed in April. A revised version passed both Houses in December.",
   "seoTitle": "Delimitation bill 2026: Lok Sabha seats explained",
   "importance": 4,
-  "status": "Sikkim ratifies; Bill heads to the President",
+  "status": "18 states approve; Bill awaits the President",
   "tone": "hot",
-  "big": "15+",
+  "big": "18",
   "delta": "states approved",
   "deltaTone": "neutral",
-  "bigLabel": "State assemblies confirmed to have approved the Constitution (132nd Amendment) Bill by 11 December, counting Sikkim; 14, half of India's 28 states, were needed. Kerala rejected it. Results from other assemblies that sat on 11 December were not yet confirmed.",
-  "updated": "2026-12-11",
+  "bigLabel": "State assemblies confirmed in reports to have approved the Constitution (132nd Amendment) Bill by 11 December; 14, half of India's 28 states, were needed. Kerala rejected it. Results from Goa and Uttar Pradesh were not yet confirmed.",
+  "updated": "2026-12-12",
   "glance": {
     "what": "Parliament has passed bills that would raise every state's number of Lok Sabha and assembly seats by 50% and bring in seats reserved for women. The Lok Sabha voted 363 to 166 on 1 December and the Rajya Sabha 177 to 65 on 3 December, both above the two-thirds needed. A similar package failed on 17 April 2026, 298 to 230.",
     "why": "Delimitation decides how many MPs and MLAs each state gets and where constituency lines fall. Since 1976 each state's share of Lok Sabha seats has been frozen on 1971 population figures. Southern states, whose populations grew more slowly, have feared losing seats to northern states if seats were redrawn by today's population. Raising every state's seats by the same proportion keeps each state's share as it is. The bills would also bring in the one-third quota for women passed in 2023.",
-    "next": "Fourteen states, the half needed, had approved by 10 December, and Sikkim followed on 11 December. Kerala rejected it. The Bill now goes to President Droupadi Murmu; The Daily Pioneer, citing unnamed sources, reported her assent is likely by 16 December. After assent, a delimitation commission would redraw the map. Kapil Sibal has said the bills will be challenged in court."
+    "next": "At least 18 states had approved by 11 December, including Haryana (49 to 38), Rajasthan and Tripura; 14 were needed. Kerala rejected it. The Bill now goes to President Droupadi Murmu; The Daily Pioneer, citing unnamed sources, reported her assent is likely by 16 December. After assent, a delimitation commission would redraw the map. Kapil Sibal has said the bills will be challenged in court."
   },
   "keyNumbers": [
     {
       "label": "States approved",
-      "value": "15+",
-      "note": "14 needed; Kerala rejected",
+      "value": "18",
+      "note": "14 needed; Kerala rejected (11 Dec)",
       "hot": true
     },
     {
@@ -885,6 +885,52 @@
         }
       ],
       "added": "2026-12-11"
+    },
+    {
+      "date": "2026-12-11",
+      "dateLabel": "11 Dec 2026",
+      "phase": "law",
+      "title": "Haryana, Rajasthan and Tripura also ratify; Haryana's vote is 49 to 38",
+      "summary": "Haryana, Rajasthan and Tripura's assemblies approved the Constitution (132nd Amendment) Bill on Friday, per The Tribune, PTI, UNI and All India Radio. In Haryana the resolution, moved by Chief Minister Nayab Singh Saini, passed 49 to 38 after the opposition asked for a recorded vote, per The Tribune and PTI (via ThePrint). Congress MLA B B Batra alleged the government was \"preparing gerrymandering\", saying \"the cloak of women's reservation also comes with a dagger of delimitation\", per PTI. Gerrymandering means drawing constituency lines to favour one party. Rajasthan's assembly passed it by voice vote; UNI reports the Speaker did not grant Leader of the Opposition Tika Ram Jully's demand for a recorded vote. Tripura's assembly passed it by voice vote, per All India Radio. Delhi's assembly also backed the Bill by voice vote, per All India Radio; Delhi is a union territory, not one of the 28 states. With Sikkim, this makes at least 18 states confirmed to have approved the Bill in reports read for this update. Results from Goa and Uttar Pradesh were not confirmed. Nagaland's assembly was due to take it up on 12 December.",
+      "status": "Confirmed · state assemblies (via The Tribune, PTI, UNI, All India Radio); gerrymandering claim Allegation · Congress",
+      "numbers": [
+        {
+          "k": "Haryana vote",
+          "v": "49–38"
+        },
+        {
+          "k": "States confirmed approved",
+          "v": "18 of 28"
+        },
+        {
+          "k": "Needed",
+          "v": "14"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Tribune",
+          "url": "https://www.tribuneindia.com/news/haryana/haryana-assembly-ratifies-womens-reservation-delimitation-bills-49-mlas-vote-in-favour-38-against/",
+          "primary": true
+        },
+        {
+          "name": "ThePrint (PTI)",
+          "url": "https://theprint.in/india/delimitation-bill-linked-to-womens-quota-ratified-in-haryana-amid-congs-gerrymandering-claim/3124257/"
+        },
+        {
+          "name": "UNI",
+          "url": "https://www.uniindia.com/north-india/assembly-raj-ratifies-const-bill/274493"
+        },
+        {
+          "name": "All India Radio",
+          "url": "https://newsonair.gov.in/fivemore-states-ratify-legislation-related-to-womens-reservation-and-delimitation/"
+        },
+        {
+          "name": "Devdiscourse (ANI)",
+          "url": "https://www.devdiscourse.com/article/headlines/4020150-tripura-assembly-ratifies-womens-reservation-and-delimitation-bills-during-the-11th-special-session"
+        }
+      ],
+      "added": "2026-12-12"
     }
   ]
 }

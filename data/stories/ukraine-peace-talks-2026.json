@@ -14,33 +14,33 @@
   "dek": "US-brokered talks resumed in November and agreed a prisoner swap. Since then Ukraine has hit the Crimean bridge and Russia has kept striking Kyiv and the grid.",
   "seoTitle": "Russia–Ukraine peace talks 2026: timeline",
   "importance": 4,
-  "status": "Putin: taking all of Donetsk 'inevitable'; no end date",
+  "status": "Putin agrees holiday ceasefires and 3,404-prisoner swap, Trump says",
   "tone": "live",
-  "big": "1,000+",
-  "delta": "prisoners per side",
-  "bigLabel": "Size of the prisoner exchange agreed in Abu Dhabi on 11 Nov, per a Russian general quoted by TASS. On 8 December US envoy Jared Kushner said the sides want it completed before Christmas; the final number is not set.",
-  "updated": "2026-12-11",
+  "big": "3,404",
+  "delta": "prisoners to be swapped",
+  "bigLabel": "Prisoners, 1,702 from each side, in the exchange Trump said was finalised on 11 December. Kremlin aide Ushakov said it is tentatively set for 15–16 December.",
+  "updated": "2026-12-12",
   "glance": {
     "what": "The US brokered three-way talks with Russia and Ukraine in Abu Dhabi in January and February 2026, then they stalled for nine months. They resumed on 10–11 November and agreed a large prisoner exchange, but not the main dispute: Russia wants all of Ukraine's Donbas region. In the week after, Ukraine struck the bridge linking Russia to occupied Crimea three times. On 20 November Russia hit three bridges in Kyiv; Ukraine said eight people were killed.",
     "why": "It is Europe's largest war since 1945. Its course affects energy and food prices, sanctions on Russia (including on the oil India buys) and European security.",
-    "next": "On 29 November Zelenskyy offered a ceasefire along the current front line, calling it a \"very big compromise\", while saying Ukraine will not recognise annexed land. On 7 December the Kremlin said no new round of talks is agreed before the New Year. Lists for a large prisoner exchange are being drawn up; on 8 December US envoy Jared Kushner said the sides want it completed before Christmas. US, Ukrainian and European military officials are to meet in Brussels. Russian strikes on Ukraine's energy grid continue: on 1 December six people were killed and nine regions lost power. The Kremlin has not said whether Putin will attend the G20 summit in Florida on 14–15 December."
+    "next": "On 11 December Trump said Putin agreed to ceasefires from 31 December to 2 January and from 6 to 8 January, and that a swap of 3,404 prisoners is finalised; the Kremlin says Putin proposed both, and Zelenskyy backs the truces. A pause on 24–26 December is still being considered. Officials from the US, Ukraine, NATO and Europe discussed Ukraine's post-war army in Brussels. The Kremlin said on 7 December no new round of three-way talks is agreed before the New Year. Russia wants all of Donbas; Zelenskyy has offered a ceasefire along the current front line but will not recognise annexed land. The Kremlin has not said whether Putin will attend the G20 summit in Florida on 14–15 December."
   },
   "keyNumbers": [
     {
-      "label": "Prisoner swap agreed",
-      "value": "1,000+",
-      "note": "per side, per TASS; US wants it done before Christmas (Kushner)",
+      "label": "Prisoner swap finalised",
+      "value": "3,404",
+      "note": "1,702 per side; tentatively 15–16 Dec (Ushakov)",
       "hot": true
+    },
+    {
+      "label": "Holiday ceasefires",
+      "value": "2",
+      "note": "31 Dec–2 Jan and 6–8 Jan (Trump)"
     },
     {
       "label": "Gap between rounds",
       "value": "9 months",
       "note": "Feb to Nov 2026"
-    },
-    {
-      "label": "Prisoners swapped, 23 Oct",
-      "value": "270 each",
-      "note": "11th swap of 2026"
     },
     {
       "label": "Crimean bridge strikes",
@@ -51,12 +51,27 @@
   "forYou": "The war affects global oil and grain prices, and US sanctions policy on Russian oil, which India buys in large amounts.",
   "upcoming": [
     {
-      "date": "2026-12-25",
-      "label": "By 25 Dec",
-      "text": "US aims for the large prisoner exchange to be completed before Christmas (Kushner)"
+      "date": "2026-12-15",
+      "label": "15–16 Dec",
+      "text": "Exchange of 3,404 prisoners, tentatively (Kremlin aide Ushakov)"
+    },
+    {
+      "date": "2026-12-24",
+      "label": "24–26 Dec",
+      "text": "Christmas pause requested by the US; being considered by both sides (Trump)"
+    },
+    {
+      "date": "2026-12-31",
+      "label": "31 Dec–2 Jan",
+      "text": "New Year ceasefire agreed by Putin, per Trump"
+    },
+    {
+      "date": "2027-01-06",
+      "label": "6–8 Jan",
+      "text": "Orthodox Christmas ceasefire agreed by Putin, per Trump"
     }
   ],
-  "next": "Whether a date for a new round is set; the Kremlin said on 7 December none is agreed before the New Year. Whether the prisoner swap happens before Christmas, as the US wants; the Brussels meeting of US, Ukrainian and European military officials; whether Europeans get a seat.",
+  "next": "Whether the prisoner swap takes place on 15–16 December; whether a 24–26 December pause is agreed and the New Year and Orthodox Christmas truces hold; whether a date is set for a new round of talks.",
   "links": [
     "russian-oil",
     "russia-nato-eastern-flank"
@@ -1045,6 +1060,78 @@
       ],
       "added": "2026-12-11",
       "differs": "Putin claimed Russia gained about 8,100 sq km; Al Jazeera, citing the Institute for the Study of War, said analysts put it at under 600 sq km."
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "10 Dec 2026",
+      "phase": "world",
+      "title": "US, Ukrainian and European officials discuss Ukraine's post-war army in Brussels",
+      "summary": "Military and political officials from the US, Ukraine, NATO, the EU and five European countries (France, Germany, Italy, Poland and the UK) held two days of talks in Brussels on security after the war, per TASS and h.ua. They discussed the future size, structure and abilities of Ukraine's armed forces. No final security guarantees were agreed. US envoy Jared Kushner wrote that the work \"is complex, technical, and takes place away from the headlines\" and is \"essential to developing credible security guarantees for Ukraine.\" Ukrainian officials disputed a Financial Times report of an agreed cap of 800,000 troops, calling it a possible peacetime size, per h.ua.",
+      "status": "Stated · Kushner (US)",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "TASS",
+          "url": "https://tass.com/world/2233763",
+          "primary": true
+        },
+        {
+          "name": "h.ua",
+          "url": "https://en.h.ua/index.php/2026/12/10/brussels-talks-ukraine-post-war-army-size"
+        }
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "date": "2026-12-11",
+      "dateLabel": "11 Dec 2026",
+      "phase": "world",
+      "key": true,
+      "title": "Trump says Putin agreed to holiday ceasefires and a swap of 3,404 prisoners",
+      "summary": "US President Donald Trump said Vladimir Putin agreed to two holiday ceasefires in Ukraine: from 31 December to 2 January, and from 6 to 8 January (Orthodox Christmas), each starting one minute after midnight, per CBS News and Al Jazeera. A pause from 24 to 26 December, which the US asked for, \"is being considered by both sides,\" Trump said. He also said a prisoner swap agreed in principle in Abu Dhabi in November was finalised: 3,404 prisoners, 1,702 from each side. Kremlin aide Yuri Ushakov said Putin proposed the ceasefires and the exchange during a 45-minute call, and that the swap is tentatively set for 15–16 December (Al Jazeera, Kyiv Post). Zelenskyy backed the truces and later spoke with Trump for about 50 minutes, per his adviser (Kyiv Independent). The same day, Russian drones hit a bus and a minibus in Zaporizhzhia, killing 25 people, per the regional administration, and a car bomb in Kyiv killed four people, reportedly including senior military officers. What it means: if the truces hold, they would be the first agreed pauses in fighting in this round of talks; Russia has broken earlier truces, per the Kyiv Independent.",
+      "status": "Stated · Trump; Confirmed · Kremlin (Ushakov)",
+      "numbers": [
+        {
+          "k": "Prisoners to be swapped",
+          "v": "3,404 (1,702 each)"
+        },
+        {
+          "k": "Ceasefire 1",
+          "v": "31 Dec – 2 Jan"
+        },
+        {
+          "k": "Ceasefire 2",
+          "v": "6–8 Jan"
+        },
+        {
+          "k": "Killed in Zaporizhzhia",
+          "v": "25"
+        }
+      ],
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/",
+          "primary": true
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
+        },
+        {
+          "name": "Kyiv Post",
+          "url": "https://kyivpost.com/post/92751"
+        },
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/zelensky-trump-hold-phone-call-following-holiday-ceasefire-announcement/"
+        },
+        {
+          "name": "Militarnyi",
+          "url": "https://militarnyi.com/en/news/russians-kill-25-people-drone-attacks-buses-zaporizhzhia/"
+        }
+      ],
+      "added": "2026-12-12"
     }
   ]
 }

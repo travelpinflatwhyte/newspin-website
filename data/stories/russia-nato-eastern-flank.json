@@ -12,13 +12,13 @@
   "dek": "Russian missiles have landed in Poland, Estonia is closing its border, Denmark has expelled a Russian diplomat, and Ukraine's war is reaching ships far from the front.",
   "seoTitle": "Russia and NATO's eastern flank: timeline",
   "importance": 4,
-  "status": "Trump: shooting down missiles is Poland's call",
+  "status": "Poland: no plan to shoot down Russian missiles alone",
   "tone": "live",
   "big": "3",
   "delta": "Russian missiles in Poland, 20 Nov",
   "deltaTone": "neutral",
   "bigLabel": "Kh-101 cruise missiles that came down in south-east Poland during a Russian attack on Ukraine on 20 November, per Polish prosecutors. No one was hurt.",
-  "updated": "2026-12-10",
+  "updated": "2026-12-12",
   "glance": {
     "what": "A run of incidents linked to Russia has hit NATO and EU countries. Russian missiles came down in Poland in July and again on 20 November. Estonia blames Russian military intelligence for an arson attempt and is closing its road border with Russia. Denmark expelled Russia's defence attaché over an alleged murder plot. Ukraine says it hit a Russian warship in a Libyan port.",
     "why": "NATO's 32 members have promised to treat an attack on one as an attack on all. Each incident tests how the alliance responds without being drawn into the war. Border closures, air-raid alerts and expulsions also affect travel and trade in the region.",
@@ -49,7 +49,7 @@
   ],
   "forYou": "For most readers in India nothing changes directly. A wider conflict in Europe could push up oil and gas prices and disrupt flights over the region; Estonia's border closure affects travellers between the Baltics and Russia.",
   "upcoming": [],
-  "next": "Whether Poland or other allies decide nationally to shoot down Russian missiles over Ukraine, and Russia's response; NATO commander Grynkewich's assessment of forces needed; Poland's planned no-fly zone by early 2027; Russia's response to Estonia's border closure.",
+  "next": "Poland's planned no-fly zone by early 2027; NATO commander Grynkewich's assessment of forces needed; Russia's response to Estonia's border closure; any further Russian missiles or drones entering allied airspace.",
   "links": [
     "ukraine-peace-talks-2026",
     "west-asia-oil"
@@ -438,6 +438,26 @@
         }
       ],
       "added": "2026-12-10"
+    },
+    {
+      "date": "2026-12-07",
+      "dateLabel": "7 Dec 2026",
+      "phase": "world",
+      "title": "Poland says it will not shoot down Russian missiles over Ukraine on its own",
+      "summary": "Poland's Defence Minister Władysław Kosiniak-Kamysz said on Polsat News that \"there is no Polish request to shoot down missiles independently,\" per UNN and Militarnyi. He said NATO has no common position on shooting down Russian missiles over Ukraine and \"never will\", so \"none of the member states will make an independent decision.\" He agreed with the host that the idea was unrealistic: \"So there is no point in making a fuss about it.\"",
+      "status": "Stated · Kosiniak-Kamysz (Poland)",
+      "sources": [
+        {
+          "name": "UNN",
+          "url": "https://unn.ua/en/news/unrealistic-poland-has-ended-discussions-on-independently-shooting-down-russian-missiles-over-ukraine",
+          "primary": true
+        },
+        {
+          "name": "Militarnyi",
+          "url": "https://militarnyi.com/en/news/poland-won-t-shoot-down-russian-missiles/"
+        }
+      ],
+      "added": "2026-12-12"
     }
   ]
 }

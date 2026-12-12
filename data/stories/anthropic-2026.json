@@ -16,7 +16,7 @@
   "dek": "From Claude 4 to the Mythos-class models, a pause under US export controls, and a Nasdaq listing on 19 November 2026.",
   "seoTitle": "Anthropic timeline 2025–2026: Claude models, IPO",
   "importance": 4,
-  "status": "Nscale pauses a data-centre site meant for Anthropic",
+  "status": "Raises its rating of catastrophic AI risk; Amodei is Time's Person of the Year",
   "tone": "hot",
   "big": "≈ $121",
   "delta": "▲ ≈ 8% on 3 Dec",
@@ -24,7 +24,7 @@
   "glance": {
     "what": "Anthropic released Claude 4 in May 2025, then a new top model every few months, adding a 'Mythos' tier above Opus in 2026. It filed publicly for an IPO in October and began marketing its shares on 10 November.",
     "why": "Claude is one of the leading AI assistants, especially for coding and business use, and Anthropic's listing is a test of how investors value AI labs.",
-    "next": "On 30 November Anthropic said it will delay pretraining its next model by at least six weeks, to January, for security and alignment work, and Amodei called for laws to slow the AI frontier. The same day it published four papers on the maths behind post-quantum encryption, after online rumours that AI had broken RSA; the papers do not involve RSA, and cryptographers called the attack they describe far from practical. Its shares rose 15.9% that day and another 4% on 1 December, to a record $110.76. On 1 December AWS said businesses can now run Claude in their own data centres. On 2 December US security agencies urged a faster move to quantum-safe encryption after unnamed AI firms disclosed new findings, and Anthropic joined seven companies backing the call; the New York Times reported that the NSA asked Anthropic and OpenAI to pause cryptography research. The shares rose about 8% to a record on 3 December. UK MPs have asked for the unredacted METR report by 4 December, Claude-made proofs of the Riemann Hypothesis and of the VP ≠ VNP conjecture await human checking, and share lock-ups start to lift on 15 December."
+    "next": "On 30 November Anthropic said it will delay pretraining its next model by at least six weeks, to January, for security and alignment work, and Amodei called for laws to slow the AI frontier. The same day it published four papers on the maths behind post-quantum encryption, after online rumours that AI had broken RSA; the papers do not involve RSA, and cryptographers called the attack they describe far from practical. Its shares rose 15.9% that day and another 4% on 1 December, to a record $110.76. On 1 December AWS said businesses can now run Claude in their own data centres. On 2 December US security agencies urged a faster move to quantum-safe encryption after unnamed AI firms disclosed new findings, and Anthropic joined seven companies backing the call; the New York Times reported that the NSA asked Anthropic and OpenAI to pause cryptography research. The shares rose about 8% to a record on 3 December. UK MPs have asked for the unredacted METR report by 4 December, Claude-made proofs of the Riemann Hypothesis and of the VP ≠ VNP conjecture await human checking, and share lock-ups start to lift on 15 December. On 10 December Anthropic raised its rating of misalignment risk from 'very low' to 'low', citing an unreleased internal model, Model 7, and said pretraining of its next model stays on hold until January; the same day Time named Dario Amodei its Person of the Year."
   },
   "keyNumbers": [
     {
@@ -1346,7 +1346,69 @@
         }
       ],
       "added": "2026-12-11"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "10 Dec 2026",
+      "phase": "tech",
+      "title": "Time names Dario Amodei its 2026 Person of the Year",
+      "summary": "Time magazine named Anthropic's chief executive, Dario Amodei, its 2026 Person of the Year. Time's editor-in-chief, Sam Jacobs, called him the \"author of this dizzying moment\", per Forbes, and Time described him as a scientist who builds powerful AI while warning it could cause human extinction. Forbes estimated Amodei's wealth at $28.2 billion that day. The choice follows Anthropic's Nasdaq listing on 19 November. In 2025 Time had named a group, the 'Architects of AI', rather than one person.",
+      "status": "Confirmed · Time (via Forbes, AFP)",
+      "numbers": [
+        {
+          "k": "Amodei's wealth",
+          "v": "≈ $28.2 bn (Forbes estimate)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Forbes",
+          "url": "https://www.forbes.com/sites/conormurray/2026/12/10/time-names-anthropics-billionaire-ceo-dario-amodei-person-of-the-year/",
+          "primary": true
+        },
+        {
+          "name": "CTV News (AFP)",
+          "url": "https://www.ctvnews.ca/business/article/time-magazine-names-its-person-of-the-year-for-2026/"
+        }
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "10 Dec 2026",
+      "phase": "policy",
+      "key": true,
+      "title": "Anthropic raises its rating of catastrophic AI risk, citing an unreleased model, and keeps its next model on hold",
+      "summary": "Anthropic raised its rating of the risk that its AI acts against human wishes and causes a catastrophe, from 'very low' in August to 'low'. It also changed its rating of the risk from AI doing AI research on its own from 'low' to 'uncertain'. Anthropic said the changes reflect 'Model 7', an internal model it has not released, which it calls much more capable and harder to predict; it said they do not follow a specific incident. Al Jazeera reported that Model 7 is not doing AI research fully on its own but is 'accelerating progress significantly' alongside staff, and that researchers at the company disagree about the risk level. Anthropic said pretraining (the first, largest stage of building a model) of its next frontier model is delayed until January and could be pushed back further. It is moving more than 100 staff to alignment and security work, now needs its Responsible Scaling Officer to approve bigger training runs, and is testing a 14-day wait before researchers use new frontier models to build further AI. What it means: the company says it does not know how much risk its newest systems pose; nothing changes for people using Claude today.",
+      "status": "Stated · Anthropic (via Interesting Engineering, Al Jazeera)",
+      "numbers": [
+        {
+          "k": "Misalignment risk",
+          "v": "very low → low"
+        },
+        {
+          "k": "Automated AI research risk",
+          "v": "low → uncertain"
+        },
+        {
+          "k": "Staff moved to safety work",
+          "v": "100+ (Al Jazeera)"
+        }
+      ],
+      "differs": "Interesting Engineering and AI Weekly date Anthropic's update 10 December; Al Jazeera, published 11 December, describes it as announced on Thursday, which was 10 December.",
+      "sources": [
+        {
+          "name": "Interesting Engineering",
+          "url": "https://interestingengineering.com/ai-robotics/anthropic-misalignment-risks-model-training-delay",
+          "primary": true
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment"
+        }
+      ],
+      "added": "2026-12-12"
     }
   ],
-  "updated": "2026-12-11"
+  "updated": "2026-12-12"
 }

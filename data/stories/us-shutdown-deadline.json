@@ -1,586 +1,630 @@
 {
- "slug": "us-shutdown-deadline",
- "short": "US shutdown deadline",
- "category": "Policy",
- "flag": "us",
- "regions": [
-  "US",
-  "World"
- ],
- "people": [
-  "Donald Trump"
- ],
- "title": "US shutdown watch: the 11 December funding deadline",
- "dek": "Three US shutdowns in a year, a stopgap that runs out on 11 December, and a fight over money for the Iran war.",
- "seoTitle": "US government shutdown deadline: 11 Dec timeline",
- "importance": 3,
- "status": "Senate to vote 11 Dec on House stopgap to 19 March",
- "tone": "live",
- "big": "11 Dec",
- "delta": "funding runs out",
- "deltaTone": "neutral",
- "bigLabel": "Current US government funding ends at 11:59 pm US Eastern time on 11 December (10:29 am IST on 12 December) unless Congress passes a new law.",
- "updated": "2026-12-11",
- "glance": {
-  "what": "Most of the US government is funded by a stopgap law that runs out on 11 December. In the past year the US has had a 43-day full shutdown and a record 76-day shutdown of Homeland Security.",
-  "why": "In a shutdown, unfunded agencies stop non-essential work and many federal workers go unpaid, including air traffic controllers and airport screeners, which has meant flight cuts and long security queues before.",
-  "next": "Senate leader John Thune dropped the bigger Senate package on 10 December and set a vote on the House stopgap, which the House passed 344–74 and which funds most of the government to 19 March 2027. A final Senate vote is expected on Friday 11 December; CBS News said this makes a shutdown unlikely. Funding runs out at 11:59 pm US Eastern time on 11 December (10:29 am IST on 12 December)."
- },
- "keyNumbers": [
-  {
-   "label": "Deadline",
-   "value": "11 Dec",
-   "note": "11:59 pm ET",
-   "hot": true
+  "slug": "us-shutdown-deadline",
+  "short": "US shutdown deadline",
+  "category": "Policy",
+  "flag": "us",
+  "regions": [
+    "US",
+    "World"
+  ],
+  "people": [
+    "Donald Trump"
+  ],
+  "title": "US shutdown watch: the 11 December funding deadline",
+  "dek": "Three US shutdowns in a year, a stopgap that runs out on 11 December, and a fight over money for the Iran war.",
+  "seoTitle": "US government shutdown deadline: 11 Dec timeline",
+  "importance": 3,
+  "status": "Senate advances House stopgap 85–14; final vote pending",
+  "tone": "live",
+  "big": "11 Dec",
+  "delta": "final Senate vote pending",
+  "deltaTone": "neutral",
+  "bigLabel": "Funding ran to 11:59 pm US Eastern time on 11 December (10:29 am IST on 12 December). The Senate advanced the stopgap 85–14 that day; the final vote was still pending in the latest reports.",
+  "updated": "2026-12-12",
+  "glance": {
+    "what": "Most of the US government is funded by a stopgap law that ran to the end of 11 December. The House has passed a new stopgap to 19 March 2027 and the Senate has advanced it. In the past year the US has had a 43-day full shutdown and a record 76-day shutdown of Homeland Security.",
+    "why": "In a shutdown, unfunded agencies stop non-essential work and many federal workers go unpaid, including air traffic controllers and airport screeners, which has meant flight cuts and long security queues before.",
+    "next": "The Senate voted 85–14 on 11 December to move ahead with the House stopgap, which funds most of the government to 19 March 2027. A final vote was still pending in the latest reports. If senators cannot agree to hold it on Friday, it could slip to Saturday evening, US time, meaning a brief lapse in funding after 11:59 pm US Eastern time on 11 December (10:29 am IST on 12 December)."
   },
-  {
-   "label": "2025 shutdown",
-   "value": "43 days",
-   "note": "1 Oct – 12 Nov"
-  },
-  {
-   "label": "DHS shutdown, 2026",
-   "value": "76 days",
-   "note": "14 Feb – 30 Apr"
-  },
-  {
-   "label": "Senate votes needed",
-   "value": "60",
-   "note": "of 100"
-  }
- ],
- "forYou": "Flying to or within the US? During the last shutdowns air traffic controllers and TSA screeners worked unpaid, and in November 2025 the FAA cut flights at 40 major airports. If there is a shutdown, check your flight before you leave and allow extra time at security.",
- "upcoming": [
-  {
-   "date": "2026-12-11",
-   "label": "11 Dec",
-   "text": "US government funding runs out"
-  },
-  {
-   "date": "2027-01-03",
-   "label": "Early Jan 2027",
-   "text": "New Congress meets"
-  }
- ],
- "next": "The Senate's vote on the House stopgap on 11 December; funding runs out at the end of that day, US Eastern time.",
- "links": [
-  "us-midterms-2026",
-  "west-asia-oil",
-  "us-flights-ground-stop"
- ],
- "events": [
-  {
-   "date": "2025-11-12",
-   "dateLabel": "1 Oct – 12 Nov 2025",
-   "phase": "policy",
-   "key": true,
-   "title": "The longest full shutdown ends after 43 days",
-   "summary": "US government funding ran out on 1 October 2025 after Congress failed to agree a budget, mainly over whether to extend health insurance subsidies under the Affordable Care Act. Hundreds of thousands of federal workers were sent home without pay; the Government Shutdown Tracker puts the number at about 670,000 or more. About 13,000 air traffic controllers kept working unpaid, and on 7 November the FAA ordered flight cuts at 40 major airports. The Senate passed a deal 60–40 on 10 November and the House 222–209 on 12 November; President Trump signed it the same day. It funded most agencies only until 30 January 2026 and guaranteed back pay.",
-   "status": "Official data · Congress",
-   "numbers": [
+  "keyNumbers": [
     {
-     "k": "Length",
-     "v": "43 days"
+      "label": "Senate procedural vote",
+      "value": "85–14",
+      "note": "11 Dec; final vote pending",
+      "hot": true
     },
     {
-     "k": "Senate vote",
-     "v": "60–40"
+      "label": "Deadline",
+      "value": "11 Dec",
+      "note": "11:59 pm ET"
     },
     {
-     "k": "House vote",
-     "v": "222–209"
+      "label": "2025 shutdown",
+      "value": "43 days",
+      "note": "1 Oct – 12 Nov"
+    },
+    {
+      "label": "DHS shutdown, 2026",
+      "value": "76 days",
+      "note": "14 Feb – 30 Apr"
+    },
+    {
+      "label": "Senate votes needed",
+      "value": "60",
+      "note": "of 100"
     }
-   ],
-   "differs": "The tracker notes the Congressional Research Service counts it as 42 full days; most reports say 43 days.",
-   "sources": [
+  ],
+  "forYou": "Flying to or within the US? During the last shutdowns air traffic controllers and TSA screeners worked unpaid, and in November 2025 the FAA cut flights at 40 major airports. If there is a shutdown, check your flight before you leave and allow extra time at security.",
+  "upcoming": [
     {
-     "name": "Government Shutdown Tracker: 2025 shutdown",
-     "url": "https://governmentshutdowntracker.com/history/2025-government-shutdown/"
+      "date": "2026-12-12",
+      "label": "12 Dec",
+      "text": "Latest possible Senate final vote on the stopgap if senators do not agree to speed it up (Saturday evening US time, per ABC News)"
     },
     {
-     "name": "NADO",
-     "url": "https://www.nado.org/longest-government-shutdown-ends/"
+      "date": "2027-01-03",
+      "label": "Early Jan 2027",
+      "text": "New Congress meets"
     }
-   ],
-   "added": "2026-11-22"
-  },
-  {
-   "date": "2026-02-03",
-   "dateLabel": "31 Jan – 3 Feb 2026",
-   "phase": "policy",
-   "key": true,
-   "title": "A four-day partial shutdown ends; Homeland Security split off",
-   "summary": "Funding for about half of the government lapsed at midnight on 30 January 2026, after Senate Democrats withdrew support for funding the Department of Homeland Security (DHS) over immigration enforcement. The Senate passed a $1.2 trillion package 71–29 that funded five spending bills to 30 September but gave DHS only a two-week extension. The House approved it 217–214 on 3 February, the shutdown's fourth day, and President Trump signed it that afternoon. The law guarantees back pay for furloughed workers.",
-   "status": "Official data · Congress",
-   "numbers": [
+  ],
+  "next": "The Senate's final vote on the stopgap, then Trump's signature. Without a time agreement the vote could slip to Saturday evening, 12 December, US time.",
+  "links": [
+    "us-midterms-2026",
+    "west-asia-oil",
+    "us-flights-ground-stop"
+  ],
+  "events": [
     {
-     "k": "Length",
-     "v": "4 days"
+      "date": "2025-11-12",
+      "dateLabel": "1 Oct – 12 Nov 2025",
+      "phase": "policy",
+      "key": true,
+      "title": "The longest full shutdown ends after 43 days",
+      "summary": "US government funding ran out on 1 October 2025 after Congress failed to agree a budget, mainly over whether to extend health insurance subsidies under the Affordable Care Act. Hundreds of thousands of federal workers were sent home without pay; the Government Shutdown Tracker puts the number at about 670,000 or more. About 13,000 air traffic controllers kept working unpaid, and on 7 November the FAA ordered flight cuts at 40 major airports. The Senate passed a deal 60–40 on 10 November and the House 222–209 on 12 November; President Trump signed it the same day. It funded most agencies only until 30 January 2026 and guaranteed back pay.",
+      "status": "Official data · Congress",
+      "numbers": [
+        {
+          "k": "Length",
+          "v": "43 days"
+        },
+        {
+          "k": "Senate vote",
+          "v": "60–40"
+        },
+        {
+          "k": "House vote",
+          "v": "222–209"
+        }
+      ],
+      "differs": "The tracker notes the Congressional Research Service counts it as 42 full days; most reports say 43 days.",
+      "sources": [
+        {
+          "name": "Government Shutdown Tracker: 2025 shutdown",
+          "url": "https://governmentshutdowntracker.com/history/2025-government-shutdown/"
+        },
+        {
+          "name": "NADO",
+          "url": "https://www.nado.org/longest-government-shutdown-ends/"
+        }
+      ],
+      "added": "2026-11-22"
     },
     {
-     "k": "House vote",
-     "v": "217–214"
+      "date": "2026-02-03",
+      "dateLabel": "31 Jan – 3 Feb 2026",
+      "phase": "policy",
+      "key": true,
+      "title": "A four-day partial shutdown ends; Homeland Security split off",
+      "summary": "Funding for about half of the government lapsed at midnight on 30 January 2026, after Senate Democrats withdrew support for funding the Department of Homeland Security (DHS) over immigration enforcement. The Senate passed a $1.2 trillion package 71–29 that funded five spending bills to 30 September but gave DHS only a two-week extension. The House approved it 217–214 on 3 February, the shutdown's fourth day, and President Trump signed it that afternoon. The law guarantees back pay for furloughed workers.",
+      "status": "Official data · Congress",
+      "numbers": [
+        {
+          "k": "Length",
+          "v": "4 days"
+        },
+        {
+          "k": "House vote",
+          "v": "217–214"
+        },
+        {
+          "k": "Senate vote",
+          "v": "71–29"
+        }
+      ],
+      "sources": [
+        {
+          "name": "HSToday",
+          "url": "https://www.hstoday.us/subject-matter-areas/federal-government/house-votes-to-end-partial-us-government-shutdown-on-day-4/"
+        },
+        {
+          "name": "Federal News Network",
+          "url": "https://federalnewsnetwork.com/government-shutdown/2026/02/house-passes-spending-deal-to-end-partial-shutdown-securing-back-pay-for-furloughed-feds/"
+        }
+      ],
+      "added": "2026-11-22"
     },
     {
-     "k": "Senate vote",
-     "v": "71–29"
+      "date": "2026-02-14",
+      "dateLabel": "14 Feb 2026",
+      "phase": "policy",
+      "title": "Homeland Security shutdown begins",
+      "summary": "DHS funding ran out at 12:01 am US Eastern time on 14 February after Democrats blocked a second two-week extension, amid disputes over immigration enforcement. The rest of the government stayed open. Airport security screeners at the Transportation Security Administration (TSA), the Coast Guard and other DHS staff had to keep working without pay.",
+      "status": "Official data",
+      "sources": [
+        {
+          "name": "Wikipedia: 2026 US shutdowns",
+          "url": "https://en.wikipedia.org/wiki/2026_United_States_federal_government_shutdowns"
+        },
+        {
+          "name": "HSToday: DHS shutdown blog",
+          "url": "https://www.hstoday.us/featured/dhs-partial-shutdown-continues/"
+        }
+      ],
+      "added": "2026-11-22"
+    },
+    {
+      "date": "2026-03-27",
+      "dateLabel": "27 Mar 2026",
+      "phase": "policy",
+      "title": "Trump orders TSA workers paid as screeners quit",
+      "summary": "With airport screeners missing paychecks, President Trump signed an order on 27 March to pay TSA workers from funds in last year's One Big Beautiful Bill Act, per HSToday and Wikipedia. The same day the Senate approved a deal funding DHS except Immigration and Customs Enforcement (ICE) and Customs and Border Protection (CBP), but House Speaker Mike Johnson refused a House vote on it. TSA's acting head told Congress of 'nearly $1 billion in delayed paychecks', per HSToday.",
+      "status": "Official data",
+      "differs": "Counts of TSA officers who quit differ: HSToday says more than 480 over the shutdown; Wikipedia cites DHS figures of 366 by 17 March and more than 1,110 by 27 April.",
+      "sources": [
+        {
+          "name": "HSToday: DHS shutdown blog",
+          "url": "https://www.hstoday.us/featured/dhs-partial-shutdown-continues/"
+        },
+        {
+          "name": "Wikipedia: 2026 US shutdowns",
+          "url": "https://en.wikipedia.org/wiki/2026_United_States_federal_government_shutdowns"
+        }
+      ],
+      "added": "2026-11-22"
+    },
+    {
+      "date": "2026-04-30",
+      "dateLabel": "30 Apr 2026",
+      "phase": "policy",
+      "key": true,
+      "title": "Record 76-day Homeland Security shutdown ends, without ICE and CBP",
+      "summary": "The House passed the Senate's DHS bill by voice vote on 30 April and President Trump signed it, ending a 76-day lapse that HSToday calls the longest agency shutdown in US history. The law funds 20 of DHS's 22 agencies, including TSA, FEMA, the Coast Guard and the Secret Service, to 30 September. ICE and CBP were left out, to be funded through a separate budget bill that Republicans can pass without Democratic votes.",
+      "status": "Official data · Congress",
+      "numbers": [
+        {
+          "k": "Length",
+          "v": "76 days"
+        },
+        {
+          "k": "DHS agencies funded",
+          "v": "20 of 22"
+        }
+      ],
+      "sources": [
+        {
+          "name": "HSToday: DHS shutdown blog",
+          "url": "https://www.hstoday.us/featured/dhs-partial-shutdown-continues/"
+        },
+        {
+          "name": "Wikipedia: 2026 US shutdowns",
+          "url": "https://en.wikipedia.org/wiki/2026_United_States_federal_government_shutdowns"
+        },
+        {
+          "name": "Aviation Week",
+          "url": "https://aviationweek.com/air-transport/safety-ops-regulation/dhs-shutdown-tsa-pay-crisis-largely-ends-house-reverses-course"
+        }
+      ],
+      "added": "2026-11-22"
+    },
+    {
+      "date": "2026-09-02",
+      "dateLabel": "1–2 Sep 2026",
+      "phase": "law",
+      "key": true,
+      "title": "Stopgap law keeps the government open to 11 December",
+      "summary": "With the new budget year starting on 1 October, the House passed a stopgap funding law, known as a continuing resolution, 370–48 on 1 September, and President Trump signed it on 2 September. It keeps spending at last year's levels until 11 December. Harvard's federal relations office says the Senate had passed it 90–6 in August.",
+      "status": "Official data · Congress",
+      "numbers": [
+        {
+          "k": "House vote",
+          "v": "370–48"
+        },
+        {
+          "k": "Funded until",
+          "v": "11 Dec 2026"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AACOM",
+          "url": "https://www.aacom.org/news-reports/news/2026/09/08/president-trump-signs-continuing-resolution-to-fund-government-through-december-11"
+        },
+        {
+          "name": "Harvard Office for Federal Relations",
+          "url": "https://ofr.harvard.edu/news/2026/09/congress-extends-government-funding-through-december-11"
+        },
+        {
+          "name": "Government Shutdown Tracker",
+          "url": "https://governmentshutdowntracker.com/"
+        }
+      ],
+      "added": "2026-11-22"
+    },
+    {
+      "date": "2026-11-20",
+      "dateLabel": "12–20 Nov 2026",
+      "phase": "policy",
+      "key": true,
+      "title": "Iran war splits Democrats ahead of the 11 December deadline",
+      "summary": "Some Democrats say they will not back another funding law unless it limits money for the war with Iran. Senator Chris Van Hollen, with Senators Duckworth, Sanders and Bennet, said any deal 'must include language that restricts the Trump Administration from using appropriated funds to continue his war against Iran', per CBS News. Others warn against a shutdown: Rep. Rosa DeLauro, the top Democrat on the House Appropriations Committee, favours a short extension to February and said Americans 'may not believe that shutting the government down ends the war'. Democratic leaders Hakeem Jeffries and Chuck Schumer have not set out their approach. The administration is considering a stopgap running through March, Roll Call reported, per the Government Shutdown Tracker. A funding law needs 60 votes in the Senate. A White House official said the economic pressure on Iran means the President has no 'need to conduct major combat operations'.",
+      "status": "Stated · lawmakers",
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/iran-war-democrats-congress-trump/"
+        },
+        {
+          "name": "Government Shutdown Tracker",
+          "url": "https://governmentshutdowntracker.com/"
+        },
+        {
+          "name": "iHeart",
+          "url": "https://www.iheart.com/content/2026-11-20-clock-ticking-to-government-shutdown/"
+        }
+      ],
+      "added": "2026-11-22"
+    },
+    {
+      "date": "2026-11-23",
+      "dateLabel": "20–23 Nov 2026",
+      "phase": "policy",
+      "title": "Congress leaves for Thanksgiving with no deal; White House sends its list for the next stopgap",
+      "summary": "Congress left for the Thanksgiving break without a funding deal. Of the 12 yearly spending bills, the House has passed three and the Senate none, per The Center Square, and appropriators in both parties expect another short-term stopgap. On 23 November the White House sent Congress its list of 'anomalies', exceptions to a stopgap's freeze on spending, per SpacePolicyOnline. It asks for $5 billion for the Golden Dome missile-defence programme and $2 billion for NASA's Artemis Moon programme, among other items, per SpacePolicyOnline and Breaking Defense. Punchbowl reports the new stopgap would notionally run to 31 March, but the White House list gives no end date, SpacePolicyOnline says. A funding law needs 60 Senate votes, so at least seven Democrats must back it.",
+      "status": "Reported",
+      "numbers": [
+        {
+          "k": "Spending bills passed",
+          "v": "House 3 of 12; Senate 0"
+        },
+        {
+          "k": "Golden Dome request",
+          "v": "$5 bn"
+        },
+        {
+          "k": "Artemis request",
+          "v": "$2 bn"
+        }
+      ],
+      "sources": [
+        {
+          "name": "SpacePolicyOnline",
+          "url": "https://spacepolicyonline.com/news/white-house-requests-billions-for-nasa-golden-dome-in-next-cr/",
+          "primary": true
+        },
+        {
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/11/white-house-seeks-funding-exemptions-for-golden-dome-trump-battleship-in-next-funding-stopgap/"
+        },
+        {
+          "name": "The Center Square via Just the News",
+          "url": "https://justthenews.com/nation/states/center-square/us-senate-inches-forward-govt-funding-shutdown-deadline-looms"
+        },
+        {
+          "name": "The Harlem Times",
+          "url": "https://theharlemtimes.com/politics/congress-leaves-for-thanksgiving-with-a-dec-11-shutdown-deadline-ahead-and-no-deal-in-hand"
+        }
+      ],
+      "added": "2026-11-25"
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "1 Dec 2026",
+      "phase": "policy",
+      "title": "Three Democratic senators propose cutting off Iran war funds in the next stopgap",
+      "summary": "Senators Tim Kaine, Tammy Duckworth and Jeff Merkley announced on 1 December an amendment for the next stopgap funding law that would bar Defense Department money for any use of force against Iran until Congress authorises the war, per Merkley's office and WVVA. It would still allow defence against an attack, intelligence work, non-combat support to allies and evacuating Americans, and would require readiness reports every 45 days for a year. Senate Majority Leader John Thune said Republicans are \"looking at it\", and Armed Services chairman Roger Wicker said the language \"needs more work\", per Breaking Defense. Breaking Defense reports Democrats could back a stopgap with a version of the amendment in exchange for extra defence money for things like restocking munitions, and that leaders are considering attaching the yearly defence policy bill (NDAA). No end date for a new stopgap has been agreed.",
+      "status": "Stated · Kaine, Duckworth, Merkley",
+      "differs": "Breaking Defense describes the language as unveiled on 1 December; an IBTimes report published earlier the same day said it was not yet final.",
+      "sources": [
+        {
+          "name": "Sen. Jeff Merkley",
+          "url": "https://www.merkley.senate.gov/duckworth-kaine-merkley-announce-new-amendment-to-cut-off-funding-from-trumps-illegal-iran-war/",
+          "primary": true
+        },
+        {
+          "name": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/"
+        },
+        {
+          "name": "WVVA",
+          "url": "https://www.wvva.com/2026/12/01/kaine-backed-amendment-seeks-cut-off-iran-war-funding/"
+        },
+        {
+          "name": "IBTimes UK",
+          "url": "https://www.ibtimes.co.uk/congress-shutdown-deadline-iran-war-funding-dispute-1836057"
+        }
+      ],
+      "added": "2026-12-02"
+    },
+    {
+      "date": "2026-12-02",
+      "dateLabel": "2 Dec 2026",
+      "phase": "policy",
+      "title": "Republicans signal openness on Iran war limits; several Democrats wary of a shutdown",
+      "summary": "Senate Appropriations chair Susan Collins said she is open to 'reasonable restrictions' on Pentagon money for offensive operations against Iran but has not seen the Democrats' text, per Newsmax and Roll Call. Majority Leader John Thune said he would 'like to think' the parties could find a 'landing spot'. Collins favours passing a few full-year spending bills plus a stopgap 'possibly through March', Roll Call reports. Several Democrats said they do not want a shutdown over the issue. 'A shutdown will not accomplish that goal,' said Senator Peter Welch. Senator Chris Van Hollen still urges Democrats to refuse a stopgap that funds the war. Funding runs out on 11 December.",
+      "status": "Stated · senators",
+      "numbers": [
+        {
+          "k": "Funding runs out",
+          "v": "11 Dec"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Newsmax",
+          "url": "https://www.newsmax.com/us/More-Dems-Balking-at-Pushing-a-Shutdown-to-Cut-Iran-War-Funds/2026/12/02/id/1278266/",
+          "primary": true
+        },
+        {
+          "name": "Roll Call (via NewsBeep)",
+          "url": "https://www.newsbeep.com/831775/"
+        }
+      ],
+      "added": "2026-12-03"
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "3 Dec 2026",
+      "phase": "policy",
+      "title": "Thune moves a placeholder funding bill and says text is needed by the weekend; Iran deal 'a work in progress'",
+      "summary": "Senate Majority Leader John Thune said negotiators need to release bill text this weekend to hold votes before funding runs out on 11 December, per Newsmax and The Washington Sun. He called the deal, which would pair limits on US military operations against Iran with more money for the Pentagon, \"a work in progress\". On 3 December Thune moved to advance a placeholder bill to carry whatever deal emerges, and suggested adding the defence policy bill (NDAA) and the farm bill, Newsmax reports, citing The Hill. How much new defence money Democrats would approve is not settled; \"We've got some serious needs in defense,\" Thune said. Senator Tim Kaine expects the Iran part could be finished this weekend, and Senator Tammy Duckworth said the sides are not \"that far apart\". Republican leaders are weighing a one-week stopgap as a fallback, and most lawmakers reportedly prefer a bill that runs to March, per The Washington Sun. House Speaker Mike Johnson said the House is waiting for the Senate.",
+      "status": "Stated · Thune, senators; Reported · Newsmax, The Washington Sun",
+      "numbers": [
+        {
+          "k": "Funding runs out",
+          "v": "11 Dec"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Newsmax via Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/thune-funding-text-needed-weekend-204954255.html",
+          "primary": true
+        },
+        {
+          "name": "The Washington Sun",
+          "url": "https://www.washingtonsun.com/congress/senate-leaders-government-funding-shutdown-weeklong-stopgap-iran-war"
+        }
+      ],
+      "added": "2026-12-04"
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "3 Dec 2026",
+      "phase": "policy",
+      "title": "Thune backs adding air traffic control money to the stopgap bill",
+      "summary": "Senate Majority Leader John Thune said on 3 December he now supports adding money to modernise the US air traffic control system to the stopgap funding bill, per the Washington Examiner and Just The News. He called the bill the \"perfect legislative vehicle\" and said the upgrade is \"something that we need to do anyway\". Transportation Secretary Sean Duffy says the system needs $50 billion; Thune did not say how much he would support and said there are \"some explanations that have to be given\" about that figure. Congress gave $12.5 billion for the work in a tax and spending law last year. Duffy and the head of the Federal Aviation Administration (FAA), Bryan Bedford, lobbied lawmakers this week after an air traffic control outage caused a nationwide ground stop in early November. The government must be funded by 11 December to avoid a shutdown.",
+      "status": "Stated · Thune",
+      "differs": "The Washington Examiner reports Thune saying about $4 billion of the $12.5 billion has been spent; Just The News does not give a figure.",
+      "numbers": [
+        {
+          "k": "Requested by Duffy",
+          "v": "$50 billion"
+        },
+        {
+          "k": "Approved last year",
+          "v": "$12.5 billion"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Washington Examiner",
+          "url": "https://www.washingtonexaminer.com/news/senate/4822826/thune-pivot-faa-funding-request/",
+          "primary": true
+        },
+        {
+          "name": "Just The News",
+          "url": "https://justthenews.com/government/congress/thune-expresses-support-attaching-air-traffic-control-funding-continuing"
+        }
+      ],
+      "added": "2026-12-04"
+    },
+    {
+      "date": "2026-12-05",
+      "dateLabel": "5 Dec 2026",
+      "phase": "policy",
+      "title": "Still no bill text; Thune plans a first Senate vote early next week as Democrats press Iran limits",
+      "summary": "Senate Republican leader John Thune scheduled a procedural vote for early next week on a House bill to be used as the vehicle for the stopgap, and said the text must be written before Monday to meet the 11 December deadline, Reuters reported. He told AP he was hopeful of a deal over the weekend. Democrats led by Senators Tammy Duckworth, Tim Kaine and Jeff Merkley want funding through March and a bar on money for offensive operations against Iran, including the blockade of Iranian ports, unless Congress approves them. Thune said the blockade language 'creates a lot of heartburn'. Duckworth said she would vote no without the Iran limits.",
+      "status": "Reported (Reuters, AP)",
+      "numbers": [
+        {
+          "k": "Funding deadline",
+          "v": "11 Dec"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters via Jerusalem Post",
+          "url": "https://www.jpost.com/american-politics/article-917226",
+          "primary": true
+        },
+        {
+          "name": "AP via KRMG",
+          "url": "https://krmg.com/2026/12/05/democrats-see-new-leverage-to-restrict-trumps-war-in-iran-as-a-possible-government-shutdown-looms/"
+        }
+      ],
+      "added": "2026-12-06"
+    },
+    {
+      "date": "2026-12-07",
+      "dateLabel": "7 Dec 2026",
+      "phase": "policy",
+      "title": "Senate postpones its first test vote on the funding package; Trump warns about troops abroad",
+      "summary": "The Senate put off a procedural vote planned for Monday evening on the bill meant to carry the government funding package, because no final text had been released, per US News America and GSM Global News. No new date was set. Majority Leader John Thune said: \"Over here, it takes a lot of time to process any of those things.\" President Trump posted that in a shutdown \"We will be forced to move our Troops from Asia, Europe (including Ukraine and NATO), Africa, and other parts of the World,\" per Yahoo News.",
+      "status": "Reported · US News America, GSM Global News; Stated · Trump",
+      "sources": [
+        {
+          "name": "US News America",
+          "url": "https://usnewsamerica.com/senate-postpones-shutdown-test-vote-on-monday-evening-as-december-11-funding-deadline-nears/",
+          "primary": true
+        },
+        {
+          "name": "GSM Global News",
+          "url": "https://gsmglobalnews.com/article/d20261207-sub10766-senatefund1.html"
+        },
+        {
+          "name": "Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/article/with-a-government-shutdown-looming-congress-remains-divided-over-key-issues-180815287.html"
+        }
+      ],
+      "added": "2026-12-09"
+    },
+    {
+      "date": "2026-12-08",
+      "dateLabel": "8 Dec 2026",
+      "phase": "policy",
+      "title": "House Republicans publish a stopgap bill to fund the government to 19 March",
+      "summary": "House Appropriations Committee chair Tom Cole released a stopgap bill that would keep most agencies funded at current levels until 19 March 2027, per Political.org and Wisevoter. It also includes two full-year bills, for Congress's own budget and for military construction and veterans' affairs, and leaves out limits on Iran war funding, the farm bill and extra defence money. Speaker Mike Johnson said it would \"take the bullet out of the gun\". Senate Republicans want a bigger package, and Thune has left open a one-week stopgap instead. No House vote date has been announced. Funding runs out at 11:59 pm US Eastern time on Friday 11 December.",
+      "status": "Reported · Political.org, Wisevoter",
+      "sources": [
+        {
+          "name": "Political.org",
+          "url": "https://political.org/2026/12/08/house-gop-unveils-stopgap-funding-bill-through-march-19-as-senate-pursues-a-bigger-deal-with-friday-deadline-looming/",
+          "primary": true
+        },
+        {
+          "name": "Wisevoter",
+          "url": "https://wisevoter.com/world/us/2026/12/08/congress-appropriators-spending-framework-stopgap"
+        }
+      ],
+      "key": true,
+      "added": "2026-12-09"
+    },
+    {
+      "date": "2026-12-09",
+      "dateLabel": "9 Dec 2026",
+      "phase": "policy",
+      "key": true,
+      "title": "House passes the stopgap to 19 March, 344–74; Senate test vote put off as Democrats object",
+      "summary": "The House passed a stopgap bill by 344 votes to 74 that would keep most federal agencies funded until 19 March, per Sinclair's national desk (via ABC 45) and Newsmax Wires (via Yahoo News). Fifty Democrats and 24 Republicans voted against it, per Newsmax. It also gives full-year funding for veterans' affairs, military construction and Congress's own budget. Speaker Mike Johnson said: \"We'll have done our work to have something sitting over there.\" In the Senate, Majority Leader John Thune postponed a procedural vote on a bigger year-end package, which would add a farm bill, the yearly defence policy bill, extra Pentagon money and an extension of a surveillance law (FISA). Democrats refused to move ahead without seeing the final text; Senator Richard Blumenthal said: \"I'm not voting for a shell without knowing what's in it.\" Several Senate Democrats also want limits on money for offensive military operations against Iran unless Congress approves them. Senator John Cornyn said: \"If they won't vote for it, looks like we're headed toward a CR,\" meaning a stopgap (continuing resolution). If the Senate changes the House bill, the House must vote again before it goes to President Trump. Funding runs out at 11:59 pm US Eastern time on Friday 11 December.",
+      "status": "Confirmed · House vote (via ABC 45, Newsmax/Yahoo News)",
+      "numbers": [
+        {
+          "k": "House vote",
+          "v": "344–74"
+        },
+        {
+          "k": "Stopgap runs to",
+          "v": "19 March 2027"
+        }
+      ],
+      "sources": [
+        {
+          "name": "ABC 45 (Sinclair national desk)",
+          "url": "https://abc45.com/news/nation-world/house-passes-stopgap-bill-as-congress-races-to-avoid-shutdown-lawmakers-republicans-democrats-senate-speaker-mike-johnson",
+          "primary": true
+        },
+        {
+          "name": "Newsmax Wires via Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/senate-shutdown-deal-stalls-despite-200446395.html"
+        }
+      ],
+      "added": "2026-12-10"
+    },
+    {
+      "date": "2026-12-09",
+      "dateLabel": "9 Dec 2026",
+      "phase": "policy",
+      "key": true,
+      "title": "Senate test vote on the year-end package fails 45–50 as Democrats demand Iran war limits",
+      "summary": "A procedural vote to start debate on the Senate's bigger year-end package failed by 45 votes to 50 on Wednesday 9 December; 60 were needed, per reports collected by Archyde and World Today News, which cite Reuters, NPR and others. Democrats said they wanted to see the final text and wanted limits on money for offensive military action against Iran; six Republicans also voted no, per Reuters (via World Today News). Majority Leader John Thune said: \"This shouldn't be that complicated. It is simply a vote to proceed.\" Democratic leader Chuck Schumer said: \"Republicans' inability to reach an agreement among themselves should not come at the expense of the American people.\" The House-passed stopgap to 19 March is still waiting in the Senate; neither report gives a date for a Senate vote on it.",
+      "status": "Reported · Reuters, NPR (via Archyde, World Today News)",
+      "numbers": [
+        {
+          "k": "Senate vote",
+          "v": "45–50 (60 needed)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Archyde",
+          "url": "https://www.archyde.com/house-passes-stopgap-funding-bill-344-74-senate-cloture-vote-fails-45-50-on-sweeping-package-with-iran-limits/",
+          "primary": true
+        },
+        {
+          "name": "World Today News (citing Reuters)",
+          "url": "https://www.world-today-news.com/senate-fails-to-advance-funding-bill-as-democrats-demand-iran-war-limits/"
+        }
+      ],
+      "added": "2026-12-10"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "10 Dec 2026",
+      "phase": "policy",
+      "title": "Thune drops the Senate package and sets a Friday vote on the House stopgap",
+      "summary": "Senate Majority Leader John Thune said on Thursday the Senate would take up the House-passed stopgap, which funds most of the government to 19 March 2027, and set aside the bigger Senate package that Democrats blocked on Wednesday. \"We play the hand we're dealt, and we're going to keep the government open,\" he said, per CBS News. A final vote is expected on Friday 11 December unless senators agree to hold it sooner, per Newsmax. CBS News said the move makes a shutdown unlikely. Democrats had sought limits on Pentagon funds for offensive action in the Iran war; the stopgap does not include them. Funding runs out at midnight US Eastern time at the end of Friday.",
+      "status": "Stated · John Thune (via CBS News, Newsmax)",
+      "numbers": [
+        {
+          "k": "Stopgap runs to",
+          "v": "19 March 2027"
+        },
+        {
+          "k": "House vote, 9 Dec",
+          "v": "344–74"
+        }
+      ],
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/",
+          "primary": true
+        },
+        {
+          "name": "Newsmax (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/politics/articles/thune-scuttles-megabill-senate-votes-210824299.html"
+        }
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "date": "2026-12-11",
+      "dateLabel": "11 Dec 2026",
+      "phase": "policy",
+      "key": true,
+      "title": "Senate advances the House stopgap 85–14 hours before funding runs out",
+      "summary": "The Senate voted 85 to 14 on Friday 11 December to move ahead with the House-passed stopgap, which funds most of the government to 19 March 2027, per ABC News and CBS News. 60 votes were needed. This was a procedural vote to end debate, not final passage. The bill also funds veterans' affairs, military construction and Congress itself to 30 September 2027, per Government Executive. It does not include the Democratic proposal to block money for offensive action in the Iran war. A final vote needs every senator to agree to speed things up, ABC News said; without that, it could not happen until Saturday evening, which would mean a brief lapse in funding. Political.org reported that Republican senator Rick Scott said he would not agree until he gets a vote on making daylight saving time permanent. As of the latest reports, the final vote had not taken place. Trump has said he would sign the bill, per Political.org.",
+      "status": "Confirmed · US Senate vote (via ABC News, CBS News)",
+      "numbers": [
+        {
+          "k": "Senate procedural vote",
+          "v": "85–14 (60 needed)"
+        },
+        {
+          "k": "Stopgap runs to",
+          "v": "19 March 2027"
+        }
+      ],
+      "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823",
+          "primary": true
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/"
+        },
+        {
+          "name": "Government Executive",
+          "url": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
+        },
+        {
+          "name": "Political.org",
+          "url": "https://political.org/2026/12/11/senate-advances-stopgap-funding-bill-85-14-but-sen-rick-scotts-daylight-saving-time-demand-clouds-final-vote-before-midnight-deadline/"
+        }
+      ],
+      "added": "2026-12-12"
     }
-   ],
-   "sources": [
-    {
-     "name": "HSToday",
-     "url": "https://www.hstoday.us/subject-matter-areas/federal-government/house-votes-to-end-partial-us-government-shutdown-on-day-4/"
-    },
-    {
-     "name": "Federal News Network",
-     "url": "https://federalnewsnetwork.com/government-shutdown/2026/02/house-passes-spending-deal-to-end-partial-shutdown-securing-back-pay-for-furloughed-feds/"
-    }
-   ],
-   "added": "2026-11-22"
-  },
-  {
-   "date": "2026-02-14",
-   "dateLabel": "14 Feb 2026",
-   "phase": "policy",
-   "title": "Homeland Security shutdown begins",
-   "summary": "DHS funding ran out at 12:01 am US Eastern time on 14 February after Democrats blocked a second two-week extension, amid disputes over immigration enforcement. The rest of the government stayed open. Airport security screeners at the Transportation Security Administration (TSA), the Coast Guard and other DHS staff had to keep working without pay.",
-   "status": "Official data",
-   "sources": [
-    {
-     "name": "Wikipedia: 2026 US shutdowns",
-     "url": "https://en.wikipedia.org/wiki/2026_United_States_federal_government_shutdowns"
-    },
-    {
-     "name": "HSToday: DHS shutdown blog",
-     "url": "https://www.hstoday.us/featured/dhs-partial-shutdown-continues/"
-    }
-   ],
-   "added": "2026-11-22"
-  },
-  {
-   "date": "2026-03-27",
-   "dateLabel": "27 Mar 2026",
-   "phase": "policy",
-   "title": "Trump orders TSA workers paid as screeners quit",
-   "summary": "With airport screeners missing paychecks, President Trump signed an order on 27 March to pay TSA workers from funds in last year's One Big Beautiful Bill Act, per HSToday and Wikipedia. The same day the Senate approved a deal funding DHS except Immigration and Customs Enforcement (ICE) and Customs and Border Protection (CBP), but House Speaker Mike Johnson refused a House vote on it. TSA's acting head told Congress of 'nearly $1 billion in delayed paychecks', per HSToday.",
-   "status": "Official data",
-   "differs": "Counts of TSA officers who quit differ: HSToday says more than 480 over the shutdown; Wikipedia cites DHS figures of 366 by 17 March and more than 1,110 by 27 April.",
-   "sources": [
-    {
-     "name": "HSToday: DHS shutdown blog",
-     "url": "https://www.hstoday.us/featured/dhs-partial-shutdown-continues/"
-    },
-    {
-     "name": "Wikipedia: 2026 US shutdowns",
-     "url": "https://en.wikipedia.org/wiki/2026_United_States_federal_government_shutdowns"
-    }
-   ],
-   "added": "2026-11-22"
-  },
-  {
-   "date": "2026-04-30",
-   "dateLabel": "30 Apr 2026",
-   "phase": "policy",
-   "key": true,
-   "title": "Record 76-day Homeland Security shutdown ends, without ICE and CBP",
-   "summary": "The House passed the Senate's DHS bill by voice vote on 30 April and President Trump signed it, ending a 76-day lapse that HSToday calls the longest agency shutdown in US history. The law funds 20 of DHS's 22 agencies, including TSA, FEMA, the Coast Guard and the Secret Service, to 30 September. ICE and CBP were left out, to be funded through a separate budget bill that Republicans can pass without Democratic votes.",
-   "status": "Official data · Congress",
-   "numbers": [
-    {
-     "k": "Length",
-     "v": "76 days"
-    },
-    {
-     "k": "DHS agencies funded",
-     "v": "20 of 22"
-    }
-   ],
-   "sources": [
-    {
-     "name": "HSToday: DHS shutdown blog",
-     "url": "https://www.hstoday.us/featured/dhs-partial-shutdown-continues/"
-    },
-    {
-     "name": "Wikipedia: 2026 US shutdowns",
-     "url": "https://en.wikipedia.org/wiki/2026_United_States_federal_government_shutdowns"
-    },
-    {
-     "name": "Aviation Week",
-     "url": "https://aviationweek.com/air-transport/safety-ops-regulation/dhs-shutdown-tsa-pay-crisis-largely-ends-house-reverses-course"
-    }
-   ],
-   "added": "2026-11-22"
-  },
-  {
-   "date": "2026-09-02",
-   "dateLabel": "1–2 Sep 2026",
-   "phase": "law",
-   "key": true,
-   "title": "Stopgap law keeps the government open to 11 December",
-   "summary": "With the new budget year starting on 1 October, the House passed a stopgap funding law, known as a continuing resolution, 370–48 on 1 September, and President Trump signed it on 2 September. It keeps spending at last year's levels until 11 December. Harvard's federal relations office says the Senate had passed it 90–6 in August.",
-   "status": "Official data · Congress",
-   "numbers": [
-    {
-     "k": "House vote",
-     "v": "370–48"
-    },
-    {
-     "k": "Funded until",
-     "v": "11 Dec 2026"
-    }
-   ],
-   "sources": [
-    {
-     "name": "AACOM",
-     "url": "https://www.aacom.org/news-reports/news/2026/09/08/president-trump-signs-continuing-resolution-to-fund-government-through-december-11"
-    },
-    {
-     "name": "Harvard Office for Federal Relations",
-     "url": "https://ofr.harvard.edu/news/2026/09/congress-extends-government-funding-through-december-11"
-    },
-    {
-     "name": "Government Shutdown Tracker",
-     "url": "https://governmentshutdowntracker.com/"
-    }
-   ],
-   "added": "2026-11-22"
-  },
-  {
-   "date": "2026-11-20",
-   "dateLabel": "12–20 Nov 2026",
-   "phase": "policy",
-   "key": true,
-   "title": "Iran war splits Democrats ahead of the 11 December deadline",
-   "summary": "Some Democrats say they will not back another funding law unless it limits money for the war with Iran. Senator Chris Van Hollen, with Senators Duckworth, Sanders and Bennet, said any deal 'must include language that restricts the Trump Administration from using appropriated funds to continue his war against Iran', per CBS News. Others warn against a shutdown: Rep. Rosa DeLauro, the top Democrat on the House Appropriations Committee, favours a short extension to February and said Americans 'may not believe that shutting the government down ends the war'. Democratic leaders Hakeem Jeffries and Chuck Schumer have not set out their approach. The administration is considering a stopgap running through March, Roll Call reported, per the Government Shutdown Tracker. A funding law needs 60 votes in the Senate. A White House official said the economic pressure on Iran means the President has no 'need to conduct major combat operations'.",
-   "status": "Stated · lawmakers",
-   "sources": [
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/iran-war-democrats-congress-trump/"
-    },
-    {
-     "name": "Government Shutdown Tracker",
-     "url": "https://governmentshutdowntracker.com/"
-    },
-    {
-     "name": "iHeart",
-     "url": "https://www.iheart.com/content/2026-11-20-clock-ticking-to-government-shutdown/"
-    }
-   ],
-   "added": "2026-11-22"
-  },
-  {
-   "date": "2026-11-23",
-   "dateLabel": "20–23 Nov 2026",
-   "phase": "policy",
-   "title": "Congress leaves for Thanksgiving with no deal; White House sends its list for the next stopgap",
-   "summary": "Congress left for the Thanksgiving break without a funding deal. Of the 12 yearly spending bills, the House has passed three and the Senate none, per The Center Square, and appropriators in both parties expect another short-term stopgap. On 23 November the White House sent Congress its list of 'anomalies', exceptions to a stopgap's freeze on spending, per SpacePolicyOnline. It asks for $5 billion for the Golden Dome missile-defence programme and $2 billion for NASA's Artemis Moon programme, among other items, per SpacePolicyOnline and Breaking Defense. Punchbowl reports the new stopgap would notionally run to 31 March, but the White House list gives no end date, SpacePolicyOnline says. A funding law needs 60 Senate votes, so at least seven Democrats must back it.",
-   "status": "Reported",
-   "numbers": [
-    {
-     "k": "Spending bills passed",
-     "v": "House 3 of 12; Senate 0"
-    },
-    {
-     "k": "Golden Dome request",
-     "v": "$5 bn"
-    },
-    {
-     "k": "Artemis request",
-     "v": "$2 bn"
-    }
-   ],
-   "sources": [
-    {
-     "name": "SpacePolicyOnline",
-     "url": "https://spacepolicyonline.com/news/white-house-requests-billions-for-nasa-golden-dome-in-next-cr/",
-     "primary": true
-    },
-    {
-     "name": "Breaking Defense",
-     "url": "https://breakingdefense.com/2026/11/white-house-seeks-funding-exemptions-for-golden-dome-trump-battleship-in-next-funding-stopgap/"
-    },
-    {
-     "name": "The Center Square via Just the News",
-     "url": "https://justthenews.com/nation/states/center-square/us-senate-inches-forward-govt-funding-shutdown-deadline-looms"
-    },
-    {
-     "name": "The Harlem Times",
-     "url": "https://theharlemtimes.com/politics/congress-leaves-for-thanksgiving-with-a-dec-11-shutdown-deadline-ahead-and-no-deal-in-hand"
-    }
-   ],
-   "added": "2026-11-25"
-  },
-  {
-   "date": "2026-12-01",
-   "dateLabel": "1 Dec 2026",
-   "phase": "policy",
-   "title": "Three Democratic senators propose cutting off Iran war funds in the next stopgap",
-   "summary": "Senators Tim Kaine, Tammy Duckworth and Jeff Merkley announced on 1 December an amendment for the next stopgap funding law that would bar Defense Department money for any use of force against Iran until Congress authorises the war, per Merkley's office and WVVA. It would still allow defence against an attack, intelligence work, non-combat support to allies and evacuating Americans, and would require readiness reports every 45 days for a year. Senate Majority Leader John Thune said Republicans are \"looking at it\", and Armed Services chairman Roger Wicker said the language \"needs more work\", per Breaking Defense. Breaking Defense reports Democrats could back a stopgap with a version of the amendment in exchange for extra defence money for things like restocking munitions, and that leaders are considering attaching the yearly defence policy bill (NDAA). No end date for a new stopgap has been agreed.",
-   "status": "Stated · Kaine, Duckworth, Merkley",
-   "differs": "Breaking Defense describes the language as unveiled on 1 December; an IBTimes report published earlier the same day said it was not yet final.",
-   "sources": [
-    {
-     "name": "Sen. Jeff Merkley",
-     "url": "https://www.merkley.senate.gov/duckworth-kaine-merkley-announce-new-amendment-to-cut-off-funding-from-trumps-illegal-iran-war/",
-     "primary": true
-    },
-    {
-     "name": "Breaking Defense",
-     "url": "https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/"
-    },
-    {
-     "name": "WVVA",
-     "url": "https://www.wvva.com/2026/12/01/kaine-backed-amendment-seeks-cut-off-iran-war-funding/"
-    },
-    {
-     "name": "IBTimes UK",
-     "url": "https://www.ibtimes.co.uk/congress-shutdown-deadline-iran-war-funding-dispute-1836057"
-    }
-   ],
-   "added": "2026-12-02"
-  },
-  {
-   "date": "2026-12-02",
-   "dateLabel": "2 Dec 2026",
-   "phase": "policy",
-   "title": "Republicans signal openness on Iran war limits; several Democrats wary of a shutdown",
-   "summary": "Senate Appropriations chair Susan Collins said she is open to 'reasonable restrictions' on Pentagon money for offensive operations against Iran but has not seen the Democrats' text, per Newsmax and Roll Call. Majority Leader John Thune said he would 'like to think' the parties could find a 'landing spot'. Collins favours passing a few full-year spending bills plus a stopgap 'possibly through March', Roll Call reports. Several Democrats said they do not want a shutdown over the issue. 'A shutdown will not accomplish that goal,' said Senator Peter Welch. Senator Chris Van Hollen still urges Democrats to refuse a stopgap that funds the war. Funding runs out on 11 December.",
-   "status": "Stated · senators",
-   "numbers": [
-    {
-     "k": "Funding runs out",
-     "v": "11 Dec"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Newsmax",
-     "url": "https://www.newsmax.com/us/More-Dems-Balking-at-Pushing-a-Shutdown-to-Cut-Iran-War-Funds/2026/12/02/id/1278266/",
-     "primary": true
-    },
-    {
-     "name": "Roll Call (via NewsBeep)",
-     "url": "https://www.newsbeep.com/831775/"
-    }
-   ],
-   "added": "2026-12-03"
-  },
-  {
-   "date": "2026-12-03",
-   "dateLabel": "3 Dec 2026",
-   "phase": "policy",
-   "title": "Thune moves a placeholder funding bill and says text is needed by the weekend; Iran deal 'a work in progress'",
-   "summary": "Senate Majority Leader John Thune said negotiators need to release bill text this weekend to hold votes before funding runs out on 11 December, per Newsmax and The Washington Sun. He called the deal, which would pair limits on US military operations against Iran with more money for the Pentagon, \"a work in progress\". On 3 December Thune moved to advance a placeholder bill to carry whatever deal emerges, and suggested adding the defence policy bill (NDAA) and the farm bill, Newsmax reports, citing The Hill. How much new defence money Democrats would approve is not settled; \"We've got some serious needs in defense,\" Thune said. Senator Tim Kaine expects the Iran part could be finished this weekend, and Senator Tammy Duckworth said the sides are not \"that far apart\". Republican leaders are weighing a one-week stopgap as a fallback, and most lawmakers reportedly prefer a bill that runs to March, per The Washington Sun. House Speaker Mike Johnson said the House is waiting for the Senate.",
-   "status": "Stated · Thune, senators; Reported · Newsmax, The Washington Sun",
-   "numbers": [
-    {
-     "k": "Funding runs out",
-     "v": "11 Dec"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Newsmax via Yahoo News",
-     "url": "https://www.yahoo.com/news/politics/articles/thune-funding-text-needed-weekend-204954255.html",
-     "primary": true
-    },
-    {
-     "name": "The Washington Sun",
-     "url": "https://www.washingtonsun.com/congress/senate-leaders-government-funding-shutdown-weeklong-stopgap-iran-war"
-    }
-   ],
-   "added": "2026-12-04"
-  },
-  {
-   "date": "2026-12-03",
-   "dateLabel": "3 Dec 2026",
-   "phase": "policy",
-   "title": "Thune backs adding air traffic control money to the stopgap bill",
-   "summary": "Senate Majority Leader John Thune said on 3 December he now supports adding money to modernise the US air traffic control system to the stopgap funding bill, per the Washington Examiner and Just The News. He called the bill the \"perfect legislative vehicle\" and said the upgrade is \"something that we need to do anyway\". Transportation Secretary Sean Duffy says the system needs $50 billion; Thune did not say how much he would support and said there are \"some explanations that have to be given\" about that figure. Congress gave $12.5 billion for the work in a tax and spending law last year. Duffy and the head of the Federal Aviation Administration (FAA), Bryan Bedford, lobbied lawmakers this week after an air traffic control outage caused a nationwide ground stop in early November. The government must be funded by 11 December to avoid a shutdown.",
-   "status": "Stated · Thune",
-   "differs": "The Washington Examiner reports Thune saying about $4 billion of the $12.5 billion has been spent; Just The News does not give a figure.",
-   "numbers": [
-    {
-     "k": "Requested by Duffy",
-     "v": "$50 billion"
-    },
-    {
-     "k": "Approved last year",
-     "v": "$12.5 billion"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Washington Examiner",
-     "url": "https://www.washingtonexaminer.com/news/senate/4822826/thune-pivot-faa-funding-request/",
-     "primary": true
-    },
-    {
-     "name": "Just The News",
-     "url": "https://justthenews.com/government/congress/thune-expresses-support-attaching-air-traffic-control-funding-continuing"
-    }
-   ],
-   "added": "2026-12-04"
-  },
-  {
-   "date": "2026-12-05",
-   "dateLabel": "5 Dec 2026",
-   "phase": "policy",
-   "title": "Still no bill text; Thune plans a first Senate vote early next week as Democrats press Iran limits",
-   "summary": "Senate Republican leader John Thune scheduled a procedural vote for early next week on a House bill to be used as the vehicle for the stopgap, and said the text must be written before Monday to meet the 11 December deadline, Reuters reported. He told AP he was hopeful of a deal over the weekend. Democrats led by Senators Tammy Duckworth, Tim Kaine and Jeff Merkley want funding through March and a bar on money for offensive operations against Iran, including the blockade of Iranian ports, unless Congress approves them. Thune said the blockade language 'creates a lot of heartburn'. Duckworth said she would vote no without the Iran limits.",
-   "status": "Reported (Reuters, AP)",
-   "numbers": [
-    {
-     "k": "Funding deadline",
-     "v": "11 Dec"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Reuters via Jerusalem Post",
-     "url": "https://www.jpost.com/american-politics/article-917226",
-     "primary": true
-    },
-    {
-     "name": "AP via KRMG",
-     "url": "https://krmg.com/2026/12/05/democrats-see-new-leverage-to-restrict-trumps-war-in-iran-as-a-possible-government-shutdown-looms/"
-    }
-   ],
-   "added": "2026-12-06"
-  },
-  {
-   "date": "2026-12-07",
-   "dateLabel": "7 Dec 2026",
-   "phase": "policy",
-   "title": "Senate postpones its first test vote on the funding package; Trump warns about troops abroad",
-   "summary": "The Senate put off a procedural vote planned for Monday evening on the bill meant to carry the government funding package, because no final text had been released, per US News America and GSM Global News. No new date was set. Majority Leader John Thune said: \"Over here, it takes a lot of time to process any of those things.\" President Trump posted that in a shutdown \"We will be forced to move our Troops from Asia, Europe (including Ukraine and NATO), Africa, and other parts of the World,\" per Yahoo News.",
-   "status": "Reported · US News America, GSM Global News; Stated · Trump",
-   "sources": [
-    {
-     "name": "US News America",
-     "url": "https://usnewsamerica.com/senate-postpones-shutdown-test-vote-on-monday-evening-as-december-11-funding-deadline-nears/",
-     "primary": true
-    },
-    {
-     "name": "GSM Global News",
-     "url": "https://gsmglobalnews.com/article/d20261207-sub10766-senatefund1.html"
-    },
-    {
-     "name": "Yahoo News",
-     "url": "https://www.yahoo.com/news/politics/article/with-a-government-shutdown-looming-congress-remains-divided-over-key-issues-180815287.html"
-    }
-   ],
-   "added": "2026-12-09"
-  },
-  {
-   "date": "2026-12-08",
-   "dateLabel": "8 Dec 2026",
-   "phase": "policy",
-   "title": "House Republicans publish a stopgap bill to fund the government to 19 March",
-   "summary": "House Appropriations Committee chair Tom Cole released a stopgap bill that would keep most agencies funded at current levels until 19 March 2027, per Political.org and Wisevoter. It also includes two full-year bills, for Congress's own budget and for military construction and veterans' affairs, and leaves out limits on Iran war funding, the farm bill and extra defence money. Speaker Mike Johnson said it would \"take the bullet out of the gun\". Senate Republicans want a bigger package, and Thune has left open a one-week stopgap instead. No House vote date has been announced. Funding runs out at 11:59 pm US Eastern time on Friday 11 December.",
-   "status": "Reported · Political.org, Wisevoter",
-   "sources": [
-    {
-     "name": "Political.org",
-     "url": "https://political.org/2026/12/08/house-gop-unveils-stopgap-funding-bill-through-march-19-as-senate-pursues-a-bigger-deal-with-friday-deadline-looming/",
-     "primary": true
-    },
-    {
-     "name": "Wisevoter",
-     "url": "https://wisevoter.com/world/us/2026/12/08/congress-appropriators-spending-framework-stopgap"
-    }
-   ],
-   "key": true,
-   "added": "2026-12-09"
-  },
-  {
-   "date": "2026-12-09",
-   "dateLabel": "9 Dec 2026",
-   "phase": "policy",
-   "key": true,
-   "title": "House passes the stopgap to 19 March, 344–74; Senate test vote put off as Democrats object",
-   "summary": "The House passed a stopgap bill by 344 votes to 74 that would keep most federal agencies funded until 19 March, per Sinclair's national desk (via ABC 45) and Newsmax Wires (via Yahoo News). Fifty Democrats and 24 Republicans voted against it, per Newsmax. It also gives full-year funding for veterans' affairs, military construction and Congress's own budget. Speaker Mike Johnson said: \"We'll have done our work to have something sitting over there.\" In the Senate, Majority Leader John Thune postponed a procedural vote on a bigger year-end package, which would add a farm bill, the yearly defence policy bill, extra Pentagon money and an extension of a surveillance law (FISA). Democrats refused to move ahead without seeing the final text; Senator Richard Blumenthal said: \"I'm not voting for a shell without knowing what's in it.\" Several Senate Democrats also want limits on money for offensive military operations against Iran unless Congress approves them. Senator John Cornyn said: \"If they won't vote for it, looks like we're headed toward a CR,\" meaning a stopgap (continuing resolution). If the Senate changes the House bill, the House must vote again before it goes to President Trump. Funding runs out at 11:59 pm US Eastern time on Friday 11 December.",
-   "status": "Confirmed · House vote (via ABC 45, Newsmax/Yahoo News)",
-   "numbers": [
-    {
-     "k": "House vote",
-     "v": "344–74"
-    },
-    {
-     "k": "Stopgap runs to",
-     "v": "19 March 2027"
-    }
-   ],
-   "sources": [
-    {
-     "name": "ABC 45 (Sinclair national desk)",
-     "url": "https://abc45.com/news/nation-world/house-passes-stopgap-bill-as-congress-races-to-avoid-shutdown-lawmakers-republicans-democrats-senate-speaker-mike-johnson",
-     "primary": true
-    },
-    {
-     "name": "Newsmax Wires via Yahoo News",
-     "url": "https://www.yahoo.com/news/politics/articles/senate-shutdown-deal-stalls-despite-200446395.html"
-    }
-   ],
-   "added": "2026-12-10"
-  },
-  {
-   "date": "2026-12-09",
-   "dateLabel": "9 Dec 2026",
-   "phase": "policy",
-   "key": true,
-   "title": "Senate test vote on the year-end package fails 45–50 as Democrats demand Iran war limits",
-   "summary": "A procedural vote to start debate on the Senate's bigger year-end package failed by 45 votes to 50 on Wednesday 9 December; 60 were needed, per reports collected by Archyde and World Today News, which cite Reuters, NPR and others. Democrats said they wanted to see the final text and wanted limits on money for offensive military action against Iran; six Republicans also voted no, per Reuters (via World Today News). Majority Leader John Thune said: \"This shouldn't be that complicated. It is simply a vote to proceed.\" Democratic leader Chuck Schumer said: \"Republicans' inability to reach an agreement among themselves should not come at the expense of the American people.\" The House-passed stopgap to 19 March is still waiting in the Senate; neither report gives a date for a Senate vote on it.",
-   "status": "Reported · Reuters, NPR (via Archyde, World Today News)",
-   "numbers": [
-    {
-     "k": "Senate vote",
-     "v": "45–50 (60 needed)"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Archyde",
-     "url": "https://www.archyde.com/house-passes-stopgap-funding-bill-344-74-senate-cloture-vote-fails-45-50-on-sweeping-package-with-iran-limits/",
-     "primary": true
-    },
-    {
-     "name": "World Today News (citing Reuters)",
-     "url": "https://www.world-today-news.com/senate-fails-to-advance-funding-bill-as-democrats-demand-iran-war-limits/"
-    }
-   ],
-   "added": "2026-12-10"
-  },
-  {
-   "date": "2026-12-10",
-   "dateLabel": "10 Dec 2026",
-   "phase": "policy",
-   "title": "Thune drops the Senate package and sets a Friday vote on the House stopgap",
-   "summary": "Senate Majority Leader John Thune said on Thursday the Senate would take up the House-passed stopgap, which funds most of the government to 19 March 2027, and set aside the bigger Senate package that Democrats blocked on Wednesday. \"We play the hand we're dealt, and we're going to keep the government open,\" he said, per CBS News. A final vote is expected on Friday 11 December unless senators agree to hold it sooner, per Newsmax. CBS News said the move makes a shutdown unlikely. Democrats had sought limits on Pentagon funds for offensive action in the Iran war; the stopgap does not include them. Funding runs out at midnight US Eastern time at the end of Friday.",
-   "status": "Stated · John Thune (via CBS News, Newsmax)",
-   "numbers": [
-    {
-     "k": "Stopgap runs to",
-     "v": "19 March 2027"
-    },
-    {
-     "k": "House vote, 9 Dec",
-     "v": "344–74"
-    }
-   ],
-   "sources": [
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/",
-     "primary": true
-    },
-    {
-     "name": "Newsmax (via Yahoo News)",
-     "url": "https://www.yahoo.com/news/politics/articles/thune-scuttles-megabill-senate-votes-210824299.html"
-    }
-   ],
-   "added": "2026-12-11"
-  }
- ]
+  ]
 }

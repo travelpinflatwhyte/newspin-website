@@ -14,23 +14,23 @@
   "dek": "A plan to enlarge the Lok Sabha and assemblies by half and add seats for women failed in April. A revised version passed both Houses in December.",
   "seoTitle": "Delimitation bill 2026: Lok Sabha seats explained",
   "importance": 4,
-  "status": "18 states approve; Bill awaits the President",
+  "status": "19 states approve; Bill awaits the President",
   "tone": "hot",
-  "big": "18",
+  "big": "19",
   "delta": "states approved",
   "deltaTone": "neutral",
-  "bigLabel": "State assemblies confirmed in reports to have approved the Constitution (132nd Amendment) Bill by 11 December; 14, half of India's 28 states, were needed. Kerala rejected it. Results from Goa and Uttar Pradesh were not yet confirmed.",
+  "bigLabel": "State assemblies confirmed in reports to have approved the Constitution (132nd Amendment) Bill by 12 December; 14, half of India's 28 states, were needed. Kerala rejected it. Results from Goa and Uttar Pradesh were not yet confirmed.",
   "updated": "2026-12-12",
   "glance": {
     "what": "Parliament has passed bills that would raise every state's number of Lok Sabha and assembly seats by 50% and bring in seats reserved for women. The Lok Sabha voted 363 to 166 on 1 December and the Rajya Sabha 177 to 65 on 3 December, both above the two-thirds needed. A similar package failed on 17 April 2026, 298 to 230.",
     "why": "Delimitation decides how many MPs and MLAs each state gets and where constituency lines fall. Since 1976 each state's share of Lok Sabha seats has been frozen on 1971 population figures. Southern states, whose populations grew more slowly, have feared losing seats to northern states if seats were redrawn by today's population. Raising every state's seats by the same proportion keeps each state's share as it is. The bills would also bring in the one-third quota for women passed in 2023.",
-    "next": "At least 18 states had approved by 11 December, including Haryana (49 to 38), Rajasthan and Tripura; 14 were needed. Kerala rejected it. The Bill now goes to President Droupadi Murmu; The Daily Pioneer, citing unnamed sources, reported her assent is likely by 16 December. After assent, a delimitation commission would redraw the map. Kapil Sibal has said the bills will be challenged in court."
+    "next": "At least 19 states had approved by 12 December, most recently Nagaland, by voice vote; 14 were needed. Kerala rejected it. The Bill now goes to President Droupadi Murmu; The Daily Pioneer, citing unnamed sources, reported her assent is likely by 16 December. After assent, a delimitation commission would redraw the map. Kapil Sibal has said the bills will be challenged in court."
   },
   "keyNumbers": [
     {
       "label": "States approved",
-      "value": "18",
-      "note": "14 needed; Kerala rejected (11 Dec)",
+      "value": "19",
+      "note": "14 needed; Kerala rejected (12 Dec)",
       "hot": true
     },
     {
@@ -67,17 +67,12 @@
   "forYou": "If the bills become law, your state would get more MPs and MLAs, and constituency boundaries would be redrawn, so your constituency may change. One in three seats would be reserved for women. Nothing changes for voters until a delimitation commission redraws the map.",
   "upcoming": [
     {
-      "date": "2026-12-12",
-      "label": "12 Dec",
-      "text": "Nagaland's Assembly to vote on ratifying, after Chief Minister Neiphiu Rio moved the resolution on 11 Dec (PTI, via Deccan Herald)"
-    },
-    {
       "date": "2026-12-16",
       "label": "By 16 Dec",
       "text": "President's assent reported likely (unnamed sources, via The Daily Pioneer)"
     }
   ],
-  "next": "The President's assent, reported likely by 16 December; Nagaland votes on 12 December; then a delimitation commission to redraw the map. Kapil Sibal has said the bills will be challenged in court.",
+  "next": "The President's assent, reported likely by 16 December; then a delimitation commission to redraw the map. Kapil Sibal has said the bills will be challenged in court.",
   "links": [],
   "events": [
     {
@@ -930,6 +925,41 @@
           "url": "https://www.devdiscourse.com/article/headlines/4020150-tripura-assembly-ratifies-womens-reservation-and-delimitation-bills-during-the-11th-special-session"
         }
       ],
+      "added": "2026-12-12"
+    },
+    {
+      "date": "2026-12-12",
+      "dateLabel": "12 Dec 2026",
+      "phase": "law",
+      "title": "Nagaland ratifies by voice vote, making at least 19 states",
+      "summary": "Nagaland's Assembly approved the Constitution (132nd Amendment) Bill on Saturday by voice vote, with all members supporting the motion, per PTI (via The Hans India and Deccan Chronicle) and the Eastern Mirror. Chief Minister Neiphiu Rio moved the resolution during an emergency session. PTI reports he called for further talks with the Centre and said Nagaland's demand for three Lok Sabha seats had been conveyed to Prime Minister Narendra Modi and Home Minister Amit Shah. The state now has one Lok Sabha seat. Added to the 18 states confirmed earlier, this makes at least 19 of India's 28 states that have approved the Bill; 14 were needed. Results from Goa and Uttar Pradesh were still not confirmed in reports read for this update.",
+      "status": "Confirmed · Nagaland Assembly (via PTI, Eastern Mirror)",
+      "numbers": [
+        {
+          "k": "States confirmed approved",
+          "v": "19 of 28"
+        },
+        {
+          "k": "Needed",
+          "v": "14"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Hans India (PTI)",
+          "url": "https://www.thehansindia.com/news/national/nagaland-assembly-ratifies-132nd-amendment-bill-by-voice-vote-1150835",
+          "primary": true
+        },
+        {
+          "name": "Eastern Mirror",
+          "url": "https://www.easternmirrornagaland.com/nagaland-assembly-ratifies-132nd-amendment-bill-on-womens-reservation-delimitation"
+        },
+        {
+          "name": "Deccan Chronicle",
+          "url": "https://www.deccanchronicle.com/nation/politics/nagaland-assembly-passes-132nd-amendment-bill-through-voice-vote-2013238"
+        }
+      ],
+      "differs": "Deccan Chronicle's report says the vote was on Wednesday; PTI (via The Hans India) and the Eastern Mirror say Saturday, 12 December.",
       "added": "2026-12-12"
     }
   ]

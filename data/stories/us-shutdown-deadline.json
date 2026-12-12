@@ -14,29 +14,29 @@
   "dek": "Three US shutdowns in a year, a stopgap that runs out on 11 December, and a fight over money for the Iran war.",
   "seoTitle": "US government shutdown deadline: 11 Dec timeline",
   "importance": 3,
-  "status": "Senate advances House stopgap 85–14; final vote pending",
+  "status": "Senate passes stopgap 82–14; awaits Trump's signature",
   "tone": "live",
-  "big": "11 Dec",
-  "delta": "final Senate vote pending",
+  "big": "19 Mar",
+  "delta": "stopgap passed Senate 82–14",
   "deltaTone": "neutral",
-  "bigLabel": "Funding ran to 11:59 pm US Eastern time on 11 December (10:29 am IST on 12 December). The Senate advanced the stopgap 85–14 that day; the final vote was still pending in the latest reports.",
+  "bigLabel": "Most of the government is funded to 19 March 2027 under the stopgap the Senate passed 82–14 on 11 December, before the midnight deadline. Trump has said he will sign it (AP).",
   "updated": "2026-12-12",
   "glance": {
-    "what": "Most of the US government is funded by a stopgap law that ran to the end of 11 December. The House has passed a new stopgap to 19 March 2027 and the Senate has advanced it. In the past year the US has had a 43-day full shutdown and a record 76-day shutdown of Homeland Security.",
+    "what": "Most of the US government was funded by a stopgap law that ran to the end of 11 December. Congress has now passed a new stopgap to 19 March 2027: the House on 9 December and the Senate, 82 to 14, late on 11 December. In the past year the US has had a 43-day full shutdown and a record 76-day shutdown of Homeland Security.",
     "why": "In a shutdown, unfunded agencies stop non-essential work and many federal workers go unpaid, including air traffic controllers and airport screeners, which has meant flight cuts and long security queues before.",
-    "next": "The Senate voted 85–14 on 11 December to move ahead with the House stopgap, which funds most of the government to 19 March 2027. A final vote was still pending in the latest reports. If senators cannot agree to hold it on Friday, it could slip to Saturday evening, US time, meaning a brief lapse in funding after 11:59 pm US Eastern time on 11 December (10:29 am IST on 12 December)."
+    "next": "Trump's signature, which he has said he will give. Then a new deadline on 19 March 2027 for most agencies, after the new Congress meets in January."
   },
   "keyNumbers": [
     {
-      "label": "Senate procedural vote",
-      "value": "85–14",
-      "note": "11 Dec; final vote pending",
+      "label": "Senate final vote",
+      "value": "82–14",
+      "note": "11 Dec; to Trump",
       "hot": true
     },
     {
-      "label": "Deadline",
-      "value": "11 Dec",
-      "note": "11:59 pm ET"
+      "label": "New deadline",
+      "value": "19 Mar 2027",
+      "note": "most agencies"
     },
     {
       "label": "2025 shutdown",
@@ -57,17 +57,17 @@
   "forYou": "Flying to or within the US? During the last shutdowns air traffic controllers and TSA screeners worked unpaid, and in November 2025 the FAA cut flights at 40 major airports. If there is a shutdown, check your flight before you leave and allow extra time at security.",
   "upcoming": [
     {
-      "date": "2026-12-12",
-      "label": "12 Dec",
-      "text": "Latest possible Senate final vote on the stopgap if senators do not agree to speed it up (Saturday evening US time, per ABC News)"
-    },
-    {
       "date": "2027-01-03",
       "label": "Early Jan 2027",
       "text": "New Congress meets"
+    },
+    {
+      "date": "2027-03-19",
+      "label": "19 Mar 2027",
+      "text": "Stopgap funding for most agencies runs out (AP)"
     }
   ],
-  "next": "The Senate's final vote on the stopgap, then Trump's signature. Without a time agreement the vote could slip to Saturday evening, 12 December, US time.",
+  "next": "Trump's signature; then the 19 March 2027 deadline for most agencies.",
   "links": [
     "us-midterms-2026",
     "west-asia-oil",
@@ -622,6 +622,41 @@
         {
           "name": "Political.org",
           "url": "https://political.org/2026/12/11/senate-advances-stopgap-funding-bill-85-14-but-sen-rick-scotts-daylight-saving-time-demand-clouds-final-vote-before-midnight-deadline/"
+        }
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "date": "2026-12-11",
+      "dateLabel": "11 Dec 2026",
+      "phase": "policy",
+      "key": true,
+      "title": "Senate passes the stopgap 82–14 and sends it to Trump",
+      "summary": "Late on Friday 11 December, hours before funding ran out at midnight, the Senate passed the House stopgap 82 to 14, per the Associated Press and Fox News. It funds most agencies to 19 March 2027, and veterans' affairs, military construction and Congress for a full year. The vote was held up for hours by Republican senator Rick Scott's objection, which he lifted after a post by Trump, AP reported. Trump has said he will sign it; the latest reports read did not yet say he had. The bill does not include the roughly $67 billion in extra Pentagon money the administration asked for, per Fox News.",
+      "status": "Confirmed · US Senate vote (via AP, Fox News)",
+      "numbers": [
+        {
+          "k": "Senate final vote",
+          "v": "82–14"
+        },
+        {
+          "k": "Most agencies funded to",
+          "v": "19 March 2027"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Associated Press (via Federal News Network)",
+          "url": "https://federalnewsnetwork.com/government-shutdown/2026/12/senators-are-on-the-clock-as-they-try-to-avert-a-possible-government-shutdown-2/",
+          "primary": true
+        },
+        {
+          "name": "Fox News live",
+          "url": "https://www.foxnews.com/live-news/senate-house-votes-avoid-government-shutdown-midnight-deadline-12-11-26"
+        },
+        {
+          "name": "The National News Desk (via NBC Montana)",
+          "url": "https://nbcmontana.com/news/nation-world/shutdown-averted-for-now-what-the-senates-funding-deal-means-for-americans"
         }
       ],
       "added": "2026-12-12"

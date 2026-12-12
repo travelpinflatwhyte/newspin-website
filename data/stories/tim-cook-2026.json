@@ -1,0 +1,359 @@
+{
+  "slug": "tim-cook-2026",
+  "short": "Tim Cook",
+  "category": "People",
+  "regions": [
+    "US",
+    "World"
+  ],
+  "people": [
+    "Tim Cook"
+  ],
+  "companies": [
+    "Apple"
+  ],
+  "title": "Tim Cook in 2026: leaving the CEO job, a new role with world leaders, and Trump's Nvidia pitch",
+  "dek": "Apple's longtime chief executive handed over to John Ternus in September and became executive chair, a job Apple says includes dealing with governments.",
+  "seoTitle": "Tim Cook in 2026: timeline",
+  "importance": 3,
+  "status": "Apple executive chair since 1 Sep · CEO for 15 years",
+  "tone": "quiet",
+  "big": "15 years",
+  "delta": "CEO Aug 2011 – Aug 2026",
+  "deltaTone": "neutral",
+  "bigLabel": "Cook was Apple's chief executive from 24 August 2011 until John Ternus took over on 1 September 2026. He is now executive chair of Apple's board (Apple SEC filing, 9to5Mac).",
+  "updated": "2026-12-12",
+  "glance": {
+    "what": "Tim Cook joined Apple in 1998 and succeeded Steve Jobs as chief executive in 2011. In April 2026 Apple said he would step down. Since 1 September he has been executive chair, with John Ternus as CEO. He travelled with Trump to Beijing in May and met Turkey's president in November.",
+    "why": "Apple makes the iPhone and is among the world's most valuable companies. Cook's new role, which Apple says includes \"engaging with policymakers around the world\", puts him at the centre of Apple's dealings with the US and Chinese governments on tariffs and manufacturing. In November Trump said Cook should run Nvidia.",
+    "next": "No dates are set. Nvidia is still looking for a permanent chief executive; neither Cook nor Apple has responded publicly to Trump's suggestion."
+  },
+  "keyNumbers": [
+    {
+      "label": "Years as CEO",
+      "value": "15",
+      "note": "2011–2026",
+      "hot": true
+    },
+    {
+      "label": "Target pay as chair",
+      "value": "$47m",
+      "note": "$2m salary + $45m stock, FY2027"
+    },
+    {
+      "label": "2025 pay as CEO",
+      "value": "$74.3m",
+      "note": "Apple proxy"
+    },
+    {
+      "label": "Apple's US pledge",
+      "value": "$600bn",
+      "note": "cited by Cook, Dec 2026"
+    }
+  ],
+  "forYou": "If you use an iPhone or other Apple products, Cook's talks with governments on tariffs and where devices are made can affect prices and supply. Apple shares are held by many index funds, including international funds sold in India. This is information, not investment advice.",
+  "links": [
+    "apple-story",
+    "nvidia-huang-investigation",
+    "jensen-huang-2026",
+    "warren-buffett"
+  ],
+  "next": "Nvidia's search for a permanent CEO; Cook's role in Apple's dealings with governments.",
+  "upcoming": [],
+  "events": [
+    {
+      "date": "1998-01-01",
+      "dateLabel": "1998",
+      "phase": "life",
+      "title": "Joins Apple to run its operations",
+      "summary": "Tim Cook, born in Mobile, Alabama, in 1960, joined Apple in 1998 as senior vice president for worldwide operations, recruited by Steve Jobs. He later became chief operating officer, a job he held from 2005 to 2011.",
+      "status": "Reported",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tim_Cook",
+          "primary": true
+        }
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "date": "2011-08-24",
+      "dateLabel": "24 Aug 2011",
+      "phase": "leadership",
+      "key": true,
+      "title": "Becomes Apple's chief executive as Steve Jobs steps down",
+      "summary": "Steve Jobs resigned as chief executive and recommended Cook, then chief operating officer, as his successor. The board named Cook CEO and Jobs chairman. Jobs died on 5 October 2011.",
+      "status": "Confirmed · Apple",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Apple statement via Betanews",
+          "url": "https://betanews.com/2011/08/24/steve-jobs-resigns/",
+          "primary": true
+        },
+        {
+          "name": "MacRumors",
+          "url": "https://www.macrumors.com/2018/08/24/this-day-in-2011-steve-jobs-resigns-as-ceo/"
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tim_Cook"
+        }
+      ],
+      "link": "apple-story",
+      "added": "2026-12-12"
+    },
+    {
+      "date": "2026-01-08",
+      "dateLabel": "8 Jan 2026",
+      "phase": "market",
+      "title": "Apple reports his 2025 pay at $74.3 million",
+      "summary": "Apple's yearly proxy filing put Cook's 2025 pay at $74.3 million, almost unchanged from $74.6 million in 2024. It was made up of a $3 million salary, $57.5 million in stock awards, $12 million in performance-based cash and about $1.8 million in other pay, such as security and personal air travel.",
+      "status": "Official data",
+      "numbers": [
+        {
+          "k": "2025 pay",
+          "v": "$74.3m"
+        },
+        {
+          "k": "Salary",
+          "v": "$3m"
+        }
+      ],
+      "sources": [
+        {
+          "name": "MacRumors",
+          "url": "https://www.macrumors.com/2026/01/08/tim-cook-2025-salary/",
+          "primary": true
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-01-08/apple-ceo-s-compensation-holds-steady-at-about-74-million"
+        }
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "date": "2026-02-24",
+      "dateLabel": "24 Feb 2026",
+      "phase": "market",
+      "title": "Shareholders back executive pay and reject a China audit proposal",
+      "summary": "At Apple's online annual meeting, where Cook took questions, shareholders approved the executive pay packages and voted down an outside proposal for an audit of Apple's operations in China, according to preliminary results reported by Bloomberg Law.",
+      "status": "Reported",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Bloomberg Law",
+          "url": "https://news.bloomberglaw.com/esg/apple-investors-approve-executive-pay-reject-china-proposal-2",
+          "primary": true
+        }
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "date": "2026-04-20",
+      "dateLabel": "20 Apr 2026",
+      "phase": "leadership",
+      "key": true,
+      "title": "Says he will step down as CEO and become executive chairman",
+      "summary": "Apple said Cook would hand the CEO job to John Ternus, its hardware engineering chief and a 25-year Apple veteran, on 1 September, and become executive chair of the board. Arthur Levinson, chairman for 15 years, would become lead independent director. In a letter Cook wrote: \"I will be transitioning into a new role, leaving the CEO job behind in September and becoming Apple's executive chairman.\" AP reported Apple's market value rose from $350 billion in August 2011 to about $4 trillion under Cook.",
+      "status": "Confirmed · Apple (SEC filing)",
+      "numbers": [
+        {
+          "k": "Handover",
+          "v": "1 Sep 2026"
+        },
+        {
+          "k": "Value when he took over",
+          "v": "$350bn (Aug 2011)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Apple Form 8-K (SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000320193/000114036126015711/ef20071035_8k.htm",
+          "primary": true
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/04/20/g-s1-118159/apple-ceo-tim-cook-stepping-down"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/tim-cook-apple-ceo-to-step-down-john-ternus/"
+        },
+        {
+          "name": "AP via WHIO",
+          "url": "https://www.whio.com/news/business/tim-cook-will-step/YBX42BELIU3MPMNRSZUIGU2QU4/"
+        }
+      ],
+      "link": "apple-story",
+      "added": "2026-12-12"
+    },
+    {
+      "date": "2026-04-27",
+      "dateLabel": "27 Apr 2026",
+      "phase": "world",
+      "title": "Meets the US commerce secretary after Trump calls himself \"a big fan\"",
+      "summary": "Cook met Commerce Secretary Howard Lutnick in Washington, and the next day attended the White House welcome for King Charles III, MacRumors reported. The week before, Trump said he had \"always been a big fan\" of Cook. Apple has said that as executive chair Cook would help with \"engaging with policymakers around the world\". Cook told staff he planned to stay at Apple \"for a long time\".",
+      "status": "Reported",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "MacRumors",
+          "url": "https://www.macrumors.com/2026/04/28/tim-cook-white-house-meetings/",
+          "primary": true
+        }
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "date": "2026-05-14",
+      "dateLabel": "13–15 May 2026",
+      "phase": "world",
+      "key": true,
+      "title": "Joins Trump's business delegation in Beijing",
+      "summary": "Cook was among about a dozen US business leaders invited on Trump's visit to China for talks with Xi Jinping, alongside Elon Musk and Jensen Huang. AppleInsider, citing the Wall Street Journal, said he was pictured at the welcome ceremony at the Great Hall of the People, though he did not fly on Air Force One. A White House official said the visit aimed at dialogue on \"trade barriers, AI development and geopolitical stability\". No Apple-specific outcome was reported.",
+      "status": "Reported",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/05/14/tim-cook-is-back-in-china-this-time-with-trump-and-elon-musk",
+          "primary": true
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/business/2026/05/13/trump-china-visit-us-ceos-musk-cook-and-nvidias-huang-join-trade-talks"
+        }
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "date": "2026-09-01",
+      "dateLabel": "1 Sep 2026",
+      "phase": "leadership",
+      "key": true,
+      "title": "Hands over to John Ternus; new pay set at $47 million a year",
+      "summary": "Ternus became chief executive and Cook became executive chair after about 15 years as CEO. An SEC filing the same day set Cook's new salary at $2 million a year from 26 September, plus a stock award with a target value of $45 million for fiscal 2027, half of it tied to performance. The Financial Times, via the Irish Times, said this is about 20% less than his 2025 package. Ternus's package has a $58 million target.",
+      "status": "Confirmed · Apple (SEC filing, via 9to5Mac and FT)",
+      "numbers": [
+        {
+          "k": "Salary",
+          "v": "$2m"
+        },
+        {
+          "k": "Target stock award",
+          "v": "$45m"
+        }
+      ],
+      "sources": [
+        {
+          "name": "9to5Mac",
+          "url": "https://9to5mac.com/2026/09/01/john-ternus-gets-58m-pay-package-as-ceo-tim-cook-47m-as-chairman/",
+          "primary": true
+        },
+        {
+          "name": "Financial Times via Irish Times",
+          "url": "https://www.irishtimes.com/business/2026/09/02/apple-gives-tim-cook-47m-pay-packet-as-apples-executive-chair/"
+        },
+        {
+          "name": "The Apple Post",
+          "url": "https://www.theapplepost.com/2026/09/01/71252/tim-cook-officially-steps-down-as-apple-ceo-as-john-ternus-takes-over/"
+        }
+      ],
+      "link": "apple-story",
+      "added": "2026-12-12"
+    },
+    {
+      "date": "2026-11-09",
+      "dateLabel": "9 Nov 2026",
+      "phase": "world",
+      "title": "Meets Turkey's President Erdoğan in Ankara",
+      "summary": "Cook, now Apple's executive chair, met President Recep Tayyip Erdoğan at the presidential complex in Ankara. The meeting was closed to the press, and no details of the talks were released. He also visited Istanbul during the trip.",
+      "status": "Reported",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Turkish Minute",
+          "url": "https://turkishminute.com/2026/11/09/apples-tim-cook-meets-with-erdogan-during-turkey-visit/",
+          "primary": true
+        }
+      ],
+      "added": "2026-12-12"
+    },
+    {
+      "date": "2026-11-12",
+      "dateLabel": "12 Nov 2026",
+      "phase": "world",
+      "key": true,
+      "title": "Trump says Cook should replace Jensen Huang at Nvidia",
+      "summary": "Hours after Jensen Huang resigned as Nvidia's chief executive, Trump wrote on social media that \"there is only one man to take his place\", naming Cook, and added: \"A Legend replaces a Legend!\" Reuters said Apple and Cook did not immediately respond. Nvidia has not named any candidates.",
+      "status": "Stated · Trump",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Reuters via The Star",
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/11/13/trump-says-ex-apple-ceo-cook-is-039a-legend039-should-replace-huang-at-nvidia",
+          "primary": true
+        },
+        {
+          "name": "Fast Company",
+          "url": "https://www.fastcompany.com/91641219/trump-suggestion-for-next-nvidia-ceo-tim-cook-apple-jensen-huang"
+        },
+        {
+          "name": "Newsweek",
+          "url": "https://www.newsweek.com/trump-tim-cook-replace-jensen-huang-nvidia-ceo-12706299"
+        }
+      ],
+      "link": "nvidia-huang-investigation",
+      "added": "2026-12-12"
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "1 Dec 2026",
+      "phase": "life",
+      "title": "Pays tribute to Warren Buffett",
+      "summary": "After Warren Buffett's death, Cook wrote: \"Warren Buffett was one of a kind. He believed in Apple when others didn't.\" Buffett's Berkshire Hathaway first invested in Apple in 2016.",
+      "status": "Stated",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/01/cook-ternus-warren-buffett-tribute/",
+          "primary": true
+        },
+        {
+          "name": "Yahoo Finance (live tributes)",
+          "url": "https://finance.yahoo.com/markets/live/warren-buffett-dies-tributes-and-reactions-mourning-the-oracle-of-omaha-pour-in-from-greg-abel-tim-cook-and-others-002204132.html"
+        }
+      ],
+      "link": "warren-buffett",
+      "added": "2026-12-12"
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "phase": "world",
+      "title": "At TSMC's Arizona groundbreaking, says Apple is its biggest customer there",
+      "summary": "Cook attended the groundbreaking for the fifth phase of chipmaker TSMC's site in Phoenix, Arizona, with Trump and other tech chiefs. He wrote that Apple is \"TSMC Arizona's first and largest customer\" and that the site will make over 100 million chips for Apple products this year, as part of Apple's \"$600 billion commitment to America\". Reuters reported TSMC announced another $100 billion for Arizona.",
+      "status": "Stated",
+      "numbers": [
+        {
+          "k": "Chips for Apple",
+          "v": "100m+ this year"
+        }
+      ],
+      "sources": [
+        {
+          "name": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/04/tim-cook-touts-apples-us-chip-production-as-tsmc-breaks-ground-on-arizona-expansion/",
+          "primary": true
+        }
+      ],
+      "added": "2026-12-12"
+    }
+  ]
+}

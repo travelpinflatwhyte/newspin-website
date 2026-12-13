@@ -649,6 +649,33 @@
         }
       ],
       "added": "2026-12-13"
+    },
+    {
+      "date": "2026-12-12",
+      "dateLabel": "12 Dec 2026",
+      "phase": "world",
+      "title": "Rival rallies in Tel Aviv for and against Eisenkot's new government",
+      "summary": "Thousands of people held rival demonstrations in Tel Aviv on Saturday 12 December, at the end of Eisenkot's second full day as prime minister, Al Jazeera reported (with AFP and AP). Hundreds of protesters against the new government blocked the Ayalon Highway, and former national security minister Itamar Ben-Gvir joined them. Police said protesters threw stones, bottles and fireworks and burned tyres, and that five officers were hurt, per the Times of Israel and Al Jazeera. AFP reported chants of \"Death to Arabs\" at a protest Netanyahu had called for on Kaplan Street; Netanyahu did not attend. A separate group in Hostages Square celebrated the change of government. National Security Minister Yair Golan said protest is a \"fundamental value in Israeli democracy\" but that calls such as \"Death to Arabs\" are \"a red line\". Netanyahu, now opposition leader, wrote on X: \"We are just getting started.\"",
+      "status": "Reported",
+      "numbers": [
+        {
+          "k": "Police officers hurt",
+          "v": "5"
+        }
+      ],
+      "differs": "Al Jazeera, citing the Times of Israel, reports 24 arrests; a later Times of Israel update quotes police as saying 30 protesters were arrested. The Times of Israel gives the highway closure as about four hours in one update and five in another.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government",
+          "primary": true
+        },
+        {
+          "name": "Times of Israel (live blog)",
+          "url": "https://www.timesofisrael.com/liveblog-december-13-2026/"
+        }
+      ],
+      "added": "2026-12-13"
     }
   ]
 }

@@ -1,0 +1,226 @@
+{
+  "slug": "india-canada-trade-deal",
+  "short": "India–Canada deal",
+  "category": "Trade",
+  "regions": [
+    "India",
+    "World"
+  ],
+  "people": [
+    "Narendra Modi",
+    "Mark Carney",
+    "Piyush Goyal"
+  ],
+  "title": "India–Canada trade deal: from a diplomatic freeze to a concluded agreement",
+  "dek": "Three years after a bitter row over a killing in Canada, the two countries have finished negotiating a broad trade deal. It still has to be signed.",
+  "seoTitle": "India–Canada CEPA trade deal: timeline",
+  "importance": 3,
+  "status": "Negotiations concluded; deal not yet signed",
+  "tone": "hot",
+  "big": "Concluded",
+  "delta": "talks concluded 12 Dec",
+  "deltaTone": "neutral",
+  "bigLabel": "Carney announced the end of negotiations on the trade deal during Modi's visit to Ottawa on 12 December (Reuters, ANI). It has not yet been signed.",
+  "updated": "2026-12-13",
+  "glance": {
+    "what": "India and Canada have concluded negotiations on a Comprehensive Economic Partnership Agreement (CEPA), a broad trade deal covering goods, services, investment and the movement of professionals. It was announced on 12 December 2026 during Prime Minister Narendra Modi's visit to Ottawa.",
+    "why": "Relations collapsed in 2023 after Canada alleged a link between Indian agents and a killing in British Columbia, which India denies. The deal is part of a reset since 2025, and Canada is looking for trade beyond the US after US tariffs on its goods.",
+    "next": "The deal still has to be signed and brought into force; reports read did not give a date. Outlook India, before the announcement, said formal signing was expected next year. The detailed terms, including which goods get lower duties, have not been published."
+  },
+  "keyNumbers": [
+    {
+      "label": "Talks concluded",
+      "value": "12 Dec 2026",
+      "note": "deal not yet signed",
+      "hot": true
+    },
+    {
+      "label": "Trade, 2025",
+      "value": "$21.3 bn",
+      "note": "goods and services (ANI)"
+    },
+    {
+      "label": "Target by 2030",
+      "value": "$50 bn",
+      "note": "a year (ANI)"
+    },
+    {
+      "label": "Diplomats expelled, Oct 2024",
+      "value": "6 each",
+      "note": "Outlook India"
+    }
+  ],
+  "forYou": "Nothing changes yet for exporters, students or travellers: duties stay as they are until the deal is signed and comes into force.",
+  "upcoming": [],
+  "next": "Signing and the publication of the detailed terms; no date has been given.",
+  "links": [
+    "india-us-trade-deal",
+    "us-tariffs-2026"
+  ],
+  "events": [
+    {
+      "date": "2023-09-18",
+      "dateLabel": "Sep 2023",
+      "phase": "world",
+      "key": true,
+      "title": "Canada alleges a link between Indian agents and a killing in British Columbia; India rejects it",
+      "summary": "Then Prime Minister Justin Trudeau told Canada's Parliament that Canadian authorities were investigating \"credible allegations\" of a potential link between agents of India's government and the killing of a Sikh separatist leader, a Canadian citizen shot dead in British Columbia in June 2023, per Outlook India. India called the allegations \"absurd and motivated\" and denied any role. Outlook reports four Indian nationals have been charged in Canada and the case is before the courts. Relations between the two countries fell to a low.",
+      "status": "Allegation · Government of Canada; denied by India",
+      "sources": [
+        {
+          "name": "Outlook India",
+          "url": "https://www.outlookindia.com/international/modi-canada-visit-2026-india-canada-trade-deal-cepa-nijjar-killing-diplomatic-relations",
+          "primary": true
+        }
+      ],
+      "added": "2026-12-13"
+    },
+    {
+      "date": "2024-10-14",
+      "dateLabel": "Oct 2024",
+      "phase": "world",
+      "title": "Both countries expel six of each other's diplomats",
+      "summary": "Canada's police force, the RCMP, said it had linked its investigation into violent crime in Canada to agents of India's government, per Outlook India. Canada expelled six Indian diplomats and consular officials; India withdrew its envoys and expelled six Canadian officials. Outlook notes these were Canadian allegations, not findings by a court. Trade talks stayed frozen.",
+      "status": "Allegation · RCMP; expulsions confirmed by both governments (via Outlook India)",
+      "sources": [
+        {
+          "name": "Outlook India",
+          "url": "https://www.outlookindia.com/international/modi-canada-visit-2026-india-canada-trade-deal-cepa-nijjar-killing-diplomatic-relations",
+          "primary": true
+        }
+      ],
+      "added": "2026-12-13"
+    },
+    {
+      "date": "2025-06-17",
+      "dateLabel": "Jun 2025",
+      "phase": "leadership",
+      "key": true,
+      "title": "Carney and Modi agree to rebuild ties at the G7 in Canada",
+      "summary": "Canada's new Prime Minister Mark Carney and Prime Minister Narendra Modi met at the G7 summit in Kananaskis, Alberta, and agreed to rebuild relations, per Outlook India and Deccan Herald. Outlook reports the two countries reinstated their high commissioners in August 2025.",
+      "status": "Confirmed · leaders' meeting (via Outlook India, Deccan Herald)",
+      "differs": "Deccan Herald gives the meeting date as 18 June 2025; Outlook India says June 2025.",
+      "sources": [
+        {
+          "name": "Outlook India",
+          "url": "https://www.outlookindia.com/international/modi-canada-visit-2026-india-canada-trade-deal-cepa-nijjar-killing-diplomatic-relations",
+          "primary": true
+        },
+        {
+          "name": "Deccan Herald",
+          "url": "https://www.deccanherald.com/india/pm-modi-carney-to-kick-start-india-canada-cepa-talks-aimed-at-raising-annual-trade-to-50-billion-by-2030-3808040"
+        }
+      ],
+      "added": "2026-12-13"
+    },
+    {
+      "date": "2025-11-23",
+      "dateLabel": "23 Nov 2025",
+      "phase": "trade",
+      "key": true,
+      "title": "Modi and Carney agree to start talks on a trade deal, aiming for $50 billion in trade by 2030",
+      "summary": "Meeting at the G20 summit in Johannesburg, the two leaders agreed to begin negotiations on a \"high-ambition\" Comprehensive Economic Partnership Agreement (CEPA), a broad trade deal covering goods, services and investment, per Deccan Herald. The aim is to raise yearly trade between the two countries to $50 billion by 2030. They also agreed to work more closely on defence and space. ANI (via The Tribune) describes the talks as relaunched in November 2025; earlier talks had stalled during the dispute.",
+      "status": "Confirmed · leaders' meeting (via Deccan Herald, ANI)",
+      "numbers": [
+        {
+          "k": "Trade target",
+          "v": "$50 billion a year by 2030"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Herald",
+          "url": "https://www.deccanherald.com/india/pm-modi-carney-to-kick-start-india-canada-cepa-talks-aimed-at-raising-annual-trade-to-50-billion-by-2030-3808040",
+          "primary": true
+        },
+        {
+          "name": "The Tribune (ANI)",
+          "url": "https://www.tribuneindia.com/news/usa-news/historic-milestone-in-our-economic-relations-pm-modi-hails-conclusion-of-india-canada-cepa-negotiations"
+        }
+      ],
+      "added": "2026-12-13"
+    },
+    {
+      "date": "2026-03-02",
+      "dateLabel": "Mar 2026",
+      "phase": "trade",
+      "title": "Terms of the negotiations signed during Carney's visit to India",
+      "summary": "India's Commerce Minister Piyush Goyal said the two sides signed the terms of reference for the talks on 2 March 2026, and that ministers were asked \"to deliver a comprehensive economic partnership before the end of 2026,\" per ANI (via Asianet Newsable). Modi later referred to Carney's visit to Delhi \"this March\" (ANI via The Tribune). Outlook India reports a uranium supply agreement with Canada's Cameco was announced during that visit.",
+      "status": "Stated · Piyush Goyal (via ANI)",
+      "differs": "Outlook India says formal negotiations began in March 2026; ANI says they were relaunched in November 2025.",
+      "sources": [
+        {
+          "name": "Asianet Newsable (ANI)",
+          "url": "https://newsable.asianetnews.com/world/india-and-canada-conclude-comprehensive-economic-partnership-agreement-articleshow-9xrdxa3",
+          "primary": true
+        },
+        {
+          "name": "The Tribune (ANI)",
+          "url": "https://www.tribuneindia.com/news/usa-news/historic-milestone-in-our-economic-relations-pm-modi-hails-conclusion-of-india-canada-cepa-negotiations"
+        },
+        {
+          "name": "Outlook India",
+          "url": "https://www.outlookindia.com/international/modi-canada-visit-2026-india-canada-trade-deal-cepa-nijjar-killing-diplomatic-relations"
+        }
+      ],
+      "added": "2026-12-13"
+    },
+    {
+      "date": "2026-12-05",
+      "dateLabel": "1–5 Dec 2026",
+      "phase": "trade",
+      "title": "Negotiators hold their latest round of talks",
+      "summary": "Indian and Canadian negotiators held a round of talks from 1 to 5 December, per ANI (via The Tribune and Asianet Newsable), which counts six rounds in all.",
+      "status": "Reported",
+      "differs": "ANI counts six rounds, the latest on 1–5 December. Outlook India reports India's Commerce Ministry put a sixth round at 11–20 November, and that Canada's foreign ministry said seven rounds had been held by 6 December.",
+      "sources": [
+        {
+          "name": "The Tribune (ANI)",
+          "url": "https://www.tribuneindia.com/news/usa-news/historic-milestone-in-our-economic-relations-pm-modi-hails-conclusion-of-india-canada-cepa-negotiations",
+          "primary": true
+        },
+        {
+          "name": "Outlook India",
+          "url": "https://www.outlookindia.com/international/modi-canada-visit-2026-india-canada-trade-deal-cepa-nijjar-killing-diplomatic-relations"
+        }
+      ],
+      "added": "2026-12-13"
+    },
+    {
+      "date": "2026-12-12",
+      "dateLabel": "12 Dec 2026",
+      "phase": "trade",
+      "key": true,
+      "title": "India and Canada conclude negotiations on a trade deal during Modi's visit to Ottawa",
+      "summary": "Mark Carney said in Ottawa on Saturday 12 December that \"we can announce the conclusion of negotiations on a comprehensive free trade agreement\" with India, per Reuters (via ThePrint). The two leaders witnessed the signing and exchange of a political declaration announcing the end of talks, and trade ministers Piyush Goyal and Maninder Sidhu exchanged a joint statement, per ANI (via The Tribune and Asianet Newsable). The deal covers trade in goods and services, investment and the movement of professionals, with energy, critical minerals, AI and farming named as areas of focus, per ANI. Modi called it \"a historic milestone in our economic relations\" and said \"we have restored trust in our relationship.\" It was his first bilateral visit to Canada in more than a decade. The agreement has not yet been signed, and no signing date was given in the reports read. What it means: once signed and in force, the deal is expected to cut duties on goods traded between the two countries; the detailed terms have not been published.",
+      "status": "Confirmed · Mark Carney, Narendra Modi (via Reuters, ANI)",
+      "differs": "ANI puts two-way trade in goods and services at about $21.3 billion (US dollars) in 2025 and the target at $50 billion by 2030. Canada's Prime Minister's Office, per Outlook India, puts 2025 trade at C$30.3 billion and the target at C$70 billion by 2030; Outlook notes these are not identical measures.",
+      "numbers": [
+        {
+          "k": "Two-way trade, 2025",
+          "v": "about $21.3 billion (ANI)"
+        },
+        {
+          "k": "Target by 2030",
+          "v": "$50 billion (ANI)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "ThePrint (Reuters)",
+          "url": "https://theprint.in/world/canada-concludes-trade-deal-talks-with-india-carney-says/3125101/",
+          "primary": true
+        },
+        {
+          "name": "The Tribune (ANI)",
+          "url": "https://www.tribuneindia.com/news/usa-news/historic-milestone-in-our-economic-relations-pm-modi-hails-conclusion-of-india-canada-cepa-negotiations"
+        },
+        {
+          "name": "Asianet Newsable (ANI)",
+          "url": "https://newsable.asianetnews.com/world/india-and-canada-conclude-comprehensive-economic-partnership-agreement-articleshow-9xrdxa3"
+        }
+      ],
+      "added": "2026-12-13"
+    }
+  ]
+}

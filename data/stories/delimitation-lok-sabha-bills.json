@@ -14,23 +14,23 @@
   "dek": "A plan to enlarge the Lok Sabha and assemblies by half and add seats for women failed in April. A revised version passed both Houses in December.",
   "seoTitle": "Delimitation bill 2026: Lok Sabha seats explained",
   "importance": 4,
-  "status": "19 states approve; Bill awaits the President",
+  "status": "President signs; delimitation bills become law",
   "tone": "hot",
-  "big": "19",
-  "delta": "states approved",
+  "big": "Law",
+  "delta": "President's assent, 12 Dec",
   "deltaTone": "neutral",
-  "bigLabel": "State assemblies confirmed in reports to have approved the Constitution (132nd Amendment) Bill by 12 December; 14, half of India's 28 states, were needed. Kerala rejected it. Results from Goa and Uttar Pradesh were not yet confirmed.",
-  "updated": "2026-12-12",
+  "bigLabel": "President Droupadi Murmu signed the constitutional amendment and two linked bills on 12 December, after at least 19 of 28 states approved (14 were needed).",
+  "updated": "2026-12-13",
   "glance": {
-    "what": "Parliament has passed bills that would raise every state's number of Lok Sabha and assembly seats by 50% and bring in seats reserved for women. The Lok Sabha voted 363 to 166 on 1 December and the Rajya Sabha 177 to 65 on 3 December, both above the two-thirds needed. A similar package failed on 17 April 2026, 298 to 230.",
+    "what": "Parliament passed bills that raise every state's number of Lok Sabha and assembly seats by 50% and bring in seats reserved for women. The Lok Sabha voted 363 to 166 on 1 December and the Rajya Sabha 177 to 65 on 3 December. At least 19 states approved, and President Droupadi Murmu signed them into law on 12 December. A similar package failed on 17 April 2026, 298 to 230.",
     "why": "Delimitation decides how many MPs and MLAs each state gets and where constituency lines fall. Since 1976 each state's share of Lok Sabha seats has been frozen on 1971 population figures. Southern states, whose populations grew more slowly, have feared losing seats to northern states if seats were redrawn by today's population. Raising every state's seats by the same proportion keeps each state's share as it is. The bills would also bring in the one-third quota for women passed in 2023.",
-    "next": "At least 19 states had approved by 12 December, most recently Nagaland, by voice vote; 14 were needed. Kerala rejected it. The Bill now goes to President Droupadi Murmu; The Daily Pioneer, citing unnamed sources, reported her assent is likely by 16 December. After assent, a delimitation commission would redraw the map. Kapil Sibal has said the bills will be challenged in court."
+    "next": "A delimitation commission, reportedly to be chaired by a serving or retired Supreme Court judge, will redraw constituencies. Kapil Sibal has said the laws will be challenged in court."
   },
   "keyNumbers": [
     {
-      "label": "States approved",
-      "value": "19",
-      "note": "14 needed; Kerala rejected (12 Dec)",
+      "label": "President's assent",
+      "value": "12 Dec",
+      "note": "at least 19 states approved; 14 needed",
       "hot": true
     },
     {
@@ -65,14 +65,8 @@
     }
   ],
   "forYou": "If the bills become law, your state would get more MPs and MLAs, and constituency boundaries would be redrawn, so your constituency may change. One in three seats would be reserved for women. Nothing changes for voters until a delimitation commission redraws the map.",
-  "upcoming": [
-    {
-      "date": "2026-12-16",
-      "label": "By 16 Dec",
-      "text": "President's assent reported likely (unnamed sources, via The Daily Pioneer)"
-    }
-  ],
-  "next": "The President's assent, reported likely by 16 December; then a delimitation commission to redraw the map. Kapil Sibal has said the bills will be challenged in court.",
+  "upcoming": [],
+  "next": "Setting up the delimitation commission to redraw the map; a court challenge Kapil Sibal has said is coming.",
   "links": [],
   "events": [
     {
@@ -961,6 +955,42 @@
       ],
       "differs": "Deccan Chronicle's report says the vote was on Wednesday; PTI (via The Hans India) and the Eastern Mirror say Saturday, 12 December.",
       "added": "2026-12-12"
+    },
+    {
+      "date": "2026-12-12",
+      "dateLabel": "12 Dec 2026",
+      "phase": "law",
+      "key": true,
+      "title": "President Murmu signs the delimitation bills, which become law",
+      "summary": "President Droupadi Murmu gave her assent on Saturday 12 December to the constitutional amendment and two other bills that raise each state's Lok Sabha and assembly seats by 50% and bring in a one-third quota for women, per PTI (via Business Today), The Tribune and The Statesman. The other two are a Delimitation Bill and a Union Territories Laws (Amendment) Bill. The Lok Sabha's maximum size rises to 850 from 543 elected seats, per Business Today and The Statesman. Next, a delimitation commission will redraw constituencies; The Statesman reports it is to be chaired by a serving or retired Supreme Court judge and to use 2011 census figures. Business Today reports that Goa and Uttar Pradesh also approved the Bill on 12 December, according to reports. What it means: the larger Houses and women's quota still depend on the new map, so nothing changes for voters until the commission finishes its work.",
+      "status": "Confirmed · President's assent (via PTI, The Tribune, The Statesman)",
+      "differs": "Business Today calls the amendment the Constitution (132nd Amendment) Bill, the number it had in Parliament; The Tribune names the law the Constitution (107th Amendment) Act, 2026, and The Statesman the One Hundred and Seventh Amendment. Business Today says the women's quota takes effect after the first delimitation; The Statesman says the government wants it to take effect immediately through the seat increase.",
+      "numbers": [
+        {
+          "k": "Lok Sabha maximum",
+          "v": "850"
+        },
+        {
+          "k": "Women's quota",
+          "v": "one-third of seats"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Today (PTI)",
+          "url": "https://www.businesstoday.in/india/story/delimitation-bill-2026-president-droupadi-murmu-gives-assent-to-amendment-linked-to-womens-reservation-572864-2026-12-12",
+          "primary": true
+        },
+        {
+          "name": "The Tribune",
+          "url": "https://www.tribuneindia.com/news/india/president-murmu-gives-assent-to-delimitation-bills-linked-to-womens-quota/"
+        },
+        {
+          "name": "The Statesman",
+          "url": "https://www.thestatesman.com/india/president-murmu-gives-assent-to-delimitation-two-other-bills-linked-to-womens-reservation-1503673757.html"
+        }
+      ],
+      "added": "2026-12-13"
     }
   ]
 }

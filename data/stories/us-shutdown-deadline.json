@@ -14,23 +14,23 @@
   "dek": "Three US shutdowns in a year, a stopgap that runs out on 11 December, and a fight over money for the Iran war.",
   "seoTitle": "US government shutdown deadline: 11 Dec timeline",
   "importance": 3,
-  "status": "Senate passes stopgap 82–14; awaits Trump's signature",
+  "status": "Trump signs stopgap; funded to 19 March 2027",
   "tone": "live",
   "big": "19 Mar",
-  "delta": "stopgap passed Senate 82–14",
+  "delta": "stopgap signed into law",
   "deltaTone": "neutral",
-  "bigLabel": "Most of the government is funded to 19 March 2027 under the stopgap the Senate passed 82–14 on 11 December, before the midnight deadline. Trump has said he will sign it (AP).",
-  "updated": "2026-12-12",
+  "bigLabel": "Most of the government is funded to 19 March 2027 under the stopgap Trump signed on 12 December (AP, Time).",
+  "updated": "2026-12-13",
   "glance": {
-    "what": "Most of the US government was funded by a stopgap law that ran to the end of 11 December. Congress has now passed a new stopgap to 19 March 2027: the House on 9 December and the Senate, 82 to 14, late on 11 December. In the past year the US has had a 43-day full shutdown and a record 76-day shutdown of Homeland Security.",
+    "what": "Most of the US government was funded by a stopgap law that ran to the end of 11 December. Congress passed a new stopgap to 19 March 2027: the House on 9 December and the Senate, 82 to 14, late on 11 December. Trump signed it on 12 December, so there was no shutdown. In the past year the US has had a 43-day full shutdown and a record 76-day shutdown of Homeland Security.",
     "why": "In a shutdown, unfunded agencies stop non-essential work and many federal workers go unpaid, including air traffic controllers and airport screeners, which has meant flight cuts and long security queues before.",
-    "next": "Trump's signature, which he has said he will give. Then a new deadline on 19 March 2027 for most agencies, after the new Congress meets in January."
+    "next": "A new deadline on 19 March 2027 for most agencies, after the new Congress meets in January."
   },
   "keyNumbers": [
     {
-      "label": "Senate final vote",
-      "value": "82–14",
-      "note": "11 Dec; to Trump",
+      "label": "Stopgap signed",
+      "value": "12 Dec",
+      "note": "by Trump; Senate vote 82–14",
       "hot": true
     },
     {
@@ -67,7 +67,7 @@
       "text": "Stopgap funding for most agencies runs out (AP)"
     }
   ],
-  "next": "Trump's signature; then the 19 March 2027 deadline for most agencies.",
+  "next": "The new Congress meets in early January; most agencies' funding runs out on 19 March 2027.",
   "links": [
     "us-midterms-2026",
     "west-asia-oil",
@@ -660,6 +660,37 @@
         }
       ],
       "added": "2026-12-12"
+    },
+    {
+      "date": "2026-12-12",
+      "dateLabel": "12 Dec 2026",
+      "phase": "policy",
+      "key": true,
+      "title": "Trump signs the stopgap; most of the government is funded to 19 March 2027",
+      "summary": "President Donald Trump signed the stopgap funding law on Saturday 12 December, per the Associated Press (via PBS NewsHour) and Time. It funds most federal agencies to 19 March 2027, and gives veterans' affairs, military construction and Congress full-year funding. \"There'll be no shutdown,\" Trump told reporters as he left for the Army–Navy football game, per Time and PBS. What it means: federal workers, including air traffic controllers and airport screeners, keep being paid, and there is no new funding deadline until March.",
+      "status": "Confirmed · White House signing (via AP, Time)",
+      "numbers": [
+        {
+          "k": "Most agencies funded to",
+          "v": "19 March 2027"
+        }
+      ],
+      "sources": [
+        {
+          "name": "PBS NewsHour (AP)",
+          "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown",
+          "primary": true
+        },
+        {
+          "name": "Time",
+          "url": "https://time.com/article/2026/12/12/trump-signs-stopgap-funding-bill-to-fund-government-through-march/"
+        },
+        {
+          "name": "Roll Call (via The Spokesman-Review)",
+          "url": "https://www.spokesman.com/stories/2026/dec/12/trump-signs-funding-extension-averts-government-sh/"
+        }
+      ],
+      "added": "2026-12-13"
     }
   ]
 }

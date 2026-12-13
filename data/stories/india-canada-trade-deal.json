@@ -15,24 +15,29 @@
   "dek": "Three years after a bitter row over a killing in Canada, the two countries have finished negotiating a broad trade deal. It still has to be signed.",
   "seoTitle": "India–Canada CEPA trade deal: timeline",
   "importance": 3,
-  "status": "Negotiations concluded; deal not yet signed",
+  "status": "Terms published; signing planned for 2027",
   "tone": "hot",
-  "big": "Concluded",
-  "delta": "talks concluded 12 Dec",
+  "big": "97.77%",
+  "delta": "Canada's tariff lines freed",
   "deltaTone": "neutral",
-  "bigLabel": "Carney announced the end of negotiations on the trade deal during Modi's visit to Ottawa on 12 December (Reuters, ANI). It has not yet been signed.",
+  "bigLabel": "Share of Canada's tariff lines on which duties will be removed for Indian goods under the concluded deal, per India's commerce ministry (PIB, 13 Dec). India gives preferential access on 84% of its lines. The deal is not yet signed.",
   "updated": "2026-12-13",
   "glance": {
     "what": "India and Canada have concluded negotiations on a Comprehensive Economic Partnership Agreement (CEPA), a broad trade deal covering goods, services, investment and the movement of professionals. It was announced on 12 December 2026 during Prime Minister Narendra Modi's visit to Ottawa.",
     "why": "Relations collapsed in 2023 after Canada alleged a link between Indian agents and a killing in British Columbia, which India denies. The deal is part of a reset since 2025, and Canada is looking for trade beyond the US after US tariffs on its goods.",
-    "next": "The deal still has to be signed and brought into force; reports read did not give a date. Outlook India, before the announcement, said formal signing was expected next year. The detailed terms, including which goods get lower duties, have not been published."
+    "next": "The deal still has to be signed and brought into force. India's commerce ministry says signing is planned for 2027 and gave no date. Canada will remove duties on 97.77% of its tariff lines; India will give preferential access on 84% of its lines. Dairy and farm products are left out."
   },
   "keyNumbers": [
     {
-      "label": "Talks concluded",
-      "value": "12 Dec 2026",
-      "note": "deal not yet signed",
+      "label": "Canada's lines duty-free",
+      "value": "97.77%",
+      "note": "99.64% of trade value (PIB)",
       "hot": true
+    },
+    {
+      "label": "India's lines opened",
+      "value": "84%",
+      "note": "96.6% of trade value (PIB)"
     },
     {
       "label": "Trade, 2025",
@@ -43,16 +48,11 @@
       "label": "Target by 2030",
       "value": "$50 bn",
       "note": "a year (ANI)"
-    },
-    {
-      "label": "Diplomats expelled, Oct 2024",
-      "value": "6 each",
-      "note": "Outlook India"
     }
   ],
   "forYou": "Nothing changes yet for exporters, students or travellers: duties stay as they are until the deal is signed and comes into force.",
   "upcoming": [],
-  "next": "Signing and the publication of the detailed terms; no date has been given.",
+  "next": "Signing, planned for 2027 with no date given; ratification and entry into force.",
   "links": [
     "india-us-trade-deal",
     "us-tariffs-2026"
@@ -220,6 +220,41 @@
           "url": "https://newsable.asianetnews.com/world/india-and-canada-conclude-comprehensive-economic-partnership-agreement-articleshow-9xrdxa3"
         }
       ],
+      "added": "2026-12-13"
+    },
+    {
+      "date": "2026-12-13",
+      "dateLabel": "13 Dec 2026",
+      "phase": "trade",
+      "title": "India publishes the deal's terms: Canada to remove duties on 97.77% of tariff lines",
+      "summary": "India's commerce ministry published the main terms of the concluded India–Canada Comprehensive Economic Partnership Agreement (CEPA) on 13 December. Canada will remove tariffs on 97.77% of its tariff lines, covering 99.64% of trade value; 97.16% of lines become duty-free when the deal takes effect. India will give preferential access on 84% of its tariff lines, covering 96.6% of trade value. Canadian duties fall to zero at once on Indian textiles and clothing (up to 18% now), gems and jewellery (up to 9%), leather and footwear (up to 20%), furniture, handicrafts and sports goods (up to 18%) and toys (up to 8%). India gets access in 111 services sectors and easier routes for company transferees and some professionals. India's dairy and farm products and Canada's supply-managed farm sectors are left out. The two sides target CAD 70 billion in trade by 2030; signing is planned for 2027, with no date given. What it means: once in force, Indian exporters of clothes, jewellery and leather goods would pay no duty in Canada.",
+      "status": "Confirmed · Government of India (PIB)",
+      "numbers": [
+        {
+          "k": "Canada's tariff lines duty-free",
+          "v": "97.77%"
+        },
+        {
+          "k": "India's lines with preferential access",
+          "v": "84%"
+        },
+        {
+          "k": "Trade target, 2030",
+          "v": "CAD 70 billion"
+        }
+      ],
+      "sources": [
+        {
+          "name": "PIB (Ministry of Commerce)",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348984&reg=48&lang=2",
+          "primary": true
+        },
+        {
+          "name": "GSM Global News (Reuters)",
+          "url": "https://gsmglobalnews.com/article/d20261212-gap1512-cepa1.html"
+        }
+      ],
+      "differs": "Carney put it as tariffs cut or removed on \"more than 95 per cent of trade\"; India's release gives 99.64% of trade value on Canada's side.",
       "added": "2026-12-13"
     }
   ]

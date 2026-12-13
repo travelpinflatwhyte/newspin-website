@@ -15,13 +15,13 @@
  "dek": "The Supreme Court threw out Trump's emergency tariffs in February. Washington has been rebuilding them, law by law, ever since. Here is where they stand.",
  "seoTitle": "US tariffs 2026: Supreme Court ruling, Section 122 and Section 301 explained",
  "importance": 4,
- "status": "Trump says China truce will be extended",
+ "status": "Vietnam deal due at G20; battery import probe opens",
  "tone": "hot",
  "big": "25%",
  "delta": "proposed for India",
  "deltaTone": "neutral",
  "bigLabel": "Highest proposed US tariff on Indian goods under the 25 Nov plan (now 10%)",
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "glance": {
   "what": "In February the US Supreme Court ruled that Trump's emergency tariffs were illegal. The US replaced them with a temporary 10% tariff, then in July with 10% or 12.5% tariffs on 60 economies. On 25 November it proposed further tariffs on 14 economies, up to 25% for India and 35% for Vietnam. China, Japan, the EU and Singapore objected; China said it would take \"necessary measures\".",
   "why": "Tariffs are taxes paid by US importers on foreign goods. Higher rates make exports such as Indian textiles, gems and engineering goods dearer in the US, and can raise prices for US shoppers.",
@@ -55,12 +55,17 @@
   {
    "date": "2026-12-14",
    "label": "14–15 Dec",
-   "text": "G20 summit in Florida; a Trump–Sheinbaum meeting depends on an interim US–Mexico trade deal (Sheinbaum, via Reuters); Trump and Xi due to meet there (AP)"
+   "text": "G20 summit near Miami: Trump to sign a Vietnam trade deal and meet Xi (White House)"
   },
   {
    "date": "2027-01-05",
    "label": "5 Jan",
    "text": "Deadline for comments on the proposed tariffs"
+  },
+  {
+   "date": "2027-01-06",
+   "label": "6 Jan",
+   "text": "Comments due in the battery import investigation"
   },
   {
    "date": "2027-01-14",
@@ -524,6 +529,45 @@
     }
    ],
    "added": "2026-12-11"
+  },
+  {
+   "date": "2026-12-11",
+   "dateLabel": "11 Dec 2026",
+   "phase": "trade",
+   "title": "US opens a national-security trade investigation into battery imports",
+   "summary": "The Commerce Department has been investigating imports of batteries and their parts since 3 November under Section 232, a law that lets the president limit imports that threaten national security; it became public after markets closed on 11 December. The probe covers battery cells, anodes, cathodes, electrolytes and storage systems for power grids, electric vehicles and defence. The notice asks whether \"additional measures, including tariffs or quotas, are necessary.\" Comments are due by 6 January 2027. What it means: new tariffs on batteries could raise prices of electric cars and home and grid storage in the US.",
+   "status": "Official (Commerce notice), reported",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "24/7 Wall St",
+     "url": "https://247wallst.com/investing/2026/12/12/commerce-is-probing-battery-imports-fluence-enphase-and-tesla-stock-are-in-the-line-of-fire/",
+     "primary": true
+    },
+    {
+     "name": "The Energy News Beat",
+     "url": "https://theenergynewsbeat.substack.com/p/commerce-opens-a-section-232-battery"
+    }
+   ],
+   "added": "2026-12-13"
+  },
+  {
+   "date": "2026-12-12",
+   "dateLabel": "12 Dec 2026",
+   "phase": "trade",
+   "title": "White House says Trump will sign a Vietnam trade deal and meet Xi at the G20",
+   "summary": "Trump will sign a trade agreement with Vietnam's President To Lam at the G20 summit at Trump National Doral, near Miami, the White House said on 12 December, per Reuters. No terms were given. Trump and Xi Jinping will hold a meeting and dinner on Tuesday, their fourth meeting this year; the White House does not expect an announcement from it. On the US–China truce, which caps US tariffs on Chinese goods at 20% and ends on 10 January, a US official said \"there's no reason not to extend the truce, and that's what we hope happens.\" An official also said there is a \"good chance\" of announcing \"substantial completion\" of a trade deal with India.",
+   "status": "Stated · White House (via Reuters)",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Reuters (via WTVB)",
+     "url": "https://wtvbam.com/2026/12/12/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says/",
+     "primary": true
+    }
+   ],
+   "link": "india-us-trade-deal",
+   "added": "2026-12-13"
   }
  ]
 }

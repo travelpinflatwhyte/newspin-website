@@ -19,7 +19,7 @@
   "delta": "confidence vote, 10 Dec",
   "deltaTone": "neutral",
   "bigLabel": "Knesset vote approving Gadi Eisenkot's government on 10 December, with 11 abstentions (Al Jazeera, GV Wire). A simple majority was needed.",
-  "updated": "2026-12-11",
+  "updated": "2026-12-13",
   "glance": {
     "what": "Israel voted on 27 October and neither bloc won the 61 seats for a majority. Gadi Eisenkot, a former army chief, formed a minority government that relies on the Arab-majority Ra'am party voting for it from outside. On 10 December the Knesset approved it 58–50, and Eisenkot was sworn in as prime minister, replacing Benjamin Netanyahu.",
     "why": "Israel and the US attacked Iran on 28 February (AP), starting the war that has disrupted oil shipping and pushed up fuel prices worldwide. A new prime minister after Netanyahu's long time in office could shift Israel's approach to Iran, Gaza and the US.",
@@ -49,7 +49,13 @@
     }
   ],
   "forYou": "Who governs Israel affects the course of the war with Iran, and so oil prices, fuel costs and flights over West Asia, including for Indian travellers and workers in the Gulf.",
-  "upcoming": [],
+  "upcoming": [
+    {
+      "date": "2026-12-14",
+      "label": "14 Dec",
+      "text": "Cabinet expected to approve a state commission of inquiry into 7 October (Ynetnews, reported)"
+    }
+  ],
   "next": "Eisenkot's first week: the promised 7 October inquiry committee and his government's first votes without a majority of its own.",
   "links": [
     "west-asia-oil",
@@ -617,6 +623,32 @@
       "added": "2026-12-11",
       "differs": "GV Wire said the government was expected to be sworn in shortly after the vote; Al Jazeera reported that it was. JNS reported that two UTJ members, Eliakim Stark and Meir Porush, voted against despite their party's coalition deal; the other outlets read did not say how UTJ voted.",
       "key": true
+    },
+    {
+      "date": "2026-12-12",
+      "dateLabel": "12 Dec 2026",
+      "phase": "world",
+      "title": "Cabinet expected to approve a 7 October state inquiry on Monday, Ynetnews reports",
+      "summary": "Israel's cabinet is expected on Monday 14 December to approve a state commission of inquiry into the 7 October 2023 attack, Ynetnews reported on 12 December. The draft, still under legal review, sets up a five-member commission under the 1968 Commissions of Inquiry Law, with the chair and members appointed by Supreme Court President Isaac Amit. It would look back to the end of the 2014 Gaza war, covering Gaza and Hamas policy, intelligence, the civilian emergency response and wartime decisions on war aims and hostages. It would get a one-time 25 million shekels and could issue an interim report within a year. Eisenkot was army chief from 2015 to 2019, and the commission would decide whether to call him to testify, the report says. The draft is based on a framework from Eisenkot's Yashar party. The decision is expected, not yet taken.",
+      "status": "Reported · Ynetnews",
+      "numbers": [
+        {
+          "k": "Commission members",
+          "v": "5"
+        },
+        {
+          "k": "Budget",
+          "v": "25 million shekels"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Ynetnews",
+          "url": "https://www.ynetnews.com/article/hksv00fsexe",
+          "primary": true
+        }
+      ],
+      "added": "2026-12-13"
     }
   ]
 }

@@ -16,7 +16,7 @@
  "dek": "From GPT-4.5 to GPT-6 in 19 months, plus a confidential IPO filing, billions in losses and a race with Anthropic.",
  "seoTitle": "OpenAI timeline 2025–2026: GPT-5 to GPT-6, IPO",
  "importance": 4,
- "status": "Releases GPT-6.3 Astra",
+ "status": "WSJ: November sales miss targets; device reveal moves to 2027",
  "tone": "live",
  "big": "≈ $50 bn",
  "delta": "annualised, end-Nov",
@@ -1021,7 +1021,55 @@
     }
    ],
    "added": "2026-12-12"
+  },
+  {
+   "date": "2026-12-11",
+   "dateLabel": "11 Dec 2026",
+   "phase": "tech",
+   "title": "OpenAI moves the reveal of its first device, made with Jony Ive, to 2027",
+   "summary": "OpenAI confirmed to Fortune that it will not reveal its first consumer device, designed with Jony Ive, in 2026, per Dawan Africa. It gave no reason. A court filing in a trademark dispute with the start-up Iyo says the device ships no earlier than February 2027. Sam Altman told Fortune: \"Please let us just surprise you.\"",
+   "status": "Confirmed · OpenAI (to Fortune, via Dawan Africa)",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Dawan Africa (citing Fortune)",
+     "url": "https://dawan.africa/news/openai-pushes-first-device-reveal-to-2027-keeps-details-secret",
+     "primary": true
+    }
+   ],
+   "added": "2026-12-13"
+  },
+  {
+   "date": "2026-12-12",
+   "dateLabel": "12 Dec 2026",
+   "phase": "market",
+   "title": "WSJ: OpenAI missed November targets in nearly every business; business sales ran 42% behind",
+   "summary": "OpenAI fell short of its revenue targets in nearly every part of its business in November after GPT-6.2 Astra was poorly received, the Wall Street Journal reported, per Investing.com and TechCrunch. Its business product was running 42% behind its internal quarterly target, and advertising nearly 20% behind. Total revenue grew 3% from October to November. Three big customers, GitHub, Jane Street and OpenRouter, spent 95% less on GPT-6.2 Astra about two weeks after launch than on the previous model at the same stage, about half the shortfall. Sam Altman said: \"Clearly, there was stuff people didn't like about 6.2.\" OpenAI released GPT-6.3 Astra on 11 December.",
+   "status": "Reported · Wall Street Journal",
+   "numbers": [
+    {
+     "k": "Business product vs target",
+     "v": "42% behind"
+    },
+    {
+     "k": "Revenue growth, Oct→Nov",
+     "v": "3%"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Investing.com",
+     "url": "https://www.investing.com/news/company-news/openai-misses-revenue-targets-as-new-ai-model-disappoints--wsj-5082961",
+     "primary": true
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+    }
+   ],
+   "differs": "TechCrunch says enterprise sales \"missed the revenue target by 42%\"; Investing.com says the business product was \"running 42% behind\" its quarterly target, a mid-quarter pace.",
+   "added": "2026-12-13"
   }
  ],
- "updated": "2026-12-12"
+ "updated": "2026-12-13"
 }

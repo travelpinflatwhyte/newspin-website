@@ -10,14 +10,14 @@
   "seoTitle": "Nipah virus Telangana 2026: timeline",
   "importance": 3,
   "tone": "hot",
-  "status": "No new cases; 5 deaths, 6 positive in all",
-  "big": "699",
-  "delta": "people under watch",
-  "deltaTone": "neutral",
-  "bigLabel": "People under watch in Telangana, per the state health bulletin of 11 December. Six people have tested positive, five of whom died; no new cases were reported on 11 December. Counts may change.",
-  "updated": "2026-12-12",
+  "status": "Seventh case confirmed; 5 deaths, 579 under watch",
+  "big": "7",
+  "delta": "▲ confirmed cases",
+  "deltaTone": "bad",
+  "bigLabel": "People who have tested positive for Nipah in Telangana, out of 307 tested, per the state bulletin of 12 December. Five confirmed patients have died. 579 contacts are under watch. Counts may change.",
+  "updated": "2026-12-13",
   "glance": {
-    "what": "Nipah virus has killed five people in Telangana, three in Jagtial district and two in neighbouring Karimnagar, one of them a nurse. Six people have tested positive out of 209 tested; one is being treated. No new cases were reported on 11 December. 699 people are under watch. Officials link the infections to palm toddy, which is banned for now in Jagtial and Karimnagar. A central outbreak team says the situation is \"under control\".",
+    "what": "Nipah virus has killed five people in Telangana, three in Jagtial district and two in neighbouring Karimnagar, one of them a nurse. Seven people have tested positive out of 307 tested; the seventh, confirmed on 12 December, is a contact of the nurse who was already in quarantine. 579 people are under watch. Officials link the infections to palm toddy, which is banned for now in Jagtial and Karimnagar. A central outbreak team says the situation is \"under control\".",
     "why": "Nipah kills 40% to 75% of people it infects, per WHO, and there is no vaccine or specific treatment. It spreads from fruit bats, often through raw palm sap, and can pass between people, so tracing contacts early is how outbreaks are stopped.",
     "next": "Test results for suspected cases; whether officials confirm how the nurse was infected; when the toddy ban is lifted."
   },
@@ -30,8 +30,8 @@
     },
     {
       "label": "Under watch",
-      "value": "699",
-      "note": "447 home quarantine, 252 isolation (11 Dec)"
+      "value": "579",
+      "note": "299 home quarantine, 280 isolation (12 Dec)"
     },
     {
       "label": "Death rate",
@@ -374,6 +374,37 @@
         }
       ],
       "added": "2026-12-12"
+    },
+    {
+      "date": "2026-12-12",
+      "dateLabel": "12 Dec 2026",
+      "phase": "data",
+      "title": "Seventh Nipah case confirmed, a contact already in quarantine",
+      "summary": "Telangana confirmed a seventh Nipah case on 12 December, in Karimnagar, per the state health bulletin reported by Telangana Today and Deccan Chronicle. The patient, a sanitation worker at a private hospital, is a contact of the nurse who died and had been in institutional quarantine since 8 December. Of 98 samples tested that day, one was positive. In all, 307 people have been tested and 7 have tested positive; there were no new deaths. 579 contacts are under watch, down from 699: 299 at home and 280 in hospital isolation. What it means: the new case was found among people already being watched, which is how contact tracing is meant to work.",
+      "status": "Official data · Telangana Director of Public Health (via Telangana Today, Deccan Chronicle)",
+      "numbers": [
+        {
+          "k": "Tested positive (total)",
+          "v": "7 of 307"
+        },
+        {
+          "k": "Under watch",
+          "v": "579"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Telangana Today",
+          "url": "https://telanganatoday.com/nipah-tally-rises-to-seven",
+          "primary": true
+        },
+        {
+          "name": "Deccan Chronicle",
+          "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-reports-seventh-nipah-case-in-karimnagar-2013334"
+        }
+      ],
+      "differs": "Deccan Chronicle counts 5 deaths among confirmed patients plus 2 other deaths with similar symptoms that were not confirmed as Nipah.",
+      "added": "2026-12-13"
     }
   ]
 }

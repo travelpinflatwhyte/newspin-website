@@ -10,12 +10,12 @@
   "dek": "New models, money, lawsuits and leadership changes at OpenAI, Anthropic, Google, Meta, Nvidia and others. The AI news worth knowing, updated with each refresh.",
   "seoTitle": "AI news this week: timeline of key developments",
   "importance": 4,
-  "status": "OpenAI releases GPT-6.3 Astra; Anthropic raises a risk rating",
+  "status": "WSJ: OpenAI misses November targets; GPT-6.3 Astra out",
   "tone": "live",
   "big": "5",
   "delta": "AI firms sued",
   "bigLabel": "Companies named in a lawsuit filed on 12 Nov that asks a court to freeze advanced AI development",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "glance": {
     "what": "In the past two weeks OpenAI, Google, Meta, Anthropic, Alibaba, Zhipu and Microsoft released new models. Nvidia forced out its founder, reported doubled sales, then brought Jensen Huang back, and the US blacklisted Megaspeed, the firm at the centre of the reports. Anthropic listed on Nasdaq, dipped below its IPO price, then rose to a record on 3 December. Nonprofits asked a court to freeze frontier AI, and California sued OpenAI over AI safety. Anthropic and OpenAI have both posted AI-made maths proofs that outside mathematicians have not yet checked. Axios reported that some staff at both firms doubt some unreleased models can be released safely; Dario Amodei called a related Axios claim about him \"absurd\". The FCC approved SpaceX's plan for up to a million AI computing satellites, and Reuters reported that US limits are delaying Chinese models. Amazon released its first open-weight model, Ergo, and the FT reported that OpenAI is struggling to raise $20 billion. On 2 December US security agencies urged a faster move to quantum-safe encryption after AI firms disclosed new findings. On 10 December Anthropic raised its rating of catastrophic misalignment risk, citing an unreleased model, and Time named Dario Amodei its Person of the Year; on 11 December OpenAI released GPT-6.3 Astra.",
     "why": "AI is now in phones, offices and government services. Who builds it, who pays for it and what rules apply decide what you can use, what it costs and how safe it is.",
@@ -1537,6 +1537,28 @@
       ],
       "link": "openai-2026",
       "added": "2026-12-12"
+    },
+    {
+      "date": "2026-12-12",
+      "dateLabel": "12 Dec 2026",
+      "phase": "market",
+      "title": "WSJ: OpenAI missed November sales targets after GPT-6.2 Astra disappointed",
+      "summary": "OpenAI fell short of its revenue targets in nearly every part of its business in November, the Wall Street Journal reported, with its business product running 42% behind its internal quarterly target, per Investing.com. Sam Altman said: \"Clearly, there was stuff people didn't like about 6.2.\" Separately, Anthropic co-founder Tom Brown pledged one Anthropic share, worth about $120 on Friday, to each of nearly 20 million US children, per Fortune.",
+      "status": "Reported · Wall Street Journal; Stated · Tom Brown",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Investing.com",
+          "url": "https://www.investing.com/news/company-news/openai-misses-revenue-targets-as-new-ai-model-disappoints--wsj-5082961",
+          "primary": true
+        },
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/12/11/dad-little-money-savings-anthropic-cofounder-tom-brown-stock-20-million-kids/"
+        }
+      ],
+      "link": "openai-2026",
+      "added": "2026-12-13"
     }
   ]
 }

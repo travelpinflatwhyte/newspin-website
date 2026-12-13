@@ -19,7 +19,7 @@
   "delta": "Knesset confidence vote, 10 Dec",
   "deltaTone": "neutral",
   "bigLabel": "The Knesset approved Eisenkot's government by 58 votes to 50 on 10 December, and he was sworn in as prime minister the same night (Times of Israel, Axios, Al Jazeera).",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "glance": {
     "what": "Gadi Eisenkot is a former chief of staff of Israel's military. He left Benny Gantz's National Unity party in 2025, launched his own party, Yashar, and came second to Netanyahu's Likud in the October 2026 election. On 10 December the Knesset approved his coalition government, ending Benjamin Netanyahu's time as prime minister.",
     "why": "Israel's prime minister shapes the wars and ceasefires in Gaza and the wider region, relations with the US and Iran, and oil and shipping routes through the Middle East. Eisenkot has said he will carry out Trump's Gaza plan and set up an inquiry into the 7 October 2023 attack.",
@@ -54,7 +54,13 @@
     "west-asia-oil"
   ],
   "next": "A state commission of inquiry into 7 October, promised for the government's first week; efforts to widen the coalition; Netanyahu's next moves as opposition leader.",
-  "upcoming": [],
+  "upcoming": [
+    {
+      "date": "2026-12-14",
+      "label": "14 Dec",
+      "text": "Cabinet expected to approve a state commission of inquiry into 7 October (Ynetnews, reported)"
+    }
+  ],
   "events": [
     {
       "date": "2023-12-01",
@@ -321,6 +327,32 @@
         }
       ],
       "added": "2026-12-12"
+    },
+    {
+      "date": "2026-12-12",
+      "dateLabel": "12 Dec 2026",
+      "phase": "leadership",
+      "title": "Cabinet expected to approve a 7 October state inquiry on Monday, Ynetnews reports",
+      "summary": "Israel's cabinet is expected on Monday 14 December to approve a state commission of inquiry into the 7 October 2023 attack, Ynetnews reported on 12 December. The draft, still under legal review, sets up a five-member commission under the 1968 Commissions of Inquiry Law, with the chair and members appointed by Supreme Court President Isaac Amit. It would look back to the end of the 2014 Gaza war, covering Gaza and Hamas policy, intelligence, the civilian emergency response and wartime decisions on war aims and hostages. It would get a one-time 25 million shekels and could issue an interim report within a year. Eisenkot was army chief from 2015 to 2019, and the commission would decide whether to call him to testify, the report says. The draft is based on a framework from Eisenkot's Yashar party. The decision is expected, not yet taken.",
+      "status": "Reported · Ynetnews",
+      "numbers": [
+        {
+          "k": "Commission members",
+          "v": "5"
+        },
+        {
+          "k": "Budget",
+          "v": "25 million shekels"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Ynetnews",
+          "url": "https://www.ynetnews.com/article/hksv00fsexe",
+          "primary": true
+        }
+      ],
+      "added": "2026-12-13"
     }
   ]
 }

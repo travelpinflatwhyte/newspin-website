@@ -1408,7 +1408,37 @@
         }
       ],
       "added": "2026-12-12"
+    },
+    {
+      "date": "2026-12-11",
+      "dateLabel": "11 Dec 2026",
+      "phase": "market",
+      "title": "Co-founder Tom Brown pledges one Anthropic share to each of nearly 20 million US children",
+      "summary": "Anthropic co-founder and chief compute officer Tom Brown said he and his wife will give one share from their own stake to every US child born from 2022 to 2026, nearly 20 million children, through the government's new Trump Accounts for children, per Fortune and the SF Standard. The SF Standard valued the gift at about $2.4 billion at Friday's share price of $119.76, about 8% of the shares Brown held after the IPO. The timing and method of the transfer were not given. Brown wrote: \"This is just the start of our giving, and we hope more leaders will join in.\"",
+      "status": "Stated · Tom Brown",
+      "numbers": [
+        {
+          "k": "Children",
+          "v": "nearly 20 million"
+        },
+        {
+          "k": "Value (SF Standard)",
+          "v": "≈ $2.4 billion"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/12/11/dad-little-money-savings-anthropic-cofounder-tom-brown-stock-20-million-kids/",
+          "primary": true
+        },
+        {
+          "name": "SF Standard",
+          "url": "https://sfstandard.com/2026/12/11/tom-brown-anthropic-shares-donate-kids-trump-accounts/"
+        }
+      ],
+      "added": "2026-12-13"
     }
   ],
-  "updated": "2026-12-12"
+  "updated": "2026-12-13"
 }

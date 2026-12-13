@@ -19,7 +19,7 @@
   "delta": "votes of 83",
   "deltaTone": "neutral",
   "bigLabel": "Votes for Ulrich Siegmund in the second round of the secret ballot on 8 December, two more than the 42 needed. The AfD holds 39 of the 83 seats, so at least five members of other parties backed him (Al Jazeera, RTÉ).",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "glance": {
     "what": "Saxony-Anhalt, an eastern German state of about 2.1 million people, now has a premier from the Alternative for Germany (AfD). The party won 43.8% in the 6 September state election but fell short of a majority of seats. On 8 December lawmakers elected AfD candidate Ulrich Siegmund, 36, in a second round of a secret ballot. A premier (minister-president) is roughly like a US state governor.",
     "why": "It is the first time a far-right party has led a German state government since World War II. Other parties had long refused to work with the AfD, a policy called the \"firewall\"; at least five lawmakers from other parties voted for Siegmund against their parties' orders. The state's domestic intelligence agency classifies the AfD's Saxony-Anhalt branch as right-wing extremist; the party rejects this. Nationally the AfD leads polls, at 28% per RTÉ.",
@@ -49,7 +49,13 @@
     }
   ],
   "forYou": "Nothing changes for people outside Saxony-Anhalt right away. German states run schools, culture and policing and carry out immigration rules; foreign and defence policy stay with the federal government in Berlin, where state governments have no say (deutschland.de).",
-  "upcoming": [],
+  "upcoming": [
+    {
+      "date": "2026-12-15",
+      "label": "15 Dec (possibly)",
+      "text": "State parliament may debate the AfD motion to end the broadcasting treaties (ZDF)"
+    }
+  ],
   "next": "State parliament debates the AfD motion to cancel the broadcasting treaties next week; how the government governs without a majority; the AfD's court challenge to its extremist classification.",
   "links": [],
   "events": [

@@ -16,12 +16,12 @@
   "dek": "How the world's largest rocket went from losing both stages on its first flight in 2023 to being caught by its launch tower after almost a day in space, and what comes next.",
   "seoTitle": "SpaceX Starship test flights timeline: Flight 1 to 15",
   "importance": 3,
-  "status": "First ship caught · Flight 16 next",
+  "status": "Flight 16 booster test-fired · launch NET 16 Dec",
   "tone": "hot",
   "big": "15",
   "delta": "test flights",
   "bigLabel": "Starship test flights since April 2023: 10 counted as successes and 5 as failures, as of 14 November 2026",
-  "updated": "2026-12-09",
+  "updated": "2026-12-13",
   "glance": {
     "what": "Starship is SpaceX's giant two-stage rocket: a Super Heavy booster and the Starship spacecraft on top, both meant to be reused. On Flight 15 the spacecraft was caught by the arms of its launch tower in Texas after about 22.5 hours in space, the first time a rocket's upper stage has been recovered this way. The booster's catch was called off and it came down in the Gulf of Mexico.",
     "why": "Reusing both stages, like an aircraft, could make launches much cheaper. Starship is central to SpaceX's next-generation Starlink satellites and to NASA's plan to land astronauts on the Moon.",
@@ -558,6 +558,27 @@
         }
       ],
       "added": "2026-12-09"
+    },
+    {
+      "date": "2026-12-12",
+      "dateLabel": "12 Dec 2026",
+      "phase": "tech",
+      "title": "Booster for Flight 16 completes a full-length engine test",
+      "summary": "SpaceX said it completed a \"full-duration static fire with Super Heavy Booster 23 in advance of Flight 16\". In a static fire the rocket's engines run while it is held down on the pad. The ship for the flight, Ship 43, did its static fires on 5 December. Air-traffic advisories point to a launch no earlier than 16 December; SpaceX has not confirmed a date.",
+      "status": "Confirmed · SpaceX (static fire); Reported (launch date)",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Starlust",
+          "url": "https://starlust.org/watch-spacex-completes-full-duration-static-fire-test-of-starships-booster-for-flight-16/",
+          "primary": true
+        },
+        {
+          "name": "Tesla North",
+          "url": "https://teslanorth.com/2026/12/12/spacex-starship-flight-16-booster-static-fire/"
+        }
+      ],
+      "added": "2026-12-13"
     }
   ]
 }

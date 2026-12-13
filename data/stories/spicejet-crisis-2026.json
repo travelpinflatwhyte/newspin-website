@@ -17,7 +17,7 @@
   "big": "Suspended",
   "delta": "BSE trading halted from 10 Dec",
   "bigLabel": "The BSE suspended trading in SpiceJet's shares from 10 December because its quarterly results were not filed on time (Business Standard, NewsBytes). The Securities Appellate Tribunal heard SpiceJet's appeal on 11 December and reserved its order (IANS).",
-  "updated": "2026-12-11",
+  "updated": "2026-12-13",
   "glance": {
     "what": "SpiceJet has paused all its scheduled flights and has extended the pause to 17 December, The Statesman and Live From A Lounge report; it had planned to restart on 11 December. It keeps flying charters. The BSE suspended trading in its shares from 10 December because its March and June quarter results have not been filed, and SpiceJet has appealed. The airline says it is in talks with investors; none of the up to ₹5,500 crore its board approved on 18 November has been raised. The DGCA had already capped it at 20 flights a day, down from 66.",
     "why": "Passengers face last-minute cancellations, long delays and slow refunds. The aviation minister said in September that the regulator was reviewing SpiceJet's operations and finances.",
@@ -69,7 +69,7 @@
       "text": "End of SpiceJet's extended pause on scheduled flights (reported, The Statesman)"
     }
   ],
-  "next": "The Securities Appellate Tribunal's order on the BSE suspension; whether scheduled flights restart after 17 December, as reported; whether SpiceJet files its pending results and appoints a new auditor; whether it raises fresh money.",
+  "next": "The Securities Appellate Tribunal's order on the BSE suspension; whether scheduled flights restart after 17 December; SEBI's reported review; whether SpiceJet files its pending results and raises fresh money.",
   "links": [
     "india-flying-winter-2026",
     "airfares-jet-fuel-2026"
@@ -1034,6 +1034,27 @@
         }
       ],
       "added": "2026-12-11"
+    },
+    {
+      "date": "2026-12-12",
+      "dateLabel": "12 Dec 2026",
+      "phase": "law",
+      "title": "Reuters: SEBI begins a preliminary review of SpiceJet's disclosures",
+      "summary": "India's market regulator SEBI has begun a preliminary review of SpiceJet's financial disclosures and how it used raised funds, Reuters reported, citing people familiar with the matter, per News Today. SpiceJet said it has received no notice. Its scheduled flights remain paused until 17 December, with charters continuing, per ANI and PTI. Civil Aviation Minister Ram Mohan Naidu said: \"we want to ensure that SpiceJet gets back on its feet and runs its operations,\" and that refunds must be paid.",
+      "status": "Reported · Reuters; Stated · Naidu",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "News Today (Reuters)",
+          "url": "https://newstodaynet.com/2026/12/12/sebi-examines-spicejets-financial-disclosures/",
+          "primary": true
+        },
+        {
+          "name": "Travel Trade Journal",
+          "url": "https://traveltradejournal.com/spicejet-extends-suspension-of-scheduled-flight-operations-until-december-17/"
+        }
+      ],
+      "added": "2026-12-13"
     }
   ],
   "deltaTone": "bad"

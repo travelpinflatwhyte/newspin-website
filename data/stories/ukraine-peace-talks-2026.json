@@ -19,7 +19,7 @@
   "big": "3,404",
   "delta": "prisoners to be swapped",
   "bigLabel": "Prisoners, 1,702 from each side, in the exchange Trump said was finalised on 11 December. Kremlin aide Ushakov said it is tentatively set for 15–16 December.",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "glance": {
     "what": "The US brokered three-way talks with Russia and Ukraine in Abu Dhabi in January and February 2026, then they stalled for nine months. They resumed on 10–11 November and agreed a large prisoner exchange, but not the main dispute: Russia wants all of Ukraine's Donbas region. In the week after, Ukraine struck the bridge linking Russia to occupied Crimea three times. On 20 November Russia hit three bridges in Kyiv; Ukraine said eight people were killed.",
     "why": "It is Europe's largest war since 1945. Its course affects energy and food prices, sanctions on Russia (including on the oil India buys) and European security.",
@@ -71,7 +71,7 @@
       "text": "Orthodox Christmas ceasefire agreed by Putin, per Trump"
     }
   ],
-  "next": "Whether the prisoner swap takes place on 15–16 December; whether a 24–26 December pause is agreed and the New Year and Orthodox Christmas truces hold; whether a date is set for a new round of talks.",
+  "next": "Whether the prisoner swap takes place on 15–16 December; whether a 24–26 December pause is agreed and the New Year and Orthodox Christmas truces hold; whether Trump accepts Zelenskyy's invitation to visit Ukraine.",
   "links": [
     "russian-oil",
     "russia-nato-eastern-flank"
@@ -1132,6 +1132,33 @@
         }
       ],
       "added": "2026-12-12"
+    },
+    {
+      "date": "2026-12-12",
+      "dateLabel": "12 Dec 2026",
+      "phase": "world",
+      "title": "Zelenskyy invites Trump to Ukraine again and backs the holiday truces",
+      "summary": "On Saturday 12 December Zelenskyy said he had again invited Trump to visit Ukraine so he can \"see and hear for himself what Ukrainians really think\", per AP. Trump has not visited Ukraine in either term. Zelenskyy said he spoke with Trump for more than 50 minutes on 11 December, that Ukraine will support the truces of 31 December–2 January and 6–8 January, and that a 24–26 December pause is also being discussed. He said the truce shows \"how much can happen when America wants it.\" Kremlin aide Yuri Ushakov said the exchanged prisoners, 1,702 from each side, would return home on 15–16 December. What it means: if the swap goes ahead it will be the largest of the war, Zelenskyy said.",
+      "status": "Stated · Zelenskyy; Kremlin (Ushakov)",
+      "numbers": [
+        {
+          "k": "Prisoners to be swapped",
+          "v": "3,404 (1,702 each side)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AP (via KSAT)",
+          "url": "https://www.ksat.com/news/world/2026/12/12/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set/",
+          "primary": true
+        },
+        {
+          "name": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/92758"
+        }
+      ],
+      "differs": "Trump presented the truces and swap as Putin agreeing to them; Ushakov says Putin proposed them and Trump \"supported our proposal at once\". Kyiv Post says it could not independently verify the numbers.",
+      "added": "2026-12-13"
     }
   ]
 }

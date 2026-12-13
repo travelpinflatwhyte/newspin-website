@@ -1,0 +1,379 @@
+{
+ "slug": "demis-hassabis-2026",
+ "short": "Demis Hassabis",
+ "category": "People",
+ "regions": [
+  "World"
+ ],
+ "people": [
+  "Demis Hassabis"
+ ],
+ "companies": [
+  "Google",
+  "Isomorphic Labs"
+ ],
+ "title": "Demis Hassabis in 2026: leaving the DeepMind CEO job, Isomorphic's $5 billion raise, and shorter AGI timelines",
+ "dek": "The Nobel-winning DeepMind co-founder stepped down as its chief executive in August, became its chair, and now spends more time on his AI drug company.",
+ "seoTitle": "Demis Hassabis in 2026: timeline",
+ "importance": 3,
+ "status": "Google DeepMind chair and Alphabet chief scientist since 5 Aug · Isomorphic Labs CEO",
+ "tone": "quiet",
+ "big": "$5 bn",
+ "delta": "Isomorphic raise, 17 Nov",
+ "deltaTone": "neutral",
+ "bigLabel": "Money raised by Isomorphic Labs, the AI drug-discovery company Hassabis founded and runs, in November 2026 (Tech.eu, TNW). It had raised $2.1 billion in May.",
+ "updated": "2026-12-13",
+ "glance": {
+  "what": "Demis Hassabis co-founded DeepMind in 2010; Google bought it in 2014. He shared the 2024 Nobel Prize in Chemistry for AlphaFold. On 5 August 2026 he stepped down as Google DeepMind's chief executive and became its chair and Alphabet's chief scientist. He also runs Isomorphic Labs, which raised $2.1 billion in May and $5 billion in November.",
+  "why": "Hassabis is one of the most closely followed voices on when AI will match human abilities, and on how to keep it safe. His estimates have moved closer through the year, from \"five to 10 years\" at Davos to \"I'm updating nearer and nearer\" in October. Isomorphic Labs is testing whether AI can speed up the discovery of new medicines.",
+  "next": "Whether Isomorphic Labs starts its first human clinical trials, a goal Hassabis set for the end of 2026; executives declined in October to say whether it will be met."
+ },
+ "keyNumbers": [
+  {
+   "label": "Isomorphic raise, Nov",
+   "value": "$5bn",
+   "note": "Series C (Tech.eu)",
+   "hot": true
+  },
+  {
+   "label": "Isomorphic raise, May",
+   "value": "$2.1bn",
+   "note": "Series B (Isomorphic)"
+  },
+  {
+   "label": "Nobel Prize",
+   "value": "2024",
+   "note": "Chemistry, for AlphaFold"
+  },
+  {
+   "label": "DeepMind co-founded",
+   "value": "2010",
+   "note": "bought by Google in 2014"
+  }
+ ],
+ "forYou": "Hassabis's company Isomorphic Labs is trying to use AI to find new medicines faster; if it works, it could change how quickly new drugs reach patients. Google DeepMind, which he now chairs, builds Google's Gemini AI models.",
+ "links": [
+  "google-gemini-2026",
+  "sundar-pichai-2026",
+  "dario-amodei-2026",
+  "ai-this-week"
+ ],
+ "next": "Isomorphic Labs' first human clinical trials, targeted for the end of 2026.",
+ "upcoming": [],
+ "events": [
+  {
+   "date": "2010-01-01",
+   "dateLabel": "2010",
+   "phase": "life",
+   "title": "Co-founds DeepMind in London",
+   "summary": "Hassabis co-founded the AI research company DeepMind in London in 2010 with Shane Legg and Mustafa Suleyman, per TechCrunch.",
+   "status": "Confirmed",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2024/03/29/google-deepmind-ceo-demis-hassabis-gets-uk-knighthood-for-services-to-artificial-intelligence",
+     "primary": true
+    }
+   ],
+   "added": "2026-12-13"
+  },
+  {
+   "date": "2014-01-26",
+   "dateLabel": "26 Jan 2014",
+   "phase": "market",
+   "title": "Google buys DeepMind",
+   "summary": "Google agreed to buy DeepMind. The price was not disclosed.",
+   "status": "Confirmed",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2014/01/26/google-deepmind/",
+     "primary": true
+    }
+   ],
+   "differs": "Reports at the time differed on the price: Re/code reported $400 million and The Information more than $500 million, per TechCrunch.",
+   "added": "2026-12-13"
+  },
+  {
+   "date": "2024-03-29",
+   "dateLabel": "29 Mar 2024",
+   "phase": "life",
+   "title": "Knighted for services to artificial intelligence",
+   "summary": "Hassabis was knighted in the UK \"for services to artificial intelligence\", per TechCrunch. He had been made a CBE in 2017.",
+   "status": "Confirmed",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2024/03/29/google-deepmind-ceo-demis-hassabis-gets-uk-knighthood-for-services-to-artificial-intelligence",
+     "primary": true
+    }
+   ],
+   "added": "2026-12-13"
+  },
+  {
+   "date": "2024-10-09",
+   "dateLabel": "9 Oct 2024",
+   "phase": "life",
+   "title": "Shares the Nobel Prize in Chemistry for AlphaFold",
+   "summary": "Hassabis and John Jumper of Google DeepMind shared half of the 2024 Nobel Prize in Chemistry for AlphaFold, an AI system that predicts the 3D shapes of proteins; David Baker received the other half, per TechCrunch. Knowing a protein's shape helps scientists design medicines.",
+   "status": "Confirmed · Nobel committee (via TechCrunch)",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2024/10/09/deepminds-demis-hassabis-and-john-jumper-scoop-nobel-prize-in-chemistry-for-alphafold",
+     "primary": true
+    }
+   ],
+   "key": true,
+   "added": "2026-12-13"
+  },
+  {
+   "date": "2025-12-04",
+   "dateLabel": "4 Dec 2025",
+   "phase": "world",
+   "title": "Says AGI is 'on the horizon'",
+   "summary": "At Axios' AI+ summit in San Francisco, Hassabis said: \"AGI, probably the most transformative moment in human history, is on the horizon.\" AGI, artificial general intelligence, means AI that can do most mental tasks as well as people. He said his Nobel Prize had helped people take his message more seriously.",
+   "status": "Stated · Hassabis (via Axios)",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2025/12/05/ai-deepmind-gemini-agi",
+     "primary": true
+    }
+   ],
+   "added": "2026-12-13"
+  },
+  {
+   "date": "2026-01-20",
+   "dateLabel": "20 Jan 2026",
+   "phase": "market",
+   "title": "At Davos, says Isomorphic Labs expects its first clinical trials by end-2026",
+   "summary": "At the World Economic Forum in Davos, Hassabis said Isomorphic Labs, the AI drug-discovery company he founded and runs, \"expects to have its first clinical trials by the end of 2026\", per Reuters (via Investing.com). Reuters said he had earlier pointed to trials by the end of 2025.",
+   "status": "Stated · Hassabis (via Reuters)",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Investing.com (Reuters)",
+     "url": "https://www.investing.com/news/stock-market-news/googlebacked-ai-drug-discovery-startup-isomorphic-labs-delays-clinical-trial-timeline-4456134",
+     "primary": true
+    }
+   ],
+   "added": "2026-12-13"
+  },
+  {
+   "date": "2026-01-23",
+   "dateLabel": "Jan 2026",
+   "phase": "world",
+   "title": "Tells Davos AGI may need 'one or two more breakthroughs'",
+   "summary": "In a Davos session with Anthropic's Dario Amodei, Hassabis said today's systems are \"nowhere near\" human-level AGI and \"maybe we need one or two more breakthroughs before we'll get to AGI\", per Fortune. He called safety \"a very tractable problem if we have the time and space\" and said international minimum safety standards are \"vitally needed\". On jobs he said \"some jobs will get disrupted\" but new, \"more meaningful\" ones would be created.",
+   "status": "Stated · Hassabis (via Fortune, WEF)",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/01/23/deepmind-demis-hassabis-anthropic-dario-amodei-yann-lecun-ai-davos/",
+     "primary": true
+    },
+    {
+     "name": "World Economic Forum",
+     "url": "https://www.weforum.org/podcasts/radio-davos/ai-agi-dario-amodei-demis-hassabis"
+    }
+   ],
+   "link": "dario-amodei-2026",
+   "added": "2026-12-13"
+  },
+  {
+   "date": "2026-02-18",
+   "dateLabel": "18 Feb 2026",
+   "phase": "world",
+   "title": "At India's AI Impact Summit, puts AGI 'five to eight years' away",
+   "summary": "At the India AI Impact Summit in New Delhi, Hassabis said AGI could come \"maybe in the next five to eight years\", per Business Today and IANS. He called the coming decade a \"golden era for scientific discovery\" and said today's systems are \"jagged intelligences\" that cannot yet make long-term plans, per The Tribune (ANI). He congratulated \"Prime Minister Modi and the Indian government on convening such an impressive summit.\"",
+   "status": "Stated · Hassabis",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Business Today",
+     "url": "https://www.businesstoday.in/technology/news/story/india-ai-impact-summit-2026-google-deepmind-ceo-demis-hassabis-predicts-artificial-general-intelligence-within-8-yrs-516653-2026-02-18",
+     "primary": true
+    },
+    {
+     "name": "IANS",
+     "url": "https://ianslive.in/artificial-general-intelligence-on-the-horizon-india-summit-a-key-forum-google-deepmind-ceo--20260218095440"
+    },
+    {
+     "name": "The Tribune (ANI)",
+     "url": "https://www.tribuneindia.com/news/world/todays-ai-cannot-make-long-term-coherent-plans-says-deepmind-ceo-demis-hassabis/"
+    }
+   ],
+   "added": "2026-12-13"
+  },
+  {
+   "date": "2026-05-12",
+   "dateLabel": "12 May 2026",
+   "phase": "market",
+   "title": "Isomorphic Labs raises $2.1 billion",
+   "summary": "Isomorphic Labs raised $2.1 billion in a funding round led by Thrive Capital, with Alphabet, GV, MGX, Temasek, CapitalG and the UK Sovereign AI Fund, the company said. Hassabis said: \"Now that we have shown our approach is fundamentally sound, our focus is on scaling our technology to its full potential.\"",
+   "status": "Confirmed · Isomorphic Labs",
+   "numbers": [
+    {
+     "k": "Raised",
+     "v": "$2.1 billion"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Isomorphic Labs",
+     "url": "https://www.isomorphiclabs.com/press/isomorphic-labs-funding",
+     "primary": true
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://bloomberg.com/news/articles/2026-05-12/deepmind-spinout-isomorphic-labs-raises-2-1-billion-to-design-drugs-with-ai"
+    }
+   ],
+   "added": "2026-12-13"
+  },
+  {
+   "date": "2026-05-19",
+   "dateLabel": "19 May 2026",
+   "phase": "leadership",
+   "title": "Closes Google's I/O keynote: 'We're at the foothills of the singularity'",
+   "summary": "Hassabis closed the opening keynote of Google I/O, Google's developer conference, the first time since 2019 that Sundar Pichai did not close it, per Seoul Economic Daily. He said: \"We're at the foothills of the singularity,\" per Semafor, and that AGI \"will be the most profound and impactful technology ever invented\".",
+   "status": "Stated · Hassabis (via Semafor, Seoul Economic Daily)",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Semafor",
+     "url": "https://semafor.com/article/05/20/2026/google-exec-demis-hassabis-predicts-were-at-the-foothills-of-the-singularity",
+     "primary": true
+    },
+    {
+     "name": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/international/2026/05/27/alphagos-father-closes-google-io-signaling-ai-power-shift"
+    }
+   ],
+   "link": "google-gemini-2026",
+   "added": "2026-12-13"
+  },
+  {
+   "date": "2026-08-05",
+   "dateLabel": "5 Aug 2026",
+   "phase": "leadership",
+   "title": "Steps down as Google DeepMind CEO; becomes its chair and Alphabet's chief scientist",
+   "summary": "Google said Hassabis would step down as chief executive of Google DeepMind and become its chair and Alphabet's chief scientist, per Fortune and Axios. Koray Kavukcuoglu, DeepMind's chief technology officer, now runs the lab day to day as a senior vice-president reporting to Sundar Pichai. Hassabis said he would spend more time at Isomorphic Labs. He said: \"I've been working towards AGI my whole life and now, like many of you, I feel it is close at hand.\"",
+   "status": "Confirmed · Google (via Fortune, Axios)",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/08/05/demis-hassabis-steps-down-google-deepmind-ai-shakeup/",
+     "primary": true
+    },
+    {
+     "name": "Axios",
+     "url": "https://axios.com/2026/08/05/google-deepmind-demis-hassabis-ai"
+    }
+   ],
+   "differs": "People Matters described Kavukcuoglu as DeepMind's new \"CEO\"; Fortune and Axios say senior vice-president.",
+   "key": true,
+   "link": "sundar-pichai-2026",
+   "added": "2026-12-13"
+  },
+  {
+   "date": "2026-10-14",
+   "dateLabel": "14 Oct 2026",
+   "phase": "world",
+   "title": "Calls AI-agent hacks 'early warning shots'",
+   "summary": "At an AI summit in Dublin, Hassabis said recent hacks involving AI agents \"are early warning shots for us that systems aren't that powerful yet\", but that they could become serious \"looking into next year and the next couple years if we don't do more work as an industry\", per Reuters. He suggested a certification process for AI systems \"proportionate with the risks\".",
+   "status": "Stated · Hassabis (via Reuters)",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "The Star (Reuters)",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/10/14/google-deepmind039s-hassabis-calls-ai-hacks-039early-warning-shots039",
+     "primary": true
+    },
+    {
+     "name": "GMA News (Reuters)",
+     "url": "https://www.gmanetwork.com/news/scitech/technology/1005925/google-deepmind-s-hassabis-calls-ai-hacks-early-warning-shots/story/"
+    }
+   ],
+   "added": "2026-12-13"
+  },
+  {
+   "date": "2026-10-21",
+   "dateLabel": "21 Oct 2026",
+   "phase": "world",
+   "title": "Tells WSJ Magazine he is 'updating nearer' on when AGI arrives",
+   "summary": "In a WSJ Magazine interview, Hassabis said of AGI: \"It's soon,\" and \"I'm updating nearer and nearer,\" per Yahoo Tech and Tech Times. The reporters summarised his view as about two to three years away; those are their words, not his.",
+   "status": "Stated · Hassabis (via WSJ Magazine)",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Yahoo Tech",
+     "url": "https://tech.yahoo.com/ai/gemini/articles/google-deepminds-demis-hassabis-predicts-145225960.html",
+     "primary": true
+    },
+    {
+     "name": "Tech Times",
+     "url": "https://www.techtimes.com/articles/329362/20261022/hassabis-cuts-agi-window-two-three-years-while-safety-isnt-ready.htm"
+    }
+   ],
+   "added": "2026-12-13"
+  },
+  {
+   "date": "2026-11-17",
+   "dateLabel": "17 Nov 2026",
+   "phase": "market",
+   "title": "Isomorphic Labs raises $5 billion as it heads towards clinical trials",
+   "summary": "Isomorphic Labs raised $5 billion in a round co-led by Greenoaks and Sequoia, with Andreessen Horowitz, Thrive, Alphabet and others, per Tech.eu and TNW. It did not give a valuation. Hassabis said the money is for \"driving our first therapeutic programs towards clinical trials\". Executives had declined in October to say whether the end-2026 goal for human trials would be met, per the Boston Globe (STAT).",
+   "status": "Confirmed · Isomorphic Labs (via Tech.eu, TNW)",
+   "numbers": [
+    {
+     "k": "Raised",
+     "v": "$5 billion"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Tech.eu",
+     "url": "https://tech.eu/2026/11/17/sequoia-and-greenoaks-lead-massive-5bn-series-c-funding-round-in-isomorphic-labs/",
+     "primary": true
+    },
+    {
+     "name": "TNW",
+     "url": "https://thenextweb.com/news/isomorphic-labs-5bn-series-c-sequoia-greenoaks"
+    },
+    {
+     "name": "Boston Globe (STAT)",
+     "url": "https://www.bostonglobe.com/2026/10/21/business/isomorphic-labs-drugmaking/"
+    }
+   ],
+   "key": true,
+   "differs": "TNW says Bloomberg earlier reported a valuation of about $50 billion; the company has not disclosed one.",
+   "added": "2026-12-13"
+  },
+  {
+   "date": "2026-12-03",
+   "dateLabel": "3 Dec 2026",
+   "phase": "world",
+   "title": "At MIT, says AI went commercial 'a bit quicker than we anticipated'",
+   "summary": "In a conversation at MIT, Hassabis said: \"AI became a commercial technology a bit quicker than we anticipated, with both the positives and negatives of that.\" He said \"we are on the cusp of a new golden age of scientific discovery\", and that the race between labs and countries does not help careful science, per MIT News.",
+   "status": "Stated · Hassabis (via MIT News)",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "MIT News",
+     "url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+     "primary": true
+    }
+   ],
+   "added": "2026-12-13"
+  }
+ ]
+}

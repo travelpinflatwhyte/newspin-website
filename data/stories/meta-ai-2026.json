@@ -16,7 +16,7 @@
  "dek": "After Llama 4 disappointed, Meta spent billions on a new superintelligence lab, dropped the Llama name and shipped the Muse models.",
  "seoTitle": "Meta AI timeline 2025–2026: Llama 4 to Muse",
  "importance": 3,
- "status": "Releases Muse Ember 1.1, a cheaper worker model",
+ "status": "Publishes a personal-agent test; best model passes 27.6%",
  "tone": "live",
  "big": "6",
  "delta": "releases in 6 months",
@@ -434,7 +434,37 @@
    ],
    "differs": "Meta's blog is dated 7 December; SiliconANGLE reports the announcement on 8 December.",
    "added": "2026-12-10"
+  },
+  {
+   "date": "2026-12-11",
+   "dateLabel": "11 Dec 2026",
+   "phase": "ai",
+   "title": "Meta publishes a test of personal AI agents; its best model passes about one run in four",
+   "summary": "Meta Superintelligence Labs published PSIVal, a test of how AI agents handle personal tasks over simulated weeks or months. In the first version, with 37 scenarios run five times each, Muse Wonder Full passed 27.6% of runs at about $23 a run, and the cheaper Muse Ember 1.1 passed 10.9% at $0.25 a run. Meta said its strongest model \"barely passes one run in four\" and that the scores do not show real-world safety or reliability.",
+   "status": "Stated · Meta",
+   "numbers": [
+    {
+     "k": "Muse Wonder Full pass rate",
+     "v": "27.6%"
+    },
+    {
+     "k": "Muse Ember 1.1 pass rate",
+     "v": "10.9%"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Meta AI research blog",
+     "url": "https://research.meta.ai/blog/psival",
+     "primary": true
+    },
+    {
+     "name": "Venture Atlas",
+     "url": "https://ventureatlas.org/news/2026-12-11-meta-psival"
+    }
+   ],
+   "added": "2026-12-13"
   }
  ],
- "updated": "2026-12-10"
+ "updated": "2026-12-13"
 }

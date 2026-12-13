@@ -22,7 +22,7 @@
  "big": "−5.5%",
  "delta": "Nvidia shares, 10 Dec",
  "bigLabel": "Nvidia's share move on 10 December, the day of Huang's classified hearing, as the whole US market fell about 3% (AP, The Motley Fool)",
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "glance": {
   "what": "Nvidia's board unanimously reinstated Jensen Huang as CEO on 23 November, 11 days after he resigned. He left after The New York Times reported that US intelligence found he had a close relationship with a Megaspeed executive they concluded was working for Beijing, and a second relationship, with a senior Nvidia executive, was reported. Since then California's attorney general has subpoenaed Nvidia, Reuters and the Times have reported an SEC inquiry into its accounting, and the US has put Megaspeed and six other companies on its trade blacklist. Reuters reported on 25 November that the Justice Department never opened a formal investigation into Huang himself. The Washington Post reported that Pentagon leaders discussed using a wartime law as leverage on Nvidia's board; the Pentagon denies it. On 27 November Bloomberg reported that Nvidia Blackwell servers had turned up at a Shanghai data centre linked to Megaspeed; how they got there is not clear. On 1 December Huang told two House committees under oath that he did not believe he had passed on secrets, and Semafor reported that Trump is considering a government stake in Nvidia. Lawmakers said on 2 December that Huang had acknowledged chips were smuggled into China. On 3 December Huang apologised to the Senate Banking Committee, said computers with Nvidia chips are being smuggled into China, and faced doubts from senators of both parties. On 9 December Nvidia filed its late quarterly report on the last day allowed. It disclosed eight shareholder lawsuits, said its financial controls were not effective, and cut Huang's base salary to $1.",
   "why": "Nvidia makes the chips behind most of the world's AI and is one of the most valuable companies on earth. The board says senior US officials told it Huang's return poses no national security risk, but it has not named them, and several investigations are still open.",
@@ -62,9 +62,14 @@
    "date": "2026-12-17",
    "label": "17 Dec",
    "text": "Commerce Secretary Lutnick at a public Senate Banking Committee hearing (per CBS News)"
+  },
+  {
+   "date": "2026-12-23",
+   "label": "23 Dec",
+   "text": "Reply asked of the SEC by Rep. Waters"
   }
  ],
- "next": "Lutnick's Senate Banking hearing on 17 December; possible subpoenas for board members; the board's own investigation and the eight lawsuits.",
+ "next": "Lutnick's Senate Banking hearing on 17 December; the SEC's reply to Rep. Waters, asked for by 23 December; possible subpoenas for board members; the board's own investigation and the eight lawsuits.",
  "links": [
   "india-us-trade-deal",
   "apple-story"
@@ -1802,10 +1807,31 @@
     }
    ],
    "added": "2026-12-11"
+  },
+  {
+   "date": "2026-12-11",
+   "dateLabel": "11 Dec 2026",
+   "phase": "law",
+   "title": "Maxine Waters asks the SEC to investigate Huang's reinstatement and the White House's role",
+   "summary": "Rep. Maxine Waters, the top Democrat on the House Financial Services Committee, wrote to SEC Chairman Paul Atkins asking for an immediate investigation into Nvidia's reinstatement of Jensen Huang and whether Nvidia broke securities laws. She also asked for a probe of possible insider trading by federal officials and their associates, and for disclosure of any assurances the White House gave about enforcement. She said there is \"no reason to pause, narrow, or close the Commission's investigation\" and asked for a written reply by 23 December. Nvidia's quarterly filing of 9 December says it received assurances \"through outside legal counsel\" from senior White House staff that the government had no evidence Huang broke any laws, per 24/7 Wall St. The SEC has not said it is investigating.",
+   "status": "Stated · Waters (a request, not a finding)",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "House Financial Services Committee Democrats",
+     "url": "https://democrats-financialservices.house.gov/news/documentsingle.aspx?DocumentID=415518",
+     "primary": true
+    },
+    {
+     "name": "24/7 Wall St",
+     "url": "https://247wallst.com/investing/2026/12/12/nvidia-stock-faces-a-new-headache-from-washington-over-jensen-huang/"
+    }
+   ],
+   "added": "2026-12-13"
   }
  ],
- "heroTitle": "Huang testifies in a classified hearing; the committee chair says he is disappointed",
- "heroDek": "Jensen Huang answered House Intelligence Committee questions in secret on 10 December; no transcript will be released. Nvidia shares fell 5.5% on a day the whole market fell. Commerce Secretary Lutnick faces senators on 17 December.",
- "heroAsOf": "2026-12-11",
+ "heroTitle": "Waters asks the SEC to investigate Huang's return, as Lutnick's Senate hearing nears",
+ "heroDek": "Huang has testified in secret to the House Intelligence Committee. A senior Democrat now wants the SEC to look at his reinstatement and the White House's assurances.",
+ "heroAsOf": "2026-12-13",
  "deltaTone": "neutral"
 }

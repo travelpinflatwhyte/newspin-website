@@ -13,16 +13,16 @@
  "dek": "The results so far, the races still being counted, and what changes when the new Congress meets in January.",
  "seoTitle": "US midterm elections 2026: results timeline",
  "importance": 4,
- "status": "Minnesota recount result certified; Louisiana runoffs on 12 Dec",
+ "status": "Louisiana runoffs decided; certification under way",
  "tone": "live",
  "big": "255",
  "delta": "House seats, Democrats",
  "bigLabel": "Democratic House seats won in AP's count as of 13 Nov, 1:16 pm IST, against 169 for Republicans. Counts may change.",
- "updated": "2026-12-10",
+ "updated": "2026-12-13",
  "glance": {
   "what": "Americans voted on 3 November for all 435 House seats and 35 Senate seats. As of 13 November, AP's count shows Democrats with 255 House seats won and Republicans with 169, and 55 Senate seats for Democrats (including 2 who caucus with them) against 44 for Republicans.",
   "why": "Congress writes US spending and trade laws and confirms judges and officials, so the result shapes the last two years of President Trump's term, including tariff fights that matter to Indian exporters.",
-  "next": "All Senate races have been called by AP, and Senate Democrats kept Chuck Schumer as their leader on 1 December. Minnesota's State Canvassing Board certified Democrat Jake Johnson's win in the state's 1st district on 8 December after a hand recount. Two Louisiana House seats go to runoffs on 12 December. The new Congress is due to meet in early January 2027."
+  "next": "All Senate races have been called by AP, and Senate Democrats kept Chuck Schumer as their leader on 1 December. Minnesota certified Democrat Jake Johnson's win in the 1st district on 8 December after a hand recount. On 12 December Republicans Gabe Firment and Blake Miguez won Louisiana's two House runoffs, the last undecided House races, per AP. The seat totals above are AP's count of 13 November and do not include these results. The new Congress is due to meet in early January 2027."
  },
  "keyNumbers": [
   {
@@ -50,17 +50,12 @@
  "forYou": "For India, the result matters most through trade: tariffs, the unsigned India–US deal and sanctions on Russian oil all pass through Washington. Commerce ministry sources say the result will not affect the interim trade deal.",
  "upcoming": [
   {
-   "date": "2026-12-12",
-   "label": "12 Dec",
-   "text": "Runoffs in Louisiana's 5th and 6th House districts (date per Yahoo News)"
-  },
-  {
    "date": "2027-01-03",
    "label": "Early Jan 2027",
    "text": "New Congress meets"
   }
  ],
- "next": "Louisiana runoffs on 12 December; state certification; the new Congress meets in January.",
+ "next": "State certification of results; the new Congress meets in early January.",
  "links": [
   "india-us-trade-deal",
   "russian-oil"
@@ -402,6 +397,32 @@
     }
    ],
    "added": "2026-12-09"
+  },
+  {
+   "date": "2026-12-12",
+   "dateLabel": "12 Dec 2026",
+   "phase": "world",
+   "title": "Republicans Firment and Miguez win Louisiana's House runoffs, the last House races of the midterms",
+   "summary": "Republican state Rep. Gabe Firment won the runoff in Louisiana's 5th district against Democrat Pat Moore, and Republican state Sen. Blake Miguez won the 6th district against Democrat Chauna Banks, the Associated Press projected on 12 December, per ABC News and AP. Firment replaces Julia Letlow, a Republican elected to the Senate. Miguez replaces Democrat Cleo Fields, who did not run; Republicans redrew the 6th district in May after a Supreme Court ruling, so that seat changes party, AP reported. These were the last undecided House contests of the 2026 midterms. Trump wrote: \"So proud of them — They will be fantastic new Members of Congress!\" Results become final when the state certifies them.",
+   "status": "Confirmed · AP projection (via ABC News, AP)",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "AP (via WRAL)",
+     "url": "https://www.wral.com/news/ap/b9fba-louisiana-decides-final-2-midterm-house-seats-in-saturday-runoffs/",
+     "primary": true
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Politics/republicans-win-2-runoffs-louisiana-final-2026-house/story?id=138880603"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/louisiana-house-runoffs-republicans-win-midterm-seats/"
+    }
+   ],
+   "differs": "Vote shares differ between early unofficial counts: the Louisiana Illuminator had Firment at about 58% and Miguez at about 56%; The Center Square, with 67–78% of precincts in, had both at 57%. Newspin leaves the shares out until the count is final.",
+   "added": "2026-12-13"
   }
  ]
 }

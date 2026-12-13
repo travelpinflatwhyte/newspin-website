@@ -13,16 +13,16 @@
   "dek": "A tariff cut was announced with fanfare. Nine months later, courts, new duties and a sanctions law have kept it in limbo.",
   "seoTitle": "India–US trade deal 2026: tariffs timeline",
   "importance": 4,
-  "status": "Rubio: no deal announcement set for G20",
+  "status": "Trump to meet Modi at G20; deal 'going fine'",
   "tone": "hot",
   "big": "10%",
   "delta": "deal unsigned",
   "bigLabel": "US duty on most Indian goods since 24 Jul",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "glance": {
     "what": "The US and India announced a deal in February to cut US tariffs on Indian goods to 18% from 50%. On 18 November India's Commerce Secretary said the deal is \"more or less finalised\" but cannot be signed until the US sets its new tariff structure.",
     "why": "US tariffs decide how competitive Indian exports like textiles, gems, engineering goods and pharma are in India’s biggest export market.",
-    "next": "Piyush Goyal said on 8 December the deal is likely to be concluded \"in the coming days\". On 9 December US Secretary of State Marco Rubio said the US is \"not scheduled to announce a trade deal with India\" at the G20 summit in Miami on 14–15 December, and the remaining obstacles need \"a few more weeks of attention\". The US has proposed a tariff of up to 25% on Indian goods, cut to 17% with a trade deal; comments are due by 5 January."
+    "next": "Trump said on 12 December he will meet Modi at the G20 summit in Miami on 14–15 December and that the trade deal \"is going fine\". Piyush Goyal said on 13 December consensus is \"on the verge of being reached on almost all issues\". Rubio had said on 9 December no announcement is scheduled; a US official said on 12 December there is a \"good chance\" of announcing \"substantial completion\". The US has proposed a tariff of up to 25% on Indian goods, cut to 17% with a trade deal; comments are due by 5 January."
   },
   "keyNumbers": [
     {
@@ -57,7 +57,7 @@
     {
       "date": "2026-12-14",
       "label": "14–15 Dec",
-      "text": "G20 summit in Miami; Rubio said on 9 Dec no India deal announcement is scheduled there"
+      "text": "G20 summit in Miami; Trump says he will meet Modi there (no time given)"
     },
     {
       "date": "2027-01-05",
@@ -65,7 +65,7 @@
       "text": "Comments due on the proposed US tariff"
     }
   ],
-  "next": "Rubio says the remaining issues need \"a few more weeks\"; the G20 summit on 14–15 December; comments on the proposed 25% US tariff by 5 January.",
+  "next": "Trump–Modi meeting at the G20 summit on 14–15 December, and whether \"substantial completion\" of the deal is announced; comments on the proposed 25% US tariff by 5 January.",
   "links": [
     "us-tariffs-2026",
     "russian-oil",
@@ -545,6 +545,32 @@
         }
       ],
       "added": "2026-12-12"
+    },
+    {
+      "date": "2026-12-13",
+      "dateLabel": "13 Dec 2026",
+      "phase": "trade",
+      "title": "Trump says he will meet Modi at the G20; Goyal says consensus is close on almost all issues",
+      "summary": "Asked on 12 December whether he would hold a bilateral meeting with Prime Minister Modi at the G20 summit, Trump said: \"Yes, I will ... and the trade deal is going fine with India,\" per Jagran. No time was given. On 13 December Commerce Minister Piyush Goyal told ANI in Ottawa that \"consensus is on the verge of being reached on almost all issues\", adding: \"Now let us see what happens; we are heading there.\" A US official said on 12 December there is a \"good chance\" of announcing \"substantial completion\" of the deal at the summit, per Reuters. On 9 December Secretary of State Marco Rubio had said no announcement was scheduled.",
+      "status": "Stated · Trump; Goyal; US official",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "The Tribune (ANI)",
+          "url": "https://www.tribuneindia.com/news/usa-news/consensus-on-verge-of-being-reached-on-almost-all-issues-piyush-goyal-on-india-us-trade-deal",
+          "primary": true
+        },
+        {
+          "name": "Jagran English",
+          "url": "https://www.thedailyjagran.com/world/news/donald-trump-bilateral-meeting-with-pm-modi-at-g20-summit-says-india-us-trade-deal-talks-going-fine-10339697"
+        },
+        {
+          "name": "Reuters (via WTVB)",
+          "url": "https://wtvbam.com/2026/12/12/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says/"
+        }
+      ],
+      "differs": "Rubio said on 9 December that no India deal announcement is scheduled at the G20; a US official said on 12 December there is a \"good chance\" of announcing \"substantial completion\".",
+      "added": "2026-12-13"
     }
   ]
 }

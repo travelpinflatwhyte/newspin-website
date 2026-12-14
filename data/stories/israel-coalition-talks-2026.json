@@ -13,17 +13,17 @@
   "dek": "Netanyahu's bloc lost its majority in October. On 6 December Gadi Eisenkot said he had formed a minority government; it still needs a Knesset vote.",
   "seoTitle": "Israel coalition talks 2026: Eisenkot vs Netanyahu",
   "importance": 3,
-  "status": "Eisenkot sworn in as PM; Netanyahu leaves office",
+  "status": "Cabinet approves 7 October state inquiry",
   "tone": "hot",
   "big": "58–50",
   "delta": "confidence vote, 10 Dec",
   "deltaTone": "neutral",
   "bigLabel": "Knesset vote approving Gadi Eisenkot's government on 10 December, with 11 abstentions (Al Jazeera, GV Wire). A simple majority was needed.",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "glance": {
     "what": "Israel voted on 27 October and neither bloc won the 61 seats for a majority. Gadi Eisenkot, a former army chief, formed a minority government that relies on the Arab-majority Ra'am party voting for it from outside. On 10 December the Knesset approved it 58–50, and Eisenkot was sworn in as prime minister, replacing Benjamin Netanyahu.",
     "why": "Israel and the US attacked Iran on 28 February (AP), starting the war that has disrupted oil shipping and pushed up fuel prices worldwide. A new prime minister after Netanyahu's long time in office could shift Israel's approach to Iran, Gaza and the US.",
-    "next": "Eisenkot said his government would set up a committee to investigate the 7 October 2023 attack in its first week (Al Jazeera). His government does not hold a majority of seats on its own, so it depends on outside support to pass laws. Netanyahu has moved to the opposition and vowed to return to power."
+    "next": "Supreme Court President Yitzhak Amit is expected to appoint the members of the 7 October inquiry. Eisenkot's government does not hold a majority of seats on its own, so it depends on outside support to pass laws. Netanyahu has moved to the opposition and vowed to return to power."
   },
   "keyNumbers": [
     {
@@ -49,14 +49,8 @@
     }
   ],
   "forYou": "Who governs Israel affects the course of the war with Iran, and so oil prices, fuel costs and flights over West Asia, including for Indian travellers and workers in the Gulf.",
-  "upcoming": [
-    {
-      "date": "2026-12-14",
-      "label": "14 Dec",
-      "text": "Cabinet expected to approve a state commission of inquiry into 7 October (Ynetnews, reported)"
-    }
-  ],
-  "next": "Eisenkot's first week: the promised 7 October inquiry committee and his government's first votes without a majority of its own.",
+  "upcoming": [],
+  "next": "Appointment of the 7 October inquiry's members; the government's first votes without a majority of its own.",
   "links": [
     "west-asia-oil",
     "gadi-eisenkot-2026"
@@ -676,6 +670,38 @@
         }
       ],
       "added": "2026-12-13"
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "14 Dec 2026",
+      "phase": "world",
+      "key": true,
+      "title": "Eisenkot's cabinet approves a state commission of inquiry into 7 October",
+      "summary": "Israel's cabinet unanimously approved a state commission of inquiry into the 7 October 2023 Hamas-led attack on 14 December, per ANI (via The Tribune) and the Jewish Chronicle. A state commission is the most powerful kind of inquiry in Israel: its members are chosen by the president of the Supreme Court, Yitzhak Amit, and it can summon witnesses. It will look at Israel's policy towards Gaza and Hamas, intelligence before the attack, and how ready the army and civilian authorities were. An interim report is due within a year of it starting work. Eisenkot said: \"For too long, we have been left with question marks.\" Netanyahu's previous government had declined to set up such a commission, arguing it would be biased against him, the Jewish Chronicle reported. The inquiry could examine members of the new government, including Eisenkot, who led the army from 2015 to 2019.",
+      "status": "Confirmed · Israeli government",
+      "numbers": [
+        {
+          "k": "Cabinet vote",
+          "v": "Unanimous"
+        },
+        {
+          "k": "Interim report",
+          "v": "within 1 year"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Tribune (ANI)",
+          "url": "https://www.tribuneindia.com/news/world/israel-cabinet-unanimously-approves-state-commission-for-inquiry-into-october-7-massacre",
+          "primary": true
+        },
+        {
+          "name": "Jewish Chronicle",
+          "url": "https://www.thejc.com/news/israel/eisenkot-cabinet-approves-state-commission-inquiry-october-7-v35whiqo"
+        }
+      ],
+      "differs": "ANI says the inquiry covers 26 August 2014 (end of the 2014 Gaza war) to 26 January 2026; the Jewish Chronicle describes it as covering the decade before 7 October and the conduct of the war. ANI spells the Supreme Court president's name Isaac Amit.",
+      "added": "2026-12-14"
     }
   ]
 }

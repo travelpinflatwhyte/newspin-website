@@ -12,13 +12,13 @@
   "dek": "Pedro Sánchez called an early election after parliament rejected his housing plans. Polls put the conservative PP ahead, with the far-right Vox third.",
   "seoTitle": "Spain snap election 2026: timeline",
   "importance": 3,
-  "status": "Vox: PP deal 'not even close' to being written",
+  "status": "Sánchez and Feijóo begin handover talks",
   "tone": "hot",
   "big": "184",
   "delta": "PP + Vox seats",
   "deltaTone": "neutral",
   "bigLabel": "Seats for the PP (132) and Vox (52) together after votes from abroad were added, per the provisional count reported by El Español on 4 December. 176 of 350 is a majority. Election-night figures from Reuters (99% counted) gave 187 (PP 135). The count is official only after provincial boards finish by 7 December.",
-  "updated": "2026-12-12",
+  "updated": "2026-12-14",
   "glance": {
     "what": "Spain votes on 29 November in a general election called early by Socialist (PSOE) prime minister Pedro Sánchez. He dissolved parliament on 5 October after it rejected two of his government's bills to protect renters from eviction, amid large protests over housing costs. Most polls put the conservative People's Party (PP), led by Alberto Núñez Feijóo, first and the far-right Vox, led by Santiago Abascal, third.",
     "why": "Spain is the European Union's fourth-largest economy. Some polls project that the PP and Vox together could win a majority, which could bring Vox into national government talks for the first time. Housing costs, corruption cases around the Socialists, and migration are the main campaign issues.",
@@ -44,11 +44,6 @@
   ],
   "forYou": "Nothing changes for travellers or Spanish residents on election day itself. Policies on housing and migration, the main campaign issues, would change only after a new government is formed and passes new laws.",
   "upcoming": [
-    {
-      "date": "2026-12-14",
-      "label": "14 Dec",
-      "text": "Sánchez and Feijóo meet at La Moncloa to begin the handover of power (PP sources, El Español)"
-    },
     {
       "date": "2026-12-23",
       "label": "23 Dec",
@@ -520,6 +515,26 @@
         }
       ],
       "added": "2026-12-12"
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "14 Dec 2026",
+      "phase": "world",
+      "title": "Sánchez and Feijóo meet at La Moncloa to start the handover",
+      "summary": "PP leader Alberto Núñez Feijóo arrived at La Moncloa, the prime minister's office, at 10:00 on 14 December and shook hands with caretaker prime minister Pedro Sánchez before their talks, Canal Sur reported. It was their first meeting since March 2025. The PP had said Feijóo would ask the outgoing government to name a team to start handing over ministry documents, per El Español. Before the meeting the two sides clashed over a PP list of requests, which the government called \"ilegales e insidiosas\" (illegal and insidious), saying some information can only go to a newly invested prime minister, per Canal Sur. No outcome of the meeting had been reported when this was written. Feijóo still needs a deal with Vox to be voted in as prime minister.",
+      "status": "Reported",
+      "sources": [
+        {
+          "name": "Canal Sur",
+          "url": "https://canalsur.es/noticias/espana/sanchez-feijoo-reunen-moncloa-traspaso_1_1461120.html",
+          "primary": true
+        },
+        {
+          "name": "El Español",
+          "url": "https://www.elespanol.com/espana/politica/20261214/ultima-hora-politica-directo-sanchez-feijoo-reunen-moncloa-traspaso-poderes-reproches-desconfianza/1003744493238_10.html"
+        }
+      ],
+      "added": "2026-12-14"
     }
   ]
 }

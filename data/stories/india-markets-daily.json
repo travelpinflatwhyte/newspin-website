@@ -9,43 +9,43 @@
   "dek": "How the Nifty 50 and Sensex opened and closed each trading day, the overnight gap, and the reasons reporters gave.",
   "seoTitle": "Sensex and Nifty today: open, close and gap, day by day",
   "importance": 4,
-  "status": "Nifty recovers from a weak open to gain 0.79%",
+  "status": "Nifty ends almost flat after giving up an early gain",
   "tone": "live",
-  "big": "25,921.80",
-  "delta": "▲ 202.35 (0.79%)",
-  "bigLabel": "Nifty 50 close on 11 Dec",
-  "updated": "2026-12-11",
+  "big": "25,931.50",
+  "delta": "▲ 9.70 (0.04%)",
+  "bigLabel": "Nifty 50 close on 14 Dec",
+  "updated": "2026-12-14",
   "market": {
     "index": "Nifty 50",
     "second": "Sensex",
     "tz": "IST, closes 3:30 pm"
   },
   "glance": {
-    "what": "The Nifty 50 closed at 25,921.80 on 11 December, up 202.35 points (0.79%), after opening 129 points lower. The Sensex rose 765.42 points to 84,605.19.",
-    "why": "Markets opened lower after Wall Street fell about 3% on Thursday. Reports linked the recovery to value buying, buying by foreign investors, and a fall of about 4.5% in Brent crude. Banking and car shares led; IT shares fell again.",
-    "next": "Markets reopen on Monday 14 December. India's November retail inflation figure is due on 14 December."
+    "what": "The Nifty 50 closed at 25,931.50 on 14 December, up 9.70 points (0.04%), after opening higher at 25,989.15. The Sensex slipped 2.64 points to 84,602.55.",
+    "why": "Reports linked the flat close to profit booking, selling in bank, IT and consumer-goods shares, and selling by foreign investors. Pharma and property shares rose.",
+    "next": "Markets reopen on Tuesday 15 December. India's November retail inflation came in at 6.17%, above the RBI's 6% limit."
   },
   "keyNumbers": [
     {
-      "label": "Nifty 50, 11 Dec",
-      "value": "25,921.80",
-      "note": "+202.35 (0.79%)",
+      "label": "Nifty 50, 14 Dec",
+      "value": "25,931.50",
+      "note": "+9.70 (0.04%)",
       "hot": true
     },
     {
-      "label": "Sensex, 11 Dec",
-      "value": "84,605.19",
-      "note": "+765.42 (0.91%)"
+      "label": "Sensex, 14 Dec",
+      "value": "84,602.55",
+      "note": "−2.64"
     },
     {
-      "label": "Nifty open, 11 Dec",
-      "value": "25,590.35",
-      "note": "−129.10 gap down"
+      "label": "Nifty open, 14 Dec",
+      "value": "25,989.15",
+      "note": "+67.35 gap up"
     },
     {
-      "label": "Nifty IT, 11 Dec",
-      "value": "−0.88%",
-      "note": "weakest group with metals"
+      "label": "Nifty PSU Bank, 14 Dec",
+      "value": "−2.59%",
+      "note": "weakest group (Kotak Neo)"
     }
   ],
   "forYou": "If you own an index fund or ETF that tracks the Nifty 50 or Sensex, its value moves roughly in step with these numbers. A gap at the open usually reflects news that broke while Indian markets were shut, such as overnight moves on Wall Street. This is information, not investment advice.",
@@ -1293,6 +1293,67 @@
         }
       ],
       "added": "2026-12-11"
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "14 Dec 2026",
+      "phase": "market",
+      "title": "Nifty gives up an early gain to close almost flat at 25,931.50",
+      "summary": "The Nifty opened higher on Monday at 25,989.15, per HDFC Sky and Liquide, then gave up most of the gain. It closed at 25,931.50, up 9.70 points (0.04%), per Liquide, Kotak Neo and Business Today. The Sensex closed at 84,602.55, down 2.64 points. Business Today quoted Ajit Mishra of Religare Broking: \"Markets traded in a narrow but volatile range.\" Kotak Neo said \"profit booking, along with selling of bank and auto stocks\" kept the indices flat, and that \"selling by foreign institutional investors also added to the pressure\". Pharma and property shares rose: Nifty Realty +1.46% and Nifty Pharma +1.32%, while Nifty IT fell 0.74% and Nifty FMCG 0.71% (Liquide). Nifty PSU Bank fell 2.59% (Kotak Neo). Sun Pharma (+3.32%), Hindalco (+2.13%) and Bajaj Auto (+1.75%) gained the most; Trent (−1.89%), ITC (−1.60%) and Tata Motors PV (−1.44%) fell the most, per Liquide. India's November retail inflation figure (6.17%) was released on the same day.",
+      "status": "Market data · Kotak Neo, Business Today, Liquide, HDFC Sky",
+      "differs": "Early-trade snapshots differ: Kotak Neo gives the Nifty at 26,023.10 \"at around 9:15 AM\", while HDFC Sky gives an opening level of 25,989.15 and NationPress gives 25,928 at 9:32 am. The open used here is the HDFC Sky figure, which Liquide also gives (25,989). Brent crude is given as $85.92 by Kotak Neo and about $87.44 by Liquide. No report read gives the Nifty's intraday low; Liquide gives a high of 26,046.",
+      "numbers": [
+        {
+          "k": "Sensex close",
+          "v": "84,602.55 (−2.64)"
+        },
+        {
+          "k": "Nifty open",
+          "v": "25,989.15 (+67.35)"
+        },
+        {
+          "k": "Nifty Realty",
+          "v": "+1.46%"
+        },
+        {
+          "k": "Nifty IT",
+          "v": "−0.74%"
+        },
+        {
+          "k": "Nifty PSU Bank",
+          "v": "−2.59%"
+        },
+        {
+          "k": "Sun Pharma",
+          "v": "+3.32%"
+        }
+      ],
+      "session": {
+        "prev": 25921.8,
+        "open": 25989.15,
+        "close": 25931.5
+      },
+      "sources": [
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/closing-bell-14-december-2026-benchmarks-finish-flat-at-the-end-of-todays-trade-amid-domestic-and-global-headwinds/",
+          "primary": true
+        },
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-close-on-flat-note-trent-itc-infosys-among-top-losers-573177-2026-12-14"
+        },
+        {
+          "name": "Liquide",
+          "url": "https://blog.liquide.life/share-market-today-nifty-ends-flat-at-25-931-sensex-remains-unchanged-amid-mixed-sectoral-performance/"
+        },
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/india-vix-today-rises-0-2percent-to-14-89-as-inflation-concerns-limit-market-gains-dec-14-2026"
+        }
+      ],
+      "added": "2026-12-14"
     }
-  ]
+  ],
+  "deltaTone": "neutral"
 }

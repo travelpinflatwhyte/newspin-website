@@ -6,42 +6,42 @@
   "India"
  ],
  "title": "Inflation is back: India’s climb from record lows",
- "dek": "Retail inflation fell to its lowest ever in late 2025. By October 2026 it had crossed the RBI's 6% upper limit. Here is how it happened.",
- "seoTitle": "India inflation 2025–2026: from 0.25% to 6.09%",
+ "dek": "Retail inflation fell to a record low in late 2025. In October and November 2026 it was above the RBI's 6% upper limit. Here is how it happened.",
+ "seoTitle": "India inflation 2025–2026: from 0.25% to 6.17%",
  "importance": 5,
- "status": "Above the 6% limit",
+ "status": "Above the 6% limit for a second month",
  "tone": "hot",
- "big": "6.09%",
+ "big": "6.17%",
  "delta": "▲ above RBI's 6% limit",
  "deltaTone": "bad",
- "bigLabel": "Retail inflation, October 2026",
- "updated": "2026-12-10",
+ "bigLabel": "Retail inflation, November 2026",
+ "updated": "2026-12-14",
  "glance": {
-  "what": "Retail inflation rose to 6.09% in October 2026, above the RBI's 6% upper tolerance limit for the first time in two years. Food inflation reached 8.94%. Wholesale inflation rose to 12.29%, pushed up by fuel and power prices.",
-  "why": "Higher prices for food and fuel squeeze household budgets. Inflation above 6% puts pressure on the RBI to raise rates again.",
-  "next": "The RBI raised its repo rate to 6% on 4 December and, per A2Z Taxcorp citing the Economic Times, expects inflation of about 6.3% in October–December. Economists polled by Reuters expect November inflation of 6.30%; HSBC and Nomura expect about 6.4%. Reuters says November figures are due on 14 December (earlier reports said 12 December)."
+  "what": "Retail inflation rose to 6.17% in November 2026 from 6.09% in October, staying above the RBI's 6% upper tolerance limit for a second month. Food inflation reached 9.04%. Wholesale inflation eased to 11.92% from 12.29%, but fuel and power prices were still 31.22% higher than a year earlier.",
+  "why": "Higher prices for food and fuel squeeze household budgets. Inflation above 6% puts pressure on the RBI to keep rates high or raise them again.",
+  "next": "The RBI raised its repo rate to 6% on 4 December. December retail inflation is due on 12 January and wholesale inflation on 14 January."
  },
  "keyNumbers": [
   {
-   "label": "CPI inflation, Oct",
-   "value": "6.09%",
-   "note": "Sep: 5.54%",
+   "label": "CPI inflation, Nov",
+   "value": "6.17%",
+   "note": "Oct: 6.09%",
    "hot": true
   },
   {
-   "label": "Food inflation, Oct",
-   "value": "8.94%",
-   "note": "Sep: 7.74%"
+   "label": "Food inflation, Nov",
+   "value": "9.04%",
+   "note": "Oct: 8.94%"
   },
   {
    "label": "Rural / Urban",
-   "value": "6.63% / 5.41%",
-   "note": "Oct 2026"
+   "value": "6.74% / 5.46%",
+   "note": "Nov 2026"
   },
   {
-   "label": "Wholesale (WPI), Oct",
-   "value": "12.29%",
-   "note": "Sep: 11.39%"
+   "label": "Wholesale (WPI), Nov",
+   "value": "11.92%",
+   "note": "Oct: 12.29%"
   },
   {
    "label": "RBI target",
@@ -52,17 +52,17 @@
  "forYou": "Food and fuel are driving the rise, so household grocery and transport bills feel it first. Rural inflation is running higher than urban.",
  "upcoming": [
   {
-   "date": "2026-12-14",
-   "label": "14 Dec",
-   "text": "November retail (CPI) inflation released, per Reuters (earlier reports said 12 Dec)"
+   "date": "2027-01-12",
+   "label": "12 Jan",
+   "text": "December retail (CPI) inflation (Business News Week)"
   },
   {
-   "date": "2026-12-14",
-   "label": "14 Dec",
-   "text": "November wholesale (WPI) inflation"
+   "date": "2027-01-14",
+   "label": "14 Jan",
+   "text": "December wholesale (WPI) inflation (Business Today)"
   }
  ],
- "next": "November inflation due 14 Dec, per Reuters; economists expect about 6.3%. The RBI raised its rate to 6% on 4 Dec.",
+ "next": "December inflation is due on 12 January. The RBI raised its rate to 6% on 4 December.",
  "links": [
   "rbi-rate-cycle",
   "west-asia-oil"
@@ -447,6 +447,81 @@
    ],
    "differs": "Reuters gives the release date of November's figures as 14 December; earlier reports, including the 1 December HSBC report, said 12 December.",
    "added": "2026-12-10"
+  },
+  {
+   "date": "2026-12-14",
+   "dateLabel": "14 Dec 2026",
+   "phase": "data",
+   "key": true,
+   "title": "November retail inflation is 6.17%, above the RBI's limit for a second month",
+   "summary": "Retail (CPI) inflation rose to 6.17% in November from 6.09% in October, according to provisional figures from the statistics ministry (MoSPI) on 14 December, per The Tribune and Reuters. It is the second month in a row above the RBI's 6% upper limit. The figure was below the 6.3% expected in a Reuters poll of economists. Food inflation rose to 9.04% from 8.94%. Rural inflation (6.74%) stayed above urban (5.46%). Reuters said onion prices were 117.87% higher than a year earlier, garlic 65.84% and sugar 32.64%. Higher food prices hit poorer households hardest, because food takes a bigger share of their spending.",
+   "status": "Official data · MoSPI",
+   "numbers": [
+    {
+     "k": "Headline",
+     "v": "6.17%"
+    },
+    {
+     "k": "Food",
+     "v": "9.04%"
+    },
+    {
+     "k": "Rural / Urban",
+     "v": "6.74% / 5.46%"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Reuters (via Investing.com)",
+     "url": "https://www.investing.com/news/economy-news/indias-november-retail-inflation-at-617-onyear-5084784",
+     "primary": true
+    },
+    {
+     "name": "The Tribune",
+     "url": "https://www.tribuneindia.com/news/business/indias-retail-inflation-at-6-17-breaches-rbis-upper-limit-for-second-straight-month-in-november"
+    },
+    {
+     "name": "Business News Week",
+     "url": "https://businessnewsweek.in/business/retail-inflation-rises-to-6-17-pc-in-november-2026-food-inflation-at-9-04-pc/"
+    }
+   ],
+   "added": "2026-12-14",
+   "chartValue": 6.17
+  },
+  {
+   "date": "2026-12-14",
+   "dateLabel": "14 Dec 2026",
+   "phase": "data",
+   "title": "Wholesale inflation eases to 11.92% in November",
+   "summary": "Wholesale (WPI) inflation fell to 11.92% in November from 12.29% in October, per government data reported by Business Standard and Business Today. It is the third month in a row in double digits, Business Standard said. Fuel and power prices were 31.22% higher than a year earlier, down from 32.84%. Manufactured products rose 9.05% (October: 9.54%) and the WPI food index 8.55% (8.58%). Wholesale prices often feed into shop prices later.",
+   "status": "Official data · Commerce ministry",
+   "numbers": [
+    {
+     "k": "WPI, Nov",
+     "v": "11.92%"
+    },
+    {
+     "k": "Fuel and power",
+     "v": "31.22%"
+    },
+    {
+     "k": "Manufactured products",
+     "v": "9.05%"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/economy/news/india-wpi-wholesale-inflation-november-2026-fuel-food-manufactured-products-126121400389_1.html",
+     "primary": true
+    },
+    {
+     "name": "Business Today",
+     "url": "https://www.businesstoday.in/india/story/indias-wholesale-inflation-eases-to-11-92-in-november-why-fuel-and-power-remain-a-concern-573067-2026-12-14"
+    }
+   ],
+   "differs": "Business Standard attributes the release to the DPIIT; Business Today to the Ministry of Commerce and Industry (the DPIIT is part of that ministry).",
+   "added": "2026-12-14"
   }
  ],
  "chart": {

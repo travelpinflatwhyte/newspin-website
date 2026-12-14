@@ -1,0 +1,118 @@
+{
+ "slug": "meta-outage-dec-2026",
+ "short": "Meta outage",
+ "category": "Tech",
+ "regions": [
+  "World",
+  "US",
+  "India"
+ ],
+ "companies": [
+  "Meta"
+ ],
+ "title": "Instagram, WhatsApp and Facebook go down: the Meta outage",
+ "dek": "Meta's apps failed for users in the US, India and elsewhere on Monday morning, India time. What stopped working, how many reported it, and what Meta has said.",
+ "seoTitle": "Instagram, WhatsApp outage: Meta timeline",
+ "importance": 3,
+ "status": "Disruption reported; Meta has not explained the cause",
+ "tone": "live",
+ "big": "32,900+",
+ "delta": "Instagram problem reports, US",
+ "bigLabel": "Instagram problem reports in the US on Downdetector as of 10:06 am IST (11:36 pm US Eastern), per Reuters. Downdetector counts are user reports, not a measure of how many people were affected, and figures differ between outlets.",
+ "updated": "2026-12-14",
+ "glance": {
+  "what": "From about 9:30 am IST on Monday 14 December (Sunday night in the US), users reported problems with Instagram, WhatsApp, Facebook and Meta's Muse app. Feeds would not load, posts failed, and WhatsApp users could not send photos or documents, though text messages still went through, outlets reported. Problem reports came from the US, India, the UAE and other countries.",
+  "why": "Billions of people use Meta's apps to message family, run small businesses and get news. In India, WhatsApp is widely used for work, payments and customer service, so even a partial outage disrupts daily life.",
+  "next": "Whether Meta explains the cause and confirms that service is fully restored."
+ },
+ "keyNumbers": [
+  {
+   "label": "Instagram reports, US",
+   "value": "32,900+",
+   "note": "Downdetector, 10:06 am IST (Reuters)",
+   "hot": true
+  },
+  {
+   "label": "WhatsApp reports, UAE",
+   "value": "2,200+",
+   "note": "Downdetector (Khaleej Times)"
+  },
+  {
+   "label": "Reports began",
+   "value": "≈ 9:30 am IST",
+   "note": "11 pm US Eastern, Sunday (Downdetector)"
+  },
+  {
+   "label": "Cause",
+   "value": "Not stated",
+   "note": "Meta has not commented"
+  }
+ ],
+ "forYou": "If WhatsApp will not send a photo or file, text messages may still go through. Avoid reinstalling the app or resetting your phone: outlets report the problem is on Meta's side. Check a status tracker before assuming your connection is at fault.",
+ "upcoming": [],
+ "next": "Whether Meta explains the cause and confirms that service is fully restored.",
+ "links": [
+  "meta-ai-2026",
+  "microsoft-365-outage"
+ ],
+ "events": [
+  {
+   "date": "2026-12-14",
+   "dateLabel": "14 Dec 2026, ≈ 9:30 am IST",
+   "phase": "tech",
+   "key": true,
+   "title": "Users report Instagram, WhatsApp and Facebook failing",
+   "summary": "Problem reports for Meta's apps began rising around 11 pm US Eastern on Sunday, about 9:30 am IST on Monday, per Downdetector data cited by Global 1 News. By 11:36 pm Eastern (10:06 am IST), more than 32,900 US users had reported problems with Instagram, Reuters reported (via Deccan Herald and Khaleej Times). Instagram, Facebook, WhatsApp and Meta's Muse app were affected. Users said feeds and stories would not load, posts failed, and WhatsApp could not send photos, documents or large files; text messages still sent. Downdetector counts are user reports, not a measure of how many people were affected.",
+   "status": "Reported · Reuters (Downdetector data)",
+   "numbers": [
+    {
+     "k": "Instagram reports, US",
+     "v": "32,900+ (10:06 am IST)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Deccan Herald (Reuters)",
+     "url": "https://www.deccanherald.com/technology/instagram-facebook-whatsapp-down-for-several-users-4253270",
+     "primary": true
+    },
+    {
+     "name": "Khaleej Times",
+     "url": "https://www.khaleejtimes.com/business/tech/instagram-whatsapp-facebook-outage-meta-users-globally"
+    },
+    {
+     "name": "Global 1 News",
+     "url": "https://global1.news/instagram-facebook-whatsapp-outage-meta-no-explanation"
+    }
+   ],
+   "differs": "Outlets give different report counts for different windows: Business Today cites nearly 1,000 Instagram and 1,500 WhatsApp reports in India over 24 hours; Khaleej Times cites over 2,200 WhatsApp and over 290 Instagram reports in the UAE.",
+   "added": "2026-12-14"
+  },
+  {
+   "date": "2026-12-14",
+   "dateLabel": "14 Dec 2026, morning IST",
+   "phase": "tech",
+   "title": "Reports spread to India and other countries; Meta gives no explanation",
+   "summary": "Downdetector reports also rose in India, Spain, Indonesia and parts of Latin America, The Daily Star reported. Business Today described the outage as global, citing slow performance, connection problems and apps failing to load in India. Meta did not respond to Reuters' request for comment outside business hours and had not issued a statement on the cause or a timeline for restoring service, The Daily Star and Khaleej Times reported. Global 1 News said no cause had been confirmed and it was not established whether service had fully returned.",
+   "status": "Reported · Daily Star, Business Today; no statement from Meta",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "The Daily Star",
+     "url": "https://www.thedailystar.net/news/technology/news/facebook-whatsapp-instagram-hit-outage-4360476",
+     "primary": true
+    },
+    {
+     "name": "Business Today",
+     "url": "https://www.businesstoday.in/technology/news/story/whatsapp-and-instagram-down-users-report-widespread-disruption-across-meta-platforms-573007-2026-12-14"
+    },
+    {
+     "name": "Global 1 News",
+     "url": "https://global1.news/instagram-facebook-whatsapp-outage-meta-no-explanation"
+    }
+   ],
+   "differs": "A technology blog, The CyberSec Guru, says Meta blamed routine maintenance, but gives no source for that statement; no news outlet has reported it.",
+   "added": "2026-12-14"
+  }
+ ]
+}

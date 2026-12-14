@@ -1,0 +1,450 @@
+{
+ "slug": "lisa-su-2026",
+ "short": "Lisa Su",
+ "category": "People",
+ "regions": [
+  "US",
+  "World"
+ ],
+ "people": [
+  "Lisa Su"
+ ],
+ "companies": [
+  "AMD"
+ ],
+ "title": "Lisa Su in 2026: chip deals with Meta and Anthropic, record sales and a new top team",
+ "dek": "AMD's chief executive signed AI chip deals with Meta and Anthropic, bought Fei-Fei Li's World Labs and reported record sales, while AMD shares swung sharply.",
+ "seoTitle": "Lisa Su in 2026: timeline",
+ "importance": 3,
+ "status": "AMD chair and CEO · new executive team announced 8 Dec",
+ "tone": "quiet",
+ "big": "No. 6",
+ "delta": "▲ from No. 10 in 2025",
+ "deltaTone": "neutral",
+ "bigLabel": "Su's place on Forbes's 2026 list of the world's 100 most powerful women",
+ "updated": "2026-12-14",
+ "glance": {
+  "what": "Lisa Su has run AMD, the US chipmaker, since October 2014 and has also been its chair since 2022. In 2026 she signed large AI chip deals with Meta and Anthropic on top of a 2025 deal with OpenAI, agreed to buy the AI start-up World Labs and reported record sales.",
+  "why": "AMD is the main rival to Nvidia in the chips that train and run AI systems. Its deals affect how much AI computing power companies such as OpenAI, Meta and Anthropic can get, and AMD shares are held by many index funds.",
+  "next": "AMD reports its October–December results in early February 2027, against a forecast of about $17 billion in revenue. Its new executive roles take effect in 2027, and the World Labs purchase was expected to close by the end of 2026."
+ },
+ "keyNumbers": [
+  {
+   "label": "Quarterly revenue",
+   "value": "$13.4bn",
+   "note": "Jul–Sep 2026, a record",
+   "hot": true
+  },
+  {
+   "label": "Data centre revenue",
+   "value": "$8.5bn",
+   "note": "up 97% from a year earlier"
+  },
+  {
+   "label": "AI chip deals",
+   "value": "6 GW + 6 GW + 2 GW",
+   "note": "OpenAI, Meta, Anthropic"
+  },
+  {
+   "label": "Shares sold since March",
+   "value": "about $204m",
+   "note": "per TIKR, under pre-arranged plans"
+  },
+  {
+   "label": "Forbes rank",
+   "value": "No. 6",
+   "note": "most powerful women, 2026"
+  }
+ ],
+ "forYou": "Many US index funds, and the international funds sold in India, hold AMD shares, so news about AMD's deals and results can move their value. AMD's chips also go into many laptops and game consoles. This is information, not investment advice.",
+ "links": [
+  "jensen-huang-2026",
+  "openai-2026",
+  "anthropic-2026",
+  "meta-ai-2026",
+  "ai-model-tracker"
+ ],
+ "next": "AMD's October–December results in early February 2027; the World Labs purchase closing; the new executive roles in 2027.",
+ "upcoming": [],
+ "events": [
+  {
+   "date": "2014-10-08",
+   "dateLabel": "8 Oct 2014",
+   "phase": "leadership",
+   "title": "Named AMD's president and chief executive",
+   "summary": "AMD announced that Lisa Su would become president and chief executive, replacing Rory Read. Su, who was born in Tainan, Taiwan, and holds three electrical engineering degrees from MIT, including a PhD, also became AMD's chair in February 2022, after the company completed its purchase of the chipmaker Xilinx.",
+   "status": "Confirmed · AMD",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Lisa_Su",
+     "primary": true
+    }
+   ],
+   "added": "2026-12-14",
+   "key": true
+  },
+  {
+   "date": "2025-10-06",
+   "dateLabel": "6 Oct 2025",
+   "phase": "market",
+   "title": "Signs a chip deal with OpenAI that could give it up to 10% of AMD",
+   "summary": "AMD agreed to supply OpenAI with 6 gigawatts of computing power from its Instinct graphics chips (GPUs, the chips used to train and run AI), starting with the MI450 in the second half of 2026. In return, OpenAI received warrants to buy up to 160 million AMD shares, about 10% of the company, released in stages as it deploys the chips. Su told the Wall Street Journal the deal would bring AMD tens of billions of dollars in revenue, Tom's Hardware reported. \"We are thrilled to partner with OpenAI to deliver AI compute at massive scale,\" Su said.",
+   "status": "Confirmed · AMD and OpenAI",
+   "numbers": [
+    {
+     "k": "Computing power",
+     "v": "6 GW"
+    },
+    {
+     "k": "Shares OpenAI can buy",
+     "v": "up to 160m"
+    }
+   ],
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2025/10/06/amd-to-supply-6gw-of-compute-capacity-to-openai-in-chip-deal-worth-tens-of-billions",
+     "primary": true
+    },
+    {
+     "name": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/openai-and-amd-announce-multibillion-dollar-partnership-amd-to-supply-6-gigawatts-in-chips-openai-could-get-up-to-10-percent-of-amd-shares-in-return"
+    }
+   ],
+   "added": "2026-12-14",
+   "key": true
+  },
+  {
+   "date": "2025-11-11",
+   "dateLabel": "11 Nov 2025",
+   "phase": "market",
+   "title": "Sets growth targets at AMD's first analyst day in three years",
+   "summary": "At AMD's first analyst day in three years, Su said the market for data centre chips could reach $1 trillion by 2030, Reuters reported. AMD set goals for the next three to five years: total revenue growth of about 35% a year, data centre growth of about 60% a year, and earnings of $20 a share. AMD shares rose about 7% the next day.",
+   "status": "Stated · AMD",
+   "numbers": [
+    {
+     "k": "Revenue growth target",
+     "v": "35% a year"
+    },
+    {
+     "k": "Earnings target",
+     "v": "$20 a share"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Reuters (via RTÉ)",
+     "url": "https://www.rte.ie/news/business/2025/1112/1543601-amd-shares-up-as-investors-cheer-ai-driven-growth-targets",
+     "primary": true
+    }
+   ],
+   "added": "2026-12-14"
+  },
+  {
+   "date": "2026-01-06",
+   "dateLabel": "6 Jan 2026",
+   "phase": "leadership",
+   "title": "Opens CES with AMD's next AI chips",
+   "summary": "Su gave the opening keynote at the CES technology show in Las Vegas. She said the MI455X AI chip has 320 billion transistors and that Helios, AMD's full rack of AI servers, was \"exactly on track to launch later this year\". She also showed Venice, a server processor made on a 2-nanometre process.",
+   "status": "Stated · Lisa Su",
+   "numbers": [
+    {
+     "k": "Transistors in MI455X",
+     "v": "320bn"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Rev (keynote transcript)",
+     "url": "https://www.rev.com/transcripts/amd-at-ces-2026",
+     "primary": true
+    }
+   ],
+   "added": "2026-12-14"
+  },
+  {
+   "date": "2026-02-24",
+   "dateLabel": "24 Feb 2026",
+   "phase": "market",
+   "title": "Wins a second 6-gigawatt deal, this time with Meta",
+   "summary": "Meta agreed to buy 6 gigawatts of AI computing power from AMD in a deal Fortune valued at more than $100 billion. As with OpenAI, Meta could end up owning as much as 10% of AMD. \"Meta has a lot of choices,\" Su told the Wall Street Journal. \"I want to make sure that we are always a clear seat at the table when they think about what they need next.\"",
+   "status": "Confirmed · AMD and Meta",
+   "numbers": [
+    {
+     "k": "Computing power",
+     "v": "6 GW"
+    },
+    {
+     "k": "Deal value (Fortune)",
+     "v": "over $100bn"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/02/24/amd-meta-100-billion-deal-ai-chips-lisa-su-nvidia/",
+     "primary": true
+    },
+    {
+     "name": "Taiwan News",
+     "url": "https://www.taiwannews.com.tw/news/6486135"
+    }
+   ],
+   "added": "2026-12-14",
+   "key": true
+  },
+  {
+   "date": "2026-07-22",
+   "dateLabel": "22 Jul 2026",
+   "phase": "market",
+   "title": "Agrees to supply Anthropic and invest up to $5 billion in it",
+   "summary": "AMD said Anthropic, the maker of the Claude AI models, would deploy up to 2 gigawatts of AMD's MI450 chips in Helios systems, with the first gigawatt due in the first half of 2027. AMD committed to invest up to $5 billion in Anthropic. Yahoo Finance said the deal could be worth tens of billions of dollars.",
+   "status": "Confirmed · AMD and Anthropic",
+   "numbers": [
+    {
+     "k": "Computing power",
+     "v": "up to 2 GW"
+    },
+    {
+     "k": "AMD investment",
+     "v": "up to $5bn"
+    }
+   ],
+   "sources": [
+    {
+     "name": "HotHardware",
+     "url": "https://hothardware.com/news/amd-partners-anthropic-2-gigawatt-mi450-chip-deal",
+     "primary": true
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-heads-to-dc-to-face-lawmakers-amds-lisa-su-posts-her-thanksgiving-turkey-185236420.html"
+    }
+   ],
+   "added": "2026-12-14"
+  },
+  {
+   "date": "2026-09-28",
+   "dateLabel": "28 Sep 2026",
+   "phase": "leadership",
+   "title": "Agrees to buy Fei-Fei Li's World Labs for $8.2 billion",
+   "summary": "AMD agreed to buy World Labs, an AI start-up led by the Stanford computer scientist Fei-Fei Li, in an all-stock deal valued at about $8.2 billion. Li joins AMD as executive vice president and chief scientist, reporting to Su. The deal was expected to close by the end of 2026, subject to regulatory approval.",
+   "status": "Confirmed · AMD",
+   "numbers": [
+    {
+     "k": "Deal value",
+     "v": "about $8.2bn"
+    }
+   ],
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/09/28/amd-will-acquire-fei-fei-lis-world-labs-for-8-2-billion/",
+     "primary": true
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/amd-world-labs-8-2bn-fei-fei-li-chief-scientist"
+    }
+   ],
+   "added": "2026-12-14"
+  },
+  {
+   "date": "2026-10-06",
+   "dateLabel": "6 Oct 2026",
+   "phase": "market",
+   "title": "AMD shares close at a record high",
+   "summary": "AMD shares closed at a record $649.42, according to TIKR. Taiwan News reported that AMD's stock market value had passed $1 trillion in September.",
+   "status": "Market data",
+   "numbers": [
+    {
+     "k": "Record close",
+     "v": "$649.42"
+    }
+   ],
+   "sources": [
+    {
+     "name": "TIKR",
+     "url": "https://www.tikr.com/blog/lisa-su-has-sold-204-million-of-amd-stock-since-march-shares-are-down-30-from-octobers-high",
+     "primary": true
+    },
+    {
+     "name": "Taiwan News",
+     "url": "https://www.taiwannews.com.tw/news/6486135"
+    }
+   ],
+   "added": "2026-12-14"
+  },
+  {
+   "date": "2026-10-08",
+   "dateLabel": "8 Oct 2026",
+   "phase": "world",
+   "title": "Receives the National Medal of Science from Trump",
+   "summary": "President Donald Trump gave Su the National Medal of Science in Washington, along with Elon Musk, Google co-founder Sergey Brin and Nvidia's Jensen Huang.",
+   "status": "Reported",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/10/8/trump-gives-top-us-science-awards-to-elon-musk-and-other-tech-executives",
+     "primary": true
+    }
+   ],
+   "added": "2026-12-14"
+  },
+  {
+   "date": "2026-11-03",
+   "dateLabel": "3 Nov 2026",
+   "phase": "market",
+   "title": "Reports record quarterly sales as data centre revenue nearly doubles",
+   "summary": "AMD's revenue for July to September rose 45% from a year earlier to a record $13.4 billion. Sales of data centre chips rose 97% to $8.5 billion. Sales of gaming chips fell 40%. AMD forecast about $17 billion in revenue for October to December. Su said AMD enters 2027 \"with the strongest product portfolio in our history\", and guided to revenue growth of more than 80% in 2027, Yahoo Finance reported.",
+   "status": "Official data",
+   "numbers": [
+    {
+     "k": "Quarterly revenue",
+     "v": "$13.4bn"
+    },
+    {
+     "k": "Data centre revenue",
+     "v": "$8.5bn"
+    },
+    {
+     "k": "Next-quarter forecast",
+     "v": "about $17bn"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Pulse 2.0",
+     "url": "https://pulse2.com/amd-q3-2026/",
+     "primary": true
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-heads-to-dc-to-face-lawmakers-amds-lisa-su-posts-her-thanksgiving-turkey-185236420.html"
+    }
+   ],
+   "added": "2026-12-14",
+   "key": true
+  },
+  {
+   "date": "2026-12-04",
+   "dateLabel": "4 Dec 2026",
+   "phase": "world",
+   "title": "Joins Trump at TSMC's new Arizona chip plant",
+   "summary": "Su spoke at the groundbreaking of TSMC's fifth chip factory in Phoenix, Arizona, with President Trump and TSMC chief C.C. Wei. \"We must build more leading-edge semiconductors in America,\" she said, adding that AMD would be able to make its most advanced chips in the US. AMD said it plans to use TSMC's A14 process in Arizona for future products.",
+   "status": "Confirmed · AMD",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "AMD newsroom",
+     "url": "https://newsroom.amd.com/news/amd-tsmc-build-future-advanced-computing-america/",
+     "primary": true
+    },
+    {
+     "name": "AZFamily (with AP)",
+     "url": "https://www.azfamily.com/2026/12/04/trump-tech-ceos-celebrate-tsmcs-expanded-arizona-chip-plant-groundbreaking/?outputType=amp"
+    }
+   ],
+   "added": "2026-12-14"
+  },
+  {
+   "date": "2026-12-04",
+   "dateLabel": "4 Dec 2026",
+   "phase": "market",
+   "title": "AMD shares end 30% below their October high",
+   "summary": "AMD closed at $451.60, about 30% below its 6 October record, after the Wall Street Journal reported that OpenAI's revenue had fallen behind its own targets, TIKR reported. OpenAI is one of AMD's largest chip customers.",
+   "status": "Market data",
+   "numbers": [
+    {
+     "k": "Close",
+     "v": "$451.60"
+    }
+   ],
+   "sources": [
+    {
+     "name": "TIKR",
+     "url": "https://www.tikr.com/blog/lisa-su-has-sold-204-million-of-amd-stock-since-march-shares-are-down-30-from-octobers-high",
+     "primary": true
+    }
+   ],
+   "added": "2026-12-14"
+  },
+  {
+   "date": "2026-12-07",
+   "dateLabel": "7 Dec 2026",
+   "phase": "life",
+   "title": "Ranked sixth on Forbes's list of the world's most powerful women",
+   "summary": "Forbes ranked Su sixth on its 2026 list of the world's 100 most powerful women, up from tenth last year. Forbes noted that AMD is the only one of the ten largest technology stocks run by a woman.",
+   "status": "Confirmed · Forbes",
+   "numbers": [
+    {
+     "k": "Forbes rank",
+     "v": "No. 6"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Forbes Australia",
+     "url": "https://www.forbes.com.au/news/leadership/worlds-100-most-powerful-women-2026-follow-the-money/",
+     "primary": true
+    },
+    {
+     "name": "Taiwan News",
+     "url": "https://www.taiwannews.com.tw/news/6486135"
+    }
+   ],
+   "added": "2026-12-14"
+  },
+  {
+   "date": "2026-12-08",
+   "dateLabel": "8 Dec 2026",
+   "phase": "leadership",
+   "title": "Reshapes AMD's top team for 2027",
+   "summary": "AMD announced new roles for its senior executives. Chief technology officer Mark Papermaster becomes president as well, and Fei-Fei Li leads AMD Research as chief scientist. Two senior executives, Forrest Norrod and David Wang, will retire in 2027. \"We're entering 2027 with tremendous momentum,\" Su said.",
+   "status": "Confirmed · AMD",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "TechPowerUp (AMD release)",
+     "url": "https://www.techpowerup.com/355626/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth",
+     "primary": true
+    },
+    {
+     "name": "TradingView (GuruFocus)",
+     "url": "https://www.tradingview.com/news/gurufocus:965602e54094b:0-lisa-su-makes-bold-move-in-amd-s-battle-with-nvidia/"
+    }
+   ],
+   "added": "2026-12-14",
+   "key": true
+  },
+  {
+   "date": "2026-12-10",
+   "dateLabel": "10 Dec 2026",
+   "phase": "market",
+   "title": "Filings show Su sold about $204 million of AMD shares since March",
+   "summary": "Su sold 430,000 AMD shares for about $204 million since March, in five sales at $433 to $526 a share, TIKR reported from her filings. Each sale was made under a pre-arranged trading plan (a 10b5-1 plan, which sets sales in advance). TIKR put her remaining holding at about 4.05 million shares.",
+   "status": "Reported",
+   "numbers": [
+    {
+     "k": "Sold since March",
+     "v": "about $204m"
+    },
+    {
+     "k": "Shares still held",
+     "v": "about 4.05m"
+    }
+   ],
+   "sources": [
+    {
+     "name": "TIKR",
+     "url": "https://www.tikr.com/blog/lisa-su-has-sold-204-million-of-amd-stock-since-march-shares-are-down-30-from-octobers-high",
+     "primary": true
+    }
+   ],
+   "added": "2026-12-14"
+  }
+ ]
+}

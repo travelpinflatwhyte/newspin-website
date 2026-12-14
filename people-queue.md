@@ -23,7 +23,7 @@ Most of these people also appear in a company timeline (openai-2026, anthropic-2
 - [x] Gadi Eisenkot (gadi-eisenkot-2026, 2026-12-11; covered first: became Israel's prime minister on 10 Dec)
 - [x] Tim Cook (tim-cook-2026, 2026-12-12)
 - [x] Demis Hassabis (demis-hassabis-2026, 2026-12-13)
-- [ ] Lisa Su
+- [x] Lisa Su (lisa-su-2026, 2026-12-14)
 - [ ] Masayoshi Son
 - [ ] Liang Wenfeng
 

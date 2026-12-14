@@ -10,12 +10,12 @@
   "dek": "New models, money, lawsuits and leadership changes at OpenAI, Anthropic, Google, Meta, Nvidia and others. The AI news worth knowing, updated with each refresh.",
   "seoTitle": "AI news this week: timeline of key developments",
   "importance": 4,
-  "status": "WSJ: OpenAI misses November targets; GPT-6.3 Astra out",
+  "status": "OpenAI claims AI proofs of the extended Riemann hypothesis and abc conjecture",
   "tone": "live",
   "big": "5",
   "delta": "AI firms sued",
   "bigLabel": "Companies named in a lawsuit filed on 12 Nov that asks a court to freeze advanced AI development",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "glance": {
     "what": "In the past two weeks OpenAI, Google, Meta, Anthropic, Alibaba, Zhipu and Microsoft released new models. Nvidia forced out its founder, reported doubled sales, then brought Jensen Huang back, and the US blacklisted Megaspeed, the firm at the centre of the reports. Anthropic listed on Nasdaq, dipped below its IPO price, then rose to a record on 3 December. Nonprofits asked a court to freeze frontier AI, and California sued OpenAI over AI safety. Anthropic and OpenAI have both posted AI-made maths proofs that outside mathematicians have not yet checked. Axios reported that some staff at both firms doubt some unreleased models can be released safely; Dario Amodei called a related Axios claim about him \"absurd\". The FCC approved SpaceX's plan for up to a million AI computing satellites, and Reuters reported that US limits are delaying Chinese models. Amazon released its first open-weight model, Ergo, and the FT reported that OpenAI is struggling to raise $20 billion. On 2 December US security agencies urged a faster move to quantum-safe encryption after AI firms disclosed new findings. On 10 December Anthropic raised its rating of catastrophic misalignment risk, citing an unreleased model, and Time named Dario Amodei its Person of the Year; on 11 December OpenAI released GPT-6.3 Astra.",
     "why": "AI is now in phones, offices and government services. Who builds it, who pays for it and what rules apply decide what you can use, what it costs and how safe it is.",
@@ -1559,6 +1559,42 @@
       ],
       "link": "openai-2026",
       "added": "2026-12-13"
+    },
+    {
+      "date": "2026-12-12",
+      "dateLabel": "12 Dec 2026",
+      "phase": "tech",
+      "title": "OpenAI posts AI-written papers claiming proofs of the extended Riemann hypothesis and the abc conjecture",
+      "summary": "On 12 December OpenAI added 12 manuscripts written by an unreleased internal model to its public maths repository, including claimed proofs of the extended Riemann hypothesis and the abc conjecture, two of the best-known open problems in number theory, per Notebookcheck, MLQ.ai and BigGo Finance. Parts are written in Lean, a language that lets a computer check each step. MIT mathematician Andrew Sutherland ran outside checks: the Riemann code passed, and the abc code passed three of four checks. He noted that whether the computer statements \"say what the papers claim\" is \"a separate question, not settled by these checks.\" OpenAI calls the papers \"raw research data\" and says about 42% of core results are formalised and the rest \"could have issues\". None has been peer reviewed. Queen Mary University of London professor Abhishek Saha said the Riemann paper \"reads like a psychedelic dream conjured up by a superhuman AI\" but gave no view on whether it is correct. The release follows a Claude-assisted Riemann proof claimed by an Anthropic mathematician in November; OpenAI says its work did not draw on it.",
+      "status": "Stated · OpenAI; not yet verified by mathematicians",
+      "numbers": [
+        {
+          "k": "New manuscripts",
+          "v": "12"
+        },
+        {
+          "k": "Core results formalised",
+          "v": "≈ 42% (OpenAI)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/OpenAI-claims-an-AI-proof-of-the-abc-conjecture-What-is-verified.1476883.0.html",
+          "primary": true
+        },
+        {
+          "name": "MLQ.ai",
+          "url": "https://mlq.ai/news/openai-posts-claimed-proofs-of-schanuels-and-abc-conjectures/"
+        },
+        {
+          "name": "BigGo Finance",
+          "url": "https://finance.biggo.com/news/d612e1d9-c799-49a4-ae85-a53fb0ceefe5"
+        }
+      ],
+      "differs": "Outlets differ on whether the full check of OpenAI's largest set of Lean files (on Schanuel's conjecture) finished: MLQ.ai says one full replay passed, BigGo says a replay ran out of memory part-way.",
+      "added": "2026-12-14",
+      "link": "openai-2026"
     }
   ]
 }

@@ -24,7 +24,7 @@
  "glance": {
   "what": "OpenAI moved from GPT-5 in August 2025 to the GPT-6 family in September 2026, releasing a new GPT-5.x version roughly every quarter in between. It filed confidentially for an IPO in June 2026, but Sam Altman later ruled out listing this year. On 11 December it released GPT-6.3 Astra, which can take in sound and video directly.",
   "why": "ChatGPT is the most widely used AI assistant, so OpenAI's choices on models, prices and safety set the pace for the whole industry.",
-  "next": "An IPO is expected in 2027; the FT reports OpenAI is struggling to close a $20 billion funding round at a $1.25 trillion valuation. Lawsuits by California (16 November) and Oregon (17 November) are at an early stage. OpenAI's claimed AI-made proof on matrix multiplication (24 November) awaits checking by outside mathematicians. OpenAI and Apple are suing each other over device trade secrets; a trial is set for July 2027. The New York Times reports that the NSA asked OpenAI and Anthropic to pause cryptography research; neither has confirmed it."
+  "next": "An IPO is expected in 2027; the FT reports OpenAI is struggling to close a $20 billion funding round at a $1.25 trillion valuation. Lawsuits by California (16 November) and Oregon (17 November) are at an early stage. OpenAI's claimed AI-made proofs on matrix multiplication (24 November) and of the extended Riemann hypothesis and the abc conjecture (12 December) await checking by outside mathematicians. OpenAI and Apple are suing each other over device trade secrets; a trial is set for July 2027. The New York Times reports that the NSA asked OpenAI and Anthropic to pause cryptography research; neither has confirmed it."
  },
  "keyNumbers": [
   {
@@ -57,7 +57,7 @@
    "text": "Expected IPO, per CFO Sarah Friar"
   }
  ],
- "next": "Whether OpenAI makes up the gap in December; whether the $20 bn funding round closes; IPO expected in 2027; outside review of the 9/4 matrix multiplication proof.",
+ "next": "Whether OpenAI makes up the gap in December; whether the $20 bn funding round closes; IPO expected in 2027; outside review of the 9/4 matrix multiplication proof and the claimed Riemann and abc proofs.",
  "links": [
   "ai-model-tracker",
   "anthropic-2026",
@@ -1069,7 +1069,42 @@
    ],
    "differs": "TechCrunch says enterprise sales \"missed the revenue target by 42%\"; Investing.com says the business product was \"running 42% behind\" its quarterly target, a mid-quarter pace.",
    "added": "2026-12-13"
+  },
+  {
+   "date": "2026-12-12",
+   "dateLabel": "12 Dec 2026",
+   "phase": "tech",
+   "title": "OpenAI posts AI-written papers claiming proofs of the extended Riemann hypothesis and the abc conjecture",
+   "summary": "On 12 December OpenAI added 12 manuscripts written by an unreleased internal model to its public maths repository, including claimed proofs of the extended Riemann hypothesis and the abc conjecture, two of the best-known open problems in number theory, per Notebookcheck, MLQ.ai and BigGo Finance. Parts are written in Lean, a language that lets a computer check each step. MIT mathematician Andrew Sutherland ran outside checks: the Riemann code passed, and the abc code passed three of four checks. He noted that whether the computer statements \"say what the papers claim\" is \"a separate question, not settled by these checks.\" OpenAI calls the papers \"raw research data\" and says about 42% of core results are formalised and the rest \"could have issues\". None has been peer reviewed. Queen Mary University of London professor Abhishek Saha said the Riemann paper \"reads like a psychedelic dream conjured up by a superhuman AI\" but gave no view on whether it is correct. The release follows a Claude-assisted Riemann proof claimed by an Anthropic mathematician in November; OpenAI says its work did not draw on it.",
+   "status": "Stated · OpenAI; not yet verified by mathematicians",
+   "numbers": [
+    {
+     "k": "New manuscripts",
+     "v": "12"
+    },
+    {
+     "k": "Core results formalised",
+     "v": "≈ 42% (OpenAI)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Notebookcheck",
+     "url": "https://www.notebookcheck.net/OpenAI-claims-an-AI-proof-of-the-abc-conjecture-What-is-verified.1476883.0.html",
+     "primary": true
+    },
+    {
+     "name": "MLQ.ai",
+     "url": "https://mlq.ai/news/openai-posts-claimed-proofs-of-schanuels-and-abc-conjectures/"
+    },
+    {
+     "name": "BigGo Finance",
+     "url": "https://finance.biggo.com/news/d612e1d9-c799-49a4-ae85-a53fb0ceefe5"
+    }
+   ],
+   "differs": "Outlets differ on whether the full check of OpenAI's largest set of Lean files (on Schanuel's conjecture) finished: MLQ.ai says one full replay passed, BigGo says a replay ran out of memory part-way.",
+   "added": "2026-12-14"
   }
  ],
- "updated": "2026-12-13"
+ "updated": "2026-12-14"
 }

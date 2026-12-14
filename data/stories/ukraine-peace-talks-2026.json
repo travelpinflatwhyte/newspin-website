@@ -14,12 +14,12 @@
   "dek": "US-brokered talks resumed in November and agreed a prisoner swap. Since then Ukraine has hit the Crimean bridge and Russia has kept striking Kyiv and the grid.",
   "seoTitle": "Russia–Ukraine peace talks 2026: timeline",
   "importance": 4,
-  "status": "Putin agrees holiday ceasefires and 3,404-prisoner swap, Trump says",
+  "status": "Swap due 15–16 Dec; Trump presses Zelenskyy to 'make a deal'",
   "tone": "live",
   "big": "3,404",
   "delta": "prisoners to be swapped",
   "bigLabel": "Prisoners, 1,702 from each side, in the exchange Trump said was finalised on 11 December. Kremlin aide Ushakov said it is tentatively set for 15–16 December.",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "glance": {
     "what": "The US brokered three-way talks with Russia and Ukraine in Abu Dhabi in January and February 2026, then they stalled for nine months. They resumed on 10–11 November and agreed a large prisoner exchange, but not the main dispute: Russia wants all of Ukraine's Donbas region. In the week after, Ukraine struck the bridge linking Russia to occupied Crimea three times. On 20 November Russia hit three bridges in Kyiv; Ukraine said eight people were killed.",
     "why": "It is Europe's largest war since 1945. Its course affects energy and food prices, sanctions on Russia (including on the oil India buys) and European security.",
@@ -1159,6 +1159,37 @@
       ],
       "differs": "Trump presented the truces and swap as Putin agreeing to them; Ushakov says Putin proposed them and Trump \"supported our proposal at once\". Kyiv Post says it could not independently verify the numbers.",
       "added": "2026-12-13"
+    },
+    {
+      "date": "2026-12-13",
+      "dateLabel": "13 Dec 2026",
+      "phase": "world",
+      "title": "Zelenskyy warns partners against welcoming Russia back; Trump tells him to 'make a deal'",
+      "summary": "On Sunday 13 December Zelenskyy warned Ukraine's partners not to \"readily welcome Russia back onto the international stage\" while it tries to cause blackouts in winter, AP reports. He said overnight attacks damaged critical infrastructure in six regions, and that in the past week Russia launched about 1,740 drones, nearly 1,500 aerial bombs and more than 80 missiles. He said Ukraine had responded positively to every constructive proposal but Russia \"has always delayed decisions\". Speaking to reporters in Florida on 12 December, Trump said he had pressed Zelenskyy in their call to reach an agreement: \"Russia is a big, big country. And Ukraine is not. You've got to make a deal.\" The exchange of 1,702 prisoners from each side is still expected on 15–16 December, per Kremlin aide Ushakov; it had not taken place as of 13 December.",
+      "status": "Stated · Zelenskyy; Trump",
+      "numbers": [
+        {
+          "k": "Russian drones in a week",
+          "v": "≈ 1,740 (Zelenskyy)"
+        },
+        {
+          "k": "Missiles in a week",
+          "v": "80+ (Zelenskyy)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AP (via ABC News)",
+          "url": "https://abcnews.com/International/wireStory/zelenskyy-warns-partners-welcoming-russia-back-trump-presses-138883749",
+          "primary": true
+        },
+        {
+          "name": "AP (via WSLS)",
+          "url": "https://www.wsls.com/news/world/2026/12/13/zelenskyy-warns-partners-against-welcoming-russia-back-as-trump-presses-him-to-make-a-deal/"
+        }
+      ],
+      "differs": "Zelenskyy has described the swap as \"1,700 for 1,700\"; Trump and Ushakov give 1,702 from each side.",
+      "added": "2026-12-14"
     }
   ]
 }

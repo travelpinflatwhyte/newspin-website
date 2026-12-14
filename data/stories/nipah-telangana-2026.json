@@ -10,14 +10,14 @@
   "seoTitle": "Nipah virus Telangana 2026: timeline",
   "importance": 3,
   "tone": "hot",
-  "status": "Seventh case confirmed; 5 deaths, 579 under watch",
+  "status": "No new cases on 13 Dec; 7 confirmed, 5 deaths, 579 under watch",
   "big": "7",
-  "delta": "▲ confirmed cases",
-  "deltaTone": "bad",
-  "bigLabel": "People who have tested positive for Nipah in Telangana, out of 307 tested, per the state bulletin of 12 December. Five confirmed patients have died. 579 contacts are under watch. Counts may change.",
-  "updated": "2026-12-13",
+  "delta": "no new cases on 13 Dec",
+  "deltaTone": "neutral",
+  "bigLabel": "People who have tested positive for Nipah in Telangana, out of 382 tested, per the state bulletin of 13 December. Five confirmed patients have died. 579 contacts are under watch. Counts may change.",
+  "updated": "2026-12-14",
   "glance": {
-    "what": "Nipah virus has killed five people in Telangana, three in Jagtial district and two in neighbouring Karimnagar, one of them a nurse. Seven people have tested positive out of 307 tested; the seventh, confirmed on 12 December, is a contact of the nurse who was already in quarantine. 579 people are under watch. Officials link the infections to palm toddy, which is banned for now in Jagtial and Karimnagar. A central outbreak team says the situation is \"under control\".",
+    "what": "Nipah virus has killed five people in Telangana, three in Jagtial district and two in neighbouring Karimnagar, one of them a nurse. Seven people have tested positive out of 382 tested; the seventh, confirmed on 12 December, is a contact of the nurse who was already in quarantine. No new cases were found on 13 December. 579 people are under watch. Officials link the infections to palm toddy, which is banned for now in Jagtial and Karimnagar. A central outbreak team says the situation is \"under control\".",
     "why": "Nipah kills 40% to 75% of people it infects, per WHO, and there is no vaccine or specific treatment. It spreads from fruit bats, often through raw palm sap, and can pass between people, so tracing contacts early is how outbreaks are stopped.",
     "next": "Test results for suspected cases; whether officials confirm how the nurse was infected; when the toddy ban is lifted."
   },
@@ -405,6 +405,40 @@
       ],
       "differs": "Deccan Chronicle counts 5 deaths among confirmed patients plus 2 other deaths with similar symptoms that were not confirmed as Nipah.",
       "added": "2026-12-13"
+    },
+    {
+      "date": "2026-12-13",
+      "dateLabel": "13 Dec 2026",
+      "phase": "data",
+      "title": "No new Nipah cases on Sunday; all 75 samples negative",
+      "summary": "Telangana reported no new Nipah cases and no new deaths on 13 December, per the daily state bulletin reported by Telangana Today, Deccan Chronicle and PTI (via ThePrint). All 75 samples tested that day were negative. In all, 382 people have been tested and 7 have tested positive. 579 contacts remain under watch: 299 at home and 280 in hospital isolation. Health workers at the Hyderabad private hospitals where two patients were treated all tested negative and are in 21-day quarantine, Telangana Today reported. Health Minister C Damodar Rajanarasimha ordered a fever survey in affected and nearby villages. Officials caught 33 bats in Jagtial for samples; toddy collection and sale stay banned in Jagtial and Karimnagar while a possible link to bat-contaminated toddy is checked.",
+      "status": "Official data · Telangana Director of Public Health (via Telangana Today, Deccan Chronicle, PTI)",
+      "numbers": [
+        {
+          "k": "Tested positive (total)",
+          "v": "7 of 382"
+        },
+        {
+          "k": "Under watch",
+          "v": "579"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Telangana Today",
+          "url": "https://telanganatoday.com/no-new-nipah-cases-in-telangana",
+          "primary": true
+        },
+        {
+          "name": "Deccan Chronicle",
+          "url": "https://www.deccanchronicle.com/southern-states/telangana/no-fresh-nipah-cases-in-telangana-75-test-negative-2013612"
+        },
+        {
+          "name": "ThePrint (PTI)",
+          "url": "https://theprint.in/india/no-fresh-nipah-case-in-telangana-75-samples-test-negative/3125580/"
+        }
+      ],
+      "added": "2026-12-14"
     }
   ]
 }

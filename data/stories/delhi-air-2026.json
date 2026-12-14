@@ -9,22 +9,22 @@
   "dek": "From a clean October day to Diwali smog, Stage III curbs and their lifting. How Delhi's air turned this season, and what the rules mean for you.",
   "seoTitle": "Delhi AQI and GRAP 2026: winter pollution timeline",
   "importance": 4,
-  "status": "'Poor' at 257 on 12 Dec; 'poor' forecast to 15 Dec",
+  "status": "'Moderate' at 150 on 13 Dec; 'poor' forecast from 15 Dec",
   "tone": "hot",
-  "big": "257",
-  "delta": "▼ poor",
-  "bigLabel": "Delhi's 24-hour average AQI on 12 Dec (via PTI and The Patriot), down from 294 the day before. It was 130 on 8 Dec, the cleanest December day since 2015.",
-  "updated": "2026-12-13",
+  "big": "150",
+  "delta": "▼ moderate",
+  "bigLabel": "Delhi's 24-hour average AQI on 13 Dec (via PTI and The Open Press), down from 257 the day before as strong winds dispersed pollution. The official forecast expects 'poor' air again from 15 Dec.",
+  "updated": "2026-12-14",
   "glance": {
     "what": "Delhi's air turned 'severe' on 13 November, with AQI at 403, then eased into the 'poor' band: 214 at 7 am on 18 November, 289 at 8:30 am on 19 November, 269 at 8 am on 20 November, the season's coldest morning so far, 278 on 21 November, with 25 of 57 stations 'very poor', 237 at 9 am on 22 November, a daily average of 227 on 24 November, 220 on 25 November, 224 on 26 November, 226 on 27 November and 293 for 28 November as a whole, the highest since 14 November, with 29 of 59 stations 'very poor'. On the morning of 29 November it reached 329 ('very poor'), with Chandni Chowk 'severe' at 428. Curbs moved from Stage I on 21 October to Stage III on 6 November; the air commission lifted Stage III on 17 November, leaving Stage I and II in force. Diwali brought the worst festival-day air since 2021.",
     "why": "Air in the 'very poor' and 'severe' bands harms everyone's lungs, especially children, older people and anyone with asthma or heart disease. Each GRAP stage adds limits on construction, vehicles and burning.",
-    "next": "After a 'moderate' 130 on 8 December, the cleanest December day since 2015, Delhi's air slipped back to 'poor': 294 on 11 December and 257 on 12 December. The official forecast expects 'poor' air through 15 December."
+    "next": "The official forecast expects 'moderate' air on 14 December and 'poor' from 15 December; whether GRAP restrictions change; the fog season."
   },
   "keyNumbers": [
     {
-      "label": "Daily AQI, 12 Dec",
-      "value": "257",
-      "note": "poor; 294 on 11 Dec",
+      "label": "Daily AQI, 13 Dec",
+      "value": "150",
+      "note": "moderate; 257 on 12 Dec",
       "hot": true
     },
     {
@@ -51,7 +51,7 @@
       "text": "Entry curbs on non-BS-VI outside vehicles end"
     }
   ],
-  "next": "The official forecast expects 'poor' air through 15 December; whether GRAP restrictions change; the fog season.",
+  "next": "The official forecast expects 'moderate' air on 14 December and 'poor' from 15 December; whether GRAP restrictions change; the fog season.",
   "links": [
     "west-asia-oil"
   ],
@@ -1312,6 +1312,36 @@
       ],
       "differs": "The official forecast expects 'poor' air through 15 December; NewsBytes reported a forecast of daytime AQI of 50–130 for 13–16 December as northwesterly winds arrive.",
       "added": "2026-12-13"
+    },
+    {
+      "date": "2026-12-13",
+      "dateLabel": "13 Dec 2026",
+      "phase": "data",
+      "title": "Strong winds bring Delhi's air down to 'moderate', a daily AQI of 150",
+      "summary": "Delhi's 24-hour average AQI was 150 ('moderate') on Sunday 13 December, down from 257 on Saturday and 294 on Friday, per PTI (via ThePrint) and The Open Press. Strong northwesterly winds helped disperse pollution. Of 59 monitoring stations, 32 were 'moderate', 14 'satisfactory' and 13 'poor'; Jahangirpuri was worst at 255. The official early-warning system forecast 'moderate' air on 14 December, then 'poor' on 15 and 16 December, as lower winds and a shallower mixing layer (the height up to which pollution can spread) are expected. No change to the GRAP curbs was reported. What it means: the clean spell is expected to be short.",
+      "status": "Official data (via PTI, The Open Press)",
+      "numbers": [
+        {
+          "k": "Daily AQI, 13 Dec",
+          "v": "150 (moderate)"
+        },
+        {
+          "k": "Stations 'poor'",
+          "v": "13 of 59"
+        }
+      ],
+      "sources": [
+        {
+          "name": "ThePrint (PTI)",
+          "url": "https://theprint.in/india/aqi-improves-to-moderate-with-strong-winds-in-delhi-settles-at-150/3125505/",
+          "primary": true
+        },
+        {
+          "name": "The Open Press",
+          "url": "https://theopenpress.in/article/delhi-aqi-moderate-150-strong-winds-poor-december-15"
+        }
+      ],
+      "added": "2026-12-14"
     }
   ],
   "deltaTone": "good"

@@ -17,7 +17,7 @@
  "dek": "Elon Musk's AI company shipped Grok 3 to Grok 4.7, merged into SpaceX and bought Cursor. Grok 5 has slipped past every promised date.",
  "seoTitle": "xAI Grok timeline 2025–2026: Grok 4.7, SpaceX, Grok 5",
  "importance": 3,
- "status": "New York Times sues over Grok",
+ "status": "Publisher Skyhorse sues over Grok training",
  "tone": "wait",
  "big": "Grok 4.7",
  "delta": "latest model",
@@ -517,7 +517,27 @@
    ],
    "link": "elon-musk-2026",
    "added": "2026-12-09"
+  },
+  {
+   "date": "2026-12-11",
+   "dateLabel": "11 Dec 2026",
+   "phase": "law",
+   "title": "Book publisher Skyhorse sues SpaceX's AI unit over training Grok on its books",
+   "summary": "Skyhorse Publishing sued SpaceX Super Intelligence and two related companies, formerly xAI, in federal court in Northern California. It alleges they trained Grok on its books taken from pirate online libraries, including Books3, LibGen and Z-Library, and on scans of print copies, without a licence. It asks for a jury trial, damages and a ban on further use. The suit is not a class action. No response from SpaceX was reported; the court has not ruled.",
+   "status": "Filed · not ruled on",
+   "sources": [
+    {
+     "name": "Venture Atlas",
+     "url": "https://www.ventureatlas.org/news/2026-12-11-skyhorse-spacex-grok-copyright",
+     "primary": true
+    },
+    {
+     "name": "Tesla North",
+     "url": "https://teslanorth.com/2026/12/12/skyhorse-publishing-sues-spacex-grok-training/"
+    }
+   ],
+   "added": "2026-12-15"
   }
  ],
- "updated": "2026-12-09"
+ "updated": "2026-12-15"
 }

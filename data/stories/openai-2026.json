@@ -16,13 +16,13 @@
  "dek": "From GPT-4.5 to GPT-6 in 19 months, plus a confidential IPO filing, billions in losses and a race with Anthropic.",
  "seoTitle": "OpenAI timeline 2025–2026: GPT-5 to GPT-6, IPO",
  "importance": 4,
- "status": "WSJ: November sales miss targets; device reveal moves to 2027",
+ "status": "Launches Skydive, letting ChatGPT operate a Mac by voice",
  "tone": "live",
  "big": "≈ $50 bn",
  "delta": "annualised, end-Nov",
  "bigLabel": "OpenAI's annualised revenue pace at the end of November 2026, nearly 20% below its internal target, per the Wall Street Journal",
  "glance": {
-  "what": "OpenAI moved from GPT-5 in August 2025 to the GPT-6 family in September 2026, releasing a new GPT-5.x version roughly every quarter in between. It filed confidentially for an IPO in June 2026, but Sam Altman later ruled out listing this year. On 11 December it released GPT-6.3 Astra, which can take in sound and video directly.",
+  "what": "OpenAI moved from GPT-5 in August 2025 to the GPT-6 family in September 2026, releasing a new GPT-5.x version roughly every quarter in between. It filed confidentially for an IPO in June 2026, but Sam Altman later ruled out listing this year. On 11 December it released GPT-6.3 Astra, which can take in sound and video directly. On 14 December it launched Skydive, which lets ChatGPT operate a Mac by voice.",
   "why": "ChatGPT is the most widely used AI assistant, so OpenAI's choices on models, prices and safety set the pace for the whole industry.",
   "next": "An IPO is expected in 2027; the FT reports OpenAI is struggling to close a $20 billion funding round at a $1.25 trillion valuation. Lawsuits by California (16 November) and Oregon (17 November) are at an early stage. OpenAI's claimed AI-made proofs on matrix multiplication (24 November) and of the extended Riemann hypothesis and the abc conjecture (12 December) await checking by outside mathematicians. OpenAI and Apple are suing each other over device trade secrets; a trial is set for July 2027. The New York Times reports that the NSA asked OpenAI and Anthropic to pause cryptography research; neither has confirmed it."
  },
@@ -1104,7 +1104,38 @@
    ],
    "differs": "Outlets differ on whether the full check of OpenAI's largest set of Lean files (on Schanuel's conjecture) finished: MLQ.ai says one full replay passed, BigGo says a replay ran out of memory part-way.",
    "added": "2026-12-14"
+  },
+  {
+   "date": "2026-12-14",
+   "dateLabel": "14 Dec 2026",
+   "phase": "tech",
+   "title": "OpenAI launches Skydive, which lets ChatGPT operate a Mac by voice",
+   "summary": "OpenAI launched Skydive in the ChatGPT desktop app for Mac. It watches a live video feed of the screen and moves the pointer, clicks, types and switches apps when the user asks by voice or text; users can watch, take over or redirect it. OpenAI says it reacts more than 10 times faster than ChatGPT's earlier computer-control feature. At launch it is for Business Premium users worldwide and Pro subscribers outside the EEA, the UK and Switzerland; Windows and Pro access in Europe are to follow. It uses the same weekly allowance as ChatGPT and Codex, which OpenAI puts at 5 to 25 hours a week at default speed, depending on the plan. OpenAI says it does not keep screen video or microphone audio, except a command log and a text summary when its safety checks flag something.",
+   "status": "Confirmed · OpenAI (via The Decoder, VentureBeat)",
+   "numbers": [
+    {
+     "k": "Speed vs earlier feature",
+     "v": "> 10× (OpenAI)"
+    },
+    {
+     "k": "Weekly use, Pro plans",
+     "v": "5–25 hours"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+     "primary": true
+    },
+    {
+     "name": "VentureBeat",
+     "url": "https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime"
+    }
+   ],
+   "differs": "VentureBeat says Skydive runs only on GPT-6.1 Terra; The Decoder credits OpenAI's GPT-6 model family.",
+   "added": "2026-12-15"
   }
  ],
- "updated": "2026-12-14"
+ "updated": "2026-12-15"
 }

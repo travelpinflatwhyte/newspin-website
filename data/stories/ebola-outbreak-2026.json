@@ -15,7 +15,7 @@
   "delta": "deaths, 11 Dec (Congo)",
   "deltaTone": "bad",
   "bigLabel": "Ebola deaths counted by Congo's health ministry as of 11 December, with 13,037 confirmed cases. Counts may change.",
-  "updated": "2026-12-12",
+  "updated": "2026-12-15",
   "glance": {
     "what": "An outbreak of the Bundibugyo strain of Ebola, declared in May, has infected 13,037 confirmed people in Congo and killed 6,495 as of 11 December, per Congo's health ministry. Almost all new cases are in North Kivu and Ituri provinces in the east, where fighting continues. Uganda, Kenya, Nigeria and France have also had cases. WHO has declared it a global health emergency.",
     "why": "Ebola spreads through contact with an infected person's body fluids and often kills. This strain has no approved vaccine or treatment. Fighting by armed groups in eastern Congo is hampering health workers, and travellers have carried the virus to other countries, which has led to airport screening and travel rules.",
@@ -43,7 +43,7 @@
       "note": "UNICEF"
     }
   ],
-  "forYou": "The risk to people in India is low. India screens arrivals from Congo, Uganda and South Sudan and advises against non-essential travel there. Anyone flying to the US must sign that they have not been in Congo in the past 21 days.",
+  "forYou": "The risk to people in India is low. India screens arrivals from Congo, Uganda and South Sudan and advises against non-essential travel there. Anyone flying to the US must sign that they have not been in Congo in the past 21 days, and the US bars foreign nationals who have been in Congo, Uganda or South Sudan in that time.",
   "upcoming": [
     {
       "date": "2026-12-18",
@@ -625,6 +625,36 @@
         }
       ],
       "added": "2026-12-12"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "10 Dec 2026",
+      "phase": "travel",
+      "title": "US extends its entry ban on foreigners recently in Congo, Uganda or South Sudan by 30 days",
+      "summary": "The US Centers for Disease Control and Prevention (CDC) extended its ban on foreign nationals who have been in Congo, Uganda or South Sudan in the previous 21 days for another 30 days, from 5 pm Eastern time on 10 December, per immigration law firm Fragomen and Daijiworld. It applies whatever the traveller's nationality, unless the CDC changes it sooner. US citizens are not covered by the ban, but those who have been in Congo in the previous 21 days still cannot board commercial flights to the US, per Fragomen. A separate order, under which every passenger flying to the US must sign that they have not been in Congo, runs to 18 December unless changed, per Medical Daily.",
+      "status": "Confirmed · US CDC (via Fragomen)",
+      "numbers": [
+        {
+          "k": "Extension",
+          "v": "30 days from 10 Dec"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Fragomen",
+          "url": "https://www.fragomen.com/insights/united-states-cdc-extends-entry-ban-for-foreign-nationals-recently-in-dr-congo-uganda-or-south-sudan-for-additional-30-days-us-citizen-travel-restrictions-remain.html",
+          "primary": true
+        },
+        {
+          "name": "Daijiworld",
+          "url": "https://daijiworld.com/news/newsDisplay?newsID=1337685"
+        },
+        {
+          "name": "Medical Daily",
+          "url": "https://www.medicaldaily.com/cdc-renews-ebola-entry-ban-congo-uganda-south-sudan-481187"
+        }
+      ],
+      "added": "2026-12-15"
     },
     {
       "date": "2026-12-11",

@@ -14,16 +14,16 @@
   "dek": "US-brokered talks resumed in November and agreed a prisoner swap. Since then Ukraine has hit the Crimean bridge and Russia has kept striking Kyiv and the grid.",
   "seoTitle": "Russia–Ukraine peace talks 2026: timeline",
   "importance": 4,
-  "status": "Swap due 15–16 Dec; Trump presses Zelenskyy to 'make a deal'",
+  "status": "Trump says Christmas truce agreed; swap due in Belarus",
   "tone": "live",
   "big": "3,404",
   "delta": "prisoners to be swapped",
   "bigLabel": "Prisoners, 1,702 from each side, in the exchange Trump said was finalised on 11 December. Kremlin aide Ushakov said it is tentatively set for 15–16 December.",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "glance": {
     "what": "The US brokered three-way talks with Russia and Ukraine in Abu Dhabi in January and February 2026, then they stalled for nine months. They resumed on 10–11 November and agreed a large prisoner exchange, but not the main dispute: Russia wants all of Ukraine's Donbas region. In the week after, Ukraine struck the bridge linking Russia to occupied Crimea three times. On 20 November Russia hit three bridges in Kyiv; Ukraine said eight people were killed.",
     "why": "It is Europe's largest war since 1945. Its course affects energy and food prices, sanctions on Russia (including on the oil India buys) and European security.",
-    "next": "On 11 December Trump said Putin agreed to ceasefires from 31 December to 2 January and from 6 to 8 January, and that a swap of 3,404 prisoners is finalised; the Kremlin says Putin proposed both, and Zelenskyy backs the truces. A pause on 24–26 December is still being considered. Officials from the US, Ukraine, NATO and Europe discussed Ukraine's post-war army in Brussels. The Kremlin said on 7 December no new round of three-way talks is agreed before the New Year. Russia wants all of Donbas; Zelenskyy has offered a ceasefire along the current front line but will not recognise annexed land. The Kremlin has not said whether Putin will attend the G20 summit in Florida on 14–15 December."
+    "next": "Trump says Putin agreed to three holiday ceasefires: 24–26 December (announced at the G20 on 14 December), 31 December–2 January and 6–8 January. The Kremlin says Putin proposed the latter two, and Zelenskyy backs the truces. A swap of 3,404 prisoners is due in Belarus, tentatively on 15–16 December. At the G20 Putin said Ukraine's leaders must \"confirm their legitimacy\" before a peace deal. Russia wants all of Donbas; Zelenskyy has offered a ceasefire along the current front line but will not recognise annexed land."
   },
   "keyNumbers": [
     {
@@ -34,8 +34,8 @@
     },
     {
       "label": "Holiday ceasefires",
-      "value": "2",
-      "note": "31 Dec–2 Jan and 6–8 Jan (Trump)"
+      "value": "3",
+      "note": "24–26 Dec, 31 Dec–2 Jan, 6–8 Jan (Trump)"
     },
     {
       "label": "Gap between rounds",
@@ -53,12 +53,12 @@
     {
       "date": "2026-12-15",
       "label": "15–16 Dec",
-      "text": "Exchange of 3,404 prisoners, tentatively (Kremlin aide Ushakov)"
+      "text": "Exchange of 3,404 prisoners in Belarus, tentatively (Kremlin aide Ushakov, Belarus KGB)"
     },
     {
       "date": "2026-12-24",
       "label": "24–26 Dec",
-      "text": "Christmas pause requested by the US; being considered by both sides (Trump)"
+      "text": "Christmas ceasefire, per Trump (not yet confirmed by Moscow or Kyiv)"
     },
     {
       "date": "2026-12-31",
@@ -71,7 +71,7 @@
       "text": "Orthodox Christmas ceasefire agreed by Putin, per Trump"
     }
   ],
-  "next": "Whether the prisoner swap takes place on 15–16 December; whether a 24–26 December pause is agreed and the New Year and Orthodox Christmas truces hold; whether Trump accepts Zelenskyy's invitation to visit Ukraine.",
+  "next": "Whether the prisoner swap in Belarus takes place on 15–16 December; whether Moscow and Kyiv confirm the 24–26 December truce and the holiday ceasefires hold; whether Trump accepts Zelenskyy's invitation to visit Ukraine.",
   "links": [
     "russian-oil",
     "russia-nato-eastern-flank"
@@ -1134,6 +1134,32 @@
       "added": "2026-12-12"
     },
     {
+      "date": "2026-12-11",
+      "dateLabel": "11 Dec 2026",
+      "phase": "world",
+      "title": "Belarus says the prisoner swap will take place on its territory",
+      "summary": "The head of Belarus's KGB security service, Ivan Tertel, said the large prisoner exchanges between Russia and Ukraine will take place in Belarus next week, organised by Belarus under the patronage of its leader Alexander Lukashenko, per Nasha Niva and h.ua. He spoke after reporting to Lukashenko. Kremlin aide Yuri Ushakov has given the dates as 15–16 December; Ukraine has not officially confirmed them, h.ua reported. US envoy Steve Witkoff said the exchange \"will be the largest during the war\".",
+      "status": "Stated · Belarus KGB; Kremlin (Ushakov)",
+      "numbers": [
+        {
+          "k": "Prisoners per side",
+          "v": "1,702"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Nasha Niva",
+          "url": "https://nashaniva.com/en/411427",
+          "primary": true
+        },
+        {
+          "name": "h.ua",
+          "url": "https://en.h.ua/2026/12/11/largest-prisoner-exchange-belarus-next-week"
+        }
+      ],
+      "added": "2026-12-15"
+    },
+    {
       "date": "2026-12-12",
       "dateLabel": "12 Dec 2026",
       "phase": "world",
@@ -1190,6 +1216,42 @@
       ],
       "differs": "Zelenskyy has described the swap as \"1,700 for 1,700\"; Trump and Ushakov give 1,702 from each side.",
       "added": "2026-12-14"
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "14 Dec 2026",
+      "phase": "world",
+      "key": true,
+      "title": "At the G20, Trump says Russia and Ukraine agreed a 24–26 December Christmas ceasefire; Putin joins by video",
+      "summary": "Opening the G20 summit at his Doral resort near Miami on 14 December, President Trump said Russia and Ukraine had agreed to a \"complete ceasefire\" on 24, 25 and 26 December. \"I've just been informed. I just spoke with the president,\" he said of Putin, per ABC News. This adds to the truces of 31 December–2 January and 6–8 January that Trump announced on 11 December. Putin spoke to the summit by video; Foreign Minister Sergey Lavrov attended in person. Putin denied that Russia had invaded Ukraine, thanked Trump for his \"important contribution\" to \"bringing peace closer\", and said \"the Ukrainian authorities have to confirm their legitimacy\" before a peace deal, per ABC News and Kyiv Post. European Commission President Ursula von der Leyen said to Putin: \"So you can end it any day. Why not today?\" Zelenskyy, who was not invited, had said Ukraine backs the holiday truces; Kyiv Post said neither Moscow nor Kyiv had publicly confirmed the Christmas dates when it reported. What it means: if all three hold, there would be nine days without fighting over the holidays.",
+      "status": "Stated · Trump; not yet confirmed by Moscow or Kyiv",
+      "numbers": [
+        {
+          "k": "Christmas ceasefire",
+          "v": "24–26 Dec (Trump)"
+        },
+        {
+          "k": "Holiday ceasefire days",
+          "v": "9 (if all three hold)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178",
+          "primary": true
+        },
+        {
+          "name": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/92950"
+        },
+        {
+          "name": "Time",
+          "url": "https://time.com/article/2026/12/14/g20-summit-miami-trump-putin-appearance-zelensky-russia-tensions/"
+        }
+      ],
+      "differs": "Time lists the truces as 24–25 December, 31 December–1 January and 6–7 January; Kyiv Post's text gives 24–25 December in one place and 24–26 in another. ABC News quotes Trump as saying 24, 25 and 26 December, and earlier statements gave 31 December–2 January and 6–8 January.",
+      "added": "2026-12-15"
     }
   ]
 }

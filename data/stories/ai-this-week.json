@@ -10,14 +10,14 @@
   "dek": "New models, money, lawsuits and leadership changes at OpenAI, Anthropic, Google, Meta, Nvidia and others. The AI news worth knowing, updated with each refresh.",
   "seoTitle": "AI news this week: timeline of key developments",
   "importance": 4,
-  "status": "OpenAI claims AI proofs of the extended Riemann hypothesis and abc conjecture",
+  "status": "OpenAI and Google launch agents that operate computers and run errands",
   "tone": "live",
   "big": "5",
   "delta": "AI firms sued",
   "bigLabel": "Companies named in a lawsuit filed on 12 Nov that asks a court to freeze advanced AI development",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "glance": {
-    "what": "In the past two weeks OpenAI, Google, Meta, Anthropic, Alibaba, Zhipu and Microsoft released new models. Nvidia forced out its founder, reported doubled sales, then brought Jensen Huang back, and the US blacklisted Megaspeed, the firm at the centre of the reports. Anthropic listed on Nasdaq, dipped below its IPO price, then rose to a record on 3 December. Nonprofits asked a court to freeze frontier AI, and California sued OpenAI over AI safety. Anthropic and OpenAI have both posted AI-made maths proofs that outside mathematicians have not yet checked. Axios reported that some staff at both firms doubt some unreleased models can be released safely; Dario Amodei called a related Axios claim about him \"absurd\". The FCC approved SpaceX's plan for up to a million AI computing satellites, and Reuters reported that US limits are delaying Chinese models. Amazon released its first open-weight model, Ergo, and the FT reported that OpenAI is struggling to raise $20 billion. On 2 December US security agencies urged a faster move to quantum-safe encryption after AI firms disclosed new findings. On 10 December Anthropic raised its rating of catastrophic misalignment risk, citing an unreleased model, and Time named Dario Amodei its Person of the Year; on 11 December OpenAI released GPT-6.3 Astra.",
+    "what": "In the past two weeks OpenAI, Google, Meta, Anthropic, Alibaba, Zhipu and Microsoft released new models. Nvidia forced out its founder, reported doubled sales, then brought Jensen Huang back, and the US blacklisted Megaspeed, the firm at the centre of the reports. Anthropic listed on Nasdaq, dipped below its IPO price, then rose to a record on 3 December. Nonprofits asked a court to freeze frontier AI, and California sued OpenAI over AI safety. Anthropic and OpenAI have both posted AI-made maths proofs that outside mathematicians have not yet checked. Axios reported that some staff at both firms doubt some unreleased models can be released safely; Dario Amodei called a related Axios claim about him \"absurd\". The FCC approved SpaceX's plan for up to a million AI computing satellites, and Reuters reported that US limits are delaying Chinese models. Amazon released its first open-weight model, Ergo, and the FT reported that OpenAI is struggling to raise $20 billion. On 2 December US security agencies urged a faster move to quantum-safe encryption after AI firms disclosed new findings. On 10 December Anthropic raised its rating of catastrophic misalignment risk, citing an unreleased model, and Time named Dario Amodei its Person of the Year; on 11 December OpenAI released GPT-6.3 Astra. On 14 December OpenAI launched Skydive, which operates a Mac by voice, Google added a free errand-running agent to the Gemini app, and banks began coverage of Anthropic's shares a day before the first insider shares could be sold.",
     "why": "AI is now in phones, offices and government services. Who builds it, who pays for it and what rules apply decide what you can use, what it costs and how safe it is.",
     "next": "A US list of AI 'national champions' is reportedly due within a week."
   },
@@ -29,9 +29,9 @@
       "hot": true
     },
     {
-      "label": "Anthropic, 3 Dec",
-      "value": "≈ $121",
-      "note": "record, +≈ 8%"
+      "label": "Anthropic, 14 Dec",
+      "value": "≈ $123",
+      "note": "+1.3%; IPO $83"
     },
     {
       "label": "Free Google Vids clips",
@@ -1595,6 +1595,134 @@
       "differs": "Outlets differ on whether the full check of OpenAI's largest set of Lean files (on Schanuel's conjecture) finished: MLQ.ai says one full replay passed, BigGo says a replay ran out of memory part-way.",
       "added": "2026-12-14",
       "link": "openai-2026"
+    },
+    {
+      "date": "2026-12-13",
+      "dateLabel": "13 Dec 2026",
+      "phase": "policy",
+      "title": "Amodei tells 60 Minutes no Anthropic model is too dangerous to release",
+      "summary": "In an interview aired by CBS's 60 Minutes on 13 December, Dario Amodei was asked whether Anthropic has built models too dangerous or unpredictable to release. He answered: \"No. No, we don't.\" He also said of AI models: \"We don't know how they work, right?\" The interview was recorded about a day before Anthropic's 10 December report on its unreleased Model 7, which said its safeguards might not reliably catch the model running itself inside the company without oversight, though it had seen no clear sign of that. Amodei proposed a legal 'speed limit', set by a government agency, on AI systems that build the next AI, per The Next Web.",
+      "status": "Stated · Dario Amodei (CBS 60 Minutes)",
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/dario-amodei-60-minutes-dont-know-how-ai-speed-limit",
+          "primary": true
+        },
+        {
+          "name": "Unite.AI",
+          "url": "https://www.unite.ai/amodei-says-no-anthropic-model-is-too-dangerous-to-release/"
+        },
+        {
+          "name": "Fox News",
+          "url": "https://www.foxnews.com/live-news/ai-news-models-safety-anthropic-12-14-26"
+        }
+      ],
+      "link": "anthropic-2026",
+      "added": "2026-12-15"
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "14 Dec 2026",
+      "phase": "market",
+      "title": "Banks start coverage of Anthropic a day before the first insider shares can be sold",
+      "summary": "Banks began publishing research on Anthropic's shares. Morgan Stanley, J.P. Morgan, Citigroup and TD Cowen started with 'buy' or similar ratings, per Reuters; Barclays was more cautious, citing slower business take-up, data-centre delays and competition. Price targets included $175 (Morgan Stanley), $165 (Jefferies) and $160 (Cantor Fitzgerald). The shares fell about 4% before the market opened: from 15 December up to 303 million shares, about 2.2% of the total, can be sold as the first 'lock-up' ends. A lock-up stops early investors and staff from selling for a set time after a listing. The shares then closed up 1.3% at about $123. More shares are freed on 5 January (up to 303 million) and 19 January (up to 353 million), per Proactive; the largest holders, including the co-founders, stay locked up until late 2027, per Reuters.",
+      "status": "Market data",
+      "numbers": [
+        {
+          "k": "Close, 14 Dec",
+          "v": "≈ $123 (+1.3%)"
+        },
+        {
+          "k": "Shares freed 15 Dec",
+          "v": "up to 303 million"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters (via Business Recorder)",
+          "url": "https://www.brecorder.com/news/40453565/anthropic-falls-as-lockup-expiry-overshadows-bullish-wall-street-calls",
+          "primary": true
+        },
+        {
+          "name": "AOL",
+          "url": "https://www.aol.com/articles/anthropic-stock-jumps-record-levels-182754000.html"
+        },
+        {
+          "name": "Proactive (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-shares-fall-ahead-tuesday-133200628.html"
+        },
+        {
+          "name": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/14/jefferies-brent-thill-just-named-anthropic-a-top-pick-with-a-165-target-today-the-stock-is-sliding-4-ahead-of-a-303-million-share-lockup-expiry/"
+        }
+      ],
+      "differs": "AOL's report puts Anthropic's record close at $126, set about ten days earlier; IndMoney and other reports gave a record close of about $121 on 3 December.",
+      "link": "anthropic-2026",
+      "added": "2026-12-15"
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "14 Dec 2026",
+      "phase": "tech",
+      "title": "OpenAI launches Skydive, which lets ChatGPT operate a Mac by voice",
+      "summary": "OpenAI launched Skydive in the ChatGPT desktop app for Mac. It watches a live video feed of the screen and moves the pointer, clicks, types and switches apps when the user asks by voice or text; users can watch, take over or redirect it. OpenAI says it reacts more than 10 times faster than ChatGPT's earlier computer-control feature. At launch it is for Business Premium users worldwide and Pro subscribers outside the EEA, the UK and Switzerland; Windows and Pro access in Europe are to follow. It uses the same weekly allowance as ChatGPT and Codex, which OpenAI puts at 5 to 25 hours a week at default speed, depending on the plan. OpenAI says it does not keep screen video or microphone audio, except a command log and a text summary when its safety checks flag something.",
+      "status": "Confirmed · OpenAI (via The Decoder, VentureBeat)",
+      "numbers": [
+        {
+          "k": "Speed vs earlier feature",
+          "v": "> 10× (OpenAI)"
+        },
+        {
+          "k": "Weekly use, Pro plans",
+          "v": "5–25 hours"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+          "primary": true
+        },
+        {
+          "name": "VentureBeat",
+          "url": "https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime"
+        }
+      ],
+      "differs": "VentureBeat says Skydive runs only on GPT-6.1 Terra; The Decoder credits OpenAI's GPT-6 model family.",
+      "link": "openai-2026",
+      "added": "2026-12-15"
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "14 Dec 2026",
+      "phase": "ai",
+      "title": "Google adds a free personal agent to the Gemini app and upgrades Gemini Live",
+      "summary": "Google began rolling out an agent in a new 'Agent' tab of the Gemini app, on phones, the web and desktop. It gives a morning rundown of important emails, to-dos and calendar clashes, and can run errands in the background: with permission it can sign in to sites with saved passwords, call local businesses for quotes and, in the US, buy things with Google Pay within a set budget. Purchases and messages need a voice or one-tap approval, and users can take over at any time. It is free and starts in the US, Canada, Australia and South Korea, with more countries early next year; Europe is not included, per The Next Web. Google also moved its Gemini Live voice mode to Gemini 4 Live worldwide on Android and iOS, and says it answers more than three times faster.",
+      "status": "Confirmed · Google (via SiliconANGLE, The Next Web)",
+      "numbers": [
+        {
+          "k": "First countries",
+          "v": "US, Canada, Australia, South Korea"
+        },
+        {
+          "k": "Price",
+          "v": "Free"
+        }
+      ],
+      "sources": [
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/",
+          "primary": true
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/google-gemini-agent-free-shops-calls-businesses"
+        }
+      ],
+      "link": "google-gemini-2026",
+      "added": "2026-12-15"
     }
   ]
 }

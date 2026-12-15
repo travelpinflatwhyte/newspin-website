@@ -9,63 +9,58 @@
   "people": [
     "Piyush Goyal"
   ],
-  "title": "India–US trade deal: announced in February, still not signed",
-  "dek": "A tariff cut was announced with fanfare. Nine months later, courts, new duties and a sanctions law have kept it in limbo.",
+  "title": "India–US trade deal: talks concluded at the G20, final signing still ahead",
+  "dek": "A tariff cut was announced in February. Ten months later, after courts and new US duties, the two sides concluded talks on an interim deal on 14 December.",
   "seoTitle": "India–US trade deal 2026: tariffs timeline",
   "importance": 4,
-  "status": "Trump to meet Modi at G20; deal 'going fine'",
+  "status": "Interim deal talks concluded at G20; final text not yet signed",
   "tone": "hot",
-  "big": "10%",
-  "delta": "deal unsigned",
-  "bigLabel": "US duty on most Indian goods since 24 Jul",
-  "updated": "2026-12-13",
+  "big": "17%",
+  "delta": "planned under the deal",
+  "bigLabel": "US tariff on eligible Indian goods once the interim deal takes effect, per an Indian government briefing (14 Dec). The current 10% duty applies until then.",
+  "updated": "2026-12-15",
   "glance": {
-    "what": "The US and India announced a deal in February to cut US tariffs on Indian goods to 18% from 50%. On 18 November India's Commerce Secretary said the deal is \"more or less finalised\" but cannot be signed until the US sets its new tariff structure.",
+    "what": "The US and India announced a deal in February to cut US tariffs on Indian goods to 18% from 50%, but it was never signed. On 14 December, at the G20 summit near Miami, the two countries said they had reached a \"substantial conclusion\" of talks on an interim trade deal. Eligible Indian goods would face a 17% US tariff, with more than 1,850 product categories exempt, per an Indian government briefing.",
     "why": "US tariffs decide how competitive Indian exports like textiles, gems, engineering goods and pharma are in India’s biggest export market.",
-    "next": "Trump said on 12 December he will meet Modi at the G20 summit in Miami on 14–15 December and that the trade deal \"is going fine\". Piyush Goyal said on 13 December consensus is \"on the verge of being reached on almost all issues\". Rubio had said on 9 December no announcement is scheduled; a US official said on 12 December there is a \"good chance\" of announcing \"substantial completion\". The US has proposed a tariff of up to 25% on Indian goods, cut to 17% with a trade deal; comments are due by 5 January."
+    "next": "Both governments must now prepare the final text for signature and entry into force; no date has been given. Until then the current 10% US duty applies. Comments on the proposed US tariff of up to 25% on Indian goods are due by 5 January."
   },
   "keyNumbers": [
     {
+      "label": "Planned US tariff",
+      "value": "17%",
+      "note": "under the deal (govt briefing)",
+      "hot": true
+    },
+    {
       "label": "Section 301 duty",
       "value": "10%",
-      "note": "since 24 Jul (current)",
-      "hot": true
+      "note": "since 24 Jul (current)"
+    },
+    {
+      "label": "Exempt categories",
+      "value": "1,850+",
+      "note": "≈ $16 bn of exports"
     },
     {
       "label": "Proposed duty",
       "value": "up to 25%",
-      "note": "17% with a deal (USTR, 25 Nov)"
-    },
-    {
-      "label": "Announced rate",
-      "value": "18%",
-      "note": "never applied"
+      "note": "without a deal (USTR, 25 Nov)"
     },
     {
       "label": "Peak 2025 tariff",
       "value": "50%",
       "note": "before the deal"
-    },
-    {
-      "label": "Signed deal",
-      "value": "None",
-      "note": "as of 18 Nov"
     }
   ],
   "forYou": "If you work in or invest in export-heavy sectors, the final tariff rate matters more than the headlines. Nothing announced is binding until a deal is signed.",
   "upcoming": [
-    {
-      "date": "2026-12-14",
-      "label": "14–15 Dec",
-      "text": "G20 summit in Miami; Trump says he will meet Modi there (no time given)"
-    },
     {
       "date": "2027-01-05",
       "label": "5 Jan",
       "text": "Comments due on the proposed US tariff"
     }
   ],
-  "next": "Trump–Modi meeting at the G20 summit on 14–15 December, and whether \"substantial completion\" of the deal is announced; comments on the proposed 25% US tariff by 5 January.",
+  "next": "Preparation of the final text for signature and entry into force (no date given); comments on the proposed US tariff by 5 January.",
   "links": [
     "us-tariffs-2026",
     "russian-oil",
@@ -571,6 +566,56 @@
       ],
       "differs": "Rubio said on 9 December that no India deal announcement is scheduled at the G20; a US official said on 12 December there is a \"good chance\" of announcing \"substantial completion\".",
       "added": "2026-12-13"
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "14 Dec 2026",
+      "phase": "trade",
+      "key": true,
+      "title": "India and the US conclude talks on an interim trade deal at the G20 summit",
+      "summary": "After Prime Minister Modi met President Trump at the G20 summit at Trump National Doral, near Miami, on 14 December, the two countries issued a joint statement announcing a \"substantial conclusion\" of negotiations on an Interim Bilateral Trade Agreement, the first part of a wider trade deal, per ANI (via The Tribune and Asianet Newsable). Commerce Minister Piyush Goyal and US Trade Representative Jamieson Greer signed documents at the meeting. The statement says both sides will now begin internal processes to prepare the agreement for signature and entry into force; no date was given. Trump called it \"one of the biggest trade deals ever\". Goyal wrote on X: \"The India-US Trade Deal is done!\" Greer said India committed to buy $500 billion of US energy, aircraft and aircraft parts and other goods over five years, per IANS; India's side describes the purchases as an intention. According to an Indian government briefing, eligible Indian goods would face a 17% US tariff, and more than 1,850 product categories worth about $16 billion of exports would be exempt from the extra duty, per Asianet Newsable. Goyal said India kept protection for dairy, meat, poultry, cereals, maize, soymeal and GM foods. What it means: nothing changes for exporters yet; the current 10% US duty stays until the deal takes effect.",
+      "status": "Confirmed · joint statement; terms Stated · Goyal, Greer",
+      "numbers": [
+        {
+          "k": "Planned US tariff",
+          "v": "17% (eligible goods)"
+        },
+        {
+          "k": "Exempt categories",
+          "v": "1,850+ (≈ $16 bn of exports)"
+        },
+        {
+          "k": "US purchases",
+          "v": "$500 bn over five years"
+        }
+      ],
+      "differs": "Several outlets (Al Jazeera, AAP, Deccan Chronicle) report the deal was \"signed\". The joint statement says negotiations reached a \"substantial conclusion\" and that the agreement still has to be prepared for signature. Greer called the $500 billion of purchases a commitment; India says it \"intends\" to buy that amount.",
+      "sources": [
+        {
+          "name": "The Tribune (ANI)",
+          "url": "https://www.tribuneindia.com/news/bilateral-trade-agreement/deal-about-jobs-exports-investment-innovation-piyush-goyal-hails-signing-of-landmark-india-us-trade-deal-calls-it-historic-big-win",
+          "primary": true
+        },
+        {
+          "name": "Asianet Newsable (ANI)",
+          "url": "https://newsable.asianetnews.com/business/india-and-us-reach-substantial-conclusion-on-interim-trade-accord-articleshow-4i6ltbi"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
+        },
+        {
+          "name": "Punjab Kesari (IANS)",
+          "url": "https://english.punjabkesari.com/india/india-commits-to-500-bn-us-purchases-says-greer"
+        },
+        {
+          "name": "Deccan Chronicle (PTI)",
+          "url": "https://www.deccanchronicle.com/business/india-us-sign-first-phase-trade-deal-at-miami-g20-summit-2013991"
+        }
+      ],
+      "link": "us-tariffs-2026",
+      "added": "2026-12-15"
     }
-  ]
+  ],
+  "deltaTone": "neutral"
 }

@@ -10,14 +10,14 @@
   "seoTitle": "Nipah virus Telangana 2026: timeline",
   "importance": 3,
   "tone": "hot",
-  "status": "No new cases on 13 Dec; 7 confirmed, 5 deaths, 579 under watch",
+  "status": "No new cases on 14 Dec; 7 confirmed, 5 deaths, 579 under watch",
   "big": "7",
-  "delta": "no new cases on 13 Dec",
+  "delta": "no new cases on 13–14 Dec",
   "deltaTone": "neutral",
-  "bigLabel": "People who have tested positive for Nipah in Telangana, out of 382 tested, per the state bulletin of 13 December. Five confirmed patients have died. 579 contacts are under watch. Counts may change.",
-  "updated": "2026-12-14",
+  "bigLabel": "People who have tested positive for Nipah in Telangana, out of 438 tested, per the state bulletin of 14 December. Five confirmed patients have died. 579 contacts are under watch. Counts may change.",
+  "updated": "2026-12-15",
   "glance": {
-    "what": "Nipah virus has killed five people in Telangana, three in Jagtial district and two in neighbouring Karimnagar, one of them a nurse. Seven people have tested positive out of 382 tested; the seventh, confirmed on 12 December, is a contact of the nurse who was already in quarantine. No new cases were found on 13 December. 579 people are under watch. Officials link the infections to palm toddy, which is banned for now in Jagtial and Karimnagar. A central outbreak team says the situation is \"under control\".",
+    "what": "Nipah virus has killed five people in Telangana, three in Jagtial district and two in neighbouring Karimnagar, one of them a nurse. Seven people have tested positive out of 438 tested; the seventh, confirmed on 12 December, is a contact of the nurse who was already in quarantine. No new cases were found on 13 or 14 December. Samples from Haryana's Sirsa, where three people who had travelled from Telangana died, all tested negative. 579 people are under watch. Officials link the infections to palm toddy, which is banned for now in Jagtial and Karimnagar. A central outbreak team says the situation is \"under control\".",
     "why": "Nipah kills 40% to 75% of people it infects, per WHO, and there is no vaccine or specific treatment. It spreads from fruit bats, often through raw palm sap, and can pass between people, so tracing contacts early is how outbreaks are stopped.",
     "next": "Test results for suspected cases; whether officials confirm how the nurse was infected; when the toddy ban is lifted."
   },
@@ -31,7 +31,7 @@
     {
       "label": "Under watch",
       "value": "579",
-      "note": "299 home quarantine, 280 isolation (12 Dec)"
+      "note": "299 home quarantine, 280 isolation (14 Dec)"
     },
     {
       "label": "Death rate",
@@ -407,6 +407,36 @@
       "added": "2026-12-13"
     },
     {
+      "date": "2026-12-12",
+      "dateLabel": "12 Dec 2026",
+      "phase": "data",
+      "title": "All 19 samples from Haryana's Sirsa test negative for Nipah",
+      "summary": "All 19 samples collected in Sirsa district, Haryana, tested negative for Nipah at the ICMR-National Institute of Virology in Pune, PTI reported on 12 December, citing official sources. Haryana had issued a Nipah advisory after three Sirsa residents who had travelled home from Kagaznagar in Telangana died. One of the 19 samples came from one of the three. Postmortems attributed one death to a severe lung infection and another to cardiac arrest, PTI reported. Haryana's health minister Arti Singh Rao asked people not to panic.",
+      "status": "Reported · official sources (via PTI)",
+      "numbers": [
+        {
+          "k": "Sirsa samples negative",
+          "v": "19 of 19"
+        }
+      ],
+      "sources": [
+        {
+          "name": "ThePrint (PTI)",
+          "url": "https://theprint.in/india/all-19-samples-from-haryanas-sirsa-test-negative-for-nipah-virus/3124609/",
+          "primary": true
+        },
+        {
+          "name": "Deccan Herald (PTI)",
+          "url": "https://deccanherald.com/india/nipah-virus-all-19-samples-from-haryanas-sirsa-test-negative-4251597"
+        },
+        {
+          "name": "The Federal (PTI)",
+          "url": "https://thefederal.com/category/states/north/haryana/haryana-issues-advisory-on-nipah-virus-death-of-3-sirsa-residents-under-scrutiny-265903"
+        }
+      ],
+      "added": "2026-12-15"
+    },
+    {
       "date": "2026-12-13",
       "dateLabel": "13 Dec 2026",
       "phase": "data",
@@ -439,6 +469,40 @@
         }
       ],
       "added": "2026-12-14"
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "14 Dec 2026",
+      "phase": "data",
+      "title": "No new Nipah cases for a second day; all 56 samples negative",
+      "summary": "Telangana reported no new Nipah cases and no new deaths on Monday 14 December, per the daily state bulletin reported by Telangana Today, Deccan Chronicle and Siasat. All 56 samples tested that day were negative. In all, 438 people have been tested: 7 positive and 431 negative. 579 contacts remain under watch: 299 in home quarantine and 280 in hospital isolation.",
+      "status": "Official data · Telangana health department (via Telangana Today, Deccan Chronicle, Siasat)",
+      "numbers": [
+        {
+          "k": "Tested positive (total)",
+          "v": "7 of 438"
+        },
+        {
+          "k": "Under watch",
+          "v": "579"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Telangana Today",
+          "url": "https://telanganatoday.com/page-1-3-no-fresh-nipah-cases-in-telangana",
+          "primary": true
+        },
+        {
+          "name": "Deccan Chronicle",
+          "url": "https://www.deccanchronicle.com/southern-states/telangana/no-new-nipah-cases-reported-in-telangana-2013920"
+        },
+        {
+          "name": "Siasat",
+          "url": "https://www.siasat.com/nipah-situation-improves-56-samples-test-negative-in-telangana-3601284/"
+        }
+      ],
+      "added": "2026-12-15"
     }
   ]
 }

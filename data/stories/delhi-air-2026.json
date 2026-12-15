@@ -9,22 +9,22 @@
   "dek": "From a clean October day to Diwali smog, Stage III curbs and their lifting. How Delhi's air turned this season, and what the rules mean for you.",
   "seoTitle": "Delhi AQI and GRAP 2026: winter pollution timeline",
   "importance": 4,
-  "status": "'Moderate' at 150 on 13 Dec; 'poor' forecast from 15 Dec",
+  "status": "'Moderate' at 183 on 14 Dec; 'poor' forecast from 15 Dec",
   "tone": "hot",
-  "big": "150",
-  "delta": "▼ moderate",
-  "bigLabel": "Delhi's 24-hour average AQI on 13 Dec (via PTI and The Open Press), down from 257 the day before as strong winds dispersed pollution. The official forecast expects 'poor' air again from 15 Dec.",
-  "updated": "2026-12-14",
+  "big": "183",
+  "delta": "▲ from 150",
+  "bigLabel": "Delhi's 24-hour average AQI on 14 Dec (via The Tribune and The Patriot), up from 150 the day before but still 'moderate'. The official forecast expects 'poor' air from 15 to 17 Dec and beyond.",
+  "updated": "2026-12-15",
   "glance": {
     "what": "Delhi's air turned 'severe' on 13 November, with AQI at 403, then eased into the 'poor' band: 214 at 7 am on 18 November, 289 at 8:30 am on 19 November, 269 at 8 am on 20 November, the season's coldest morning so far, 278 on 21 November, with 25 of 57 stations 'very poor', 237 at 9 am on 22 November, a daily average of 227 on 24 November, 220 on 25 November, 224 on 26 November, 226 on 27 November and 293 for 28 November as a whole, the highest since 14 November, with 29 of 59 stations 'very poor'. On the morning of 29 November it reached 329 ('very poor'), with Chandni Chowk 'severe' at 428. Curbs moved from Stage I on 21 October to Stage III on 6 November; the air commission lifted Stage III on 17 November, leaving Stage I and II in force. Diwali brought the worst festival-day air since 2021.",
     "why": "Air in the 'very poor' and 'severe' bands harms everyone's lungs, especially children, older people and anyone with asthma or heart disease. Each GRAP stage adds limits on construction, vehicles and burning.",
-    "next": "The official forecast expects 'moderate' air on 14 December and 'poor' from 15 December; whether GRAP restrictions change; the fog season."
+    "next": "The official forecast expects 'poor' air from 15 to 17 December and for several days after; whether GRAP restrictions change; the fog season."
   },
   "keyNumbers": [
     {
-      "label": "Daily AQI, 13 Dec",
-      "value": "150",
-      "note": "moderate; 257 on 12 Dec",
+      "label": "Daily AQI, 14 Dec",
+      "value": "183",
+      "note": "moderate; 150 on 13 Dec",
       "hot": true
     },
     {
@@ -51,7 +51,7 @@
       "text": "Entry curbs on non-BS-VI outside vehicles end"
     }
   ],
-  "next": "The official forecast expects 'moderate' air on 14 December and 'poor' from 15 December; whether GRAP restrictions change; the fog season.",
+  "next": "The official forecast expects 'poor' air from 15 to 17 December and for several days after; whether GRAP restrictions change; the fog season.",
   "links": [
     "west-asia-oil"
   ],
@@ -1342,7 +1342,37 @@
         }
       ],
       "added": "2026-12-14"
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "14 Dec 2026",
+      "phase": "data",
+      "title": "Delhi's air stays 'moderate' for a second day, a daily AQI of 183",
+      "summary": "Delhi's 24-hour average AQI rose to 183 on Monday 14 December, up from 150 on Sunday but still 'moderate', per The Tribune and The Patriot. At 4 pm, 32 of the 59 reporting stations were 'moderate', 3 'satisfactory' and 24 'poor'. The official early-warning system forecast 'poor' air from 15 to 17 December and for the six days after, as weaker winds and a shallower mixing layer (the height up to which pollution can spread) make it harder for pollution to disperse. No change to the GRAP curbs was reported. What it means: the two-day clean spell is expected to end this week.",
+      "status": "Official data (via The Tribune, The Patriot)",
+      "numbers": [
+        {
+          "k": "Daily AQI, 14 Dec",
+          "v": "183 (moderate)"
+        },
+        {
+          "k": "Stations 'poor', 4 pm",
+          "v": "24 of 59"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Tribune",
+          "url": "https://www.tribuneindia.com/news/delhi/delhi-air-quality-remains-moderate-for-second-day-aqi-rises-to-183/",
+          "primary": true
+        },
+        {
+          "name": "The Patriot",
+          "url": "https://thepatriot.in/delhi-ncr/delhis-aqi-rises-to-183-remains-moderate-for-second-day-93306"
+        }
+      ],
+      "added": "2026-12-15"
     }
   ],
-  "deltaTone": "good"
+  "deltaTone": "bad"
 }

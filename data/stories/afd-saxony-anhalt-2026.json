@@ -13,13 +13,13 @@
   "dek": "The far right won Saxony-Anhalt's election in September. In December lawmakers made the AfD's Ulrich Siegmund premier, a first for the party.",
   "seoTitle": "AfD Saxony-Anhalt premier 2026: timeline",
   "importance": 3,
-  "status": "AfD moves to quit public broadcasting treaties",
+  "status": "BSW to back AfD motion to end broadcasting treaties",
   "tone": "hot",
   "big": "44",
   "delta": "votes of 83",
   "deltaTone": "neutral",
   "bigLabel": "Votes for Ulrich Siegmund in the second round of the secret ballot on 8 December, two more than the 42 needed. The AfD holds 39 of the 83 seats, so at least five members of other parties backed him (Al Jazeera, RTÉ).",
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "glance": {
     "what": "Saxony-Anhalt, an eastern German state of about 2.1 million people, now has a premier from the Alternative for Germany (AfD). The party won 43.8% in the 6 September state election but fell short of a majority of seats. On 8 December lawmakers elected AfD candidate Ulrich Siegmund, 36, in a second round of a secret ballot. A premier (minister-president) is roughly like a US state governor.",
     "why": "It is the first time a far-right party has led a German state government since World War II. Other parties had long refused to work with the AfD, a policy called the \"firewall\"; at least five lawmakers from other parties voted for Siegmund against their parties' orders. The state's domestic intelligence agency classifies the AfD's Saxony-Anhalt branch as right-wing extremist; the party rejects this. Nationally the AfD leads polls, at 28% per RTÉ.",
@@ -51,12 +51,12 @@
   "forYou": "Nothing changes for people outside Saxony-Anhalt right away. German states run schools, culture and policing and carry out immigration rules; foreign and defence policy stay with the federal government in Berlin, where state governments have no say (deutschland.de).",
   "upcoming": [
     {
-      "date": "2026-12-15",
-      "label": "15 Dec (possibly)",
-      "text": "State parliament may debate the AfD motion to end the broadcasting treaties (ZDF)"
+      "date": "2026-12-16",
+      "label": "16 Dec",
+      "text": "State parliament votes on the AfD motion to end the broadcasting treaties (taz, Handelsblatt)"
     }
   ],
-  "next": "State parliament debates the AfD motion to cancel the broadcasting treaties next week; how the government governs without a majority; the AfD's court challenge to its extremist classification.",
+  "next": "State parliament votes on 16 December on the AfD motion to cancel the broadcasting treaties, which the BSW now backs; how the government governs without a majority; the AfD's court challenge to its extremist classification.",
   "links": [],
   "events": [
     {
@@ -253,6 +253,40 @@
         }
       ],
       "added": "2026-12-12"
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "14 Dec 2026",
+      "phase": "policy",
+      "title": "BSW says it will back the AfD motion to end the broadcasting treaties",
+      "summary": "The BSW party's group in Saxony-Anhalt's parliament will vote for the AfD motion to cancel the state treaties that run and fund public broadcasting, its leader Thomas Schulze told a press conference in Magdeburg on 14 December, per taz and Handelsblatt (both dpa). The motion would end the treaties on 31 December 2029 and set up a commission to prepare a restructuring of the public broadcasters. Schulze said the BSW will not let public broadcasting be dismantled, but that \"carrying on as before\" is not an option: \"It needs a fundamental reform, not a mini-reform.\" The AfD has 39 of the 83 seats and the BSW five, which together would make 44, a majority. Since a change to the state constitution in May, ending a state treaty needs parliament's approval. The vote is due on Wednesday 16 December. The AfD wants to abolish the licence fee households pay and replace ARD, ZDF and Deutschlandradio with a much smaller broadcaster.",
+      "status": "Stated · BSW",
+      "numbers": [
+        {
+          "k": "AfD + BSW seats",
+          "v": "44 of 83"
+        },
+        {
+          "k": "Treaties would end",
+          "v": "31 Dec 2029"
+        }
+      ],
+      "sources": [
+        {
+          "name": "taz (dpa)",
+          "url": "https://taz.de/Sachsen-Anhalt-BSW-will-Kuendigung-der-Medienstaatsvertraege-zustimmen/!6238526/",
+          "primary": true
+        },
+        {
+          "name": "Handelsblatt (dpa)",
+          "url": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-bsw-will-kuendigung-der-medienstaatsvertraege-zustimmen/100277742.html"
+        },
+        {
+          "name": "newstime (Joyn)",
+          "url": "https://newstime.joyn.de/themen/afd/afd-will-rundfunkvertraege-kuendigen-nun-kommt-es-auf-das-bsw-an-230839"
+        }
+      ],
+      "added": "2026-12-15"
     }
   ]
 }

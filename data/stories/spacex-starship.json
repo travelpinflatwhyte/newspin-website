@@ -16,16 +16,16 @@
   "dek": "How the world's largest rocket went from losing both stages on its first flight in 2023 to being caught by its launch tower after almost a day in space, and what comes next.",
   "seoTitle": "SpaceX Starship test flights timeline: Flight 1 to 15",
   "importance": 3,
-  "status": "Flight 16 booster test-fired · launch NET 16 Dec",
+  "status": "Flight 16 set for NET 20 Dec · double catch planned",
   "tone": "hot",
   "big": "15",
   "delta": "test flights",
   "bigLabel": "Starship test flights since April 2023: 10 counted as successes and 5 as failures, as of 14 November 2026",
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "glance": {
     "what": "Starship is SpaceX's giant two-stage rocket: a Super Heavy booster and the Starship spacecraft on top, both meant to be reused. On Flight 15 the spacecraft was caught by the arms of its launch tower in Texas after about 22.5 hours in space, the first time a rocket's upper stage has been recovered this way. The booster's catch was called off and it came down in the Gulf of Mexico.",
     "why": "Reusing both stages, like an aircraft, could make launches much cheaper. Starship is central to SpaceX's next-generation Starlink satellites and to NASA's plan to land astronauts on the Moon.",
-    "next": "SpaceX is expected to try catching both stages on the next flight; launch notices point to no earlier than 16 December, with no official date. Musk said on 7 December that the first launch from Florida will be in January 2027. Mexico has asked the US, through its embassy, for a joint working group on launches and has raised moving the launch site; its environment agency is weighing sanctions over suspected debris, which SpaceX says is not clearly its own. NASA's Moon plans need a demonstration of refuelling in orbit, planned for 2027."
+    "next": "SpaceX says Flight 16 is targeting no earlier than 20 December, pending regulatory approval, and will try to catch both the booster and the ship. The booster for Flight 17, the first planned Florida launch, reached Kennedy Space Center on 12 December; Musk said on 7 December that launch will be in January 2027. Mexico has asked the US, through its embassy, for a joint working group on launches and has raised moving the launch site; its environment agency is weighing sanctions over suspected debris, which SpaceX says is not clearly its own. NASA's Moon plans need a demonstration of refuelling in orbit, planned for 2027."
   },
   "keyNumbers": [
     {
@@ -107,7 +107,7 @@
   ],
   "forYou": "Starship is how SpaceX plans to launch its next-generation Starlink internet satellites, which are bigger and faster than today's. If both stages can be caught and flown again quickly, the cost of getting things into space could fall sharply, which affects everything from satellite internet to Moon missions.",
   "upcoming": [],
-  "next": "Flight 16 from Texas, with launch notices pointing to no earlier than 16 December (Starlust; no official date), and a likely attempt to catch both stages. Musk says the first Florida launch is in January 2027. Mexico has asked the US for a joint working group on launches and has raised moving the launch site.",
+  "next": "Flight 16 from Texas, no earlier than 20 December at 3:00 pm Central (2:30 am IST on 21 Dec), pending approval, with an attempt to catch both stages; backup days 21 and 22 December, else 4 January. Flight 17's booster is in Florida for the first launch there, which Musk says is in January 2027. Mexico has asked the US for a joint working group on launches.",
   "links": [
     "xai-grok-2026",
     "us-flights-ground-stop"
@@ -579,6 +579,53 @@
         }
       ],
       "added": "2026-12-13"
+    },
+    {
+      "date": "2026-12-12",
+      "dateLabel": "12 Dec 2026",
+      "phase": "tech",
+      "title": "Booster for the first Florida Starship launch arrives at Kennedy Space Center",
+      "summary": "Booster 24, the Super Heavy booster for Flight 17, arrived by barge at NASA's Kennedy Space Center in Florida on Saturday after leaving Starbase on 7 December, per Starlust. SpaceX posted: \"Super Heavy has arrived at NASA's Kennedy Space Center, bringing us one step closer to launching Starship from Florida.\" It will be tested before moving to Launch Complex 39A for engine installation and static fires. NASA Administrator Jared Isaacman posted: \"Welcome to Kennedy Space Center. Make yourself at home and come and go as often as you like.\"",
+      "status": "Confirmed · SpaceX",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Starlust",
+          "url": "https://starlust.org/nasa-chief-isaacman-welcomes-starship-flight-17-booster-at-kennedy-space-center/",
+          "primary": true
+        }
+      ],
+      "added": "2026-12-15"
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "14 Dec 2026",
+      "phase": "tech",
+      "title": "SpaceX sets Flight 16 for no earlier than 20 December and will try to catch both stages",
+      "summary": "SpaceX said on X: \"Flight 16 is targeting to launch as early as Sunday, December 20, pending regulatory approval.\" The 75-minute window opens at 3:00 pm Central time (2:30 am IST on 21 December), with further chances on 21 and 22 December; if it does not fly by then, SpaceX would stand down until 4 January 2027, per Drive Tesla and Starlust. SpaceX plans to catch both the Super Heavy booster and the ship at Starbase, Texas, which it says would be \"the first full recovery of an orbital launch system\". Per Starlust, the ship will try its catch only if its systems are confirmed safe. It will carry 24 Starlink V3 satellites, three of them with cameras to inspect its heat shield (Drive Tesla). Air-traffic notices had earlier pointed to 16 December.",
+      "status": "Stated · SpaceX",
+      "numbers": [
+        {
+          "k": "Target date",
+          "v": "20 Dec, 3:00 pm CT (NET)"
+        },
+        {
+          "k": "Starlink V3 satellites",
+          "v": "24"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Drive Tesla",
+          "url": "https://driveteslacanada.ca/news/spacex-starship-flight-16-december-20-launch/",
+          "primary": true
+        },
+        {
+          "name": "Starlust",
+          "url": "https://starlust.org/spacex-sets-december-20-launch-window-for-starship-flight-16-heres-what-could-delay-it-until-2027/"
+        }
+      ],
+      "added": "2026-12-15"
     }
   ]
 }

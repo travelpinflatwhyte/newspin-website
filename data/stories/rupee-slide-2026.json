@@ -9,22 +9,22 @@
   "dek": "From near 89 to the dollar in January to a record low near 96.90, then a rebound in November. What moved the rupee this year.",
   "seoTitle": "Rupee vs dollar 2026: record lows and the rebound",
   "importance": 4,
-  "status": "Up to 92.43 per dollar as oil falls",
+  "status": "Up to 92.19 per dollar, strongest since March",
   "tone": "live",
-  "big": "92.43",
-  "delta": "▲ 0.37% on 11 Dec",
+  "big": "92.19",
+  "delta": "▲ 0.27% on 14 Dec",
   "deltaTone": "neutral",
-  "bigLabel": "Rupees per US dollar at the close on 11 Dec (Business Standard; PTI 92.45). Eight-month high of 92.20 on 25 Nov; record closing low 96.88 on 8 Oct.",
-  "updated": "2026-12-12",
+  "bigLabel": "Rupees per US dollar at the close on 14 Dec (Business Standard; PTI 92.17), the strongest since 11 March. Record closing low 96.88 on 8 Oct.",
+  "updated": "2026-12-15",
   "glance": {
     "what": "The rupee hit a string of record lows in 2026, with a record closing low of 96.88 per dollar on 8 October. It strengthened for most of November, closing at an eight-month high of 92.20 on 25 November. After slipping to 93.00 on 27 November, it rose 60 paise to 92.40 on 30 November on foreign inflows and closed unchanged on 1 December, per PTI. It fell 53 paise to 92.95 on 2 December and ended little changed at 92.97 on 3 December. On 4 December it closed at 93.00 (PTI; Reuters 92.97) after the RBI raised its repo rate by half a point to 6%.",
     "why": "A weaker rupee makes imports like oil, electronics and foreign travel or education more expensive, and adds to inflation.",
-    "next": "The rupee dipped to about 92.75 on 10 December after the US Fed raised rates, then rose to 92.43 on 11 December as oil prices fell and foreign investors bought Indian shares. The Fed has signalled more rises in 2027, which could strengthen the dollar."
+    "next": "The rupee rose to 92.43 on 11 December and to 92.19 on 14 December, its strongest since March, helped by lower commodity prices and foreign inflows, per Business Standard. India's November trade deficit was a record $49.63 billion, which adds to dollar demand. The Fed has signalled more rises in 2027, which could strengthen the dollar."
   },
   "keyNumbers": [
     {
-      "label": "Rupee per $, 11 Dec",
-      "value": "92.43",
+      "label": "Rupee per $, 14 Dec",
+      "value": "92.19",
       "note": "close (Business Standard)",
       "hot": true
     },
@@ -990,6 +990,41 @@
         }
       ],
       "added": "2026-12-12"
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "14 Dec 2026",
+      "phase": "market",
+      "title": "Rupee rises to 92.19 per dollar, its strongest since March",
+      "summary": "The rupee rose 0.27% to 92.19 per US dollar on Monday from 92.43, its strongest level since 11 March and the best performer among Asian currencies that day, per Business Standard. PTI (via ThePrint) gave a close of 92.17. The rupee touched 92.00 during the day. Dealers cited lower commodity prices and foreign investment inflows; Business Standard also cited the RBI's rate rises and said the RBI did not buy dollars as the rupee rose. Gains were trimmed after India's merchandise trade deficit widened to a record $49.63 billion in November, per Business Standard. Foreign institutional investors bought shares worth ₹1,741.99 crore on Monday, per exchange data cited by PTI. What it means: a stronger rupee makes imports such as fuel, electronics and foreign travel slightly cheaper.",
+      "status": "Market data · Business Standard, PTI",
+      "numbers": [
+        {
+          "k": "Close, 14 Dec",
+          "v": "92.19 per $ (+0.27%)"
+        },
+        {
+          "k": "Intraday best",
+          "v": "92.00 per $"
+        },
+        {
+          "k": "Trade deficit, Nov",
+          "v": "$49.63 bn (record)"
+        }
+      ],
+      "differs": "PTI gives a close of 92.17, up 34 paise from its Friday close of 92.51 (its provisional Friday figure was 92.45); Business Standard gives 92.19, up from 92.43. Business Standard's headline says 22 paise, but its levels imply 24.",
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://business-standard.com/finance/news/rupee-closes-at-9-month-high-emerges-as-best-performing-asian-currency-126121401211_1.html",
+          "primary": true
+        },
+        {
+          "name": "PTI (via ThePrint)",
+          "url": "https://theprint.in/economy/rupee-rises-34-paise-against-us-dollar/3126552/"
+        }
+      ],
+      "added": "2026-12-15"
     }
   ]
 }

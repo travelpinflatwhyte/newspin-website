@@ -1,0 +1,218 @@
+{
+ "slug": "cuba-crisis-2026",
+ "short": "US and Cuba",
+ "category": "World",
+ "regions": [
+  "World",
+  "US"
+ ],
+ "people": [
+  "Donald Trump",
+  "Marco Rubio"
+ ],
+ "title": "US and Cuba in 2026: oil blockade, blackouts and talk of exile or force",
+ "dek": "After Maduro's capture, the US cut off Cuba's oil. Blackouts followed. Now reports say Washington has offered Cuba's leaders exile, with military options in reserve.",
+ "seoTitle": "US–Cuba crisis 2026: timeline",
+ "importance": 4,
+ "status": "Reports of US exile offer and military plans; Cuba says 'fables'",
+ "tone": "hot",
+ "big": "3–6",
+ "delta": "Cuban leaders reportedly offered exile",
+ "deltaTone": "neutral",
+ "bigLabel": "Senior Cuban officials offered exile in Turkey, according to a New York Times report of 11 December citing anonymous US officials. Washington has not confirmed it.",
+ "updated": "2026-12-15",
+ "glance": {
+  "what": "Since January the US has used tariffs to stop other countries selling oil to Cuba. With Venezuelan oil cut off after Maduro's capture, Cuba has suffered island-wide blackouts and shortages of medicine. On 11 December US media reported that Washington offered Cuba's top leaders exile in Turkey and that a military operation is awaiting approval.",
+  "why": "About 11 million people live in Cuba, and the UN says the shortages are costing lives. Any US military action against Cuba would be a major event for the Americas and could affect migration, oil markets and US relations with Russia and China.",
+  "next": "Whether Trump approves military action or more talks; three of The Atlantic's sources said a decision could come this month, before the new US Congress meets in early January. Cuba says it will not hand over its sovereignty."
+ },
+ "keyNumbers": [
+  {
+   "label": "Officials offered exile",
+   "value": "3–6",
+   "note": "NYT report, unconfirmed",
+   "hot": true
+  },
+  {
+   "label": "Cuba's population",
+   "value": "≈ 11 m",
+   "note": "NPR"
+  },
+  {
+   "label": "Infant mortality",
+   "value": "9.9 / 1,000",
+   "note": "doubled (UN, June)"
+  },
+  {
+   "label": "Medicines supply",
+   "value": "≈ 30%",
+   "note": "of normal (UN, June)"
+  }
+ ],
+ "forYou": "For most readers nothing changes directly. A US military operation in the Caribbean could move oil prices and disrupt flights and travel to Cuba.",
+ "upcoming": [],
+ "next": "Whether Trump approves a military operation or chooses more talks; Cuba's response; the new US Congress meets in early January.",
+ "links": [
+  "west-asia-oil",
+  "us-tariffs-2026"
+ ],
+ "events": [
+  {
+   "date": "2026-01-30",
+   "dateLabel": "30 Jan 2026",
+   "phase": "trade",
+   "title": "Trump orders tariffs on countries that sell oil to Cuba",
+   "summary": "Weeks after US forces captured Venezuela's Nicolás Maduro on 3 January, cutting off Venezuelan oil to Cuba, President Trump signed an executive order calling Cuba's government an \"unusual and extraordinary threat\". It lets the US put extra tariffs on goods from any country that supplies Cuba with oil. Cuba's foreign minister Bruno Rodríguez called it a \"brutal act of aggression\". Trump said: \"Cuba will be failing pretty soon.\"",
+   "status": "Confirmed · White House",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/1/30/trump-threatens-tariffs-on-countries-supplying-cuba-with-much-needed-oil",
+     "primary": true
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/12/why-is-trump-ramping-up-pressure-on-cuba-and-where-does-turkiye-fit"
+    }
+   ],
+   "added": "2026-12-15",
+   "key": true
+  },
+  {
+   "date": "2026-03-16",
+   "dateLabel": "16 Mar 2026",
+   "phase": "world",
+   "title": "Cuba's national grid collapses, leaving the whole island without power",
+   "summary": "Cuba's power grid failed across the island of about 11 million people, the third major blackout in four months. President Miguel Díaz-Canel said no oil shipments had arrived in more than three months and that surgeries had been postponed for \"tens of thousands\" of people. He had confirmed talks with the US on 13 March.",
+   "status": "Confirmed · Cuban government",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/03/16/nx-s1-5749457/cuba-blackout-sanctions-oil",
+     "primary": true
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/cuba-national-energy-grid-nationwide-blackout"
+    }
+   ],
+   "added": "2026-12-15",
+   "key": true
+  },
+  {
+   "date": "2026-05-20",
+   "dateLabel": "20 May 2026",
+   "phase": "law",
+   "title": "US indicts former president Raúl Castro over the 1996 shootdown of two planes",
+   "summary": "The US unsealed an indictment of Raúl Castro and five others over the 1996 shooting down of two Brothers to the Rescue planes, in which four people died. The charges include conspiracy to kill US nationals and murder. Díaz-Canel called it \"a political manoeuvre, devoid of any legal basis\". The charges have not been tested in court.",
+   "status": "Filed · not ruled on",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/5/20/trump-administration-indicts-cubas-raul-castro-over-1996-plane-shootdown",
+     "primary": true
+    },
+    {
+     "name": "Latin Post",
+     "url": "https://www.latinpost.com/articles/167893/20261214/cuba-says-fables-washington-says-not-yet-where-exile-standoff-stands.htm"
+    }
+   ],
+   "added": "2026-12-15"
+  },
+  {
+   "date": "2026-06-08",
+   "dateLabel": "8 Jun 2026",
+   "phase": "world",
+   "title": "UN rights chief calls for US sanctions on Cuba to be lifted",
+   "summary": "UN High Commissioner for Human Rights Volker Türk said infant mortality in Cuba had doubled to 9.9 per 1,000 births and essential medicines were at about 30% of normal supply. \"Children are dying because doctors lack access to essential medical supplies and medicines. This is unacceptable,\" he said. He also urged Cuba to release people detained arbitrarily.",
+   "status": "Stated · UN human rights office",
+   "numbers": [
+    {
+     "k": "Infant mortality",
+     "v": "9.9 per 1,000 births (doubled)"
+    },
+    {
+     "k": "Essential medicines",
+     "v": "≈ 30% of normal supply"
+    }
+   ],
+   "sources": [
+    {
+     "name": "UN News",
+     "url": "https://news.un.org/en/story/2026/06/1167671",
+     "primary": true
+    }
+   ],
+   "added": "2026-12-15"
+  },
+  {
+   "date": "2026-07-15",
+   "dateLabel": "15 Jul 2026",
+   "phase": "policy",
+   "title": "CBS: the Pentagon has looked at military options for Cuba",
+   "summary": "CBS News reported that the Pentagon examined options including an air assault by thousands of troops from the 101st Airborne Division. Officials stressed that no decision had been made.",
+   "status": "Reported",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/cuba-military-options-pentagon/",
+     "primary": true
+    }
+   ],
+   "added": "2026-12-15"
+  },
+  {
+   "date": "2026-12-11",
+   "dateLabel": "11 Dec 2026",
+   "phase": "policy",
+   "title": "Reports say the US offered Cuba's leaders exile in Turkey and has military plans awaiting approval",
+   "summary": "The New York Times reported, citing anonymous US officials, that the Trump administration offered exile in Turkey to between three and six senior Cuban officials, including Díaz-Canel and Raúl Castro, now 95. The same day The Atlantic, citing six people, reported that a military operation to remove Cuba's leaders was awaiting approval from Trump and Secretary of State Marco Rubio; three said a decision could come this month. Washington has neither confirmed nor denied the offer. Rubio said: \"You can't take these things to the media, whether there are talks or not.\" A US official told NBC that no military build-up in the region suggests an operation is imminent.",
+   "status": "Allegation · New York Times, The Atlantic (anonymous sources)",
+   "differs": "Al Jazeera and Latin Post put the number of officials offered exile at three to six; MercoPress says six. MercoPress says the Times report appeared on Thursday; Al Jazeera and Latin Post say Friday, 11 December.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/12/why-is-trump-ramping-up-pressure-on-cuba-and-where-does-turkiye-fit"
+    },
+    {
+     "name": "MercoPress",
+     "url": "https://en.mercopress.com/2026/12/12/us-offers-cuba-s-leaders-exile-in-turkey-or-risk-of-invasion-nyt-reports"
+    },
+    {
+     "name": "Hürriyet Daily News",
+     "url": "https://www.hurriyetdailynews.com/trump-could-approve-military-action-in-cuba-this-month-report-says-230463"
+    },
+    {
+     "name": "Latin Post",
+     "url": "https://www.latinpost.com/articles/167893/20261214/cuba-says-fables-washington-says-not-yet-where-exile-standoff-stands.htm"
+    }
+   ],
+   "added": "2026-12-15",
+   "key": true
+  },
+  {
+   "date": "2026-12-12",
+   "dateLabel": "12 Dec 2026",
+   "phase": "world",
+   "title": "Cuba calls the exile reports 'fables'; Trump says 'something will probably happen'",
+   "summary": "Cuba's deputy foreign minister Carlos Fernández de Cossío called the reports \"fables\" and said: \"The use of military force against Cuba would be an atrocious international crime with very grave consequences.\" Díaz-Canel told a Communist Party meeting that the threat of aggression is \"real and growing\". Asked about military action, Trump said: \"We're not thinking about that quite yet, but Cuba's in — in dire trouble,\" and added: \"Something will probably happen with Cuba over the not-too-distant future.\"",
+   "status": "Stated · Cuban government, Trump",
+   "sources": [
+    {
+     "name": "Latin Post",
+     "url": "https://www.latinpost.com/articles/167893/20261214/cuba-says-fables-washington-says-not-yet-where-exile-standoff-stands.htm",
+     "primary": true
+    },
+    {
+     "name": "Democracy Now!",
+     "url": "https://www.democracynow.org/2026/12/14/headlines/nyt_trump_administration_has_offered_cubas_leaders_exile_in_turkey"
+    },
+    {
+     "name": "MercoPress",
+     "url": "https://en.mercopress.com/2026/12/12/us-offers-cuba-s-leaders-exile-in-turkey-or-risk-of-invasion-nyt-reports"
+    }
+   ],
+   "added": "2026-12-15"
+  }
+ ]
+}

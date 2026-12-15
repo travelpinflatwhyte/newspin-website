@@ -13,17 +13,17 @@
  "dek": "The former army chief started his own party in 2025, came second in October's election and has now replaced Benjamin Netanyahu as prime minister.",
  "seoTitle": "Gadi Eisenkot in 2026: timeline",
  "importance": 3,
- "status": "Prime Minister of Israel since 10 Dec 2026",
+ "status": "Prime minister; pledges Hamas will be disarmed within 18 months",
  "tone": "hot",
  "big": "58–50",
  "delta": "Knesset confidence vote, 10 Dec",
  "deltaTone": "neutral",
  "bigLabel": "The Knesset approved Eisenkot's government by 58 votes to 50 on 10 December, and he was sworn in as prime minister the same night (Times of Israel, Axios, Al Jazeera).",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "glance": {
   "what": "Gadi Eisenkot is a former chief of staff of Israel's military. He left Benny Gantz's National Unity party in 2025, launched his own party, Yashar, and came second to Netanyahu's Likud in the October 2026 election. On 10 December the Knesset approved his coalition government, ending Benjamin Netanyahu's time as prime minister.",
   "why": "Israel's prime minister shapes the wars and ceasefires in Gaza and the wider region, relations with the US and Iran, and oil and shipping routes through the Middle East. Eisenkot has said he will carry out Trump's Gaza plan; on 14 December his cabinet approved a state inquiry into the 7 October 2023 attack.",
-  "next": "The Supreme Court president is expected to appoint the 7 October inquiry's members. Eisenkot has said he will try to widen his coalition, which depends on outside support from the Arab-led Ra'am party. Netanyahu has said he will try to return."
+  "next": "Eisenkot is preparing to meet Trump in Florida, reportedly next week; no date is set. The Supreme Court president is expected to appoint the 7 October inquiry's members. Eisenkot has said he will try to widen his coalition, which depends on outside support from the Arab-led Ra'am party. Netanyahu has said he will try to return."
  },
  "keyNumbers": [
   {
@@ -53,7 +53,7 @@
   "israel-coalition-talks-2026",
   "west-asia-oil"
  ],
- "next": "Appointment of the 7 October inquiry; efforts to widen the coalition; Netanyahu's next moves as opposition leader.",
+ "next": "A first meeting with Trump in Florida, reportedly next week; appointment of the 7 October inquiry; efforts to widen the coalition; Netanyahu's next moves as opposition leader.",
  "upcoming": [],
  "events": [
   {
@@ -427,6 +427,41 @@
    ],
    "differs": "ANI says the inquiry covers 26 August 2014 (end of the 2014 Gaza war) to 26 January 2026; the Jewish Chronicle describes it as covering the decade before 7 October and the conduct of the war. ANI spells the Supreme Court president's name Isaac Amit.",
    "added": "2026-12-14"
+  },
+  {
+   "date": "2026-12-14",
+   "dateLabel": "14 Dec 2026",
+   "phase": "world",
+   "title": "Eisenkot repeats pledge that Hamas will be 'destroyed or dismantled' within 18 months",
+   "summary": "Opening a cabinet meeting on Monday 14 December, Eisenkot repeated his campaign promise on Hamas: \"We pledged that within 18 months it would either be destroyed or dismantled. Now it is our job to make that happen,\" per World Israel News. TASS, which said the session was broadcast by the prime minister's office, reported the same pledge. Eisenkot first made it at a campaign stop near the Gaza border on 15 October. He also said he is working to repair Israel's international standing, per Malay Mail. A source involved in planning told Malay Mail that Eisenkot is preparing to travel to Florida next week for his first meeting with President Trump; a US official told the Associated Press that Trump will host him at his Mar-a-Lago resort, per American Greatness. No date has been announced.",
+   "status": "Stated · Eisenkot; Reported (Trump meeting)",
+   "numbers": [
+    {
+     "k": "Hamas deadline",
+     "v": "18 months"
+    }
+   ],
+   "sources": [
+    {
+     "name": "World Israel News",
+     "url": "https://worldisraelnews.com/hamas-will-be-destroyed-or-dismantled-within-18-months-eisenkot-vows/",
+     "primary": true
+    },
+    {
+     "name": "TASS",
+     "url": "https://tass.com/world/2234523"
+    },
+    {
+     "name": "Malay Mail",
+     "url": "https://www.malaymail.com/news/world/2026/12/14/israel-pm-eisenkot-pledges-to-destroy-or-disarm-hamas-within-18-months/247188"
+    },
+    {
+     "name": "American Greatness (AP)",
+     "url": "https://amgreatness.com/2026/12/14/trump-to-host-new-israeli-prime-minister-eisenkot-at-mar-a-lago-for-talks-on-iran-and-gaza/"
+    }
+   ],
+   "differs": "Malay Mail quotes him as saying Hamas would be \"destroyed or disarmed\"; World Israel News has \"destroyed or dismantled\" and TASS \"destroyed or disbanded\" (translations differ).",
+   "added": "2026-12-15"
   }
  ]
 }

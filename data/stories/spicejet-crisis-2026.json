@@ -12,16 +12,16 @@
   "dek": "How one of India's oldest budget airlines came to cancel one in five flights, what it owes, and how it plans to raise up to ₹5,500 crore.",
   "seoTitle": "SpiceJet crisis 2026: cancellations, dues, fundraising",
   "importance": 3,
-  "status": "Tribunal reserves order on share suspension; flights paused to 17 Dec",
+  "status": "New auditor named; tribunal order on share suspension due 15 Dec",
   "tone": "hot",
   "big": "Suspended",
   "delta": "BSE trading halted from 10 Dec",
   "bigLabel": "The BSE suspended trading in SpiceJet's shares from 10 December because its quarterly results were not filed on time (Business Standard, NewsBytes). The Securities Appellate Tribunal heard SpiceJet's appeal on 11 December and reserved its order (IANS).",
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "glance": {
     "what": "SpiceJet has paused all its scheduled flights and has extended the pause to 17 December, The Statesman and Live From A Lounge report; it had planned to restart on 11 December. It keeps flying charters. The BSE suspended trading in its shares from 10 December because its March and June quarter results have not been filed, and SpiceJet has appealed. The airline says it is in talks with investors; none of the up to ₹5,500 crore its board approved on 18 November has been raised. The DGCA had already capped it at 20 flights a day, down from 66.",
     "why": "Passengers face last-minute cancellations, long delays and slow refunds. The aviation minister said in September that the regulator was reviewing SpiceJet's operations and finances.",
-    "next": "The Securities Appellate Tribunal heard SpiceJet's appeal against the BSE share suspension on 11 December and will rule later. SpiceJet asked for time until 31 December to fix compliance gaps. Its scheduled flights are paused until at least 17 December, as reported."
+    "next": "The Securities Appellate Tribunal is due to rule on the BSE share suspension on 15 December. SpiceJet named a new auditor, SRGA & Co, from 13 December and has committed to file its June-quarter results by 31 December. Its scheduled flights are paused until at least 17 December, as reported."
   },
   "keyNumbers": [
     {
@@ -64,12 +64,22 @@
   "forYou": "Booked on SpiceJet? Check your flight status on the day and keep proof of any cancellation or long delay. If SpiceJet cancels your flight, ask for a refund or a seat on another flight; DGCA rules set deadlines for airlines to pay refunds.",
   "upcoming": [
     {
+      "date": "2026-12-15",
+      "label": "15 Dec",
+      "text": "Securities Appellate Tribunal due to give its order on the BSE share suspension (Business Standard)"
+    },
+    {
       "date": "2026-12-17",
       "label": "17 Dec",
       "text": "End of SpiceJet's extended pause on scheduled flights (reported, The Statesman)"
+    },
+    {
+      "date": "2026-12-31",
+      "label": "31 Dec",
+      "text": "SpiceJet's deadline to file its overdue June-quarter results (its commitment, per Business Standard)"
     }
   ],
-  "next": "The Securities Appellate Tribunal's order on the BSE suspension; whether scheduled flights restart after 17 December; SEBI's reported review; whether SpiceJet files its pending results and raises fresh money.",
+  "next": "The Securities Appellate Tribunal's order on the BSE suspension, due 15 December (Business Standard); whether scheduled flights restart after 17 December; the June-quarter results SpiceJet has committed to file by 31 December; SEBI's reported review; fresh money.",
   "links": [
     "india-flying-winter-2026",
     "airfares-jet-fuel-2026"
@@ -1055,6 +1065,36 @@
         }
       ],
       "added": "2026-12-13"
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "14 Dec 2026",
+      "phase": "law",
+      "title": "SpiceJet appoints a new auditor; aviation minister says the government wants it to survive",
+      "summary": "SpiceJet's board appointed SRGA & Co, a New Delhi accounting firm, as its statutory auditor from 13 December, replacing Kalyaniwalla & Mistry, which resigned on 5 December, per Business Standard and Business Today. Business Standard reports the airline has committed to file its overdue June-quarter results by 31 December; their delay led the BSE to suspend trading in its shares. A spokesperson said its priorities are \"to complete the pending financial disclosures, facilitate fresh capital infusion\". Business Today reports seven aircraft have been put into storage and resuming flights depends on regulators approving a schedule and on proof of funds. Civil Aviation Minister Ram Mohan Naidu said on 14 December: \"We are trying to support them in the best way we can\", per IANS. Business Standard reports the Securities Appellate Tribunal will give its order on the share suspension on 15 December.",
+      "status": "Confirmed · SpiceJet; Stated · Naidu",
+      "numbers": [
+        {
+          "k": "June-quarter results due",
+          "v": "by 31 Dec (SpiceJet commitment, reported)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://business-standard.com/companies/news/spicejet-appoints-new-auditor-moves-to-clear-pending-financial-results-126121400695_1.html",
+          "primary": true
+        },
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/latest/corporate/story/spicejet-names-srga-co-auditor-in-bid-to-lift-trading-ban-and-unlock-rs5500-crore-lifeline-573045-2026-12-14"
+        },
+        {
+          "name": "Social News XYZ (IANS)",
+          "url": "https://www.socialnews.xyz/2026/12/14/dont-want-any-airline-to-shut-shop-trying-to-support-spicejet-in-best-way-possible-aviation-minister/"
+        }
+      ],
+      "added": "2026-12-15"
     }
   ],
   "deltaTone": "bad"

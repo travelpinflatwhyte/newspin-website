@@ -15,11 +15,11 @@
   "delta": "▲ 50 bps",
   "deltaTone": "neutral",
   "bigLabel": "Repo rate after the 4 Dec hike",
-  "updated": "2026-12-05",
+  "updated": "2026-12-15",
   "glance": {
     "what": "On 4 Dec 2026 the RBI raised its key rate by half a point to 6%, after a quarter-point rise in October. It had cut the rate five times in 2025.",
-    "why": "Retail inflation was 6.09% in October, above the RBI's 6% upper limit, while the economy grew 7.9% in July–September. Borrowers with repo-linked floating loans may see higher EMIs at their next reset.",
-    "next": "The RBI kept its \"calibrated tightening\" stance, which leaves room for more rises; A2Z Taxcorp reports the governor said further moves depend on incoming data. November inflation figures are due on 12 December."
+    "why": "Retail inflation was 6.09% in October and 6.17% in November, above the RBI's 6% upper limit, while the economy grew 7.9% in July–September. Borrowers with repo-linked floating loans may see higher EMIs at their next reset.",
+    "next": "The RBI kept its \"calibrated tightening\" stance, which leaves room for more rises; A2Z Taxcorp reports the governor said further moves depend on incoming data. After November inflation came in at 6.17%, CareEdge's chief economist said she expects a quarter-point rise in February, per ANI; Kotak Mahindra Bank sees room for 0.25–0.50 points more, per Reuters."
   },
   "keyNumbers": [
     {
@@ -46,7 +46,7 @@
   ],
   "forYou": "Home and car loans linked to the repo rate may cost more at their next reset, depending on your loan terms. Fixed-rate loans you already have are not affected.",
   "upcoming": [],
-  "next": "November inflation data due 14 December, per Reuters (earlier reports said 12 December); the RBI says further moves depend on incoming data.",
+  "next": "Next policy meeting in February; some economists expect another quarter-point rise after November inflation of 6.17%. The RBI says further moves depend on incoming data.",
   "links": [
     "inflation-2026",
     "rupee-slide-2026"
@@ -667,6 +667,37 @@
         }
       ],
       "added": "2026-12-05"
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "14 Dec 2026",
+      "phase": "forecast",
+      "title": "November inflation of 6.17% keeps more RBI rate rises in view, economists say",
+      "summary": "Retail inflation was 6.17% in November, up from 6.09% in October and above the RBI's 6% upper limit for a second month, per official data reported by Reuters and ANI. It was below the 6.3% expected in a Reuters poll. Upasna Bhardwaj of Kotak Mahindra Bank said: \"we remain cautious on the way forward\"; she sees room for another 0.25 to 0.50 percentage points of rises, per Reuters. Dhiraj Nim of ANZ said the figure \"neither stokes the need for more hawkishness from the RBI nor calls for dialling it down.\" Rajani Sinha, chief economist at CareEdge Ratings, expects a 0.25-point rise at the RBI's February meeting, per ANI. These are forecasts, not RBI decisions.",
+      "status": "Official data · MoSPI (via Reuters); Stated · economists",
+      "numbers": [
+        {
+          "k": "CPI inflation, Nov",
+          "v": "6.17% (Oct: 6.09%)"
+        },
+        {
+          "k": "CareEdge call, Feb",
+          "v": "+25 bps"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters (via Entrepreneur Asia Pacific)",
+          "url": "https://apac.entrepreneur.com/business-news/indias-inflation-stays-above-tolerance-band-backing-rbis-steep-rate-hike",
+          "primary": true
+        },
+        {
+          "name": "ANI (via Punjab Kesari)",
+          "url": "https://english.punjabkesari.com/business/broad-based-food-inflation-raises-concerns-rbi-may-hike-rates-by-25-bps-in-february-careedge-economist"
+        }
+      ],
+      "link": "inflation-2026",
+      "added": "2026-12-15"
     }
   ],
   "chart": {

@@ -13,22 +13,22 @@
   "dek": "How the US–Iran conflict disrupted the world’s most important oil route, and why it matters so much to India.",
   "seoTitle": "Strait of Hormuz crisis 2026: oil and India",
   "importance": 4,
-  "status": "Brent falls 6% to lowest since August as Iran-war risk eases",
+  "status": "Iran claims new mine strikes in Hormuz; US says false",
   "tone": "live",
-  "big": "$84.77",
-  "delta": "▼ 6.0% on 11 Dec",
-  "bigLabel": "Brent settlement price on 11 Dec, its lowest since August, per CNBC data and The Library market report",
-  "updated": "2026-12-12",
+  "big": "$84.78",
+  "delta": "flat on 14 Dec",
+  "bigLabel": "Brent settlement price on 14 Dec, per AP, near its lowest since August (11 Dec: $84.77)",
+  "updated": "2026-12-15",
   "glance": {
     "what": "Since the war began, shipping through the Strait of Hormuz has been disrupted. Brent peaked near $118 in late October, then fell sharply in November as Qatar mediated talks between Iran and the US, before rebounding on fresh attacks.",
     "why": "India imports most of its crude oil, and a large share of its oil, LNG and almost all its LPG has passed through Hormuz. The government says it absorbed ₹43 of a needed ₹50-a-litre diesel increase.",
-    "next": "Brent fell just under 19% in November, its first monthly fall since June, then jumped nearly 5% on 1 December after Iran's Revolutionary Guards claimed more tankers hit mines near Hormuz (unconfirmed). It fell about 2% on 3 December as US stockpiles grew. The US says the main shipping lanes are clear of mines. Iran says it will keep restricting the strait until the US accepts its terms; Qatar says contacts continue to revive talks. OPEC+ put off decisions on later 2027 quotas to 6 June 2027. On 5 December the Indian-flagged tanker Desh Viraat was hit by an unknown projectile off Fujairah; all 33 Indian crew are safe. On 7 December a Qatari gas tanker was hit in the strait; Qatar blamed Iran. On 9 December a Houthi strike hit Riyadh's Kingdom Tower, injuring 13, but Brent fell to $89.70 as US fuel stocks rose. On 10 December Gadi Eisenkot replaced Benjamin Netanyahu as Israel's prime minister, and the US House voted 213–208 to end the Iran war unless Congress authorises it. Brent fell 6% to $84.77 on 11 December, its lowest since August."
+    "next": "Brent fell just under 19% in November, its first monthly fall since June, then jumped nearly 5% on 1 December after Iran's Revolutionary Guards claimed more tankers hit mines near Hormuz (unconfirmed). It fell about 2% on 3 December as US stockpiles grew. The US says the main shipping lanes are clear of mines. Iran says it will keep restricting the strait until the US accepts its terms; Qatar says contacts continue to revive talks. OPEC+ put off decisions on later 2027 quotas to 6 June 2027. On 5 December the Indian-flagged tanker Desh Viraat was hit by an unknown projectile off Fujairah; all 33 Indian crew are safe. On 7 December a Qatari gas tanker was hit in the strait; Qatar blamed Iran. On 9 December a Houthi strike hit Riyadh's Kingdom Tower, injuring 13, but Brent fell to $89.70 as US fuel stocks rose. On 10 December Gadi Eisenkot replaced Benjamin Netanyahu as Israel's prime minister, and the US House voted 213–208 to end the Iran war unless Congress authorises it. Brent fell 6% to $84.77 on 11 December, its lowest since August. On 12 December the Houthis claimed attacks on Jeddah port and a Saudi oil pipeline (unverified). On 13 December Iran's Guards said five tankers hit mines in Hormuz; the US military called the claim false. Brent settled at $84.78 on 14 December."
   },
   "keyNumbers": [
     {
-      "label": "Brent, 11 Dec",
-      "value": "$84.77",
-      "note": "settlement, −6.0%; lowest since Aug",
+      "label": "Brent, 14 Dec",
+      "value": "$84.78",
+      "note": "settlement, little changed (AP)",
       "hot": true
     },
     {
@@ -1862,6 +1862,71 @@
         }
       ],
       "added": "2026-12-12"
+    },
+    {
+      "date": "2026-12-12",
+      "dateLabel": "12 Dec 2026",
+      "phase": "conflict",
+      "title": "Houthis claim five attacks on Saudi Arabia, including Jeddah port and an oil pipeline",
+      "summary": "Yemen's Houthis said on Saturday they had carried out five attacks on Saudi Arabia, including on Jeddah port, a pumping station on the East-West oil pipeline, a gas plant they said supplies Riyadh, and Riyadh's King Abdullah Financial District, per The Defense Post and Marine Insight, which cite Reuters and AFP. The group said the pipeline station and gas plant caught fire. The claims could not be independently verified, and Saudi Arabia did not immediately comment. The Saudi-led coalition said it intercepted missiles and drones fired at Riyadh. The Houthis called the attacks retaliation for Saudi air strikes in Yemen.",
+      "status": "Stated · Houthis (not independently verified)",
+      "numbers": [
+        {
+          "k": "Attacks claimed",
+          "v": "5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/13/houthis-claim-five-attacks-on-saudi-pipeline-jeddah-port-riyadh/",
+          "primary": true
+        },
+        {
+          "name": "Marine Insight",
+          "url": "https://www.marineinsight.com/houthis-attacks-saudi-jeddah-port-oil-pipeline-houthis-five-attacks-saudi-arabia/"
+        }
+      ],
+      "added": "2026-12-15"
+    },
+    {
+      "date": "2026-12-13",
+      "dateLabel": "13 Dec 2026",
+      "phase": "conflict",
+      "title": "Iran's Guards say five tankers hit mines in Hormuz; US military calls the claim false",
+      "summary": "Iran's Revolutionary Guards navy said five oil tankers struck naval mines and caught fire in the Strait of Hormuz from Saturday night into Sunday, on routes Iran considers unauthorised, per Reuters (via gCaptain) and The Defense Post. It named no ships and did not say whether anyone was hurt, and said some ships were escorted by US military aircraft. US Central Command said on X that \"NO ships have ever hit sea mines while transiting internationally recognized traffic lanes\" and called the claim false, per Reuters. The claims could not be independently verified. Oil rose early on Monday, but Brent settled at $84.78 a barrel, almost unchanged from Friday, per AP (via TV News Check).",
+      "status": "Allegation · Iran's Revolutionary Guards; Stated · US Central Command; Market data · AP",
+      "numbers": [
+        {
+          "k": "Tankers Iran says were hit",
+          "v": "5 (unverified)"
+        },
+        {
+          "k": "Brent, 14 Dec",
+          "v": "$84.78"
+        }
+      ],
+      "differs": "The Defense Post's report of the Guards' first statement gives three tankers; Reuters says a second statement raised the total to five. Intraday oil prices on Monday differ: Quartz reported Brent up 1.5% at $86.01, AP at midday up 0.2% at $84.96.",
+      "sources": [
+        {
+          "name": "Reuters (via gCaptain)",
+          "url": "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/",
+          "primary": true
+        },
+        {
+          "name": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/13/irans-guards-say-us-escorted-tankers-struck-sea-mines-in-hormuz/"
+        },
+        {
+          "name": "AP (via TV News Check)",
+          "url": "https://tvnewscheck.com/business/article/dow-drops-494-nasdaq-sinks-279-sp-500-loses-82/"
+        },
+        {
+          "name": "Quartz",
+          "url": "https://qz.com/oil-climbs-four-month-lows-houthi-attacks-saudi-121426"
+        }
+      ],
+      "added": "2026-12-15"
     }
   ],
   "deltaTone": "neutral"

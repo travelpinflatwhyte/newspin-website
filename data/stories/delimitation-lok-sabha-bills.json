@@ -14,17 +14,17 @@
   "dek": "A plan to enlarge the Lok Sabha and assemblies by half and add seats for women failed in April. A revised version passed both Houses in December.",
   "seoTitle": "Delimitation bill 2026: Lok Sabha seats explained",
   "importance": 4,
-  "status": "President signs; delimitation bills become law",
+  "status": "Law challenged in the Supreme Court",
   "tone": "hot",
   "big": "Law",
   "delta": "President's assent, 12 Dec",
   "deltaTone": "neutral",
   "bigLabel": "President Droupadi Murmu signed the constitutional amendment and two linked bills on 12 December, after at least 19 of 28 states approved (14 were needed).",
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "glance": {
     "what": "Parliament passed bills that raise every state's number of Lok Sabha and assembly seats by 50% and bring in seats reserved for women. The Lok Sabha voted 363 to 166 on 1 December and the Rajya Sabha 177 to 65 on 3 December. At least 19 states approved, and President Droupadi Murmu signed them into law on 12 December. A similar package failed on 17 April 2026, 298 to 230.",
     "why": "Delimitation decides how many MPs and MLAs each state gets and where constituency lines fall. Since 1976 each state's share of Lok Sabha seats has been frozen on 1971 population figures. Southern states, whose populations grew more slowly, have feared losing seats to northern states if seats were redrawn by today's population. Raising every state's seats by the same proportion keeps each state's share as it is. The bills would also bring in the one-third quota for women passed in 2023.",
-    "next": "A delimitation commission, reportedly to be chaired by a serving or retired Supreme Court judge, will redraw constituencies. Kapil Sibal has said the laws will be challenged in court."
+    "next": "A delimitation commission, reportedly to be chaired by a serving or retired Supreme Court judge, will redraw constituencies. A petition filed in the Supreme Court on 14 December challenges the 50% seat increase; no hearing date has been reported."
   },
   "keyNumbers": [
     {
@@ -66,7 +66,7 @@
   ],
   "forYou": "If the bills become law, your state would get more MPs and MLAs, and constituency boundaries would be redrawn, so your constituency may change. One in three seats would be reserved for women. Nothing changes for voters until a delimitation commission redraws the map.",
   "upcoming": [],
-  "next": "Setting up the delimitation commission to redraw the map; a court challenge Kapil Sibal has said is coming.",
+  "next": "Whether the Supreme Court hears the challenge to the seat increase; setting up the delimitation commission to redraw the map.",
   "links": [],
   "events": [
     {
@@ -991,6 +991,28 @@
         }
       ],
       "added": "2026-12-13"
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "14 Dec 2026",
+      "phase": "law",
+      "title": "First Supreme Court challenge filed against the 50% seat increase",
+      "summary": "A lawyer has filed a petition in the Supreme Court challenging the mandatory 50% increase in Lok Sabha and assembly seats, per Bar and Bench and LiveLaw. It targets the Constitution (107th Amendment) Act, 2026, the number the amendment bill took as law, and the Delimitation Act, 2026. The petitioner supports the one-third quota for women but argues it can be brought in within the existing 543 Lok Sabha seats, and that forcing bigger Houses violates the Constitution's basic structure (features Parliament cannot change). The plea says a larger Lok Sabha would shrink the Rajya Sabha's weight in joint sittings, raise the cap on the number of ministers and add public cost. It asks the court to strike down and stay the seat increase. No hearing date had been reported. Kapil Sibal had earlier said the laws would be challenged.",
+      "status": "Filed · not ruled on",
+      "differs": "Bar and Bench reports the plea objects that seats would be shared on 2011 Census figures until 2051; LiveLaw reports it as the 1971 Census.",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Bar and Bench",
+          "url": "https://www.barandbench.com/news/litigation/plea-in-supreme-court-challenges-delimitation-act-and-constitutional-amendment-raising-strength-of-lok-sabha-state-assemblies",
+          "primary": true
+        },
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/top-stories/delimitation-law-challenged-in-supreme-court-for-mandating-50-increase-in-lok-sabha-assembly-seats-to-implement-womens-reservation-562545"
+        }
+      ],
+      "added": "2026-12-15"
     }
   ]
 }

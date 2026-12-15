@@ -9,18 +9,24 @@
   "dek": "Smog and fog delays at Delhi, a six-hour shutdown at Mumbai on 19 November, and the refund rules every flyer should know.",
   "seoTitle": "Flying in India winter 2026: fog delays, Mumbai closure",
   "importance": 3,
-  "status": "IndiGo, Air India Saudi suspensions run to 31 Dec",
+  "status": "Azure outage cancels about 12% of IndiGo flights, 14 Dec",
   "tone": "live",
-  "big": "6 hrs",
-  "delta": "Mumbai shut 19 Nov",
-  "bigLabel": "Both runways at Mumbai airport close from 11 am to 5 pm on Thursday 19 November for annual maintenance, says the airport operator",
-  "updated": "2026-12-08",
+  "big": "≈12%",
+  "delta": "IndiGo flights cancelled",
+  "bigLabel": "Share of IndiGo's scheduled flights cancelled on 14 December after a Microsoft Azure cloud outage hit its systems, per the Civil Aviation Ministry (via MediaNama, The Quint)",
+  "updated": "2026-12-15",
   "glance": {
     "what": "Winter is the hardest season for flying in north India. Smog and fog cut visibility, and airports switch to slower low-visibility procedures. Delhi's airport used them for the first time this season on Diwali night, and close to half of its departures were delayed the next day.",
     "why": "Delays at Delhi spread across the country because so many flights pass through it. Mumbai, India's second-busiest airport, will also stop all flights for six hours on 19 November for runway repairs after the monsoon.",
     "next": "IndiGo has extended its Riyadh and Dammam cancellations to 31 December, the same date as Air India's Saudi suspension; affected passengers can get a refund or another flight. Dense fog usually peaks in December and January."
   },
   "keyNumbers": [
+    {
+      "label": "IndiGo flights cancelled",
+      "value": "≈12%",
+      "note": "14 Dec, Azure outage (ministry)",
+      "hot": true
+    },
     {
       "label": "Mumbai closure",
       "value": "11 am–5 pm",
@@ -336,6 +342,35 @@
         }
       ],
       "added": "2026-12-08"
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "14 Dec 2026",
+      "phase": "tech",
+      "title": "Microsoft Azure outage forces IndiGo to cancel about 12% of its flights",
+      "summary": "A Microsoft Azure cloud outage that ran from about 10:50 pm on 13 December to around 10 am on 14 December hit IndiGo's systems, and the Civil Aviation Ministry said about 12% of IndiGo's scheduled flights were cancelled, per MediaNama and The Quint. The ministry said: \"A Microsoft Azure service disruption affecting IndiGo's systems has led to some flights being rescheduled or cancelled.\" IndiGo runs more than 2,200 flights a day. The Hindu, cited by The Quint, counted 50 IndiGo cancellations at Hyderabad by 11 am, 38 at Chennai and 27 departures at Bengaluru. Microsoft said it was not a cyberattack and customer data was safe. IndiGo offered a full refund or a free date change. What it means: if your flight was cancelled you can claim a refund or rebook; check flight status before leaving for the airport.",
+      "status": "Confirmed · Civil Aviation Ministry",
+      "differs": "Counts of cancelled IndiGo flights vary by source and time: The Indian Express reported 297, NDTV more than 250 and Scroll more than 160 (per The Quint and MediaNama). The ministry gave a share, about 12%.",
+      "numbers": [
+        {
+          "k": "IndiGo flights cancelled",
+          "v": "about 12% (ministry)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "MediaNama",
+          "url": "https://www.medianama.com/2026/12/223-azure-outage-indigo-meta-kotak-hdfc-disruptions/",
+          "primary": true
+        },
+        {
+          "name": "The Quint",
+          "url": "https://www.thequint.com/news/breaking-news/indigo-flights-cancelled-microsoft-azure-outage-impact"
+        }
+      ],
+      "key": true,
+      "added": "2026-12-15"
     }
-  ]
+  ],
+  "deltaTone": "bad"
 }

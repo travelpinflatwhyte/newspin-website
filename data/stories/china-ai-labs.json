@@ -14,7 +14,7 @@
   "dek": "Cheap, open models from DeepSeek, Alibaba, Moonshot and Zhipu closed much of the gap with US labs, and sparked accusations of copying.",
   "seoTitle": "Chinese AI models 2025–2026: DeepSeek V4, Qwen, Kimi",
   "importance": 3,
-  "status": "Reuters: DeepSeek weighs a $250 bn Shanghai listing",
+  "status": "DeepSeek releases an open V4.1 Flash update that can operate a computer",
   "tone": "live",
   "big": "6",
   "delta": "releases in ~2 months",
@@ -632,7 +632,37 @@
         }
       ],
       "added": "2026-12-12"
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "14 Dec 2026",
+      "phase": "ai",
+      "title": "DeepSeek releases V4.1-Flash-1214, an open update that can operate a computer",
+      "summary": "DeepSeek released a new version of its cheaper V4.1 Flash model, free to download under the MIT licence. It adds control of a desktop computer and the ability to call several tools at once. It has a 552-billion-parameter core plus a separate memory of about 196 billion, uses only 8 to 16 billion at a time, and reads up to 1 million tokens. On the OSWorld computer-use test it scored 83.3, up from 74.9 for the October version, in DeepSeek's own testing. The API costs $0.15 per million input tokens and $0.60 per million output tokens off-peak. Running it yourself needs a server with hundreds of gigabytes of memory.",
+      "status": "Confirmed · DeepSeek (via VentureBeat, MarkTechPost)",
+      "numbers": [
+        {
+          "k": "OSWorld V2.1",
+          "v": "74.9 → 83.3 (DeepSeek)"
+        },
+        {
+          "k": "API price, off-peak",
+          "v": "$0.15 / $0.60 per m tokens"
+        }
+      ],
+      "sources": [
+        {
+          "name": "VentureBeat",
+          "url": "https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control",
+          "primary": true
+        },
+        {
+          "name": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/"
+        }
+      ],
+      "added": "2026-12-15"
     }
   ],
-  "updated": "2026-12-12"
+  "updated": "2026-12-15"
 }

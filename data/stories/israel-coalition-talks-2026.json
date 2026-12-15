@@ -13,13 +13,13 @@
   "dek": "Netanyahu's bloc lost its majority in October. On 6 December Gadi Eisenkot said he had formed a minority government; it still needs a Knesset vote.",
   "seoTitle": "Israel coalition talks 2026: Eisenkot vs Netanyahu",
   "importance": 3,
-  "status": "Cabinet approves 7 October state inquiry",
+  "status": "Eisenkot pledges Hamas disarmed within 18 months",
   "tone": "hot",
   "big": "58–50",
   "delta": "confidence vote, 10 Dec",
   "deltaTone": "neutral",
   "bigLabel": "Knesset vote approving Gadi Eisenkot's government on 10 December, with 11 abstentions (Al Jazeera, GV Wire). A simple majority was needed.",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "glance": {
     "what": "Israel voted on 27 October and neither bloc won the 61 seats for a majority. Gadi Eisenkot, a former army chief, formed a minority government that relies on the Arab-majority Ra'am party voting for it from outside. On 10 December the Knesset approved it 58–50, and Eisenkot was sworn in as prime minister, replacing Benjamin Netanyahu.",
     "why": "Israel and the US attacked Iran on 28 February (AP), starting the war that has disrupted oil shipping and pushed up fuel prices worldwide. A new prime minister after Netanyahu's long time in office could shift Israel's approach to Iran, Gaza and the US.",
@@ -50,7 +50,7 @@
   ],
   "forYou": "Who governs Israel affects the course of the war with Iran, and so oil prices, fuel costs and flights over West Asia, including for Indian travellers and workers in the Gulf.",
   "upcoming": [],
-  "next": "Appointment of the 7 October inquiry's members; the government's first votes without a majority of its own.",
+  "next": "Eisenkot's first meeting with Trump in Florida, reportedly next week; appointment of the 7 October inquiry's members; the government's first votes without a majority of its own.",
   "links": [
     "west-asia-oil",
     "gadi-eisenkot-2026"
@@ -702,6 +702,41 @@
       ],
       "differs": "ANI says the inquiry covers 26 August 2014 (end of the 2014 Gaza war) to 26 January 2026; the Jewish Chronicle describes it as covering the decade before 7 October and the conduct of the war. ANI spells the Supreme Court president's name Isaac Amit.",
       "added": "2026-12-14"
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "14 Dec 2026",
+      "phase": "world",
+      "title": "Eisenkot sets an 18-month goal on Hamas; a first Trump meeting is being planned",
+      "summary": "Opening a cabinet meeting on Monday 14 December, Eisenkot repeated his campaign promise on Hamas: \"We pledged that within 18 months it would either be destroyed or dismantled. Now it is our job to make that happen,\" per World Israel News. TASS, which said the session was broadcast by the prime minister's office, reported the same pledge. Eisenkot first made it at a campaign stop near the Gaza border on 15 October. He also said he is working to repair Israel's international standing, per Malay Mail. A source involved in planning told Malay Mail that Eisenkot is preparing to travel to Florida next week for his first meeting with President Trump; a US official told the Associated Press that Trump will host him at his Mar-a-Lago resort, per American Greatness. No date has been announced.",
+      "status": "Stated · Eisenkot; Reported (Trump meeting)",
+      "numbers": [
+        {
+          "k": "Hamas deadline",
+          "v": "18 months"
+        }
+      ],
+      "sources": [
+        {
+          "name": "World Israel News",
+          "url": "https://worldisraelnews.com/hamas-will-be-destroyed-or-dismantled-within-18-months-eisenkot-vows/",
+          "primary": true
+        },
+        {
+          "name": "TASS",
+          "url": "https://tass.com/world/2234523"
+        },
+        {
+          "name": "Malay Mail",
+          "url": "https://www.malaymail.com/news/world/2026/12/14/israel-pm-eisenkot-pledges-to-destroy-or-disarm-hamas-within-18-months/247188"
+        },
+        {
+          "name": "American Greatness (AP)",
+          "url": "https://amgreatness.com/2026/12/14/trump-to-host-new-israeli-prime-minister-eisenkot-at-mar-a-lago-for-talks-on-iran-and-gaza/"
+        }
+      ],
+      "differs": "Malay Mail quotes him as saying Hamas would be \"destroyed or disarmed\"; World Israel News has \"destroyed or dismantled\" and TASS \"destroyed or disbanded\" (translations differ).",
+      "added": "2026-12-15"
     }
   ]
 }

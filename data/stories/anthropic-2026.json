@@ -16,21 +16,21 @@
   "dek": "From Claude 4 to the Mythos-class models, a pause under US export controls, and a Nasdaq listing on 19 November 2026.",
   "seoTitle": "Anthropic timeline 2025–2026: Claude models, IPO",
   "importance": 4,
-  "status": "Raises its rating of catastrophic AI risk; Amodei is Time's Person of the Year",
+  "status": "Banks start coverage; first insider shares can be sold from 15 Dec",
   "tone": "hot",
-  "big": "≈ $121",
-  "delta": "▲ ≈ 8% on 3 Dec",
-  "bigLabel": "Anthropic's share price at the end of trading on 3 Dec (US time), a record, per IndMoney; IPO price $83",
+  "big": "≈ $123",
+  "delta": "▲ 1.3% on 14 Dec",
+  "bigLabel": "Anthropic's share price at the close on 14 Dec (US time), per AOL; IPO price $83",
   "glance": {
     "what": "Anthropic released Claude 4 in May 2025, then a new top model every few months, adding a 'Mythos' tier above Opus in 2026. It filed publicly for an IPO in October and began marketing its shares on 10 November.",
     "why": "Claude is one of the leading AI assistants, especially for coding and business use, and Anthropic's listing is a test of how investors value AI labs.",
-    "next": "On 30 November Anthropic said it will delay pretraining its next model by at least six weeks, to January, for security and alignment work, and Amodei called for laws to slow the AI frontier. The same day it published four papers on the maths behind post-quantum encryption, after online rumours that AI had broken RSA; the papers do not involve RSA, and cryptographers called the attack they describe far from practical. Its shares rose 15.9% that day and another 4% on 1 December, to a record $110.76. On 1 December AWS said businesses can now run Claude in their own data centres. On 2 December US security agencies urged a faster move to quantum-safe encryption after unnamed AI firms disclosed new findings, and Anthropic joined seven companies backing the call; the New York Times reported that the NSA asked Anthropic and OpenAI to pause cryptography research. The shares rose about 8% to a record on 3 December. UK MPs have asked for the unredacted METR report by 4 December, Claude-made proofs of the Riemann Hypothesis and of the VP ≠ VNP conjecture await human checking, and share lock-ups start to lift on 15 December. On 10 December Anthropic raised its rating of misalignment risk from 'very low' to 'low', citing an unreleased internal model, Model 7, and said pretraining of its next model stays on hold until January; the same day Time named Dario Amodei its Person of the Year."
+    "next": "Anthropic joins the Nasdaq-100 on 21 December. Lock-up limits on insider share sales start to end on 15 December, with more shares freed on 5 and 19 January. On 10 December it raised its rating of misalignment risk, citing an unreleased model, Model 7, and kept pretraining of its next model on hold until January; on 13 December Amodei told 60 Minutes that no Anthropic model is too dangerous to release. Claude-made proofs of the Riemann Hypothesis and of the VP ≠ VNP conjecture await human checking, and UK MPs have asked for the unredacted METR report."
   },
   "keyNumbers": [
     {
-      "label": "Price, 3 Dec",
-      "value": "≈ $121",
-      "note": "+≈ 8%; record; IPO price $83",
+      "label": "Price, 14 Dec",
+      "value": "≈ $123",
+      "note": "+1.3%; IPO price $83",
       "hot": true
     },
     {
@@ -55,9 +55,19 @@
       "date": "2026-12-21",
       "label": "21 Dec",
       "text": "Joins the Nasdaq-100 index before trading opens (confirmed by Nasdaq)"
+    },
+    {
+      "date": "2027-01-05",
+      "label": "5 Jan",
+      "text": "Up to 303 million more shares can be sold as lock-up limits lift (per Proactive)"
+    },
+    {
+      "date": "2027-01-19",
+      "label": "19 Jan",
+      "text": "Up to 353 million more shares can be sold (per Proactive)"
     }
   ],
-  "next": "Whether Anthropic gives UK MPs the unredacted METR report (due 4 December; no reply reported as of 5 December, India time); it joins the Nasdaq-100 on 21 December; insider selling limits start to lift on 15 December (per StockAnalysis); human review of the Riemann and VP ≠ VNP proofs.",
+  "next": "First insider shares can be sold from 15 December, more on 5 and 19 January; Anthropic joins the Nasdaq-100 on 21 December; pretraining of its next model is on hold until January; human review of the Riemann and VP ≠ VNP proofs.",
   "links": [
     "ai-model-tracker",
     "openai-2026",
@@ -1438,7 +1448,70 @@
         }
       ],
       "added": "2026-12-13"
+    },
+    {
+      "date": "2026-12-13",
+      "dateLabel": "13 Dec 2026",
+      "phase": "policy",
+      "title": "Amodei tells 60 Minutes no Anthropic model is too dangerous to release",
+      "summary": "In an interview aired by CBS's 60 Minutes on 13 December, Dario Amodei was asked whether Anthropic has built models too dangerous or unpredictable to release. He answered: \"No. No, we don't.\" He also said of AI models: \"We don't know how they work, right?\" The interview was recorded about a day before Anthropic's 10 December report on its unreleased Model 7, which said its safeguards might not reliably catch the model running itself inside the company without oversight, though it had seen no clear sign of that. Amodei proposed a legal 'speed limit', set by a government agency, on AI systems that build the next AI, per The Next Web.",
+      "status": "Stated · Dario Amodei (CBS 60 Minutes)",
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/dario-amodei-60-minutes-dont-know-how-ai-speed-limit",
+          "primary": true
+        },
+        {
+          "name": "Unite.AI",
+          "url": "https://www.unite.ai/amodei-says-no-anthropic-model-is-too-dangerous-to-release/"
+        },
+        {
+          "name": "Fox News",
+          "url": "https://www.foxnews.com/live-news/ai-news-models-safety-anthropic-12-14-26"
+        }
+      ],
+      "added": "2026-12-15"
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "14 Dec 2026",
+      "phase": "market",
+      "title": "Banks start coverage of Anthropic a day before the first insider shares can be sold",
+      "summary": "Banks began publishing research on Anthropic's shares. Morgan Stanley, J.P. Morgan, Citigroup and TD Cowen started with 'buy' or similar ratings, per Reuters; Barclays was more cautious, citing slower business take-up, data-centre delays and competition. Price targets included $175 (Morgan Stanley), $165 (Jefferies) and $160 (Cantor Fitzgerald). The shares fell about 4% before the market opened: from 15 December up to 303 million shares, about 2.2% of the total, can be sold as the first 'lock-up' ends. A lock-up stops early investors and staff from selling for a set time after a listing. The shares then closed up 1.3% at about $123. More shares are freed on 5 January (up to 303 million) and 19 January (up to 353 million), per Proactive; the largest holders, including the co-founders, stay locked up until late 2027, per Reuters.",
+      "status": "Market data",
+      "numbers": [
+        {
+          "k": "Close, 14 Dec",
+          "v": "≈ $123 (+1.3%)"
+        },
+        {
+          "k": "Shares freed 15 Dec",
+          "v": "up to 303 million"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters (via Business Recorder)",
+          "url": "https://www.brecorder.com/news/40453565/anthropic-falls-as-lockup-expiry-overshadows-bullish-wall-street-calls",
+          "primary": true
+        },
+        {
+          "name": "AOL",
+          "url": "https://www.aol.com/articles/anthropic-stock-jumps-record-levels-182754000.html"
+        },
+        {
+          "name": "Proactive (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-shares-fall-ahead-tuesday-133200628.html"
+        },
+        {
+          "name": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/14/jefferies-brent-thill-just-named-anthropic-a-top-pick-with-a-165-target-today-the-stock-is-sliding-4-ahead-of-a-303-million-share-lockup-expiry/"
+        }
+      ],
+      "differs": "AOL's report puts Anthropic's record close at $126, set about ten days earlier; IndMoney and other reports gave a record close of about $121 on 3 December.",
+      "added": "2026-12-15"
     }
   ],
-  "updated": "2026-12-13"
+  "updated": "2026-12-15"
 }

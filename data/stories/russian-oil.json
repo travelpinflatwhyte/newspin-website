@@ -16,11 +16,11 @@
  "big": "1.65",
  "delta": "mbpd from Russia, Nov",
  "bigLabel": "India's Russian crude imports in November, per Kpler data reported by PTI, down from 2.05 mbpd in October. Saudi Arabia and Iraq together supplied about 1.61 mbpd.",
- "updated": "2026-11-30",
+ "updated": "2026-12-15",
  "glance": {
   "what": "Russian crude filled the gap when Hormuz was disrupted. In October the US waived its threatened tariffs on big buyers of Russian oil, and in November India's imports from the Gulf overtook Russia's for the first time since the Iran war began.",
   "why": "Cheap Russian oil cushions India's import bill; being punished for it would raise costs and strain relations with the US.",
-  "next": "Kpler data show India's Russian oil imports fell to about 1.65 million barrels a day in November, and it expects 1.5–1.7 million in December. The US waiver is temporary. Refiners expect to buy less Russian oil in 2027 if Gulf supplies return to normal."
+  "next": "Kpler data show India's Russian oil imports fell to about 1.65 million barrels a day in November, and it expects 1.5–1.7 million in December. Russian discounts for January cargoes widened to $4–6 a barrel below Brent, but refiners kept buying Saudi oil, per Reuters. The US waiver is temporary. Refiners expect to buy less Russian oil in 2027 if Gulf supplies return to normal."
  },
  "keyNumbers": [
   {
@@ -33,6 +33,11 @@
    "label": "Saudi + Iraq, Nov",
    "value": "1.61 mbpd",
    "note": "Kpler, vs 1.03 in Oct"
+  },
+  {
+   "label": "Urals discount, Jan",
+   "value": "$4–6",
+   "note": "below Brent, delivered India (Reuters)"
   },
   {
    "label": "US tariff threat",
@@ -329,6 +334,49 @@
     }
    ],
    "added": "2026-11-30"
+  },
+  {
+   "date": "2026-12-04",
+   "dateLabel": "4 Dec 2026",
+   "phase": "trade",
+   "title": "Russian oil discounts for India widen to $4–$6 a barrel as refiners keep buying Saudi crude",
+   "summary": "Russian Urals crude for January delivery to India traded at $4 to $6 a barrel below Brent, up from $2 to $3 about two weeks earlier, traders told Reuters (via Baird Maritime); The Arabian Post reported the same range. Saudi crude for late-December and January arrival sold at $2 to $3 a barrel above Saudi Arabia's official prices, yet Indian refiners kept buying it. A refining source told Reuters Russian discounts would need to reach double digits to compete with Middle Eastern oil. Saudi Arabia supplied about 790,000 barrels a day to India in October, an eight-month high, passing the UAE as India's second-largest supplier; Russia remains the largest, per Reuters. Separately, Reuters calculations show Urals prices at Russia's western ports fell about 30% in November from October, to about $64 a barrel, their lowest since July. What it means: Russian oil is getting cheaper for Indian refiners, but they are choosing Gulf oil as those supplies return.",
+   "status": "Reported · Reuters (traders, refinery sources)",
+   "numbers": [
+    {
+     "k": "Urals discount, Jan delivery",
+     "v": "$4–6 below Brent"
+    },
+    {
+     "k": "Two weeks earlier",
+     "v": "$2–3 below Brent"
+    },
+    {
+     "k": "Saudi crude to India, Oct",
+     "v": "≈ 790,000 bpd"
+    },
+    {
+     "k": "Urals at Russian western ports, Nov",
+     "v": "≈ $64 (Oct: $91–92)"
+    }
+   ],
+   "differs": "The Arabian Post cites Kpler for November Russian shipments to India of about 1.7 million barrels a day; PTI's report of Kpler data gave 1.65 million.",
+   "sources": [
+    {
+     "name": "Reuters (via Baird Maritime)",
+     "url": "https://www.bairdmaritime.com/shipping/tankers/russia-slashes-urals-crude-prices-yet-india-keeps-buying-saudi-oil",
+     "primary": true
+    },
+    {
+     "name": "The Arabian Post",
+     "url": "https://thearabianpost.com/russian-crude-discounts-reach-6-for-india-deliveries/"
+    },
+    {
+     "name": "Reuters (via Baird Maritime), 3 Dec",
+     "url": "https://www.bairdmaritime.com/shipping/tankers/widening-india-discounts-drag-russian-urals-crude-to-lowest-since-july"
+    }
+   ],
+   "added": "2026-12-15"
   }
  ],
  "deltaTone": "neutral"

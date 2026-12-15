@@ -16,17 +16,17 @@
   "dek": "Nvidia's founder sold chips at record pace, then resigned over a spy report and affairs, returned 11 days later and testified to Congress under oath.",
   "seoTitle": "Jensen Huang in 2026: timeline",
   "importance": 3,
-  "status": "Nvidia CEO · classified House testimony on 10 Dec",
+  "status": "Nvidia CEO · senators press Commerce before 17 Dec hearing",
   "tone": "hot",
   "big": "$133bn",
   "delta": "▼ $44bn since Nov",
   "deltaTone": "neutral",
   "bigLabel": "Huang's net worth in Forbes's 1 December ranking, down from about $177 billion in November (via IBTimes UK)",
-  "updated": "2026-12-11",
+  "updated": "2026-12-15",
   "glance": {
     "what": "Jensen Huang co-founded Nvidia in 1993 and runs it as president and chief executive. He resigned on 12 November after reports that a Megaspeed executive he had a close relationship with was passing information to Beijing, and after reports of two affairs. Nvidia's board reinstated him on 23 November.",
     "why": "Nvidia's sales and share price move global markets, and Huang has pushed to sell chips in China while saying it should not get the newest ones. In December he testified under oath to House and Senate committees, where he said Nvidia chips are being smuggled into China.",
-    "next": "Huang gave classified testimony to the House Intelligence Committee on 10 December; its chair said he was disappointed by some answers. The board's independent investigation continues, and Nvidia faces eight shareholder lawsuits disclosed in its 9 December filing. Senators have discussed subpoenas for Nvidia's board members."
+    "next": "Rep. Maxine Waters has asked the SEC to investigate his reinstatement, and four senators have asked the Commerce Department to check whether Nvidia misled officials and to pull its China chip licences, ahead of Commerce Secretary Howard Lutnick's Senate hearing on 17 December. The board's independent investigation continues, and Nvidia faces eight shareholder lawsuits disclosed in its 9 December filing."
   },
   "keyNumbers": [
     {
@@ -63,7 +63,7 @@
     "elon-musk-2026",
     "sam-altman-2026"
   ],
-  "next": "The Nvidia board's investigation; eight shareholder lawsuits; possible subpoenas for Nvidia board members; Lutnick's Senate hearing on 17 December.",
+  "next": "Lutnick's Senate hearing on 17 December; the SEC's reply to Rep. Waters, asked for by 23 December; the Nvidia board's investigation; eight shareholder lawsuits; possible subpoenas for Nvidia board members.",
   "upcoming": [],
   "events": [
     {
@@ -508,6 +508,59 @@
         }
       ],
       "added": "2026-12-11",
+      "link": "nvidia-huang-investigation"
+    },
+    {
+      "date": "2026-12-11",
+      "dateLabel": "11 Dec 2026",
+      "phase": "law",
+      "title": "Maxine Waters asks the SEC to investigate Huang's reinstatement and the White House's role",
+      "summary": "Rep. Maxine Waters, the top Democrat on the House Financial Services Committee, wrote to SEC Chairman Paul Atkins asking for an immediate investigation into Nvidia's reinstatement of Jensen Huang and whether Nvidia broke securities laws. She also asked for a probe of possible insider trading by federal officials and their associates, and for disclosure of any assurances the White House gave about enforcement. She said there is \"no reason to pause, narrow, or close the Commission's investigation\" and asked for a written reply by 23 December. Nvidia's quarterly filing of 9 December says it received assurances \"through outside legal counsel\" from senior White House staff that the government had no evidence Huang broke any laws, per 24/7 Wall St. The SEC has not said it is investigating.",
+      "status": "Stated · Waters (a request, not a finding)",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "House Financial Services Committee Democrats",
+          "url": "https://democrats-financialservices.house.gov/news/documentsingle.aspx?DocumentID=415518",
+          "primary": true
+        },
+        {
+          "name": "24/7 Wall St",
+          "url": "https://247wallst.com/investing/2026/12/12/nvidia-stock-faces-a-new-headache-from-washington-over-jensen-huang/"
+        }
+      ],
+      "added": "2026-12-15",
+      "link": "nvidia-huang-investigation"
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "14 Dec 2026",
+      "phase": "law",
+      "title": "Four senators from both parties ask Lutnick to pull Nvidia's China chip licences",
+      "summary": "Senators Elizabeth Warren and Andy Kim (Democrats) and Jim Banks and John Kennedy (Republicans), all on the Senate Banking Committee, wrote to Commerce Secretary Howard Lutnick asking him to immediately suspend or revoke active licences for Nvidia AI chips and servers going to China or to go-betweens in Southeast Asia. They named Malaysia, Thailand, Vietnam and Singapore. They also asked Commerce to determine whether Nvidia made \"materially false or misleading\" statements to officials, and to add more firms, including Megaspeed affiliates, to the trade blacklist. They said they had asked him to act in March and he \"appears to have taken no action\", per Oninvest. They want a written commitment before his hearing on Thursday 17 December. The Washington Post first reported the draft letter. No response from Commerce or Nvidia was reported.",
+      "status": "Stated · Senators Warren, Kim, Banks and Kennedy (a request, not a finding)",
+      "numbers": [
+        {
+          "k": "Senators",
+          "v": "4 (2 Democrats, 2 Republicans)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Bureau",
+          "url": "https://www.thebureau.news/p/bipartisan-group-of-senators-demand",
+          "primary": true
+        },
+        {
+          "name": "Oninvest",
+          "url": "https://en.oninvest.com/article/four-u-s-senators-urge-immediate-halt-to-nvidia-ai-chip-exports-to-china"
+        },
+        {
+          "name": "Breitbart News",
+          "url": "https://www.breitbart.com/tech/2026/12/14/senators-call-on-howard-lutnick-to-crack-down-on-nvidia-chip-exports-to-china-southeast-asia/"
+        }
+      ],
+      "added": "2026-12-15",
       "link": "nvidia-huang-investigation"
     }
   ]

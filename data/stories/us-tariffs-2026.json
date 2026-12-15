@@ -15,23 +15,23 @@
  "dek": "The Supreme Court threw out Trump's emergency tariffs in February. Washington has been rebuilding them, law by law, ever since. Here is where they stand.",
  "seoTitle": "US tariffs 2026: Supreme Court ruling, Section 122 and Section 301 explained",
  "importance": 4,
- "status": "Vietnam deal due at G20; battery import probe opens",
+ "status": "Vietnam deal signed, India talks concluded; Trump–Xi meet on 15 Dec",
  "tone": "hot",
  "big": "25%",
  "delta": "proposed for India",
  "deltaTone": "neutral",
  "bigLabel": "Highest proposed US tariff on Indian goods under the 25 Nov plan (now 10%)",
- "updated": "2026-12-13",
+ "updated": "2026-12-15",
  "glance": {
   "what": "In February the US Supreme Court ruled that Trump's emergency tariffs were illegal. The US replaced them with a temporary 10% tariff, then in July with 10% or 12.5% tariffs on 60 economies. On 25 November it proposed further tariffs on 14 economies, up to 25% for India and 35% for Vietnam. China, Japan, the EU and Singapore objected; China said it would take \"necessary measures\".",
   "why": "Tariffs are taxes paid by US importers on foreign goods. Higher rates make exports such as Indian textiles, gems and engineering goods dearer in the US, and can raise prices for US shoppers.",
-  "next": "Comments on the new proposal are due by 5 January 2027 and hearings begin on 25 January. No start date has been set; USTR Jamieson Greer said none of the new tariffs is likely to take effect for at least a couple of months. An appeal over the temporary 10% tariff is still pending."
+  "next": "Trump and Xi Jinping meet on 15 December to discuss extending the US–China truce, which ends on 10 January. Comments on the new tariff proposal are due by 5 January 2027 and hearings begin on 25 January. USTR Jamieson Greer said none of the new tariffs is likely to take effect for at least a couple of months. An appeal over the temporary 10% tariff is still pending."
  },
  "keyNumbers": [
   {
    "label": "India, proposed",
    "value": "up to 25%",
-   "note": "17% with a trade deal",
+   "note": "17% under the deal concluded 14 Dec",
    "hot": true
   },
   {
@@ -42,7 +42,7 @@
   {
    "label": "Vietnam, proposed",
    "value": "up to 35%",
-   "note": "highest of the 14"
+   "note": "deal signed 14 Dec; rate not given"
   },
   {
    "label": "Refunds accepted",
@@ -53,9 +53,9 @@
  "forYou": "If you work for an exporter or own shares in export-heavy companies, the final US rate matters more than the proposal. Nothing proposed on 25 November applies yet, and rates can change after hearings or trade deals.",
  "upcoming": [
   {
-   "date": "2026-12-14",
-   "label": "14–15 Dec",
-   "text": "G20 summit near Miami: Trump to sign a Vietnam trade deal and meet Xi (White House)"
+   "date": "2026-12-15",
+   "label": "15 Dec",
+   "text": "Trump–Xi meeting and dinner at the G20; extension of the US–China truce (ends 10 Jan) on the agenda"
   },
   {
    "date": "2027-01-05",
@@ -78,7 +78,7 @@
    "text": "USTR hearings on the proposed tariffs begin"
   }
  ],
- "next": "Public comments by 5 January, hearings from 25 January, and the appeal over the temporary tariff.",
+ "next": "Trump–Xi talks on 15 December on extending the US–China truce; public comments by 5 January, hearings from 25 January, and the appeal over the temporary tariff.",
  "links": [
   "india-us-trade-deal",
   "us-markets-daily",
@@ -568,6 +568,41 @@
    ],
    "link": "india-us-trade-deal",
    "added": "2026-12-13"
+  },
+  {
+   "date": "2026-12-14",
+   "dateLabel": "14 Dec 2026",
+   "phase": "trade",
+   "title": "Trump signs a trade deal with Vietnam and announces one with India at the G20; no deal with Mexico",
+   "summary": "Trump and Vietnam's President To Lam signed a trade agreement on 14 December at the G20 summit at Trump National Doral, near Miami, per Reuters. Trump called it \"a gold standard trade deal\" and said Vietnam would remove tariffs on almost all US exports and other trade barriers. Vietnamese firms agreed to buy more than $2.6 billion of US farm goods, per Reuters, and more than 20 Boeing 777 planes would be sold to a Vietnamese airline, per AP (via Just the News). The US tariff rate on Vietnamese goods under the deal was not given; the US had proposed up to 35% on 25 November. The US and India also announced a \"substantial conclusion\" of talks on an interim deal. Mexico's President Claudia Sheinbaum said there would be no deal with the US at the summit: \"We agreed on Friday that we wouldn't sign it now, but that we would keep working,\" per AP. At the opening session Xi Jinping said: \"Protectionism cannot protect or nurture new industries or new jobs\"; Trump said: \"The tariffs are rewarding businesses because when you build in the United States, there's no tariff,\" per Reuters. The two are due to discuss extending their trade truce on 15 December.",
+   "status": "Confirmed · Reuters, AP",
+   "numbers": [
+    {
+     "k": "Vietnam farm purchases",
+     "v": "$2.6 bn+"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Reuters (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/economy/policy/articles/trump-vietnamese-president-lam-sign-205829807.html",
+     "primary": true
+    },
+    {
+     "name": "Just the News (AP)",
+     "url": "https://justthenews.com/nation/economy/us-vietnam-sign-trade-deal-g20-summit-including-boeing-planes-and-end-tariffs-us"
+    },
+    {
+     "name": "KRCG (AP)",
+     "url": "https://krcgtv.com/news/nation-world/mexico-us-fail-to-strike-a-trade-deal-as-g20-summit-kicks-off-mexican-president-says"
+    },
+    {
+     "name": "Reuters (via MarketScreener)",
+     "url": "https://www.marketscreener.com/news/xi-trump-split-on-tariffs-ahead-of-trade-talks-at-g20-summit-ce7850deda81f32c"
+    }
+   ],
+   "link": "india-us-trade-deal",
+   "added": "2026-12-15"
   }
  ]
 }

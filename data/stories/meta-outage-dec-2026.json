@@ -11,25 +11,25 @@
   "Meta"
  ],
  "title": "Instagram, WhatsApp and Facebook go down: the Meta outage",
- "dek": "Meta's apps failed for users in the US, India and elsewhere on Monday morning, India time. What stopped working, how many reported it, and what Meta has said.",
+ "dek": "Meta's apps failed for users in the US, India and elsewhere on Monday morning, India time. What stopped working, how many reported it, and what Meta said caused it.",
  "seoTitle": "Instagram, WhatsApp outage: Meta timeline",
  "importance": 3,
- "status": "Disruption reported; Meta has not explained the cause",
- "tone": "live",
- "big": "32,900+",
- "delta": "Instagram problem reports, US",
- "bigLabel": "Instagram problem reports in the US on Downdetector as of 10:06 am IST (11:36 pm US Eastern), per Reuters. Downdetector counts are user reports, not a measure of how many people were affected, and figures differ between outlets.",
- "updated": "2026-12-14",
+ "status": "Restored · Meta blames an internal technical issue",
+ "tone": "quiet",
+ "big": "≈ 4 h",
+ "delta": "main disruption, per BBC",
+ "bigLabel": "The BBC said problems appeared to fall mainly between 04:00 and 08:00 GMT on 14 December (about 9:30 am to 1:30 pm IST), per Inquisitr. Meta has not given an official duration.",
+ "updated": "2026-12-15",
  "glance": {
-  "what": "From about 9:30 am IST on Monday 14 December (Sunday night in the US), users reported problems with Instagram, WhatsApp, Facebook and Meta's Muse app. Feeds would not load, posts failed, and WhatsApp users could not send photos or documents, though text messages still went through, outlets reported. Problem reports came from the US, India, the UAE and other countries.",
+  "what": "From about 9:30 am IST on Monday 14 December (Sunday night in the US), users reported problems with Instagram, WhatsApp, Facebook and Meta's Muse app. Feeds would not load, posts failed, and WhatsApp users could not send photos or documents, though text messages still went through, outlets reported. Problem reports came from the US, India, the UAE and other countries. Later on Monday Meta said \"a technical issue in an internal system\" caused it, that it was not a cyberattack, and that the issue was resolved.",
   "why": "Billions of people use Meta's apps to message family, run small businesses and get news. In India, WhatsApp is widely used for work, payments and customer service, so even a partial outage disrupts daily life.",
-  "next": "Whether Meta explains the cause and confirms that service is fully restored."
+  "next": "Meta has not said which internal system failed or whether it will publish a fuller report."
  },
  "keyNumbers": [
   {
-   "label": "Instagram reports, US",
-   "value": "32,900+",
-   "note": "Downdetector, 10:06 am IST (Reuters)",
+   "label": "Instagram reports, US (peak)",
+   "value": "≈ 34,000",
+   "note": "Downdetector, ≈ 10:15 am IST (Stocktwits)",
    "hot": true
   },
   {
@@ -38,19 +38,19 @@
    "note": "Downdetector (Khaleej Times)"
   },
   {
-   "label": "Reports began",
-   "value": "≈ 9:30 am IST",
-   "note": "11 pm US Eastern, Sunday (Downdetector)"
+   "label": "Main disruption",
+   "value": "≈ 9:30 am–1:30 pm IST",
+   "note": "04:00–08:00 GMT (BBC, via Inquisitr)"
   },
   {
    "label": "Cause",
-   "value": "Not stated",
-   "note": "Meta has not commented"
+   "value": "Internal technical issue",
+   "note": "Meta; not a cyberattack"
   }
  ],
- "forYou": "If WhatsApp will not send a photo or file, text messages may still go through. Avoid reinstalling the app or resetting your phone: outlets report the problem is on Meta's side. Check a status tracker before assuming your connection is at fault.",
+ "forYou": "Service is back. Meta says the problem was on its side, in an internal system, and was not a cyberattack, so there is nothing users need to change. In future outages, check a status tracker before reinstalling apps or resetting your phone.",
  "upcoming": [],
- "next": "Whether Meta explains the cause and confirms that service is fully restored.",
+ "next": "Meta has not said which internal system failed or whether it will publish a fuller report.",
  "links": [
   "meta-ai-2026",
   "microsoft-365-outage"
@@ -113,6 +113,43 @@
    ],
    "differs": "A technology blog, The CyberSec Guru, says Meta blamed routine maintenance, but gives no source for that statement; no news outlet has reported it.",
    "added": "2026-12-14"
+  },
+  {
+   "date": "2026-12-14",
+   "dateLabel": "14 Dec 2026, Monday",
+   "phase": "tech",
+   "key": true,
+   "title": "Meta says an internal technical issue caused the outage, not a cyberattack; services restored",
+   "summary": "Meta spokesperson Andy Stone said on Monday: \"Earlier today, a technical issue in an internal system disrupted some of our services. This was not a cyber attack. We resolved the issue as quickly as possible, and we apologize for any inconvenience.\" NBC reported the outage was fully resolved by Monday morning, US time. Meta did not say which system failed. US Instagram reports on Downdetector peaked at about 34,000 around 11:45 pm US Eastern on Sunday (about 10:15 am IST) and fell to just over 300 by 2:55 am Eastern (about 1:25 pm IST), per Stocktwits. The BBC said the problems appeared to fall mainly between 04:00 and 08:00 GMT (about 9:30 am to 1:30 pm IST), per Inquisitr. Downdetector counts are user reports, not a measure of how many people were affected.",
+   "status": "Stated · Meta",
+   "numbers": [
+    {
+     "k": "Instagram reports, US (peak)",
+     "v": "≈ 34,000 (≈ 10:15 am IST)"
+    },
+    {
+     "k": "Instagram reports, US (2:55 am ET)",
+     "v": "just over 300"
+    }
+   ],
+   "sources": [
+    {
+     "name": "NBC Washington",
+     "url": "https://nbcwashington.com/news/national-international/meta-outage-instagram-facebook/4196053",
+     "primary": true
+    },
+    {
+     "name": "Stocktwits (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/technology/articles/meta-says-whatsapp-instagram-facebook-134930160.html"
+    },
+    {
+     "name": "Inquisitr (citing BBC, Reuters)",
+     "url": "https://www.inquisitr.com/meta-resolves-outage-instagram-facebook-whatsapp/"
+    }
+   ],
+   "differs": "Wording of Meta's statement differs slightly: NBC and Stocktwits quote \"a technical issue in an internal system\"; the BBC, via Inquisitr, quotes \"a technical issue\". Peak counts also differ by source and time: NBC gives over 34,000 Instagram reports at 11:50 pm Eastern and more than 7,000 for Facebook at 11:36 pm.",
+   "added": "2026-12-15"
   }
- ]
+ ],
+ "deltaTone": "neutral"
 }

@@ -13,7 +13,7 @@
   "dek": "Google went from Gemini 3 to three Gemini 4 models in under a year, while pushing AI into Search, Android and free video tools.",
   "seoTitle": "Google Gemini timeline 2025–2026: Gemini 3 to 4",
   "importance": 4,
-  "status": "Releases Gemini Transcribe 1 speech-to-text models",
+  "status": "Adds a free personal agent to the Gemini app",
   "tone": "live",
   "big": "Gemini 4",
   "delta": "Argon, Carbon, Hydrogen, Neon",
@@ -48,7 +48,7 @@
   ],
   "forYou": "Many Gemini features arrive free on Android phones and in Google apps. The most capable models usually go first to paid Google AI Ultra subscribers and developers.",
   "upcoming": [],
-  "next": "Wider Gemini 4 rollout; OpenAI models arriving in the Gemini agent; the AI-training opt-out reaching users; outside review of the Cohen–Lenstra proof.",
+  "next": "The Gemini app agent reaching more countries early next year; OpenAI models arriving in the Gemini agent for work; the AI-training opt-out reaching users; outside review of the Cohen–Lenstra proof.",
   "links": [
     "ai-model-tracker",
     "ai-this-week"
@@ -591,7 +591,37 @@
         }
       ],
       "added": "2026-12-12"
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "14 Dec 2026",
+      "phase": "ai",
+      "title": "Google adds a free personal agent to the Gemini app and upgrades Gemini Live",
+      "summary": "Google began rolling out an agent in a new 'Agent' tab of the Gemini app, on phones, the web and desktop. It gives a morning rundown of important emails, to-dos and calendar clashes, and can run errands in the background: with permission it can sign in to sites with saved passwords, call local businesses for quotes and, in the US, buy things with Google Pay within a set budget. Purchases and messages need a voice or one-tap approval, and users can take over at any time. It is free and starts in the US, Canada, Australia and South Korea, with more countries early next year; Europe is not included, per The Next Web. Google also moved its Gemini Live voice mode to Gemini 4 Live worldwide on Android and iOS, and says it answers more than three times faster.",
+      "status": "Confirmed · Google (via SiliconANGLE, The Next Web)",
+      "numbers": [
+        {
+          "k": "First countries",
+          "v": "US, Canada, Australia, South Korea"
+        },
+        {
+          "k": "Price",
+          "v": "Free"
+        }
+      ],
+      "sources": [
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/",
+          "primary": true
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/google-gemini-agent-free-shops-calls-businesses"
+        }
+      ],
+      "added": "2026-12-15"
     }
   ],
-  "updated": "2026-12-12"
+  "updated": "2026-12-15"
 }

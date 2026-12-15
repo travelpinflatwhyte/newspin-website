@@ -17,16 +17,16 @@
  "dek": "A report that Nvidia's founder was targeted by Chinese intelligence led to his resignation, a share slide, regulator inquiries and, 11 days later, his return.",
  "seoTitle": "Jensen Huang reinstated as Nvidia CEO: timeline",
  "importance": 4,
- "status": "Huang testifies in secret; committee chair 'disappointed'",
+ "status": "Senators press Lutnick to pull Nvidia's China licences",
  "tone": "hot",
  "big": "−5.5%",
  "delta": "Nvidia shares, 10 Dec",
  "bigLabel": "Nvidia's share move on 10 December, the day of Huang's classified hearing, as the whole US market fell about 3% (AP, The Motley Fool)",
- "updated": "2026-12-13",
+ "updated": "2026-12-15",
  "glance": {
   "what": "Nvidia's board unanimously reinstated Jensen Huang as CEO on 23 November, 11 days after he resigned. He left after The New York Times reported that US intelligence found he had a close relationship with a Megaspeed executive they concluded was working for Beijing, and a second relationship, with a senior Nvidia executive, was reported. Since then California's attorney general has subpoenaed Nvidia, Reuters and the Times have reported an SEC inquiry into its accounting, and the US has put Megaspeed and six other companies on its trade blacklist. Reuters reported on 25 November that the Justice Department never opened a formal investigation into Huang himself. The Washington Post reported that Pentagon leaders discussed using a wartime law as leverage on Nvidia's board; the Pentagon denies it. On 27 November Bloomberg reported that Nvidia Blackwell servers had turned up at a Shanghai data centre linked to Megaspeed; how they got there is not clear. On 1 December Huang told two House committees under oath that he did not believe he had passed on secrets, and Semafor reported that Trump is considering a government stake in Nvidia. Lawmakers said on 2 December that Huang had acknowledged chips were smuggled into China. On 3 December Huang apologised to the Senate Banking Committee, said computers with Nvidia chips are being smuggled into China, and faced doubts from senators of both parties. On 9 December Nvidia filed its late quarterly report on the last day allowed. It disclosed eight shareholder lawsuits, said its financial controls were not effective, and cut Huang's base salary to $1.",
   "why": "Nvidia makes the chips behind most of the world's AI and is one of the most valuable companies on earth. The board says senior US officials told it Huang's return poses no national security risk, but it has not named them, and several investigations are still open.",
-  "next": "Huang gave classified testimony to the House Intelligence Committee on 10 December; its chair said he was disappointed by some answers, and no transcript will be released. Commerce Secretary Howard Lutnick appears before the Senate Banking Committee on 17 December. Senators say they will seek subpoenas for Nvidia board members. The board's own investigation continues."
+  "next": "Commerce Secretary Howard Lutnick appears before the Senate Banking Committee on 17 December; four of its senators, from both parties, have asked him to suspend Nvidia's China chip licences first. Rep. Maxine Waters has asked the SEC for a reply by 23 December. Senators say they will seek subpoenas for Nvidia board members. The board's own investigation continues."
  },
  "keyNumbers": [
   {
@@ -34,6 +34,11 @@
    "value": "−5.5%",
    "note": "market fell ≈ 3% (AP)",
    "hot": true
+  },
+  {
+   "label": "Share price, 14 Dec",
+   "value": "$123.62",
+   "note": "below $125.53 before Huang's return (Investing.com)"
   },
   {
    "label": "Lawsuits disclosed",
@@ -69,7 +74,7 @@
    "text": "Reply asked of the SEC by Rep. Waters"
   }
  ],
- "next": "Lutnick's Senate Banking hearing on 17 December; the SEC's reply to Rep. Waters, asked for by 23 December; possible subpoenas for board members; the board's own investigation and the eight lawsuits.",
+ "next": "Lutnick's Senate Banking hearing on 17 December and his answer to the senators' licence request; the SEC's reply to Rep. Waters, asked for by 23 December; possible subpoenas for board members; the board's own investigation and the eight lawsuits.",
  "links": [
   "india-us-trade-deal",
   "apple-story"
@@ -1828,10 +1833,48 @@
     }
    ],
    "added": "2026-12-13"
+  },
+  {
+   "date": "2026-12-14",
+   "dateLabel": "14 Dec 2026",
+   "phase": "law",
+   "title": "Four senators from both parties ask Lutnick to pull Nvidia's China chip licences",
+   "summary": "Senators Elizabeth Warren and Andy Kim (Democrats) and Jim Banks and John Kennedy (Republicans), all on the Senate Banking Committee, wrote to Commerce Secretary Howard Lutnick asking him to immediately suspend or revoke active licences for Nvidia AI chips and servers going to China or to go-betweens in Southeast Asia. They named Malaysia, Thailand, Vietnam and Singapore. They also asked Commerce to determine whether Nvidia made \"materially false or misleading\" statements to officials, and to add more firms, including Megaspeed affiliates, to the trade blacklist. They said they had asked him to act in March and he \"appears to have taken no action\", per Oninvest. They want a written commitment before his hearing on Thursday 17 December. The Washington Post first reported the draft letter. No response from Commerce or Nvidia was reported. Nvidia shares closed at $123.62 on Monday, below the $125.53 close of the last session before Huang's reinstatement, per Investing.com.",
+   "status": "Stated · Senators Warren, Kim, Banks and Kennedy (a request, not a finding)",
+   "numbers": [
+    {
+     "k": "Senators",
+     "v": "4 (2 Democrats, 2 Republicans)"
+    },
+    {
+     "k": "Nvidia close, 14 Dec",
+     "v": "$123.62 (pre-return close $125.53)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Bureau",
+     "url": "https://www.thebureau.news/p/bipartisan-group-of-senators-demand",
+     "primary": true
+    },
+    {
+     "name": "Oninvest",
+     "url": "https://en.oninvest.com/article/four-u-s-senators-urge-immediate-halt-to-nvidia-ai-chip-exports-to-china"
+    },
+    {
+     "name": "Breitbart News",
+     "url": "https://www.breitbart.com/tech/2026/12/14/senators-call-on-howard-lutnick-to-crack-down-on-nvidia-chip-exports-to-china-southeast-asia/"
+    },
+    {
+     "name": "Investing.com (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-erases-huang-comeback-rally-221415017.html"
+    }
+   ],
+   "added": "2026-12-15"
   }
  ],
- "heroTitle": "Waters asks the SEC to investigate Huang's return, as Lutnick's Senate hearing nears",
- "heroDek": "Huang has testified in secret to the House Intelligence Committee. A senior Democrat now wants the SEC to look at his reinstatement and the White House's assurances.",
- "heroAsOf": "2026-12-13",
+ "heroTitle": "Senators from both parties ask Lutnick to pull Nvidia's China chip licences before his hearing",
+ "heroDek": "Four Banking Committee senators want active licences suspended and a check on whether Nvidia misled officials. Lutnick testifies on 17 December; Nvidia shares are back below their level before Huang's return.",
+ "heroAsOf": "2026-12-15",
  "deltaTone": "neutral"
 }

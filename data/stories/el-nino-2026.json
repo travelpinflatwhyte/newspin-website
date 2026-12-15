@@ -16,10 +16,10 @@
   "delta": "chance it lasts to March 2027",
   "deltaTone": "neutral",
   "bigLabel": "The World Meteorological Organization's forecast, 3 Dec 2026, that El Niño conditions continue through March 2027",
-  "updated": "2026-12-12",
+  "updated": "2026-12-15",
   "glance": {
     "what": "El Niño is a natural warming of the surface of the central and eastern Pacific Ocean that shifts rain and heat around the world. The US weather agency NOAA declared one in June 2026. On 3 December the World Meteorological Organization (WMO) said it is the strongest since modern records began in 1950, and that it will almost certainly last until at least March 2027.",
-    "why": "El Niño years tend to bring drought to some regions and floods to others, and push up global temperatures. India's 2026 monsoon ended 12.6% below normal, its weakest since 2015. Peru and Ecuador have declared emergencies over heavy rain and floods; in Ecuador at least 45 people have died in rain-related disasters since late August.",
+    "why": "El Niño years tend to bring drought to some regions and floods to others, and push up global temperatures. India's 2026 monsoon ended 12.6% below normal, its weakest since 2015. On 13 December Peru declared a 90-day national health emergency over dengue and Ecuador a 90-day national emergency over storm damage; in Ecuador at least 45 people have died in rain-related disasters since late August.",
     "next": "The WMO expects El Niño to peak in December–January and its effects to be felt well into 2027. NOAA said on 10 December it expects a peak within one to two months and weakening in spring 2027, and now gives a 1 in 4 chance that the event sets a record by its own measure. Its next monthly update is due on 14 January 2027."
   },
   "keyNumbers": [
@@ -238,6 +238,48 @@
         }
       ],
       "added": "2026-12-12"
+    },
+    {
+      "date": "2026-12-13",
+      "dateLabel": "13 Dec 2026",
+      "phase": "world",
+      "title": "Peru and Ecuador declare 90-day national emergencies over El Niño's effects",
+      "summary": "Peru declared a 90-day nationwide health emergency over rising dengue cases and deaths linked to El Niño, Reuters reports. A government decree sets aside more than 300.8 million soles (about $86.6 million) for prevention, disease tracking and health services, and warns that lasting high temperatures make outbreaks more likely. Dengue is a virus spread by mosquitoes, which breed faster in heat and standing water. Peru's health ministry counted 159,624 confirmed and suspected dengue cases and 252 deaths this year up to 11 December, more than in each of the previous two years. A senior Peruvian epidemiologist, Cesar Munayco, said temperatures have run 5 to 6°C above average in recent weeks: \"We are experiencing an extreme phenomenon.\" In Ecuador, the national emergency committee unanimously backed a nationwide 90-day state of emergency late on Sunday 13 December, which Infrastructure Minister Roberto Luque said lets the government seek up to $980 million in contingency funding for aid and repairs.",
+      "status": "Confirmed · Peru and Ecuador governments (via Reuters)",
+      "numbers": [
+        {
+          "k": "Emergency length",
+          "v": "90 days (both countries)"
+        },
+        {
+          "k": "Peru health funding",
+          "v": "300.8 million soles (≈$86.6m)"
+        },
+        {
+          "k": "Peru dengue cases, 2026 to 11 Dec",
+          "v": "159,624 confirmed and suspected"
+        },
+        {
+          "k": "Peru dengue deaths, 2026 to 11 Dec",
+          "v": "252"
+        },
+        {
+          "k": "Ecuador contingency funding",
+          "v": "up to $980 million"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters via GMA News",
+          "url": "https://gmanetwork.com/news/topstories/world/1012625/ecuador-peru-declare-90-day-emergencies-over-el-ni-o/story",
+          "primary": true
+        },
+        {
+          "name": "Reuters via Internazionale",
+          "url": "https://internazionale.it/ultime-notizie-reuters/2026/12/14/ecuador-peru-declare-90-day-emergencies-over-el-nino"
+        }
+      ],
+      "added": "2026-12-15"
     }
   ]
 }

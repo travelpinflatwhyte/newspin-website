@@ -16,7 +16,7 @@
  "dek": "After Llama 4 disappointed, Meta spent billions on a new superintelligence lab, dropped the Llama name and shipped the Muse models.",
  "seoTitle": "Meta AI timeline 2025–2026: Llama 4 to Muse",
  "importance": 3,
- "status": "Publishes a personal-agent test; best model passes 27.6%",
+ "status": "UK watchdog opens WhatsApp AI-agent probe; Muse tops EU app charts",
  "tone": "live",
  "big": "6",
  "delta": "releases in 6 months",
@@ -24,7 +24,7 @@
  "glance": {
   "what": "Llama 4 launched in April 2025 amid a benchmark controversy. Meta then invested about $14 bn in Scale AI, set up Meta Superintelligence Labs under Alexandr Wang, and from April 2026 released the closed Muse Spark, open Muse Glimmer and, in October, Muse Wonder, which Mark Zuckerberg called Meta's first frontier model.",
   "why": "Meta AI is built into WhatsApp, Instagram and Facebook, used by billions, and Meta's shift away from fully open models changes what developers can freely use.",
-  "next": "How the $299 Muse Charm device sells after its 1 December US launch, how Meta answers reported privacy slips by its Muse agent, whether Amazon lifts its block on Muse after reported talks, and whether Meta keeps releasing open-weight models."
+  "next": "How the $299 Muse Charm device sells after its 1 December US launch; whether the UK's competition watchdog, which opened a case on 9 December, orders Meta to let rival AI agents back onto WhatsApp; how Meta answers reported privacy slips by its Muse agent; and whether Amazon lifts its block on Muse after reported talks."
  },
  "keyNumbers": [
   {
@@ -51,7 +51,7 @@
  ],
  "forYou": "Meta AI inside WhatsApp and Instagram now runs on Muse models. Meta's 'Muse' personal agent launched in the US in September.",
  "upcoming": [],
- "next": "Whether Meta announces new Muse devices; a Muse Charm successor is planned, with no date.",
+ "next": "Whether the UK watchdog orders Meta to reopen WhatsApp to rival AI agents; whether Meta announces new Muse devices; a Muse Charm successor is planned, with no date.",
  "links": [
   "ai-model-tracker",
   "ai-this-week"
@@ -436,6 +436,52 @@
    "added": "2026-12-10"
   },
   {
+   "date": "2026-12-07",
+   "dateLabel": "7 Dec 2026",
+   "phase": "ai",
+   "title": "Muse personal agent launches in the European Union",
+   "summary": "Meta made its Muse agent available to anyone aged 18 or over in the EU, on iOS, Android and the web. People can message it in the Muse app or in WhatsApp. It came about two weeks after the UK launch, and Meta says Muse will reach its AI glasses within months. By 10 December Muse was the top free iPhone app in all 27 EU countries, per App Store data cited by Dataconomy.",
+   "status": "Confirmed · Meta (via PYMNTS)",
+   "numbers": [
+    {
+     "k": "EU countries where #1 free iPhone app",
+     "v": "27 of 27 (by 10 Dec)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "PYMNTS",
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-launches-muse-and-local-connectors-in-eu/",
+     "primary": true
+    },
+    {
+     "name": "Dataconomy",
+     "url": "https://dataconomy.com/2026/12/14/metas-muse-tops-eu-charts-as-uk-opens-whatsapp-antitrust/"
+    }
+   ],
+   "added": "2026-12-15"
+  },
+  {
+   "date": "2026-12-09",
+   "dateLabel": "9 Dec 2026",
+   "phase": "law",
+   "title": "UK competition watchdog investigates whether Meta blocks rival AI agents on WhatsApp",
+   "summary": "The UK's Competition and Markets Authority (CMA) opened an investigation into whether Meta is abusing a dominant position by stopping rival AI agents from working through WhatsApp, including by withdrawing access some had before. It noted Muse's prominent place in WhatsApp since its 23 November UK launch. The CMA said it is \"minded to\" order Meta, while the case runs, to let other agents operate on the same terms as before; it has not decided whether Meta broke the law. CMA chief executive Sarah Cardell said: \"We're concerned that Meta may be preventing consumers from accessing competing AI agents through WhatsApp.\" Meta said people can reach rival AI services through app stores, websites and other channels. The European Commission has already ordered similar interim measures in its own case.",
+   "status": "Confirmed · CMA (investigation; no finding)",
+   "sources": [
+    {
+     "name": "GOV.UK (CMA)",
+     "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+     "primary": true
+    },
+    {
+     "name": "Dataconomy",
+     "url": "https://dataconomy.com/2026/12/14/metas-muse-tops-eu-charts-as-uk-opens-whatsapp-antitrust/"
+    }
+   ],
+   "added": "2026-12-15"
+  },
+  {
    "date": "2026-12-11",
    "dateLabel": "11 Dec 2026",
    "phase": "ai",
@@ -466,5 +512,5 @@
    "added": "2026-12-13"
   }
  ],
- "updated": "2026-12-13"
+ "updated": "2026-12-15"
 }

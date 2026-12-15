@@ -12,13 +12,13 @@
   "dek": "Russian missiles have landed in Poland, Estonia is closing its border, Denmark has expelled a Russian diplomat, and Ukraine's war is reaching ships far from the front.",
   "seoTitle": "Russia and NATO's eastern flank: timeline",
   "importance": 4,
-  "status": "Poland: no plan to shoot down Russian missiles alone",
+  "status": "UK: Russia to step up hybrid attacks on NATO in 2027",
   "tone": "live",
   "big": "3",
   "delta": "Russian missiles in Poland, 20 Nov",
   "deltaTone": "neutral",
   "bigLabel": "Kh-101 cruise missiles that came down in south-east Poland during a Russian attack on Ukraine on 20 November, per Polish prosecutors. No one was hurt.",
-  "updated": "2026-12-12",
+  "updated": "2026-12-15",
   "glance": {
     "what": "A run of incidents linked to Russia has hit NATO and EU countries. Russian missiles came down in Poland in July and again on 20 November. Estonia blames Russian military intelligence for an arson attempt and is closing its road border with Russia. Denmark expelled Russia's defence attaché over an alleged murder plot. Ukraine says it hit a Russian warship in a Libyan port.",
     "why": "NATO's 32 members have promised to treat an attack on one as an attack on all. Each incident tests how the alliance responds without being drawn into the war. Border closures, air-raid alerts and expulsions also affect travel and trade in the region.",
@@ -458,6 +458,36 @@
         }
       ],
       "added": "2026-12-12"
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "14 Dec 2026",
+      "phase": "world",
+      "title": "UK intelligence: Russia does not want war with NATO but will step up 'sub-threshold' attacks in 2027",
+      "summary": "Britain released a declassified assessment by its Joint Intelligence Committee before a speech at the Royal United Services Institute in London by the head of the armed forces, Air Chief Marshal Sir Richard Knighton, per AP (via ABC News) and the Evening Standard. It says Russia \"almost certainly does not want war with NATO\" but will \"probably\" carry out \"increasingly assertive sub-threshold activity\" against NATO countries \"to weaken and divide us\". That means actions short of open war, such as sabotage, cyberattacks and disinformation. It says Putin will \"highly likely\" step up pressure on Ukraine in 2027. Knighton said Russia fired 120 Zircon hypersonic missiles at Ukraine in 2026 and that its short-range ballistic missile attacks were up 42%.",
+      "status": "Stated · UK Ministry of Defence (declassified assessment)",
+      "numbers": [
+        {
+          "k": "Zircon missiles fired at Ukraine, 2026",
+          "v": "120"
+        },
+        {
+          "k": "Short-range ballistic missile attacks",
+          "v": "+42%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "ABC News (AP)",
+          "url": "https://abcnews.com/International/wireStory/russia-escalate-attacks-ukraine-avoid-war-nato-uk-138898979",
+          "primary": true
+        },
+        {
+          "name": "Evening Standard (via AOL)",
+          "url": "https://www.aol.co.uk/articles/putin-intensify-ukraine-war-2027-000100000.html"
+        }
+      ],
+      "added": "2026-12-15"
     }
   ]
 }

@@ -14,28 +14,28 @@
   "dek": "US-brokered talks resumed in November and agreed a prisoner swap. Since then Ukraine has hit the Crimean bridge and Russia has kept striking Kyiv and the grid.",
   "seoTitle": "Russia–Ukraine peace talks 2026: timeline",
   "importance": 4,
-  "status": "Trump says Christmas truce agreed; swap due in Belarus",
+  "status": "Prisoner swap under way; Russia orders shorter holiday truces",
   "tone": "live",
   "big": "3,404",
-  "delta": "prisoners to be swapped",
-  "bigLabel": "Prisoners, 1,702 from each side, in the exchange Trump said was finalised on 11 December. Kremlin aide Ushakov said it is tentatively set for 15–16 December.",
+  "delta": "prisoners in the swap",
+  "bigLabel": "Prisoners, 1,702 from each side, in the exchange that began in Belarus on 15 December (BelTA). The figure is Trump's; no count of those released had been published.",
   "updated": "2026-12-15",
   "glance": {
     "what": "The US brokered three-way talks with Russia and Ukraine in Abu Dhabi in January and February 2026, then they stalled for nine months. They resumed on 10–11 November and agreed a large prisoner exchange, but not the main dispute: Russia wants all of Ukraine's Donbas region. In the week after, Ukraine struck the bridge linking Russia to occupied Crimea three times. On 20 November Russia hit three bridges in Kyiv; Ukraine said eight people were killed.",
     "why": "It is Europe's largest war since 1945. Its course affects energy and food prices, sanctions on Russia (including on the oil India buys) and European security.",
-    "next": "Trump says Putin agreed to three holiday ceasefires: 24–26 December (announced at the G20 on 14 December), 31 December–2 January and 6–8 January. The Kremlin says Putin proposed the latter two, and Zelenskyy backs the truces. A swap of 3,404 prisoners is due in Belarus, tentatively on 15–16 December. At the G20 Putin said Ukraine's leaders must \"confirm their legitimacy\" before a peace deal. Russia wants all of Donbas; Zelenskyy has offered a ceasefire along the current front line but will not recognise annexed land."
+    "next": "A swap of 3,404 prisoners began in Belarus on 15 December and is due to finish on 16 December. Russia's defence ministry ordered three 48-hour ceasefires from 24 December, 31 December and 6 January; Zelenskyy says Ukraine agreed to three ceasefire periods but the military details are still being worked out, and Kyiv and Trump gave longer windows. At the G20 Putin said Ukraine's leaders must \"confirm their legitimacy\" before a peace deal. Russia wants all of Donbas; Zelenskyy has offered a ceasefire along the current front line but will not recognise annexed land."
   },
   "keyNumbers": [
     {
-      "label": "Prisoner swap finalised",
+      "label": "Prisoner swap",
       "value": "3,404",
-      "note": "1,702 per side; tentatively 15–16 Dec (Ushakov)",
+      "note": "1,702 per side; began 15 Dec in Belarus (BelTA)",
       "hot": true
     },
     {
       "label": "Holiday ceasefires",
       "value": "3",
-      "note": "24–26 Dec, 31 Dec–2 Jan, 6–8 Jan (Trump)"
+      "note": "48 hours each in Russia's order; Kyiv gives 3-day windows"
     },
     {
       "label": "Gap between rounds",
@@ -51,27 +51,27 @@
   "forYou": "The war affects global oil and grain prices, and US sanctions policy on Russian oil, which India buys in large amounts.",
   "upcoming": [
     {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "label": "15–16 Dec",
-      "text": "Exchange of 3,404 prisoners in Belarus, tentatively (Kremlin aide Ushakov, Belarus KGB)"
+      "text": "Exchange of 3,404 prisoners in Belarus, which began on 15 December (BelTA); due to finish on 16 December"
     },
     {
       "date": "2026-12-24",
       "label": "24–26 Dec",
-      "text": "Christmas ceasefire, per Trump (not yet confirmed by Moscow or Kyiv)"
+      "text": "Christmas ceasefire: 24–26 Dec per Trump and Zelenskyy; Russia's order covers 48 hours from 12:01 am Moscow time on 24 Dec"
     },
     {
       "date": "2026-12-31",
       "label": "31 Dec–2 Jan",
-      "text": "New Year ceasefire agreed by Putin, per Trump"
+      "text": "New Year ceasefire (Russia's order: 48 hours from 31 Dec)"
     },
     {
       "date": "2027-01-06",
       "label": "6–8 Jan",
-      "text": "Orthodox Christmas ceasefire agreed by Putin, per Trump"
+      "text": "Orthodox Christmas ceasefire (Russia's order: 48 hours from 6 Jan)"
     }
   ],
-  "next": "Whether the prisoner swap in Belarus takes place on 15–16 December; whether Moscow and Kyiv confirm the 24–26 December truce and the holiday ceasefires hold; whether Trump accepts Zelenskyy's invitation to visit Ukraine.",
+  "next": "Whether the prisoner swap in Belarus is completed on 16 December and how many are released; whether Kyiv accepts Russia's 48-hour truce windows and the holiday ceasefires hold; whether Trump accepts Zelenskyy's invitation to visit Ukraine.",
   "links": [
     "russian-oil",
     "russia-nato-eastern-flank"
@@ -1251,6 +1251,54 @@
         }
       ],
       "differs": "Time lists the truces as 24–25 December, 31 December–1 January and 6–7 January; Kyiv Post's text gives 24–25 December in one place and 24–26 in another. ABC News quotes Trump as saying 24, 25 and 26 December, and earlier statements gave 31 December–2 January and 6–8 January.",
+      "added": "2026-12-15"
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "15 Dec 2026",
+      "phase": "world",
+      "key": true,
+      "title": "Largest prisoner swap of the war begins in Belarus; Russia orders three 48-hour holiday truces",
+      "summary": "Russia and Ukraine began exchanging prisoners of war in Belarus's Gomel region on 15 December, per Belarus's state news agency BelTA and The Page, with the exchange planned over 15–16 December. BelTA reported that planes carrying Ukrainian prisoners had landed at Gomel airport. The planned total is 3,404 people, 1,702 from each side, the figure given by Trump; no official count of those released so far had been published when Newspin checked. Separately, Russia's defence ministry announced on 14 December, on Putin's order, three 48-hour ceasefires starting at 12:01 am Moscow time on 24 December, 31 December and 6 January, per AP (via PBS) and TASS. It said strikes \"will be completely halted\" and warned of a response if Ukraine does not reciprocate. Zelenskyy said: \"We have reached an agreement on a ceasefire for three periods\", and that \"we hope to agree on the military parameters in the coming days\", per AFP (via Arab News). What it means: Russia's windows are a day shorter each than the 24–26 December, 31 December–2 January and 6–8 January dates Kyiv and Trump gave, so the truces add up to six days, not nine.",
+      "status": "Reported · BelTA; Stated · Russian defence ministry, Zelenskyy",
+      "differs": "Russia's order sets three 48-hour windows (24–25 December, 31 December–1 January and 6–7 January, counted from 12:01 am Moscow time); Zelenskyy and Trump gave 24–26 December, 31 December–2 January and 6–8 January (Euromaidan Press, PBS). AFP's headline says both sides confirmed the truces; no report read shows Kyiv accepting Russia's shorter windows.",
+      "numbers": [
+        {
+          "k": "Prisoners in planned swap",
+          "v": "3,404 (1,702 per side, per Trump)"
+        },
+        {
+          "k": "Holiday truces, Russian order",
+          "v": "3 × 48 hours"
+        }
+      ],
+      "sources": [
+        {
+          "name": "BelTA",
+          "url": "https://eng.belta.by/politics/view/belarus-to-host-major-russia-ukraine-pow-exchange-on-1516-december-190400-2026",
+          "primary": true
+        },
+        {
+          "name": "The Page",
+          "url": "https://en.thepage.ua/news/ukraine-russia-largest-prisoner-swap-1702-belarus"
+        },
+        {
+          "name": "PBS NewsHour (AP)",
+          "url": "https://www.pbs.org/newshour/world/russia-announces-3-holiday-ceasefires-in-ukraine-urges-kyiv-to-reciprocate"
+        },
+        {
+          "name": "Arab News (AFP)",
+          "url": "https://www.arabnews.com/world/ukraine-and-russia-confirm-ceasefire-over-end-of-year-holidays-3016486"
+        },
+        {
+          "name": "TASS",
+          "url": "https://tass.com/world/2235133"
+        },
+        {
+          "name": "Euromaidan Press",
+          "url": "https://euromaidanpress.com/2026/12/15/ukraine-and-the-us-agree-on-three-holiday-ceasefires-but-russias-version-is-three-days-shorter/"
+        }
+      ],
       "added": "2026-12-15"
     }
   ]

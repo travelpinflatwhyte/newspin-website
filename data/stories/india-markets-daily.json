@@ -9,43 +9,43 @@
   "dek": "How the Nifty 50 and Sensex opened and closed each trading day, the overnight gap, and the reasons reporters gave.",
   "seoTitle": "Sensex and Nifty today: open, close and gap, day by day",
   "importance": 4,
-  "status": "Nifty ends almost flat after giving up an early gain",
+  "status": "Nifty ends 0.12% lower after an early gain fades",
   "tone": "live",
-  "big": "25,931.50",
-  "delta": "▲ 9.70 (0.04%)",
-  "bigLabel": "Nifty 50 close on 14 Dec",
-  "updated": "2026-12-14",
+  "big": "25,900.60",
+  "delta": "▼ 30.90 (0.12%)",
+  "bigLabel": "Nifty 50 close on 15 Dec",
+  "updated": "2026-12-15",
   "market": {
     "index": "Nifty 50",
     "second": "Sensex",
     "tz": "IST, closes 3:30 pm"
   },
   "glance": {
-    "what": "The Nifty 50 closed at 25,931.50 on 14 December, up 9.70 points (0.04%), after opening higher at 25,989.15. The Sensex slipped 2.64 points to 84,602.55.",
-    "why": "Reports linked the flat close to profit booking, selling in bank, IT and consumer-goods shares, and selling by foreign investors. Pharma and property shares rose.",
-    "next": "Markets reopen on Tuesday 15 December. India's November retail inflation came in at 6.17%, above the RBI's 6% limit."
+    "what": "The Nifty 50 closed at 25,900.60 on 15 December, down 30.90 points (0.12%), after opening higher at 26,017. The Sensex fell 142.64 points to 84,459.91.",
+    "why": "Reports linked the fall to fading hopes from the US–India trade deal, India's retail inflation at a two-year high and weak global markets. Pharma and auto shares rose; energy, realty and FMCG shares fell.",
+    "next": "Markets reopen on Wednesday 16 December. Watch foreign investor flows, oil prices and the dollar."
   },
   "keyNumbers": [
     {
-      "label": "Nifty 50, 14 Dec",
-      "value": "25,931.50",
-      "note": "+9.70 (0.04%)",
+      "label": "Nifty 50, 15 Dec",
+      "value": "25,900.60",
+      "note": "−30.90 (0.12%)",
       "hot": true
     },
     {
-      "label": "Sensex, 14 Dec",
-      "value": "84,602.55",
-      "note": "−2.64"
+      "label": "Sensex, 15 Dec",
+      "value": "84,459.91",
+      "note": "−142.64 (0.17%)"
     },
     {
-      "label": "Nifty open, 14 Dec",
-      "value": "25,989.15",
-      "note": "+67.35 gap up"
+      "label": "Nifty open, 15 Dec",
+      "value": "26,017",
+      "note": "+85.50 gap up (Liquide)"
     },
     {
-      "label": "Nifty PSU Bank, 14 Dec",
-      "value": "−2.59%",
-      "note": "weakest group (Kotak Neo)"
+      "label": "Nifty Pharma, 15 Dec",
+      "value": "+1.22%",
+      "note": "strongest group (Liquide)"
     }
   ],
   "forYou": "If you own an index fund or ETF that tracks the Nifty 50 or Sensex, its value moves roughly in step with these numbers. A gap at the open usually reflects news that broke while Indian markets were shut, such as overnight moves on Wall Street. This is information, not investment advice.",
@@ -1353,6 +1353,67 @@
         }
       ],
       "added": "2026-12-14"
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "15 Dec 2026",
+      "phase": "market",
+      "title": "Nifty slips 0.12% to 25,900.60 as an early gain fades",
+      "summary": "The Nifty opened higher on Tuesday at 26,017 and touched 26,050, per Liquide, then turned lower. It closed at 25,900.60, down 30.90 points (0.12%), per Liquide and Upstox; Kotak Neo also gives a 0.12% fall. The Sensex closed at 84,459.91, down 142.64 points (0.17%), per Kotak Neo, Liquide and Upstox. Business Today quoted Vinod Nair of Geojit Investments: \"Initial optimism over a potential US–India trade deal faded amid retail inflation at a two-year high\" and weakness in global markets. Pharma and auto shares rose (Nifty Pharma +1.22%, Nifty Auto +0.81%), while energy (−0.84%), realty (−0.63%) and FMCG (−0.46%) fell, per Liquide. Sun Pharma (+2.59%), SBI Life (+2.20%) and L&T (+2.05%) gained the most; Infosys (−2.11%), Power Grid (−1.77%) and BSE (−1.43%) fell the most, per Liquide, with similar figures from Upstox.",
+      "status": "Market data · Kotak Neo, Liquide, Upstox, Business Today",
+      "differs": "Only Liquide gives the opening level (26,017) and the day's high (26,050); no report read gives the low. Upstox's wrap describes the day as \"flat\" and in one line gives different closing levels (25,939.65 and 84,551.91), but elsewhere gives the same 25,900.60 and 84,459.91 as the other reports, which are used here. Sector figures differ slightly: Upstox gives Nifty Auto +1% and Nifty Pharma +1.3%. Kotak Neo says crude oil moved higher, while Liquide gives Brent down 0.72%.",
+      "numbers": [
+        {
+          "k": "Sensex close",
+          "v": "84,459.91 (−142.64)"
+        },
+        {
+          "k": "Nifty open",
+          "v": "26,017 (Liquide)"
+        },
+        {
+          "k": "Nifty Pharma",
+          "v": "+1.22%"
+        },
+        {
+          "k": "Nifty Energy",
+          "v": "−0.84%"
+        },
+        {
+          "k": "Infosys",
+          "v": "−2.11%"
+        },
+        {
+          "k": "Sun Pharma",
+          "v": "+2.59%"
+        }
+      ],
+      "session": {
+        "prev": 25931.5,
+        "open": 26017,
+        "close": 25900.6,
+        "high": 26050
+      },
+      "sources": [
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/closing-bell-15-december-2026-bse-sensex-and-nifty-50-end-in-negative-broader-markets-finish-mixed/",
+          "primary": true
+        },
+        {
+          "name": "Liquide",
+          "url": "https://blog.liquide.life/share-market-today-nifty-slips-to-25-900-sensex-falls-143-points-amid-weakness-in-energy-and-banking-stocks/"
+        },
+        {
+          "name": "Upstox",
+          "url": "https://upstox.com/news/market-news/stocks/markets-wrap-dec-15-nifty-50-sensex-end-flat-despite-buying-cues-in-pharma-auto-stocks-after-us-india-interim-trade-deal/article-205078/"
+        },
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-close-lower-infosys-powergrid-kotak-mahindra-bank-among-top-losers-573476-2026-12-15"
+        }
+      ],
+      "added": "2026-12-15"
     }
   ],
   "deltaTone": "neutral"

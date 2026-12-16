@@ -17,14 +17,14 @@
  "dek": "A report that Nvidia's founder was targeted by Chinese intelligence led to his resignation, a share slide, regulator inquiries and, 11 days later, his return.",
  "seoTitle": "Jensen Huang reinstated as Nvidia CEO: timeline",
  "importance": 4,
- "status": "Senators press Lutnick to pull Nvidia's China licences",
+ "status": "Nvidia pauses some China chip sales; shares at lowest close since May 2025, two days before Lutnick's hearing",
  "tone": "hot",
- "big": "−5.5%",
- "delta": "Nvidia shares, 10 Dec",
- "bigLabel": "Nvidia's share move on 10 December, the day of Huang's classified hearing, as the whole US market fell about 3% (AP, The Motley Fool)",
- "updated": "2026-12-15",
+ "big": "$119.22",
+ "delta": "▼ 3.56% on 15 Dec",
+ "bigLabel": "Nvidia's closing share price on 15 Dec, its lowest since May 2025 (Yahoo Finance)",
+ "updated": "2026-12-16",
  "glance": {
-  "what": "Nvidia's board unanimously reinstated Jensen Huang as CEO on 23 November, 11 days after he resigned. He left after The New York Times reported that US intelligence found he had a close relationship with a Megaspeed executive they concluded was working for Beijing, and a second relationship, with a senior Nvidia executive, was reported. Since then California's attorney general has subpoenaed Nvidia, Reuters and the Times have reported an SEC inquiry into its accounting, and the US has put Megaspeed and six other companies on its trade blacklist. Reuters reported on 25 November that the Justice Department never opened a formal investigation into Huang himself. The Washington Post reported that Pentagon leaders discussed using a wartime law as leverage on Nvidia's board; the Pentagon denies it. On 27 November Bloomberg reported that Nvidia Blackwell servers had turned up at a Shanghai data centre linked to Megaspeed; how they got there is not clear. On 1 December Huang told two House committees under oath that he did not believe he had passed on secrets, and Semafor reported that Trump is considering a government stake in Nvidia. Lawmakers said on 2 December that Huang had acknowledged chips were smuggled into China. On 3 December Huang apologised to the Senate Banking Committee, said computers with Nvidia chips are being smuggled into China, and faced doubts from senators of both parties. On 9 December Nvidia filed its late quarterly report on the last day allowed. It disclosed eight shareholder lawsuits, said its financial controls were not effective, and cut Huang's base salary to $1.",
+  "what": "Jensen Huang is back as Nvidia's chief executive, but Congress, the SEC and shareholders are pressing questions over how Nvidia chips reached China through Megaspeed. On 15 December Reuters reported that Nvidia has paused shipments to China of chips it is still allowed to sell there, and the shares closed at $119.22, their lowest since May 2025. Commerce Secretary Lutnick faces the Senate Banking Committee on 17 December.",
   "why": "Nvidia makes the chips behind most of the world's AI and is one of the most valuable companies on earth. The board says senior US officials told it Huang's return poses no national security risk, but it has not named them, and several investigations are still open.",
   "next": "Commerce Secretary Howard Lutnick appears before the Senate Banking Committee on 17 December; four of its senators, from both parties, have asked him to suspend Nvidia's China chip licences first. Rep. Maxine Waters has asked the SEC for a reply by 23 December. Senators say they will seek subpoenas for Nvidia board members. The board's own investigation continues."
  },
@@ -1871,10 +1871,49 @@
     }
    ],
    "added": "2026-12-15"
+  },
+  {
+   "date": "2026-12-15",
+   "dateLabel": "15 Dec 2026",
+   "phase": "market",
+   "title": "Nvidia pauses China sales of chips it is still allowed to sell; shares hit their lowest close since May 2025",
+   "summary": "Nvidia told Chinese customers it is suspending shipments of AI chips it may still legally sell there, including the L20, RTX Pro 5000 and RTX Pro 6000D, Reuters reported, citing two people familiar with the matter. It also cancelled small December shipments of the new RTX Pro 5500. The sources did not say why or for how long. Nvidia did not comment, per TechSpot. The shares fell 3.56% to $119.22, their lowest close since May 2025, per Yahoo Finance. The company's market value is about half its October peak. Analyst Dan Ives said: \"Every day that passes the realistic chances that Jensen stays on as CEO of Nvidia goes down,\" per Gulf News. What it means: Nvidia appears to be pulling back from China while Congress examines how its chips reached the country.",
+   "status": "Reported (Reuters); share price: Market data",
+   "numbers": [
+    {
+     "k": "Nvidia close, 15 Dec",
+     "v": "$119.22 (−3.56%)"
+    },
+    {
+     "k": "China + Hong Kong revenue, quarter to Oct",
+     "v": "$11.05 bn"
+    }
+   ],
+   "differs": "Gulf News gave the fall as 3.6% to $119.18; Yahoo Finance and The Circuitry gave a close of $119.22.",
+   "sources": [
+    {
+     "name": "TechSpot (citing Reuters)",
+     "url": "https://www.techspot.com/news/114968-nvidia-suspends-shipments-several-ai-chips-china-amid.html",
+     "primary": true
+    },
+    {
+     "name": "ZeroHedge (citing Reuters)",
+     "url": "https://www.zerohedge.com/ai/nvidia-quietly-cuts-china-even-legal-chips-megaspeed-scandal-spirals"
+    },
+    {
+     "name": "Yahoo Finance (live markets)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-erases-2026-gains-sp-500-and-nasdaq-sink-as-nvidia-stock-falls-fed-angst-grips-markets-213218523.html"
+    },
+    {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/business/markets/nvidia-shares-down-50-or-almost-29-trillion-from-peak-1.500785294"
+    }
+   ],
+   "added": "2026-12-16"
   }
  ],
- "heroTitle": "Senators from both parties ask Lutnick to pull Nvidia's China chip licences before his hearing",
- "heroDek": "Four Banking Committee senators want active licences suspended and a check on whether Nvidia misled officials. Lutnick testifies on 17 December; Nvidia shares are back below their level before Huang's return.",
- "heroAsOf": "2026-12-15",
+ "heroTitle": "Nvidia pauses China sales of chips it may still sell, Reuters reports; shares hit a 19-month low",
+ "heroDek": "Nvidia shares closed at $119.22 on 15 December, their lowest since May 2025. Commerce Secretary Lutnick faces senators' questions on Nvidia's China licences on 17 December.",
+ "heroAsOf": "2026-12-16",
  "deltaTone": "neutral"
 }

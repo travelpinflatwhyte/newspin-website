@@ -13,13 +13,13 @@
  "dek": "The former army chief started his own party in 2025, came second in October's election and has now replaced Benjamin Netanyahu as prime minister.",
  "seoTitle": "Gadi Eisenkot in 2026: timeline",
  "importance": 3,
- "status": "Prime minister; pledges Hamas will be disarmed within 18 months",
+ "status": "Prime minister since 10 December; first Trump meeting expected soon",
  "tone": "hot",
  "big": "58–50",
  "delta": "Knesset confidence vote, 10 Dec",
  "deltaTone": "neutral",
  "bigLabel": "The Knesset approved Eisenkot's government by 58 votes to 50 on 10 December, and he was sworn in as prime minister the same night (Times of Israel, Axios, Al Jazeera).",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "glance": {
   "what": "Gadi Eisenkot is a former chief of staff of Israel's military. He left Benny Gantz's National Unity party in 2025, launched his own party, Yashar, and came second to Netanyahu's Likud in the October 2026 election. On 10 December the Knesset approved his coalition government, ending Benjamin Netanyahu's time as prime minister.",
   "why": "Israel's prime minister shapes the wars and ceasefires in Gaza and the wider region, relations with the US and Iran, and oil and shipping routes through the Middle East. Eisenkot has said he will carry out Trump's Gaza plan; on 14 December his cabinet approved a state inquiry into the 7 October 2023 attack.",
@@ -53,7 +53,7 @@
   "israel-coalition-talks-2026",
   "west-asia-oil"
  ],
- "next": "A first meeting with Trump in Florida, reportedly next week; appointment of the 7 October inquiry; efforts to widen the coalition; Netanyahu's next moves as opposition leader.",
+ "next": "A first meeting with Trump at Mar-a-Lago, reportedly the week after the G20 in Doral; appointment of the 7 October inquiry; Ra'am's demand to join the coalition; Netanyahu's moves as opposition leader.",
  "upcoming": [],
  "events": [
   {
@@ -462,6 +462,26 @@
    ],
    "differs": "Malay Mail quotes him as saying Hamas would be \"destroyed or disarmed\"; World Israel News has \"destroyed or dismantled\" and TASS \"destroyed or disbanded\" (translations differ).",
    "added": "2026-12-15"
+  },
+  {
+   "date": "2026-12-14",
+   "dateLabel": "14 Dec 2026",
+   "phase": "leadership",
+   "title": "Arab party Ra'am demands to join Eisenkot's coalition, saying its support is conditional",
+   "summary": "Ra'am, whose votes helped Eisenkot take office, wants a formal place in his coalition, Israel's Channel 12 reported, per the Times of Israel. Ra'am leader Mansour Abbas said: \"Our support is a unilateral decision for now, and it is conditional until we see that we are becoming partners.\" Ra'am has not said it will withdraw support. What it means: Eisenkot leads a government without a majority of its own, so he depends on parties outside the coalition to pass votes.",
+   "status": "Reported",
+   "sources": [
+    {
+     "name": "Times of Israel (citing Channel 12)",
+     "url": "https://www.timesofisrael.com/abbas-said-demanding-raam-join-government-warns-outside-support-wont-last-forever",
+     "primary": true
+    },
+    {
+     "name": "Matrix News (republishing Times of Israel)",
+     "url": "https://web.matrixnews.in/news/ea7bf5mvtjbg2/raam-says-support-for-eisenkot-government-depends-on-joining-coalition"
+    }
+   ],
+   "added": "2026-12-16"
   }
  ]
 }

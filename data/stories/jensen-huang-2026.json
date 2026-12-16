@@ -16,15 +16,15 @@
   "dek": "Nvidia's founder sold chips at record pace, then resigned over a spy report and affairs, returned 11 days later and testified to Congress under oath.",
   "seoTitle": "Jensen Huang in 2026: timeline",
   "importance": 3,
-  "status": "Nvidia CEO · senators press Commerce before 17 Dec hearing",
+  "status": "Nvidia pauses some China chip sales; shares at lowest close since May 2025",
   "tone": "hot",
   "big": "$133bn",
   "delta": "▼ $44bn since Nov",
   "deltaTone": "neutral",
   "bigLabel": "Huang's net worth in Forbes's 1 December ranking, down from about $177 billion in November (via IBTimes UK)",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "glance": {
-    "what": "Jensen Huang co-founded Nvidia in 1993 and runs it as president and chief executive. He resigned on 12 November after reports that a Megaspeed executive he had a close relationship with was passing information to Beijing, and after reports of two affairs. Nvidia's board reinstated him on 23 November.",
+    "what": "Huang returned as Nvidia's chief executive 11 days after resigning, and is under scrutiny from Congress, the SEC and shareholders. On 15 December Nvidia paused some China chip shipments, per Reuters, and its shares closed at their lowest since May 2025.",
     "why": "Nvidia's sales and share price move global markets, and Huang has pushed to sell chips in China while saying it should not get the newest ones. In December he testified under oath to House and Senate committees, where he said Nvidia chips are being smuggled into China.",
     "next": "Rep. Maxine Waters has asked the SEC to investigate his reinstatement, and four senators have asked the Commerce Department to check whether Nvidia misled officials and to pull its China chip licences, ahead of Commerce Secretary Howard Lutnick's Senate hearing on 17 December. The board's independent investigation continues, and Nvidia faces eight shareholder lawsuits disclosed in its 9 December filing."
   },
@@ -562,6 +562,45 @@
       ],
       "added": "2026-12-15",
       "link": "nvidia-huang-investigation"
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "15 Dec 2026",
+      "phase": "market",
+      "title": "Nvidia pauses China sales of chips it is still allowed to sell; shares hit their lowest close since May 2025",
+      "summary": "Nvidia told Chinese customers it is suspending shipments of AI chips it may still legally sell there, including the L20, RTX Pro 5000 and RTX Pro 6000D, Reuters reported, citing two people familiar with the matter. It also cancelled small December shipments of the new RTX Pro 5500. The sources did not say why or for how long. Nvidia did not comment, per TechSpot. The shares fell 3.56% to $119.22, their lowest close since May 2025, per Yahoo Finance. The company's market value is about half its October peak. Analyst Dan Ives said: \"Every day that passes the realistic chances that Jensen stays on as CEO of Nvidia goes down,\" per Gulf News. What it means: Nvidia appears to be pulling back from China while Congress examines how its chips reached the country.",
+      "status": "Reported (Reuters); share price: Market data",
+      "numbers": [
+        {
+          "k": "Nvidia close, 15 Dec",
+          "v": "$119.22 (−3.56%)"
+        },
+        {
+          "k": "China + Hong Kong revenue, quarter to Oct",
+          "v": "$11.05 bn"
+        }
+      ],
+      "differs": "Gulf News gave the fall as 3.6% to $119.18; Yahoo Finance and The Circuitry gave a close of $119.22.",
+      "sources": [
+        {
+          "name": "TechSpot (citing Reuters)",
+          "url": "https://www.techspot.com/news/114968-nvidia-suspends-shipments-several-ai-chips-china-amid.html",
+          "primary": true
+        },
+        {
+          "name": "ZeroHedge (citing Reuters)",
+          "url": "https://www.zerohedge.com/ai/nvidia-quietly-cuts-china-even-legal-chips-megaspeed-scandal-spirals"
+        },
+        {
+          "name": "Yahoo Finance (live markets)",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-erases-2026-gains-sp-500-and-nasdaq-sink-as-nvidia-stock-falls-fed-angst-grips-markets-213218523.html"
+        },
+        {
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/business/markets/nvidia-shares-down-50-or-almost-29-trillion-from-peak-1.500785294"
+        }
+      ],
+      "added": "2026-12-16"
     }
   ]
 }

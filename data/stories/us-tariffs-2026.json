@@ -15,15 +15,15 @@
  "dek": "The Supreme Court threw out Trump's emergency tariffs in February. Washington has been rebuilding them, law by law, ever since. Here is where they stand.",
  "seoTitle": "US tariffs 2026: Supreme Court ruling, Section 122 and Section 301 explained",
  "importance": 4,
- "status": "Vietnam deal signed, India talks concluded; Trump–Xi meet on 15 Dec",
+ "status": "Trump–Xi dinner held at G20 close; truce extension expected but not yet announced",
  "tone": "hot",
  "big": "25%",
  "delta": "proposed for India",
  "deltaTone": "neutral",
  "bigLabel": "Highest proposed US tariff on Indian goods under the 25 Nov plan (now 10%)",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "glance": {
-  "what": "In February the US Supreme Court ruled that Trump's emergency tariffs were illegal. The US replaced them with a temporary 10% tariff, then in July with 10% or 12.5% tariffs on 60 economies. On 25 November it proposed further tariffs on 14 economies, up to 25% for India and 35% for Vietnam. China, Japan, the EU and Singapore objected; China said it would take \"necessary measures\".",
+  "what": "The US has rebuilt its tariffs under new laws after a court struck down the earlier ones. At the G20 in Miami, Trump signed a deal with Vietnam and concluded talks with India. US trade chief Greer said a short extension of the US–China truce, which ends on 10 January, is likely; no extension had been announced after the Trump–Xi dinner on 15 December.",
   "why": "Tariffs are taxes paid by US importers on foreign goods. Higher rates make exports such as Indian textiles, gems and engineering goods dearer in the US, and can raise prices for US shoppers.",
   "next": "Trump and Xi Jinping meet on 15 December to discuss extending the US–China truce, which ends on 10 January. Comments on the new tariff proposal are due by 5 January 2027 and hearings begin on 25 January. USTR Jamieson Greer said none of the new tariffs is likely to take effect for at least a couple of months. An appeal over the temporary 10% tariff is still pending."
  },
@@ -53,11 +53,6 @@
  "forYou": "If you work for an exporter or own shares in export-heavy companies, the final US rate matters more than the proposal. Nothing proposed on 25 November applies yet, and rates can change after hearings or trade deals.",
  "upcoming": [
   {
-   "date": "2026-12-15",
-   "label": "15 Dec",
-   "text": "Trump–Xi meeting and dinner at the G20; extension of the US–China truce (ends 10 Jan) on the agenda"
-  },
-  {
    "date": "2027-01-05",
    "label": "5 Jan",
    "text": "Deadline for comments on the proposed tariffs"
@@ -66,6 +61,11 @@
    "date": "2027-01-06",
    "label": "6 Jan",
    "text": "Comments due in the battery import investigation"
+  },
+  {
+   "date": "2027-01-10",
+   "label": "10 Jan",
+   "text": "US–China trade truce ends unless extended"
   },
   {
    "date": "2027-01-14",
@@ -78,7 +78,7 @@
    "text": "USTR hearings on the proposed tariffs begin"
   }
  ],
- "next": "Trump–Xi talks on 15 December on extending the US–China truce; public comments by 5 January, hearings from 25 January, and the appeal over the temporary tariff.",
+ "next": "Whether the US and China announce an extension of the truce that ends 10 January, and for how long; public comments by 5 January, hearings from 25 January, and the appeal over the temporary tariff.",
  "links": [
   "india-us-trade-deal",
   "us-markets-daily",
@@ -603,6 +603,44 @@
    ],
    "link": "india-us-trade-deal",
    "added": "2026-12-15"
+  },
+  {
+   "date": "2026-12-15",
+   "dateLabel": "15 Dec 2026",
+   "phase": "trade",
+   "title": "US trade chief expects a short extension of the China truce as Trump hosts Xi on the G20's last day",
+   "summary": "On the last day of the G20 summit at Trump National Doral, near Miami, US Trade Representative Jamieson Greer told Reuters the US–China trade truce, which ends on 10 January, could be extended: \"I think we'll have an opportunity to extend it if we continue on this trajectory.\" He said he prefers short extensions: \"I think having short extensions keeps everyone a little more honest.\" Greer said China's shipments of rare earths, metals used in electronics and cars, have improved but are \"not in the value and the pace that we would want and expect.\" He described the Trump–Xi meeting as \"really about stock-taking\". Trump was due to host Xi Jinping for a private dinner after his closing press conference on 15 December; no outcome had been announced when Newspin checked. The summit ended with a US-issued text, the Doral Declaration, which Brazil did not sign; Brazil objected in part to trade wording it said could weaken World Trade Organization rules and legitimise one-sided measures such as US tariffs, per Roya News and Pollar (citing El País and other outlets). What it means: until both sides announce an extension, the truce that caps US tariffs on Chinese goods still ends on 10 January.",
+   "status": "Stated",
+   "numbers": [
+    {
+     "k": "US–China truce ends",
+     "v": "10 Jan 2027 (unless extended)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Reuters (via ThePrint)",
+     "url": "https://theprint.in/world/us-trade-chief-eyes-short-term-china-truce-extension-ahead-of-trump-xi-dinner/3127739/",
+     "primary": true
+    },
+    {
+     "name": "World Today News (citing Reuters)",
+     "url": "https://www.world-today-news.com/trump-xi-meet-at-g20-to-extend-trade-truce-rare-earths-a-friction-point/"
+    },
+    {
+     "name": "The Hill (schedule)",
+     "url": "https://thehill.com/homenews/administration/6280536-live-updates-trump-g20-house-senate/amp/"
+    },
+    {
+     "name": "Roya News",
+     "url": "https://en.royanews.tv/news/77259"
+    },
+    {
+     "name": "Pollar",
+     "url": "https://pollar.news/en/event/brazil-skips-g20-doral-declaration"
+    }
+   ],
+   "added": "2026-12-16"
   }
  ]
 }

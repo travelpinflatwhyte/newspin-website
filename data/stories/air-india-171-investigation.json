@@ -14,14 +14,14 @@
  "dek": "What the investigators have found so far about the June 2025 Ahmedabad crash that killed 260 people, what they have not, and why the final report is taking so long.",
  "seoTitle": "Air India 171 crash investigation: full timeline",
  "importance": 3,
- "status": "Final report awaited",
+ "status": "Final report due to the Supreme Court in a sealed cover",
  "tone": "live",
  "big": "260",
  "delta": "lives lost",
  "bigLabel": "241 of the 242 people on board and 19 people on the ground died when Air India flight 171 crashed in Ahmedabad on 12 June 2025",
- "updated": "2026-12-03",
+ "updated": "2026-12-16",
  "glance": {
-  "what": "Air India flight 171, a Boeing 787-8 from Ahmedabad to London Gatwick, crashed about 32 seconds after take-off. A preliminary report found that the switches that send fuel to both engines moved to the off position about three seconds after lift-off, one second apart. It did not say why or how.",
+  "what": "The AAIB's final report on the June 2025 crash is in its last stage, the government says. On 15 December the Supreme Court ordered it filed in a sealed cover so the judges can read it first and decide whether and how to publish it.",
   "why": "It is the deadliest crash of a Boeing 787 and the type's first fatal accident. The investigation, by India's Aircraft Accident Investigation Bureau (AAIB), decides what changes airlines, Boeing and regulators may have to make. Its purpose is safety, not deciding who is to blame or who pays compensation.",
   "next": "On 18 November the government told the Supreme Court the investigation was at the 'fag end' and asked for two to three more weeks. It had said the draft final report would be filed in a sealed cover in October; reports of the hearing do not say whether that happened. The draft goes to the US safety board for comments before the final report is published."
  },
@@ -49,7 +49,7 @@
  ],
  "forYou": "The cause has not been established. No regulator has ordered changes to Boeing 787s: the preliminary report made no recommendations, and the US Federal Aviation Administration said in July 2025 that the fuel switch design is not an unsafe condition. The final report is what will say why the crash happened and what should change.",
  "upcoming": [],
- "next": "The AAIB's final report, after the US safety board's review.",
+ "next": "The government files the AAIB's final report with the Supreme Court in a sealed cover; the court then decides whether to make it public. The Solicitor General asked for a hearing in the second week of January 2027.",
  "links": [
   "india-flying-winter-2026",
   "airfares-jet-fuel-2026",
@@ -351,6 +351,27 @@
     }
    ],
    "added": "2026-12-03"
+  },
+  {
+   "date": "2026-12-15",
+   "dateLabel": "15 Dec 2026",
+   "phase": "law",
+   "title": "Supreme Court orders the final report filed in a sealed cover",
+   "summary": "The Supreme Court told the government on Tuesday 15 December to submit the final investigation report into the June 2025 Air India 171 crash in a sealed cover, per Bar and Bench and The Pioneer. A bench of Chief Justice Surya Kant and Justices Joymalya Bagchi and V Mohana said it would look at the report first and then decide whether and how to make it public. Solicitor General Tushar Mehta said: \"We are at the final leg, the final stage,\" and asked for more time. Senior advocate Gopal Sankaranarayanan, for the late captain's father, said: \"We have had leaks in the past.\" No next hearing date was fixed. What it means: the findings will go to the court first; the public may have to wait longer to see them.",
+   "status": "Confirmed · Supreme Court (via Bar and Bench, The Pioneer)",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Bar and Bench",
+     "url": "https://www.barandbench.com/news/air-india-crash-supreme-court-directs-centre-to-submit-probe-report-in-sealed-cover",
+     "primary": true
+    },
+    {
+     "name": "The Pioneer",
+     "url": "https://dailypioneer.com/law-justice/supreme-court-asks-centre-to-submit-air-india-crash-probe-report-in-sealed-cover"
+    }
+   ],
+   "added": "2026-12-16"
   }
  ]
 }

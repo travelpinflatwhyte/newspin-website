@@ -14,15 +14,15 @@
  "dek": "After Maduro's capture, the US cut off Cuba's oil. Blackouts followed. Now reports say Washington has offered Cuba's leaders exile, with military options in reserve.",
  "seoTitle": "US–Cuba crisis 2026: timeline",
  "importance": 4,
- "status": "Reports of US exile offer and military plans; Cuba says 'fables'",
+ "status": "Cuba on war footing; US reportedly wants an answer on exile by year-end",
  "tone": "hot",
  "big": "3–6",
  "delta": "Cuban leaders reportedly offered exile",
  "deltaTone": "neutral",
  "bigLabel": "Senior Cuban officials offered exile in Turkey, according to a New York Times report of 11 December citing anonymous US officials. Washington has not confirmed it.",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "glance": {
-  "what": "Since January the US has used tariffs to stop other countries selling oil to Cuba. With Venezuelan oil cut off after Maduro's capture, Cuba has suffered island-wide blackouts and shortages of medicine. On 11 December US media reported that Washington offered Cuba's top leaders exile in Turkey and that a military operation is awaiting approval.",
+  "what": "A US oil blockade has left Cuba with long daily blackouts. Reports say the US has offered Cuba's top leaders exile in Turkey and has military plans awaiting approval; ABC News reports the US wants an answer before the end of the year. Cuba calls the reports lies and has activated 'wartime structures' to raise its defences.",
   "why": "About 11 million people live in Cuba, and the UN says the shortages are costing lives. Any US military action against Cuba would be a major event for the Americas and could affect migration, oil markets and US relations with Russia and China.",
   "next": "Whether Trump approves military action or more talks; three of The Atlantic's sources said a decision could come this month, before the new US Congress meets in early January. Cuba says it will not hand over its sovereignty."
  },
@@ -51,7 +51,7 @@
  ],
  "forYou": "For most readers nothing changes directly. A US military operation in the Caribbean could move oil prices and disrupt flights and travel to Cuba.",
  "upcoming": [],
- "next": "Whether Trump approves a military operation or chooses more talks; Cuba's response; the new US Congress meets in early January.",
+ "next": "Whether Cuba's leaders respond to the reported exile offers before the end of the year; whether Trump approves a military operation or chooses more talks; the new US Congress meets in early January.",
  "links": [
   "west-asia-oil",
   "us-tariffs-2026"
@@ -213,6 +213,41 @@
     }
    ],
    "added": "2026-12-15"
+  },
+  {
+   "date": "2026-12-14",
+   "dateLabel": "14 Dec 2026",
+   "phase": "world",
+   "title": "Cuba activates 'wartime structures'; US reportedly tells Cuban leaders to act before the end of the year",
+   "summary": "Closing a Communist Party Central Committee meeting on 12 December, President Miguel Díaz-Canel said \"the repeated rhetoric of military aggression\" had led Cuba to \"activate wartime structures in peacetime\" to increase defence preparations, per EFE (via Telemundo). He said Cuba does not want confrontation with the US, called the New York Times exile report \"clumsy and lying\", and warned that \"next year will be as difficult as this one\". He said the US embargo \"explains part of the difficulty, but not internal inefficiency\". The armed forces' first deputy minister, Gen. Roberto Legrá Sotolongo, said readiness had been raised across the military and defence councils, per The Defense Post (citing Cubadebate). On 14 December an ABC News reporter said the Trump administration has warned Cuban leaders to accept exile offers before the end of 2026 to avoid US military action, though no formal deadline has been set, per CiberCuba. ABC also reported that none of those offered exile has agreed to move to Turkey. Washington has not confirmed this. Trump said over the weekend that he had a name in mind for Cuba's next leader but would not reveal it, per WSVN. What it means: both sides are signalling that the coming weeks matter; Cubans already face daily blackouts of more than 20 hours, per EFE.",
+   "status": "Reported",
+   "numbers": [
+    {
+     "k": "Daily blackouts in 2026",
+     "v": "20+ hours (EFE)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "EFE (via Telemundo 51)",
+     "url": "https://www.telemundo51.com/noticias/cuba/diaz-canel-advierte-sobre-amenazas-militares-de-eeuu-contra-cuba-y-un-dificil-2027/2860157/",
+     "primary": true
+    },
+    {
+     "name": "The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/13/cuba-raises-combat-readiness-over-us-military-threats-army-chief-says/"
+    },
+    {
+     "name": "CiberCuba (relaying ABC News)",
+     "url": "https://en.cibercuba.com/noticias/2026-12-15-u1-e207888-s27061-nid348201-abc-news-apunta-tambien-finales-diciembre-fecha"
+    },
+    {
+     "name": "WSVN 7News",
+     "url": "https://wsvn.com/news/politics/trump-cuba-invasion-comments/"
+    }
+   ],
+   "differs": "The end-of-year warning comes from an ABC News reporter's post as relayed by CiberCuba; Newspin could not open an ABC article, and the US has not confirmed it.",
+   "added": "2026-12-16"
   }
  ]
 }

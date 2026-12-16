@@ -22,9 +22,9 @@
   "delta": "staff in the IBM unit",
   "deltaTone": "neutral",
   "bigLabel": "People in IBM Consulting, where IBM is ending US visa and green card sponsorship for most roles (10 Nov). IBM has not said how many visa holders are affected.",
-  "updated": "2026-12-12",
+  "updated": "2026-12-16",
   "glance": {
-    "what": "Since September 2025 the US has made skilled-worker visas harder and costlier: a $100,000 payment for new H-1B petitions (since blocked in court), a lottery that favours higher pay, higher H-1B minimum wages (final on 10 December 2026, in force from 9 February 2027), and in October a ban on green card sponsorship by Microsoft, Adobe and six IT services firms. Lottery entries fell 38.5%, and Infosys, TCS and Cognizant almost stopped entering. On 10 November IBM said it would end visa and green card sponsorship for most roles in IBM Consulting; affected staff can move to IBM jobs abroad or leave at the end of 2026.",
+    "what": "IBM has stopped sponsoring H-1B visas for most consulting jobs, and on 12 December Vice President Vance urged other companies to follow. Higher H-1B minimum wages take effect on 9 February 2027; Forbes reports legal experts expect employers to sue over that rule.",
     "why": "Indian-born workers get most H-1B visas, and Indian IT firms have long sent staff to US clients on them. Fewer sponsored jobs means fewer US placements for Indian engineers and more work done from India. For visa holders already in the US, losing a sponsor can mean changing jobs quickly or leaving the country.",
     "next": "IBM staff who do not relocate reportedly finish on 31 December. The higher H-1B wage rule takes effect on 9 February 2027; lawyers say a court challenge is possible. The government is appealing the rulings that blocked the $100,000 fee, and the proposed $103,265 fee is not yet final. No end date has been set for the green card ban on the eight companies."
   },
@@ -413,6 +413,32 @@
       ],
       "differs": "HR Dive says the rule was published on Thursday 10 December; NepYork says it was due to appear in the Federal Register on 11 December. Both give 9 February 2027 (HR Dive) or 60 days after publication (NepYork) as the start date.",
       "added": "2026-12-12"
+    },
+    {
+      "date": "2026-12-12",
+      "dateLabel": "12 Dec 2026",
+      "phase": "policy",
+      "title": "Vance urges US companies to follow IBM in stopping H-1B sponsorship",
+      "summary": "US Vice President JD Vance told the G20 Business Roundtable in Florida on 12 December that he wanted other companies to copy IBM, which in November stopped sponsoring H-1B visas and green cards for most IBM Consulting jobs, per American Bazaar and Business Standard. \"I don't want IBM to be the exception here,\" he said. \"We'd like to see every company in this room follow their lead.\" Business Standard notes that people born in India received 69.9% of approved H-1B petitions in the 2025 fiscal year, per US immigration data. What it means: pressure on US firms to hire fewer foreign workers is coming from the top of the government, which matters for Indian tech workers seeking US jobs.",
+      "status": "Stated",
+      "numbers": [
+        {
+          "k": "Approved H-1B petitions for India-born workers, FY2025",
+          "v": "69.9%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "American Bazaar",
+          "url": "https://americanbazaaronline.com/2026/12/13/jd-vance-ibm-arvind-krishna-h1b-visa-sponsorship-494477/",
+          "primary": true
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/immigration/follow-ibm-s-lead-on-h-1b-visas-stop-sponsorship-jd-vance-to-us-firms-126121400279_1.html"
+        }
+      ],
+      "added": "2026-12-16"
     }
   ]
 }

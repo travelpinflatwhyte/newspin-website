@@ -14,15 +14,15 @@
   "dek": "A plan to enlarge the Lok Sabha and assemblies by half and add seats for women failed in April. A revised version passed both Houses in December.",
   "seoTitle": "Delimitation bill 2026: Lok Sabha seats explained",
   "importance": 4,
-  "status": "Law challenged in the Supreme Court",
+  "status": "Law in force; Supreme Court to hear challenge on 6 Jan 2027",
   "tone": "hot",
   "big": "Law",
   "delta": "President's assent, 12 Dec",
   "deltaTone": "neutral",
   "bigLabel": "President Droupadi Murmu signed the constitutional amendment and two linked bills on 12 December, after at least 19 of 28 states approved (14 were needed).",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "glance": {
-    "what": "Parliament passed bills that raise every state's number of Lok Sabha and assembly seats by 50% and bring in seats reserved for women. The Lok Sabha voted 363 to 166 on 1 December and the Rajya Sabha 177 to 65 on 3 December. At least 19 states approved, and President Droupadi Murmu signed them into law on 12 December. A similar package failed on 17 April 2026, 298 to 230.",
+    "what": "The delimitation laws became law on 12 December. A petition challenging the mandatory 50% rise in seats was filed on 14 December, and on 15 December the Supreme Court listed it for 6 January 2027. One judge said the court's review of constitutional amendments is very limited.",
     "why": "Delimitation decides how many MPs and MLAs each state gets and where constituency lines fall. Since 1976 each state's share of Lok Sabha seats has been frozen on 1971 population figures. Southern states, whose populations grew more slowly, have feared losing seats to northern states if seats were redrawn by today's population. Raising every state's seats by the same proportion keeps each state's share as it is. The bills would also bring in the one-third quota for women passed in 2023.",
     "next": "A delimitation commission, reportedly to be chaired by a serving or retired Supreme Court judge, will redraw constituencies. A petition filed in the Supreme Court on 14 December challenges the 50% seat increase; no hearing date has been reported."
   },
@@ -65,8 +65,14 @@
     }
   ],
   "forYou": "If the bills become law, your state would get more MPs and MLAs, and constituency boundaries would be redrawn, so your constituency may change. One in three seats would be reserved for women. Nothing changes for voters until a delimitation commission redraws the map.",
-  "upcoming": [],
-  "next": "Whether the Supreme Court hears the challenge to the seat increase; setting up the delimitation commission to redraw the map.",
+  "upcoming": [
+    {
+      "date": "2027-01-06",
+      "label": "6 Jan 2027",
+      "text": "Supreme Court hears the challenge to the 50% seat increase"
+    }
+  ],
+  "next": "The Supreme Court hears the challenge to the seat increase on 6 January 2027; setting up the delimitation commission to redraw the map.",
   "links": [],
   "events": [
     {
@@ -1013,6 +1019,27 @@
         }
       ],
       "added": "2026-12-15"
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "15 Dec 2026",
+      "phase": "law",
+      "title": "Supreme Court will hear the challenge to the seat increase on 6 January",
+      "summary": "The Supreme Court agreed on Tuesday 15 December to hear the petition against the 50% increase in Lok Sabha and assembly seats on 6 January 2027, after the court's winter break, per LiveLaw and Northeast Now. Senior advocate Vikas Singh mentioned the case before a bench of Chief Justice Surya Kant and Justices Joymalya Bagchi and V Mohana. Justice Bagchi said: \"We are not the third chamber of the Parliament,\" and that judicial review of a constitutional amendment \"is very limited\". The Chief Justice said: \"We will list on January reopening; I would like to be physically present.\" No notice to the government was reported. What it means: the laws stay in force for now; the court will take up the case in January.",
+      "status": "Confirmed · Supreme Court (via LiveLaw, Northeast Now)",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-to-hear-plea-challenging-delimitation-law-on-jan-6-says-judicial-review-over-constitution-amendment-is-limited-562581",
+          "primary": true
+        },
+        {
+          "name": "Northeast Now",
+          "url": "https://nenow.in/national/sc-to-hear-plea-challenging-delimitation-act-on-january-6.html"
+        }
+      ],
+      "added": "2026-12-16"
     }
   ]
 }

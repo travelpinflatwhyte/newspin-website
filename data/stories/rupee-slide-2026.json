@@ -9,15 +9,15 @@
   "dek": "From near 89 to the dollar in January to a record low near 96.90, then a rebound in November. What moved the rupee this year.",
   "seoTitle": "Rupee vs dollar 2026: record lows and the rebound",
   "importance": 4,
-  "status": "Up to 92.19 per dollar, strongest since March",
+  "status": "Rupee rises to 92.00 per dollar",
   "tone": "live",
-  "big": "92.19",
-  "delta": "▲ 0.27% on 14 Dec",
+  "big": "92.00",
+  "delta": "▲ 17 paise",
   "deltaTone": "neutral",
-  "bigLabel": "Rupees per US dollar at the close on 14 Dec (Business Standard; PTI 92.17), the strongest since 11 March. Record closing low 96.88 on 8 Oct.",
-  "updated": "2026-12-15",
+  "bigLabel": "Rupee per US dollar, 15 Dec close (provisional, PTI)",
+  "updated": "2026-12-16",
   "glance": {
-    "what": "The rupee hit a string of record lows in 2026, with a record closing low of 96.88 per dollar on 8 October. It strengthened for most of November, closing at an eight-month high of 92.20 on 25 November. After slipping to 93.00 on 27 November, it rose 60 paise to 92.40 on 30 November on foreign inflows and closed unchanged on 1 December, per PTI. It fell 53 paise to 92.95 on 2 December and ended little changed at 92.97 on 3 December. On 4 December it closed at 93.00 (PTI; Reuters 92.97) after the RBI raised its repo rate by half a point to 6%.",
+    "what": "The rupee rose for a second day on 15 December to settle at 92.00 per dollar, helped by cheaper oil, foreign investor inflows and the India–US interim trade deal. It was 92.17 on Monday, which dealers called its strongest close since March.",
     "why": "A weaker rupee makes imports like oil, electronics and foreign travel or education more expensive, and adds to inflation.",
     "next": "The rupee rose to 92.43 on 11 December and to 92.19 on 14 December, its strongest since March, helped by lower commodity prices and foreign inflows, per Business Standard. India's November trade deficit was a record $49.63 billion, which adds to dollar demand. The Fed has signalled more rises in 2027, which could strengthen the dollar."
   },
@@ -46,7 +46,7 @@
   ],
   "forYou": "Anything priced in dollars costs more: foreign trips, overseas tuition, imported gadgets. Families receiving money from abroad get more rupees per dollar or dirham.",
   "upcoming": [],
-  "next": "Oil prices and foreign investor flows; the Fed's signal of more US rate rises in 2027.",
+  "next": "Oil prices, foreign investor flows and the India–US trade deal's final text; the Fed's signal of more US rate rises in 2027.",
   "links": [
     "west-asia-oil",
     "rbi-rate-cycle"
@@ -1025,6 +1025,45 @@
         }
       ],
       "added": "2026-12-15"
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "15 Dec 2026",
+      "phase": "market",
+      "title": "Rupee rises to 92.00 per dollar on the India–US trade deal and cheaper oil",
+      "summary": "The rupee rose 17 paise to settle at 92.00 per US dollar (provisional) on Tuesday, per PTI and The Hans India. It opened at 91.95 and moved between 91.87 and 92.24 during the day, per PTI. Dealers linked the rise to lower oil prices, steady buying of Indian shares by foreign investors and the India–US interim trade deal concluded on Monday. A firmer US dollar limited the gain. Brent crude was down 1.21% at $83.75 a barrel during Indian trading hours. What it means: a stronger rupee makes imports such as oil, electronics and foreign travel slightly cheaper in rupee terms.",
+      "status": "Market data · PTI, The Hans India",
+      "numbers": [
+        {
+          "k": "Rupee close",
+          "v": "92.00 per $ (provisional, +17 paise)"
+        },
+        {
+          "k": "Day's range",
+          "v": "91.87–92.24"
+        },
+        {
+          "k": "Previous close",
+          "v": "92.17 (PTI)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "PTI (via The Sen Times)",
+          "url": "https://thesentimes.com/rupee-rises-17-paise-to-settle-at-92-against-us-dollar/",
+          "primary": true
+        },
+        {
+          "name": "PTI (via Deccan Herald)",
+          "url": "https://www.deccanherald.com/business/markets/rupee-rises-17-paise-to-settle-at-92-against-us-dollar-4254985"
+        },
+        {
+          "name": "The Hans India",
+          "url": "https://www.thehansindia.com/business/rupee-continues-to-rise-on-trade-deal-optimism-1152084"
+        }
+      ],
+      "differs": "PTI gives Monday's close as 92.17 (and in one early report also 92.18); our 14 December event used 92.19.",
+      "added": "2026-12-16"
     }
   ]
 }

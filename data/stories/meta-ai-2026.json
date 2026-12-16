@@ -16,7 +16,7 @@
  "dek": "After Llama 4 disappointed, Meta spent billions on a new superintelligence lab, dropped the Llama name and shipped the Muse models.",
  "seoTitle": "Meta AI timeline 2025–2026: Llama 4 to Muse",
  "importance": 3,
- "status": "UK watchdog opens WhatsApp AI-agent probe; Muse tops EU app charts",
+ "status": "UK watchdog orders Meta to keep WhatsApp open to rival AI agents during its probe",
  "tone": "live",
  "big": "6",
  "delta": "releases in 6 months",
@@ -51,7 +51,7 @@
  ],
  "forYou": "Meta AI inside WhatsApp and Instagram now runs on Muse models. Meta's 'Muse' personal agent launched in the US in September.",
  "upcoming": [],
- "next": "Whether the UK watchdog orders Meta to reopen WhatsApp to rival AI agents; whether Meta announces new Muse devices; a Muse Charm successor is planned, with no date.",
+ "next": "The UK investigation's outcome; whether Meta announces new Muse devices; a Muse Charm successor is planned, with no date.",
  "links": [
   "ai-model-tracker",
   "ai-this-week"
@@ -510,7 +510,27 @@
     }
    ],
    "added": "2026-12-13"
+  },
+  {
+   "date": "2026-12-14",
+   "dateLabel": "14 Dec 2026",
+   "phase": "law",
+   "title": "UK watchdog orders Meta to keep WhatsApp open to rival AI agents while it investigates",
+   "summary": "The UK's Competition and Markets Authority (CMA) imposed 'interim measures' on Meta: temporary orders that apply while its investigation runs. Meta must let rival AI assistants and agents keep working on WhatsApp and reach UK users. The terms, including fees, must be no worse than those other businesses had on the WhatsApp Business Platform on 8 December 2026. The CMA gave no end date and said it will keep the measures under review. It has not decided whether Meta broke competition law. No response from Meta was reported. What it means: UK WhatsApp users can keep using AI agents from other companies inside the app for now.",
+   "status": "Confirmed · CMA (interim order; no finding)",
+   "sources": [
+    {
+     "name": "GOV.UK (CMA case page)",
+     "url": "https://gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk",
+     "primary": true
+    },
+    {
+     "name": "The Neuron (citing Reuters)",
+     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/"
+    }
+   ],
+   "added": "2026-12-16"
   }
  ],
- "updated": "2026-12-15"
+ "updated": "2026-12-16"
 }

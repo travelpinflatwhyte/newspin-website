@@ -16,12 +16,12 @@
   "dek": "How the world's largest rocket went from losing both stages on its first flight in 2023 to being caught by its launch tower after almost a day in space, and what comes next.",
   "seoTitle": "SpaceX Starship test flights timeline: Flight 1 to 15",
   "importance": 3,
-  "status": "Flight 16 set for NET 20 Dec · double catch planned",
+  "status": "FAA approval in hand; Flight 16 set for 20 December",
   "tone": "hot",
   "big": "15",
   "delta": "test flights",
   "bigLabel": "Starship test flights since April 2023: 10 counted as successes and 5 as failures, as of 14 November 2026",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "glance": {
     "what": "Starship is SpaceX's giant two-stage rocket: a Super Heavy booster and the Starship spacecraft on top, both meant to be reused. On Flight 15 the spacecraft was caught by the arms of its launch tower in Texas after about 22.5 hours in space, the first time a rocket's upper stage has been recovered this way. The booster's catch was called off and it came down in the Gulf of Mexico.",
     "why": "Reusing both stages, like an aircraft, could make launches much cheaper. Starship is central to SpaceX's next-generation Starlink satellites and to NASA's plan to land astronauts on the Moon.",
@@ -107,7 +107,7 @@
   ],
   "forYou": "Starship is how SpaceX plans to launch its next-generation Starlink internet satellites, which are bigger and faster than today's. If both stages can be caught and flown again quickly, the cost of getting things into space could fall sharply, which affects everything from satellite internet to Moon missions.",
   "upcoming": [],
-  "next": "Flight 16 from Texas, no earlier than 20 December at 3:00 pm Central (2:30 am IST on 21 Dec), pending approval, with an attempt to catch both stages; backup days 21 and 22 December, else 4 January. Flight 17's booster is in Florida for the first launch there, which Musk says is in January 2027. Mexico has asked the US for a joint working group on launches.",
+  "next": "Flight 16 from Texas, no earlier than 20 December at 3:00 pm Central (2:30 am IST on 21 Dec), with an attempt to catch both stages; backup days 21 and 22 December, else early January. Flight 17's booster is in Florida for the first launch there, which Musk says is in January 2027.",
   "links": [
     "xai-grok-2026",
     "us-flights-ground-stop"
@@ -626,6 +626,36 @@
         }
       ],
       "added": "2026-12-15"
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "14 Dec 2026",
+      "phase": "tech",
+      "title": "FAA approves Starship Flight 16, including attempts to catch both stages",
+      "summary": "The US Federal Aviation Administration (FAA) issued a revised Starship launch licence that took effect on Monday 14 December and was made public the next day, per Drive Tesla Canada and Yahoo Finance. It covers one Flight 16 launch, plus permission for both the Super Heavy booster and the Starship upper stage to return to the launch site in Texas for tower catch attempts. SpaceX is aiming for a 75-minute window opening at 3:00 pm Central time on Sunday 20 December (2:30 am IST on 21 December), with backup days on 21 and 22 December. What it means: the last regulatory step before Flight 16 is done. Weather or technical problems can still move the date.",
+      "status": "Confirmed · FAA licence",
+      "numbers": [
+        {
+          "k": "Licence",
+          "v": "VOL 23-129 Rev. 11.0"
+        },
+        {
+          "k": "Launch window",
+          "v": "75 minutes from 3:00 pm CT, 20 Dec"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Drive Tesla Canada",
+          "url": "https://driveteslacanada.ca/news/faa-starship-licence-flight-16-double-catch/",
+          "primary": true
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/spcx-stock-edges-higher-faa-225630039.html"
+        }
+      ],
+      "added": "2026-12-16"
     }
   ]
 }

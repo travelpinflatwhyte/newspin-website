@@ -10,14 +10,14 @@
   "seoTitle": "Nipah virus Telangana 2026: timeline",
   "importance": 3,
   "tone": "hot",
-  "status": "No new cases on 14 Dec; 7 confirmed, 5 deaths, 579 under watch",
+  "status": "No new cases on 15 Dec; 7 confirmed, 5 deaths, 554 under watch",
   "big": "7",
   "delta": "no new cases on 13–14 Dec",
   "deltaTone": "neutral",
-  "bigLabel": "People who have tested positive for Nipah in Telangana, out of 438 tested, per the state bulletin of 14 December. Five confirmed patients have died. 579 contacts are under watch. Counts may change.",
-  "updated": "2026-12-15",
+  "bigLabel": "People who have tested positive for Nipah in Telangana, out of 479 tested, per the state bulletin of 15 December. Five confirmed patients have died. 554 contacts are under watch. Counts may change.",
+  "updated": "2026-12-16",
   "glance": {
-    "what": "Nipah virus has killed five people in Telangana, three in Jagtial district and two in neighbouring Karimnagar, one of them a nurse. Seven people have tested positive out of 438 tested; the seventh, confirmed on 12 December, is a contact of the nurse who was already in quarantine. No new cases were found on 13 or 14 December. Samples from Haryana's Sirsa, where three people who had travelled from Telangana died, all tested negative. 579 people are under watch. Officials link the infections to palm toddy, which is banned for now in Jagtial and Karimnagar. A central outbreak team says the situation is \"under control\".",
+    "what": "Telangana has reported no new Nipah cases for three days running. Seven people have tested positive out of 479 tested. 554 contacts remain in home quarantine or hospital isolation.",
     "why": "Nipah kills 40% to 75% of people it infects, per WHO, and there is no vaccine or specific treatment. It spreads from fruit bats, often through raw palm sap, and can pass between people, so tracing contacts early is how outbreaks are stopped.",
     "next": "Test results for suspected cases; whether officials confirm how the nurse was infected; when the toddy ban is lifted."
   },
@@ -503,6 +503,40 @@
         }
       ],
       "added": "2026-12-15"
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "15 Dec 2026",
+      "phase": "data",
+      "title": "No new Nipah cases for a third day; all 41 samples negative",
+      "summary": "Telangana reported no new Nipah cases and no new deaths on Tuesday 15 December, per the daily state bulletin reported by Telangana Today, Deccan Chronicle and Indian Opinion. All 41 samples tested that day were negative. In all, 479 samples have been tested: 7 positive and 472 negative. 25 low-risk contacts finished home isolation, leaving 274 people in home quarantine and 280 in hospital isolation. The health department advised people not to drink raw toddy or neera (fresh palm sap) or eat fruit with bat bite marks.",
+      "status": "Official data · Telangana health department (via Telangana Today, Deccan Chronicle)",
+      "numbers": [
+        {
+          "k": "Tested positive (total)",
+          "v": "7 of 479"
+        },
+        {
+          "k": "Under watch",
+          "v": "554"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Telangana Today",
+          "url": "https://telanganatoday.com/no-new-nipah-cases-reported-in-telangana",
+          "primary": true
+        },
+        {
+          "name": "Deccan Chronicle",
+          "url": "https://www.deccanchronicle.com/southern-states/telangana/no-fresh-nipah-cases-in-tg-41-samples-test-negative-2014307"
+        },
+        {
+          "name": "Indian Opinion",
+          "url": "https://indianopinion.org/telangana-reports-no-new-nipah-cases-as-41-tests-return-negative"
+        }
+      ],
+      "added": "2026-12-16"
     }
   ]
 }

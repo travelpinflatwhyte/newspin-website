@@ -9,15 +9,15 @@
   "dek": "An Ebola strain with no approved vaccine has spread across eastern Congo and into four other countries, and fighting is slowing the response.",
   "seoTitle": "Ebola outbreak in Congo 2026: timeline",
   "importance": 4,
-  "status": "Cases pass 13,000; WHO asks for a truce",
+  "status": "Cases still rising in North Kivu and Ituri as fighting hampers the response",
   "tone": "live",
-  "big": "6,495",
-  "delta": "deaths, 11 Dec (Congo)",
+  "big": "6,635",
+  "delta": "deaths, 13 Dec (Congo, CDC)",
   "deltaTone": "bad",
-  "bigLabel": "Ebola deaths counted by Congo's health ministry as of 11 December, with 13,037 confirmed cases. Counts may change.",
-  "updated": "2026-12-15",
+  "bigLabel": "Confirmed Ebola deaths in Congo as of 13 December (CDC), with 13,278 confirmed cases. Counts may change.",
+  "updated": "2026-12-16",
   "glance": {
-    "what": "An outbreak of the Bundibugyo strain of Ebola, declared in May, has infected 13,037 confirmed people in Congo and killed 6,495 as of 11 December, per Congo's health ministry. Almost all new cases are in North Kivu and Ituri provinces in the east, where fighting continues. Uganda, Kenya, Nigeria and France have also had cases. WHO has declared it a global health emergency.",
+    "what": "Congo's Ebola outbreak has passed 13,000 confirmed cases and 6,600 confirmed deaths (CDC, 13 December). Almost all new cases are in North Kivu and Ituri, where fighting is making the response harder. WHO has asked the UN Security Council for a truce of at least six months; the UN peacekeeping mission's mandate ends on 20 December.",
     "why": "Ebola spreads through contact with an infected person's body fluids and often kills. This strain has no approved vaccine or treatment. Fighting by armed groups in eastern Congo is hampering health workers, and travellers have carried the virus to other countries, which has led to airport screening and travel rules.",
     "next": "WHO chief Tedros has asked the UN Security Council to call for a truce of at least six months; the UN peacekeeping mission's mandate, which could include it, ends on 20 December. The US rule that air passengers sign they have not been in Congo runs to 18 December unless changed. The first 200 trial volunteers in Congo began receiving an experimental vaccine on 30 November; WHO hopes for first results in January 2027."
   },
@@ -693,6 +693,40 @@
         }
       ],
       "added": "2026-12-12"
+    },
+    {
+      "date": "2026-12-13",
+      "dateLabel": "13 Dec 2026",
+      "phase": "data",
+      "title": "Confirmed Ebola deaths in Congo pass 6,600; cases reach 13,278",
+      "summary": "The US Centers for Disease Control and Prevention (CDC) counts 13,278 confirmed Ebola cases and 6,635 confirmed deaths in Congo as of 13 December. Two days earlier, on 11 December, Congo's health ministry had counted 13,037 cases and 6,495 deaths. Across all affected countries the CDC counts 13,309 confirmed cases and 6,639 deaths, including 20 cases in Uganda, 9 in Kenya and one each in Nigeria and France. The CDC says Congo's count leaves out probable and suspected cases, and that figures are expected to change. What it means: about 240 more confirmed cases and 140 more deaths were counted in Congo in two days.",
+      "status": "Official data",
+      "numbers": [
+        {
+          "k": "Confirmed cases in Congo, 13 Dec",
+          "v": "13,278"
+        },
+        {
+          "k": "Confirmed deaths in Congo, 13 Dec",
+          "v": "6,635"
+        },
+        {
+          "k": "Confirmed cases, all countries",
+          "v": "13,309"
+        },
+        {
+          "k": "Confirmed deaths, all countries",
+          "v": "6,639"
+        }
+      ],
+      "sources": [
+        {
+          "name": "CDC: Ebola outbreak, current situation (updated 15 Dec)",
+          "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
+          "primary": true
+        }
+      ],
+      "added": "2026-12-16"
     }
   ]
 }

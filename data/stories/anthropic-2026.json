@@ -16,13 +16,13 @@
   "dek": "From Claude 4 to the Mythos-class models, a pause under US export controls, and a Nasdaq listing on 19 November 2026.",
   "seoTitle": "Anthropic timeline 2025–2026: Claude models, IPO",
   "importance": 4,
-  "status": "Banks start coverage; first insider shares can be sold from 15 Dec",
+  "status": "Shares hit a record as the first lock-up ends; new Sydney data centre lease",
   "tone": "hot",
-  "big": "≈ $123",
-  "delta": "▲ 1.3% on 14 Dec",
-  "bigLabel": "Anthropic's share price at the close on 14 Dec (US time), per AOL; IPO price $83",
+  "big": "$129.22",
+  "delta": "▲ 4.9% on 15 Dec",
+  "bigLabel": "Anthropic's share price at the close on 15 Dec (US time), per AI Stock Wire; IPO price $83",
   "glance": {
-    "what": "Anthropic released Claude 4 in May 2025, then a new top model every few months, adding a 'Mythos' tier above Opus in 2026. It filed publicly for an IPO in October and began marketing its shares on 10 November.",
+    "what": "Anthropic has been listed on Nasdaq since 19 November at an IPO price of $83. On 15 December, the first day insiders could sell up to 303 million shares, the stock hit a record intraday high of $131.84 and closed at $129.22. The same day it signed a 15-year, A$3 billion-plus lease for a Sydney data centre. It joins the Nasdaq-100 on 21 December.",
     "why": "Claude is one of the leading AI assistants, especially for coding and business use, and Anthropic's listing is a test of how investors value AI labs.",
     "next": "Anthropic joins the Nasdaq-100 on 21 December. Lock-up limits on insider share sales start to end on 15 December, with more shares freed on 5 and 19 January. On 10 December it raised its rating of misalignment risk, citing an unreleased model, Model 7, and kept pretraining of its next model on hold until January; on 13 December Amodei told 60 Minutes that no Anthropic model is too dangerous to release. Claude-made proofs of the Riemann Hypothesis and of the VP ≠ VNP conjecture await human checking, and UK MPs have asked for the unredacted METR report."
   },
@@ -67,7 +67,7 @@
       "text": "Up to 353 million more shares can be sold (per Proactive)"
     }
   ],
-  "next": "First insider shares can be sold from 15 December, more on 5 and 19 January; Anthropic joins the Nasdaq-100 on 21 December; pretraining of its next model is on hold until January; human review of the Riemann and VP ≠ VNP proofs.",
+  "next": "Anthropic joins the Nasdaq-100 on 21 December; more shares can be sold from 5 and 19 January; pretraining of its next model is on hold until January; human review of the Riemann and VP ≠ VNP proofs.",
   "links": [
     "ai-model-tracker",
     "openai-2026",
@@ -1511,7 +1511,84 @@
       ],
       "differs": "AOL's report puts Anthropic's record close at $126, set about ten days earlier; IndMoney and other reports gave a record close of about $121 on 3 December.",
       "added": "2026-12-15"
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "15 Dec 2026",
+      "phase": "market",
+      "title": "Anthropic shares hit a record on the day the first insider shares can be sold",
+      "summary": "From 15 December, early investors and staff could sell up to 303 million Anthropic shares as the first 'lock-up' ended. A lock-up stops insiders from selling for a set time after a listing. Instead of falling, the shares rose. They reached a record intraday high of $131.84 in the morning, up as much as 7%, per The Defiant. They closed at $129.22, up 4.9% from $123.21 on 14 December, per AI Stock Wire, and about 56% above the $83 IPO price. More banks started coverage with 'buy' ratings, including Bank of America, Deutsche Bank, Wells Fargo and Goldman Sachs, per Yahoo Finance. Being allowed to sell does not mean insiders did sell; no figures on actual sales were reported. What it means: for now, the extra supply of shares has not pushed the price down.",
+      "status": "Market data",
+      "numbers": [
+        {
+          "k": "Close, 15 Dec",
+          "v": "$129.22 (+4.9%)"
+        },
+        {
+          "k": "Record intraday high",
+          "v": "$131.84"
+        },
+        {
+          "k": "Shares freed",
+          "v": "up to 303 million"
+        }
+      ],
+      "differs": "Yahoo Finance gave the intraday record as $131.82; The Defiant and Stockcircle gave $131.84.",
+      "sources": [
+        {
+          "name": "AI Stock Wire",
+          "url": "https://aistockwire.com/blog/anthropic-ant-record-high-lockup-day-303-million-shares-december-15-2026",
+          "primary": true
+        },
+        {
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/frontier/markets/anthropic-shares-hit-record-on-day-of-ipo-lockup-release"
+        },
+        {
+          "name": "Yahoo Finance (live markets)",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-erases-2026-gains-sp-500-and-nasdaq-sink-as-nvidia-stock-falls-fed-angst-grips-markets-213218523.html"
+        },
+        {
+          "name": "24/7 Wall St",
+          "url": "https://247wallst.com/investing/2026/12/15/anthropic-has-got-stock-thats-for-sale-out-the-wazoo-says-jim-cramer-anthropic-just-rose-5-as-303-million-shares-unlock/"
+        }
+      ],
+      "added": "2026-12-16"
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "15 Dec 2026",
+      "phase": "tech",
+      "title": "Anthropic signs a 15-year lease for a Sydney data centre worth more than A$3 billion",
+      "summary": "Macquarie Technology Group said Anthropic will be the only tenant of its 55-megawatt IC3 SuperWest data centre in Sydney, under a 15-year lease worth more than A$3 billion (about US$1.9 billion), per Reuters. A data centre is a building full of computers that run AI models. Macquarie's shares closed 40% higher at A$70.00, their best day since November 2008. Macquarie chief executive David Tudehope called Anthropic the \"standout success story that we wanted\" for the site. It is Anthropic's second Australian data centre deal, after a proposed Queensland site in September that still needs council approval.",
+      "status": "Confirmed · Macquarie Technology Group (via Reuters)",
+      "numbers": [
+        {
+          "k": "Lease value",
+          "v": "> A$3 bn (≈ US$1.9 bn)"
+        },
+        {
+          "k": "Capacity",
+          "v": "55 MW"
+        },
+        {
+          "k": "Term",
+          "v": "15 years"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters (via MarketScreener)",
+          "url": "https://www.marketscreener.com/news/anthropic-signs-15-year-lease-for-another-australian-data-centre-in-1-9-billion-deal-ce7850dedc81f320",
+          "primary": true
+        },
+        {
+          "name": "JKN",
+          "url": "https://news.jkn.co.kr/editions/english/post/1168591"
+        }
+      ],
+      "added": "2026-12-16"
     }
   ],
-  "updated": "2026-12-15"
+  "updated": "2026-12-16"
 }

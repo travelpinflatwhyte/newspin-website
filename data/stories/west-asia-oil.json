@@ -13,14 +13,14 @@
   "dek": "How the US–Iran conflict disrupted the world’s most important oil route, and why it matters so much to India.",
   "seoTitle": "Strait of Hormuz crisis 2026: oil and India",
   "importance": 4,
-  "status": "Iran claims new mine strikes in Hormuz; US says false",
+  "status": "Oil at a four-month low despite more Hormuz attack claims",
   "tone": "live",
-  "big": "$84.78",
-  "delta": "flat on 14 Dec",
-  "bigLabel": "Brent settlement price on 14 Dec, per AP, near its lowest since August (11 Dec: $84.77)",
-  "updated": "2026-12-15",
+  "big": "$83.17",
+  "delta": "▼ 1.9%",
+  "bigLabel": "Brent crude, 15 Dec settle (AP, Rigzone)",
+  "updated": "2026-12-16",
   "glance": {
-    "what": "Since the war began, shipping through the Strait of Hormuz has been disrupted. Brent peaked near $118 in late October, then fell sharply in November as Qatar mediated talks between Iran and the US, before rebounding on fresh attacks.",
+    "what": "Iran's forces have claimed eight tankers hit mines near Hormuz on 13–14 December, and more on 15 December; the US military called the first claim false. Oil prices still fell to a four-month low on 15 December, with Brent at $83.17, as oil kept flowing and traders expected more supply in 2027.",
     "why": "India imports most of its crude oil, and a large share of its oil, LNG and almost all its LPG has passed through Hormuz. The government says it absorbed ₹43 of a needed ₹50-a-litre diesel increase.",
     "next": "Brent fell just under 19% in November, its first monthly fall since June, then jumped nearly 5% on 1 December after Iran's Revolutionary Guards claimed more tankers hit mines near Hormuz (unconfirmed). It fell about 2% on 3 December as US stockpiles grew. The US says the main shipping lanes are clear of mines. Iran says it will keep restricting the strait until the US accepts its terms; Qatar says contacts continue to revive talks. OPEC+ put off decisions on later 2027 quotas to 6 June 2027. On 5 December the Indian-flagged tanker Desh Viraat was hit by an unknown projectile off Fujairah; all 33 Indian crew are safe. On 7 December a Qatari gas tanker was hit in the strait; Qatar blamed Iran. On 9 December a Houthi strike hit Riyadh's Kingdom Tower, injuring 13, but Brent fell to $89.70 as US fuel stocks rose. On 10 December Gadi Eisenkot replaced Benjamin Netanyahu as Israel's prime minister, and the US House voted 213–208 to end the Iran war unless Congress authorises it. Brent fell 6% to $84.77 on 11 December, its lowest since August. On 12 December the Houthis claimed attacks on Jeddah port and a Saudi oil pipeline (unverified). On 13 December Iran's Guards said five tankers hit mines in Hormuz; the US military called the claim false. Brent settled at $84.78 on 14 December."
   },
@@ -49,7 +49,7 @@
   ],
   "forYou": "Higher oil prices feed into petrol, diesel, cooking gas and airfares, and weaken the rupee.",
   "upcoming": [],
-  "next": "Whether Israel's new government and the US Congress change the course of the Iran war; whether Qatar's contacts revive US–Iran talks; whether Iran eases Hormuz restrictions; more attacks on tankers and on Saudi and Yemeni sites.",
+  "next": "Whether Iran eases Hormuz restrictions; more attacks on tankers; whether Qatar's contacts revive US–Iran talks.",
   "links": [
     "rupee-slide-2026",
     "russian-oil",
@@ -1927,6 +1927,65 @@
         }
       ],
       "added": "2026-12-15"
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "14 Dec 2026",
+      "phase": "world",
+      "title": "Iran's navy says three more tankers hit mines east of Hormuz; claim not verified",
+      "summary": "Iran's regular navy said on Monday that three more oil tankers caught fire after hitting sea mines east of the Strait of Hormuz and could not move. It said the ships had switched off their radar and were in an area where it says ships may not sail. It did not name the ships or say anything about their crews. The claim has not been independently confirmed. It follows the Revolutionary Guards' claim on Sunday that five tankers hit mines, which US Central Command called false, saying no ships had hit mines on the recognised shipping routes. The UK Maritime Trade Operations office (UKMTO), which logs shipping incidents, listed three attack reports in the strait on 14 December, without saying who attacked. What it means: repeated claims of attacks keep shipping and insurance costs for Gulf oil high, even when oil prices fall.",
+      "status": "Allegation · Iran's navy",
+      "sources": [
+        {
+          "name": "Iran International",
+          "url": "https://www.iranintl.com/en/202612140003",
+          "primary": true
+        },
+        {
+          "name": "IntelliNews (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/world/articles/iran-says-three-tankers-hit-083625783.html"
+        },
+        {
+          "name": "The Company Chronicle",
+          "url": "https://thecompanychronicle.com/story/hormuz-ukmto-attack-alerts-december-15-2026"
+        }
+      ],
+      "added": "2026-12-16"
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "15 Dec 2026",
+      "phase": "market",
+      "title": "Oil falls to a four-month low despite more attack reports in Hormuz",
+      "summary": "Brent crude fell 1.9% to settle at $83.17 a barrel on Tuesday, per AP and Rigzone. US crude fell 1.9% to $76.08, per Rigzone. Rigzone said prices hit a four-month low as oil kept flowing through the Strait of Hormuz despite the attacks, and as traders worried about too much supply in 2027. UKMTO listed two more attack reports in the strait on 15 December. Iran said five tankers it called 'non-compliant' had hit mines and caught fire since Monday morning, per Rigzone; this could not be verified. AP said Brent has ranged from $72 to $114 since the US war with Iran began in February. What it means: cheaper crude eases pressure on India's import bill and on the rupee.",
+      "status": "Market data · AP, Rigzone",
+      "numbers": [
+        {
+          "k": "Brent crude",
+          "v": "$83.17 (−1.9%)"
+        },
+        {
+          "k": "US crude (WTI)",
+          "v": "$76.08 (−1.9%)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Rigzone",
+          "url": "https://www.rigzone.com/news/oil_slides_as_glut_fears_eclipse_tanker_attacks-15-dec-2026-185322-article",
+          "primary": true
+        },
+        {
+          "name": "AP (via TV News Check)",
+          "url": "https://tvnewscheck.com/business/article/dow-drops-786-nasdaq-falls-202-sp-500-loses-91/"
+        },
+        {
+          "name": "The Company Chronicle",
+          "url": "https://thecompanychronicle.com/story/hormuz-ukmto-attack-alerts-december-15-2026"
+        }
+      ],
+      "differs": "US crude's settle is given as $76.08 (Rigzone) and $76.16 (Schaeffer's via TalkMarkets).",
+      "added": "2026-12-16"
     }
   ],
   "deltaTone": "neutral"

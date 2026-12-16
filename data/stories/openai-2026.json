@@ -16,7 +16,7 @@
  "dek": "From GPT-4.5 to GPT-6 in 19 months, plus a confidential IPO filing, billions in losses and a race with Anthropic.",
  "seoTitle": "OpenAI timeline 2025–2026: GPT-5 to GPT-6, IPO",
  "importance": 4,
- "status": "Launches Skydive, letting ChatGPT operate a Mac by voice",
+ "status": "Proposes a federal AI agency; Skydive launches on Mac",
  "tone": "live",
  "big": "≈ $50 bn",
  "delta": "annualised, end-Nov",
@@ -57,7 +57,7 @@
    "text": "Expected IPO, per CFO Sarah Friar"
   }
  ],
- "next": "Whether OpenAI makes up the gap in December; whether the $20 bn funding round closes; IPO expected in 2027; outside review of the 9/4 matrix multiplication proof and the claimed Riemann and abc proofs.",
+ "next": "Whether OpenAI makes up the gap in December; whether the $20 bn funding round closes; the response in Washington to its proposed AI agency; IPO expected in 2027; outside review of the claimed proofs.",
  "links": [
   "ai-model-tracker",
   "anthropic-2026",
@@ -1135,7 +1135,27 @@
    ],
    "differs": "VentureBeat says Skydive runs only on GPT-6.1 Terra; The Decoder credits OpenAI's GPT-6 model family.",
    "added": "2026-12-15"
+  },
+  {
+   "date": "2026-12-15",
+   "dateLabel": "15 Dec 2026",
+   "phase": "policy",
+   "title": "OpenAI calls for a new US federal agency to regulate AI, with an international partner body",
+   "summary": "In a blog post, OpenAI asked the US government to create a federal AI agency that would set safety standards and limits and inspect how AI is built. It said the US should work with an international partner body on shared safety rules. OpenAI said the agency would \"help ensure that advances in AI capabilities do not outpace our ability to keep them safe and under human control,\" per FedScoop. Sam Altman and Greg Brockman were due to pitch the plan to members of Congress and Trump administration officials in Washington on 15 December, per AP. An OpenAI spokesperson said the company will keep working with California and other states on AI rules whether or not Washington acts. No government response was reported.",
+   "status": "Stated · OpenAI (a proposal)",
+   "sources": [
+    {
+     "name": "FedScoop",
+     "url": "https://fedscoop.com/openai-proposes-federal-ai-regulatory-agency-with-international-companion/",
+     "primary": true
+    },
+    {
+     "name": "AP (via News4Jax)",
+     "url": "https://www.news4jax.com/business/2026/12/15/openais-leaders-are-pushing-for-a-new-federal-agency-to-regulate-ai-tech/"
+    }
+   ],
+   "added": "2026-12-16"
   }
  ],
- "updated": "2026-12-15"
+ "updated": "2026-12-16"
 }

@@ -10,48 +10,48 @@
   "dek": "How the S&P 500, Dow and Nasdaq opened and closed each trading day, the gap at the open, and the reasons reporters gave. Dates are US dates; the close comes at 2:30 am IST.",
   "seoTitle": "S&P 500, Dow and Nasdaq today: open, close and gap, day by day",
   "importance": 4,
-  "status": "S&P 500 falls 1.2% as early gains fade",
+  "status": "S&P 500 falls 1.3%; Dow turns negative for 2026",
   "tone": "live",
-  "big": "6,984.58",
-  "delta": "▼ 1.2%",
-  "bigLabel": "S&P 500 close on Monday 14 Dec (US time), per AP; down 81.59 points",
-  "updated": "2026-12-15",
+  "big": "6,893.46",
+  "delta": "▼ 1.3%",
+  "bigLabel": "S&P 500 close on Tuesday 15 Dec (US time), per AP; down 91.12 points",
+  "updated": "2026-12-16",
   "market": {
     "index": "S&P 500",
     "second": "Dow and Nasdaq",
     "tz": "US time; closes 2:30 am IST"
   },
   "glance": {
-    "what": "On Monday 14 December the S&P 500 fell 1.2% to 6,984.58 after an early rise faded; the Dow fell 1% and the Nasdaq 1.2%. Banks and chip stocks led the fall, and the S&P 500 ended about 10.7% below its October record. Last week it fell 2.9% on Thursday after US inflation stayed at 3.7%, a day after the Fed raised rates to 4%–4.25%, then rose 0.3% on Friday.",
-    "why": "High inflation makes more Fed rate rises likely, which tends to weigh on share prices, including bank and tech shares. Doubts about AI spending are also weighing on tech shares. Big US moves often set the tone for Indian markets the next trading day.",
-    "next": "Tuesday 15 December is the next session. A US wholesale inflation report is due on Tuesday and retail sales figures on Wednesday, per AP."
+    "what": "On Tuesday 15 December the S&P 500 fell 1.3% to 6,893.46, its second straight fall; the Dow fell 1.6% and the Nasdaq 0.9%. The Dow and the Nasdaq are now below where they started 2026. Wholesale prices other than food and energy rose more than expected in November, adding to worries about more Fed rate rises. On Monday the S&P 500 fell 1.2%.",
+    "why": "High inflation makes more Fed rate rises likely, which tends to weigh on share prices. Doubts about whether AI profits can justify high share prices are weighing on tech shares such as Nvidia. Big US moves often set the tone for Indian markets the next trading day.",
+    "next": "Wednesday 16 December is the next session. Economists expect a report on Wednesday to show that US retail sales were flat in November, per AP."
   },
   "keyNumbers": [
     {
-      "label": "S&P 500, 14 Dec",
-      "value": "6,984.58",
-      "note": "−1.2%",
+      "label": "S&P 500, 15 Dec",
+      "value": "6,893.46",
+      "note": "−1.3%",
       "hot": true
     },
     {
       "label": "Dow",
-      "value": "48,499.55",
-      "note": "−1.0%"
+      "value": "47,713.51",
+      "note": "−1.6%"
     },
     {
       "label": "Nasdaq",
-      "value": "23,308.75",
-      "note": "−1.2%"
+      "value": "23,106.43",
+      "note": "−0.9%"
     },
     {
       "label": "Brent crude",
-      "value": "$84.78",
-      "note": "14 Dec settle (AP)"
+      "value": "$83.17",
+      "note": "15 Dec settle (AP)"
     },
     {
-      "label": "US inflation, Nov",
-      "value": "3.7%",
-      "note": "core 2.9% (BLS)"
+      "label": "US wholesale inflation, Nov",
+      "value": "5.7%",
+      "note": "core +0.4% on the month (BLS via AP)"
     },
     {
       "label": "Fed funds rate",
@@ -61,7 +61,7 @@
   ],
   "forYou": "Indian IT companies earn much of their money in the US, and foreign investors move money between the two markets, so a sharp Wall Street fall often shows up in Indian shares the next morning. This is information, not investment advice.",
   "upcoming": [],
-  "next": "Next session: Tuesday 15 December.",
+  "next": "Next session: Wednesday 16 December. November retail sales figures are due on Wednesday, per AP.",
   "links": [
     "india-markets-daily",
     "nvidia-huang-investigation",
@@ -1341,6 +1341,81 @@
       ],
       "differs": "The 10-year yield at the close is given as 4.85% (AP), 4.859% (Vista Partners) and 4.88% (The Motley Fool). The Motley Fool's text gives the S&P 500 fall as 1.10% to about 6,988; its own price data and the other reports give 6,984.58 (−1.15%). Oracle's after-hours gain is given as about 4% (Vista Partners) and 3.2% (The Company Chronicle). AP had said the S&P 500 was 9.9% below its record after Thursday's fall.",
       "added": "2026-12-15"
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "15 Dec 2026",
+      "phase": "market",
+      "title": "S&P 500 falls 1.3% as wholesale inflation stays high; the Dow turns negative for 2026",
+      "summary": "The S&P 500 fell 91.12 points, or 1.3%, to 6,893.46 on Tuesday, its second straight fall, per AP and The Motley Fool. The Dow fell 786.04 points (1.6%) to 47,713.51 and the Nasdaq 202.32 points (0.9%) to 23,106.43. The Dow and the Nasdaq are now below where they started 2026; the S&P 500 is up 0.7% for the year. Shares rose early: about 15 minutes after the open the S&P 500 was up 0.4% at 7,011.12, per AFP. The gains faded. AP linked the fall to worries about AI profits, inflation and interest rates. A government report showed US wholesale prices fell 0.1% in November, mostly because petrol got cheaper. They were still 5.7% higher than a year earlier. Prices other than food and energy rose 0.4% in the month, twice what economists expected, which adds to worries that the Fed will raise rates again. Wall Street expects several more Fed rate rises in 2027, per AP. Oracle rose 9.9% after its results beat forecasts. Cloudflare rose 10.3% after an $8.6 billion deal with an AI company it did not name. Nvidia fell 3.6% and has lost about half its value since its October high. More than 80% of S&P 500 stocks fell. The 10-year Treasury yield eased to 4.83% from 4.86%. Brent crude fell 1.9% to $83.17 a barrel. No report gave the S&P 500's exact opening level. What it means: a second weak day on Wall Street may weigh on Indian shares on Wednesday morning.",
+      "status": "Market data · AP, The Motley Fool",
+      "numbers": [
+        {
+          "k": "S&P 500",
+          "v": "6,893.46 (−91.12, −1.3%)"
+        },
+        {
+          "k": "Dow",
+          "v": "47,713.51 (−786.04, −1.6%)"
+        },
+        {
+          "k": "Nasdaq",
+          "v": "23,106.43 (−202.32, −0.9%)"
+        },
+        {
+          "k": "US wholesale prices (PPI), Nov",
+          "v": "−0.1% on the month; +5.7% on the year"
+        },
+        {
+          "k": "Core wholesale prices, Nov",
+          "v": "+0.4% on the month (forecast 0.2%)"
+        },
+        {
+          "k": "10-year yield",
+          "v": "4.83% (from 4.86%)"
+        },
+        {
+          "k": "Brent crude",
+          "v": "$83.17 (−1.9%)"
+        },
+        {
+          "k": "Oracle",
+          "v": "+9.9%"
+        },
+        {
+          "k": "Nvidia",
+          "v": "−3.6%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AP (via TV News Check)",
+          "url": "https://tvnewscheck.com/business/article/dow-drops-786-nasdaq-falls-202-sp-500-loses-91/",
+          "primary": true
+        },
+        {
+          "name": "AP (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"
+        },
+        {
+          "name": "The Motley Fool (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-15-223817737.html"
+        },
+        {
+          "name": "AFP (via Business Recorder)",
+          "url": "https://www.brecorder.com/news/40453744/us-stocks-open-mostly-up-oracle-shares-rise"
+        },
+        {
+          "name": "AP (via Transport Topics)",
+          "url": "https://www.ttnews.com/articles/ppi-november%202026"
+        },
+        {
+          "name": "Quartz",
+          "url": "https://qz.com/wholesale-prices-november-core-inflation-ppi-121526"
+        }
+      ],
+      "differs": "AP gives the yearly rise in core wholesale prices (excluding food and energy) as 4.9%; Quartz gives 4.9% for a narrower measure that also leaves out trade services. The 10-year yield is given as 4.83% (AP) and 4.839% (The Motley Fool). US crude is given at $76.08 (Rigzone), $76.12 (The Motley Fool) and $76.16 (Schaeffer's). Reuters said economists had expected wholesale prices to fall 0.2% in November.",
+      "added": "2026-12-16"
     }
   ]
 }

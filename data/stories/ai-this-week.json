@@ -15,7 +15,7 @@
   "big": "5",
   "delta": "AI firms sued",
   "bigLabel": "Companies named in a lawsuit filed on 12 Nov that asks a court to freeze advanced AI development",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "glance": {
     "what": "In the past two weeks OpenAI, Google, Meta, Anthropic, Alibaba, Zhipu and Microsoft released new models. Nvidia forced out its founder, reported doubled sales, then brought Jensen Huang back, and the US blacklisted Megaspeed, the firm at the centre of the reports. Anthropic listed on Nasdaq, dipped below its IPO price, then rose to a record on 3 December. Nonprofits asked a court to freeze frontier AI, and California sued OpenAI over AI safety. Anthropic and OpenAI have both posted AI-made maths proofs that outside mathematicians have not yet checked. Axios reported that some staff at both firms doubt some unreleased models can be released safely; Dario Amodei called a related Axios claim about him \"absurd\". The FCC approved SpaceX's plan for up to a million AI computing satellites, and Reuters reported that US limits are delaying Chinese models. Amazon released its first open-weight model, Ergo, and the FT reported that OpenAI is struggling to raise $20 billion. On 2 December US security agencies urged a faster move to quantum-safe encryption after AI firms disclosed new findings. On 10 December Anthropic raised its rating of catastrophic misalignment risk, citing an unreleased model, and Time named Dario Amodei its Person of the Year; on 11 December OpenAI released GPT-6.3 Astra. On 14 December OpenAI launched Skydive, which operates a Mac by voice, Google added a free errand-running agent to the Gemini app, and banks began coverage of Anthropic's shares a day before the first insider shares could be sold.",
     "why": "AI is now in phones, offices and government services. Who builds it, who pays for it and what rules apply decide what you can use, what it costs and how safe it is.",
@@ -46,7 +46,7 @@
   ],
   "forYou": "Most of this week's launches need nothing from you. Free AI video tools and new models bring a wave of scam apps and fake 'premium' offers, so download only from official app stores and company sites.",
   "upcoming": [],
-  "next": "Anthropic joins the Nasdaq-100 on 21 December; OpenAI models due in Google's Gemini agent in preview; California's AI safety bills begin moving through the legislature.",
+  "next": "Lutnick's Senate hearing on Nvidia licences on 17 December; Anthropic joins the Nasdaq-100 on 21 December; OpenAI models due in Google's Gemini agent in preview; California's AI safety bills begin moving through the legislature.",
   "links": [
     "ai-model-tracker",
     "openai-2026",
@@ -1723,6 +1723,128 @@
       ],
       "link": "google-gemini-2026",
       "added": "2026-12-15"
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "14 Dec 2026",
+      "phase": "law",
+      "title": "UK watchdog orders Meta to keep WhatsApp open to rival AI agents while it investigates",
+      "summary": "The UK's Competition and Markets Authority (CMA) imposed 'interim measures' on Meta: temporary orders that apply while its investigation runs. Meta must let rival AI assistants and agents keep working on WhatsApp and reach UK users. The terms, including fees, must be no worse than those other businesses had on the WhatsApp Business Platform on 8 December 2026. The CMA gave no end date and said it will keep the measures under review. It has not decided whether Meta broke competition law. No response from Meta was reported. What it means: UK WhatsApp users can keep using AI agents from other companies inside the app for now.",
+      "status": "Confirmed · CMA (interim order; no finding)",
+      "sources": [
+        {
+          "name": "GOV.UK (CMA case page)",
+          "url": "https://gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk",
+          "primary": true
+        },
+        {
+          "name": "The Neuron (citing Reuters)",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/"
+        }
+      ],
+      "added": "2026-12-16"
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "15 Dec 2026",
+      "phase": "market",
+      "title": "Anthropic shares hit a record on the day the first insider shares can be sold",
+      "summary": "From 15 December, early investors and staff could sell up to 303 million Anthropic shares as the first 'lock-up' ended. A lock-up stops insiders from selling for a set time after a listing. Instead of falling, the shares rose. They reached a record intraday high of $131.84 in the morning, up as much as 7%, per The Defiant. They closed at $129.22, up 4.9% from $123.21 on 14 December, per AI Stock Wire, and about 56% above the $83 IPO price. More banks started coverage with 'buy' ratings, including Bank of America, Deutsche Bank, Wells Fargo and Goldman Sachs, per Yahoo Finance. Being allowed to sell does not mean insiders did sell; no figures on actual sales were reported. What it means: for now, the extra supply of shares has not pushed the price down.",
+      "status": "Market data",
+      "numbers": [
+        {
+          "k": "Close, 15 Dec",
+          "v": "$129.22 (+4.9%)"
+        },
+        {
+          "k": "Record intraday high",
+          "v": "$131.84"
+        },
+        {
+          "k": "Shares freed",
+          "v": "up to 303 million"
+        }
+      ],
+      "differs": "Yahoo Finance gave the intraday record as $131.82; The Defiant and Stockcircle gave $131.84.",
+      "sources": [
+        {
+          "name": "AI Stock Wire",
+          "url": "https://aistockwire.com/blog/anthropic-ant-record-high-lockup-day-303-million-shares-december-15-2026",
+          "primary": true
+        },
+        {
+          "name": "The Defiant",
+          "url": "https://thedefiant.io/frontier/markets/anthropic-shares-hit-record-on-day-of-ipo-lockup-release"
+        },
+        {
+          "name": "Yahoo Finance (live markets)",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-erases-2026-gains-sp-500-and-nasdaq-sink-as-nvidia-stock-falls-fed-angst-grips-markets-213218523.html"
+        },
+        {
+          "name": "24/7 Wall St",
+          "url": "https://247wallst.com/investing/2026/12/15/anthropic-has-got-stock-thats-for-sale-out-the-wazoo-says-jim-cramer-anthropic-just-rose-5-as-303-million-shares-unlock/"
+        }
+      ],
+      "added": "2026-12-16"
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "15 Dec 2026",
+      "phase": "market",
+      "title": "Nvidia pauses China sales of chips it is still allowed to sell; shares hit their lowest close since May 2025",
+      "summary": "Nvidia told Chinese customers it is suspending shipments of AI chips it may still legally sell there, including the L20, RTX Pro 5000 and RTX Pro 6000D, Reuters reported, citing two people familiar with the matter. It also cancelled small December shipments of the new RTX Pro 5500. The sources did not say why or for how long. Nvidia did not comment, per TechSpot. The shares fell 3.56% to $119.22, their lowest close since May 2025, per Yahoo Finance. The company's market value is about half its October peak. Analyst Dan Ives said: \"Every day that passes the realistic chances that Jensen stays on as CEO of Nvidia goes down,\" per Gulf News. What it means: Nvidia appears to be pulling back from China while Congress examines how its chips reached the country.",
+      "status": "Reported (Reuters); share price: Market data",
+      "numbers": [
+        {
+          "k": "Nvidia close, 15 Dec",
+          "v": "$119.22 (−3.56%)"
+        },
+        {
+          "k": "China + Hong Kong revenue, quarter to Oct",
+          "v": "$11.05 bn"
+        }
+      ],
+      "differs": "Gulf News gave the fall as 3.6% to $119.18; Yahoo Finance and The Circuitry gave a close of $119.22.",
+      "sources": [
+        {
+          "name": "TechSpot (citing Reuters)",
+          "url": "https://www.techspot.com/news/114968-nvidia-suspends-shipments-several-ai-chips-china-amid.html",
+          "primary": true
+        },
+        {
+          "name": "ZeroHedge (citing Reuters)",
+          "url": "https://www.zerohedge.com/ai/nvidia-quietly-cuts-china-even-legal-chips-megaspeed-scandal-spirals"
+        },
+        {
+          "name": "Yahoo Finance (live markets)",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-erases-2026-gains-sp-500-and-nasdaq-sink-as-nvidia-stock-falls-fed-angst-grips-markets-213218523.html"
+        },
+        {
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/business/markets/nvidia-shares-down-50-or-almost-29-trillion-from-peak-1.500785294"
+        }
+      ],
+      "added": "2026-12-16"
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "15 Dec 2026",
+      "phase": "policy",
+      "title": "OpenAI calls for a new US federal agency to regulate AI, with an international partner body",
+      "summary": "In a blog post, OpenAI asked the US government to create a federal AI agency that would set safety standards and limits and inspect how AI is built. It said the US should work with an international partner body on shared safety rules. OpenAI said the agency would \"help ensure that advances in AI capabilities do not outpace our ability to keep them safe and under human control,\" per FedScoop. Sam Altman and Greg Brockman were due to pitch the plan to members of Congress and Trump administration officials in Washington on 15 December, per AP. An OpenAI spokesperson said the company will keep working with California and other states on AI rules whether or not Washington acts. No government response was reported.",
+      "status": "Stated · OpenAI (a proposal)",
+      "sources": [
+        {
+          "name": "FedScoop",
+          "url": "https://fedscoop.com/openai-proposes-federal-ai-regulatory-agency-with-international-companion/",
+          "primary": true
+        },
+        {
+          "name": "AP (via News4Jax)",
+          "url": "https://www.news4jax.com/business/2026/12/15/openais-leaders-are-pushing-for-a-new-federal-agency-to-regulate-ai-tech/"
+        }
+      ],
+      "added": "2026-12-16"
     }
   ]
 }

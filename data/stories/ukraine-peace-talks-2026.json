@@ -14,14 +14,14 @@
   "dek": "US-brokered talks resumed in November and agreed a prisoner swap. Since then Ukraine has hit the Crimean bridge and Russia has kept striking Kyiv and the grid.",
   "seoTitle": "Russia–Ukraine peace talks 2026: timeline",
   "importance": 4,
-  "status": "Prisoner swap under way; Russia orders shorter holiday truces",
+  "status": "Swap under way: 1,000 freed in first stage; holiday ceasefires from 24 December",
   "tone": "live",
-  "big": "3,404",
+  "big": "1,000",
   "delta": "prisoners in the swap",
-  "bigLabel": "Prisoners, 1,702 from each side, in the exchange that began in Belarus on 15 December (BelTA). The figure is Trump's; no count of those released had been published.",
-  "updated": "2026-12-15",
+  "bigLabel": "prisoners freed in the swap's first stage (500 per side)",
+  "updated": "2026-12-16",
   "glance": {
-    "what": "The US brokered three-way talks with Russia and Ukraine in Abu Dhabi in January and February 2026, then they stalled for nine months. They resumed on 10–11 November and agreed a large prisoner exchange, but not the main dispute: Russia wants all of Ukraine's Donbas region. In the week after, Ukraine struck the bridge linking Russia to occupied Crimea three times. On 20 November Russia hit three bridges in Kyiv; Ukraine said eight people were killed.",
+    "what": "Russia and Ukraine began their largest prisoner exchange in Belarus on 15 December, freeing 500 prisoners of war each in the first stage, with a second stage due on 16 December. Both sides have agreed to three holiday ceasefires: 24–26 December, 31 December–2 January and 6–8 January. The G20's final text, issued on 15 December, did not mention the war.",
     "why": "It is Europe's largest war since 1945. Its course affects energy and food prices, sanctions on Russia (including on the oil India buys) and European security.",
     "next": "A swap of 3,404 prisoners began in Belarus on 15 December and is due to finish on 16 December. Russia's defence ministry ordered three 48-hour ceasefires from 24 December, 31 December and 6 January; Zelenskyy says Ukraine agreed to three ceasefire periods but the military details are still being worked out, and Kyiv and Trump gave longer windows. At the G20 Putin said Ukraine's leaders must \"confirm their legitimacy\" before a peace deal. Russia wants all of Donbas; Zelenskyy has offered a ceasefire along the current front line but will not recognise annexed land."
   },
@@ -71,7 +71,7 @@
       "text": "Orthodox Christmas ceasefire (Russia's order: 48 hours from 6 Jan)"
     }
   ],
-  "next": "Whether the prisoner swap in Belarus is completed on 16 December and how many are released; whether Kyiv accepts Russia's 48-hour truce windows and the holiday ceasefires hold; whether Trump accepts Zelenskyy's invitation to visit Ukraine.",
+  "next": "The second stage of the swap on 16 December and whether further stages follow; whether the three holiday ceasefires hold; whether Trump accepts Zelenskyy's invitation to visit Ukraine.",
   "links": [
     "russian-oil",
     "russia-nato-eastern-flank"
@@ -1300,6 +1300,40 @@
         }
       ],
       "added": "2026-12-15"
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "15 Dec 2026",
+      "phase": "world",
+      "title": "First stage of the Belarus swap frees 500 prisoners of war from each side; second stage due 16 December",
+      "summary": "Russia and Ukraine each released 500 prisoners of war on 15 December at the Novaya Guta crossing in Belarus's Gomel region, per Russia's defence ministry and Zelenskyy, as reported by HNGN and Euronews. Zelenskyy called it \"the first phase of a major prisoner exchange\" and wrote that \"our people are finally home today\". He said \"the next stages should follow in the very near future\". Belarus's state news agency BelTA said a second exchange would follow on 16 December. Neither Moscow nor Kyiv has confirmed Trump's figure of 3,404 prisoners in total (1,702 from each side), and officials have not said how many will be freed on 16 December. Euronews reported that Ukraine and Russia confirmed on 14 December that their forces would observe ceasefires over three holiday periods. What it means: 1,000 people have gone home so far; whether the full number Trump announced is reached depends on the later stages.",
+      "status": "Confirmed · Russian defence ministry, Zelenskyy",
+      "numbers": [
+        {
+          "k": "Freed in first stage",
+          "v": "500 per side (1,000 total)"
+        },
+        {
+          "k": "Planned total (per Trump)",
+          "v": "3,404 (not confirmed by either side)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/15/ukraine-and-russia-swap-500-pows-each-in-large-scale-exchange-zelenskyy-says",
+          "primary": true
+        },
+        {
+          "name": "HNGN",
+          "url": "https://www.hngn.com/articles/274139/20261215/russia-ukraine-swap-500-pows-each-first-stage.htm"
+        },
+        {
+          "name": "Ukrinform",
+          "url": "https://www.ukrinform.net/rubric-polytics/4195364-ukrainerussia-prisoner-swap-to-take-place-on-belarusian-border-on-dec-1516.html"
+        }
+      ],
+      "added": "2026-12-16"
     }
   ]
 }

@@ -621,7 +621,37 @@
         }
       ],
       "added": "2026-12-15"
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "15 Dec 2026",
+      "phase": "ai",
+      "title": "Google releases Gemini Decision 2, a model that scores choices instead of writing text",
+      "summary": "Google DeepMind released Gemini Decision 2. Unlike a chatbot, it does not write answers. It reads text, images, audio, video or PDFs, then gives a probability score for each option in a fixed set of questions, for tasks like rating content quality. Google says YouTube and Google Shopping use it. Google says it ties for first on the Artificial Analysis Decision Index with 79 and answers in 120 to 170 milliseconds. The price stays at $0.10 per million input tokens, with no charge for output. It is available in Google AI Studio and in public preview in Gemini for business. Google says more than 30 billion decisions have run through its Decisions API since the first version launched the previous month.",
+      "status": "Confirmed · Google (via StreetInsider, Let's Data Science)",
+      "numbers": [
+        {
+          "k": "Price",
+          "v": "$0.10 per m input tokens; output free"
+        },
+        {
+          "k": "Decision Index (Google)",
+          "v": "79"
+        }
+      ],
+      "sources": [
+        {
+          "name": "StreetInsider",
+          "url": "https://www.streetinsider.com/Corporate+News/Google+releases+Gemini+Decision+2+model+at+same+$0.10+per+1M+token+price/27479845.html",
+          "primary": true
+        },
+        {
+          "name": "Let's Data Science",
+          "url": "https://letsdatascience.com/news/google-deepmind-releases-gemini-decision-2-decision-model-85d311d2"
+        }
+      ],
+      "added": "2026-12-16"
     }
   ],
-  "updated": "2026-12-15"
+  "updated": "2026-12-16"
 }

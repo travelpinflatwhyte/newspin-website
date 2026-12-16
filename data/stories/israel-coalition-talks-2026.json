@@ -13,15 +13,15 @@
   "dek": "Netanyahu's bloc lost its majority in October. On 6 December Gadi Eisenkot said he had formed a minority government; it still needs a Knesset vote.",
   "seoTitle": "Israel coalition talks 2026: Eisenkot vs Netanyahu",
   "importance": 3,
-  "status": "Eisenkot pledges Hamas disarmed within 18 months",
+  "status": "Eisenkot governs without a majority of his own; Ra'am wants to join the coalition",
   "tone": "hot",
   "big": "58–50",
   "delta": "confidence vote, 10 Dec",
   "deltaTone": "neutral",
   "bigLabel": "Knesset vote approving Gadi Eisenkot's government on 10 December, with 11 abstentions (Al Jazeera, GV Wire). A simple majority was needed.",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "glance": {
-    "what": "Israel voted on 27 October and neither bloc won the 61 seats for a majority. Gadi Eisenkot, a former army chief, formed a minority government that relies on the Arab-majority Ra'am party voting for it from outside. On 10 December the Knesset approved it 58–50, and Eisenkot was sworn in as prime minister, replacing Benjamin Netanyahu.",
+    "what": "Gadi Eisenkot has been prime minister since 10 December. His cabinet approved a state inquiry into 7 October on 14 December. The government took office with the votes of Ra'am, an Arab party that is not in the coalition; Ra'am's leader now says its support is conditional and that it wants to join. Netanyahu leads the opposition.",
     "why": "Israel and the US attacked Iran on 28 February (AP), starting the war that has disrupted oil shipping and pushed up fuel prices worldwide. A new prime minister after Netanyahu's long time in office could shift Israel's approach to Iran, Gaza and the US.",
     "next": "Supreme Court President Yitzhak Amit is expected to appoint the members of the 7 October inquiry. Eisenkot's government does not hold a majority of seats on its own, so it depends on outside support to pass laws. Netanyahu has moved to the opposition and vowed to return to power."
   },
@@ -50,7 +50,7 @@
   ],
   "forYou": "Who governs Israel affects the course of the war with Iran, and so oil prices, fuel costs and flights over West Asia, including for Indian travellers and workers in the Gulf.",
   "upcoming": [],
-  "next": "Eisenkot's first meeting with Trump in Florida, reportedly next week; appointment of the 7 October inquiry's members; the government's first votes without a majority of its own.",
+  "next": "Eisenkot's first meeting with Trump at Mar-a-Lago, reported for the week after the G20 in Doral; appointment of the 7 October inquiry's members; whether Ra'am gets a formal coalition role.",
   "links": [
     "west-asia-oil",
     "gadi-eisenkot-2026"
@@ -737,6 +737,26 @@
       ],
       "differs": "Malay Mail quotes him as saying Hamas would be \"destroyed or disarmed\"; World Israel News has \"destroyed or dismantled\" and TASS \"destroyed or disbanded\" (translations differ).",
       "added": "2026-12-15"
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "14 Dec 2026",
+      "phase": "leadership",
+      "title": "Arab party Ra'am demands a place in Eisenkot's coalition and says its support is conditional",
+      "summary": "Ra'am, an Arab party, votes with Prime Minister Gadi Eisenkot's government but is not formally part of it. Israel's Channel 12 reported on 14 December that Ra'am now wants a formal coalition deal, per the Times of Israel. Ra'am leader Mansour Abbas said: \"Our support is a unilateral decision for now, and it is conditional until we see that we are becoming partners.\" He also said: \"We demand to be part of the coalition.\" Channel 12 reported that Abbas was disappointed Ra'am was left out when the government was formed. Ra'am did not immediately comment on the report, and it has not said it will withdraw support. Abbas also proposed direct talks between Arab leaders and the political right. What it means: Eisenkot's government does not have a majority of its own. It relied on Ra'am's votes to take office, so Ra'am's demands could affect how long it lasts.",
+      "status": "Reported",
+      "sources": [
+        {
+          "name": "Times of Israel (citing Channel 12)",
+          "url": "https://www.timesofisrael.com/abbas-said-demanding-raam-join-government-warns-outside-support-wont-last-forever",
+          "primary": true
+        },
+        {
+          "name": "Matrix News (republishing Times of Israel)",
+          "url": "https://web.matrixnews.in/news/ea7bf5mvtjbg2/raam-says-support-for-eisenkot-government-depends-on-joining-coalition"
+        }
+      ],
+      "added": "2026-12-16"
     }
   ]
 }

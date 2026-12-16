@@ -346,6 +346,14 @@
         "neera"
       ],
       "def": "Sap tapped from palm trees. Neera is the fresh, unfermented sap; toddy is the fermented, mildly alcoholic drink made from it."
+    },
+    {
+      "term": "junk bond",
+      "also": [
+        "high-yield bond",
+        "junk bonds"
+      ],
+      "def": "A bond from a borrower that credit rating agencies judge more likely to fail to repay. It pays a higher interest rate to make up for the risk."
     }
   ]
 }

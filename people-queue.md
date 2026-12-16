@@ -24,7 +24,7 @@ Most of these people also appear in a company timeline (openai-2026, anthropic-2
 - [x] Tim Cook (tim-cook-2026, 2026-12-12)
 - [x] Demis Hassabis (demis-hassabis-2026, 2026-12-13)
 - [x] Lisa Su (lisa-su-2026, 2026-12-14)
-- [ ] Masayoshi Son
+- [x] Masayoshi Son (masayoshi-son-2026, 2026-12-16)
 - [ ] Liang Wenfeng
 
 ## Then: world and business leaders

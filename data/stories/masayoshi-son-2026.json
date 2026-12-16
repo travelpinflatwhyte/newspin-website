@@ -1,0 +1,735 @@
+{
+ "slug": "masayoshi-son-2026",
+ "short": "Masayoshi Son",
+ "category": "People",
+ "regions": [
+  "World",
+  "US"
+ ],
+ "people": [
+  "Masayoshi Son"
+ ],
+ "companies": [
+  "SoftBank",
+  "OpenAI"
+ ],
+ "title": "Masayoshi Son in 2026: a $64.6 billion OpenAI bet, record profit, then a loss",
+ "dek": "SoftBank's founder put $64.6 billion into OpenAI and briefly became Asia's richest person, before a data-centre write-down, heavy borrowing and a share slide.",
+ "seoTitle": "Masayoshi Son in 2026: timeline",
+ "importance": 3,
+ "status": "SoftBank chairman and CEO · ¥1.12tn quarterly loss reported 10 Nov",
+ "tone": "quiet",
+ "big": "$64.6bn",
+ "delta": "▲ $30bn added in 2026",
+ "deltaTone": "neutral",
+ "bigLabel": "SoftBank's total investment in OpenAI, for about 13% (1 Oct 2026)",
+ "updated": "2026-12-16",
+ "glance": {
+  "what": "Masayoshi Son founded SoftBank in 1981 and is its chairman and chief executive. In 2026 he made OpenAI, the maker of ChatGPT, SoftBank's biggest bet, bringing its total investment to $64.6 billion, and planned AI data centres in the US and France.",
+  "why": "SoftBank is one of OpenAI's largest investors and chairs Stargate, a US AI data-centre venture, so its money helps decide how fast AI computing is built. SoftBank borrowed heavily to pay for this, and its results and share price have swung with views of OpenAI.",
+  "next": "SoftBank reports its October–December results in early 2027; the date has not been announced. Business Insider reports that OpenAI aims to list its shares in the first half of 2027. The future of the ABB robotics purchase is unresolved."
+ },
+ "keyNumbers": [
+  {
+   "label": "Invested in OpenAI",
+   "value": "$64.6bn",
+   "note": "about 13% stake, 1 Oct 2026",
+   "hot": true
+  },
+  {
+   "label": "Jul–Sep net loss",
+   "value": "¥1.12tn",
+   "note": "about $7.1bn, after a $3.7bn write-off"
+  },
+  {
+   "label": "Profit, year to March 2026",
+   "value": "¥5,002.2bn",
+   "note": "a record for a Japanese company (Jiji)"
+  },
+  {
+   "label": "Record junk bond sale",
+   "value": "about $11.1bn",
+   "note": "September 2026"
+  },
+  {
+   "label": "Share close, 14 Dec",
+   "value": "¥3,512",
+   "note": "Tokyo"
+  }
+ ],
+ "forYou": "SoftBank's investments help pay for the data centres behind AI tools such as ChatGPT. Its shares are held by many Japanese and global index funds. This is information, not investment advice.",
+ "links": [
+  "openai-2026",
+  "sam-altman-2026",
+  "elon-musk-2026",
+  "nvidia-huang-investigation",
+  "ai-this-week"
+ ],
+ "next": "October–December results in early 2027 (date not announced); a possible OpenAI share listing in the first half of 2027 (reported); the ABB robotics deal.",
+ "upcoming": [],
+ "events": [
+  {
+   "date": "1981-09-03",
+   "dateLabel": "3 Sep 1981",
+   "phase": "leadership",
+   "title": "Founds SoftBank",
+   "summary": "Masayoshi Son founded SoftBank in Japan. It started as a distributor and publisher of computer software and later grew into an investor in technology companies around the world.",
+   "status": "Confirmed · SoftBank",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/SoftBank_Group",
+     "primary": true
+    }
+   ],
+   "added": "2026-12-16",
+   "key": true
+  },
+  {
+   "date": "2016-09-05",
+   "dateLabel": "5 Sep 2016",
+   "phase": "market",
+   "title": "Completes the purchase of the British chip designer Arm",
+   "summary": "SoftBank completed its purchase of Arm, whose chip designs are used in most of the world's smartphones. The deal was announced in July 2016 at £23.4 billion.",
+   "status": "Confirmed · SoftBank",
+   "numbers": [
+    {
+     "k": "Price when announced",
+     "v": "£23.4bn"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wikipedia (SoftBank Group)",
+     "url": "https://en.wikipedia.org/wiki/SoftBank_Group",
+     "primary": true
+    },
+    {
+     "name": "Wikipedia (Masayoshi Son)",
+     "url": "https://en.wikipedia.org/wiki/Masayoshi_Son"
+    }
+   ],
+   "added": "2026-12-16"
+  },
+  {
+   "date": "2025-01-21",
+   "dateLabel": "21 Jan 2025",
+   "phase": "world",
+   "title": "Named chairman of Stargate, a US AI data-centre venture",
+   "summary": "At the White House, SoftBank, OpenAI and Oracle announced Stargate, a venture to build AI data centres in the US. It would start with $100 billion, with a goal of $500 billion over four years. Son was named Stargate's chairman, with OpenAI running its operations. \"I think AGI is coming very, very soon,\" Son said, referring to artificial general intelligence, AI that can match people at most tasks.",
+   "status": "Confirmed · SoftBank and OpenAI",
+   "numbers": [
+    {
+     "k": "Initial money",
+     "v": "$100bn"
+    },
+    {
+     "k": "Goal over four years",
+     "v": "$500bn"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2025/01/21/stargate-ai-openai-oracle-nvidia-mgx-softbank-trump-sam-altman-larry-ellison-masayoshi-son/",
+     "primary": true
+    }
+   ],
+   "added": "2026-12-16",
+   "key": true
+  },
+  {
+   "date": "2025-11-11",
+   "dateLabel": "11 Nov 2025",
+   "phase": "market",
+   "title": "SoftBank sells all its Nvidia shares to pay for AI bets",
+   "summary": "SoftBank said it had sold its entire stake in the chipmaker Nvidia for about $5.83 billion, to help fund its investments in AI, including OpenAI. It disclosed the sale with its July–September results.",
+   "status": "Confirmed · SoftBank",
+   "numbers": [
+    {
+     "k": "Nvidia stake sold for",
+     "v": "about $5.83bn"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Business Standard (Bloomberg)",
+     "url": "https://www.business-standard.com/amp/markets/news/softbank-sells-entire-nvidia-stake-5-8-billion-ai-investments-125111101018_1.html",
+     "primary": true
+    }
+   ],
+   "added": "2026-12-16"
+  },
+  {
+   "date": "2025-12-29",
+   "dateLabel": "29 Dec 2025",
+   "phase": "market",
+   "title": "Agrees to buy the data-centre investor DigitalBridge",
+   "summary": "SoftBank agreed to buy DigitalBridge, a US firm that invests in data centres and other digital infrastructure, for $16 a share, a 15% premium to its previous closing price. Completion was expected in the second half of 2026.",
+   "status": "Confirmed · SoftBank",
+   "numbers": [
+    {
+     "k": "Price per share",
+     "v": "$16"
+    }
+   ],
+   "sources": [
+    {
+     "name": "RTÉ",
+     "url": "https://www.rte.ie/news/business/2025/1229/1550824-softbank-to-buy-digitalbridge",
+     "primary": true
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2025-12-29/softbank-to-buy-data-center-firm-digitalbridge-for-4-billion"
+    }
+   ],
+   "added": "2026-12-16",
+   "differs": "RTÉ put the deal's value at $4 billion; a Bloomberg headline said $3 billion. SoftBank gave about $3.1 billion when the purchase was completed in September 2026."
+  },
+  {
+   "date": "2025-12-31",
+   "dateLabel": "31 Dec 2025",
+   "phase": "market",
+   "title": "Completes a $41 billion OpenAI deal, taking about 11%",
+   "summary": "SoftBank said it had completed a $22.5 billion second payment into OpenAI through its Vision Fund 2, after $7.5 billion in April 2025. With $11 billion from other investors, the $41 billion round was fully paid, and SoftBank's stake was about 11%. \"We are deeply aligned with OpenAI's vision of ensuring AGI benefits all of humanity,\" Son said.",
+   "status": "Confirmed · SoftBank",
+   "numbers": [
+    {
+     "k": "Second payment",
+     "v": "$22.5bn"
+    },
+    {
+     "k": "Stake",
+     "v": "about 11%"
+    }
+   ],
+   "sources": [
+    {
+     "name": "SoftBank",
+     "url": "https://group.softbank/en/news/press/20251231",
+     "primary": true
+    },
+    {
+     "name": "Malay Mail (AFP)",
+     "url": "https://www.malaymail.com/news/money/2025/12/31/japans-softbank-completes-us41-billion-openai-investment-now-holds-11pc-stake/203806"
+    }
+   ],
+   "added": "2026-12-16",
+   "key": true,
+   "link": "openai-2026"
+  },
+  {
+   "date": "2026-02-12",
+   "dateLabel": "12 Feb 2026",
+   "phase": "market",
+   "title": "Nine-month profit rises about fivefold on OpenAI gains",
+   "summary": "SoftBank reported a profit of ¥3.17 trillion ($20.7 billion) for April–December 2025, about five times a year earlier, AP reported. Jiji said ¥2,796.5 billion of the investment gains came from OpenAI. \"Our investments are beginning to pay off,\" said chief financial officer Yoshimitsu Goto.",
+   "status": "Confirmed · SoftBank results",
+   "numbers": [
+    {
+     "k": "Apr–Dec 2025 profit",
+     "v": "¥3.17tn"
+    },
+    {
+     "k": "Gain from OpenAI",
+     "v": "¥2,796.5bn"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fortune (AP)",
+     "url": "https://fortune.com/2026/02/12/softbank-earnings-profits-ai-boom-nvidia-openai",
+     "primary": true
+    },
+    {
+     "name": "Adnkronos (Jiji)",
+     "url": "https://english.adnkronos.com/2026/02/12/softbank-groups-net-profit-grows-fivefold-in-april-dec/"
+    }
+   ],
+   "added": "2026-12-16",
+   "link": "openai-2026"
+  },
+  {
+   "date": "2026-02-27",
+   "dateLabel": "27 Feb 2026",
+   "phase": "market",
+   "title": "Commits another $30 billion to OpenAI",
+   "summary": "SoftBank agreed to put $30 billion more into OpenAI in three $10 billion payments, planned for 1 April, 1 July and 1 October 2026, based on a $730 billion valuation of OpenAI before the new money. It would pay at first with short-term (bridge) loans. Once complete, SoftBank's total investment would be $64.6 billion, for about 13%. \"AI is transforming the world at an unprecedented pace,\" Son said.",
+   "status": "Confirmed · SoftBank",
+   "numbers": [
+    {
+     "k": "New commitment",
+     "v": "$30bn"
+    },
+    {
+     "k": "OpenAI valuation used",
+     "v": "$730bn"
+    }
+   ],
+   "sources": [
+    {
+     "name": "SoftBank",
+     "url": "https://group.softbank/en/news/press/20260227",
+     "primary": true
+    },
+    {
+     "name": "The Star (Reuters)",
+     "url": "https://www.thestar.com.my/business/business-news/2026/08/06/softbank-books-lower-q1-profit-gain-on-intel-stake"
+    }
+   ],
+   "added": "2026-12-16",
+   "key": true,
+   "link": "openai-2026"
+  },
+  {
+   "date": "2026-03-20",
+   "dateLabel": "20 Mar 2026",
+   "phase": "world",
+   "title": "Plans a 10-gigawatt AI data-centre site at a former US uranium plant",
+   "summary": "The US Department of Energy announced a partnership with SoftBank's SB Energy to build AI data centres and 10 gigawatts of new power generation, 9.2 gigawatts of it gas-fired, at the Portsmouth site in Pike County, Ohio. The gas plants would use $33.3 billion of Japanese funding under the US–Japan trade deal. \"Our partnership with the Department of Energy strengthens America's AI leadership,\" Son said.",
+   "status": "Confirmed · US Department of Energy",
+   "numbers": [
+    {
+     "k": "New power generation",
+     "v": "10 GW"
+    },
+    {
+     "k": "Japanese funding for gas plants",
+     "v": "$33.3bn"
+    }
+   ],
+   "sources": [
+    {
+     "name": "US Department of Energy",
+     "url": "https://www.energy.gov/articles/energy-department-announces-partnership-ensure-affordable-energy-and-power-americas-ai",
+     "primary": true
+    },
+    {
+     "name": "KSAT (AP)",
+     "url": "https://www.ksat.com/gallery/news/2026/03/20/trump-officials-announce-10-gigawatt-data-center-gas-plants-for-former-ohio-uranium-site"
+    }
+   ],
+   "added": "2026-12-16"
+  },
+  {
+   "date": "2026-05-13",
+   "dateLabel": "13 May 2026",
+   "phase": "market",
+   "title": "Reports a record ¥5 trillion yearly profit",
+   "summary": "SoftBank's net profit for the year to March 2026 was ¥5,002.2 billion, about 4.3 times the year before. Jiji called it the largest annual profit ever for a Japanese company. Profit for January–March alone was ¥1.83 trillion ($11.6 billion), lifted by a gain on OpenAI, Reuters reported.",
+   "status": "Confirmed · SoftBank results",
+   "numbers": [
+    {
+     "k": "Profit, year to March 2026",
+     "v": "¥5,002.2bn"
+    },
+    {
+     "k": "Jan–Mar profit",
+     "v": "¥1.83tn"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Yahoo Finance (Reuters)",
+     "url": "https://finance.yahoo.com/news/softbank-records-12-billion-fourth-064417106.html",
+     "primary": true
+    },
+    {
+     "name": "Adnkronos (Jiji)",
+     "url": "https://english.adnkronos.com/2026/05/13/softbank-groups-fy-2025-net-profit-hits-japan-record/"
+    }
+   ],
+   "added": "2026-12-16",
+   "key": true
+  },
+  {
+   "date": "2026-05-22",
+   "dateLabel": "22 May 2026",
+   "phase": "world",
+   "title": "SoftBank's $50 million gift to Trump's presidential library comes to light",
+   "summary": "Politico reported that SoftBank had given $50 million to the Donald J. Trump Presidential Library Foundation. In a 15 July letter to US Senators Elizabeth Warren and Richard Blumenthal and Representative Melanie Stansbury, SoftBank confirmed the gift, made in January, and said it supports a space in the library \"highlighting the strength of the U.S.-Japan relationship.\" On 6 August Warren's office questioned its timing, two months before SoftBank's Ohio deal with the Energy Department. \"Again and again, it seems like Trump is putting handshake deals with CEOs over what's best for Americans,\" Warren said.",
+   "status": "Confirmed · SoftBank (gift); questions raised by Senator Warren",
+   "numbers": [
+    {
+     "k": "Gift",
+     "v": "$50m"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Mediaite (Politico report)",
+     "url": "https://www.mediaite.com/media/news/japanese-company-pours-50-million-into-trump-presidential-library/",
+     "primary": true
+    },
+    {
+     "name": "SoftBank letter (PDF)",
+     "url": "https://www.warren.senate.gov/wp-content/uploads/2026/08/2026.07.15-Softbank-Response-to-Letter-re-Library-Donation.pdf"
+    },
+    {
+     "name": "Senator Warren",
+     "url": "https://www.warren.senate.gov/?p=39265"
+    }
+   ],
+   "added": "2026-12-16"
+  },
+  {
+   "date": "2026-05-31",
+   "dateLabel": "31 May 2026",
+   "phase": "world",
+   "title": "Pledges up to €75 billion for AI data centres in France",
+   "summary": "SoftBank announced plans for 5 gigawatts of AI data-centre capacity in France, worth up to €75 billion. The first phase, €45 billion for 3.1 gigawatts in the Hauts-de-France region, is due by 2031. \"AI is entering a new era, and the countries that build the infrastructure for this transformation will shape the future,\" Son said.",
+   "status": "Confirmed · SoftBank",
+   "numbers": [
+    {
+     "k": "Total pledge",
+     "v": "up to €75bn"
+    },
+    {
+     "k": "First phase",
+     "v": "€45bn, 3.1 GW"
+    }
+   ],
+   "sources": [
+    {
+     "name": "SoftBank",
+     "url": "https://group.softbank/en/news/press/20260531_0",
+     "primary": true
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/business/2026/06/01/creating-thousands-of-high-skilled-jobs-softbank-to-invest-75bn-in-french-ai-data-centres"
+    }
+   ],
+   "added": "2026-12-16",
+   "differs": "SoftBank's release is datelined 30 May and dated 31 May; Euronews reported it on 1 June."
+  },
+  {
+   "date": "2026-06-03",
+   "dateLabel": "3 Jun 2026",
+   "phase": "market",
+   "title": "Briefly becomes Asia's richest person as SoftBank passes Toyota",
+   "summary": "Forbes's real-time list put Son's wealth at $97 billion, ahead of India's Mukesh Ambani at $90 billion, as SoftBank shares rose more than 80% in 2026. SoftBank's market value of $298 billion made it Japan's most valuable company, ahead of Toyota, Forbes reported. Wealth estimates move daily with share prices.",
+   "status": "Market data · Forbes",
+   "numbers": [
+    {
+     "k": "Son's wealth (Forbes)",
+     "v": "$97bn"
+    },
+    {
+     "k": "SoftBank market value",
+     "v": "$298bn"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Yahoo Finance (Forbes)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/softbank-masayoshi-son-becomes-asia-085041097.html",
+     "primary": true
+    },
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Masayoshi_Son"
+    }
+   ],
+   "added": "2026-12-16",
+   "key": true,
+   "differs": "Forbes gave $97 billion on 3 June; Wikipedia gives $100.7 billion on 2 June."
+  },
+  {
+   "date": "2026-06-24",
+   "dateLabel": "24 Jun 2026",
+   "phase": "leadership",
+   "title": "Calls AI bubble talk \"blasphemy\" and puts off retiring",
+   "summary": "At SoftBank's annual shareholder meeting, Son said: \"I think it's blasphemy against AI if you say it's a bubble.\" Bloomberg reported that he said \"I don't have time to retire\" and would stay in his post for another 10 or 15 years.",
+   "status": "Stated · Son",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "The Standard (Reuters)",
+     "url": "https://www.thestandard.com.hk/innovation/article/335487/Talk-of-a-bubble-is-blasphemy-against-AI-says-SoftBanks-Son",
+     "primary": true
+    },
+    {
+     "name": "Swissinfo (Bloomberg)",
+     "url": "https://www.swissinfo.ch/eng/softbanks-masayoshi-son-scraps-plan-to-retire-in-his-sixties/91638621"
+    }
+   ],
+   "added": "2026-12-16"
+  },
+  {
+   "date": "2026-08-06",
+   "dateLabel": "6 Aug 2026",
+   "phase": "market",
+   "title": "Quarterly profit falls 18%",
+   "summary": "SoftBank's net profit for April–June 2026 was ¥347.3 billion, down 18% from ¥421.8 billion a year earlier, AP reported. Reuters said a gain on its stake in Intel lifted the result, with no gain on OpenAI's valuation in the quarter.",
+   "status": "Confirmed · SoftBank results",
+   "numbers": [
+    {
+     "k": "Apr–Jun profit",
+     "v": "¥347.3bn"
+    },
+    {
+     "k": "Change",
+     "v": "−18%"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Star (Reuters)",
+     "url": "https://www.thestar.com.my/business/business-news/2026/08/06/softbank-books-lower-q1-profit-gain-on-intel-stake",
+     "primary": true
+    },
+    {
+     "name": "Fortune (AP)",
+     "url": "https://fortune.com/2026/08/06/softbank-earnings-beat-intel-openai-flat/"
+    }
+   ],
+   "added": "2026-12-16"
+  },
+  {
+   "date": "2026-09-24",
+   "dateLabel": "24 Sep 2026",
+   "phase": "market",
+   "title": "SoftBank raises about $11.1 billion in a record junk bond sale",
+   "summary": "SoftBank sold about $11.1 billion of dollar and euro bonds, described as the largest high-yield (junk) corporate bond sale on record. Interest rates on the dollar bonds ranged from 8.625% to 9.75%. \"We've borrowed money in large part because we don't want to sell assets that we believe will keep rising in value,\" said Alex Clavel, head of SoftBank Investment Advisers, Reuters reported in October.",
+   "status": "Market data",
+   "numbers": [
+    {
+     "k": "Raised",
+     "v": "about $11.1bn"
+    },
+    {
+     "k": "Dollar bond rates",
+     "v": "8.625%–9.75%"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Star",
+     "url": "https://www.thestar.com.my/business/business-news/2026/09/24/softbank-raises-us111bil-in-world039s-biggest-high-yield-corporate-bond-sale",
+     "primary": true
+    },
+    {
+     "name": "The Star (Reuters)",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/10/14/softbank-junk-bond-sale-raises-stakes-for-ceo-son039s-all-in-ai-bet"
+    }
+   ],
+   "added": "2026-12-16"
+  },
+  {
+   "date": "2026-09-30",
+   "dateLabel": "30 Sep 2026",
+   "phase": "market",
+   "title": "Completes the DigitalBridge purchase",
+   "summary": "SoftBank said it had completed its purchase of DigitalBridge for about $3.1 billion. DigitalBridge became a SoftBank subsidiary and is still run by its chief executive, Marc Ganzi.",
+   "status": "Confirmed · SoftBank",
+   "numbers": [
+    {
+     "k": "Price",
+     "v": "about $3.1bn"
+    }
+   ],
+   "sources": [
+    {
+     "name": "SoftBank",
+     "url": "https://group.softbank/en/news/press/20260930",
+     "primary": true
+    }
+   ],
+   "added": "2026-12-16"
+  },
+  {
+   "date": "2026-10-01",
+   "dateLabel": "1 Oct 2026",
+   "phase": "market",
+   "title": "Makes the last OpenAI payment: $64.6 billion in total, about 13%",
+   "summary": "SoftBank paid the third $10 billion instalment of its February commitment. Its total investment in OpenAI reached $64.6 billion, for a stake of about 13%. Reuters said the payment was funded by the September bond sale.",
+   "status": "Confirmed · SoftBank",
+   "numbers": [
+    {
+     "k": "Total invested in OpenAI",
+     "v": "$64.6bn"
+    },
+    {
+     "k": "Stake",
+     "v": "about 13%"
+    }
+   ],
+   "sources": [
+    {
+     "name": "SoftBank",
+     "url": "https://group.softbank/en/news/press/20261001",
+     "primary": true
+    },
+    {
+     "name": "The Star (Reuters)",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/10/02/softbank-completes-final-phase-of-30-billion-investment-in-openai"
+    }
+   ],
+   "added": "2026-12-16",
+   "key": true,
+   "link": "openai-2026"
+  },
+  {
+   "date": "2026-11-05",
+   "dateLabel": "5 Nov 2026",
+   "phase": "law",
+   "title": "China blocks SoftBank's purchase of ABB's robotics business",
+   "summary": "Chinese authorities blocked SoftBank's $5.4 billion purchase of the robotics business of ABB, the Swiss-Swedish engineering group, agreed in October 2025. SoftBank received the notice on 4 November and ABB confirmed it on 5 November. Both companies said they were still in talks; no new timetable was given.",
+   "status": "Confirmed · ABB and SoftBank",
+   "numbers": [
+    {
+     "k": "Deal value",
+     "v": "$5.4bn"
+    }
+   ],
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://scmp.com/business/china-business/article/3373415/china-blocks-softbanks-us54-billion-takeover-abbs-robotics-division",
+     "primary": true
+    },
+    {
+     "name": "Robotics & Automation News",
+     "url": "https://roboticsandautomationnews.com/2026/11/10/china-blocks-softbanks-5-4-billion-takeover-of-abb-robotics/106941/"
+    }
+   ],
+   "added": "2026-12-16",
+   "differs": "The South China Morning Post describes the whole deal as blocked; Robotics & Automation News describes a ban on the purchase of ABB's robotics business in China."
+  },
+  {
+   "date": "2026-11-06",
+   "dateLabel": "6 Nov 2026",
+   "phase": "market",
+   "title": "Musk says SoftBank is \"defaulting\" on turbine orders; SoftBank denies it",
+   "summary": "Elon Musk wrote on X that \"SoftBank is defaulting on their turbine orders.\" SoftBank's chief financial officer Yoshimitsu Goto called the claim \"completely unfounded\" and said: \"We are not in default.\"",
+   "status": "Allegation · Elon Musk; denied by SoftBank",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Digital Today",
+     "url": "https://www.digitaltoday.co.kr/en/view/123912/softbank-denies-musk-default-claim-keeps-ai-infrastructure-plan",
+     "primary": true
+    },
+    {
+     "name": "BigGo Finance",
+     "url": "https://finance.biggo.com/news/JP_9984.T_2026-11-10"
+    }
+   ],
+   "added": "2026-12-16"
+  },
+  {
+   "date": "2026-11-10",
+   "dateLabel": "10 Nov 2026",
+   "phase": "market",
+   "title": "SoftBank posts a ¥1.1 trillion quarterly loss after a data-centre write-down",
+   "summary": "SoftBank reported a net loss of ¥1.12 trillion (about $7.1 billion) for July–September 2026, its first loss in almost two years, against a ¥2.5 trillion profit a year earlier. It wrote off $3.7 billion paid in advance for power equipment for US data centres, including the Ohio site, and said it may recover up to $2.1 billion as discounts on future purchases. Its shares had nearly halved since the start of June. \"There are many cases where you have to change strategy for what you thought would probably have been OK a year or two ago,\" Goto said.",
+   "status": "Confirmed · SoftBank results",
+   "numbers": [
+    {
+     "k": "Jul–Sep net loss",
+     "v": "¥1.12tn"
+    },
+    {
+     "k": "Write-off",
+     "v": "$3.7bn"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Star (Reuters)",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/11/10/softbank-swings-to-7-billion-net-loss-in-second-quarter",
+     "primary": true
+    },
+    {
+     "name": "Bloomberg Government",
+     "url": "https://news.bgov.com/artificial-intelligence/softbank-loses-7-billion-after-big-us-data-center-writedown-2"
+    }
+   ],
+   "added": "2026-12-16",
+   "key": true
+  },
+  {
+   "date": "2026-12-04",
+   "dateLabel": "4 Dec 2026",
+   "phase": "market",
+   "title": "SoftBank shares fall after a report on OpenAI's revenue",
+   "summary": "SoftBank shares rose as much as 15% in the morning in Tokyo, then fell 8.2% in afternoon trade after the Wall Street Journal reported that OpenAI was falling behind internal targets for October–December revenue, Dow Jones reported. OpenAI declined to comment on the report.",
+   "status": "Market data · Dow Jones",
+   "numbers": [
+    {
+     "k": "Afternoon move",
+     "v": "−8.2%"
+    }
+   ],
+   "sources": [
+    {
+     "name": "MarketScreener (Dow Jones)",
+     "url": "https://www.marketscreener.com/news/softbank-group-shares-fall-sharply-on-concerns-about-openai-s-growth-pace-ce7851d2d98ff125",
+     "primary": true
+    },
+    {
+     "name": "Noir Investor",
+     "url": "https://noirinvestor.substack.com/p/softbank-rose-11-on-a-story-openai"
+    }
+   ],
+   "added": "2026-12-16",
+   "differs": "Dow Jones reported an 8.2% fall in afternoon trade; Noir Investor said the shares closed down 7.04%.",
+   "link": "openai-2026"
+  },
+  {
+   "date": "2026-12-13",
+   "dateLabel": "13 Dec 2026",
+   "phase": "market",
+   "title": "SoftBank exits data-centre start-up SkyVault, WSJ reports",
+   "summary": "SoftBank sold the data-centre start-up SkyVault back to its original shareholders shortly after buying it on 30 September, the Wall Street Journal reported. The paper reported concerns over possible links to a former executive of Megaspeed, a company under US investigation over claims that Nvidia chips were sent to China; Megaspeed denies wrongdoing. SoftBank said it had \"fully exited\" and that SkyVault no longer fitted its goals. SkyVault has not been accused of breaking any law.",
+   "status": "Reported · Wall Street Journal",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "The Standard (WSJ)",
+     "url": "https://www.thestandard.com.hk/finance/article/351262/SoftBank-sold-data-center-startup-SkyVault-over-possible-Alice-Huang-link-WSJ-reports",
+     "primary": true
+    },
+    {
+     "name": "Billionaires.Africa",
+     "url": "https://www.billionaires.africa/2026/12/13/japanese-billionaire-masayoshi-sons-softbank-dumps-data-center-startup-over-china-chip-links/"
+    }
+   ],
+   "added": "2026-12-16"
+  },
+  {
+   "date": "2026-12-14",
+   "dateLabel": "14 Dec 2026",
+   "phase": "market",
+   "title": "SoftBank shares jump on a report that OpenAI plans to list",
+   "summary": "SoftBank shares closed up 5.85% at ¥3,512 in Tokyo after Business Insider reported that OpenAI aims to list its shares on the stock market in the first half of 2027. OpenAI declined to comment.",
+   "status": "Market data",
+   "numbers": [
+    {
+     "k": "Close",
+     "v": "¥3,512"
+    },
+    {
+     "k": "Change",
+     "v": "+5.85%"
+    }
+   ],
+   "sources": [
+    {
+     "name": "HK MoneyClub",
+     "url": "https://www.hkmoneyclub.com/en/2026/12/14/japan-south-korea-stocks-close-higher-kospi-gains-1-32-nikkei-225-rises-nearly-2-softbank-jumps-nearly-6/",
+     "primary": true
+    },
+    {
+     "name": "Business Insider Japan",
+     "url": "https://www.businessinsider.jp/article/2612-openai-to-aim-for-a-first-half-of-2027/"
+    }
+   ],
+   "added": "2026-12-16",
+   "link": "openai-2026"
+  }
+ ]
+}

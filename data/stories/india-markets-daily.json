@@ -9,48 +9,48 @@
   "dek": "How the Nifty 50 and Sensex opened and closed each trading day, the overnight gap, and the reasons reporters gave.",
   "seoTitle": "Sensex and Nifty today: open, close and gap, day by day",
   "importance": 4,
-  "status": "Nifty ends 0.12% lower after an early gain fades",
+  "status": "Nifty falls 0.90% as IT and bank shares slide",
   "tone": "live",
-  "big": "25,900.60",
-  "delta": "▼ 30.90 (0.12%)",
-  "bigLabel": "Nifty 50 close on 15 Dec",
-  "updated": "2026-12-15",
+  "big": "25,666.70",
+  "delta": "▼ 233.90 (0.90%)",
+  "bigLabel": "Nifty 50 close on 16 Dec",
+  "updated": "2026-12-16",
   "market": {
     "index": "Nifty 50",
     "second": "Sensex",
     "tz": "IST, closes 3:30 pm"
   },
   "glance": {
-    "what": "The Nifty 50 closed at 25,900.60 on 15 December, down 30.90 points (0.12%), after opening higher at 26,017. The Sensex fell 142.64 points to 84,459.91.",
-    "why": "Reports linked the fall to fading hopes from the US–India trade deal, India's retail inflation at a two-year high and weak global markets. Pharma and auto shares rose; energy, realty and FMCG shares fell.",
-    "next": "Markets reopen on Wednesday 16 December. Watch foreign investor flows, oil prices and the dollar."
+    "what": "The Nifty 50 closed at 25,666.70 on 16 December, down 233.90 points (0.90%), after opening lower at 25,791.15. The Sensex fell 922.59 points to 83,537.32.",
+    "why": "Reports linked the fall to a global sell-off in technology shares, inflation worries and expectations that major central banks will tighten policy. IT and bank shares fell the most; FMCG shares edged up.",
+    "next": "Markets reopen on Thursday 17 December. Watch foreign investor flows, global tech shares, oil prices and the dollar."
   },
   "keyNumbers": [
     {
-      "label": "Nifty 50, 15 Dec",
-      "value": "25,900.60",
-      "note": "−30.90 (0.12%)",
+      "label": "Nifty 50, 16 Dec",
+      "value": "25,666.70",
+      "note": "−233.90 (0.90%)",
       "hot": true
     },
     {
-      "label": "Sensex, 15 Dec",
-      "value": "84,459.91",
-      "note": "−142.64 (0.17%)"
+      "label": "Sensex, 16 Dec",
+      "value": "83,537.32",
+      "note": "−922.59 (1.09%)"
     },
     {
-      "label": "Nifty open, 15 Dec",
-      "value": "26,017",
-      "note": "+85.50 gap up (Liquide)"
+      "label": "Nifty open, 16 Dec",
+      "value": "25,791.15",
+      "note": "−109.45 gap down (HDFC Sky)"
     },
     {
-      "label": "Nifty Pharma, 15 Dec",
-      "value": "+1.22%",
-      "note": "strongest group (Liquide)"
+      "label": "Nifty IT, 16 Dec",
+      "value": "−2.71%",
+      "note": "weakest group (Liquide)"
     }
   ],
   "forYou": "If you own an index fund or ETF that tracks the Nifty 50 or Sensex, its value moves roughly in step with these numbers. A gap at the open usually reflects news that broke while Indian markets were shut, such as overnight moves on Wall Street. This is information, not investment advice.",
   "upcoming": [],
-  "next": "Watch foreign investor flows, oil prices and the dollar.",
+  "next": "Watch foreign investor flows, global tech shares, oil prices and the dollar.",
   "links": [
     "us-markets-daily",
     "rupee-slide-2026",
@@ -1414,7 +1414,67 @@
         }
       ],
       "added": "2026-12-15"
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "16 Dec 2026",
+      "phase": "market",
+      "title": "Nifty falls 0.90% to 25,666.70 as IT and bank shares slide",
+      "summary": "The Nifty opened lower on Wednesday at 25,791.15, a gap down of 109.45 points from Tuesday's close, per HDFC Sky and IANS. It briefly rose to 25,880.40 early in the day, per HDFC Sky, then kept falling. It closed at 25,666.70, down 233.90 points (0.90%), per Liquide; Business Today gives the same close, rounded. The Sensex closed at 83,537.32, down 922.59 points (1.09%), per Liquide and Business Today. Business Today linked the fall to \"renewed global risk aversion, a sell off in global technology stocks, persistent inflationary concerns, and expectations of monetary tightening by major central banks\". Ajit Mishra of Religare Broking pointed to pressure in banking and IT shares. Nifty IT fell 2.71% and Nifty Auto 1.27%, while FMCG rose 0.28%, per Liquide. HCL Technologies (−4.37%), SBI (−4.06%) and Infosys (−3.12%) fell the most in the Nifty; Sun Pharma (+2.04%), Nestle India (+2.03%) and Tata Steel (+1.41%) gained the most, per Liquide.",
+      "status": "Market data · Liquide, Business Today, HDFC Sky, IANS",
+      "differs": "Only HDFC Sky gives an intraday high (25,880.40, early in the day); no report read gives the low. Business Today says the biggest Sensex losers fell \"up to 4.10%\" and gainers rose \"up to 1.86%\", lower than Liquide's figures for the same shares (HCL Technologies −4.37%, Sun Pharma +2.04%), which may reflect different exchanges or times.",
+      "numbers": [
+        {
+          "k": "Sensex close",
+          "v": "83,537.32 (−922.59)"
+        },
+        {
+          "k": "Nifty open",
+          "v": "25,791.15 (−109.45)"
+        },
+        {
+          "k": "Bank Nifty",
+          "v": "63,250.95 (−1.30%)"
+        },
+        {
+          "k": "Nifty IT",
+          "v": "−2.71%"
+        },
+        {
+          "k": "HCL Technologies",
+          "v": "−4.37%"
+        },
+        {
+          "k": "Sun Pharma",
+          "v": "+2.04%"
+        }
+      ],
+      "session": {
+        "prev": 25900.6,
+        "open": 25791.15,
+        "close": 25666.7,
+        "high": 25880.4
+      },
+      "sources": [
+        {
+          "name": "Liquide",
+          "url": "https://blog.liquide.life/share-market-today-nifty-slips-below-25-700-sensex-falls-923-points-amid-heavy-selling-in-it-and-banking-stocks/",
+          "primary": true
+        },
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-plunges-over-900-pts-factors-behind-the-market-crash-573748-2026-12-16"
+        },
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/bse-nse-sensex-december-16-2026-open-report-sensex-nifty-fall-as-fed-fears-resurface"
+        },
+        {
+          "name": "IANS",
+          "url": "https://ianslive.in/sensex-opens-over-300-pts-lower-nifty-slips-below-25800--20261216093133"
+        }
+      ],
+      "added": "2026-12-16"
     }
-  ],
-  "deltaTone": "neutral"
+  ]
 }

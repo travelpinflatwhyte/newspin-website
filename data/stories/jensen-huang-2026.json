@@ -16,13 +16,13 @@
   "dek": "Nvidia's founder sold chips at record pace, then resigned over a spy report and affairs, returned 11 days later and testified to Congress under oath.",
   "seoTitle": "Jensen Huang in 2026: timeline",
   "importance": 3,
-  "status": "Nvidia pauses some China chip sales; shares at lowest close since May 2025",
+  "status": "Reported to have disclosed more relationships to House Intelligence; questions over earlier sworn answers",
   "tone": "hot",
   "big": "$133bn",
   "delta": "▼ $44bn since Nov",
   "deltaTone": "neutral",
   "bigLabel": "Huang's net worth in Forbes's 1 December ranking, down from about $177 billion in November (via IBTimes UK)",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "glance": {
     "what": "Huang returned as Nvidia's chief executive 11 days after resigning, and is under scrutiny from Congress, the SEC and shareholders. On 15 December Nvidia paused some China chip shipments, per Reuters, and its shares closed at their lowest since May 2025.",
     "why": "Nvidia's sales and share price move global markets, and Huang has pushed to sell chips in China while saying it should not get the newest ones. In December he testified under oath to House and Senate committees, where he said Nvidia chips are being smuggled into China.",
@@ -601,6 +601,36 @@
         }
       ],
       "added": "2026-12-16"
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "15 Dec 2026",
+      "phase": "law",
+      "title": "Huang told the House Intelligence Committee of relationships with more foreign women, New York Times reports",
+      "summary": "The New York Times reported, citing people familiar with it, that Jensen Huang admitted relationships with a woman in Taiwan and at least one other foreign woman at a closed-door House Intelligence Committee hearing the week before. Reuters also reported it. No timeframe was given. On 1 December, under oath, Huang had been asked about affairs with foreign nationals since January 2023 other than the Megaspeed executive. He answered \"I don't believe so\" and then \"I have not\", per Forbes. Lawmakers are reportedly checking for contradictions. A representative for Huang told Reuters his earlier testimony was accurate and he had no affairs with other foreign nationals after 2023. TechCrunch says there is so far no sign these women have intelligence ties. US Ambassador to the UK Warren Stephens told Sky News: \"my personal opinion is it'll be hard for him to last.\" What it means: the question is now whether Huang's sworn testimony was complete, which could add to the pressure on him.",
+      "status": "Reported",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/16/jensen-huang-admits-to-yet-more-affairs-are-nvidias-troubles-mounting",
+          "primary": true
+        },
+        {
+          "name": "Forbes",
+          "url": "https://www.forbes.com/sites/siladityaray/2026/12/16/jensen-huangs-sworn-testimony-under-scrutiny-after-reported-revelations-of-more-affairs/"
+        },
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-admits-to-more-affairs-with-foreign-women-during-intelligence-committee-hearing-embattled-ceo-will-struggle-to-survive-as-nvidia-chief-in-the-long-run-us-ambassador-says"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline"
+        }
+      ],
+      "differs": "Sources describe the person defending Huang's testimony differently: TechCrunch calls him Huang's attorney; Tom's Hardware an Nvidia spokesperson. They also differ on the 1 December session: Forbes says the House Foreign Affairs and China Select committees, Tom's Hardware the House China Select Committee.",
+      "added": "2026-12-17"
     }
   ]
 }

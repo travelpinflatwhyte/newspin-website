@@ -15,7 +15,7 @@
   "big": "51",
   "delta": "releases tracked",
   "bigLabel": "Major model launches from the leading AI companies since January 2025",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "glance": {
     "what": "Since January 2025, the leading labs have released a major model roughly every two weeks. OpenAI moved from GPT-4.5 to GPT-6.3 Astra, Anthropic from Claude 4 to Fable 5.2, Google from Gemini 3 to Gemini 4, Meta from Llama to Muse, and Chinese labs closed much of the gap with open models.",
     "why": "Each release changes which AI tools are best and cheapest for writing, coding, search and work. Launches often land within days of each other as companies compete.",
@@ -1235,6 +1235,36 @@
       ],
       "link": "china-ai-labs",
       "added": "2026-12-16"
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "15 Dec 2026",
+      "phase": "ai",
+      "title": "Google releases Lyria 4, a music model that edits songs section by section",
+      "summary": "Google released Lyria 4, its new model for making music. It can start from a hummed melody or the user's own recording. Users can then change one passage, swap or remove single instrument tracks (called 'stems'), translate lyrics and change the genre. Before this, a whole song usually had to be made again to fix one part. Songs can last up to five minutes. Google says every track it makes or edits carries a hidden SynthID audio watermark, which shows it was made by AI. Lyria 4 is in Google Flow Music now and, for paying developers, in the Gemini API and Google AI Studio. Only some Google AI Ultra subscribers can try it in the Gemini app, as an early preview. What it means: AI-made songs become easier to adjust bit by bit, and the watermark lets people check whether a track came from Google's AI.",
+      "status": "Confirmed · Google",
+      "numbers": [
+        {
+          "k": "Max song length",
+          "v": "5 minutes"
+        },
+        {
+          "k": "Gemini API price",
+          "v": "$0.10 per song (Lyria 3.5: $0.08), per OpenTools"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+          "primary": true
+        },
+        {
+          "name": "OpenTools",
+          "url": "https://opentools.ai/news/google-lyria-4-music-model-flow-music-gemini-api-price-features"
+        }
+      ],
+      "added": "2026-12-17"
     }
   ],
   "order": "desc"

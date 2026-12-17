@@ -13,13 +13,13 @@
   "dek": "The far right won Saxony-Anhalt's election in September. In December lawmakers made the AfD's Ulrich Siegmund premier, a first for the party.",
   "seoTitle": "AfD Saxony-Anhalt premier 2026: timeline",
   "importance": 3,
-  "status": "BSW to back AfD motion to end broadcasting treaties",
+  "status": "Parliament votes 43–39 to cancel the broadcasting treaties; MDR plans legal action",
   "tone": "hot",
   "big": "44",
   "delta": "votes of 83",
   "deltaTone": "neutral",
   "bigLabel": "Votes for Ulrich Siegmund in the second round of the secret ballot on 8 December, two more than the 42 needed. The AfD holds 39 of the 83 seats, so at least five members of other parties backed him (Al Jazeera, RTÉ).",
-  "updated": "2026-12-15",
+  "updated": "2026-12-17",
   "glance": {
     "what": "Saxony-Anhalt, an eastern German state of about 2.1 million people, now has a premier from the Alternative for Germany (AfD). The party won 43.8% in the 6 September state election but fell short of a majority of seats. On 8 December lawmakers elected AfD candidate Ulrich Siegmund, 36, in a second round of a secret ballot. A premier (minister-president) is roughly like a US state governor.",
     "why": "It is the first time a far-right party has led a German state government since World War II. Other parties had long refused to work with the AfD, a policy called the \"firewall\"; at least five lawmakers from other parties voted for Siegmund against their parties' orders. The state's domestic intelligence agency classifies the AfD's Saxony-Anhalt branch as right-wing extremist; the party rejects this. Nationally the AfD leads polls, at 28% per RTÉ.",
@@ -49,14 +49,8 @@
     }
   ],
   "forYou": "Nothing changes for people outside Saxony-Anhalt right away. German states run schools, culture and policing and carry out immigration rules; foreign and defence policy stay with the federal government in Berlin, where state governments have no say (deutschland.de).",
-  "upcoming": [
-    {
-      "date": "2026-12-16",
-      "label": "16 Dec",
-      "text": "State parliament votes on the AfD motion to end the broadcasting treaties (taz, Handelsblatt)"
-    }
-  ],
-  "next": "State parliament votes on 16 December on the AfD motion to cancel the broadcasting treaties, which the BSW now backs; how the government governs without a majority; the AfD's court challenge to its extremist classification.",
+  "upcoming": [],
+  "next": "When Siegmund's government formally gives notice on the treaties; MDR's legal challenge; the expert commission; the AfD's court challenge to its extremist classification.",
   "links": [],
   "events": [
     {
@@ -287,6 +281,46 @@
         }
       ],
       "added": "2026-12-15"
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "16 Dec 2026",
+      "phase": "policy",
+      "key": true,
+      "title": "Saxony-Anhalt's parliament votes to cancel the public broadcasting treaties",
+      "summary": "Saxony-Anhalt's state parliament approved the AfD motion asking the government to cancel the seven treaties that run and fund public broadcasting, including those for ARD, ZDF, Deutschlandradio and MDR. The vote was 43 to 39, per Euronews and Berliner Zeitung. The AfD and the BSW voted for it; the CDU, Left, SPD and Greens voted against. Parliament cannot cancel the treaties itself. Minister-President Ulrich Siegmund's government must now give notice, with the exit to take effect on 31 December 2029. An expert commission is to work on the future of broadcasting. Siegmund told ARD he wanted 'of course' to cancel the treaty. MDR's director-general announced legal action against any cancellation, per Euronews. ARD, ZDF and Deutschlandradio warned it could undermine independent journalism. What it means: households in the state still pay the €18.36 monthly licence fee for now, and it is unclear whether it will end; courts are expected to be asked to rule.",
+      "status": "Confirmed · state parliament vote",
+      "numbers": [
+        {
+          "k": "Vote",
+          "v": "43 for, 39 against"
+        },
+        {
+          "k": "Exit date sought",
+          "v": "31 Dec 2029"
+        },
+        {
+          "k": "Licence fee",
+          "v": "€18.36 a month per household, unchanged for now"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/16/saxony-anhalt-parliament-backs-afd-move-to-quit-public-broadcasting-treaties",
+          "primary": true
+        },
+        {
+          "name": "Berliner Zeitung",
+          "url": "https://www.berliner-zeitung.de/article/magdeburger-landtag-stimmt-fuer-kuendigung-der-rundfunkstaatsvertraege-10707164"
+        },
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-landtag-afd-abstimmung-medien-staatsvertraege-100.html"
+        }
+      ],
+      "differs": "Berliner Zeitung reports 43 votes in favour although the AfD (39) and BSW (5) together hold 44 seats; it is unclear which member did not vote yes.",
+      "added": "2026-12-17"
     }
   ]
 }

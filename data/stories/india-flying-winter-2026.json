@@ -9,12 +9,12 @@
   "dek": "Smog and fog delays at Delhi, a six-hour shutdown at Mumbai on 19 November, and the refund rules every flyer should know.",
   "seoTitle": "Flying in India winter 2026: fog delays, Mumbai closure",
   "importance": 3,
-  "status": "Azure outage cancels about 12% of IndiGo flights, 14 Dec",
+  "status": "Snow shuts Srinagar runway, 16 flights cancelled, 16 Dec",
   "tone": "live",
   "big": "≈12%",
   "delta": "IndiGo flights cancelled",
   "bigLabel": "Share of IndiGo's scheduled flights cancelled on 14 December after a Microsoft Azure cloud outage hit its systems, per the Civil Aviation Ministry (via MediaNama, The Quint)",
-  "updated": "2026-12-15",
+  "updated": "2026-12-17",
   "glance": {
     "what": "Winter is the hardest season for flying in north India. Smog and fog cut visibility, and airports switch to slower low-visibility procedures. Delhi's airport used them for the first time this season on Diwali night, and close to half of its departures were delayed the next day.",
     "why": "Delays at Delhi spread across the country because so many flights pass through it. Mumbai, India's second-busiest airport, will also stop all flights for six hours on 19 November for runway repairs after the monsoon.",
@@ -370,6 +370,75 @@
       ],
       "key": true,
       "added": "2026-12-15"
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "14 Dec 2026",
+      "phase": "travel",
+      "title": "Minister: Azure outage cancelled about 282 IndiGo flights and hit about 51,000 passengers",
+      "summary": "Civil Aviation Minister Ram Mohan Naidu said on Monday 14 December that IndiGo cancelled about 282 flights because of the Microsoft Azure outage, affecting about 51,000 passengers. About 35,000 were moved to later flights, about 5,000 took refunds and about 10,000 were still being helped. The ministry said it would make sure IndiGo gives full refunds, and airports were told to set up help desks. Naidu said the government would look at how to handle such incidents in future.",
+      "status": "Stated · Civil Aviation Minister",
+      "numbers": [
+        {
+          "k": "Flights cancelled",
+          "v": "about 282"
+        },
+        {
+          "k": "Passengers affected",
+          "v": "about 51,000"
+        },
+        {
+          "k": "Rebooked",
+          "v": "about 35,000"
+        },
+        {
+          "k": "Refunds",
+          "v": "about 5,000"
+        }
+      ],
+      "sources": [
+        {
+          "name": "ANI (via Open)",
+          "url": "https://openthemagazine.com/india/microsoft-azure-outage-disrupts-indigo-check-in-systems-for-6-hours-282-flights-cancelled-civil-aviation-minister",
+          "primary": true
+        },
+        {
+          "name": "India TV",
+          "url": "https://www.indiatvnews.com/news/india/indigo-crisis-over-280-flights-cancelled-51-000-flyers-impacted-says-civil-aviation-minister-2026-12-14-1061810"
+        }
+      ],
+      "differs": "Open (ANI) says the outage began around midnight and the Azure server was restored at 6:10 am, about six hours. MediaNama, cited in the earlier event, says it ran from about 10:50 pm on 13 December to around 10 am on 14 December.",
+      "added": "2026-12-17"
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "16 Dec 2026",
+      "phase": "travel",
+      "title": "Snowfall shuts Srinagar runway; 16 flights cancelled",
+      "summary": "Fresh snowfall cut visibility at Srinagar airport on Wednesday 16 December, and runway operations were suspended from 5 pm, the airport said on X. 16 of 54 scheduled flights were cancelled (7 arrivals and 9 departures), and 38 operated. No diversions were reported. The airport asked passengers to 'check the latest flight updates with their respective airlines before proceeding to the airport.' What it means: in winter, check your flight status before leaving for Srinagar airport.",
+      "status": "Confirmed · Srinagar Airport",
+      "numbers": [
+        {
+          "k": "Flights cancelled",
+          "v": "16 of 54"
+        },
+        {
+          "k": "Runway suspended from",
+          "v": "5 pm"
+        }
+      ],
+      "sources": [
+        {
+          "name": "PTI (via ThePrint)",
+          "url": "https://theprint.in/india/16-flights-cancelled-at-srinagar-airport-due-to-fresh-snowfall/3128659/",
+          "primary": true
+        },
+        {
+          "name": "Kashmir Observer",
+          "url": "https://kashmirobserver.net/2026/12/16/16-flights-cancelled-at-srinagar-airport/"
+        }
+      ],
+      "added": "2026-12-17"
     }
   ],
   "deltaTone": "bad"

@@ -13,12 +13,12 @@
   "dek": "A tariff cut was announced in February. Ten months later, after courts and new US duties, the two sides concluded talks on an interim deal on 14 December.",
   "seoTitle": "India–US trade deal 2026: tariffs timeline",
   "importance": 4,
-  "status": "Interim deal talks concluded at G20; final text not yet signed",
+  "status": "About 30% of exports would face 17% under the interim deal; text still to be signed",
   "tone": "hot",
   "big": "17%",
   "delta": "planned under the deal",
   "bigLabel": "US tariff on eligible Indian goods once the interim deal takes effect, per an Indian government briefing (14 Dec). The current 10% duty applies until then.",
-  "updated": "2026-12-15",
+  "updated": "2026-12-17",
   "glance": {
     "what": "The US and India announced a deal in February to cut US tariffs on Indian goods to 18% from 50%, but it was never signed. On 14 December, at the G20 summit near Miami, the two countries said they had reached a \"substantial conclusion\" of talks on an interim trade deal. Eligible Indian goods would face a 17% US tariff, with more than 1,850 product categories exempt, per an Indian government briefing.",
     "why": "US tariffs decide how competitive Indian exports like textiles, gems, engineering goods and pharma are in India’s biggest export market.",
@@ -60,7 +60,7 @@
       "text": "Comments due on the proposed US tariff"
     }
   ],
-  "next": "Preparation of the final text for signature and entry into force (no date given); comments on the proposed US tariff by 5 January.",
+  "next": "Legal review of the text and approvals in each country; signing and entry into force (no date given).",
   "links": [
     "us-tariffs-2026",
     "russian-oil",
@@ -615,6 +615,48 @@
       ],
       "link": "us-tariffs-2026",
       "added": "2026-12-15"
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "15 Dec 2026",
+      "phase": "trade",
+      "title": "India says only about 30% of its exports to the US would face the proposed 17% tariff",
+      "summary": "At a briefing on 15 December, India's commerce ministry gave details of the interim deal. Of India's $86.5 billion of goods exports to the US in 2024-25, about $26.5 billion (about 30%) would face the proposed 17% tariff on top of normal duties, said chief negotiator Darpan Jain, per ANI and The Wire. About $48 billion would get preferential access or relief from extra tariffs. That includes $14.5 billion of smartphones and other ICT goods, $14 billion of generic medicines and $3.5 billion of car and aircraft parts. About $12 billion, such as steel and aluminium, stays under separate Section 232 tariffs. India will cut tariffs on some US goods it calls non-sensitive, such as tree nuts, almonds, bourbon, cranberries, blueberries and salmon. It keeps protection for dairy, poultry, GM foods, maize and cereals. Jain said the plan to buy $500 billion of US goods over five years \"is an intent to purchase. It should not be taken as a commitment to purchase.\" Commerce Secretary Rajesh Agrawal said the next step is legal review of the text and approval at home in each country. No signing date was given. What it means: the new rates apply only once the deal is signed and in force.",
+      "status": "Stated · Commerce Ministry",
+      "numbers": [
+        {
+          "k": "Exports facing 17%",
+          "v": "$26.5bn (~30%)"
+        },
+        {
+          "k": "Exports with relief or preference",
+          "v": "$48bn"
+        },
+        {
+          "k": "Under Section 232",
+          "v": "$12bn"
+        },
+        {
+          "k": "Two-way trade target, 2030",
+          "v": "$500bn"
+        }
+      ],
+      "sources": [
+        {
+          "name": "PIB (Commerce Ministry)",
+          "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349658",
+          "primary": true
+        },
+        {
+          "name": "ANI (via Asianet Newsable)",
+          "url": "https://newsable.asianetnews.com/business/india-us-interim-trade-deal-only-30-percent-exports-face-new-tariffs-articleshow-cvn06ds"
+        },
+        {
+          "name": "The Wire",
+          "url": "https://m.thewire.in/article/trade/india-us-interim-deal-sustained-advantage-relax-tariffs-nuts-alcohol"
+        }
+      ],
+      "added": "2026-12-17"
     }
   ],
   "deltaTone": "neutral"

@@ -17,12 +17,12 @@
  "dek": "A report that Nvidia's founder was targeted by Chinese intelligence led to his resignation, a share slide, regulator inquiries and, 11 days later, his return.",
  "seoTitle": "Jensen Huang reinstated as Nvidia CEO: timeline",
  "importance": 4,
- "status": "Nvidia pauses some China chip sales; shares at lowest close since May 2025, two days before Lutnick's hearing",
+ "status": "Huang reportedly disclosed more relationships to House Intelligence; Lutnick before the Senate on 17 Dec",
  "tone": "hot",
  "big": "$119.22",
  "delta": "▼ 3.56% on 15 Dec",
  "bigLabel": "Nvidia's closing share price on 15 Dec, its lowest since May 2025 (Yahoo Finance)",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "glance": {
   "what": "Jensen Huang is back as Nvidia's chief executive, but Congress, the SEC and shareholders are pressing questions over how Nvidia chips reached China through Megaspeed. On 15 December Reuters reported that Nvidia has paused shipments to China of chips it is still allowed to sell there, and the shares closed at $119.22, their lowest since May 2025. Commerce Secretary Lutnick faces the Senate Banking Committee on 17 December.",
   "why": "Nvidia makes the chips behind most of the world's AI and is one of the most valuable companies on earth. The board says senior US officials told it Huang's return poses no national security risk, but it has not named them, and several investigations are still open.",
@@ -1910,10 +1910,40 @@
     }
    ],
    "added": "2026-12-16"
+  },
+  {
+   "date": "2026-12-15",
+   "dateLabel": "15 Dec 2026",
+   "phase": "law",
+   "title": "Huang told the House Intelligence Committee of relationships with more foreign women, New York Times reports",
+   "summary": "The New York Times reported, citing people familiar with it, that Jensen Huang admitted relationships with a woman in Taiwan and at least one other foreign woman at a closed-door House Intelligence Committee hearing the week before. Reuters also reported it. No timeframe was given. On 1 December, under oath, Huang had been asked about affairs with foreign nationals since January 2023 other than the Megaspeed executive. He answered \"I don't believe so\" and then \"I have not\", per Forbes. Lawmakers are reportedly checking for contradictions. A representative for Huang told Reuters his earlier testimony was accurate and he had no affairs with other foreign nationals after 2023. TechCrunch says there is so far no sign these women have intelligence ties. US Ambassador to the UK Warren Stephens told Sky News: \"my personal opinion is it'll be hard for him to last.\" What it means: the question is now whether Huang's sworn testimony was complete, which could add to the pressure on him.",
+   "status": "Reported",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/16/jensen-huang-admits-to-yet-more-affairs-are-nvidias-troubles-mounting",
+     "primary": true
+    },
+    {
+     "name": "Forbes",
+     "url": "https://www.forbes.com/sites/siladityaray/2026/12/16/jensen-huangs-sworn-testimony-under-scrutiny-after-reported-revelations-of-more-affairs/"
+    },
+    {
+     "name": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-admits-to-more-affairs-with-foreign-women-during-intelligence-committee-hearing-embattled-ceo-will-struggle-to-survive-as-nvidia-chief-in-the-long-run-us-ambassador-says"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline"
+    }
+   ],
+   "differs": "Sources describe the person defending Huang's testimony differently: TechCrunch calls him Huang's attorney; Tom's Hardware an Nvidia spokesperson. They also differ on the 1 December session: Forbes says the House Foreign Affairs and China Select committees, Tom's Hardware the House China Select Committee.",
+   "added": "2026-12-17"
   }
  ],
- "heroTitle": "Nvidia pauses China sales of chips it may still sell, Reuters reports; shares hit a 19-month low",
- "heroDek": "Nvidia shares closed at $119.22 on 15 December, their lowest since May 2025. Commerce Secretary Lutnick faces senators' questions on Nvidia's China licences on 17 December.",
- "heroAsOf": "2026-12-16",
+ "heroTitle": "Huang told lawmakers of more relationships with foreign women, NYT reports, as Lutnick faces senators",
+ "heroDek": "The New York Times says Jensen Huang disclosed further relationships at a closed hearing, raising questions about earlier sworn answers; his side says that testimony was accurate. Commerce Secretary Lutnick appears before the Senate Banking Committee on 17 December.",
+ "heroAsOf": "2026-12-17",
  "deltaTone": "neutral"
 }

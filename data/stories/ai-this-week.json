@@ -10,12 +10,12 @@
   "dek": "New models, money, lawsuits and leadership changes at OpenAI, Anthropic, Google, Meta, Nvidia and others. The AI news worth knowing, updated with each refresh.",
   "seoTitle": "AI news this week: timeline of key developments",
   "importance": 4,
-  "status": "OpenAI and Google launch agents that operate computers and run errands",
+  "status": "Four US states sue nine AI companies to pause high-risk models",
   "tone": "live",
-  "big": "5",
-  "delta": "AI firms sued",
-  "bigLabel": "Companies named in a lawsuit filed on 12 Nov that asks a court to freeze advanced AI development",
-  "updated": "2026-12-16",
+  "big": "9",
+  "delta": "AI firms sued by four states",
+  "bigLabel": "Companies named in a lawsuit filed on 16 Dec by four US state attorneys general that asks a court to pause high-risk AI models until an independent monitor finds them safe",
+  "updated": "2026-12-17",
   "glance": {
     "what": "In the past two weeks OpenAI, Google, Meta, Anthropic, Alibaba, Zhipu and Microsoft released new models. Nvidia forced out its founder, reported doubled sales, then brought Jensen Huang back, and the US blacklisted Megaspeed, the firm at the centre of the reports. Anthropic listed on Nasdaq, dipped below its IPO price, then rose to a record on 3 December. Nonprofits asked a court to freeze frontier AI, and California sued OpenAI over AI safety. Anthropic and OpenAI have both posted AI-made maths proofs that outside mathematicians have not yet checked. Axios reported that some staff at both firms doubt some unreleased models can be released safely; Dario Amodei called a related Axios claim about him \"absurd\". The FCC approved SpaceX's plan for up to a million AI computing satellites, and Reuters reported that US limits are delaying Chinese models. Amazon released its first open-weight model, Ergo, and the FT reported that OpenAI is struggling to raise $20 billion. On 2 December US security agencies urged a faster move to quantum-safe encryption after AI firms disclosed new findings. On 10 December Anthropic raised its rating of catastrophic misalignment risk, citing an unreleased model, and Time named Dario Amodei its Person of the Year; on 11 December OpenAI released GPT-6.3 Astra. On 14 December OpenAI launched Skydive, which operates a Mac by voice, Google added a free errand-running agent to the Gemini app, and banks began coverage of Anthropic's shares a day before the first insider shares could be sold.",
     "why": "AI is now in phones, offices and government services. Who builds it, who pays for it and what rules apply decide what you can use, what it costs and how safe it is.",
@@ -1845,6 +1845,74 @@
         }
       ],
       "added": "2026-12-16"
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "15 Dec 2026",
+      "phase": "ai",
+      "title": "OpenAI posts an AI-written claimed proof of Beal's conjecture, a maths problem with a $1 million prize",
+      "summary": "OpenAI put a manuscript from an unnamed internal model into its public maths repository. It claims to prove Beal's conjecture, a number-theory problem posed in 1993. Broadly, the conjecture says that when two powers add up to a third, with all exponents at least 3, the three base numbers share a prime factor. A proof would also give Fermat's Last Theorem. The American Mathematical Society holds a $1 million prize, funded by banker Andrew Beal, for a proof. The main theorem is also written in Lean, a language that lets a computer check each step. OpenAI says the Lean version uses a different argument from the paper. It calls the material 'raw research data' and says some parts that are not computer-checked 'could have issues'. No outside mathematicians have reviewed it. What it means: this is a claim, not an accepted result. Under the prize rules, a proof must be published in a journal and wait two years before it can be judged.",
+      "status": "Stated · OpenAI",
+      "numbers": [
+        {
+          "k": "Prize",
+          "v": "$1 million (American Mathematical Society)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AP (via CP24)",
+          "url": "https://www.cp24.com/news/world/2026/12/16/openai-says-it-has-solved-another-million-dollar-math-problem/",
+          "primary": true
+        },
+        {
+          "name": "Unite.AI",
+          "url": "https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/"
+        },
+        {
+          "name": "MACCUS",
+          "url": "https://maccus.fr/en/openai-beal-conjecture/"
+        }
+      ],
+      "differs": "Outlets disagree on whether MIT's Andrew Sutherland checked the Beal work. The Neuron reported that his formal checks passed; MACCUS says his checks covered OpenAI's abc and Riemann papers, not Beal, and that OpenAI lists the Beal review as 'unchecked'. AP (via CP24) says the claim 'has not yet been verified by independent researchers'.",
+      "added": "2026-12-17"
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "16 Dec 2026",
+      "phase": "ai",
+      "key": true,
+      "title": "Four US states sue nine AI companies to pause 'high-risk' models until outside checkers say they are safe",
+      "summary": "The attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire sued nine AI developers in federal court in Rhode Island. An attorney general is a state's top lawyer. The companies sued are OpenAI, Anthropic, Google, Meta and SpaceX, which runs Grok, plus the Chinese firms DeepSeek, Alibaba, Moonshot AI and Z.ai. The states allege that the companies are building dangerous AI without enough safeguards. They ask a judge to stop the training and release of new high-risk models until an independent monitor finds them safe. They also want safety incidents and 'near misses' reported, models protected against copying, and staff free to warn about risks despite confidentiality agreements. They do not seek money, and everyday commercial AI tools are not targeted. The complaint says the companies 'are playing Russian roulette with the lives of every resident in each of our states.' New Mexico Attorney General Raúl Torrez said: 'What's at stake is frankly the future of this country and potentially of human civilization.' The US companies did not immediately respond, per ABC News; OpenAI pointed CBS News to its security measures. No court has ruled. What it means: a judge will decide whether states can force AI companies to accept outside safety checks before releasing their most advanced models.",
+      "status": "Allegation · four state attorneys general",
+      "numbers": [
+        {
+          "k": "States",
+          "v": "4"
+        },
+        {
+          "k": "Companies sued",
+          "v": "9 (5 US, 4 Chinese)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/12/16/states-sue-american-chinese-ai-companies-seeking-immediate-pause-on-development-of-high-risk-models/",
+          "primary": true
+        },
+        {
+          "name": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-17/us-states-sue-ai-giants-over-high-risk-models/107509656"
+        },
+        {
+          "name": "NBC16 / Sinclair",
+          "url": "https://nbc16.com/news/nation-world/four-states-sue-top-ai-firms-calling-advanced-model-development-ultrahazardous-activity"
+        }
+      ],
+      "differs": "Fortune says the states ask the court to call high-risk AI development an 'abnormally dangerous activity'; NBC16 says 'ultrahazardous activity'. ABC News lists a further demand, that companies spend at least 10% of their computing power on safety research, which is not among the eight requests Fortune lists.",
+      "added": "2026-12-17"
     }
-  ]
+  ],
+  "deltaTone": "neutral"
 }

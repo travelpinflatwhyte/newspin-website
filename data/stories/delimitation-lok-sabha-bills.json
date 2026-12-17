@@ -14,17 +14,17 @@
   "dek": "A plan to enlarge the Lok Sabha and assemblies by half and add seats for women failed in April. A revised version passed both Houses in December.",
   "seoTitle": "Delimitation bill 2026: Lok Sabha seats explained",
   "importance": 4,
-  "status": "Law in force; Supreme Court to hear challenge on 6 Jan 2027",
+  "status": "Law in force; two Supreme Court challenges, one to be heard 6 Jan 2027",
   "tone": "hot",
   "big": "Law",
   "delta": "President's assent, 12 Dec",
   "deltaTone": "neutral",
   "bigLabel": "President Droupadi Murmu signed the constitutional amendment and two linked bills on 12 December, after at least 19 of 28 states approved (14 were needed).",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "glance": {
     "what": "The delimitation laws became law on 12 December. A petition challenging the mandatory 50% rise in seats was filed on 14 December, and on 15 December the Supreme Court listed it for 6 January 2027. One judge said the court's review of constitutional amendments is very limited.",
     "why": "Delimitation decides how many MPs and MLAs each state gets and where constituency lines fall. Since 1976 each state's share of Lok Sabha seats has been frozen on 1971 population figures. Southern states, whose populations grew more slowly, have feared losing seats to northern states if seats were redrawn by today's population. Raising every state's seats by the same proportion keeps each state's share as it is. The bills would also bring in the one-third quota for women passed in 2023.",
-    "next": "A delimitation commission, reportedly to be chaired by a serving or retired Supreme Court judge, will redraw constituencies. A petition filed in the Supreme Court on 14 December challenges the 50% seat increase; no hearing date has been reported."
+    "next": "The Supreme Court hears the first challenge, to the 50% seat increase, on 6 January 2027. A second petition, filed on 16 December, alleges the laws were passed through defections and coercion; no hearing date has been given. The delimitation commission has not yet been set up."
   },
   "keyNumbers": [
     {
@@ -72,7 +72,7 @@
       "text": "Supreme Court hears the challenge to the 50% seat increase"
     }
   ],
-  "next": "The Supreme Court hears the challenge to the seat increase on 6 January 2027; setting up the delimitation commission to redraw the map.",
+  "next": "The Supreme Court hears the first challenge on 6 January 2027; whether the second petition is listed; setting up the delimitation commission.",
   "links": [],
   "events": [
     {
@@ -1040,6 +1040,27 @@
         }
       ],
       "added": "2026-12-16"
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "16 Dec 2026",
+      "phase": "law",
+      "title": "Second Supreme Court petition alleges the laws were passed through defections and coercion",
+      "summary": "A second lawyer has filed a petition in the Supreme Court against the Constitution (107th Amendment) Act, the Delimitation Act and the Union Territories Laws (Amendment) Act, per LiveLaw and LawChakra. The petitioner alleges the two-thirds majority needed to amend the Constitution was reached only through defections, coercion of MPs and procedural irregularities. The petition claims about 20 TMC Lok Sabha MPs were allowed to vote while disqualification petitions against them were pending. It also alleges opposition MPs were pressured through the ED and CBI. These are the petitioner's claims and have not been tested in court. It asks the court to put the laws on hold, stop the delimitation commission from being set up, and order an independent inquiry. No hearing date has been given. It is separate from the petition the court will hear on 6 January. What it means: the laws stay in force unless the court orders otherwise.",
+      "status": "Filed · not ruled on",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "LiveLaw",
+          "url": "https://www.livelaw.in/top-stories/plea-in-supreme-court-challenges-constitution-107th-amendment-delimitation-acts-alleges-bills-passed-through-defections-coercion-562859",
+          "primary": true
+        },
+        {
+          "name": "LawChakra",
+          "url": "https://lawchakra.in/supreme-court/107th-amendment-pil/"
+        }
+      ],
+      "added": "2026-12-17"
     }
   ]
 }

@@ -15,7 +15,7 @@
   "delta": "talks moved to Jan 2027",
   "deltaTone": "neutral",
   "bigLabel": "Proposed EU loan to cover Ukraine's 2027 wartime budget, per Euronews; AP and Al Jazeera give it as $49bn. Talks on it were postponed on 10 December to a summit in the second half of January.",
-  "updated": "2026-12-12",
+  "updated": "2026-12-17",
   "glance": {
     "what": "EU leaders met in Brussels on 26 November to agree the bloc's long-term budget for 2028–2034 and a new loan for Ukraine, but after more than 12 hours had no deal on either, per AP. On 10 December Council President António Costa moved the talks to the second half of January, after Spain's caretaker prime minister said he could not sign a deal before a new government takes office.",
     "why": "The EU budget pays for farm subsidies, help for poorer regions, research and more across 27 countries. Ukraine depends on European money to keep its government and army running while the war with Russia goes on. Every country must agree, so one government can hold up the deal.",
@@ -45,14 +45,7 @@
     }
   ],
   "forYou": "Little changes for people outside Europe right away. A long delay could leave Ukraine short of money in 2027, which could affect the war and, through it, energy and food markets that India and other countries watch closely.",
-  "upcoming": [
-    {
-      "date": "2026-12-16",
-      "label": "16 Dec",
-      "text": "EU leaders' dinner with India's Modi; no budget talks (Euronews, Agence Europe)",
-      "minor": true
-    }
-  ],
+  "upcoming": [],
   "next": "The date of the January summit and Costa's new draft compromise; whether Spain's new government backs a deal.",
   "links": [
     "ukraine-peace-talks-2026",
@@ -184,6 +177,37 @@
       ],
       "link": "spain-election-2026",
       "added": "2026-12-12"
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "16 Dec 2026",
+      "phase": "policy",
+      "title": "Shortened EU summit leaves Ukraine's extra 2027 money to January",
+      "summary": "EU leaders met for a shortened one-day summit in Brussels on 16 December, which included a dinner with India's Prime Minister Narendra Modi. There were no budget talks, per Euronews. After the summit, European Council President António Costa said the EU is 'now discussing additional support for 2027 and beyond' for Ukraine, on top of the €90 billion agreed a year ago. He said: 'We expect to take a decision on that at our European Council meeting in January.' No date was given. Costa also said the EU is adopting its 22nd sanctions package against Russia. Slovakia, Hungary and the Czech Republic have said they will opt out of the proposed €45 billion loan for Ukraine's 2027 deficit, per Euronews.",
+      "status": "Stated",
+      "numbers": [
+        {
+          "k": "Proposed loan for 2027",
+          "v": "€45 billion"
+        },
+        {
+          "k": "Sanctions package",
+          "v": "22nd"
+        }
+      ],
+      "sources": [
+        {
+          "name": "European Council (Costa's remarks)",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/remarks-by-president-antonio-costa-at-the-press-conference-following-the-european-council-meeting-of-16-december-2026/",
+          "primary": true
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/16/eu-summit-leaders-to-meet-modi-after-free-trade-deal-signature"
+        }
+      ],
+      "link": "india-eu-trade-deal",
+      "added": "2026-12-17"
     }
   ]
 }

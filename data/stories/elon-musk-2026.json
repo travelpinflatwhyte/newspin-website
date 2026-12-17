@@ -19,13 +19,13 @@
  "dek": "Musk runs Tesla and SpaceX, which now owns xAI and X. His year: a record share sale, a lost OpenAI case, merger talks and new lawsuits.",
  "seoTitle": "Elon Musk in 2026: timeline",
  "importance": 4,
- "status": "Tesla–SpaceX merger talks ended",
+ "status": "EU countries back Tesla's supervised FSD; Commission decision due in January",
  "tone": "hot",
  "big": "$820bn",
  "delta": "▼ from $1.33tn peak (16 Jun)",
  "deltaTone": "neutral",
  "bigLabel": "Musk's net worth on the Bloomberg Billionaires Index, as reported on 26 Nov 2026. About $650 billion of it is SpaceX stock.",
- "updated": "2026-12-09",
+ "updated": "2026-12-17",
  "glance": {
   "what": "Elon Musk is chief executive of Tesla and of SpaceX, which bought his AI company xAI (and with it X, formerly Twitter) in February and listed on Nasdaq in June. The listing briefly made him the first person worth $1 trillion. Tesla and SpaceX have set up committees of independent directors to study merging the two companies.",
   "why": "His companies build rockets, satellite internet, electric cars and AI. He was the biggest known donor in the 2026 US midterm elections, and his decisions on Starlink have affected Ukraine's front line and the satellite internet market in India.",
@@ -57,7 +57,13 @@
  "forYou": "If you own Tesla or SpaceX shares, or a fund that holds them, a merger of the two would need the backing of at least half of all Tesla shares, not just of the votes cast. US children with an active Trump Account are due two SpaceX shares under the November pledge; no date has been set.",
  "links": [],
  "next": "Musk's planned OpenAI appeal; Grok lawsuits, including the New York Times copyright case; SpaceX's next Starship flight.",
- "upcoming": [],
+ "upcoming": [
+  {
+   "date": "2027-01-31",
+   "label": "Jan 2027",
+   "text": "European Commission expected to formally adopt EU-wide approval of Tesla Assisted Driving (Commission spokesperson, per Not a Tesla App)"
+  }
+ ],
  "events": [
   {
    "date": "2002-03-01",
@@ -687,6 +693,41 @@
    "key": true,
    "link": "us-markets-daily",
    "added": "2026-12-09"
+  },
+  {
+   "date": "2026-12-15",
+   "dateLabel": "15 Dec 2026",
+   "phase": "tech",
+   "title": "EU countries vote to approve Tesla's supervised self-driving software across the bloc",
+   "summary": "The EU's Technical Committee on Motor Vehicles approved Tesla Assisted Driving, the European name for supervised FSD, for all 27 member states by qualified majority, per Electrek. The European Commission says no member state voted against, per Not a Tesla App. The vote lets the Netherlands' regulator, RDW, extend its approval EU-wide. The Commission still has to adopt the decision; a spokesperson said that happens in January. Rollout starts once it is published. Electrek reports the approval covers cars with HW4 hardware or newer, so older HW3 cars are left out. Musk posted: \"Thank you to the European Union member countries who voted overwhelmingly to approve Tesla supervised FSD in Europe\". What it means: Tesla drivers in Europe with newer cars may get the driver-assist software from early 2027; a driver must still supervise.",
+   "status": "Confirmed · EU member states vote",
+   "numbers": [
+    {
+     "k": "Countries covered",
+     "v": "27"
+    },
+    {
+     "k": "Commission decision",
+     "v": "Expected January 2027"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/",
+     "primary": true
+    },
+    {
+     "name": "Not a Tesla App",
+     "url": "https://www.notateslaapp.com/news/5204/tesla-fsd-approved-across-the-eu-rollout-starts-in-january"
+    },
+    {
+     "name": "Benzinga",
+     "url": "https://www.benzinga.com/markets/tech/26/12/64191960/elon-musk-reacts-as-tesla-secures-major-eu-driving-tech-boost-with-fsd-approval-years-of-intense-effort"
+    }
+   ],
+   "differs": "Benzinga gives a price of €99 a month across the bloc; Electrek attributes that figure only to Italian media.",
+   "added": "2026-12-17"
   }
  ]
 }

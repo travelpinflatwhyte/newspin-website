@@ -14,12 +14,12 @@
   "dek": "US-brokered talks resumed in November and agreed a prisoner swap. Since then Ukraine has hit the Crimean bridge and Russia has kept striking Kyiv and the grid.",
   "seoTitle": "Russia–Ukraine peace talks 2026: timeline",
   "importance": 4,
-  "status": "Swap under way: 1,000 freed in first stage; holiday ceasefires from 24 December",
+  "status": "Swap's second stage done: 1,002 freed from each side; holiday ceasefires from 24 December",
   "tone": "live",
-  "big": "1,000",
-  "delta": "prisoners in the swap",
-  "bigLabel": "prisoners freed in the swap's first stage (500 per side)",
-  "updated": "2026-12-16",
+  "big": "2,004",
+  "delta": "prisoners freed in the swap",
+  "bigLabel": "Prisoners of war freed in the first two stages of the Belarus swap, 15–16 Dec (1,002 from each side), per Russia's defence ministry and Ukrainian MP Davyd Arakhamia",
+  "updated": "2026-12-17",
   "glance": {
     "what": "Russia and Ukraine began their largest prisoner exchange in Belarus on 15 December, freeing 500 prisoners of war each in the first stage, with a second stage due on 16 December. Both sides have agreed to three holiday ceasefires: 24–26 December, 31 December–2 January and 6–8 January. The G20's final text, issued on 15 December, did not mention the war.",
     "why": "It is Europe's largest war since 1945. Its course affects energy and food prices, sanctions on Russia (including on the oil India buys) and European security.",
@@ -51,11 +51,6 @@
   "forYou": "The war affects global oil and grain prices, and US sanctions policy on Russian oil, which India buys in large amounts.",
   "upcoming": [
     {
-      "date": "2026-12-16",
-      "label": "15–16 Dec",
-      "text": "Exchange of 3,404 prisoners in Belarus, which began on 15 December (BelTA); due to finish on 16 December"
-    },
-    {
       "date": "2026-12-24",
       "label": "24–26 Dec",
       "text": "Christmas ceasefire: 24–26 Dec per Trump and Zelenskyy; Russia's order covers 48 hours from 12:01 am Moscow time on 24 Dec"
@@ -63,7 +58,7 @@
     {
       "date": "2026-12-31",
       "label": "31 Dec–2 Jan",
-      "text": "New Year ceasefire (Russia's order: 48 hours from 31 Dec)"
+      "text": "New Year ceasefire (Russia's order: 48 hours from 31 Dec); third swap stage of about 700 from each side tentatively agreed before year-end (Arakhamia via Meduza)"
     },
     {
       "date": "2027-01-06",
@@ -71,7 +66,7 @@
       "text": "Orthodox Christmas ceasefire (Russia's order: 48 hours from 6 Jan)"
     }
   ],
-  "next": "The second stage of the swap on 16 December and whether further stages follow; whether the three holiday ceasefires hold; whether Trump accepts Zelenskyy's invitation to visit Ukraine.",
+  "next": "A third swap stage of about 700 from each side before year-end; whether the holiday ceasefires hold.",
   "links": [
     "russian-oil",
     "russia-nato-eastern-flank"
@@ -1334,6 +1329,49 @@
         }
       ],
       "added": "2026-12-16"
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "16 Dec 2026",
+      "phase": "world",
+      "title": "Second stage of the Belarus swap frees 502 more from each side; a third stage of about 700 each is planned before year-end",
+      "summary": "Russia and Ukraine each freed 502 prisoners of war on 16 December at the Novaya Guta crossing in Belarus. That brings the two-day total to 1,002 from each side. Russia's defence ministry and Ukrainian MP Davyd Arakhamia confirmed the figures, per Meduza. Zelenskyy also confirmed the swap on X, per Türkiye Today. US envoys Steve Witkoff and Jared Kushner were at the crossing and met the freed prisoners, per Euronews. Witkoff called it the largest exchange of the war. Arakhamia said both sides had tentatively agreed to another exchange of about 700 people each before the end of 2026, per Meduza. Russia's ambassador to Belarus, Boris Gryzlov, said up to 700 more from each side could be exchanged by year-end, per Euronews. That would bring the total close to the 1,702 from each side that Trump announced. Also on 16 December, Zelenskyy met French President Macron in Paris to discuss defence against ballistic missiles, then went to the EU summit in Brussels, per the Kyiv Independent. What it means: 2,004 soldiers have come home so far, and one more stage is expected this month.",
+      "status": "Confirmed · Russian defence ministry, Zelenskyy",
+      "numbers": [
+        {
+          "k": "Freed 16 Dec",
+          "v": "502 each side"
+        },
+        {
+          "k": "Freed so far",
+          "v": "1,002 each side"
+        },
+        {
+          "k": "Planned next stage",
+          "v": "about 700 each side (tentative)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/16/russia-and-ukraine-complete-largest-prisoner-exchange-of-the-war",
+          "primary": true
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/16/ukraine-russia-prisoner-exchange-ends-in-belarus-overseen-by-us-envoys"
+        },
+        {
+          "name": "Türkiye Today",
+          "url": "https://www.turkiyetoday.com/world/russia-and-ukraine-swap-502-prisoners-each-in-second-phase-of-us-brokered-exchange-3234683"
+        },
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/zelensky-arrives-in-paris-to-meet-macron-after-g20-summit/"
+        }
+      ],
+      "added": "2026-12-17"
     }
-  ]
+  ],
+  "deltaTone": "neutral"
 }

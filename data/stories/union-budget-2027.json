@@ -17,7 +17,7 @@
  "big": "56.3%",
  "delta": "of deficit target used",
  "bigLabel": "Share of the 2026-27 fiscal deficit target used by October, vs 52.6% a year earlier (CGA data)",
- "updated": "2026-12-01",
+ "updated": "2026-12-17",
  "glance": {
   "what": "The last Budget, on 1 February 2026, aimed for a fiscal deficit of 4.3% of GDP and brought in a new Income Tax Act from April. Since then a ₹10-a-litre fuel tax cut and higher spending have pushed the deficit up faster than last year, and work on Budget 2027-28 began in August.",
   "why": "The Budget sets income tax, fuel duties, government spending and borrowing for the year. This one has to balance a bigger deficit, oil-price shocks and the coming 8th Pay Commission bill.",
@@ -481,6 +481,31 @@
     }
    ],
    "added": "2026-12-01"
+  },
+  {
+   "date": "2026-12-14",
+   "dateLabel": "14 Dec 2026",
+   "phase": "policy",
+   "title": "Finance Minister holds pre-Budget meeting with states and Union Territories",
+   "summary": "Finance Minister Nirmala Sitharaman held a pre-Budget meeting in New Delhi on 14 December with finance ministers of the states and of the Union Territories that have their own legislatures, per ThePrint and the Free Press Journal. The Chief Ministers of nine states and UTs attended: Assam, Delhi, Karnataka, Kerala, Maharashtra, Manipur, Meghalaya, Nagaland and Sikkim. Deputy Chief Ministers came from Arunachal Pradesh, Rajasthan and Telangana. States put forward suggestions for the 2027-28 Budget; the ministry has not said what they asked for. What it means: states use this meeting to ask for funds and policy changes before the Budget.",
+   "status": "Confirmed · Finance Ministry",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "ThePrint",
+     "url": "https://theprint.in/economy/sitharaman-seeks-states-inputs-ahead-of-union-budget-2027-28/3126279/",
+     "primary": true
+    },
+    {
+     "name": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/business/budget-2027-28-preparations-gather-momentum-fm-sitharaman-engages-states-uts-on-growth-priorities"
+    },
+    {
+     "name": "NationPress",
+     "url": "https://www.nationpress.com/national/sitharamans-pre-budget-huddle-with-states"
+    }
+   ],
+   "added": "2026-12-17"
   }
  ]
 }

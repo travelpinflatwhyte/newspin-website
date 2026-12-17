@@ -9,22 +9,22 @@
   "dek": "From a clean October day to Diwali smog, Stage III curbs and their lifting. How Delhi's air turned this season, and what the rules mean for you.",
   "seoTitle": "Delhi AQI and GRAP 2026: winter pollution timeline",
   "importance": 4,
-  "status": "'Poor' at 210 on 15 Dec; 'poor' forecast for the coming days",
+  "status": "'Poor' at 287 on 16 Dec; 'very poor' forecast for 17 Dec",
   "tone": "hot",
-  "big": "210",
-  "delta": "▲ from 183",
-  "bigLabel": "Delhi's 24-hour average AQI at 4 pm on 15 Dec (via PTI), back in 'poor' after two 'moderate' days. The official forecast expects 'poor' air for about the next week.",
-  "updated": "2026-12-16",
+  "big": "287",
+  "delta": "▲ from 210",
+  "bigLabel": "Delhi's 24-hour average AQI at 4 pm on 16 Dec (via PTI), in the 'poor' band; 27 of 58 stations were 'very poor'. The official forecast expects 'very poor' air on 17 Dec.",
+  "updated": "2026-12-17",
   "glance": {
-    "what": "Delhi's air returned to the 'poor' band on 15 December, with a daily AQI of 210, after two 'moderate' days. The official early-warning system expects 'poor' air for about the next six days as winds weaken. GRAP curbs were unchanged. Dense fog warnings are in force to 18 December.",
+    "what": "Delhi's daily AQI rose to 287 on 16 December, up from 210 a day earlier and near the top of the 'poor' band; 27 of 58 stations recorded 'very poor' air. The official early-warning system forecasts 'very poor' air on 17 December, then 'poor'. The city had its coldest morning of the season at 5.2°C. GRAP curbs were unchanged.",
     "why": "Air in the 'very poor' and 'severe' bands harms everyone's lungs, especially children, older people and anyone with asthma or heart disease. Each GRAP stage adds limits on construction, vehicles and burning.",
-    "next": "The official forecast expects 'poor' air from 15 to 17 December and for several days after; whether GRAP restrictions change; the fog season."
+    "next": "The official forecast expects 'very poor' air on 17 December, then 'poor' on 18–19 December and for several days after; whether GRAP curbs are tightened; the fog season."
   },
   "keyNumbers": [
     {
-      "label": "Daily AQI, 14 Dec",
-      "value": "183",
-      "note": "moderate; 150 on 13 Dec",
+      "label": "Daily AQI, 16 Dec",
+      "value": "287",
+      "note": "poor; 210 on 15 Dec",
       "hot": true
     },
     {
@@ -51,7 +51,7 @@
       "text": "Entry curbs on non-BS-VI outside vehicles end"
     }
   ],
-  "next": "The official forecast expects 'poor' air from 15 to 17 December and for several days after; whether GRAP restrictions change; the fog season.",
+  "next": "The official forecast expects 'very poor' air on 17 December, then 'poor' on 18–19 December; whether GRAP curbs are tightened; the fog season.",
   "links": [
     "west-asia-oil"
   ],
@@ -1403,6 +1403,48 @@
       ],
       "chartValue": 210,
       "added": "2026-12-16"
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "16 Dec 2026",
+      "phase": "data",
+      "title": "Delhi's air worsens to a daily AQI of 287; 'very poor' forecast for Thursday",
+      "summary": "Delhi's 24-hour average AQI was 287 at 4 pm on Wednesday 16 December, up from 210 on Tuesday. That is still in the 'poor' band (201–300). Of 58 reporting stations, 27 were 'very poor', 27 'poor' and 4 'moderate'. The official early-warning system forecast 'very poor' air on Thursday 17 December, then 'poor' on 18 and 19 December and for the six days after. Delhi also had its coldest morning of the season, with a minimum of 5.2°C, per The Patriot. No change to the GRAP curbs was reported. What it means: air quality is getting worse as the cold sets in; people with breathing or heart problems should limit time outdoors.",
+      "status": "Official data",
+      "numbers": [
+        {
+          "k": "Daily AQI (4 pm, 16 Dec)",
+          "v": "287 (poor)"
+        },
+        {
+          "k": "Previous day",
+          "v": "210"
+        },
+        {
+          "k": "Stations 'very poor'",
+          "v": "27 of 58"
+        },
+        {
+          "k": "Minimum temperature",
+          "v": "5.2°C"
+        }
+      ],
+      "sources": [
+        {
+          "name": "PTI (via The Tribune)",
+          "url": "https://www.tribuneindia.com/news/delhi/delhi-aqi-rises-to-287-27-monitoring-stations-record-very-poor-air-quality/",
+          "primary": true
+        },
+        {
+          "name": "PTI (via ThePrint)",
+          "url": "https://theprint.in/india/delhis-aqi-worsens-to-287-27-stations-record-very-poor-air-quality/3128405/"
+        },
+        {
+          "name": "The Patriot",
+          "url": "https://thepatriot.in/delhi-ncr/delhi-logs-coldest-morning-of-season-at-5-2c-aqi-stays-poor-93378"
+        }
+      ],
+      "added": "2026-12-17"
     }
   ],
   "deltaTone": "bad"

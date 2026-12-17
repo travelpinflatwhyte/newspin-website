@@ -11,12 +11,12 @@
  "dek": "India promised Washington it would stop buying Russian oil. Then war closed the Gulf. Now the Gulf is back on top and the US tariff threat is on hold.",
  "seoTitle": "India's Russian oil imports 2026: timeline",
  "importance": 3,
- "status": "Russian imports fall about 20% in November",
+ "status": "Russian imports at a seven-month low in November, trade data show",
  "tone": "live",
  "big": "1.65",
  "delta": "mbpd from Russia, Nov",
  "bigLabel": "India's Russian crude imports in November, per Kpler data reported by PTI, down from 2.05 mbpd in October. Saudi Arabia and Iraq together supplied about 1.61 mbpd.",
- "updated": "2026-12-15",
+ "updated": "2026-12-17",
  "glance": {
   "what": "Russian crude filled the gap when Hormuz was disrupted. In October the US waived its threatened tariffs on big buyers of Russian oil, and in November India's imports from the Gulf overtook Russia's for the first time since the Iran war began.",
   "why": "Cheap Russian oil cushions India's import bill; being punished for it would raise costs and strain relations with the US.",
@@ -377,6 +377,41 @@
     }
    ],
    "added": "2026-12-15"
+  },
+  {
+   "date": "2026-12-16",
+   "dateLabel": "16 Dec 2026",
+   "phase": "market",
+   "title": "India's Russian oil imports fall to a seven-month low in November as the Middle East's share rises",
+   "summary": "India imported about 1.76 million barrels a day of Russian oil in November, a seven-month low, according to trade and industry data reported by The Economic Times and Reuters. Russia's share of India's crude imports slipped to 32% from 33%, but it stayed the largest supplier. The Middle East's share rose to about 46% from nearly 42% in October. Iraq overtook the UAE as India's third-largest supplier, after Russia and Saudi Arabia. South America's share reached about 14%, a six-month high, including 384,000 barrels a day from Venezuela. India's total crude imports were about 5.5 million barrels a day, about 1.6% less than in October. What it means: Indian refiners are buying more Gulf oil again and relying less on Russia.",
+   "status": "Reported",
+   "numbers": [
+    {
+     "k": "Russian oil imports, Nov",
+     "v": "~1.76m barrels/day"
+    },
+    {
+     "k": "Russia's share",
+     "v": "32% (Oct: 33%)"
+    },
+    {
+     "k": "Middle East share",
+     "v": "~46% (Oct: ~42%)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Economic Times (via inkl)",
+     "url": "https://www.inkl.com/news/indias-russian-oil-imports-drops-to-7-month-low-in-november-on-higher-mideast-intake",
+     "primary": true
+    },
+    {
+     "name": "Reuters (via AsiaOne)",
+     "url": "https://www.asiaone.com/money/oil-settles-3-higher-surprise-us-crude-draw-middle-east-tanker-attacks"
+    }
+   ],
+   "differs": "This trade data puts November Russian imports at about 1.76 million barrels a day; Kpler data reported by PTI on 29 November put them at about 1.65 million.",
+   "added": "2026-12-17"
   }
  ],
  "deltaTone": "neutral"

@@ -13,14 +13,14 @@
   "dek": "How the US–Iran conflict disrupted the world’s most important oil route, and why it matters so much to India.",
   "seoTitle": "Strait of Hormuz crisis 2026: oil and India",
   "importance": 4,
-  "status": "Oil at a four-month low despite more Hormuz attack claims",
+  "status": "Oil jumps 3.6% as Iran declares a 'new phase' in Hormuz",
   "tone": "live",
-  "big": "$83.17",
-  "delta": "▼ 1.9%",
-  "bigLabel": "Brent crude, 15 Dec settle (AP, Rigzone)",
-  "updated": "2026-12-16",
+  "big": "$86.18",
+  "delta": "▲ 3.6%",
+  "bigLabel": "Brent crude, 16 Dec settle (Reuters, Bloomberg)",
+  "updated": "2026-12-17",
   "glance": {
-    "what": "Iran's forces have claimed eight tankers hit mines near Hormuz on 13–14 December, and more on 15 December; the US military called the first claim false. Oil prices still fell to a four-month low on 15 December, with Brent at $83.17, as oil kept flowing and traders expected more supply in 2027.",
+    "what": "Brent crude jumped 3.6% to $86.18 on 16 December, its biggest one-day rise since 5 November, after Iran's Revolutionary Guards said four tankers were on fire in the Strait of Hormuz and declared a 'new phase' of control over shipping (Reuters could not verify the claim), and drones hit two tankers near Iraq's Basra port. Oil had been at a four-month low on 15 December.",
     "why": "India imports most of its crude oil, and a large share of its oil, LNG and almost all its LPG has passed through Hormuz. The government says it absorbed ₹43 of a needed ₹50-a-litre diesel increase.",
     "next": "Brent fell just under 19% in November, its first monthly fall since June, then jumped nearly 5% on 1 December after Iran's Revolutionary Guards claimed more tankers hit mines near Hormuz (unconfirmed). It fell about 2% on 3 December as US stockpiles grew. The US says the main shipping lanes are clear of mines. Iran says it will keep restricting the strait until the US accepts its terms; Qatar says contacts continue to revive talks. OPEC+ put off decisions on later 2027 quotas to 6 June 2027. On 5 December the Indian-flagged tanker Desh Viraat was hit by an unknown projectile off Fujairah; all 33 Indian crew are safe. On 7 December a Qatari gas tanker was hit in the strait; Qatar blamed Iran. On 9 December a Houthi strike hit Riyadh's Kingdom Tower, injuring 13, but Brent fell to $89.70 as US fuel stocks rose. On 10 December Gadi Eisenkot replaced Benjamin Netanyahu as Israel's prime minister, and the US House voted 213–208 to end the Iran war unless Congress authorises it. Brent fell 6% to $84.77 on 11 December, its lowest since August. On 12 December the Houthis claimed attacks on Jeddah port and a Saudi oil pipeline (unverified). On 13 December Iran's Guards said five tankers hit mines in Hormuz; the US military called the claim false. Brent settled at $84.78 on 14 December."
   },
@@ -49,7 +49,7 @@
   ],
   "forYou": "Higher oil prices feed into petrol, diesel, cooking gas and airfares, and weaken the rupee.",
   "upcoming": [],
-  "next": "Whether Iran eases Hormuz restrictions; more attacks on tankers; whether Qatar's contacts revive US–Iran talks.",
+  "next": "Whether Iran's declared 'new phase' of control in Hormuz changes shipping; further attacks on tankers, including near Basra; whether Qatar's contacts revive US–Iran talks.",
   "links": [
     "rupee-slide-2026",
     "russian-oil",
@@ -1986,7 +1986,50 @@
       ],
       "differs": "US crude's settle is given as $76.08 (Rigzone) and $76.16 (Schaeffer's via TalkMarkets).",
       "added": "2026-12-16"
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "16 Dec 2026",
+      "phase": "market",
+      "title": "Iran's Guards say four tankers are on fire in Hormuz and declare a 'new phase'; drones hit tankers near Basra; Brent jumps 3.6%",
+      "summary": "Iran's Revolutionary Guards said on Wednesday that four oil tankers were on fire in the Strait of Hormuz, per Reuters (via MarineLink). They said two had explosions during ship-to-ship transfers in the east of the strait and two hit naval mines in the west, and that two of the tankers were under US military protection. The Guards said 'a new phase of management, intelligent monitoring, and control of maritime traffic in the Strait of Hormuz has begun'. Reuters could not verify the claim; no ships or casualties were named. Separately, drones hit two tankers loading fuel near Iraq's Basra port. One caught fire and both crews were evacuated, per Iraqi security and port officials cited by Reuters. Iraq called it 'a serious violation of Iraq's sovereignty'; no one has claimed the attacks. UKMTO reported a tanker struck by an unidentified projectile about 96 nautical miles east of Ras Al Khafji, Saudi Arabia, causing an engine-room fire. Brent crude rose 3.6% ($3.01) to settle at $86.18 a barrel, its biggest one-day gain since 5 November, per Reuters and Bloomberg. US crude rose 3% to $78.34. What it means: oil had been at a four-month low; renewed attacks pushed it back up, which adds to India's import bill.",
+      "status": "Allegation · Iran's Revolutionary Guards (Hormuz claims); Market data · Reuters, Bloomberg",
+      "numbers": [
+        {
+          "k": "Brent settle",
+          "v": "$86.18 (+3.6%)"
+        },
+        {
+          "k": "US crude (WTI)",
+          "v": "$78.34 (+3%)"
+        },
+        {
+          "k": "US crude stocks",
+          "v": "−2.1m barrels"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters (via MarineLink): Iran 'new phase'",
+          "url": "https://www.marinelink.com/news/iran-announces-new-phase-management-four-545143",
+          "primary": true
+        },
+        {
+          "name": "Reuters (via MarineLink): Basra tankers",
+          "url": "https://www.marinelink.com/news/two-oil-tankers-struck-near-basra-port-545140"
+        },
+        {
+          "name": "Reuters (via AsiaOne): oil settles",
+          "url": "https://www.asiaone.com/money/oil-settles-3-higher-surprise-us-crude-draw-middle-east-tanker-attacks"
+        },
+        {
+          "name": "Bloomberg (via Rigzone)",
+          "url": "https://www.rigzone.com/news/oil_rises_on_oversold_signals_and_supply_risk-16-dec-2026-185333-article"
+        }
+      ],
+      "differs": "Bloomberg also credits a technical 'oversold' signal and thin pre-holiday trading for the rise; Reuters stresses the tanker attacks and a surprise fall in US crude stocks.",
+      "added": "2026-12-17"
     }
   ],
-  "deltaTone": "neutral"
+  "deltaTone": "bad"
 }

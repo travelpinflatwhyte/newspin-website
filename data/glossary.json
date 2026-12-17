@@ -354,6 +354,18 @@
         "junk bonds"
       ],
       "def": "A bond from a borrower that credit rating agencies judge more likely to fail to repay. It pays a higher interest rate to make up for the risk."
+    },
+    {
+      "term": "free trade agreement",
+      "also": [
+        "free trade agreements",
+        "FTA"
+      ],
+      "def": "A deal between countries to cut or remove taxes on goods they import from each other, and often to open up services and investment too."
+    },
+    {
+      "term": "provisional application",
+      "def": "Letting parts of an international agreement start working before every country or parliament has finished approving it."
     }
   ]
 }

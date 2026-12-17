@@ -16,7 +16,7 @@
   "delta": "chance it lasts to March 2027",
   "deltaTone": "neutral",
   "bigLabel": "The World Meteorological Organization's forecast, 3 Dec 2026, that El Niño conditions continue through March 2027",
-  "updated": "2026-12-15",
+  "updated": "2026-12-17",
   "glance": {
     "what": "El Niño is a natural warming of the surface of the central and eastern Pacific Ocean that shifts rain and heat around the world. The US weather agency NOAA declared one in June 2026. On 3 December the World Meteorological Organization (WMO) said it is the strongest since modern records began in 1950, and that it will almost certainly last until at least March 2027.",
     "why": "El Niño years tend to bring drought to some regions and floods to others, and push up global temperatures. India's 2026 monsoon ended 12.6% below normal, its weakest since 2015. On 13 December Peru declared a 90-day national health emergency over dengue and Ecuador a 90-day national emergency over storm damage; in Ecuador at least 45 people have died in rain-related disasters since late August.",
@@ -238,6 +238,36 @@
         }
       ],
       "added": "2026-12-12"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "10 Dec 2026",
+      "phase": "data",
+      "title": "UK Met Office says 2027 is virtually certain to be the warmest year on record",
+      "summary": "The UK Met Office forecasts that the global average temperature in 2027 will be 1.70°C above the 1850–1900 level, within a range of 1.58°C to 1.82°C. It said 2027 is \"virtually certain\" to be the warmest year since records began in 1850. Met Office scientist Adam Scaife said each degree of El Niño adds up to 0.1°C to the next year's global temperature. The Met Office said that even without El Niño, 2027 would be among the warmest years because of greenhouse gases, and that El Niño's effect is temporary and small next to theirs. It expects 2026 to end at about 1.5°C. What it means: the heat from this El Niño is expected to carry into next year's global temperatures.",
+      "status": "Official data",
+      "numbers": [
+        {
+          "k": "2027 forecast",
+          "v": "+1.70°C (range 1.58–1.82°C)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Met Office",
+          "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2027-heading-for-a-global-temperature-record",
+          "primary": true
+        },
+        {
+          "name": "Yahoo News UK (Oxford Mail)",
+          "url": "https://uk.news.yahoo.com/met-office-almost-certain-2027-000100286.html"
+        },
+        {
+          "name": "AFP (via Malay Mail)",
+          "url": "https://www.malaymail.com/news/world/2026/12/15/not-even-peaked-yet-why-scientists-warn-this-el-nino-will-make-2027-unbearably-hot/247248"
+        }
+      ],
+      "added": "2026-12-17"
     },
     {
       "date": "2026-12-13",

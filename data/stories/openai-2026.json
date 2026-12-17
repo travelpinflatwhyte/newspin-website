@@ -16,7 +16,7 @@
  "dek": "From GPT-4.5 to GPT-6 in 19 months, plus a confidential IPO filing, billions in losses and a race with Anthropic.",
  "seoTitle": "OpenAI timeline 2025–2026: GPT-5 to GPT-6, IPO",
  "importance": 4,
- "status": "Proposes a federal AI agency; Skydive launches on Mac",
+ "status": "Claims a proof of Beal's conjecture; sued by four states over high-risk AI",
  "tone": "live",
  "big": "≈ $50 bn",
  "delta": "annualised, end-Nov",
@@ -1155,7 +1155,74 @@
     }
    ],
    "added": "2026-12-16"
+  },
+  {
+   "date": "2026-12-15",
+   "dateLabel": "15 Dec 2026",
+   "phase": "ai",
+   "title": "OpenAI posts an AI-written claimed proof of Beal's conjecture, a maths problem with a $1 million prize",
+   "summary": "OpenAI put a manuscript from an unnamed internal model into its public maths repository. It claims to prove Beal's conjecture, a number-theory problem posed in 1993. Broadly, the conjecture says that when two powers add up to a third, with all exponents at least 3, the three base numbers share a prime factor. A proof would also give Fermat's Last Theorem. The American Mathematical Society holds a $1 million prize, funded by banker Andrew Beal, for a proof. The main theorem is also written in Lean, a language that lets a computer check each step. OpenAI says the Lean version uses a different argument from the paper. It calls the material 'raw research data' and says some parts that are not computer-checked 'could have issues'. No outside mathematicians have reviewed it. What it means: this is a claim, not an accepted result. Under the prize rules, a proof must be published in a journal and wait two years before it can be judged.",
+   "status": "Stated · OpenAI",
+   "numbers": [
+    {
+     "k": "Prize",
+     "v": "$1 million (American Mathematical Society)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "AP (via CP24)",
+     "url": "https://www.cp24.com/news/world/2026/12/16/openai-says-it-has-solved-another-million-dollar-math-problem/",
+     "primary": true
+    },
+    {
+     "name": "Unite.AI",
+     "url": "https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/"
+    },
+    {
+     "name": "MACCUS",
+     "url": "https://maccus.fr/en/openai-beal-conjecture/"
+    }
+   ],
+   "differs": "Outlets disagree on whether MIT's Andrew Sutherland checked the Beal work. The Neuron reported that his formal checks passed; MACCUS says his checks covered OpenAI's abc and Riemann papers, not Beal, and that OpenAI lists the Beal review as 'unchecked'. AP (via CP24) says the claim 'has not yet been verified by independent researchers'.",
+   "added": "2026-12-17"
+  },
+  {
+   "date": "2026-12-16",
+   "dateLabel": "16 Dec 2026",
+   "phase": "ai",
+   "key": true,
+   "title": "Four US states sue nine AI companies to pause 'high-risk' models until outside checkers say they are safe",
+   "summary": "The attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire sued nine AI developers in federal court in Rhode Island. An attorney general is a state's top lawyer. The companies sued are OpenAI, Anthropic, Google, Meta and SpaceX, which runs Grok, plus the Chinese firms DeepSeek, Alibaba, Moonshot AI and Z.ai. The states allege that the companies are building dangerous AI without enough safeguards. They ask a judge to stop the training and release of new high-risk models until an independent monitor finds them safe. They also want safety incidents and 'near misses' reported, models protected against copying, and staff free to warn about risks despite confidentiality agreements. They do not seek money, and everyday commercial AI tools are not targeted. The complaint says the companies 'are playing Russian roulette with the lives of every resident in each of our states.' New Mexico Attorney General Raúl Torrez said: 'What's at stake is frankly the future of this country and potentially of human civilization.' The US companies did not immediately respond, per ABC News; OpenAI pointed CBS News to its security measures. No court has ruled. What it means: a judge will decide whether states can force AI companies to accept outside safety checks before releasing their most advanced models.",
+   "status": "Allegation · four state attorneys general",
+   "numbers": [
+    {
+     "k": "States",
+     "v": "4"
+    },
+    {
+     "k": "Companies sued",
+     "v": "9 (5 US, 4 Chinese)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/12/16/states-sue-american-chinese-ai-companies-seeking-immediate-pause-on-development-of-high-risk-models/",
+     "primary": true
+    },
+    {
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-17/us-states-sue-ai-giants-over-high-risk-models/107509656"
+    },
+    {
+     "name": "NBC16 / Sinclair",
+     "url": "https://nbc16.com/news/nation-world/four-states-sue-top-ai-firms-calling-advanced-model-development-ultrahazardous-activity"
+    }
+   ],
+   "differs": "Fortune says the states ask the court to call high-risk AI development an 'abnormally dangerous activity'; NBC16 says 'ultrahazardous activity'. ABC News lists a further demand, that companies spend at least 10% of their computing power on safety research, which is not among the eight requests Fortune lists.",
+   "added": "2026-12-17"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }

@@ -15,13 +15,13 @@
   "dek": "Three years after a bitter row over a killing in Canada, the two countries have finished negotiating a broad trade deal. It still has to be signed.",
   "seoTitle": "India–Canada CEPA trade deal: timeline",
   "importance": 3,
-  "status": "Terms published; signing planned for 2027",
+  "status": "Financial services terms published; signing planned for 2027",
   "tone": "hot",
   "big": "97.77%",
   "delta": "Canada's tariff lines freed",
   "deltaTone": "neutral",
   "bigLabel": "Share of Canada's tariff lines on which duties will be removed for Indian goods under the concluded deal, per India's commerce ministry (PIB, 13 Dec). India gives preferential access on 84% of its lines. The deal is not yet signed.",
-  "updated": "2026-12-13",
+  "updated": "2026-12-17",
   "glance": {
     "what": "India and Canada have concluded negotiations on a Comprehensive Economic Partnership Agreement (CEPA), a broad trade deal covering goods, services, investment and the movement of professionals. It was announced on 12 December 2026 during Prime Minister Narendra Modi's visit to Ottawa.",
     "why": "Relations collapsed in 2023 after Canada alleged a link between Indian agents and a killing in British Columbia, which India denies. The deal is part of a reset since 2025, and Canada is looking for trade beyond the US after US tariffs on its goods.",
@@ -256,6 +256,40 @@
       ],
       "differs": "Carney put it as tariffs cut or removed on \"more than 95 per cent of trade\"; India's release gives 99.64% of trade value on Canada's side.",
       "added": "2026-12-13"
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "15 Dec 2026",
+      "phase": "trade",
+      "title": "India publishes the deal's financial services terms: wider bank and insurance access, linked payment systems",
+      "summary": "India's government published the financial services terms of the India–Canada CEPA on 15 December. Both countries commit to making their electronic payment systems work together, to support real-time money transfers across borders and payments to merchants. India says it is the first country to get this commitment from Canada. India's terms allow 100% foreign ownership in insurance and foreign investment of up to 74% in banking. Up to 15 bank branches are allowed over four years, up from 12 under India's existing WTO (GATS) commitment. Financial data can move across borders, but each country keeps its own privacy laws and copies of records must be kept locally. In 2025 India exported $160 million of financial services to Canada and imported $58 million. What it means: money transfers between the two countries could become easier once the deal is in force.",
+      "status": "Official data",
+      "numbers": [
+        {
+          "k": "Insurance FDI",
+          "v": "100%"
+        },
+        {
+          "k": "Banking foreign investment",
+          "v": "up to 74%"
+        },
+        {
+          "k": "Bank branches",
+          "v": "15 over 4 years (12 under GATS)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "PIB",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349907&reg=3&lang=1",
+          "primary": true
+        },
+        {
+          "name": "ANI (via The Tribune)",
+          "url": "https://www.tribuneindia.com/news/banking-market-access/india-canada-cepa-pact-opens-market-access-in-banking-insurance-and-digital-payments"
+        }
+      ],
+      "added": "2026-12-17"
     }
   ]
 }

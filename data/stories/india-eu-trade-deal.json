@@ -1,0 +1,174 @@
+{
+  "slug": "india-eu-trade-deal",
+  "short": "India–EU deal",
+  "category": "Trade",
+  "regions": [
+    "India",
+    "World"
+  ],
+  "people": [
+    "Narendra Modi",
+    "Ursula von der Leyen",
+    "Piyush Goyal"
+  ],
+  "title": "India–EU trade deal: from two decades of talks to signing in Brussels",
+  "dek": "India and the EU signed their free trade agreement on 16 December 2026. European lawmakers must approve it before it fully takes effect.",
+  "seoTitle": "India–EU free trade agreement: timeline",
+  "importance": 4,
+  "status": "Signed in Brussels on 16 Dec; European Parliament vote still to come",
+  "tone": "hot",
+  "big": "€180 bn",
+  "delta": "yearly two-way trade",
+  "deltaTone": "neutral",
+  "bigLabel": "Value of trade in goods and services between India and the EU each year, per the Council of the EU (9 Dec). The deal cuts or removes tariffs on most of it once in force.",
+  "updated": "2026-12-17",
+  "glance": {
+    "what": "India and the 27-country European Union signed a free trade agreement in Brussels on 16 December 2026. Over time it removes or cuts tariffs, the taxes charged on imports, on most goods traded between them. Talks began in 2007, stalled, were relaunched in 2022 and concluded in January 2026.",
+    "why": "Two-way trade is worth about €180 billion a year, per the Council of the EU, which calls it the largest trade deal either side has concluded. Indian makers of textiles, leather, footwear, gems and jewellery get duty-free access to the EU, per The Week. In India, tariffs on European cars fall from up to 110% to 10% within a yearly quota of 250,000 cars, per the Council.",
+    "next": "The European Parliament must give its consent; no vote date has been set. India must finish its own procedures. Business Standard reports that implementation is expected in 2027. EU governments have already approved provisional application, so parts of the deal could apply before it fully enters into force."
+  },
+  "keyNumbers": [
+    {
+      "label": "Two-way trade",
+      "value": "€180 bn",
+      "note": "a year (Council of the EU)",
+      "hot": true
+    },
+    {
+      "label": "Indian tariff on EU cars",
+      "value": "110% → 10%",
+      "note": "quota of 250,000 a year (Council)"
+    },
+    {
+      "label": "EU exports freed in India",
+      "value": "96.6%",
+      "note": "fully or partly (Council)"
+    },
+    {
+      "label": "Duty savings for EU exporters",
+      "value": "≈ €4 bn",
+      "note": "a year (Council)"
+    }
+  ],
+  "forYou": "Nothing changes yet in shops or for exporters: tariffs stay as they are until the deal is approved and applied. Once it is, European cars, wine and some other goods could get cheaper in India, and Indian exporters of clothes, leather and jewellery would pay no EU duty.",
+  "upcoming": [],
+  "next": "European Parliament consent (no date set); India's approval; provisional application and entry into force, expected in 2027 per Business Standard.",
+  "links": [
+    "india-us-trade-deal",
+    "india-canada-trade-deal",
+    "eu-budget-ukraine-loan",
+    "us-tariffs-2026"
+  ],
+  "events": [
+    {
+      "date": "2026-01-27",
+      "dateLabel": "27 Jan 2026",
+      "phase": "trade",
+      "key": true,
+      "title": "India and the EU conclude trade talks at their summit in New Delhi",
+      "summary": "At the 16th India–EU summit in New Delhi, leaders announced that negotiations on a free trade agreement were concluded. Talks had begun in 2007, stalled for years and were relaunched in 2022, per Political.org. European Commission President Ursula von der Leyen called it \"the mother of all deals\", per All India Radio. The deal still needed legal checks, translation and approval before it could be signed.",
+      "status": "Confirmed · Council of the EU",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Council of the EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/",
+          "primary": true
+        },
+        {
+          "name": "All India Radio (News on AIR)",
+          "url": "https://www.newsonair.gov.in/india-european-union-exchange-historic-free-trade-agreement"
+        },
+        {
+          "name": "Political.org",
+          "url": "https://political.org/2026/12/16/eu-and-india-sign-free-trade-agreement-in-brussels-ending-nearly-two-decades-of-talks/"
+        }
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "date": "2026-12-09",
+      "dateLabel": "9 Dec 2026",
+      "phase": "trade",
+      "key": true,
+      "title": "EU governments approve signing the deal and applying it early",
+      "summary": "The Council of the EU, which represents the member governments, authorised signing the agreement and applying it provisionally before it fully enters into force. Provisional application means parts of the deal can start before every approval is complete. The Council called it the largest trade agreement either side has ever concluded. It said two-way trade is worth about €180 billion a year: €118 billion in goods and €67 billion in services in 2025. It expects EU exporters to save about €4 billion a year in duties.",
+      "status": "Confirmed · Council of the EU",
+      "numbers": [
+        {
+          "k": "Goods trade, 2025",
+          "v": "€118 bn"
+        },
+        {
+          "k": "Services trade, 2025",
+          "v": "€67 bn"
+        },
+        {
+          "k": "Duty savings for EU exporters",
+          "v": "≈ €4 bn a year"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Council of the EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/",
+          "primary": true
+        }
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "16 Dec 2026",
+      "phase": "trade",
+      "key": true,
+      "title": "India and the EU sign their free trade agreement in Brussels",
+      "summary": "India and the EU signed the free trade agreement at an India–EU leaders' meeting in Brussels on 16 December, per the European Commission. Prime Minister Narendra Modi, European Council President António Costa and Commission President Ursula von der Leyen attended. Political.org reports that Trade Commissioner Maroš Šefčovič and Commerce Minister Piyush Goyal signed it. Modi said the two sides had \"reached a historic juncture\". India will fully remove duties on 93% of EU imports by value and partly cut them on another 3.6%, per the Council. Indian tariffs on European cars fall from up to 110% to 10%, within a quota of 250,000 cars a year. Business Standard reports that wine duties fall from 150% to 20–30%. The Week reports that labour-intensive Indian exports such as textiles, leather, footwear, gems and jewellery get zero duty in the EU. The European Parliament still has to give its consent; no date has been set. What it means: prices and duties do not change yet; they will once the deal is approved and applied, expected in 2027 per Business Standard.",
+      "status": "Confirmed · European Commission",
+      "numbers": [
+        {
+          "k": "EU exports to India freed",
+          "v": "93% fully, 3.6% partly (Council)"
+        },
+        {
+          "k": "EU imports from India freed",
+          "v": "91.4% fully; almost 99% incl. partial cuts (Council)"
+        },
+        {
+          "k": "Indian tariff on EU cars",
+          "v": "up to 110% → 10% (quota 250,000 a year)"
+        },
+        {
+          "k": "Indian tariff on EU wine",
+          "v": "150% → 20–30% (Business Standard)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "European Commission",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838",
+          "primary": true
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/economy/news/india-belgium-strategic-partnership-modi-de-wever-mobility-investment-energy-126121601414_1.html"
+        },
+        {
+          "name": "Political.org",
+          "url": "https://political.org/2026/12/16/eu-and-india-sign-free-trade-agreement-in-brussels-ending-nearly-two-decades-of-talks/"
+        },
+        {
+          "name": "The Week",
+          "url": "https://www.theweek.in/news/biz-tech/2026/12/16/india-eu-free-trade-agreement.html"
+        },
+        {
+          "name": "Council of the EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/"
+        }
+      ],
+      "differs": "Outlets describe the EU's side differently: Business Standard says the EU will remove duties on 'about 93%' of Indian exports; the Council says it fully frees 91.4% of imports from India and almost 99% including partial cuts; The Week says 99% of Indian exports by value get access. These measure different things.",
+      "link": "eu-budget-ukraine-loan",
+      "added": "2026-12-17"
+    }
+  ]
+}

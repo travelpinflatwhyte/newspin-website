@@ -13,7 +13,7 @@
   "dek": "Google went from Gemini 3 to three Gemini 4 models in under a year, while pushing AI into Search, Android and free video tools.",
   "seoTitle": "Google Gemini timeline 2025–2026: Gemini 3 to 4",
   "importance": 4,
-  "status": "Adds a free personal agent to the Gemini app",
+  "status": "Releases Lyria 4 music model; among nine AI firms sued by four US states",
   "tone": "live",
   "big": "Gemini 4",
   "delta": "Argon, Carbon, Hydrogen, Neon",
@@ -651,7 +651,73 @@
         }
       ],
       "added": "2026-12-16"
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "15 Dec 2026",
+      "phase": "ai",
+      "title": "Google releases Lyria 4, a music model that edits songs section by section",
+      "summary": "Google released Lyria 4, its new model for making music. It can start from a hummed melody or the user's own recording. Users can then change one passage, swap or remove single instrument tracks (called 'stems'), translate lyrics and change the genre. Before this, a whole song usually had to be made again to fix one part. Songs can last up to five minutes. Google says every track it makes or edits carries a hidden SynthID audio watermark, which shows it was made by AI. Lyria 4 is in Google Flow Music now and, for paying developers, in the Gemini API and Google AI Studio. Only some Google AI Ultra subscribers can try it in the Gemini app, as an early preview. What it means: AI-made songs become easier to adjust bit by bit, and the watermark lets people check whether a track came from Google's AI.",
+      "status": "Confirmed · Google",
+      "numbers": [
+        {
+          "k": "Max song length",
+          "v": "5 minutes"
+        },
+        {
+          "k": "Gemini API price",
+          "v": "$0.10 per song (Lyria 3.5: $0.08), per OpenTools"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+          "primary": true
+        },
+        {
+          "name": "OpenTools",
+          "url": "https://opentools.ai/news/google-lyria-4-music-model-flow-music-gemini-api-price-features"
+        }
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "16 Dec 2026",
+      "phase": "ai",
+      "key": true,
+      "title": "Four US states sue nine AI companies to pause 'high-risk' models until outside checkers say they are safe",
+      "summary": "The attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire sued nine AI developers in federal court in Rhode Island. An attorney general is a state's top lawyer. The companies sued are OpenAI, Anthropic, Google, Meta and SpaceX, which runs Grok, plus the Chinese firms DeepSeek, Alibaba, Moonshot AI and Z.ai. The states allege that the companies are building dangerous AI without enough safeguards. They ask a judge to stop the training and release of new high-risk models until an independent monitor finds them safe. They also want safety incidents and 'near misses' reported, models protected against copying, and staff free to warn about risks despite confidentiality agreements. They do not seek money, and everyday commercial AI tools are not targeted. The complaint says the companies 'are playing Russian roulette with the lives of every resident in each of our states.' New Mexico Attorney General Raúl Torrez said: 'What's at stake is frankly the future of this country and potentially of human civilization.' The US companies did not immediately respond, per ABC News; OpenAI pointed CBS News to its security measures. No court has ruled. What it means: a judge will decide whether states can force AI companies to accept outside safety checks before releasing their most advanced models.",
+      "status": "Allegation · four state attorneys general",
+      "numbers": [
+        {
+          "k": "States",
+          "v": "4"
+        },
+        {
+          "k": "Companies sued",
+          "v": "9 (5 US, 4 Chinese)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/12/16/states-sue-american-chinese-ai-companies-seeking-immediate-pause-on-development-of-high-risk-models/",
+          "primary": true
+        },
+        {
+          "name": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-17/us-states-sue-ai-giants-over-high-risk-models/107509656"
+        },
+        {
+          "name": "NBC16 / Sinclair",
+          "url": "https://nbc16.com/news/nation-world/four-states-sue-top-ai-firms-calling-advanced-model-development-ultrahazardous-activity"
+        }
+      ],
+      "differs": "Fortune says the states ask the court to call high-risk AI development an 'abnormally dangerous activity'; NBC16 says 'ultrahazardous activity'. ABC News lists a further demand, that companies spend at least 10% of their computing power on safety research, which is not among the eight requests Fortune lists.",
+      "added": "2026-12-17"
     }
   ],
-  "updated": "2026-12-16"
+  "updated": "2026-12-17"
 }

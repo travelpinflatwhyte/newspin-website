@@ -10,16 +10,16 @@
   "seoTitle": "Nipah virus Telangana 2026: timeline",
   "importance": 3,
   "tone": "hot",
-  "status": "No new cases on 15 Dec; 7 confirmed, 5 deaths, 554 under watch",
+  "status": "No new cases on 16 Dec; 7 confirmed, 5 deaths, 489 under watch",
   "big": "7",
-  "delta": "no new cases on 13–14 Dec",
+  "delta": "no new cases since 13 Dec",
   "deltaTone": "neutral",
-  "bigLabel": "People who have tested positive for Nipah in Telangana, out of 479 tested, per the state bulletin of 15 December. Five confirmed patients have died. 554 contacts are under watch. Counts may change.",
-  "updated": "2026-12-16",
+  "bigLabel": "People who have tested positive for Nipah in Telangana, out of 515 tested, per the state bulletin of 16 December. Five confirmed patients have died. 489 contacts are under watch. Counts may change.",
+  "updated": "2026-12-17",
   "glance": {
-    "what": "Telangana has reported no new Nipah cases for three days running. Seven people have tested positive out of 479 tested. 554 contacts remain in home quarantine or hospital isolation.",
+    "what": "Telangana has reported no new Nipah cases for four days running. Seven people have tested positive out of 515 tested. 489 contacts remain in home quarantine or hospital isolation. Most toddy curbs were lifted on 15 December on expert advice.",
     "why": "Nipah kills 40% to 75% of people it infects, per WHO, and there is no vaccine or specific treatment. It spreads from fruit bats, often through raw palm sap, and can pass between people, so tracing contacts early is how outbreaks are stopped.",
-    "next": "Test results for suspected cases; whether officials confirm how the nurse was infected; when the toddy ban is lifted."
+    "next": "Test results for suspected cases; whether officials confirm how the nurse was infected; when the last toddy sales curbs in Metpally and Raikal mandals are lifted."
   },
   "keyNumbers": [
     {
@@ -30,8 +30,8 @@
     },
     {
       "label": "Under watch",
-      "value": "579",
-      "note": "299 home quarantine, 280 isolation (14 Dec)"
+      "value": "489",
+      "note": "213 home quarantine, 276 isolation (16 Dec)"
     },
     {
       "label": "Death rate",
@@ -46,7 +46,7 @@
   ],
   "forYou": "In Telangana, the state asks people not to drink raw palm sap, neera or toddy, to avoid fruit that has fallen or been bitten, and to stay away from abandoned wells. The state helpline is 7330733166. WHO says carers and health workers are at higher risk because the virus can pass between people.",
   "upcoming": [],
-  "next": "Test results for suspected cases; whether officials confirm how the nurse was infected; when the toddy ban ends.",
+  "next": "Test results for suspected cases; whether officials confirm how the nurse was infected; when the last toddy sales curbs in Metpally and Raikal are lifted.",
   "links": [
     "ebola-outbreak-2026"
   ],
@@ -537,6 +537,70 @@
         }
       ],
       "added": "2026-12-16"
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "15 Dec 2026",
+      "phase": "policy",
+      "title": "Telangana lifts most toddy curbs on expert advice",
+      "summary": "Health Minister C Damodar Rajanarasimha announced on 15 December that all curbs on toddy tapping and sale in Karimnagar district are lifted. In Jagtial district, tapping is allowed everywhere and sales curbs were eased. Sales stay restricted 'for a few more days' only in Metpally and Raikal mandals, the areas affected by the virus. The decision followed advice from experts of the National Joint Outbreak Response Team. They said tapping can safely resume if toddy pots, collection points and storage vessels are protected from bats. The minister also told all district collectors not to impose new curbs on tappers. What it means: toddy tappers can go back to work, but people are still advised to avoid unsafe toddy.",
+      "status": "Confirmed · Telangana government",
+      "numbers": [
+        {
+          "k": "Mandals with sales curbs still in place",
+          "v": "2 (Metpally, Raikal)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Telangana Today",
+          "url": "https://telanganatoday.com/nipah-alert-telangana-lifts-toddy-tapping-curbs-in-jagtial-karimnagar",
+          "primary": true
+        },
+        {
+          "name": "Deccan Chronicle",
+          "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-lifts-toddy-sale-curbs-in-karimnagar-relaxes-restrictions-in-jagtial-2014162"
+        }
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "16 Dec 2026",
+      "phase": "data",
+      "title": "No new Nipah cases for a fourth day; all 36 samples negative",
+      "summary": "Telangana reported no new Nipah cases and no new deaths on Wednesday 16 December, per the daily state bulletin. All 36 samples tested that day were negative. In all, 515 samples have been tested: 7 positive and 508 negative. 61 low-risk contacts finished home isolation and 4 high-risk contacts finished institutional quarantine. That leaves 213 people in home quarantine and 276 in hospital isolation. With the toddy curbs eased, the health advice now says to avoid 'unsafe or contaminated toddy'. The warnings about fruit with bat bites and unprotected contact with sick people stay.",
+      "status": "Official data",
+      "numbers": [
+        {
+          "k": "Samples tested on 16 Dec",
+          "v": "36, all negative"
+        },
+        {
+          "k": "Total tested",
+          "v": "515 (7 positive)"
+        },
+        {
+          "k": "Home quarantine",
+          "v": "213"
+        },
+        {
+          "k": "Hospital isolation",
+          "v": "276"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Telangana Today",
+          "url": "https://telanganatoday.com/all-36-nipah-samples-test-negative",
+          "primary": true
+        },
+        {
+          "name": "Deccan Chronicle",
+          "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-reports-no-fresh-nipah-cases-2014698"
+        }
+      ],
+      "added": "2026-12-17"
     }
   ]
 }

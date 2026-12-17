@@ -9,24 +9,29 @@
   "dek": "From near 89 to the dollar in January to a record low near 96.90, then a rebound in November. What moved the rupee this year.",
   "seoTitle": "Rupee vs dollar 2026: record lows and the rebound",
   "importance": 4,
-  "status": "Rupee rises to 92.00 per dollar",
+  "status": "Rupee slips to 92.11 per dollar",
   "tone": "live",
-  "big": "92.00",
-  "delta": "▲ 17 paise",
+  "big": "92.11",
+  "delta": "▼ 12 paise",
   "deltaTone": "neutral",
-  "bigLabel": "Rupee per US dollar, 15 Dec close (provisional, PTI)",
-  "updated": "2026-12-16",
+  "bigLabel": "Rupee per US dollar, 16 Dec close (provisional, PTI)",
+  "updated": "2026-12-17",
   "glance": {
-    "what": "The rupee rose for a second day on 15 December to settle at 92.00 per dollar, helped by cheaper oil, foreign investor inflows and the India–US interim trade deal. It was 92.17 on Monday, which dealers called its strongest close since March.",
+    "what": "The rupee fell 12 paise to 92.11 per dollar on 16 December as oil prices and the US dollar rose and Indian shares fell. On 15 December it had closed at 91.99, its strongest in nine months, per PTI.",
     "why": "A weaker rupee makes imports like oil, electronics and foreign travel or education more expensive, and adds to inflation.",
     "next": "The rupee rose to 92.43 on 11 December and to 92.19 on 14 December, its strongest since March, helped by lower commodity prices and foreign inflows, per Business Standard. India's November trade deficit was a record $49.63 billion, which adds to dollar demand. The Fed has signalled more rises in 2027, which could strengthen the dollar."
   },
   "keyNumbers": [
     {
-      "label": "Rupee per $, 14 Dec",
-      "value": "92.19",
-      "note": "close (Business Standard)",
+      "label": "Rupee per $, 16 Dec",
+      "value": "92.11",
+      "note": "close, provisional (PTI)",
       "hot": true
+    },
+    {
+      "label": "15 Dec close",
+      "value": "91.99",
+      "note": "strongest in nine months (PTI)"
     },
     {
       "label": "Record closing low",
@@ -1064,6 +1069,45 @@
       ],
       "differs": "PTI gives Monday's close as 92.17 (and in one early report also 92.18); our 14 December event used 92.19.",
       "added": "2026-12-16"
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "16 Dec 2026",
+      "phase": "market",
+      "title": "Rupee falls 12 paise to 92.11 per dollar as oil and the dollar rise",
+      "summary": "The rupee fell 12 paise to settle at 92.11 per US dollar (provisional) on Wednesday, per PTI (via ETV Bharat) and the Free Press Journal. It opened at 91.90. On Tuesday it had closed at 91.99, its strongest in nine months, per PTI. Dealers blamed higher oil prices, a stronger US dollar and a fall in Indian shares: the Sensex fell 922.59 points to 83,537.32. Optimism over the India–US interim trade deal and foreign investment inflows limited the fall. The dollar index rose 0.47% to 105.88. Foreign institutional investors bought shares worth ₹1,068.20 crore on Tuesday, per exchange data cited by PTI. What it means: a slightly weaker rupee makes imports such as oil and foreign travel a little dearer in rupee terms.",
+      "status": "Market data · PTI, Free Press Journal",
+      "numbers": [
+        {
+          "k": "Rupee close",
+          "v": "92.11 per $ (−12 paise)"
+        },
+        {
+          "k": "Previous close",
+          "v": "91.99"
+        },
+        {
+          "k": "Sensex",
+          "v": "83,537.32 (−922.59)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "PTI (via ETV Bharat)",
+          "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-16-2026-enn26121601260",
+          "primary": true
+        },
+        {
+          "name": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/business/rupee-slips-to-9211-against-us-dollar-costlier-crude-oil-sensex-crash-put-currency-under-pressure"
+        },
+        {
+          "name": "CNBC-TV18 (via TradingView)",
+          "url": "https://www.tradingview.com/news/cnbctv:04827ac4a094b:0/"
+        }
+      ],
+      "differs": "Tuesday's close was reported as 92.00 (provisional) on the day; PTI now gives it as 91.99.",
+      "added": "2026-12-17"
     }
   ]
 }

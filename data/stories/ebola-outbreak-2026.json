@@ -15,7 +15,7 @@
   "delta": "deaths, 13 Dec (Congo, CDC)",
   "deltaTone": "bad",
   "bigLabel": "Confirmed Ebola deaths in Congo as of 13 December (CDC), with 13,278 confirmed cases. Counts may change.",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "glance": {
     "what": "Congo's Ebola outbreak has passed 13,000 confirmed cases and 6,600 confirmed deaths (CDC, 13 December). Almost all new cases are in North Kivu and Ituri, where fighting is making the response harder. WHO has asked the UN Security Council for a truce of at least six months; the UN peacekeeping mission's mandate ends on 20 December.",
     "why": "Ebola spreads through contact with an infected person's body fluids and often kills. This strain has no approved vaccine or treatment. Fighting by armed groups in eastern Congo is hampering health workers, and travellers have carried the virus to other countries, which has led to airport screening and travel rules.",
@@ -693,6 +693,32 @@
         }
       ],
       "added": "2026-12-12"
+    },
+    {
+      "date": "2026-12-11",
+      "dateLabel": "11 Dec 2026",
+      "phase": "world",
+      "title": "Fighting reaches an MSF health post in Ituri as attacks hamper the Ebola response",
+      "summary": "Fighting between armed groups reached the grounds of a Doctors Without Borders (MSF) health post in the Plaine Savo displacement camp in Ituri province on 11 December. Explosive weapons damaged the pharmacy and a vaccination room, and patients and staff fled. MSF said two patients died because they could not be moved for treatment. MSF said at least 18 people had been killed and 30 injured in clashes in and around the site over the previous four days. On 12 December clashes near Drodro forced MSF to suspend work there for a while. MSF said the violence obstructs Ebola response teams. MSF did not name the armed groups. \"Every time our movements are obstructed, more lives are put at risk,\" said Frédéric Lai Manantsoa, MSF's head of mission in Ituri. WHO chief Tedros said: \"We know how to stop Ebola, but we cannot stop it in places we cannot reach due to violence,\" per ABC News.",
+      "status": "Confirmed · MSF",
+      "numbers": [
+        {
+          "k": "Killed near site (4 days)",
+          "v": "at least 18"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Doctors Without Borders (MSF)",
+          "url": "https://doctorswithoutborders.org/latest/msf-health-post-attacked-ituri-province-dr-congo",
+          "primary": true
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/Health/doctors-borders-health-post-attacked-drc-amid-ebola/story?id=138936778"
+        }
+      ],
+      "added": "2026-12-17"
     },
     {
       "date": "2026-12-13",

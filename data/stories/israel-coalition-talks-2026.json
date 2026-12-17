@@ -49,7 +49,13 @@
     }
   ],
   "forYou": "Who governs Israel affects the course of the war with Iran, and so oil prices, fuel costs and flights over West Asia, including for Indian travellers and workers in the Gulf.",
-  "upcoming": [],
+  "upcoming": [
+    {
+      "date": "2026-12-22",
+      "label": "22 Dec (reported)",
+      "text": "Eisenkot's first meeting with Trump, probably 22 December per the Jerusalem Post; not confirmed"
+    }
+  ],
   "next": "Eisenkot's first meeting with Trump at Mar-a-Lago, reported for the week after the G20 in Doral; appointment of the 7 October inquiry's members; whether Ra'am gets a formal coalition role.",
   "links": [
     "west-asia-oil",

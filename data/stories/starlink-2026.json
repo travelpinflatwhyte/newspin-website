@@ -21,16 +21,16 @@
   "dek": "SpaceX won US approval for up to a million data-centre satellites, while Starlink still waits to launch in India and faces disputes in Ukraine and South Africa.",
   "seoTitle": "Starlink 2026: million satellites, India launch",
   "importance": 4,
-  "status": "Says it meets India's security rules",
+  "status": "Seeks two-year trial spectrum in India while it waits for final approval",
   "tone": "hot",
   "big": "1 million",
   "delta": "approved 25 Nov",
   "deltaTone": "neutral",
   "bigLabel": "Data-centre satellites the FCC has allowed SpaceX to launch, by 2040",
-  "updated": "2026-12-04",
-  "heroTitle": "Starlink says it has met all of India's security conditions",
-  "heroDek": "It says it can launch only after final approvals and spectrum; no price or date is set. Separately, it plans to bring down about 1,000 satellites under a stricter safety rule.",
-  "heroAsOf": "2026-12-04",
+  "updated": "2026-12-17",
+  "heroTitle": "Starlink asks India for two years of trial spectrum",
+  "heroDek": "Reports differ on whether it is a limited service trial or only for testing India-made terminals. Indian customers still cannot sign up.",
+  "heroAsOf": "2026-12-17",
   "glance": {
     "what": "Starlink is SpaceX's satellite internet service, with over 11,100 satellites in low Earth orbit and 13.6 million home subscribers. On 25 November the US Federal Communications Commission (FCC) approved a separate SpaceX plan for up to 1,000,000 satellites that would work as data centres for AI in orbit. In India, Starlink got its licence in June 2025 but has not launched.",
     "why": "Starlink can bring internet to villages and remote areas that cables and towers do not reach. A million more satellites would crowd orbit; astronomers say they would spoil the night sky and telescope images. In Ukraine, the army relies on the service for drones and communications.",
@@ -822,6 +822,37 @@
         }
       ],
       "added": "2026-12-04"
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "15 Dec 2026",
+      "phase": "world",
+      "title": "Starlink asks India for two years of trial spectrum, reports say",
+      "summary": "Starlink has applied to India's Department of Telecommunications for spectrum for two years, CNBC Awaaz and ET Now reported, per Business Upturn. The spectrum cannot be used for paid service. ET Now, citing government sources, said tests could cover up to 5% of connections. PTI reported that the request is to test terminals Starlink plans to make in India, not to trial the service, per Inc42. The government has not commented. Commercial spectrum still needs Cabinet approval. What it means: this is not a launch. Indian customers still cannot sign up.",
+      "status": "Reported",
+      "numbers": [
+        {
+          "k": "Trial period sought",
+          "v": "2 years"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Upturn",
+          "url": "https://businessupturn.com/technology/starlink-seeks-two-year-satellite-broadband-trial-in-india-reports-say/",
+          "primary": true
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/starlink-seeks-spectrum-to-test-india-made-equipment-report"
+        },
+        {
+          "name": "Communications Today (citing NDTV Profit)",
+          "url": "https://www.communicationstoday.co.in/starlink-seeks-two-year-spectrum-approval-for-satellite-broadband-trials-in-india/"
+        }
+      ],
+      "differs": "CNBC Awaaz, ET Now and NDTV Profit describe a limited service trial of up to 5% of connections. PTI says it is only for testing India-made terminals, and Inc42 says PTI contradicted the 5% figure.",
+      "added": "2026-12-17"
     }
   ]
 }

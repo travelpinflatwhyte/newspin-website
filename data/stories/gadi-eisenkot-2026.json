@@ -54,7 +54,13 @@
   "west-asia-oil"
  ],
  "next": "A first meeting with Trump at Mar-a-Lago, reportedly the week after the G20 in Doral; appointment of the 7 October inquiry; Ra'am's demand to join the coalition; Netanyahu's moves as opposition leader.",
- "upcoming": [],
+ "upcoming": [
+  {
+   "date": "2026-12-22",
+   "label": "22 Dec (reported)",
+   "text": "Eisenkot's first meeting with Trump, probably 22 December per the Jerusalem Post; not confirmed"
+  }
+ ],
  "events": [
   {
    "date": "2023-12-01",

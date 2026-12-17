@@ -13,7 +13,7 @@
   "dek": "Google went from Gemini 3 to three Gemini 4 models in under a year, while pushing AI into Search, Android and free video tools.",
   "seoTitle": "Google Gemini timeline 2025–2026: Gemini 3 to 4",
   "importance": 4,
-  "status": "Releases Lyria 4 music model; among nine AI firms sued by four US states",
+  "status": "Pays $1 billion to settle FTC children's privacy case; launches Gemini Titanium for cyber defenders",
   "tone": "live",
   "big": "Gemini 4",
   "delta": "Argon, Carbon, Hydrogen, Neon",
@@ -48,7 +48,7 @@
   ],
   "forYou": "Many Gemini features arrive free on Android phones and in Google apps. The most capable models usually go first to paid Google AI Ultra subscribers and developers.",
   "upcoming": [],
-  "next": "The Gemini app agent reaching more countries early next year; OpenAI models arriving in the Gemini agent for work; the AI-training opt-out reaching users; outside review of the Cohen–Lenstra proof.",
+  "next": "Search without AI features for schools and parents in the coming months; wider access to Gemini Titanium; OpenAI models arriving in the Gemini agent for work; the AI-training opt-out reaching users.",
   "links": [
     "ai-model-tracker",
     "ai-this-week"
@@ -716,6 +716,68 @@
         }
       ],
       "differs": "Fortune says the states ask the court to call high-risk AI development an 'abnormally dangerous activity'; NBC16 says 'ultrahazardous activity'. ABC News lists a further demand, that companies spend at least 10% of their computing power on safety research, which is not among the eight requests Fortune lists.",
+      "added": "2026-12-17"
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "16 Dec 2026",
+      "phase": "ai",
+      "title": "Google launches Gemini Titanium, a cybersecurity model open only to vetted defenders",
+      "summary": "Google launched Gemini Titanium, an AI model built for cybersecurity work such as finding and fixing software flaws, testing systems for weaknesses and taking apart malicious programs. It is not available to the public. Only vetted partners can use it, through a new restricted tier of Google's Fairwind Program called Fairwind Beacon: critical-infrastructure operators, allied governments and approved security testers and researchers, per SiliconANGLE and Verdict. Google says that in tests with its Chrome security team the model found 140 previously unknown flaws, and that five outside research groups given 48 hours of access reported more than 100 'zero-days' (flaws the software maker did not yet know about), now being disclosed to the makers. Access costs $6 per million input tokens and $30 per million output tokens. Google says it plans to widen access gradually. What it means: tools like this can help defenders find and patch flaws faster, which is why Google limits who gets them.",
+      "status": "Reported · SiliconANGLE, Verdict",
+      "numbers": [
+        {
+          "k": "Unknown Chrome flaws found",
+          "v": "140, per Google"
+        },
+        {
+          "k": "Price",
+          "v": "$6 / $30 per million input / output tokens"
+        }
+      ],
+      "sources": [
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/16/google-launches-gemini-titanium-cybersecurity-model-and-two-new-gemini-live-voice-models/",
+          "primary": true
+        },
+        {
+          "name": "Verdict via Yahoo Finance",
+          "url": "https://finance.yahoo.com/news/google-launches-gemini-titanium-ai-102427874.html"
+        }
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "16 Dec 2026",
+      "phase": "policy",
+      "key": true,
+      "title": "Google agrees to pay $1 billion to settle FTC claims over Gemini and children's privacy",
+      "summary": "Google agreed to pay $1 billion to settle a case brought by the US Federal Trade Commission (FTC), the consumer-protection agency. An FTC official told Reuters, as reported by Fortune, that Google opened Gemini to children under 13 without first getting their parents' permission, breaking the Children's Online Privacy Protection Act (COPPA), a 1998 law that bars collecting personal data from under-13s without a parent's consent. Fortune calls it the largest settlement under that law. Google declined to comment on the penalty, per Euronews; neither report says Google admitted wrongdoing. Under the deal, school administrators will be able to choose, in the coming months, a version of Google Search without AI Overviews or AI Mode, and parents can do the same and turn off Gemini for their children through Family Link, Google said. The FTC's consumer protection director, Christopher Mufarrige, said: \"Parents, not technology companies, get to decide when and how their children interact with powerful new technologies.\" What it means: families will not receive money (past penalties of this kind went to the US Treasury, per Fortune), but parents and schools get an off switch for Google's AI features.",
+      "status": "Reported · Fortune, Euronews",
+      "differs": "Euronews' headline gives the sum as €935 million, its conversion of the $1 billion used in its own text and by Fortune.",
+      "numbers": [
+        {
+          "k": "Settlement",
+          "v": "$1 billion"
+        },
+        {
+          "k": "Age covered by COPPA",
+          "v": "under 13"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/",
+          "primary": true
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/17/google-agrees-935-million-settlement-over-childrens-privacy-disables-search-features"
+        }
+      ],
       "added": "2026-12-17"
     }
   ],

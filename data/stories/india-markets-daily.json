@@ -9,43 +9,43 @@
   "dek": "How the Nifty 50 and Sensex opened and closed each trading day, the overnight gap, and the reasons reporters gave.",
   "seoTitle": "Sensex and Nifty today: open, close and gap, day by day",
   "importance": 4,
-  "status": "Nifty falls 0.90% as IT and bank shares slide",
+  "status": "Nifty ends almost flat as IT falls and pharma gains",
   "tone": "live",
-  "big": "25,666.70",
-  "delta": "▼ 233.90 (0.90%)",
-  "bigLabel": "Nifty 50 close on 16 Dec",
-  "updated": "2026-12-16",
+  "big": "25,660.25",
+  "delta": "▼ 6.45 (0.03%)",
+  "bigLabel": "Nifty 50 close on 17 Dec",
+  "updated": "2026-12-17",
   "market": {
     "index": "Nifty 50",
     "second": "Sensex",
     "tz": "IST, closes 3:30 pm"
   },
   "glance": {
-    "what": "The Nifty 50 closed at 25,666.70 on 16 December, down 233.90 points (0.90%), after opening lower at 25,791.15. The Sensex fell 922.59 points to 83,537.32.",
-    "why": "Reports linked the fall to a global sell-off in technology shares, inflation worries and expectations that major central banks will tighten policy. IT and bank shares fell the most; FMCG shares edged up.",
-    "next": "Markets reopen on Thursday 17 December. Watch foreign investor flows, global tech shares, oil prices and the dollar."
+    "what": "The Nifty 50 closed at 25,660.25 on 17 December, down 6.45 points (0.03%), after opening lower at 25,596.20. The Sensex rose 49.23 points to 83,586.55.",
+    "why": "Reports linked the caution to a rebound in crude oil prices and worries about global interest rates. IT shares fell for a second day; pharma and smaller-company shares rose.",
+    "next": "Markets reopen on Friday 18 December. Watch foreign investor flows, global tech shares, oil prices and the dollar."
   },
   "keyNumbers": [
     {
-      "label": "Nifty 50, 16 Dec",
-      "value": "25,666.70",
-      "note": "−233.90 (0.90%)",
+      "label": "Nifty 50, 17 Dec",
+      "value": "25,660.25",
+      "note": "−6.45 (0.03%)",
       "hot": true
     },
     {
-      "label": "Sensex, 16 Dec",
-      "value": "83,537.32",
-      "note": "−922.59 (1.09%)"
+      "label": "Sensex, 17 Dec",
+      "value": "83,586.55",
+      "note": "+49.23 (0.06%)"
     },
     {
-      "label": "Nifty open, 16 Dec",
-      "value": "25,791.15",
-      "note": "−109.45 gap down (HDFC Sky)"
+      "label": "Nifty open, 17 Dec",
+      "value": "25,596.20",
+      "note": "−70.50 gap down (India TV)"
     },
     {
-      "label": "Nifty IT, 16 Dec",
-      "value": "−2.71%",
-      "note": "weakest group (Liquide)"
+      "label": "Nifty IT, 17 Dec",
+      "value": "−2%",
+      "note": "weakest group (HDFC Sky)"
     }
   ],
   "forYou": "If you own an index fund or ETF that tracks the Nifty 50 or Sensex, its value moves roughly in step with these numbers. A gap at the open usually reflects news that broke while Indian markets were shut, such as overnight moves on Wall Street. This is information, not investment advice.",
@@ -1475,6 +1475,67 @@
         }
       ],
       "added": "2026-12-16"
+    },
+    {
+      "date": "2026-12-17",
+      "dateLabel": "17 Dec 2026",
+      "phase": "market",
+      "title": "Nifty ends almost flat at 25,660.25 as IT shares fall again and pharma rises",
+      "summary": "The Nifty opened lower on Thursday at 25,596.20, a gap down of 70.50 points from Wednesday's close, per India TV. HDFC Sky said both indices touched their lowest levels since 23 November earlier in the session, then recovered. The Nifty closed at 25,660.25, down 6.45 points (0.03%), per HDFC Sky, Business Today and Nation Press. The Sensex closed at 83,586.55, up 49.23 points (0.06%). Business Today said investors \"remained cautious amid a rebound in crude oil prices and concerns over the global interest-rate outlook\". HDFC Sky said IT shares stayed under pressure on worries that high US interest rates could cut spending by American clients; Nifty IT fell 2%, while Nifty Pharma rose 1.4%. Smaller companies did better: the Nifty Midcap 100 rose 0.39% and the Smallcap 100 0.92%, per Business Today. TCS (−2.66%) and Infosys (−2.48%) were among the biggest Nifty fallers; Trent (+2.36%) and Max Healthcare (+1.67%) among the biggest gainers, per HDFC Sky.",
+      "status": "Market data · HDFC Sky, Business Today, Nation Press, India TV",
+      "differs": "Business Today and Nation Press list TCS, Infosys and BSE among the top Nifty gainers, but HDFC Sky's share prices show all three falling (−2.66%, −2.48%, −2.24%), and Business Today's own headline says IT shares were the top losers. HDFC Sky puts Brent crude at $87.40 a barrel; Business Today says near $88. No report read gives the day's high or low.",
+      "numbers": [
+        {
+          "k": "Sensex close",
+          "v": "83,586.55 (+49.23)"
+        },
+        {
+          "k": "Nifty open",
+          "v": "25,596.20 (−70.50)"
+        },
+        {
+          "k": "Nifty IT",
+          "v": "−2%"
+        },
+        {
+          "k": "Nifty Pharma",
+          "v": "+1.4%"
+        },
+        {
+          "k": "TCS",
+          "v": "−2.66%"
+        },
+        {
+          "k": "Trent",
+          "v": "+2.36%"
+        }
+      ],
+      "session": {
+        "prev": 25666.7,
+        "open": 25596.2,
+        "close": 25660.25
+      },
+      "sources": [
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/market-close-report-today-december-17-2026-nifty-sensex-flatline-on-crude-fed",
+          "primary": true
+        },
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/stocks/story/closing-bell-sensex-rises-49-points-nifty-ends-at-25660-it-shares-top-losers-574074-2026-12-17"
+        },
+        {
+          "name": "Nation Press",
+          "url": "https://www.nationpress.com/business/sensex-gains-49-nifty-ends-below-25700"
+        },
+        {
+          "name": "India TV",
+          "url": "https://www.indiatvnews.com/business/markets/17-december-2026-stock-market-updates-sensex-falls-129-points-nifty-below-25-600-infosys-drops-2-pc-2026-12-17-1062094"
+        }
+      ],
+      "added": "2026-12-17"
     }
-  ]
+  ],
+  "deltaTone": "neutral"
 }

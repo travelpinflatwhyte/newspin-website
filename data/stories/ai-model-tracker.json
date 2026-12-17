@@ -12,7 +12,7 @@
   "importance": 4,
   "status": "Updated with each release",
   "tone": "live",
-  "big": "51",
+  "big": "52",
   "delta": "releases tracked",
   "bigLabel": "Major model launches from the leading AI companies since January 2025",
   "updated": "2026-12-17",
@@ -35,8 +35,8 @@
     },
     {
       "label": "Google latest",
-      "value": "Gemini 4 Neon",
-      "note": "Nov 2026"
+      "value": "Gemini Titanium",
+      "note": "Dec 2026, vetted partners only"
     },
     {
       "label": "Meta latest",
@@ -1262,6 +1262,36 @@
         {
           "name": "OpenTools",
           "url": "https://opentools.ai/news/google-lyria-4-music-model-flow-music-gemini-api-price-features"
+        }
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "16 Dec 2026",
+      "phase": "ai",
+      "title": "Google launches Gemini Titanium, a cybersecurity model open only to vetted defenders",
+      "summary": "Google launched Gemini Titanium, an AI model built for cybersecurity work such as finding and fixing software flaws, testing systems for weaknesses and taking apart malicious programs. It is not available to the public. Only vetted partners can use it, through a new restricted tier of Google's Fairwind Program called Fairwind Beacon: critical-infrastructure operators, allied governments and approved security testers and researchers, per SiliconANGLE and Verdict. Google says that in tests with its Chrome security team the model found 140 previously unknown flaws, and that five outside research groups given 48 hours of access reported more than 100 'zero-days' (flaws the software maker did not yet know about), now being disclosed to the makers. Access costs $6 per million input tokens and $30 per million output tokens. Google says it plans to widen access gradually. What it means: tools like this can help defenders find and patch flaws faster, which is why Google limits who gets them.",
+      "status": "Reported · SiliconANGLE, Verdict",
+      "numbers": [
+        {
+          "k": "Unknown Chrome flaws found",
+          "v": "140, per Google"
+        },
+        {
+          "k": "Price",
+          "v": "$6 / $30 per million input / output tokens"
+        }
+      ],
+      "sources": [
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/16/google-launches-gemini-titanium-cybersecurity-model-and-two-new-gemini-live-voice-models/",
+          "primary": true
+        },
+        {
+          "name": "Verdict via Yahoo Finance",
+          "url": "https://finance.yahoo.com/news/google-launches-gemini-titanium-ai-102427874.html"
         }
       ],
       "added": "2026-12-17"

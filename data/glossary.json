@@ -366,6 +366,17 @@
     {
       "term": "provisional application",
       "def": "Letting parts of an international agreement start working before every country or parliament has finished approving it."
+    },
+    {
+      "term": "STAR Market",
+      "def": "A section of the Shanghai Stock Exchange for technology companies, often compared to America's Nasdaq."
+    },
+    {
+      "term": "quantitative hedge fund",
+      "also": [
+        "quant fund"
+      ],
+      "def": "An investment fund that uses computer models and data, rather than human judgment, to decide what to buy and sell."
     }
   ]
 }

@@ -25,7 +25,7 @@ Most of these people also appear in a company timeline (openai-2026, anthropic-2
 - [x] Demis Hassabis (demis-hassabis-2026, 2026-12-13)
 - [x] Lisa Su (lisa-su-2026, 2026-12-14)
 - [x] Masayoshi Son (masayoshi-son-2026, 2026-12-16)
-- [ ] Liang Wenfeng
+- [x] Liang Wenfeng (liang-wenfeng-2026, 2026-12-17)
 
 ## Then: world and business leaders
 - [ ] Narendra Modi

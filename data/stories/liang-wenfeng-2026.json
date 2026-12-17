@@ -1,0 +1,460 @@
+{
+ "slug": "liang-wenfeng-2026",
+ "short": "Liang Wenfeng",
+ "category": "People",
+ "regions": [
+  "World"
+ ],
+ "people": [
+  "Liang Wenfeng"
+ ],
+ "companies": [
+  "DeepSeek"
+ ],
+ "title": "Liang Wenfeng in 2026: DeepSeek's founder raises billions and weighs a $250 billion listing",
+ "dek": "The founder of China's DeepSeek took outside money for the first time, became the richest AI model founder by Bloomberg's count and weighs a share listing.",
+ "seoTitle": "Liang Wenfeng in 2026: timeline",
+ "importance": 3,
+ "status": "Founder and CEO of DeepSeek · listing at about $250bn under consideration (Reuters, 10 Dec)",
+ "tone": "quiet",
+ "big": "≈ $55bn",
+ "delta": "▲ from $16.7bn earlier in 2026",
+ "deltaTone": "neutral",
+ "bigLabel": "Liang's net worth, Bloomberg Billionaires Index estimate (November 2026)",
+ "updated": "2026-12-17",
+ "glance": {
+  "what": "Liang Wenfeng, born in 1985, co-founded the computer-driven investment fund High-Flyer and in 2023 launched DeepSeek, the Chinese AI company he runs. In 2026 DeepSeek took outside money for the first time, with Liang its biggest investor, and his estimated wealth rose to about $55 billion.",
+  "why": "DeepSeek's cheap, free-to-download models showed that Chinese labs can compete with US rivals, and it is now training and running models on Chinese chips. A listing would be one of the biggest tests of how investors value Chinese AI.",
+  "next": "Reuters reports that DeepSeek aims to file listing papers for Shanghai's STAR Market by 6 February 2027 and to list around mid-2027; neither is final. A US lawsuit by four states against DeepSeek and eight other AI companies has not been ruled on."
+ },
+ "keyNumbers": [
+  {
+   "label": "Net worth (Bloomberg estimate)",
+   "value": "≈ $55bn",
+   "note": "November 2026",
+   "hot": true
+  },
+  {
+   "label": "Stake in DeepSeek",
+   "value": "67.4%",
+   "note": "after the November round, per filings"
+  },
+  {
+   "label": "DeepSeek valuation",
+   "value": "≈ $86bn",
+   "note": "November round; Reuters says over $90bn"
+  },
+  {
+   "label": "Listing value under consideration",
+   "value": "≈ $250bn",
+   "note": "Reuters, 10 Dec; not final"
+  },
+  {
+   "label": "Own money put in, June",
+   "value": "≈ 20bn yuan",
+   "note": "about $3bn"
+  }
+ ],
+ "forYou": "DeepSeek's models are free to download and cheap to use, which has pushed down prices for AI tools around the world. Its shares are not traded yet. This is information, not investment advice.",
+ "links": [
+  "china-ai-labs",
+  "ai-model-tracker",
+  "ai-this-week",
+  "jensen-huang-2026"
+ ],
+ "next": "Possible filing for a Shanghai listing by 6 Feb 2027 and a listing around mid-2027 (Reuters, not final); the US states' lawsuit.",
+ "upcoming": [],
+ "events": [
+  {
+   "date": "1985-01-01",
+   "dateLabel": "1985",
+   "phase": "life",
+   "title": "Born in a village in Guangdong, southern China",
+   "summary": "Liang Wenfeng was born in 1985 in a village in Wuchuan, in Zhanjiang, Guangdong province. Both his parents were primary school teachers, per Wikipedia.",
+   "status": "Confirmed · Wikipedia and Bloomberg",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Wikipedia (Liang Wenfeng)",
+     "url": "https://en.wikipedia.org/wiki/Liang_Wenfeng",
+     "primary": true
+    },
+    {
+     "name": "Bloomberg Billionaires profile",
+     "url": "https://www.bloomberg.com/billionaires/profiles/wenfeng-liang/"
+    }
+   ],
+   "added": "2026-12-17"
+  },
+  {
+   "date": "2010-01-01",
+   "dateLabel": "2010",
+   "phase": "life",
+   "title": "Finishes engineering degrees at Zhejiang University",
+   "summary": "Liang studied at Zhejiang University in Hangzhou. He earned a bachelor's degree in electronic information engineering in 2007 and a master's in information and communication engineering in 2010; his master's thesis was on tracking objects with low-cost cameras.",
+   "status": "Confirmed · Wikipedia",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Wikipedia (Liang Wenfeng)",
+     "url": "https://en.wikipedia.org/wiki/Liang_Wenfeng",
+     "primary": true
+    },
+    {
+     "name": "Bloomberg Billionaires profile",
+     "url": "https://www.bloomberg.com/billionaires/profiles/wenfeng-liang/"
+    }
+   ],
+   "added": "2026-12-17"
+  },
+  {
+   "date": "2016-02-01",
+   "dateLabel": "Feb 2016",
+   "phase": "market",
+   "title": "Co-founds High-Flyer, a computer-driven investment fund",
+   "summary": "Liang and two classmates from his engineering course set up High-Flyer, a quantitative hedge fund: it uses computer models, rather than human judgment, to decide what to buy and sell. From 2021 he began buying thousands of Nvidia chips for its computing work. Those chips later helped train DeepSeek's models.",
+   "status": "Confirmed · Wikipedia",
+   "numbers": [],
+   "differs": "Wikipedia and the text of Bloomberg's profile give 2016 for High-Flyer's founding; the milestones list on the same Bloomberg profile says 2015.",
+   "sources": [
+    {
+     "name": "Wikipedia (Liang Wenfeng)",
+     "url": "https://en.wikipedia.org/wiki/Liang_Wenfeng",
+     "primary": true
+    },
+    {
+     "name": "Bloomberg Billionaires profile",
+     "url": "https://www.bloomberg.com/billionaires/profiles/wenfeng-liang/"
+    }
+   ],
+   "added": "2026-12-17",
+   "key": true
+  },
+  {
+   "date": "2023-05-01",
+   "dateLabel": "May 2023",
+   "phase": "leadership",
+   "title": "Launches DeepSeek to build advanced AI",
+   "summary": "Liang announced that High-Flyer would work on artificial general intelligence, AI that can match people at most tasks, and launched DeepSeek to do it. He is its founder and chief executive. DeepSeek's operating company in Hangzhou was registered on 17 July 2023, per AIBase, citing the business database Tianyancha.",
+   "status": "Confirmed · Wikipedia",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Wikipedia (Liang Wenfeng)",
+     "url": "https://en.wikipedia.org/wiki/Liang_Wenfeng",
+     "primary": true
+    },
+    {
+     "name": "AIBase",
+     "url": "https://news.aibase.com/flash/673527301172624673"
+    }
+   ],
+   "added": "2026-12-17",
+   "key": true
+  },
+  {
+   "date": "2025-01-20",
+   "dateLabel": "20 Jan 2025",
+   "phase": "world",
+   "title": "Joins a meeting with China's premier as DeepSeek's R1 model draws worldwide notice",
+   "summary": "Liang was invited to a meeting in Beijing hosted by Premier Li Qiang, to give views on a draft of the government's annual work report. The same month DeepSeek released its R1 reasoning model and chatbot, which matched larger US rivals at far lower cost and shook global markets.",
+   "status": "Confirmed · Wikipedia",
+   "numbers": [],
+   "link": "china-ai-labs",
+   "sources": [
+    {
+     "name": "Wikipedia (Liang Wenfeng)",
+     "url": "https://en.wikipedia.org/wiki/Liang_Wenfeng",
+     "primary": true
+    },
+    {
+     "name": "Wikipedia (DeepSeek chatbot)",
+     "url": "https://en.wikipedia.org/wiki/DeepSeek_(chatbot)"
+    }
+   ],
+   "added": "2026-12-17",
+   "key": true
+  },
+  {
+   "date": "2025-02-17",
+   "dateLabel": "17 Feb 2025",
+   "phase": "world",
+   "title": "Attends President Xi Jinping's meeting with private business leaders",
+   "summary": "Liang attended a meeting with private-sector companies hosted by Xi Jinping, China's leader, at the Great Hall of the People in Beijing.",
+   "status": "Confirmed · Wikipedia",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Wikipedia (Liang Wenfeng)",
+     "url": "https://en.wikipedia.org/wiki/Liang_Wenfeng",
+     "primary": true
+    },
+    {
+     "name": "VnExpress International",
+     "url": "https://e.vnexpress.net/news/tech/personalities/deepseek-s-liang-wenfeng-named-world-s-richest-billionaire-ai-creator-5098434.html"
+    }
+   ],
+   "added": "2026-12-17"
+  },
+  {
+   "date": "2026-04-24",
+   "dateLabel": "24 Apr 2026",
+   "phase": "leadership",
+   "title": "DeepSeek launches V4, its biggest open model",
+   "summary": "After months of delays, DeepSeek launched V4 and V4 Pro, a model with 1.6 trillion parameters (the internal settings a model learns) whose files anyone can download. More on DeepSeek's models is in the China AI labs timeline.",
+   "status": "Confirmed · DeepSeek",
+   "numbers": [],
+   "link": "china-ai-labs",
+   "sources": [
+    {
+     "name": "Wikipedia (DeepSeek chatbot)",
+     "url": "https://en.wikipedia.org/wiki/DeepSeek_(chatbot)",
+     "primary": true
+    },
+    {
+     "name": "36Kr",
+     "url": "https://eu.36kr.com/en/p/3784369980660996"
+    }
+   ],
+   "added": "2026-12-17"
+  },
+  {
+   "date": "2026-06-16",
+   "dateLabel": "16 Jun 2026",
+   "phase": "market",
+   "title": "DeepSeek takes outside money for the first time; Liang is its biggest investor",
+   "summary": "DeepSeek closed its first outside funding round, of about 50 billion yuan ($7.4 billion), with Chinese tech companies including Tencent and the battery maker CATL among the backers. Liang put in about 20 billion yuan (about $3 billion) of his own money, close to half the total, per NGlobe and The Standard. Until then DeepSeek had been paid for by High-Flyer.",
+   "status": "Reported · Reuters, SCMP",
+   "numbers": [
+    {
+     "k": "Round size",
+     "v": "≈ 50 bn yuan ($7.4 bn)"
+    },
+    {
+     "k": "Liang's own money",
+     "v": "≈ 20 bn yuan (≈ $3 bn)"
+    }
+   ],
+   "differs": "Reports give different valuations for this round: about $50 billion (The Standard, Crypto Briefing), $52–59 billion (TNW, citing Reuters), and just under $60 billion (SCMP, before the round closed).",
+   "sources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/deepseek-closes-7bn-plus-round-with-an-unusual-structure",
+     "primary": true
+    },
+    {
+     "name": "SCMP",
+     "url": "https://www.scmp.com/tech/big-tech/article/3355818/deepseek-nears-us7b-haul-first-ever-funding-round-backing-tencent-catl"
+    },
+    {
+     "name": "The Standard",
+     "url": "https://www.thestandard.com.hk/finance/article/337176/DeepSeeks-Liang-becomes-richest-AI-model-founder-with-US36b-fortune"
+    }
+   ],
+   "added": "2026-12-17",
+   "key": true
+  },
+  {
+   "date": "2026-07-14",
+   "dateLabel": "14 Jul 2026",
+   "phase": "market",
+   "title": "Bloomberg names him the richest founder of an AI model company, at $36 billion",
+   "summary": "The Bloomberg Billionaires Index put Liang's net worth at about $36 billion, more than double its earlier estimate of $16.7 billion. That placed him ahead of Anthropic's Dario Amodei and OpenAI's Greg Brockman. Most of his wealth comes from his controlling stake in DeepSeek. These are estimates based on the company's last funding round; DeepSeek's shares are not traded.",
+   "status": "Reported · Bloomberg Billionaires Index",
+   "numbers": [
+    {
+     "k": "Net worth (Bloomberg estimate)",
+     "v": "$16.7 bn → $36 bn"
+    }
+   ],
+   "differs": "Bloomberg estimated his stake at about 78% after the June round (The Standard, VnExpress); company filings cited by NGlobe show 81.65% in June.",
+   "sources": [
+    {
+     "name": "The Standard",
+     "url": "https://www.thestandard.com.hk/finance/article/337176/DeepSeeks-Liang-becomes-richest-AI-model-founder-with-US36b-fortune",
+     "primary": true
+    },
+    {
+     "name": "TechNode",
+     "url": "https://technode.com/2026/07/15/deepseek-founder-liang-wenfengs-fortune-rises-to-36-billion/"
+    },
+    {
+     "name": "VnExpress International",
+     "url": "https://e.vnexpress.net/news/tech/personalities/deepseek-s-liang-wenfeng-named-world-s-richest-billionaire-ai-creator-5098434.html"
+    }
+   ],
+   "added": "2026-12-17"
+  },
+  {
+   "date": "2026-11-23",
+   "dateLabel": "23 Nov 2026",
+   "phase": "market",
+   "title": "A second, $15 billion round lifts DeepSeek to about $86 billion and Liang to about $55 billion",
+   "summary": "DeepSeek completed the registration of a second funding round of about 100 billion yuan (about $15 billion) on 17 November, valuing it at about $86 billion. Liang's stake fell to 67.4% from 81.65% in June, per company filings. Bloomberg's index put his net worth at about $55 billion, more than triple his fortune at the start of the year.",
+   "status": "Reported · Bloomberg, company filings",
+   "numbers": [
+    {
+     "k": "Round size",
+     "v": "≈ 100 bn yuan (≈ $15 bn)"
+    },
+    {
+     "k": "Valuation",
+     "v": "≈ $86 bn"
+    },
+    {
+     "k": "Liang's stake",
+     "v": "81.65% → 67.4%"
+    },
+    {
+     "k": "Net worth (Bloomberg estimate)",
+     "v": "≈ $55 bn"
+    }
+   ],
+   "differs": "Reuters and TechFlow describe this as an October round valuing DeepSeek at more than $90 billion; NGlobe and Crypto Briefing give about $86 billion, with registration completed on 17 November.",
+   "sources": [
+    {
+     "name": "NGlobe",
+     "url": "https://nglobenews.com/en/article/china-deepseek-liang-wenfeng-55-billion-net-worth-2026-11-24",
+     "primary": true
+    },
+    {
+     "name": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/deepseek-founder-wealth-55-billion/"
+    },
+    {
+     "name": "AIBase",
+     "url": "https://news.aibase.com/flash/673527301172624673"
+    }
+   ],
+   "added": "2026-12-17",
+   "key": true
+  },
+  {
+   "date": "2026-12-01",
+   "dateLabel": "1 Dec 2026",
+   "phase": "leadership",
+   "title": "DeepSeek publishes code to run its models on Huawei chips",
+   "summary": "DeepSeek released free code for the software it uses to serve its models, tuned for Huawei's Ascend chips, per Caixin. Caixin says this helps Chinese developers rely on home-grown chips as US export controls tighten. 36Kr reports that Liang has said four Chinese chips can match one of Nvidia's GB300 chips, a gap of about two years; it does not say when he said it.",
+   "status": "Stated · DeepSeek",
+   "numbers": [],
+   "link": "china-ai-labs",
+   "sources": [
+    {
+     "name": "Caixin Global",
+     "url": "https://www.caixinglobal.com/2026-12-02/deepseek-opens-a-way-to-run-its-ai-models-on-huawei-chips-102510945.html",
+     "primary": true
+    },
+    {
+     "name": "Digital Today",
+     "url": "https://www.digitaltoday.co.kr/en/view/134207/deepseek-releases-inference-code-for-huawei-ai-chips-to-cut-reliance-on-nvidia"
+    },
+    {
+     "name": "36Kr",
+     "url": "https://eu.36kr.com/en/p/4112876825020166"
+    }
+   ],
+   "added": "2026-12-17"
+  },
+  {
+   "date": "2026-12-03",
+   "dateLabel": "3 Dec 2026",
+   "phase": "leadership",
+   "title": "DeepSeek sets safety tests that could keep its strongest models closed",
+   "summary": "DeepSeek published a voluntary risk policy. Models judged most dangerous, on risks such as cyberattacks and weapons, will not have their files released for download unless DeepSeek documents a sufficient safety margin. DeepSeek says it remains committed to releasing open models.",
+   "status": "Confirmed · DeepSeek",
+   "numbers": [],
+   "link": "china-ai-labs",
+   "sources": [
+    {
+     "name": "TechNode",
+     "url": "https://technode.com/2026/12/04/deepseek-sets-safety-conditions-for-releasing-its-most-capable-model-weights/",
+     "primary": true
+    },
+    {
+     "name": "AI Gazette via Build Wiz AI Show (4 Dec)",
+     "url": "https://luongnv.com/podcast/episodes/2026-12-04_morning-edition-friday-4-december-2026/"
+    }
+   ],
+   "added": "2026-12-17"
+  },
+  {
+   "date": "2026-12-10",
+   "dateLabel": "10 Dec 2026",
+   "phase": "market",
+   "title": "Reuters: DeepSeek weighs a Shanghai share listing at about $250 billion",
+   "summary": "DeepSeek is weighing a stock market listing that would value it at about $250 billion, Reuters reported, citing two unnamed people. It aims to file papers for Shanghai's STAR Market by 6 February and to list around mid-2027; the valuation and timing are not final. DeepSeek did not comment. At that value, Liang's 67.4% stake would be worth about $168.5 billion before any new shares are issued, per Billionaires.Africa's calculation.",
+   "status": "Reported · Reuters",
+   "numbers": [
+    {
+     "k": "Valuation sought",
+     "v": "≈ $250 bn (Reuters)"
+    },
+    {
+     "k": "Filing target",
+     "v": "by 6 Feb 2027"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Reuters (via AOL)",
+     "url": "https://www.aol.com/articles/exclusive-deepseek-weighs-250-billion-091143000.html",
+     "primary": true
+    },
+    {
+     "name": "PYMNTS",
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/deepseek-plans-to-nearly-triple-valuation-to-250-billion-in-shanghai-ipo/"
+    },
+    {
+     "name": "Billionaires.Africa",
+     "url": "https://www.billionaires.africa/2026/12/11/chinese-billionaire-liang-wenfengs-deepseek-plans-ipo-at-250-billion-valuation/"
+    }
+   ],
+   "added": "2026-12-17",
+   "key": true
+  },
+  {
+   "date": "2026-12-14",
+   "dateLabel": "14 Dec 2026",
+   "phase": "leadership",
+   "title": "DeepSeek releases a free model update that can operate a computer",
+   "summary": "DeepSeek released V4.1-Flash-1214, a free-to-download update of its cheaper model that can control a desktop computer and use several tools at once. Prices were unchanged.",
+   "status": "Confirmed · DeepSeek",
+   "numbers": [],
+   "link": "china-ai-labs",
+   "sources": [
+    {
+     "name": "VentureBeat",
+     "url": "https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control",
+     "primary": true
+    },
+    {
+     "name": "36Kr",
+     "url": "https://eu.36kr.com/en/p/4112876825020166"
+    }
+   ],
+   "added": "2026-12-17"
+  },
+  {
+   "date": "2026-12-16",
+   "dateLabel": "16 Dec 2026",
+   "phase": "law",
+   "title": "Four US states sue DeepSeek and eight other AI firms over 'high-risk' models",
+   "summary": "The attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire sued nine AI developers, including DeepSeek, in federal court. They allege the companies are building dangerous AI without enough safeguards and ask a judge to pause new high-risk models until an independent monitor finds them safe. No court has ruled.",
+   "status": "Allegation · four state attorneys general",
+   "numbers": [],
+   "link": "china-ai-labs",
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/12/16/states-sue-american-chinese-ai-companies-seeking-immediate-pause-on-development-of-high-risk-models/",
+     "primary": true
+    },
+    {
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-17/us-states-sue-ai-giants-over-high-risk-models/107509656"
+    }
+   ],
+   "added": "2026-12-17"
+  }
+ ]
+}

@@ -12,15 +12,15 @@
   "dek": "Pedro Sánchez called an early election after parliament rejected his housing plans. Polls put the conservative PP ahead, with the far-right Vox third.",
   "seoTitle": "Spain snap election 2026: timeline",
   "importance": 3,
-  "status": "Handover teams named; Vox joins the process",
+  "status": "PP–Vox talks go on after a row over 'remigration'; handover teams meet 18 Dec",
   "tone": "hot",
   "big": "184",
   "delta": "PP + Vox seats",
   "deltaTone": "neutral",
   "bigLabel": "Seats for the PP (132) and Vox (52) together after votes from abroad were added, per the provisional count reported by El Español on 4 December. 176 of 350 is a majority. Election-night figures from Reuters (99% counted) gave 187 (PP 135). The count is official only after provincial boards finish by 7 December.",
-  "updated": "2026-12-15",
+  "updated": "2026-12-18",
   "glance": {
-    "what": "Spain voted on 29 November in a general election called early by Socialist (PSOE) prime minister Pedro Sánchez, after parliament rejected his government's bills to protect renters from eviction. The conservative People's Party (PP), led by Alberto Núñez Feijóo, came first, and together with the far-right Vox it holds a majority of seats in the provisional count. Sánchez is caretaker prime minister, and on 14 December he and Feijóo set up teams to hand over power.",
+    "what": "Spain voted on 29 November in a general election called early by Socialist (PSOE) prime minister Pedro Sánchez, after parliament rejected his government's bills to protect renters from eviction. The conservative People's Party (PP), led by Alberto Núñez Feijóo, came first, and together with the far-right Vox it holds a majority of seats in the provisional count. Sánchez is caretaker prime minister, and on 14 December he and Feijóo set up teams to hand over power. On 15 December a court sentenced Jorge Fernández Díaz, a PP interior minister under Rajoy, to 12 years and 3 months over an illegal police operation; he will appeal.",
     "why": "Spain is the European Union's fourth-largest economy. Some polls project that the PP and Vox together could win a majority, which could bring Vox into national government talks for the first time. Housing costs, corruption cases around the Socialists, and migration are the main campaign issues.",
     "next": "The PP and Vox are negotiating a policy programme; the PP hopes to close it before the new parliament meets on 23 December. Feijóo said the King could consult the parties on a candidate for prime minister in the week of 28 December. A candidate needs 176 votes in the first investiture vote, or more yes than no votes 48 hours later. Vox will also sit in the handover working group."
   },
@@ -569,6 +569,64 @@
         }
       ],
       "added": "2026-12-15"
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "15 Dec 2026",
+      "phase": "law",
+      "title": "Court jails a former PP interior minister over 'Operation Kitchen'; PP–Vox talks go on",
+      "summary": "Spain's National Court (Audiencia Nacional) sentenced Jorge Fernández Díaz, interior minister under PP prime minister Mariano Rajoy, and his former security secretary of state, Francisco Martínez, to 12 years and 3 months each on 15 December, per Spain in English and Antigua News. The court found they ran 'Operation Kitchen', an illegal police operation in 2013–2015 to obtain documents held by the PP's former treasurer, Luis Bárcenas. The charges were revealing confidential information, covering up a crime and misusing public funds. Former police commissioner José Manuel Villarejo and two other senior officers got 11 years and 11 months each. Four police officials were acquitted. Fernández Díaz denied ordering or knowing about the operation, and both men said they will appeal, so the sentences are not final. The PP said it respects the ruling and will expel Fernández Díaz once it is final; Feijóo said: \"Las decisiones judiciales se acatan\" (court decisions are obeyed), per elDiario.es. The PP and Vox kept negotiating Feijóo's investiture; elDiario.es reports Vox played down the ruling. What it means: a PP corruption case is back in the news while the party tries to form a government.",
+      "status": "Confirmed · Audiencia Nacional (not final, can be appealed)",
+      "numbers": [
+        {
+          "k": "Fernández Díaz and Martínez",
+          "v": "12 years 3 months each"
+        },
+        {
+          "k": "Three police officers",
+          "v": "11 years 11 months each"
+        },
+        {
+          "k": "Acquitted",
+          "v": "4"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Spain in English",
+          "url": "https://www.spainenglish.com/2026/12/15/two-former-pp-government-officials-sentenced-to-12-years-over-spying-on-their-partys-ex-treasurer/",
+          "primary": true
+        },
+        {
+          "name": "Antigua News",
+          "url": "https://antigua.news/2026/12/15/spain-fernandez-diaz-operation-kitchen-12-year-sentence"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/pp-vox-ignoran-sentencia-cloacas-siguen-negociacion-investidura_1_13741280.html"
+        }
+      ],
+      "added": "2026-12-18"
+    },
+    {
+      "date": "2026-12-17",
+      "dateLabel": "17 Dec 2026",
+      "phase": "world",
+      "title": "PP and Vox say they are past a row over 'remigration'; handover teams to meet on 18 December",
+      "summary": "The PP and Vox clashed this week over Vox's call for 'remigración' (remigration). Vox demanded an apology from PP spokesman Borja Sémper for questioning the term, and also objected to the PP's European party working with Socialists in the European Parliament, per Qué!, citing El Periódico. Feijóo partly backed the term, saying it should mean Spaniards abroad can return, immigrants who commit crimes are expelled, and irregular immigration \"cannot create rights in Spain\". The PP's Ester Muñoz said it does not mean mass deportations. Both sides now consider the clash over, Qué! reports. elDiario.es lists foreign policy, 'national priority' and remigration among the issues still open. PP and Vox teams are due at La Moncloa on 18 December for a first in-person handover meeting with the outgoing ministers. What it means: the PP still aims for a programme deal with Vox before parliament meets on 23 December.",
+      "status": "Reported",
+      "sources": [
+        {
+          "name": "Qué!",
+          "url": "https://www.que.es/2026/12/17/investidura-feijoo-vox-remigracion-acuerdo/",
+          "primary": true
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/pp-vox-ignoran-sentencia-cloacas-siguen-negociacion-investidura_1_13741280.html"
+        }
+      ],
+      "added": "2026-12-18"
     }
   ]
 }

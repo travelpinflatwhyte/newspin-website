@@ -21,7 +21,7 @@
   "big": "15",
   "delta": "test flights",
   "bigLabel": "Starship test flights since April 2023: 10 counted as successes and 5 as failures, as of 14 November 2026",
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "glance": {
     "what": "Starship is SpaceX's giant two-stage rocket: a Super Heavy booster and the Starship spacecraft on top, both meant to be reused. On Flight 15 the spacecraft was caught by the arms of its launch tower in Texas after about 22.5 hours in space, the first time a rocket's upper stage has been recovered this way. The booster's catch was called off and it came down in the Gulf of Mexico.",
     "why": "Reusing both stages, like an aircraft, could make launches much cheaper. Starship is central to SpaceX's next-generation Starlink satellites and to NASA's plan to land astronauts on the Moon.",
@@ -106,8 +106,14 @@
     }
   ],
   "forYou": "Starship is how SpaceX plans to launch its next-generation Starlink internet satellites, which are bigger and faster than today's. If both stages can be caught and flown again quickly, the cost of getting things into space could fall sharply, which affects everything from satellite internet to Moon missions.",
-  "upcoming": [],
-  "next": "Flight 16 from Texas, no earlier than 20 December at 3:00 pm Central (2:30 am IST on 21 Dec), with an attempt to catch both stages; backup days 21 and 22 December, else early January. Flight 17's booster is in Florida for the first launch there, which Musk says is in January 2027.",
+  "upcoming": [
+    {
+      "date": "2026-12-20",
+      "label": "20 Dec",
+      "text": "Flight 16 from Texas, no earlier than 3:00 pm Central (2:30 am IST on 21 Dec), with attempts to catch both stages"
+    }
+  ],
+  "next": "Flight 16 from Texas, no earlier than 20 December at 3:00 pm Central (2:30 am IST on 21 Dec), with an attempt to catch both stages; backup days 21 and 22 December, else early January. Flight 17's booster is on the Florida launch pad for fuelling and engine tests before the first launch there, which Musk says is in January 2027.",
   "links": [
     "xai-grok-2026",
     "us-flights-ground-stop"
@@ -656,6 +662,36 @@
         }
       ],
       "added": "2026-12-16"
+    },
+    {
+      "date": "2026-12-17",
+      "dateLabel": "17 Dec 2026",
+      "phase": "tech",
+      "title": "First Florida Starship booster moves to its launch pad at Kennedy Space Center",
+      "summary": "SpaceX moved Super Heavy Booster 24, built for the first Starship launch from Florida, to Launch Complex 39A at NASA's Kennedy Space Center on Thursday 17 December and mounted it on the launch tower, per ClickOrlando and Spaceflight Now. Spaceflight Now says it is the first Starship booster to roll to a launch pad outside Texas. A first propellant loading test, to check the pad's fuelling systems, was set for Friday 18 December. The booster arrived without its 33 Raptor engines; it will go back to its hangar to have them fitted, then return to the pad for a static fire, a test firing of the engines on the ground. The upper stage is to finish testing in Texas and reach Florida in January. ClickOrlando says the first Florida launch is planned for January 2027; no date is set. Flight 16 from Texas is still targeted for no earlier than 20 December.",
+      "status": "Reported · ClickOrlando, Spaceflight Now",
+      "numbers": [
+        {
+          "k": "Fuelling test",
+          "v": "18 Dec (planned)"
+        },
+        {
+          "k": "Engines fitted",
+          "v": "0 of 33 so far"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing",
+          "primary": true
+        },
+        {
+          "name": "ClickOrlando",
+          "url": "https://www.clickorlando.com/news/local/2026/12/17/spacex-fuels-up-starship-booster-set-for-first-propellant-test-at-kennedy-space-center-friday/"
+        }
+      ],
+      "added": "2026-12-18"
     }
   ]
 }

@@ -10,14 +10,14 @@
   "seoTitle": "Nipah virus Telangana 2026: timeline",
   "importance": 3,
   "tone": "hot",
-  "status": "No new cases on 16 Dec; 7 confirmed, 5 deaths, 489 under watch",
+  "status": "No new cases on 17 Dec; 7 confirmed, 5 deaths",
   "big": "7",
   "delta": "no new cases since 13 Dec",
   "deltaTone": "neutral",
-  "bigLabel": "People who have tested positive for Nipah in Telangana, out of 515 tested, per the state bulletin of 16 December. Five confirmed patients have died. 489 contacts are under watch. Counts may change.",
-  "updated": "2026-12-17",
+  "bigLabel": "People who have tested positive for Nipah in Telangana, out of 549 tested, per the state bulletin of 17 December. Five confirmed patients have died. Counts may change.",
+  "updated": "2026-12-18",
   "glance": {
-    "what": "Telangana has reported no new Nipah cases for four days running. Seven people have tested positive out of 515 tested. 489 contacts remain in home quarantine or hospital isolation. Most toddy curbs were lifted on 15 December on expert advice.",
+    "what": "Telangana has reported no new Nipah cases for five days running. Seven people have tested positive out of 549 tested. 187 contacts remain in home quarantine; reports differ on the number in hospital isolation (261 or 281). The health minister expects the situation to be under control in about six days. Most toddy curbs were lifted on 15 December on expert advice.",
     "why": "Nipah kills 40% to 75% of people it infects, per WHO, and there is no vaccine or specific treatment. It spreads from fruit bats, often through raw palm sap, and can pass between people, so tracing contacts early is how outbreaks are stopped.",
     "next": "Test results for suspected cases; whether officials confirm how the nurse was infected; when the last toddy sales curbs in Metpally and Raikal mandals are lifted."
   },
@@ -29,9 +29,9 @@
       "hot": true
     },
     {
-      "label": "Under watch",
-      "value": "489",
-      "note": "213 home quarantine, 276 isolation (16 Dec)"
+      "label": "Home quarantine",
+      "value": "187",
+      "note": "17 Dec; 261–281 more in hospital isolation (reports differ)"
     },
     {
       "label": "Death rate",
@@ -601,6 +601,41 @@
         }
       ],
       "added": "2026-12-17"
+    },
+    {
+      "date": "2026-12-17",
+      "dateLabel": "17 Dec 2026",
+      "phase": "data",
+      "title": "No new Nipah cases for a fifth day; minister expects control 'in another six days'",
+      "summary": "Telangana reported no new Nipah cases and no new deaths on Thursday 17 December, per the daily state bulletin reported by Siasat and Deccan Chronicle. All 34 samples tested that day were negative. In all, 549 samples have been tested: 7 positive and 542 negative. 15 high-risk contacts finished institutional quarantine and 26 low-risk contacts finished home isolation, leaving 187 people in home quarantine. Health Minister C. Damodar Rajanarasimha said the situation was expected to come under control in another six days, per Deccan Chronicle. What it means: the number of people under watch keeps falling, but officials have not declared the outbreak over.",
+      "status": "Official data",
+      "numbers": [
+        {
+          "k": "Samples tested on 17 Dec",
+          "v": "34, all negative"
+        },
+        {
+          "k": "Total tested",
+          "v": "549 (7 positive)"
+        },
+        {
+          "k": "Home quarantine",
+          "v": "187"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Siasat",
+          "url": "https://www.siasat.com/no-fresh-nipah-cases-in-telangana-positive-cases-remain-at-7-3603506/",
+          "primary": true
+        },
+        {
+          "name": "Deccan Chronicle",
+          "url": "https://www.deccanchronicle.com/southern-states/telangana/nipah-situation-expected-to-be-under-control-in-six-days-health-minister-2015045"
+        }
+      ],
+      "differs": "Siasat gives 281 people in hospital isolation; Deccan Chronicle gives 261.",
+      "added": "2026-12-18"
     }
   ]
 }

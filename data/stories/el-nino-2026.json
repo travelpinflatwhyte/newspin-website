@@ -16,10 +16,10 @@
   "delta": "chance it lasts to March 2027",
   "deltaTone": "neutral",
   "bigLabel": "The World Meteorological Organization's forecast, 3 Dec 2026, that El Niño conditions continue through March 2027",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "glance": {
     "what": "El Niño is a natural warming of the surface of the central and eastern Pacific Ocean that shifts rain and heat around the world. The US weather agency NOAA declared one in June 2026. On 3 December the World Meteorological Organization (WMO) said it is the strongest since modern records began in 1950, and that it will almost certainly last until at least March 2027.",
-    "why": "El Niño years tend to bring drought to some regions and floods to others, and push up global temperatures. India's 2026 monsoon ended 12.6% below normal, its weakest since 2015. On 13 December Peru declared a 90-day national health emergency over dengue and Ecuador a 90-day national emergency over storm damage; in Ecuador at least 45 people have died in rain-related disasters since late August.",
+    "why": "El Niño years tend to bring drought to some regions and floods to others, and push up global temperatures. India's 2026 monsoon ended 12.6% below normal, its weakest since 2015. On 13 December Peru declared a 90-day national health emergency over dengue and Ecuador a 90-day national emergency over storm damage; in Ecuador at least 45 people have died in rain-related disasters since late August. Fifteen Pacific island nations have declared El Niño-related emergencies as water runs short (Mongabay, 16 December).",
     "next": "The WMO expects El Niño to peak in December–January and its effects to be felt well into 2027. NOAA said on 10 December it expects a peak within one to two months and weakening in spring 2027, and now gives a 1 in 4 chance that the event sets a record by its own measure. Its next monthly update is due on 14 January 2027."
   },
   "keyNumbers": [
@@ -310,6 +310,41 @@
         }
       ],
       "added": "2026-12-15"
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "16 Dec 2026",
+      "phase": "world",
+      "title": "Pacific island nations declare drought emergencies as water runs short",
+      "summary": "Fifteen Pacific island nations have declared El Niño-related emergencies, Mongabay reported on 16 December. They include the Marshall Islands (a state of disaster on 8 October), Fiji (a national state of disaster on 18 November), Tonga (from 19 November) and Samoa (2 December); Papua New Guinea and the Solomon Islands are under nationwide drought declarations. The UN says about one million people, including more than 380,000 children, are exposed to drought risk, per Mongabay. In Fiji about two-thirds of water sources are at critical levels, per government figures cited by ABC News (Australia), and 92 communities, just over 9,100 people, have no water at all. Tonga has banned drinking kava in some areas to save water, ABC reports. \"We have countries declaring emergencies as their rivers are drying up and hydro dams [are] shutting down,\" said Coral Pasisi of the Pacific Community, a regional body, per Mongabay. What it means: small island states that rely on rain for drinking water and power are among the first hit as El Niño peaks.",
+      "status": "Confirmed · national governments; figures Reported",
+      "numbers": [
+        {
+          "k": "Nations with emergency declarations",
+          "v": "15 (Mongabay)"
+        },
+        {
+          "k": "People exposed to drought risk",
+          "v": "≈ 1 million (UN)"
+        },
+        {
+          "k": "Fiji communities with no water",
+          "v": "92 (≈ 9,100 people)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/amplified-by-ocean-warming-record-el-nino-pushes-pacific-islands-into-region-wide-emergency/",
+          "primary": true
+        },
+        {
+          "name": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-13/pacific-el-nino-drought-fiji-water/107456062"
+        }
+      ],
+      "differs": "Mongabay calls Tonga's declaration a 27-day nationwide state of emergency from 19 November; ABC News describes it as a national state of disaster declared in November.",
+      "added": "2026-12-18"
     }
   ]
 }

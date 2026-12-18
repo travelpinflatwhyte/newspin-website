@@ -1942,6 +1942,36 @@
    "added": "2026-12-17"
   },
   {
+   "date": "2026-12-16",
+   "dateLabel": "16 Dec 2026",
+   "phase": "law",
+   "title": "State Department cable warned in June that at least $1.2 billion in chips reached China, CBS reports",
+   "summary": "A State Department cable from June 2026, reviewed by CBS News, warned that the Commerce Department had failed to police \"industrial-scale\" smuggling of Nvidia chips to China. It said at least $1.2 billion in smuggled chips and other hardware reached China over the previous 18 months through dozens of companies in and around Taiwan, and that officials suspected several billion dollars more. A Commerce spokesperson told CBS the department has built the toughest export enforcement record in its history. Lutnick has called claims that Commerce failed to act \"completely false and bogus\", per Newsmax. Separately, Senator Mark Warner, a Virginia Democrat, said he will look into whether other businesses linked to Century, Megaspeed's parent company, helped send chips to China illegally, Bloomberg reported, per Quartz. What it means: the questions now reach beyond Megaspeed to how well the US enforces its chip export rules.",
+   "status": "Reported · CBS News; Stated · Warner (per Bloomberg)",
+   "numbers": [
+    {
+     "k": "Smuggled to China, per cable",
+     "v": "≥ $1.2 bn over 18 months"
+    }
+   ],
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
+     "primary": true
+    },
+    {
+     "name": "Newsmax via Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/state-dept-warned-massive-nvidia-230621805.html"
+    },
+    {
+     "name": "Quartz (citing Bloomberg)",
+     "url": "https://qz.com/warner-megaspeed-century-nvidia-chip-smuggling-probe-121626"
+    }
+   ],
+   "added": "2026-12-18"
+  },
+  {
    "date": "2026-12-17",
    "dateLabel": "17 Dec 2026",
    "phase": "law",

@@ -11,27 +11,27 @@
   "importance": 4,
   "status": "Cases still rising in North Kivu and Ituri as fighting hampers the response",
   "tone": "live",
-  "big": "6,635",
-  "delta": "deaths, 13 Dec (Congo, CDC)",
+  "big": "6,710",
+  "delta": "deaths, 15 Dec (Congo, CDC)",
   "deltaTone": "bad",
-  "bigLabel": "Confirmed Ebola deaths in Congo as of 13 December (CDC), with 13,278 confirmed cases. Counts may change.",
-  "updated": "2026-12-17",
+  "bigLabel": "Confirmed Ebola deaths in Congo as of 15 December (CDC), with 13,392 confirmed cases. Counts may change.",
+  "updated": "2026-12-18",
   "glance": {
-    "what": "Congo's Ebola outbreak has passed 13,000 confirmed cases and 6,600 confirmed deaths (CDC, 13 December). Almost all new cases are in North Kivu and Ituri, where fighting is making the response harder. WHO has asked the UN Security Council for a truce of at least six months; the UN peacekeeping mission's mandate ends on 20 December.",
+    "what": "Congo's Ebola outbreak has passed 13,300 confirmed cases and 6,700 confirmed deaths (CDC, 15 December). Almost all new cases are in North Kivu and Ituri, where fighting is making the response harder. WHO has asked the UN Security Council for a truce of at least six months; the UN peacekeeping mission's mandate ends on 20 December.",
     "why": "Ebola spreads through contact with an infected person's body fluids and often kills. This strain has no approved vaccine or treatment. Fighting by armed groups in eastern Congo is hampering health workers, and travellers have carried the virus to other countries, which has led to airport screening and travel rules.",
     "next": "WHO chief Tedros has asked the UN Security Council to call for a truce of at least six months; the UN peacekeeping mission's mandate, which could include it, ends on 20 December. The US rule that air passengers sign they have not been in Congo runs to 18 December unless changed. The first 200 trial volunteers in Congo began receiving an experimental vaccine on 30 November; WHO hopes for first results in January 2027."
   },
   "keyNumbers": [
     {
-      "label": "Confirmed cases, 11 Dec",
-      "value": "13,037",
-      "note": "Congo health ministry",
+      "label": "Confirmed cases, 15 Dec",
+      "value": "13,392",
+      "note": "Congo (CDC)",
       "hot": true
     },
     {
-      "label": "Deaths, 11 Dec",
-      "value": "6,495",
-      "note": "Congo health ministry"
+      "label": "Deaths, 15 Dec",
+      "value": "6,710",
+      "note": "Congo (CDC)"
     },
     {
       "label": "Congo provinces affected",
@@ -753,6 +753,40 @@
         }
       ],
       "added": "2026-12-16"
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "15 Dec 2026",
+      "phase": "data",
+      "title": "Confirmed Ebola deaths in Congo pass 6,700; cases reach 13,392",
+      "summary": "The US Centers for Disease Control and Prevention (CDC) counts 13,392 confirmed Ebola cases and 6,710 confirmed deaths in Congo as of 15 December, in an update published on 17 December. Across all affected countries it counts 13,423 confirmed cases and 6,714 deaths. Counts may change. What it means: 114 more confirmed cases and 75 more deaths were counted in Congo in the two days since the CDC's 13 December figures.",
+      "status": "Official data",
+      "numbers": [
+        {
+          "k": "Confirmed cases in Congo, 15 Dec",
+          "v": "13,392"
+        },
+        {
+          "k": "Confirmed deaths in Congo, 15 Dec",
+          "v": "6,710"
+        },
+        {
+          "k": "Confirmed cases, all countries",
+          "v": "13,423"
+        },
+        {
+          "k": "Confirmed deaths, all countries",
+          "v": "6,714"
+        }
+      ],
+      "sources": [
+        {
+          "name": "CDC: Ebola outbreak, current situation (updated 17 Dec)",
+          "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
+          "primary": true
+        }
+      ],
+      "added": "2026-12-18"
     }
   ]
 }

@@ -19,13 +19,13 @@
  "dek": "Musk runs Tesla and SpaceX, which now owns xAI and X. His year: a record share sale, a lost OpenAI case, merger talks and new lawsuits.",
  "seoTitle": "Elon Musk in 2026: timeline",
  "importance": 4,
- "status": "EU countries back Tesla's supervised FSD; Commission decision due in January",
+ "status": "Cleared to give SpaceX shares to children's Trump Accounts early; EU decision on Tesla FSD due in January",
  "tone": "hot",
  "big": "$820bn",
  "delta": "▼ from $1.33tn peak (16 Jun)",
  "deltaTone": "neutral",
  "bigLabel": "Musk's net worth on the Bloomberg Billionaires Index, as reported on 26 Nov 2026. About $650 billion of it is SpaceX stock.",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "glance": {
   "what": "Elon Musk is chief executive of Tesla and of SpaceX, which bought his AI company xAI (and with it X, formerly Twitter) in February and listed on Nasdaq in June. The listing briefly made him the first person worth $1 trillion. Tesla and SpaceX have set up committees of independent directors to study merging the two companies.",
   "why": "His companies build rockets, satellite internet, electric cars and AI. He was the biggest known donor in the 2026 US midterm elections, and his decisions on Starlink have affected Ukraine's front line and the satellite internet market in India.",
@@ -54,7 +54,7 @@
    "note": "July to October (AP, NYT)"
   }
  ],
- "forYou": "If you own Tesla or SpaceX shares, or a fund that holds them, a merger of the two would need the backing of at least half of all Tesla shares, not just of the votes cast. US children with an active Trump Account are due two SpaceX shares under the November pledge; no date has been set.",
+ "forYou": "If you own Tesla or SpaceX shares, or a fund that holds them, a merger of the two would need the backing of at least half of all Tesla shares, not just of the votes cast. US children with an active Trump Account are due two SpaceX shares under the November pledge. A waiver lets Musk give his share early; on 16 December he said the Treasury would most likely distribute the shares the following Tuesday.",
  "links": [],
  "next": "Musk's planned OpenAI appeal; Grok lawsuits, including the New York Times copyright case; SpaceX's next Starship flight.",
  "upcoming": [
@@ -728,6 +728,36 @@
    ],
    "differs": "Benzinga gives a price of €99 a month across the bloc; Electrek attributes that figure only to Italian media.",
    "added": "2026-12-17"
+  },
+  {
+   "date": "2026-12-16",
+   "dateLabel": "16 Dec 2026",
+   "phase": "market",
+   "title": "SpaceX's underwriter waives Musk's lock-up so he can give shares to children's Trump Accounts early",
+   "summary": "SpaceX said Goldman Sachs, which helped run its June stock market listing, waived part of Musk's lock-up, the agreement that bars him from selling or giving away his SpaceX shares for 366 days after the listing. The waiver covers only shares he gives to Trump Accounts, government-backed investment accounts for US children; it does not let him sell, per StockAnalysis. It takes effect on 18 December. Musk can give one share for each eligible child born by the end of 2026 whose account is claimed by the end of 2028, per Forbes. He had said his gift would come after his lock-up ends in June 2027. Musk wrote on X: \"Looks like the U.S. Treasury will most likely distribute the shares on Tuesday.\" Forbes puts the combined SpaceX and Musk pledge at up to $20.6 billion if all 70 million accounts the Treasury says exist receive shares, at Wednesday's close of $147.21. What it means: children with a claimed Trump Account could get Musk's share about six months earlier than planned.",
+   "status": "Confirmed · SpaceX; Reported",
+   "numbers": [
+    {
+     "k": "Trump Accounts created",
+     "v": "70 million (Treasury, per Forbes)"
+    },
+    {
+     "k": "Musk's share of the gift, if all claimed",
+     "v": "≈ $10.3 bn (StockAnalysis)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Forbes",
+     "url": "https://www.forbes.com/sites/siladityaray/2026/12/17/elon-musk-cleared-to-make-potential-10-billion-spacex-stock-donation-to-trump-accounts-early/",
+     "primary": true
+    },
+    {
+     "name": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/spacex-waives-musk-lockup-trump-accounts/"
+    }
+   ],
+   "added": "2026-12-18"
   }
  ]
 }

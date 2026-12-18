@@ -9,23 +9,29 @@
   "dek": "Smog and fog delays at Delhi, a six-hour shutdown at Mumbai on 19 November, and the refund rules every flyer should know.",
   "seoTitle": "Flying in India winter 2026: fog delays, Mumbai closure",
   "importance": 3,
-  "status": "Snow shuts Srinagar runway, 16 flights cancelled, 16 Dec",
+  "status": "Dense fog at Delhi: 33 flights cancelled, 17 Dec",
   "tone": "live",
-  "big": "≈12%",
-  "delta": "IndiGo flights cancelled",
-  "bigLabel": "Share of IndiGo's scheduled flights cancelled on 14 December after a Microsoft Azure cloud outage hit its systems, per the Civil Aviation Ministry (via MediaNama, The Quint)",
-  "updated": "2026-12-17",
+  "big": "33",
+  "delta": "Delhi flights cancelled",
+  "bigLabel": "Flights cancelled at Delhi airport on the morning of 17 December because of dense fog, per Flightradar24 data cited by Business Today; more than 100 were delayed.",
+  "updated": "2026-12-18",
   "glance": {
-    "what": "Winter is the hardest season for flying in north India. Smog and fog cut visibility, and airports switch to slower low-visibility procedures. Delhi's airport used them for the first time this season on Diwali night, and close to half of its departures were delayed the next day.",
+    "what": "Winter is the hardest season for flying in north India. Smog and fog cut visibility, and airports switch to slower low-visibility procedures. On 17 December dense fog led to 33 cancellations and more than 100 delays at Delhi airport. Earlier, on 14 December, a Microsoft Azure outage forced IndiGo to cancel about 12% of its flights.",
     "why": "Delays at Delhi spread across the country because so many flights pass through it. Mumbai, India's second-busiest airport, will also stop all flights for six hours on 19 November for runway repairs after the monsoon.",
     "next": "IndiGo has extended its Riyadh and Dammam cancellations to 31 December, the same date as Air India's Saudi suspension; affected passengers can get a refund or another flight. Dense fog usually peaks in December and January."
   },
   "keyNumbers": [
     {
+      "label": "Delhi fog cancellations",
+      "value": "33",
+      "note": "17 Dec morning (Flightradar24, reported)",
+      "hot": true
+    },
+    {
       "label": "IndiGo flights cancelled",
       "value": "≈12%",
       "note": "14 Dec, Azure outage (ministry)",
-      "hot": true
+      "hot": false
     },
     {
       "label": "Mumbai closure",
@@ -439,6 +445,41 @@
         }
       ],
       "added": "2026-12-17"
+    },
+    {
+      "date": "2026-12-17",
+      "dateLabel": "17 Dec 2026",
+      "phase": "travel",
+      "title": "Dense fog at Delhi: 33 flights cancelled and well over 100 delayed",
+      "summary": "Dense fog on Thursday morning, 17 December, disrupted flights at Delhi's Indira Gandhi International Airport. 33 flights were cancelled. Delays grew through the morning: 103 by 7 am per Flightradar24 data cited by Business Today, 119 by 8 am per Flightradar24 data cited by Business Standard, and 184 departures by 11 am per Daily Jagran. Visibility at the airport was 600 metres at 8:30 am, per Daily Jagran. Business Today said no airline or airport had issued a travel advisory at the time. The weather office forecast dense fog in isolated pockets of Delhi and north India through 18 December. What it means: in fog season, check your flight status before leaving for the airport and allow extra time.",
+      "status": "Reported",
+      "numbers": [
+        {
+          "k": "Flights cancelled",
+          "v": "33"
+        },
+        {
+          "k": "Flights delayed",
+          "v": "103 (7 am) to 184 departures (11 am)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/india/story/dense-fog-disrupts-flights-trains-across-north-india-imd-issues-5-day-alert-across-delhi-up-573855-2026-12-17",
+          "primary": true
+        },
+        {
+          "name": "Daily Jagran",
+          "url": "https://www.thedailyjagran.com/india/news/delhi-weather-dense-fog-disrupts-air-rail-traffic-184-flights-delayed-33-cancelled-imd-issues-forecast-10340361"
+        },
+        {
+          "name": "NonRev Travel News (Business Standard figures)",
+          "url": "https://nonrevtravelnews.com/2026/12/17/del-seasons-first-dense-fog-cancels-33-flights-and-delays-119-at-delhi-by-8-a-m/"
+        }
+      ],
+      "differs": "Delay counts differ because they were taken at different times of the morning (7 am, 8 am, 11 am).",
+      "added": "2026-12-18"
     }
   ],
   "deltaTone": "bad"

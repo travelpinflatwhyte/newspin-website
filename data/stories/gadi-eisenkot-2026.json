@@ -13,17 +13,17 @@
  "dek": "The former army chief started his own party in 2025, came second in October's election and has now replaced Benjamin Netanyahu as prime minister.",
  "seoTitle": "Gadi Eisenkot in 2026: timeline",
  "importance": 3,
- "status": "Prime minister since 10 December; first Trump meeting expected soon",
+ "status": "Prime minister since 10 December; overhaul laws repealed; meets Trump 22 Dec",
  "tone": "hot",
  "big": "58–50",
  "delta": "Knesset confidence vote, 10 Dec",
  "deltaTone": "neutral",
  "bigLabel": "The Knesset approved Eisenkot's government by 58 votes to 50 on 10 December, and he was sworn in as prime minister the same night (Times of Israel, Axios, Al Jazeera).",
- "updated": "2026-12-16",
+ "updated": "2026-12-18",
  "glance": {
   "what": "Gadi Eisenkot is a former chief of staff of Israel's military. He left Benny Gantz's National Unity party in 2025, launched his own party, Yashar, and came second to Netanyahu's Likud in the October 2026 election. On 10 December the Knesset approved his coalition government, ending Benjamin Netanyahu's time as prime minister.",
-  "why": "Israel's prime minister shapes the wars and ceasefires in Gaza and the wider region, relations with the US and Iran, and oil and shipping routes through the Middle East. Eisenkot has said he will carry out Trump's Gaza plan; on 14 December his cabinet approved a state inquiry into the 7 October 2023 attack.",
-  "next": "Eisenkot is preparing to meet Trump in Florida, reportedly next week; no date is set. The Supreme Court president is expected to appoint the 7 October inquiry's members. Eisenkot has said he will try to widen his coalition, which depends on outside support from the Arab-led Ra'am party. Netanyahu has said he will try to return."
+  "why": "Israel's prime minister shapes the wars and ceasefires in Gaza and the wider region, relations with the US and Iran, and oil and shipping routes through the Middle East. Eisenkot has said he will carry out Trump's Gaza plan; on 14 December his cabinet approved a state inquiry into the 7 October 2023 attack. By 17 December his coalition had repealed the three main laws of Netanyahu's judicial overhaul.",
+  "next": "Eisenkot meets Trump at Mar-a-Lago on 22 December, their first face-to-face meeting. The Supreme Court president is expected to appoint the 7 October inquiry's members. Eisenkot has said he will try to widen his coalition, which depends on outside support from the Arab-led Ra'am party. Netanyahu has said he will try to return."
  },
  "keyNumbers": [
   {
@@ -53,12 +53,12 @@
   "israel-coalition-talks-2026",
   "west-asia-oil"
  ],
- "next": "A first meeting with Trump at Mar-a-Lago, reportedly the week after the G20 in Doral; appointment of the 7 October inquiry; Ra'am's demand to join the coalition; Netanyahu's moves as opposition leader.",
+ "next": "A first meeting with Trump at Mar-a-Lago on 22 December; appointment of the 7 October inquiry; Ra'am's demand to join the coalition; Netanyahu's moves as opposition leader.",
  "upcoming": [
   {
    "date": "2026-12-22",
-   "label": "22 Dec (reported)",
-   "text": "Eisenkot's first meeting with Trump, probably 22 December per the Jerusalem Post; not confirmed"
+   "label": "22 Dec",
+   "text": "Eisenkot's first meeting with Trump, at Mar-a-Lago, 4 pm Eastern time (Reuters)"
   }
  ],
  "events": [
@@ -488,6 +488,74 @@
     }
    ],
    "added": "2026-12-16"
+  },
+  {
+   "date": "2026-12-17",
+   "dateLabel": "17 Dec 2026",
+   "phase": "leadership",
+   "key": true,
+   "title": "Knesset repeals the media law, the third main law of Netanyahu's judicial overhaul to be undone",
+   "summary": "Early on 17 December the Knesset voted 58 to 42 to repeal the broadcasting law passed in July under Netanyahu's government, after hours of filibustering mostly by Likud members, per Ynetnews, The Jewish Chronicle and the Times of Israel. The law had weakened the separation between TV channel owners and their newsrooms and given the government more influence over ratings and state advertising; the High Court had frozen parts of it. It was the third such repeal. On 9 December the Knesset voted 65 to 44 to undo the law that gave politicians more say over choosing judges, per the Times of Israel, and early on 15 December it voted 59 to 40 to repeal a law that would have let the government ignore the attorney general's legal advice, per World Israel News. Communications Minister Efrat Rayten said: \"The attempt to subjugate Israel's free media has failed.\" Former communications minister Shlomo Karhi, who wrote the media law, said: \"Tonight's repeal of the reform is not the final word.\" Eisenkot's Yashar party said the repeal of the three central laws of the overhaul was complete. What it means: within a week of taking office, Eisenkot's coalition has reversed the main laws of the previous government's judicial overhaul.",
+   "status": "Confirmed · Knesset",
+   "numbers": [
+    {
+     "k": "Media law repeal",
+     "v": "58–42 (17 Dec)"
+    },
+    {
+     "k": "Judicial selection law repeal",
+     "v": "65–44 (9 Dec)"
+    },
+    {
+     "k": "Attorney general law repeal",
+     "v": "59–40 (15 Dec)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Ynetnews",
+     "url": "https://www.ynetnews.com/article/byahxhe11qe",
+     "primary": true
+    },
+    {
+     "name": "The Jewish Chronicle",
+     "url": "https://www.thejc.com/news/israel/knesset-repeals-controversial-netanyahu-era-media-regulation-law-mckzrmnz"
+    },
+    {
+     "name": "Times of Israel (9 Dec vote)",
+     "url": "https://www.timesofisrael.com/in-first-major-win-eisenkots-bloc-repeals-law-that-overhauled-judicial-appointments/"
+    },
+    {
+     "name": "World Israel News (15 Dec vote)",
+     "url": "https://worldisraelnews.com/knesset-repeals-law-limiting-attorney-generals-powers/"
+    },
+    {
+     "name": "Times of Israel live blog, 17 Dec",
+     "url": "https://www.timesofisrael.com/liveblog-december-17-2026/"
+    }
+   ],
+   "differs": "The Times of Israel describes Eitan Ginzburg, who sponsored the media law repeal, as a Yashar member; The Jewish Chronicle calls him a Beyachad member.",
+   "added": "2026-12-18"
+  },
+  {
+   "date": "2026-12-17",
+   "dateLabel": "17 Dec 2026",
+   "phase": "world",
+   "title": "Eisenkot's first meeting with Trump set for 22 December at Mar-a-Lago",
+   "summary": "Eisenkot will meet President Trump at Mar-a-Lago in Palm Beach, Florida, on Tuesday 22 December at 4 pm Eastern time, per Reuters (via Arab News), citing Eisenkot's office and a US official for the venue and time. Israel's embassy in Washington called it \"an introductory and working meeting\", per The National. It will be their first face-to-face meeting. Eisenkot's office called it \"a flash visit\" and said he will return to Israel shortly afterwards. Trump said: \"The new Prime Minister will not allow Iran to have a nuclear weapon,\" per The National, and called Eisenkot \"a great warrior\". What it means: Iran and Trump's Gaza plan are expected to top the agenda.",
+   "status": "Confirmed · Eisenkot's office",
+   "sources": [
+    {
+     "name": "Reuters (via Arab News)",
+     "url": "https://www.arabnews.com/middle-east/eisenkot-to-meet-trump-at-mar-a-lago-next-week-in-first-talks-as-israeli-pm-3016817",
+     "primary": true
+    },
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/news/us/2026/12/17/trump-to-host-israeli-prime-minister-gadi-eisenkot-in-florida-next-week/"
+    }
+   ],
+   "added": "2026-12-18"
   }
  ]
 }

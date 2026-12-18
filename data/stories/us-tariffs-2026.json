@@ -21,11 +21,11 @@
  "delta": "proposed for India",
  "deltaTone": "neutral",
  "bigLabel": "Highest proposed US tariff on Indian goods under the 25 Nov plan (now 10%)",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "glance": {
   "what": "The US has rebuilt its tariffs under new laws after a court struck down the earlier ones. At the G20 in Miami, Trump signed a deal with Vietnam and concluded talks with India. US trade chief Greer said a short extension of the US–China truce, which ends on 10 January, is likely; no extension had been announced after the Trump–Xi dinner on 15 December.",
   "why": "Tariffs are taxes paid by US importers on foreign goods. Higher rates make exports such as Indian textiles, gems and engineering goods dearer in the US, and can raise prices for US shoppers.",
-  "next": "Trump and Xi Jinping meet on 15 December to discuss extending the US–China truce, which ends on 10 January. Comments on the new tariff proposal are due by 5 January 2027 and hearings begin on 25 January. USTR Jamieson Greer said none of the new tariffs is likely to take effect for at least a couple of months. An appeal over the temporary 10% tariff is still pending."
+  "next": "The US–China truce ends on 10 January unless extended. Trump has threatened to double tariffs on Canadian vehicles and parts to 50% on 1 January; his ambassador says that could be delayed if talks progress. Comments on the new tariff proposal are due by 5 January 2027 and hearings begin on 25 January. USTR Jamieson Greer said none of the new tariffs is likely to take effect for at least a couple of months. An appeal over the temporary 10% tariff is still pending."
  },
  "keyNumbers": [
   {
@@ -53,6 +53,11 @@
  "forYou": "If you work for an exporter or own shares in export-heavy companies, the final US rate matters more than the proposal. Nothing proposed on 25 November applies yet, and rates can change after hearings or trade deals.",
  "upcoming": [
   {
+   "date": "2027-01-01",
+   "label": "1 Jan",
+   "text": "Threatened rise in US tariffs on Canadian cars, trucks and parts to 50%, unless delayed (no order signed yet)"
+  },
+  {
    "date": "2027-01-05",
    "label": "5 Jan",
    "text": "Deadline for comments on the proposed tariffs"
@@ -78,7 +83,7 @@
    "text": "USTR hearings on the proposed tariffs begin"
   }
  ],
- "next": "Whether the US and China announce an extension of the truce that ends 10 January, and for how long; public comments by 5 January, hearings from 25 January, and the appeal over the temporary tariff.",
+ "next": "Whether the US and China announce an extension of the truce that ends 10 January; whether Trump goes ahead with 50% tariffs on Canadian vehicles on 1 January; public comments by 5 January, hearings from 25 January, and the appeal over the temporary tariff.",
  "links": [
   "india-us-trade-deal",
   "us-markets-daily",
@@ -662,6 +667,36 @@
     }
    ],
    "added": "2026-12-17"
+  },
+  {
+   "date": "2026-12-17",
+   "dateLabel": "17 Dec 2026",
+   "phase": "trade",
+   "title": "US ambassador says Trump could delay the threatened 1 January rise in Canada auto tariffs if talks progress",
+   "summary": "US Ambassador to Canada Pete Hoekstra said Trump could put off his threatened doubling of tariffs on Canadian cars, trucks and auto parts to 50% on 1 January if the two sides make \"progress\" in trade talks, per The Canadian Press (via Global News). He also said Canada should take the threat \"very, very seriously\" and, per Money.ca, that there is a \"high probability\" the higher tariffs start on 1 January or shortly after. The current rate is 25%. Trump announced the rise on social media in August after talks broke down; he has not yet signed an order to put it in place, per The Canadian Press. Prime Minister Mark Carney did not hold a one-to-one meeting with Trump at the G20 near Miami, but the two sides' trade negotiators met on 15 December; Carney said Canada is \"not going to sign a bad deal\", per Money.ca. What it means: unless a deal or a delay comes first, Canadian-made vehicles and parts could cost US buyers more from the new year.",
+   "status": "Stated · US ambassador",
+   "numbers": [
+    {
+     "k": "Canada auto tariff now",
+     "v": "25%"
+    },
+    {
+     "k": "Threatened from 1 Jan",
+     "v": "50%"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Canadian Press (via Global News)",
+     "url": "https://globalnews.ca/news/12196470/trump-jan-1-tariff-hike-hoekstra",
+     "primary": true
+    },
+    {
+     "name": "Money.ca",
+     "url": "https://money.ca/news/economy/trump-canada-auto-tariffs-jan-1-trade-deal"
+    }
+   ],
+   "added": "2026-12-18"
   }
  ]
 }

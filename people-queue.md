@@ -28,7 +28,7 @@ Most of these people also appear in a company timeline (openai-2026, anthropic-2
 - [x] Liang Wenfeng (liang-wenfeng-2026, 2026-12-17)
 
 ## Then: world and business leaders
-- [ ] Narendra Modi
+- [x] Narendra Modi (narendra-modi-2026, 2026-12-18)
 - [ ] Donald Trump
 - [ ] Xi Jinping
 - [ ] Vladimir Putin

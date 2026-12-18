@@ -9,22 +9,22 @@
   "dek": "From a clean October day to Diwali smog, Stage III curbs and their lifting. How Delhi's air turned this season, and what the rules mean for you.",
   "seoTitle": "Delhi AQI and GRAP 2026: winter pollution timeline",
   "importance": 4,
-  "status": "'Poor' at 287 on 16 Dec; 'very poor' forecast for 17 Dec",
+  "status": "'Very poor' at 322 on 17 Dec; 'poor' forecast for 18–20 Dec",
   "tone": "hot",
-  "big": "287",
-  "delta": "▲ from 210",
-  "bigLabel": "Delhi's 24-hour average AQI at 4 pm on 16 Dec (via PTI), in the 'poor' band; 27 of 58 stations were 'very poor'. The official forecast expects 'very poor' air on 17 Dec.",
-  "updated": "2026-12-17",
+  "big": "322",
+  "delta": "▲ from 287",
+  "bigLabel": "Delhi's 24-hour average AQI on 17 Dec (via PTI), in the 'very poor' band; 2 of 59 stations were 'severe'. The official forecast expects 'poor' air from 18 to 20 Dec.",
+  "updated": "2026-12-18",
   "glance": {
-    "what": "Delhi's daily AQI rose to 287 on 16 December, up from 210 a day earlier and near the top of the 'poor' band; 27 of 58 stations recorded 'very poor' air. The official early-warning system forecasts 'very poor' air on 17 December, then 'poor'. The city had its coldest morning of the season at 5.2°C. GRAP curbs were unchanged.",
+    "what": "Delhi's daily AQI rose to 322 on 17 December, the first 'very poor' day since 6 December, up from 287 a day earlier. Two stations, Rohini and Sonia Vihar, were 'severe' at 403. Dense fog covered the city in the morning. GRAP curbs were unchanged.",
     "why": "Air in the 'very poor' and 'severe' bands harms everyone's lungs, especially children, older people and anyone with asthma or heart disease. Each GRAP stage adds limits on construction, vehicles and burning.",
-    "next": "The official forecast expects 'very poor' air on 17 December, then 'poor' on 18–19 December and for several days after; whether GRAP curbs are tightened; the fog season."
+    "next": "The official early-warning system forecasts 'poor' air from 18 to 20 December, then between 'poor' and 'very poor' for the six days after; whether GRAP curbs are tightened; the fog season."
   },
   "keyNumbers": [
     {
-      "label": "Daily AQI, 16 Dec",
-      "value": "287",
-      "note": "poor; 210 on 15 Dec",
+      "label": "Daily AQI, 17 Dec",
+      "value": "322",
+      "note": "very poor; 287 on 16 Dec",
       "hot": true
     },
     {
@@ -51,7 +51,7 @@
       "text": "Entry curbs on non-BS-VI outside vehicles end"
     }
   ],
-  "next": "The official forecast expects 'very poor' air on 17 December, then 'poor' on 18–19 December; whether GRAP curbs are tightened; the fog season.",
+  "next": "The official forecast expects 'poor' air from 18 to 20 December, then 'poor' to 'very poor'; whether GRAP curbs are tightened; the fog season.",
   "links": [
     "west-asia-oil"
   ],
@@ -1445,6 +1445,44 @@
         }
       ],
       "added": "2026-12-17"
+    },
+    {
+      "date": "2026-12-17",
+      "dateLabel": "17 Dec 2026",
+      "phase": "data",
+      "title": "Delhi's air turns 'very poor' at a daily AQI of 322; two stations 'severe'",
+      "summary": "Delhi's 24-hour average AQI was 322 on Thursday 17 December, in the 'very poor' band (301–400), up from 287 on Wednesday, per PTI. It was the first 'very poor' day since 6 December, when the AQI was 344. Of 59 reporting stations, 2 were 'severe', 39 'very poor' and 18 'poor'. Rohini and Sonia Vihar had the highest readings, 403 each. Dense fog covered the city in the morning. The official early-warning system forecasts 'poor' air from 18 to 20 December, then 'poor' to 'very poor' for the six days after. No change to the GRAP curbs was reported. What it means: people with breathing or heart problems, children and older people should limit time outdoors.",
+      "status": "Official data",
+      "numbers": [
+        {
+          "k": "Daily AQI, 17 Dec",
+          "v": "322 (very poor)"
+        },
+        {
+          "k": "Previous day",
+          "v": "287"
+        },
+        {
+          "k": "Stations 'severe'",
+          "v": "2 of 59 (Rohini, Sonia Vihar: 403)"
+        },
+        {
+          "k": "Stations 'very poor'",
+          "v": "39 of 59"
+        }
+      ],
+      "sources": [
+        {
+          "name": "PTI (via ThePrint)",
+          "url": "https://theprint.in/india/delhis-aqi-enters-very-poor-category-at-322-2-stations-record-severe-air-quality/3129502/",
+          "primary": true
+        },
+        {
+          "name": "Kashmir Observer",
+          "url": "https://kashmirobserver.net/2026/12/17/delhis-aqi-enters-very-poor-category-at-322/"
+        }
+      ],
+      "added": "2026-12-18"
     }
   ],
   "deltaTone": "bad"

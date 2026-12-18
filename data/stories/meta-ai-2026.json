@@ -16,7 +16,7 @@
  "dek": "After Llama 4 disappointed, Meta spent billions on a new superintelligence lab, dropped the Llama name and shipped the Muse models.",
  "seoTitle": "Meta AI timeline 2025–2026: Llama 4 to Muse",
  "importance": 3,
- "status": "Florida subpoenas Meta over its Muse agent; four states sue over high-risk AI",
+ "status": "Releases Muse Video 2 and Muse Image 2; Florida subpoenas Meta over its Muse agent",
  "tone": "live",
  "big": "6",
  "delta": "releases in 6 months",
@@ -587,7 +587,37 @@
    ],
    "differs": "Fortune says the states ask the court to call high-risk AI development an 'abnormally dangerous activity'; NBC16 says 'ultrahazardous activity'. ABC News lists a further demand, that companies spend at least 10% of their computing power on safety research, which is not among the eight requests Fortune lists.",
    "added": "2026-12-17"
+  },
+  {
+   "date": "2026-12-16",
+   "dateLabel": "16 Dec 2026",
+   "phase": "ai",
+   "title": "Meta releases Muse Video 2, which makes 30-second clips with sound, and Muse Image 2",
+   "summary": "Meta released Muse Video 2 and Muse Image 2, which it calls its most capable models for making and editing video and images. Muse Video 2 makes clips of up to 30 seconds with sound that matches the action on screen. Users can extend a clip, or give a picture or video as a reference to keep characters and style the same. TestingCatalog reports clips come in 720p. The models are rolling out in the Muse app and Meta AI, with features in Instagram, WhatsApp, Messenger and Edits, and for developers through the Meta Model API. Meta says what they make carries Content Seal, an invisible watermark that labels it as AI-made when shared. What it means: people using Meta's apps can make short AI videos with sound, and the watermark is meant to show others they are AI-made.",
+   "status": "Confirmed · Meta",
+   "numbers": [
+    {
+     "k": "Longest clip",
+     "v": "30 seconds"
+    },
+    {
+     "k": "Video quality",
+     "v": "720p (TestingCatalog)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Meta",
+     "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+     "primary": true
+    },
+    {
+     "name": "TestingCatalog",
+     "url": "https://www.testingcatalog.com/meta-releases-muse-image-2-and-muse-video-2-on-muse-and-apis/"
+    }
+   ],
+   "added": "2026-12-18"
   }
  ],
- "updated": "2026-12-17"
+ "updated": "2026-12-18"
 }

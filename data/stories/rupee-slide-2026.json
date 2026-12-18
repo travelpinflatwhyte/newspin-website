@@ -9,22 +9,22 @@
   "dek": "From near 89 to the dollar in January to a record low near 96.90, then a rebound in November. What moved the rupee this year.",
   "seoTitle": "Rupee vs dollar 2026: record lows and the rebound",
   "importance": 4,
-  "status": "Rupee slips to 92.11 per dollar",
+  "status": "Rupee slips to 92.28 per dollar as oil rises",
   "tone": "live",
-  "big": "92.11",
-  "delta": "▼ 12 paise",
+  "big": "92.28",
+  "delta": "▼ 15 paise",
   "deltaTone": "neutral",
-  "bigLabel": "Rupee per US dollar, 16 Dec close (provisional, PTI)",
-  "updated": "2026-12-17",
+  "bigLabel": "Rupee per US dollar, 17 Dec close (provisional, PTI)",
+  "updated": "2026-12-18",
   "glance": {
-    "what": "The rupee fell 12 paise to 92.11 per dollar on 16 December as oil prices and the US dollar rose and Indian shares fell. On 15 December it had closed at 91.99, its strongest in nine months, per PTI.",
+    "what": "The rupee fell 15 paise to 92.28 per dollar on 17 December, its second daily fall, as Brent crude rose to about $87.57 a barrel after reports of explosions involving oil tankers in the Strait of Hormuz. On 15 December it had closed at 91.99, its strongest in nine months, per PTI.",
     "why": "A weaker rupee makes imports like oil, electronics and foreign travel or education more expensive, and adds to inflation.",
     "next": "The rupee rose to 92.43 on 11 December and to 92.19 on 14 December, its strongest since March, helped by lower commodity prices and foreign inflows, per Business Standard. India's November trade deficit was a record $49.63 billion, which adds to dollar demand. The Fed has signalled more rises in 2027, which could strengthen the dollar."
   },
   "keyNumbers": [
     {
-      "label": "Rupee per $, 16 Dec",
-      "value": "92.11",
+      "label": "Rupee per $, 17 Dec",
+      "value": "92.28",
       "note": "close, provisional (PTI)",
       "hot": true
     },
@@ -1108,6 +1108,41 @@
       ],
       "differs": "Tuesday's close was reported as 92.00 (provisional) on the day; PTI now gives it as 91.99.",
       "added": "2026-12-17"
+    },
+    {
+      "date": "2026-12-17",
+      "dateLabel": "17 Dec 2026",
+      "phase": "market",
+      "title": "Rupee falls 15 paise to 92.28 per dollar as oil prices jump",
+      "summary": "The rupee fell 15 paise to settle at 92.28 per US dollar (provisional) on Thursday 17 December, per PTI. It opened at 92.30. Dealers blamed a rise in oil prices and a firm US dollar. Brent crude futures were up 1.61% at $87.57 a barrel, after reports of explosions involving oil tankers in the Strait of Hormuz. Foreign investor buying and optimism over India's trade deals with the US and the EU limited the fall. Foreign institutional investors bought shares worth ₹1,984.41 crore on Wednesday, per exchange data cited by PTI. What it means: a weaker rupee makes imports such as oil and foreign travel slightly dearer in rupee terms.",
+      "status": "Market data · PTI",
+      "numbers": [
+        {
+          "k": "Rupee close",
+          "v": "92.28 per $ (provisional, −15 paise)"
+        },
+        {
+          "k": "Opening",
+          "v": "92.30"
+        },
+        {
+          "k": "Brent crude",
+          "v": "$87.57 (+1.61%)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "PTI (via ThePrint)",
+          "url": "https://theprint.in/economy/rupee-settles-15-paise-lower-at-92-28-against-us-dollar/3129387/",
+          "primary": true
+        },
+        {
+          "name": "PTI (via The Pioneer)",
+          "url": "https://dailypioneer.com/business/rupee-settles-15-paise-lower-at-9228-against-us-dollar"
+        }
+      ],
+      "differs": "A 15-paise fall to 92.28 implies a 16 December close of about 92.13; the provisional figure reported on the day was 92.11.",
+      "added": "2026-12-18"
     }
   ]
 }

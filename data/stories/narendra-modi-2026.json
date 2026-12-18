@@ -1,0 +1,561 @@
+{
+  "slug": "narendra-modi-2026",
+  "short": "Narendra Modi",
+  "category": "People",
+  "regions": [
+    "India",
+    "World"
+  ],
+  "people": [
+    "Narendra Modi"
+  ],
+  "companies": [],
+  "title": "Narendra Modi in 2026: a Bengal win, a tenure record and three trade deals in a week",
+  "dek": "India's Prime Minister became the longest-serving elected PM, won West Bengal and closed trade deals with Canada, the US and the EU in December.",
+  "seoTitle": "Narendra Modi in 2026: timeline",
+  "importance": 3,
+  "status": "Prime Minister since May 2014; third term since June 2024",
+  "tone": "quiet",
+  "big": "4,399 days",
+  "delta": "longest-serving elected PM (10 Jun)",
+  "deltaTone": "neutral",
+  "bigLabel": "Modi's unbroken time in office on 10 June 2026, one day past Nehru's elected tenure",
+  "updated": "2026-12-18",
+  "glance": {
+    "what": "Narendra Modi has been India's Prime Minister since May 2014 and began a third term in June 2024, governing with allies after his BJP lost its own majority. In 2026 his party won West Bengal for the first time, he passed Nehru's elected tenure, and in December India concluded or signed trade deals with Canada, the US and the EU.",
+    "why": "Modi's decisions shape tariffs, fuel prices, Parliament's size and India's ties with the US, Europe, Russia and China. His government failed to pass the delimitation and women's quota amendment in April, then passed a revised version in December.",
+    "next": "The Supreme Court hears a challenge to the delimitation law on 6 January 2027. The US and Canada deals still have to be signed, and the European Parliament has to approve the EU deal."
+  },
+  "keyNumbers": [
+    {
+      "label": "Days in office (elected PM record)",
+      "value": "4,399",
+      "note": "10 Jun 2026",
+      "hot": true
+    },
+    {
+      "label": "Days as head of government",
+      "value": "8,931",
+      "note": "CM and PM combined, 22 Mar 2026"
+    },
+    {
+      "label": "BJP seats in West Bengal",
+      "value": "207 of 294",
+      "note": "May 2026; one source also gives 206"
+    },
+    {
+      "label": "Planned US tariff on Indian goods",
+      "value": "17%",
+      "note": "interim deal, 14 Dec; not yet in force"
+    }
+  ],
+  "forYou": "Modi's trade deals will change the prices of some imported goods, such as European cars, once they take effect, and his government's choices on fuel taxes decide what you pay for diesel. This is information, not advice.",
+  "links": [
+    "india-eu-trade-deal",
+    "india-us-trade-deal",
+    "india-canada-trade-deal",
+    "delimitation-lok-sabha-bills",
+    "union-budget-2027"
+  ],
+  "next": "Supreme Court hearing on the delimitation law (6 Jan 2027); signing of the US and Canada deals; European Parliament vote on the EU deal; Budget 2027 (expected 1 Feb).",
+  "upcoming": [
+    {
+      "date": "2027-01-06",
+      "label": "6 Jan 2027",
+      "text": "Supreme Court hears the challenge to the delimitation law"
+    }
+  ],
+  "events": [
+    {
+      "date": "2014-05-26",
+      "dateLabel": "26 May 2014",
+      "phase": "leadership",
+      "title": "Modi is first sworn in as Prime Minister",
+      "summary": "Narendra Modi took the oath as India's Prime Minister on 26 May 2014. He stayed in office after the 2019 and 2024 elections. His 2026 records for time in office are counted from this date.",
+      "status": "Confirmed",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/amp/india/story/4399-days-and-counting-modi-surpasses-nehru-becomes-indias-longest-serving-elected-prime-minister-536024-2026-06-10",
+          "primary": true
+        },
+        {
+          "name": "News On AIR",
+          "url": "https://newsonair.gov.in/prime-minister-narendra-modi-becomes-longest-serving-elected-prime-minister-of-india/"
+        }
+      ],
+      "key": true,
+      "added": "2026-12-18"
+    },
+    {
+      "date": "2024-06-09",
+      "dateLabel": "9 Jun 2024",
+      "phase": "leadership",
+      "title": "Sworn in for a third straight term, now relying on allies",
+      "summary": "President Droupadi Murmu swore Modi in at Rashtrapati Bhavan. His BJP had lost its own majority in the 2024 election, so it governs with allied parties in the National Democratic Alliance (NDA). He is the second Prime Minister after Jawaharlal Nehru to win a third straight term.",
+      "status": "Confirmed",
+      "numbers": [
+        {
+          "k": "Cabinet ministers sworn in",
+          "v": "31"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2024/6/9/indias-narendra-modi-sworn-in-as-countrys-prime-minister-for-a-third-term",
+          "primary": true
+        },
+        {
+          "name": "News On AIR",
+          "url": "https://www.newsonair.gov.in/narendra-modi-becomes-first-prime-minister-since-nehru-to-be-elected-for-a-third-straight-term/"
+        }
+      ],
+      "key": true,
+      "added": "2026-12-18"
+    },
+    {
+      "date": "2026-01-27",
+      "dateLabel": "27 Jan 2026",
+      "phase": "world",
+      "title": "India and the EU finish trade talks at a summit in New Delhi",
+      "summary": "At the 16th India–EU summit in New Delhi, leaders announced the end of free-trade negotiations that began in 2007. European Commission President Ursula von der Leyen called it \"the mother of all deals\". A free-trade deal cuts import taxes (tariffs) between the two sides.",
+      "status": "Confirmed · Council of the EU",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Council of the EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/",
+          "primary": true
+        },
+        {
+          "name": "News On AIR",
+          "url": "https://www.newsonair.gov.in/india-european-union-exchange-historic-free-trade-agreement"
+        }
+      ],
+      "link": "india-eu-trade-deal",
+      "added": "2026-12-18"
+    },
+    {
+      "date": "2026-02-02",
+      "dateLabel": "2 Feb 2026",
+      "phase": "world",
+      "title": "Trump cuts the US tariff on Indian goods to 18% after a call with Modi",
+      "summary": "After a phone call with Modi, President Trump said the US \"reciprocal\" tariff on Indian goods would fall from 25% to 18%. Trump said Modi \"agreed to stop buying Russian Oil\"; Modi's own post thanking Trump did not mention oil.",
+      "status": "Stated · Trump; Modi",
+      "numbers": [
+        {
+          "k": "US reciprocal tariff",
+          "v": "25% → 18%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/india/story/india-us-trade-deal-trump-cuts-indias-tariffs-from-25-to-18-effective-immediately-after-speaking-to-pm-modi-514298-2026-02-03",
+          "primary": true
+        },
+        {
+          "name": "ThePrint (PTI)",
+          "url": "https://theprint.in/india/president-trump-announces-us-india-trade-deal-lowers-tariffs-from-25-pc-to-18-pc/2844123"
+        }
+      ],
+      "link": "india-us-trade-deal",
+      "added": "2026-12-18"
+    },
+    {
+      "date": "2026-02-19",
+      "dateLabel": "19 Feb 2026",
+      "phase": "world",
+      "title": "Modi opens the India AI Impact Summit in New Delhi",
+      "summary": "Modi opened the summit at Bharat Mandapam and said \"We must democratise AI\". He invited companies to \"Design and Develop in India. Deliver to the World. Deliver to Humanity.\" The government says more than 100 countries were represented.",
+      "status": "Confirmed · PMO",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "PMO",
+          "url": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-india-ai-impact-summit-2026",
+          "primary": true
+        },
+        {
+          "name": "News On AIR",
+          "url": "https://www.newsonair.gov.in/india-not-only-develops-new-technology-but-also-adopts-it-rapidly-pm-modi"
+        }
+      ],
+      "link": "india-ai-rules",
+      "added": "2026-12-18"
+    },
+    {
+      "date": "2026-02-25",
+      "dateLabel": "25 Feb 2026",
+      "phase": "world",
+      "title": "Modi addresses Israel's parliament",
+      "summary": "On his second visit to Israel as Prime Minister, Modi told the Knesset: \"India stands with Israel firmly, with full conviction, in this moment and beyond.\" He also said \"no cause can justify the murder of civilians\". Congress and Communist leaders in India criticised the visit.",
+      "status": "Stated · Modi",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/2/25/indias-modi-addresses-israeli-parliament-on-first-day-of-visit",
+          "primary": true
+        },
+        {
+          "name": "Dawn",
+          "url": "https://www.dawn.com/news/1975656/indias-modi-lands-in-israel-to-strengthen-cooperation"
+        }
+      ],
+      "added": "2026-12-18"
+    },
+    {
+      "date": "2026-03-22",
+      "dateLabel": "22 Mar 2026",
+      "phase": "leadership",
+      "title": "Longest-serving head of an elected government in India",
+      "summary": "Counting his years as Gujarat's Chief Minister and as Prime Minister together, Modi reached 8,931 days as a head of government. That passed Pawan Kumar Chamling, who led Sikkim for 8,930 days.",
+      "status": "Reported",
+      "numbers": [
+        {
+          "k": "Days as head of government",
+          "v": "8,931"
+        }
+      ],
+      "sources": [
+        {
+          "name": "News On AIR",
+          "url": "https://www.newsonair.gov.in/pm-modi-becomes-longest-serving-elected-head-of-government-in-india",
+          "primary": true
+        },
+        {
+          "name": "Onmanorama",
+          "url": "https://www.onmanorama.com/news/india/2026/03/23/modi-longest-serving-pm-india.amp.html"
+        }
+      ],
+      "added": "2026-12-18"
+    },
+    {
+      "date": "2026-04-17",
+      "dateLabel": "17 Apr 2026",
+      "phase": "law",
+      "title": "His government's delimitation and women's quota amendment fails in the Lok Sabha",
+      "summary": "The Constitution (131st Amendment) Bill got 298 votes to 230. A change to the Constitution needs two-thirds of those voting, which was 352, so it failed. Delimitation means redrawing constituencies and deciding how many seats each state gets.",
+      "status": "Confirmed",
+      "numbers": [
+        {
+          "k": "For",
+          "v": "298"
+        },
+        {
+          "k": "Against",
+          "v": "230"
+        },
+        {
+          "k": "Needed",
+          "v": "352"
+        }
+      ],
+      "sources": [
+        {
+          "name": "LawStreet",
+          "url": "https://lawstreet.co/executive/lok-sabha-rejects-constitution-131st-amendment-bill-2026-delimitation-package-falls-short-of-two-thirds-majority",
+          "primary": true
+        },
+        {
+          "name": "ISAS, National University of Singapore",
+          "url": "https://www.isas.nus.edu.sg/papers/womens-quota-bill-defeated-in-india-amid-row-over-delimitation/"
+        }
+      ],
+      "link": "delimitation-lok-sabha-bills",
+      "key": true,
+      "added": "2026-12-18"
+    },
+    {
+      "date": "2026-05-04",
+      "dateLabel": "4 May 2026",
+      "phase": "leadership",
+      "title": "BJP wins West Bengal for the first time",
+      "summary": "The BJP won the West Bengal assembly election, defeating Mamata Banerjee's Trinamool Congress. Modi said \"People's power has prevailed\". On 9 May he attended the swearing-in of Suvendu Adhikari as Bengal's first BJP Chief Minister. Banerjee alleged the BJP \"looted votes\" in more than 100 seats; that allegation has not been proven. The same day's results also gave the BJP a third term in Assam, while the Congress-led alliance won Kerala and actor Vijay's TVK won Tamil Nadu.",
+      "status": "Confirmed · Election Commission (via Scroll); Allegation · Mamata Banerjee",
+      "numbers": [
+        {
+          "k": "BJP seats",
+          "v": "207 of 294"
+        },
+        {
+          "k": "Trinamool seats",
+          "v": "80"
+        },
+        {
+          "k": "Majority mark",
+          "v": "148"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/amp/features/2026/5/4/hegemonic-power-how-modis-bjp-won-indias-bengal-for-the-first-time",
+          "primary": true
+        },
+        {
+          "name": "Scroll",
+          "url": "https://scroll.in/latest/1092723/scroll_in"
+        },
+        {
+          "name": "Dawn",
+          "url": "https://www.dawn.com/news/1997401"
+        },
+        {
+          "name": "Prothom Alo (ANI)",
+          "url": "https://en.prothomalo.com/international/india/6omxyxbyl1"
+        }
+      ],
+      "key": true,
+      "differs": "Prothom Alo gives the BJP total as both 207 and 206 on the same page. Scroll says 293 seats were counted, with a repoll due in Falta.",
+      "added": "2026-12-18"
+    },
+    {
+      "date": "2026-06-10",
+      "dateLabel": "10 Jun 2026",
+      "phase": "leadership",
+      "title": "Becomes India's longest-serving elected Prime Minister",
+      "summary": "Modi reached 4,399 days in office without a break since May 2014, one day more than Jawaharlal Nehru's elected tenure of 4,398 days. Nehru's total time as Prime Minister, counting the years before India's first election, is longer.",
+      "status": "Reported",
+      "numbers": [
+        {
+          "k": "Days in office",
+          "v": "4,399"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/amp/india/story/4399-days-and-counting-modi-surpasses-nehru-becomes-indias-longest-serving-elected-prime-minister-536024-2026-06-10",
+          "primary": true
+        },
+        {
+          "name": "News On AIR",
+          "url": "https://newsonair.gov.in/prime-minister-narendra-modi-becomes-longest-serving-elected-prime-minister-of-india/"
+        }
+      ],
+      "key": true,
+      "added": "2026-12-18"
+    },
+    {
+      "date": "2026-09-12",
+      "dateLabel": "12 Sep 2026",
+      "phase": "world",
+      "title": "Modi hosts the BRICS summit in New Delhi",
+      "summary": "At the 18th BRICS summit, attended by Xi Jinping and Vladimir Putin, Modi announced that members had adopted the New Delhi Declaration by consensus. He said \"BRICS is not against anyone\". The declaration criticised one-sided tariffs without naming the US.",
+      "status": "Confirmed · BRICS declaration",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/world-news/pm-modi-announces-adoption-of-brics-delhi-declaration-126091200544_1.html",
+          "primary": true
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/9/13/brics-summit-2026-what-are-the-key-takeaways"
+        }
+      ],
+      "differs": "Al Jazeera dates the adoption to 13 September; Business Standard to 12 September.",
+      "added": "2026-12-18"
+    },
+    {
+      "date": "2026-11-12",
+      "dateLabel": "12 Nov 2026",
+      "phase": "market",
+      "title": "Modi says the government absorbed most of a needed diesel price rise",
+      "summary": "Modi said crude oil's rise from $70 to $122 a barrel called for a diesel increase of at least ₹50 a litre. He said the government raised the price by only ₹7 and absorbed the rest, at a cost he put at ₹14,000 crore a month.",
+      "status": "Stated · Modi",
+      "numbers": [
+        {
+          "k": "Diesel price rise",
+          "v": "₹7 a litre"
+        },
+        {
+          "k": "Cost to government",
+          "v": "₹14,000 crore a month (Modi)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Tribune",
+          "url": "https://www.tribuneindia.com/news/india/absorbed-diesel-burden-to-protect-farmers-pm-narendra-modi/",
+          "primary": true
+        },
+        {
+          "name": "NewsBytes",
+          "url": "https://www.newsbytesapp.com/news/india/government-shields-farmers-from-diesel-price-surge/story"
+        }
+      ],
+      "link": "west-asia-oil",
+      "added": "2026-12-18"
+    },
+    {
+      "date": "2026-11-23",
+      "dateLabel": "23 Nov 2026",
+      "phase": "world",
+      "title": "India pledges about $1.6 billion for Nepal's flood recovery",
+      "summary": "India announced the package during Nepali Prime Minister Balendra Shah's visit. Modi said: \"Our commitment is to ensure that the lives of the affected families get back on track.\"",
+      "status": "Confirmed · Government of India",
+      "numbers": [
+        {
+          "k": "Grant",
+          "v": "$377m"
+        },
+        {
+          "k": "Line of credit",
+          "v": "$1.24bn"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/23/india-pledges-1-6bn-in-flood-relief-for-nepal",
+          "primary": true
+        },
+        {
+          "name": "ThePrint",
+          "url": "https://theprint.in/diplomacy/india-announces-1-6-billion-aid-package-for-nepal-flood-recovery-during-pm-balens-1st-bilateral-visit/3106454/"
+        }
+      ],
+      "link": "nepal-glacier-flood-2026",
+      "added": "2026-12-18"
+    },
+    {
+      "date": "2026-12-02",
+      "dateLabel": "2 Dec 2026",
+      "phase": "law",
+      "title": "Modi defends the revised delimitation bills in the Rajya Sabha",
+      "summary": "In a speech of nearly an hour, Modi said: \"When we did not succeed in April, many believed that PM Modi had been defeated.\" Opposition leader Mallikarjun Kharge said Modi never replied to his four letters. Parliament passed the bills that week, and the President signed them on 12 December.",
+      "status": "Stated · Modi",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/india/modi-in-rajya-sabha-in-nearly-one-hour-speech-pm-urges-opposition-to-make-amends-on-womens-quota",
+          "primary": true
+        },
+        {
+          "name": "IANS",
+          "url": "https://ianslive.in/i-failed-but-never-called-anyone-a-traitor-pm-modi-targets-dynasty-politics-during-womens-reservation-debate--20261202190031"
+        },
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/india/story/delimitation-bill-2026-president-droupadi-murmu-gives-assent-to-amendment-linked-to-womens-reservation-572864-2026-12-12"
+        }
+      ],
+      "link": "delimitation-lok-sabha-bills",
+      "key": true,
+      "added": "2026-12-18"
+    },
+    {
+      "date": "2026-12-06",
+      "dateLabel": "6 Dec 2026",
+      "phase": "leadership",
+      "title": "Modi posts a \"2026 Wrapped\" list of his government's claims",
+      "summary": "Modi shared an 18-slide recap in the style of Spotify Wrapped, headed \"The constant track – India First\". It lists 7.9% growth in July–September, the India–EU trade deal, the women's quota and hosting the AI and BRICS summits. These are the government's own claims.",
+      "status": "Stated · Modi",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "News On AIR",
+          "url": "https://newsonair.gov.in/pm-modi-shares-2026-wrapped-highlighting-indias-major-achievements-across-sectors/",
+          "primary": true
+        },
+        {
+          "name": "ThePrint (PTI)",
+          "url": "https://theprint.in/india/modis-2026-wrapped-7-9-gdp-growth-poverty-removal-india-eu-trade-deal/3119128/"
+        }
+      ],
+      "added": "2026-12-18"
+    },
+    {
+      "date": "2026-12-12",
+      "dateLabel": "12 Dec 2026",
+      "phase": "world",
+      "title": "India and Canada finish trade talks during Modi's Ottawa visit",
+      "summary": "On the second stop of a four-nation tour, Prime Minister Mark Carney announced the end of negotiations and Modi called it \"a historic milestone\". It was Modi's first bilateral visit to Canada in more than a decade. The deal has not been signed yet.",
+      "status": "Confirmed · Carney, Modi",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "ThePrint (Reuters)",
+          "url": "https://theprint.in/world/canada-concludes-trade-deal-talks-with-india-carney-says/3125101/",
+          "primary": true
+        },
+        {
+          "name": "The Tribune (ANI)",
+          "url": "https://www.tribuneindia.com/news/usa-news/historic-milestone-in-our-economic-relations-pm-modi-hails-conclusion-of-india-canada-cepa-negotiations"
+        },
+        {
+          "name": "Deccan Herald (PTI)",
+          "url": "https://www.deccanherald.com/india/will-deepen-indias-strategic-economic-ties-pm-modi-kicks-off-four-nation-tour-4248728"
+        }
+      ],
+      "link": "india-canada-trade-deal",
+      "added": "2026-12-18"
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "14 Dec 2026",
+      "phase": "world",
+      "title": "At the G20 in Miami, Modi meets Trump and an interim trade deal is concluded",
+      "summary": "Modi told the G20: \"We are living through the most challenging decade since the Second World War.\" After he met Trump, a joint statement announced a \"substantial conclusion\" of talks on an interim trade deal. Eligible Indian goods would face a 17% US tariff once it takes effect.",
+      "status": "Confirmed · joint statement",
+      "numbers": [
+        {
+          "k": "Planned US tariff",
+          "v": "17%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "DD India",
+          "url": "https://ddindia.co.in/2026/12/pm-modi-calls-for-people-centric-growth-at-g20-says-decade-most-challenging-since-wwii/",
+          "primary": true
+        },
+        {
+          "name": "Siasat (IANS)",
+          "url": "https://www.siasat.com/pm-modi-proposes-three-g20-initiatives-for-global-south-3601566/"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
+        }
+      ],
+      "link": "india-us-trade-deal",
+      "key": true,
+      "added": "2026-12-18"
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "16 Dec 2026",
+      "phase": "world",
+      "title": "India–EU trade deal signed in Brussels with Modi present",
+      "summary": "The deal was signed in Brussels with Modi, António Costa and Ursula von der Leyen present; Modi said the two sides had \"reached a historic juncture\". The European Parliament still has to approve it. The next day Modi held talks with Belgium's Prime Minister Bart De Wever, and eight agreements were signed.",
+      "status": "Confirmed · European Commission",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "European Commission",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838",
+          "primary": true
+        },
+        {
+          "name": "The Week",
+          "url": "https://www.theweek.in/news/biz-tech/2026/12/16/india-eu-free-trade-agreement.html"
+        },
+        {
+          "name": "News On AIR",
+          "url": "https://newsonair.gov.in/pm-modi-belgian-pm-hold-talks-to-deepen-bilateral-ties-eight-agreements-signed/"
+        }
+      ],
+      "link": "india-eu-trade-deal",
+      "key": true,
+      "added": "2026-12-18"
+    }
+  ]
+}

@@ -2008,6 +2008,74 @@
         }
       ],
       "added": "2026-12-18"
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "16 Dec 2026",
+      "phase": "ai",
+      "title": "Google releases a voice model that can see, listen and talk at once; Meta releases Muse Video 2",
+      "summary": "Google released Gemini Live Duplex 1, a voice model that takes in live camera or screen video and listens while it speaks, and Gemini Live 1, which works in more than 70 languages and is rolling out in the Gemini app on phones. Google says all audio from both carries an inaudible SynthID watermark. The same day Meta released Muse Video 2, which makes clips of up to 30 seconds with sound, and Muse Image 2. They are rolling out in the Muse app, Meta AI, Instagram, WhatsApp and Messenger, and Meta says what they make carries an invisible watermark. What it means: AI voice helpers are getting closer to normal conversation, and AI video with sound is arriving in apps used by billions.",
+      "status": "Confirmed · Google, Meta",
+      "numbers": [
+        {
+          "k": "Gemini Live 1 languages",
+          "v": "70+"
+        },
+        {
+          "k": "Muse Video 2 longest clip",
+          "v": "30 seconds"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "primary": true
+        },
+        {
+          "name": "Meta",
+          "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+        },
+        {
+          "name": "Unite.AI",
+          "url": "https://www.unite.ai/google-launches-gemini-live-duplex-1-for-real-time-ai-conversation/"
+        },
+        {
+          "name": "TestingCatalog",
+          "url": "https://www.testingcatalog.com/meta-releases-muse-image-2-and-muse-video-2-on-muse-and-apis/"
+        }
+      ],
+      "added": "2026-12-18"
+    },
+    {
+      "date": "2026-12-17",
+      "dateLabel": "17 Dec 2026",
+      "phase": "ai",
+      "title": "Anthropic offers up to $100 million for scientists to test biology ideas found by Claude",
+      "summary": "Anthropic published Claude Conjectures, an open list of several hundred possible biology discoveries that teams of Claude agents found by sifting public genetic data. It is offering up to $100 million in grants and AI credits for outside scientists to test them. Anthropic says each idea is backed by evidence but none is confirmed by experiment yet, and that some will prove false and others may already be known, per The Next Web. Each chosen project gets $120,000 in cash and $100,000 in Claude credits. Applicants must work at a university or non-profit, and they keep ownership of their results, per ANI. Eric Kauderer-Abrams, Anthropic's head of life sciences, told Fortune: \"We think that credit belongs to whoever pursues this and turns one of these into something.\" What it means: claims an AI made about how living things work will now be checked in real laboratories.",
+      "status": "Reported · The Next Web, ANI",
+      "numbers": [
+        {
+          "k": "Grants and credits",
+          "v": "up to $100m"
+        },
+        {
+          "k": "Per project",
+          "v": "$120,000 cash + $100,000 credits"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/anthropic-claude-conjectures-biology-100m-grants",
+          "primary": true
+        },
+        {
+          "name": "ANI via The Tribune",
+          "url": "https://www.tribuneindia.com/news/business/anthropic-offers-usd-100-million-to-turn-ai-generated-biology-leads-into-scientific-discoveries"
+        }
+      ],
+      "added": "2026-12-18"
     }
   ],
   "deltaTone": "neutral"

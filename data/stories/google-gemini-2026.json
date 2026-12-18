@@ -13,7 +13,7 @@
   "dek": "Google went from Gemini 3 to three Gemini 4 models in under a year, while pushing AI into Search, Android and free video tools.",
   "seoTitle": "Google Gemini timeline 2025–2026: Gemini 3 to 4",
   "importance": 4,
-  "status": "Pays $1 billion to settle FTC children's privacy case; launches Gemini Titanium for cyber defenders",
+  "status": "Releases Gemini Live Duplex 1 voice model; pays $1 billion to settle FTC children's privacy case",
   "tone": "live",
   "big": "Gemini 4",
   "delta": "Argon, Carbon, Hydrogen, Neon",
@@ -779,7 +779,37 @@
         }
       ],
       "added": "2026-12-17"
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "16 Dec 2026",
+      "phase": "ai",
+      "title": "Google releases Gemini Live Duplex 1, a voice model that can see, listen and talk at once",
+      "summary": "Google released two real-time voice models. Gemini Live Duplex 1 is its first 'full-duplex' model: it can take in live camera or screen video and listen while it speaks, instead of waiting for its turn. It is mainly tuned for English and, per Unite.AI, is a beta release for developers. Gemini Live 1, for companies building voice agents, works in more than 70 languages and is rolling out in the Gemini app on phones. Google says Duplex 1 ranks first on the Artificial Analysis Speech-to-Speech Index and Live 1 third. Unite.AI reports Live 1's developer prices are unchanged from Gemini 4 Live. Google says all audio from both models carries an inaudible SynthID watermark that marks it as AI-made. What it means: voice assistants built on these models can react while a person is still talking or showing them something.",
+      "status": "Confirmed · Google",
+      "numbers": [
+        {
+          "k": "Languages (Live 1)",
+          "v": "70+"
+        },
+        {
+          "k": "Voices",
+          "v": "2,000+"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "primary": true
+        },
+        {
+          "name": "Unite.AI",
+          "url": "https://www.unite.ai/google-launches-gemini-live-duplex-1-for-real-time-ai-conversation/"
+        }
+      ],
+      "added": "2026-12-18"
     }
   ],
-  "updated": "2026-12-17"
+  "updated": "2026-12-18"
 }

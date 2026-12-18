@@ -16,7 +16,7 @@
   "dek": "From Claude 4 to the Mythos-class models, a pause under US export controls, and a Nasdaq listing on 19 November 2026.",
   "seoTitle": "Anthropic timeline 2025–2026: Claude models, IPO",
   "importance": 4,
-  "status": "In talks to borrow about $17 billion for Nvidia chips, Bloomberg reports",
+  "status": "Offers up to $100 million to test Claude's biology ideas; in talks to borrow about $17 billion for chips (Bloomberg)",
   "tone": "hot",
   "big": "$129.22",
   "delta": "▲ 4.9% on 15 Dec",
@@ -1685,6 +1685,36 @@
         {
           "name": "Quartz",
           "url": "https://qz.com/how-anthropic-got-to-a-17-billion-loan-for-nvidia-chips-a-timeline"
+        }
+      ],
+      "added": "2026-12-18"
+    },
+    {
+      "date": "2026-12-17",
+      "dateLabel": "17 Dec 2026",
+      "phase": "ai",
+      "title": "Anthropic offers up to $100 million for scientists to test biology ideas found by Claude",
+      "summary": "Anthropic published Claude Conjectures, an open list of several hundred possible biology discoveries that teams of Claude agents found by sifting public genetic data. It is offering up to $100 million in grants and AI credits for outside scientists to test them. Anthropic says each idea is backed by evidence but none is confirmed by experiment yet, and that some will prove false and others may already be known, per The Next Web. Each chosen project gets $120,000 in cash and $100,000 in Claude credits. Applicants must work at a university or non-profit, and they keep ownership of their results, per ANI. Eric Kauderer-Abrams, Anthropic's head of life sciences, told Fortune: \"We think that credit belongs to whoever pursues this and turns one of these into something.\" What it means: claims an AI made about how living things work will now be checked in real laboratories.",
+      "status": "Reported · The Next Web, ANI",
+      "numbers": [
+        {
+          "k": "Grants and credits",
+          "v": "up to $100m"
+        },
+        {
+          "k": "Per project",
+          "v": "$120,000 cash + $100,000 credits"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/anthropic-claude-conjectures-biology-100m-grants",
+          "primary": true
+        },
+        {
+          "name": "ANI via The Tribune",
+          "url": "https://www.tribuneindia.com/news/business/anthropic-offers-usd-100-million-to-turn-ai-generated-biology-leads-into-scientific-discoveries"
         }
       ],
       "added": "2026-12-18"

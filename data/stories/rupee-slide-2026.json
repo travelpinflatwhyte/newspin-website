@@ -9,12 +9,12 @@
   "dek": "From near 89 to the dollar in January to a record low near 96.90, then a rebound in November. What moved the rupee this year.",
   "seoTitle": "Rupee vs dollar 2026: record lows and the rebound",
   "importance": 4,
-  "status": "Rupee slips to 92.28 per dollar as oil rises",
+  "status": "Rupee falls for a third day to 92.35 per dollar",
   "tone": "live",
-  "big": "92.28",
-  "delta": "▼ 15 paise",
+  "big": "92.35",
+  "delta": "▼ 8 paise",
   "deltaTone": "neutral",
-  "bigLabel": "Rupee per US dollar, 17 Dec close (provisional, PTI)",
+  "bigLabel": "Rupee per US dollar, 18 Dec close (provisional, PTI)",
   "updated": "2026-12-18",
   "glance": {
     "what": "The rupee fell 15 paise to 92.28 per dollar on 17 December, its second daily fall, as Brent crude rose to about $87.57 a barrel after reports of explosions involving oil tankers in the Strait of Hormuz. On 15 December it had closed at 91.99, its strongest in nine months, per PTI.",
@@ -1142,6 +1142,49 @@
         }
       ],
       "differs": "A 15-paise fall to 92.28 implies a 16 December close of about 92.13; the provisional figure reported on the day was 92.11.",
+      "added": "2026-12-18"
+    },
+    {
+      "date": "2026-12-18",
+      "dateLabel": "18 Dec 2026",
+      "phase": "market",
+      "title": "Rupee slips 8 paise to 92.35 per dollar, its third fall in a row",
+      "summary": "The rupee fell 8 paise to close at 92.35 per US dollar (provisional) on Friday 18 December, per PTI as carried by Daily Excelsior and the Free Press Journal. It opened at 92.23 and moved between 92.15 and 92.49 during the day. Dealers said a stronger dollar, high US bond yields and high crude oil prices weighed on it, while gains in Indian shares and foreign investor buying limited the fall. Brent crude was at $89.13 a barrel, down 0.59%. Foreign institutional investors bought shares worth ₹1,472.66 crore on Thursday, per exchange data. It was the rupee's third straight fall. What it means: a weaker rupee makes imports such as fuel, electronics and foreign travel slightly dearer.",
+      "status": "Market data · PTI",
+      "differs": "PTI gives Thursday's close as 92.27, a 14-paise fall; the provisional figure reported on Thursday was 92.28. Reuters put the previous close at 92.2925.",
+      "numbers": [
+        {
+          "k": "Rupee close",
+          "v": "92.35 per $ (provisional, −8 paise)"
+        },
+        {
+          "k": "Opening",
+          "v": "92.23"
+        },
+        {
+          "k": "Day's range",
+          "v": "92.15–92.49"
+        },
+        {
+          "k": "Brent crude",
+          "v": "$89.13 (−0.59%)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "PTI (via Daily Excelsior)",
+          "url": "https://www.dailyexcelsior.com/rupee-falls-8-paise-to-close-at-92-35-against-us-dollar",
+          "primary": true
+        },
+        {
+          "name": "Free Press Journal",
+          "url": "https://freepressjournal.in/business/rupee-slips-to-9235-against-us-dollar-strong-greenback-costly-crude-fuel-third-straight-decline"
+        },
+        {
+          "name": "Reuters (via Business Recorder)",
+          "url": "https://brecorder.com/news/40454241/indian-rupees-recovery-stalls-as-oil-gains-year-end-caution-keep-traders-on-sidelines"
+        }
+      ],
       "added": "2026-12-18"
     }
   ]

@@ -46,17 +46,12 @@
   "forYou": "The risk to people in India is low. India screens arrivals from Congo, Uganda and South Sudan and advises against non-essential travel there. Anyone flying to the US must sign that they have not been in Congo in the past 21 days, and the US bars foreign nationals who have been in Congo, Uganda or South Sudan in that time.",
   "upcoming": [
     {
-      "date": "2026-12-18",
-      "label": "18 Dec",
-      "text": "US rule on air passengers who have been in Congo is due to end unless extended"
-    },
-    {
       "date": "2026-12-20",
       "label": "20 Dec",
       "text": "Mandate of the UN peacekeeping mission in Congo ends; renewal could include a truce demand (AP)"
     }
   ],
-  "next": "Whether the Security Council backs WHO's call for a truce when the peacekeeping mandate ends on 20 December; first vaccine trial results, hoped for in January (WHO); whether the US extends its travel rule beyond 18 December.",
+  "next": "Whether the Security Council backs WHO's call for a truce when the peacekeeping mandate ends on 20 December; first vaccine trial results, hoped for in January (WHO); the end date of the extended US travel rule.",
   "links": [],
   "events": [
     {
@@ -783,6 +778,32 @@
         {
           "name": "CDC: Ebola outbreak, current situation (updated 17 Dec)",
           "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
+          "primary": true
+        }
+      ],
+      "added": "2026-12-18"
+    },
+    {
+      "date": "2026-12-18",
+      "dateLabel": "18 Dec 2026",
+      "phase": "world",
+      "title": "US extends its rule that air passengers sign they have not been in Congo, a report says",
+      "summary": "The US Centers for Disease Control and Prevention (CDC) has extended its order requiring everyone boarding a flight to the US to sign that they have not been in the Democratic Republic of the Congo in the past 21 days, VisasNews reported on 18 December. It said a new order dated 16 December takes effect at 11:59 pm US Eastern time on 18 December, when the old one expires, so there is no gap. The rules are unchanged: they cover US citizens, green card holders, visitors, transit passengers and crew, and people who have been in Congo cannot board until 22 days after leaving, unless exempted. The new order's end date is unclear: the text reads 18 March 2026, which VisasNews says is probably a typing error for 2027. What it means: travellers to the US must keep filling in the form.",
+      "status": "Reported",
+      "numbers": [
+        {
+          "k": "New order dated",
+          "v": "16 Dec 2026"
+        },
+        {
+          "k": "Takes effect",
+          "v": "18 Dec, 11:59 pm ET"
+        }
+      ],
+      "sources": [
+        {
+          "name": "VisasNews",
+          "url": "https://visasnews.com/en/u-s-extends-mandatory-health-declaration-requirement-for-air-travelers/",
           "primary": true
         }
       ],

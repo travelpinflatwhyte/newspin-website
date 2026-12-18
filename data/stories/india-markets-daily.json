@@ -9,43 +9,43 @@
   "dek": "How the Nifty 50 and Sensex opened and closed each trading day, the overnight gap, and the reasons reporters gave.",
   "seoTitle": "Sensex and Nifty today: open, close and gap, day by day",
   "importance": 4,
-  "status": "Nifty ends almost flat as IT falls and pharma gains",
+  "status": "Nifty ends three-day fall as state-run banks and pharma rise",
   "tone": "live",
-  "big": "25,660.25",
-  "delta": "▼ 6.45 (0.03%)",
-  "bigLabel": "Nifty 50 close on 17 Dec",
-  "updated": "2026-12-17",
+  "big": "25,728.55",
+  "delta": "▲ 68.30 (0.27%)",
+  "bigLabel": "Nifty 50 close on 18 Dec",
+  "updated": "2026-12-18",
   "market": {
     "index": "Nifty 50",
     "second": "Sensex",
     "tz": "IST, closes 3:30 pm"
   },
   "glance": {
-    "what": "The Nifty 50 closed at 25,660.25 on 17 December, down 6.45 points (0.03%), after opening lower at 25,596.20. The Sensex rose 49.23 points to 83,586.55.",
-    "why": "Reports linked the caution to a rebound in crude oil prices and worries about global interest rates. IT shares fell for a second day; pharma and smaller-company shares rose.",
-    "next": "Markets reopen on Friday 18 December. Watch foreign investor flows, global tech shares, oil prices and the dollar."
+    "what": "The Nifty 50 closed at 25,728.55 on 18 December, up 68.30 points (0.27%). The Sensex rose 67.85 points to 83,654.40.",
+    "why": "State-run bank shares jumped on reports that the government may let foreign investors own more of them; pharma and IT shares also rose. High crude oil prices kept gains small.",
+    "next": "Markets reopen on Monday 21 December. Watch foreign investor flows, oil prices and the dollar."
   },
   "keyNumbers": [
     {
-      "label": "Nifty 50, 17 Dec",
-      "value": "25,660.25",
-      "note": "−6.45 (0.03%)",
+      "label": "Nifty 50, 18 Dec",
+      "value": "25,728.55",
+      "note": "+68.30 (0.27%)",
       "hot": true
     },
     {
-      "label": "Sensex, 17 Dec",
-      "value": "83,586.55",
-      "note": "+49.23 (0.06%)"
+      "label": "Sensex, 18 Dec",
+      "value": "83,654.40",
+      "note": "+67.85 (0.08%)"
     },
     {
-      "label": "Nifty open, 17 Dec",
-      "value": "25,596.20",
-      "note": "−70.50 gap down (India TV)"
+      "label": "Nifty PSU Bank, 18 Dec",
+      "value": "+3.13%",
+      "note": "best sector (Kotak Neo)"
     },
     {
-      "label": "Nifty IT, 17 Dec",
-      "value": "−2%",
-      "note": "weakest group (HDFC Sky)"
+      "label": "Nifty Midcap 100, 18 Dec",
+      "value": "+0.57%",
+      "note": "Smallcap 100 +0.83%"
     }
   ],
   "forYou": "If you own an index fund or ETF that tracks the Nifty 50 or Sensex, its value moves roughly in step with these numbers. A gap at the open usually reflects news that broke while Indian markets were shut, such as overnight moves on Wall Street. This is information, not investment advice.",
@@ -1535,6 +1535,71 @@
         }
       ],
       "added": "2026-12-17"
+    },
+    {
+      "date": "2026-12-18",
+      "dateLabel": "18 Dec 2026",
+      "phase": "market",
+      "title": "Nifty rises 68.30 points to 25,728.55 as PSU banks and pharma lead",
+      "summary": "The Nifty 50 closed at 25,728.55 on Friday, up 68.30 points (0.27%), per Business Standard and Kotak Neo. It ended a three-day losing run, per Upstox. The Sensex rose 67.85 points (0.08%) to 83,654.40. Angel One said the Nifty opened at 25,709.60; HDFC Sky said both indices then slipped in early trade, with the Nifty at 25,561.85 at 9:26 am, as crude oil stayed high and the Bank of Japan raised its interest rate to 1.5%. Shares of state-owned banks led the recovery: Nifty PSU Bank rose 3.13%, per Kotak Neo. Business Standard and Upstox linked this to reports that the government may raise the foreign investment limit in state-run banks; Upstox said from 20% to 49%. Business Standard said worries about the rebound in crude oil limited gains. Nifty IT rose 1.35% and Nifty Pharma 1.6%. Smaller companies also gained: the Nifty Midcap 100 rose 0.57% and the Smallcap 100 0.83%. BSE (+9.21%), Sun Pharma (+4.62%) and Cipla (+4.54%) were the biggest Nifty gainers; IndiGo (−2.24%) and Bharti Airtel (−1.75%) the biggest fallers, per Angel One.",
+      "status": "Market data · Business Standard, Kotak Neo, Angel One, Upstox",
+      "differs": "Upstox reported the Nifty at 25,808 at 3:30 pm and 25,796 after the closing session, both above the 25,728.55 close given by Business Standard, Kotak Neo and Angel One; Business Standard shows 25,808.05 as a 3:32 pm auction-session level, not the close. Only Angel One gives the opening level (25,709.60); HDFC Sky's 9:26 am figure shows the index lower soon after. Nifty PSU Bank: +3.13% (Kotak Neo), +2.8% (Upstox). The 49% bank investment limit is a media report, not a government decision.",
+      "numbers": [
+        {
+          "k": "Sensex close",
+          "v": "83,654.40 (+67.85)"
+        },
+        {
+          "k": "Nifty open",
+          "v": "25,709.60 (Angel One)"
+        },
+        {
+          "k": "Nifty high",
+          "v": "25,819.60 (Angel One)"
+        },
+        {
+          "k": "Nifty PSU Bank",
+          "v": "+3.13%"
+        },
+        {
+          "k": "BSE",
+          "v": "+9.21%"
+        },
+        {
+          "k": "IndiGo",
+          "v": "−2.24%"
+        }
+      ],
+      "session": {
+        "prev": 25660.25,
+        "open": 25709.6,
+        "close": 25728.55,
+        "high": 25819.6
+      },
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html",
+          "primary": true
+        },
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/closing-bell-18-december-2026-bse-sensex-and-nifty-50-end-in-the-positive-territory-after-a-volatile-session/"
+        },
+        {
+          "name": "Angel One",
+          "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-18-2026-bse-and-sun-pharma-gain-while-interglobe-aviation-drops-over-2"
+        },
+        {
+          "name": "Upstox",
+          "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-18-nifty-50-snaps-3-day-losing-streak-sensex-ends-higher-bse-cipla-lead-pack-of-gainers/article-205296/"
+        },
+        {
+          "name": "HDFC Sky (opening report)",
+          "url": "https://hdfcsky.com/news/bse-nse-sensex-december-18-2026-open-report-sensex-nifty-open-lower-as-crude-oil-global-cues-and-boj-rate-hike-keep-investors-cautious"
+        }
+      ],
+      "added": "2026-12-18"
     }
   ],
   "deltaTone": "neutral"

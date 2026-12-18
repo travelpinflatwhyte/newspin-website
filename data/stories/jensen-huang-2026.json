@@ -16,17 +16,17 @@
   "dek": "Nvidia's founder sold chips at record pace, then resigned over a spy report and affairs, returned 11 days later and testified to Congress under oath.",
   "seoTitle": "Jensen Huang in 2026: timeline",
   "importance": 3,
-  "status": "Reported to have disclosed more relationships to House Intelligence; questions over earlier sworn answers",
+  "status": "Lutnick tells senators 'trust but verify' on Huang; Nvidia shares jump",
   "tone": "hot",
   "big": "$133bn",
   "delta": "▼ $44bn since Nov",
   "deltaTone": "neutral",
   "bigLabel": "Huang's net worth in Forbes's 1 December ranking, down from about $177 billion in November (via IBTimes UK)",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "glance": {
     "what": "Huang returned as Nvidia's chief executive 11 days after resigning, and is under scrutiny from Congress, the SEC and shareholders. On 15 December Nvidia paused some China chip shipments, per Reuters, and its shares closed at their lowest since May 2025.",
     "why": "Nvidia's sales and share price move global markets, and Huang has pushed to sell chips in China while saying it should not get the newest ones. In December he testified under oath to House and Senate committees, where he said Nvidia chips are being smuggled into China.",
-    "next": "Rep. Maxine Waters has asked the SEC to investigate his reinstatement, and four senators have asked the Commerce Department to check whether Nvidia misled officials and to pull its China chip licences, ahead of Commerce Secretary Howard Lutnick's Senate hearing on 17 December. The board's independent investigation continues, and Nvidia faces eight shareholder lawsuits disclosed in its 9 December filing."
+    "next": "Commerce Secretary Howard Lutnick told senators on 17 December that Huang could be investigated (\"trust but verify\") but said he knew of no national security risk from him. The Senate Banking Committee has asked Nvidia's board members to appear by 29 January. Rep. Maxine Waters has asked the SEC to investigate his reinstatement, the board's independent investigation continues, and Nvidia faces eight shareholder lawsuits."
   },
   "keyNumbers": [
     {
@@ -63,7 +63,7 @@
     "elon-musk-2026",
     "sam-altman-2026"
   ],
-  "next": "Lutnick's Senate hearing on 17 December; the SEC's reply to Rep. Waters, asked for by 23 December; the Nvidia board's investigation; eight shareholder lawsuits; possible subpoenas for Nvidia board members.",
+  "next": "The SEC's reply to Rep. Waters, asked for by 23 December; Nvidia's board members asked to appear before Senate Banking by 29 January; the board's investigation; eight shareholder lawsuits.",
   "upcoming": [],
   "events": [
     {
@@ -631,6 +631,36 @@
       ],
       "differs": "Sources describe the person defending Huang's testimony differently: TechCrunch calls him Huang's attorney; Tom's Hardware an Nvidia spokesperson. They also differ on the 1 December session: Forbes says the House Foreign Affairs and China Select committees, Tom's Hardware the House China Select Committee.",
       "added": "2026-12-17"
+    },
+    {
+      "date": "2026-12-17",
+      "dateLabel": "17 Dec 2026",
+      "phase": "law",
+      "title": "Lutnick, asked if Huang should be investigated, says 'trust but verify'; Nvidia shares rise about 12%",
+      "summary": "At a Senate Banking Committee hearing, Commerce Secretary Howard Lutnick was asked whether Jensen Huang should be investigated. He said \"Sure\" and \"Trust but verify\", but said \"I don't know\" when asked about a Justice Department inquiry, per ABC News. Yahoo Finance reported that he said Huang had not put national security at risk \"that I know of\" and argued Huang did not know Megaspeed was a smuggler. The committee asked Nvidia's board members to appear by 29 January. Nvidia shares closed about 12% higher (NBC News).",
+      "status": "Stated · Lutnick",
+      "numbers": [
+        {
+          "k": "Nvidia shares, 17 Dec",
+          "v": "≈ +12%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "ABC News live updates",
+          "url": "https://abcnews.com/Politics/live-updates/howard-lutnick-testimony-live-updates?id=138951567&entryId=139014310",
+          "primary": true
+        },
+        {
+          "name": "Yahoo Finance live updates",
+          "url": "https://uk.finance.yahoo.com/news/live/lutnick-senate-hearing-live-updates-commerce-secretary-denies-being-soft-on-national-security-amid-nvidia-chip-scandal-164842408.html"
+        },
+        {
+          "name": "NBC News (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tech-stocks-gain-1-5-185011319.html"
+        }
+      ],
+      "added": "2026-12-18"
     }
   ]
 }

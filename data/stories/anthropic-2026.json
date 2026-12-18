@@ -16,7 +16,7 @@
   "dek": "From Claude 4 to the Mythos-class models, a pause under US export controls, and a Nasdaq listing on 19 November 2026.",
   "seoTitle": "Anthropic timeline 2025–2026: Claude models, IPO",
   "importance": 4,
-  "status": "Proposes 2027 laws for outside safety checkers; sued by four states",
+  "status": "In talks to borrow about $17 billion for Nvidia chips, Bloomberg reports",
   "tone": "hot",
   "big": "$129.22",
   "delta": "▲ 4.9% on 15 Dec",
@@ -24,7 +24,7 @@
   "glance": {
     "what": "Anthropic has been listed on Nasdaq since 19 November at an IPO price of $83. On 15 December, the first day insiders could sell up to 303 million shares, the stock hit a record intraday high of $131.84 and closed at $129.22. The same day it signed a 15-year, A$3 billion-plus lease for a Sydney data centre. It joins the Nasdaq-100 on 21 December.",
     "why": "Claude is one of the leading AI assistants, especially for coding and business use, and Anthropic's listing is a test of how investors value AI labs.",
-    "next": "Anthropic joins the Nasdaq-100 on 21 December. Lock-up limits on insider share sales start to end on 15 December, with more shares freed on 5 and 19 January. On 10 December it raised its rating of misalignment risk, citing an unreleased model, Model 7, and kept pretraining of its next model on hold until January; on 13 December Amodei told 60 Minutes that no Anthropic model is too dangerous to release. Claude-made proofs of the Riemann Hypothesis and of the VP ≠ VNP conjecture await human checking, and UK MPs have asked for the unredacted METR report."
+    "next": "Anthropic joins the Nasdaq-100 on 21 December. Bloomberg reports it is in talks with lenders for about $17 billion to buy Nvidia chips; Reuters says a deal is expected in the new year. More shares can be sold as lock-up limits lift on 5 and 19 January. Pretraining of its next model is on hold until January. Four US states have sued it and eight other AI firms to pause high-risk models."
   },
   "keyNumbers": [
     {
@@ -1654,7 +1654,41 @@
       ],
       "differs": "Fortune says the states ask the court to call high-risk AI development an 'abnormally dangerous activity'; NBC16 says 'ultrahazardous activity'. ABC News lists a further demand, that companies spend at least 10% of their computing power on safety research, which is not among the eight requests Fortune lists.",
       "added": "2026-12-17"
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "16 Dec 2026",
+      "phase": "market",
+      "title": "Anthropic in talks with lenders for about $17 billion to buy Nvidia chips, Bloomberg reports",
+      "summary": "Anthropic is in talks with lenders to raise about $17 billion to buy Nvidia AI chips, Bloomberg reported, citing people familiar with the matter. Apollo, Blackstone and Goldman Sachs have been in discussions to arrange the financing. It would be the first deal under a $500 billion Nvidia partnership for AI infrastructure; Jensen Huang has said Nvidia could back up to 25% of deals under it. The talks are not final, and Reuters has reported the deal is expected to close in the new year. No comment from Anthropic or Nvidia was reported. What it means: Anthropic would borrow, rather than sell shares, to pay for computing power.",
+      "status": "Reported",
+      "numbers": [
+        {
+          "k": "Financing sought",
+          "v": "≈ $17 bn"
+        },
+        {
+          "k": "Nvidia partnership",
+          "v": "$500 bn"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Yahoo Finance (citing Bloomberg)",
+          "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-talks-raise-17-billion-111739973.html",
+          "primary": true
+        },
+        {
+          "name": "Investing.com (citing Bloomberg)",
+          "url": "https://ca.investing.com/news/stock-market-news/anthropic-in-talks-to-buy-17-bln-nvidia-chips-bloomberg-5018059"
+        },
+        {
+          "name": "Quartz",
+          "url": "https://qz.com/how-anthropic-got-to-a-17-billion-loan-for-nvidia-chips-a-timeline"
+        }
+      ],
+      "added": "2026-12-18"
     }
   ],
-  "updated": "2026-12-17"
+  "updated": "2026-12-18"
 }

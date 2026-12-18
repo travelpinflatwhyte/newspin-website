@@ -17,22 +17,22 @@
  "dek": "A report that Nvidia's founder was targeted by Chinese intelligence led to his resignation, a share slide, regulator inquiries and, 11 days later, his return.",
  "seoTitle": "Jensen Huang reinstated as Nvidia CEO: timeline",
  "importance": 4,
- "status": "Huang reportedly disclosed more relationships to House Intelligence; Lutnick before the Senate on 17 Dec",
+ "status": "Lutnick expects indictments in Megaspeed case; Senate panel summons Nvidia board",
  "tone": "hot",
- "big": "$119.22",
- "delta": "▼ 3.56% on 15 Dec",
- "bigLabel": "Nvidia's closing share price on 15 Dec, its lowest since May 2025 (Yahoo Finance)",
- "updated": "2026-12-17",
+ "big": "≈ +12%",
+ "delta": "▲ Nvidia shares, 17 Dec",
+ "bigLabel": "Nvidia's rise on 17 Dec after Lutnick's Senate hearing, adding about $350 billion in market value (NBC News)",
+ "updated": "2026-12-18",
  "glance": {
-  "what": "Jensen Huang is back as Nvidia's chief executive, but Congress, the SEC and shareholders are pressing questions over how Nvidia chips reached China through Megaspeed. On 15 December Reuters reported that Nvidia has paused shipments to China of chips it is still allowed to sell there, and the shares closed at $119.22, their lowest since May 2025. Commerce Secretary Lutnick faces the Senate Banking Committee on 17 December.",
+  "what": "Jensen Huang is back as Nvidia's chief executive, but Congress, the SEC and shareholders are pressing questions over how Nvidia chips reached China through Megaspeed. On 17 December Commerce Secretary Howard Lutnick told the Senate Banking Committee he expects a former Megaspeed executive to be indicted soon; the attorney general said he had not cleared that remark. Nvidia shares rose about 12% that day.",
   "why": "Nvidia makes the chips behind most of the world's AI and is one of the most valuable companies on earth. The board says senior US officials told it Huang's return poses no national security risk, but it has not named them, and several investigations are still open.",
-  "next": "Commerce Secretary Howard Lutnick appears before the Senate Banking Committee on 17 December; four of its senators, from both parties, have asked him to suspend Nvidia's China chip licences first. Rep. Maxine Waters has asked the SEC for a reply by 23 December. Senators say they will seek subpoenas for Nvidia board members. The board's own investigation continues."
+  "next": "The committee has asked Nvidia's board members, its general counsel and Commerce under secretary Jeffrey Kessler to appear by 29 January and says it may use subpoenas; it also wants to hear from Treasury Secretary Bessent and trade representative Greer. Rep. Maxine Waters has asked the SEC for a reply by 23 December. The board's own investigation continues."
  },
  "keyNumbers": [
   {
-   "label": "Shares, 10 Dec",
-   "value": "−5.5%",
-   "note": "market fell ≈ 3% (AP)",
+   "label": "Shares, 17 Dec",
+   "value": "≈ +12%",
+   "note": "after Lutnick hearing (NBC)",
    "hot": true
   },
   {
@@ -64,17 +64,17 @@
  "forYou": "If you hold Nvidia shares or tech funds, expect sharp swings while the investigations continue. No outlet has reported that Huang broke any law or that Nvidia secrets were lost; the espionage claims are allegations that China denies, and the board has not published findings. This is information, not investment advice.",
  "upcoming": [
   {
-   "date": "2026-12-17",
-   "label": "17 Dec",
-   "text": "Commerce Secretary Lutnick at a public Senate Banking Committee hearing (per CBS News)"
-  },
-  {
    "date": "2026-12-23",
    "label": "23 Dec",
    "text": "Reply asked of the SEC by Rep. Waters"
+  },
+  {
+   "date": "2027-01-29",
+   "label": "29 Jan",
+   "text": "Deadline for Nvidia's general counsel, board members and Commerce's Jeffrey Kessler to appear before Senate Banking (ABC News)"
   }
  ],
- "next": "Lutnick's Senate Banking hearing on 17 December and his answer to the senators' licence request; the SEC's reply to Rep. Waters, asked for by 23 December; possible subpoenas for board members; the board's own investigation and the eight lawsuits.",
+ "next": "The SEC's reply to Rep. Waters, asked for by 23 December; Nvidia's general counsel, board members and Commerce's Jeffrey Kessler are asked to appear by 29 January; hearings for Bessent and Greer; possible indictments that Lutnick says he expects; the board's own investigation and the eight lawsuits.",
  "links": [
   "india-us-trade-deal",
   "apple-story"
@@ -1940,10 +1940,54 @@
    ],
    "differs": "Sources describe the person defending Huang's testimony differently: TechCrunch calls him Huang's attorney; Tom's Hardware an Nvidia spokesperson. They also differ on the 1 December session: Forbes says the House Foreign Affairs and China Select committees, Tom's Hardware the House China Select Committee.",
    "added": "2026-12-17"
+  },
+  {
+   "date": "2026-12-17",
+   "dateLabel": "17 Dec 2026",
+   "phase": "law",
+   "key": true,
+   "title": "Lutnick tells senators he expects a former Megaspeed executive to be indicted; DOJ distances itself",
+   "summary": "Commerce Secretary Howard Lutnick faced the Senate Banking Committee for more than three hours on how Nvidia chips reached China through Megaspeed. He said he expects a former Megaspeed executive and an associate to be indicted \"very soon\" and that he thinks she \"participated in chip-smuggling\", per ABC News. Attorney General Todd Blanche said he had not authorised the remark and that \"I can't talk about ongoing investigations\". Asked whether Jensen Huang should be investigated, Lutnick said \"Sure\" and \"Trust but verify\", but on a Justice Department inquiry said \"I don't know\". He said Nvidia's own no-sell list worked much like the government's blacklist; senators from both parties disputed that. He blamed the Treasury and trade officials for delays in blacklisting Megaspeed. Chairman Tim Scott and ranking member Elizabeth Warren asked Nvidia's general counsel, Commerce under secretary Jeffrey Kessler and Nvidia's board members to appear by 29 January, and the committee said it may use subpoenas. Scott said he will also ask Treasury Secretary Bessent and trade representative Greer to testify. Nvidia shares closed about 12% higher (NBC News).",
+   "status": "Stated · Lutnick; Reported",
+   "numbers": [
+    {
+     "k": "Hearing",
+     "v": "3+ hours (ABC)"
+    },
+    {
+     "k": "Deadline to appear",
+     "v": "29 Jan 2027"
+    },
+    {
+     "k": "Nvidia shares, 17 Dec",
+     "v": "≈ +12% (NBC)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ABC News: key takeaways",
+     "url": "https://abcnews.com/Politics/key-takeaways-howard-lutnicks-senate-grilling-nvidia-chip/story?id=139013374",
+     "primary": true
+    },
+    {
+     "name": "ABC News live updates",
+     "url": "https://abcnews.com/Politics/live-updates/howard-lutnick-testimony-live-updates?id=138951567&entryId=139014310"
+    },
+    {
+     "name": "Yahoo Finance live updates",
+     "url": "https://uk.finance.yahoo.com/news/live/lutnick-senate-hearing-live-updates-commerce-secretary-denies-being-soft-on-national-security-amid-nvidia-chip-scandal-164842408.html"
+    },
+    {
+     "name": "NBC News (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/tech-stocks-gain-1-5-185011319.html"
+    }
+   ],
+   "differs": "Lutnick's remark that Huang should be investigated (ABC) sits alongside his answer, per Yahoo Finance, that Huang had not put national security at risk \"that I know of\" and should not be indicted.",
+   "added": "2026-12-18"
   }
  ],
- "heroTitle": "Huang told lawmakers of more relationships with foreign women, NYT reports, as Lutnick faces senators",
- "heroDek": "The New York Times says Jensen Huang disclosed further relationships at a closed hearing, raising questions about earlier sworn answers; his side says that testimony was accurate. Commerce Secretary Lutnick appears before the Senate Banking Committee on 17 December.",
- "heroAsOf": "2026-12-17",
+ "heroTitle": "Lutnick says he expects indictments in the Megaspeed case; Nvidia shares jump 12%",
+ "heroDek": "At a three-hour Senate hearing the commerce secretary said a former Megaspeed executive will likely be charged; the attorney general said he had not cleared the remark. Senators summoned Nvidia's board by 29 January.",
+ "heroAsOf": "2026-12-18",
  "deltaTone": "neutral"
 }

@@ -15,7 +15,7 @@
   "big": "9",
   "delta": "AI firms sued by four states",
   "bigLabel": "Companies named in a lawsuit filed on 16 Dec by four US state attorneys general that asks a court to pause high-risk AI models until an independent monitor finds them safe",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "glance": {
     "what": "In the past two weeks OpenAI, Google, Meta, Anthropic, Alibaba, Zhipu and Microsoft released new models. Nvidia forced out its founder, reported doubled sales, then brought Jensen Huang back, and the US blacklisted Megaspeed, the firm at the centre of the reports. Anthropic listed on Nasdaq, dipped below its IPO price, then rose to a record on 3 December. Nonprofits asked a court to freeze frontier AI, and California sued OpenAI over AI safety. Anthropic and OpenAI have both posted AI-made maths proofs that outside mathematicians have not yet checked. Axios reported that some staff at both firms doubt some unreleased models can be released safely; Dario Amodei called a related Axios claim about him \"absurd\". The FCC approved SpaceX's plan for up to a million AI computing satellites, and Reuters reported that US limits are delaying Chinese models. Amazon released its first open-weight model, Ergo, and the FT reported that OpenAI is struggling to raise $20 billion. On 2 December US security agencies urged a faster move to quantum-safe encryption after AI firms disclosed new findings. On 10 December Anthropic raised its rating of catastrophic misalignment risk, citing an unreleased model, and Time named Dario Amodei its Person of the Year; on 11 December OpenAI released GPT-6.3 Astra. On 14 December OpenAI launched Skydive, which operates a Mac by voice, Google added a free errand-running agent to the Gemini app, and banks began coverage of Anthropic's shares a day before the first insider shares could be sold. On 16 December Google agreed to pay $1 billion to settle FTC claims over Gemini and children's privacy, and launched Gemini Titanium, a cybersecurity model open only to vetted defenders.",
     "why": "AI is now in phones, offices and government services. Who builds it, who pays for it and what rules apply decide what you can use, what it costs and how safe it is.",
@@ -46,7 +46,7 @@
   ],
   "forYou": "Most of this week's launches need nothing from you. Free AI video tools and new models bring a wave of scam apps and fake 'premium' offers, so download only from official app stores and company sites.",
   "upcoming": [],
-  "next": "Lutnick's Senate hearing on Nvidia licences on 17 December; Anthropic joins the Nasdaq-100 on 21 December; OpenAI models due in Google's Gemini agent in preview; California's AI safety bills begin moving through the legislature.",
+  "next": "Anthropic joins the Nasdaq-100 on 21 December; its reported $17 billion chip financing; Senate Banking's next steps on Nvidia; OpenAI models due in Google's Gemini agent in preview.",
   "links": [
     "ai-model-tracker",
     "openai-2026",
@@ -1974,6 +1974,40 @@
         }
       ],
       "added": "2026-12-17"
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "16 Dec 2026",
+      "phase": "market",
+      "title": "Anthropic in talks with lenders for about $17 billion to buy Nvidia chips, Bloomberg reports",
+      "summary": "Anthropic is in talks with lenders to raise about $17 billion to buy Nvidia AI chips, Bloomberg reported, citing people familiar with the matter. Apollo, Blackstone and Goldman Sachs have been in discussions to arrange the financing. It would be the first deal under a $500 billion Nvidia partnership for AI infrastructure; Jensen Huang has said Nvidia could back up to 25% of deals under it. The talks are not final, and Reuters has reported the deal is expected to close in the new year. No comment from Anthropic or Nvidia was reported. What it means: Anthropic would borrow, rather than sell shares, to pay for computing power.",
+      "status": "Reported",
+      "numbers": [
+        {
+          "k": "Financing sought",
+          "v": "≈ $17 bn"
+        },
+        {
+          "k": "Nvidia partnership",
+          "v": "$500 bn"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Yahoo Finance (citing Bloomberg)",
+          "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-talks-raise-17-billion-111739973.html",
+          "primary": true
+        },
+        {
+          "name": "Investing.com (citing Bloomberg)",
+          "url": "https://ca.investing.com/news/stock-market-news/anthropic-in-talks-to-buy-17-bln-nvidia-chips-bloomberg-5018059"
+        },
+        {
+          "name": "Quartz",
+          "url": "https://qz.com/how-anthropic-got-to-a-17-billion-loan-for-nvidia-chips-a-timeline"
+        }
+      ],
+      "added": "2026-12-18"
     }
   ],
   "deltaTone": "neutral"

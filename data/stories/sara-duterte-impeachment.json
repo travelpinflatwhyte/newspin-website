@@ -1,0 +1,161 @@
+{
+  "slug": "sara-duterte-impeachment",
+  "short": "Sara Duterte ousted",
+  "category": "World",
+  "regions": [
+    "World"
+  ],
+  "people": [
+    "Sara Duterte",
+    "Ferdinand Marcos Jr."
+  ],
+  "title": "Sara Duterte's impeachment: how the Philippines removed its vice-president",
+  "dek": "The Philippine Senate convicted Vice-President Sara Duterte on 17 December over unexplained wealth, removing her from office and barring her from public office for life.",
+  "seoTitle": "Sara Duterte impeachment verdict: timeline",
+  "importance": 3,
+  "status": "Convicted 15–4 and removed from office; barred from public office for life",
+  "tone": "hot",
+  "big": "15–4",
+  "delta": "Senate vote to convict",
+  "deltaTone": "neutral",
+  "bigLabel": "Senate vote on 17 December, with one abstention; 14 votes were needed because four senators could not take part (AP, SunStar)",
+  "updated": "2026-12-18",
+  "glance": {
+    "what": "On 17 December the Philippine Senate, sitting as an impeachment court, voted 15 to 4 to convict Vice-President Sara Duterte of amassing more than 817 million pesos ($12.7 million) in unexplained wealth. The verdict removes her from office and bars her from public office for life (AP). She has denied wrongdoing.",
+    "why": "Duterte, elected in 2022, is the highest-ranking official removed by impeachment in the Philippines, a country of more than 110 million people. She had announced she would run for president in 2028; the lifetime ban blocks that under the Senate judgment as it stands (IBTimes UK). Her father, former president Rodrigo Duterte, is on trial at the International Criminal Court.",
+    "next": "President Ferdinand Marcos Jr. is expected to nominate a new vice-president soon (AP). Whether Duterte challenges the verdict in court; her lawyer called for calm and respect for the law."
+  },
+  "keyNumbers": [
+    {
+      "label": "Senate vote",
+      "value": "15–4",
+      "note": "1 abstention; 14 needed",
+      "hot": true
+    },
+    {
+      "label": "Unexplained wealth",
+      "value": "₱817m",
+      "note": "about $12.7m (AP)"
+    },
+    {
+      "label": "Charges filed",
+      "value": "4",
+      "note": "3 dropped in October"
+    },
+    {
+      "label": "Police deployed",
+      "value": "≈ 5,000",
+      "note": "at the Senate and rallies (AP)"
+    }
+  ],
+  "forYou": "Nothing changes for travellers or trade with the Philippines right away. The verdict reshapes the race for the 2028 presidential election, which Duterte had been expected to contest.",
+  "upcoming": [],
+  "next": "Marcos's nomination of a new vice-president; any court challenge by Duterte; her father's ICC trial resumes on 12 January 2027.",
+  "links": [
+    "duterte-icc-trial"
+  ],
+  "events": [
+    {
+      "date": "2026-02-18",
+      "dateLabel": "18 Feb 2026",
+      "phase": "leadership",
+      "title": "Sara Duterte says she will run for president in 2028",
+      "summary": "Vice-President Sara Duterte announced that she would run in the 2028 presidential election, per IBTimes UK. Philippine presidents serve a single six-year term, so President Ferdinand Marcos Jr. cannot run again.",
+      "status": "Stated · Sara Duterte",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "IBTimes UK",
+          "url": "https://www.ibtimes.co.uk/sara-duterte-impeachment-conviction-2028-presidential-run-1839332",
+          "primary": true
+        }
+      ],
+      "added": "2026-12-18"
+    },
+    {
+      "date": "2026-05-01",
+      "dateLabel": "May 2026",
+      "phase": "law",
+      "key": true,
+      "title": "House files impeachment case on four charges",
+      "summary": "An impeachment case against Sara Duterte was filed in May on four charges: unexplained wealth, misuse of confidential state funds, bribery, and a public threat against President Marcos, his wife and a former House speaker, per AP. She denied wrongdoing. The case then went to the Senate, which acts as the court in an impeachment trial.",
+      "status": "Allegation · House prosecutors",
+      "numbers": [
+        {
+          "k": "Charges",
+          "v": "4"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AP (via PBS NewsHour)",
+          "url": "https://www.pbs.org/newshour/world/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth",
+          "primary": true
+        }
+      ],
+      "added": "2026-12-18"
+    },
+    {
+      "date": "2026-10-01",
+      "dateLabel": "Oct 2026",
+      "phase": "law",
+      "title": "Prosecutors drop three charges, keeping only unexplained wealth",
+      "summary": "In October the House prosecutors dropped three of the four charges, saying the unexplained-wealth charge alone was enough to convict, per AP. The Senate trial lasted more than five months in all.",
+      "status": "Reported",
+      "numbers": [
+        {
+          "k": "Charges left",
+          "v": "1"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AP (via PBS NewsHour)",
+          "url": "https://www.pbs.org/newshour/world/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth",
+          "primary": true
+        }
+      ],
+      "added": "2026-12-18"
+    },
+    {
+      "date": "2026-12-17",
+      "dateLabel": "17 Dec 2026",
+      "phase": "law",
+      "key": true,
+      "title": "Senate convicts Sara Duterte 15–4, removing her from office and barring her for life",
+      "summary": "The Philippine Senate, sitting as an impeachment court, voted 15 to 4 to convict Vice-President Sara Duterte of amassing more than 817 million pesos ($12.7 million) in unexplained wealth, which it found a culpable violation of the constitution and a betrayal of public trust. One senator, Alan Peter Cayetano, did not vote and said there was a mistrial. Conviction normally needs 16 of 24 votes, but four senators who had been arrested over corruption allegations or were in hiding could not take part, so the threshold was set at 14; the Supreme Court dismissed Duterte's challenge to that (AP). The verdict removes her from office and bars her from public office for life. Duterte, who denies wrongdoing, did not comment immediately; her lawyer called for calm. President Marcos said: \"Our democracy is alive. Our constitution has triumphed.\" About 5,000 riot police were deployed as supporters and opponents rallied.",
+      "status": "Confirmed · Philippine Senate",
+      "numbers": [
+        {
+          "k": "Vote",
+          "v": "15–4, 1 abstention"
+        },
+        {
+          "k": "Needed",
+          "v": "14 of 20 eligible"
+        },
+        {
+          "k": "Unexplained wealth",
+          "v": "₱817m (≈ $12.7m)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AP (via PBS NewsHour)",
+          "url": "https://www.pbs.org/newshour/world/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth",
+          "primary": true
+        },
+        {
+          "name": "SunStar",
+          "url": "https://www.sunstar.com.ph/manila/sara-duterte-the-verdict"
+        },
+        {
+          "name": "IBTimes UK",
+          "url": "https://www.ibtimes.co.uk/sara-duterte-impeachment-conviction-2028-presidential-run-1839332"
+        }
+      ],
+      "differs": "AP gives the usual threshold as 16 votes before explaining why 14 applied; SunStar and IBTimes UK give only the 14-vote threshold.",
+      "added": "2026-12-18"
+    }
+  ]
+}

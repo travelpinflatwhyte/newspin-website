@@ -13,12 +13,12 @@
   "dek": "How the US–Iran conflict disrupted the world’s most important oil route, and why it matters so much to India.",
   "seoTitle": "Strait of Hormuz crisis 2026: oil and India",
   "importance": 4,
-  "status": "Oil jumps 3.6% as Iran declares a 'new phase' in Hormuz",
+  "status": "At least eight tankers reported attacked in a day; Brent up about 3%",
   "tone": "live",
   "big": "$86.18",
   "delta": "▲ 3.6%",
   "bigLabel": "Brent crude, 16 Dec settle (Reuters, Bloomberg)",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "glance": {
     "what": "Brent crude jumped 3.6% to $86.18 on 16 December, its biggest one-day rise since 5 November, after Iran's Revolutionary Guards said four tankers were on fire in the Strait of Hormuz and declared a 'new phase' of control over shipping (Reuters could not verify the claim), and drones hit two tankers near Iraq's Basra port. Oil had been at a four-month low on 15 December.",
     "why": "India imports most of its crude oil, and a large share of its oil, LNG and almost all its LPG has passed through Hormuz. The government says it absorbed ₹43 of a needed ₹50-a-litre diesel increase.",
@@ -49,7 +49,7 @@
   ],
   "forYou": "Higher oil prices feed into petrol, diesel, cooking gas and airfares, and weaken the rupee.",
   "upcoming": [],
-  "next": "Whether Iran's declared 'new phase' of control in Hormuz changes shipping; further attacks on tankers, including near Basra; whether Qatar's contacts revive US–Iran talks.",
+  "next": "Whether attacks on tankers keep rising after Iran's declared 'new phase' in Hormuz; the fate of seven people missing from the tanker Lilac off Djibouti; whether Qatar's contacts revive US–Iran talks.",
   "links": [
     "rupee-slide-2026",
     "russian-oil",
@@ -2029,6 +2029,41 @@
       ],
       "differs": "Bloomberg also credits a technical 'oversold' signal and thin pre-holiday trading for the rise; Reuters stresses the tanker attacks and a surprise fall in US crude stocks.",
       "added": "2026-12-17"
+    },
+    {
+      "date": "2026-12-17",
+      "dateLabel": "17 Dec 2026",
+      "phase": "world",
+      "title": "At least eight tankers reported attacked in a day; oil rises about 3%",
+      "summary": "Maritime security sources said at least eight tankers were attacked in the 24 hours to 17 December, the most in a single day since the war began, per Oil & Gas Journal and Political.org. The UK Maritime Trade Operations centre (UKMTO), which logs attacks on ships, reported at least five. Two tankers loading fuel near Iraq's Basra port were hit by drones and at least two vessels were damaged off Fujairah in the UAE. Iran's Revolutionary Guards had claimed four tankers on fire the day before; that claim was not independently verified. Separately the tanker Lilac sank off Djibouti on 16 December; Djibouti said 19 of 26 people aboard were rescued and the cause is unknown (The New Arab, citing AFP). Brent crude traded near $88.86 late in the day, about 3% higher; no settlement figure was confirmed. What it means: higher crude prices raise India's import bill.",
+      "status": "Reported",
+      "numbers": [
+        {
+          "k": "Tankers attacked, 24 hrs",
+          "v": "≥ 8 (security sources); ≥ 5 (UKMTO)"
+        },
+        {
+          "k": "Brent, late 17 Dec",
+          "v": "≈ $88.86 (+3.1%)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Oil & Gas Journal",
+          "url": "https://www.ogj.com/general-interest/economics-markets/news/55425950/oil-prices-rise-on-renewed-tanker-attacks",
+          "primary": true
+        },
+        {
+          "name": "Political.org",
+          "url": "https://political.org/2026/12/17/oil-prices-jump-more-than-3-as-iran-escalates-attacks-on-tankers-in-gulf-and-strait-of-hormuz/"
+        },
+        {
+          "name": "The New Arab",
+          "url": "https://www.newarab.com/news/oil-prices-go-attacks-tankers-hormuz-grow"
+        }
+      ],
+      "differs": "Security sources counted at least eight tankers attacked; UKMTO reported at least five. Intraday Brent figures ranged from $88.69 to $89.50 across reports.",
+      "added": "2026-12-18"
     }
   ],
   "deltaTone": "bad"

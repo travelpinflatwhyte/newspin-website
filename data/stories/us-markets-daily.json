@@ -10,58 +10,53 @@
   "dek": "How the S&P 500, Dow and Nasdaq opened and closed each trading day, the gap at the open, and the reasons reporters gave. Dates are US dates; the close comes at 2:30 am IST.",
   "seoTitle": "S&P 500, Dow and Nasdaq today: open, close and gap, day by day",
   "importance": 4,
-  "status": "S&P 500 rises 1.2% as chip stocks rebound",
+  "status": "S&P 500 jumps 3.2% as Nvidia rebounds after Lutnick's hearing",
   "tone": "live",
-  "big": "6,974.08",
-  "delta": "▲ 1.2%",
-  "bigLabel": "S&P 500 close on Wednesday 16 Dec (US time), per AP; up 80.62 points",
-  "updated": "2026-12-17",
+  "big": "7,196.60",
+  "delta": "▲ 3.2%",
+  "bigLabel": "S&P 500 close on Thursday 17 Dec (US time), up 222.52 points (NBC News, Yahoo Finance data)",
+  "updated": "2026-12-18",
   "market": {
     "index": "S&P 500",
     "second": "Dow and Nasdaq",
     "tz": "US time; closes 2:30 am IST"
   },
   "glance": {
-    "what": "On Wednesday 16 December the S&P 500 rose 1.2% to 6,974.08, its biggest gain since the day after Thanksgiving, ending a two-day fall. The Dow rose 0.4% and the Nasdaq 1.5%. Chip stocks led: Nvidia rose 3.4%, AMD 9.2% and Micron 7.9%. US retail sales were flat in November as petrol got cheaper.",
-    "why": "Chip shares rose after China said Trump told Xi Jinping the US is willing to export more chips to China; the White House has not given its own account. High inflation still makes more Fed rate rises likely, which tends to weigh on share prices. Big US moves often set the tone for Indian markets the next trading day.",
-    "next": "Thursday 17 December is the next session."
+    "what": "On Thursday 17 December the S&P 500 rose 3.2% to 7,196.60, the Dow 2.2% to 48,973.79 and the Nasdaq 4.1% to 24,420.18. Nvidia closed about 12% higher after Commerce Secretary Howard Lutnick's Senate hearing on how its chips reached China. It was the second day of gains after a 1.2% rise on Wednesday.",
+    "why": "Nvidia alone is a large slice of the US market, so worry about the investigations into it had weighed on shares; reporters said the hearing eased some of that worry. Oil rose again on tanker attacks near Hormuz. Big US moves often set the tone for Indian markets the next trading day.",
+    "next": "Friday 18 December is the next session."
   },
   "keyNumbers": [
     {
-      "label": "S&P 500, 16 Dec",
-      "value": "6,974.08",
-      "note": "+1.2%",
+      "label": "S&P 500, 17 Dec",
+      "value": "7,196.60",
+      "note": "+3.2%",
       "hot": true
     },
     {
       "label": "Dow",
-      "value": "47,916.42",
-      "note": "+0.4%"
+      "value": "48,973.79",
+      "note": "+2.2%"
     },
     {
       "label": "Nasdaq",
-      "value": "23,448.50",
-      "note": "+1.5%"
+      "value": "24,420.18",
+      "note": "+4.1%"
     },
     {
-      "label": "Brent crude",
-      "value": "$86.18",
-      "note": "16 Dec settle, +3.6% (Reuters)"
+      "label": "Nvidia",
+      "value": "≈ +12%",
+      "note": "≈ $350 bn added (NBC)"
     },
     {
-      "label": "US retail sales, Nov",
-      "value": "0.0%",
-      "note": "+0.5% excluding petrol stations (AP)"
-    },
-    {
-      "label": "10-year yield",
-      "value": "4.90%",
-      "note": "from 4.84% (AP)"
+      "label": "Nasdaq 100",
+      "value": "+4.4%",
+      "note": "> $1.5 trn added (NBC)"
     }
   ],
   "forYou": "Indian IT companies earn much of their money in the US, and foreign investors move money between the two markets, so a sharp Wall Street fall often shows up in Indian shares the next morning. This is information, not investment advice.",
   "upcoming": [],
-  "next": "Next session: Thursday 17 December.",
+  "next": "Next session: Friday 18 December.",
   "links": [
     "india-markets-daily",
     "nvidia-huang-investigation",
@@ -1475,6 +1470,54 @@
       ],
       "differs": "The Company Chronicle gives Brent at $86.65 (+4.2%), an intraday price at about 3:10 pm ET; Reuters and Bloomberg give the settlement as $86.18. The previous day's 10-year yield is given as 4.84% here (AP, late Tuesday) and 4.83% in the 15 Dec wrap.",
       "added": "2026-12-17"
+    },
+    {
+      "date": "2026-12-17",
+      "dateLabel": "17 Dec 2026",
+      "phase": "market",
+      "key": true,
+      "title": "S&P 500 jumps 3.2% and the Nasdaq 4.1% as Nvidia rises about 12% after Lutnick's hearing",
+      "summary": "The S&P 500 rose 222.52 points, or 3.2%, to 7,196.60 on Thursday, per NBC News and Yahoo Finance data. The Dow rose 1,057.37 points (2.2%) to 48,973.79 and the Nasdaq composite 971.68 points (4.1%) to 24,420.18. Nvidia closed about 12% higher, adding roughly $350 billion in market value, per NBC News. NBC said the Nasdaq 100, up 4.4%, added more than $1.5 trillion in value. Reporters linked the rise to Commerce Secretary Howard Lutnick's Senate hearing: NBC said the department viewed it as \"unlikely\" that Nvidia's chips went \"directly\" to China from the company, and CNN quoted a market strategist who said the hearing gave \"no smoking gun\". Moderna shares also jumped after early bladder cancer vaccine results. Oil rose more than 3% after more attacks on tankers near Hormuz. No report gave the S&P 500's opening level. What it means: the biggest one-day rise in this tracker since it began; it may lift Indian shares on Friday morning.",
+      "status": "Market data · NBC News, IBTimes",
+      "numbers": [
+        {
+          "k": "S&P 500",
+          "v": "7,196.60 (+222.52, +3.2%)"
+        },
+        {
+          "k": "Dow",
+          "v": "48,973.79 (+1,057.37, +2.2%)"
+        },
+        {
+          "k": "Nasdaq",
+          "v": "24,420.18 (+971.68, +4.1%)"
+        },
+        {
+          "k": "Nvidia",
+          "v": "≈ +12%"
+        },
+        {
+          "k": "Nasdaq 100",
+          "v": "+4.4%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "NBC News (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tech-stocks-gain-1-5-185011319.html",
+          "primary": true
+        },
+        {
+          "name": "IBTimes (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ai-trade-gaining-steam-again-210534167.html"
+        },
+        {
+          "name": "CNN (via Yahoo Finance)",
+          "url": "https://au.finance.yahoo.com/news/nvidia-catapults-us-stocks-lutnick-182525575.html"
+        }
+      ],
+      "differs": "IBTimes, writing just after the close, gave the Dow as up 1.99%; the closing quote on the NBC and IBTimes pages and NBC's text give +2.2% (1,057 points). CNN's figures (S&P 500 +3.13%, Nvidia +10%) were taken before the close.",
+      "added": "2026-12-18"
     }
   ]
 }

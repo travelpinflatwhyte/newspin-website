@@ -377,6 +377,14 @@
         "quant fund"
       ],
       "def": "An investment fund that uses computer models and data, rather than human judgment, to decide what to buy and sell."
+    },
+    {
+      "term": "veto override",
+      "def": "When Congress passes a law the US president has rejected (vetoed). It needs a two-thirds vote in both the House and the Senate.",
+      "also": [
+        "override the veto",
+        "overrode the veto"
+      ]
     }
   ]
 }

@@ -16,11 +16,11 @@
   "dek": "From Claude 4 to the Mythos-class models, a pause under US export controls, and a Nasdaq listing on 19 November 2026.",
   "seoTitle": "Anthropic timeline 2025–2026: Claude models, IPO",
   "importance": 4,
-  "status": "Offers up to $100 million to test Claude's biology ideas; in talks to borrow about $17 billion for chips (Bloomberg)",
+  "status": "Shares close at a record $155.07 before joining the Nasdaq-100 on 21 Dec",
   "tone": "hot",
-  "big": "$129.22",
-  "delta": "▲ 4.9% on 15 Dec",
-  "bigLabel": "Anthropic's share price at the close on 15 Dec (US time), per AI Stock Wire; IPO price $83",
+  "big": "$155.07",
+  "delta": "▲ 12.8% on 18 Dec",
+  "bigLabel": "Anthropic's share price at the close on Friday 18 Dec (US time), a record, per The Circuitry and Yahoo Finance; IPO price $83",
   "glance": {
     "what": "Anthropic has been listed on Nasdaq since 19 November at an IPO price of $83. On 15 December, the first day insiders could sell up to 303 million shares, the stock hit a record intraday high of $131.84 and closed at $129.22. The same day it signed a 15-year, A$3 billion-plus lease for a Sydney data centre. It joins the Nasdaq-100 on 21 December.",
     "why": "Claude is one of the leading AI assistants, especially for coding and business use, and Anthropic's listing is a test of how investors value AI labs.",
@@ -1718,7 +1718,50 @@
         }
       ],
       "added": "2026-12-18"
+    },
+    {
+      "date": "2026-12-18",
+      "dateLabel": "18 Dec 2026",
+      "phase": "market",
+      "title": "Anthropic shares jump 12.8% to a record $155.07 before joining the Nasdaq-100",
+      "summary": "Anthropic's shares rose 12.8% on Friday to close at a record $155.07, up from $137.50 on Thursday, per The Circuitry; Yahoo Finance gave the same close. That values the company at about $2.07 trillion on a fully diluted count, per The Circuitry and Benzinga; other tallies of its value are lower. Benzinga said the shares rose about 27% over the week and about 6% in the last 10 minutes of trading on Friday, as funds that track the Nasdaq-100 had to buy before the close. Anthropic joins that index before the open on Monday 21 December. The Circuitry cited a JPMorgan estimate that index funds must buy about $18.7 billion of the shares. Benzinga also linked the rise to reports that Anthropic is in talks to borrow about $17 billion to buy Nvidia chips. The close is about 87% above the $83 IPO price. What it means: the index entry forces some funds to buy, which can lift a share price for a time; more shares can be sold by early investors from January.",
+      "status": "Market data · The Circuitry, Benzinga",
+      "numbers": [
+        {
+          "k": "Close",
+          "v": "$155.07 (+12.8%)"
+        },
+        {
+          "k": "Value",
+          "v": "≈ $2.07 trn (fully diluted)"
+        },
+        {
+          "k": "Week",
+          "v": "≈ +27%"
+        },
+        {
+          "k": "Index buying (JPMorgan est.)",
+          "v": "≈ $18.7 bn"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Circuitry",
+          "url": "https://thecircuitry.to/article/anthropic-stock-closes-at-a-record-15507-up-128-mxthq36l",
+          "primary": true
+        },
+        {
+          "name": "Benzinga",
+          "url": "https://www.benzinga.com/markets/market-summary/26/12/64322185/anthropic-2-trillion-nike-worst-year-this-week-on-wall-street"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+        }
+      ],
+      "differs": "Market value depends on the share count used: The Circuitry and Benzinga give about $2.07 trillion (fully diluted); The Circuitry notes that Forbes ($1.27 trillion) and CNBC ($1.8 trillion) count fewer shares.",
+      "added": "2026-12-19"
     }
   ],
-  "updated": "2026-12-18"
+  "updated": "2026-12-19"
 }

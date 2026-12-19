@@ -10,21 +10,21 @@
   "dek": "How the S&P 500, Dow and Nasdaq opened and closed each trading day, the gap at the open, and the reasons reporters gave. Dates are US dates; the close comes at 2:30 am IST.",
   "seoTitle": "S&P 500, Dow and Nasdaq today: open, close and gap, day by day",
   "importance": 4,
-  "status": "S&P 500 jumps 3.2% as Nvidia rebounds after Lutnick's hearing",
+  "status": "S&P 500 rises 1.5% for a third day; up 3.3% on the week",
   "tone": "live",
-  "big": "7,196.60",
-  "delta": "▲ 3.2%",
-  "bigLabel": "S&P 500 close on Thursday 17 Dec (US time), up 222.52 points (NBC News, Yahoo Finance data)",
-  "updated": "2026-12-18",
+  "big": "7,301.33",
+  "delta": "▲ 1.5%",
+  "bigLabel": "S&P 500 close on Friday 18 Dec (US time), up 104.73 points (Yahoo Finance, The Company Chronicle)",
+  "updated": "2026-12-19",
   "market": {
     "index": "S&P 500",
     "second": "Dow and Nasdaq",
     "tz": "US time; closes 2:30 am IST"
   },
   "glance": {
-    "what": "On Thursday 17 December the S&P 500 rose 3.2% to 7,196.60, the Dow 2.2% to 48,973.79 and the Nasdaq 4.1% to 24,420.18. Nvidia closed about 12% higher after Commerce Secretary Howard Lutnick's Senate hearing on how its chips reached China. It was the second day of gains after a 1.2% rise on Wednesday.",
-    "why": "Nvidia alone is a large slice of the US market, so worry about the investigations into it had weighed on shares; reporters said the hearing eased some of that worry. Oil rose again on tanker attacks near Hormuz. Big US moves often set the tone for Indian markets the next trading day.",
-    "next": "Friday 18 December is the next session."
+    "what": "On Friday 18 December the S&P 500 rose 1.46% to 7,301.33, the Dow 1.23% to 49,574.63 and the Nasdaq 1.92% to 24,888.18, a third day of gains. Over the week the S&P 500 rose 3.3% and the Nasdaq 5.5%. Micron fell 6.2% on a weaker-than-hoped sales forecast; Anthropic rose 12.8% before joining the Nasdaq-100.",
+    "why": "The week swung from worry about the investigations into Nvidia to a strong rebound after Commerce Secretary Howard Lutnick's Senate hearing on Thursday. Big US moves often set the tone for Indian markets the next trading day.",
+    "next": "Monday 21 December is the next session, when Anthropic joins the Nasdaq-100."
   },
   "keyNumbers": [
     {
@@ -56,7 +56,7 @@
   ],
   "forYou": "Indian IT companies earn much of their money in the US, and foreign investors move money between the two markets, so a sharp Wall Street fall often shows up in Indian shares the next morning. This is information, not investment advice.",
   "upcoming": [],
-  "next": "Next session: Friday 18 December.",
+  "next": "Next session: Monday 21 December.",
   "links": [
     "india-markets-daily",
     "nvidia-huang-investigation",
@@ -1518,6 +1518,53 @@
       ],
       "differs": "IBTimes, writing just after the close, gave the Dow as up 1.99%; the closing quote on the NBC and IBTimes pages and NBC's text give +2.2% (1,057 points). CNN's figures (S&P 500 +3.13%, Nvidia +10%) were taken before the close.",
       "added": "2026-12-18"
+    },
+    {
+      "date": "2026-12-18",
+      "dateLabel": "18 Dec 2026",
+      "phase": "market",
+      "title": "S&P 500 rises 1.5% for a third day of gains; Micron falls 6.2% on its sales forecast",
+      "summary": "The S&P 500 rose 104.73 points, or 1.46%, to 7,301.33 on Friday, per Yahoo Finance and The Company Chronicle. The Dow rose 600.84 points (1.23%) to 49,574.63 and the Nasdaq composite 468.00 points (1.92%) to 24,888.18. It was the third day of gains in a row. Over the week the S&P 500 rose 3.3%, the Nasdaq 5.5% and the Dow 1.2%, per both reports. Micron fell 6.2% to $806.37: its results beat expectations, but its forecast of about $68 billion in sales for next quarter was below some hopes, per Yahoo Finance. Nvidia rose 2.5% to $141.22 (The Company Chronicle). Anthropic rose 12.8% to a record $155.07 before it joins the Nasdaq-100 on Monday. Darden rose 6.0% after its quarterly results. Friday was also a quarterly expiry day for options and index futures, which often adds to trading. The 10-year Treasury yield was about 4.98%, and gold fell about 1.7%. At the open, the S&P 500 was flat, per Yahoo Finance; no report gave its exact opening level. What it means: US shares ended a volatile week higher; Indian markets next trade on Monday.",
+      "status": "Market data · Yahoo Finance, The Company Chronicle",
+      "numbers": [
+        {
+          "k": "S&P 500",
+          "v": "7,301.33 (+104.73, +1.46%)"
+        },
+        {
+          "k": "Dow",
+          "v": "49,574.63 (+600.84, +1.23%)"
+        },
+        {
+          "k": "Nasdaq",
+          "v": "24,888.18 (+468.00, +1.92%)"
+        },
+        {
+          "k": "S&P 500, week",
+          "v": "+3.3%"
+        },
+        {
+          "k": "Micron",
+          "v": "−6.2%"
+        },
+        {
+          "k": "10-year yield",
+          "v": "≈ 4.98%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+          "primary": true
+        },
+        {
+          "name": "The Company Chronicle",
+          "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+        }
+      ],
+      "differs": "The 10-year yield is given as 4.98% (Treasury par yield, The Company Chronicle) and 4.97% (Yahoo Finance text).",
+      "added": "2026-12-19"
     }
   ]
 }

@@ -15,7 +15,7 @@
   "big": "9",
   "delta": "AI firms sued by four states",
   "bigLabel": "Companies named in a lawsuit filed on 16 Dec by four US state attorneys general that asks a court to pause high-risk AI models until an independent monitor finds them safe",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "glance": {
     "what": "In the past two weeks OpenAI, Google, Meta, Anthropic, Alibaba, Zhipu and Microsoft released new models. Nvidia forced out its founder, reported doubled sales, then brought Jensen Huang back, and the US blacklisted Megaspeed, the firm at the centre of the reports. Anthropic listed on Nasdaq, dipped below its IPO price, then rose to a record on 3 December. Nonprofits asked a court to freeze frontier AI, and California sued OpenAI over AI safety. Anthropic and OpenAI have both posted AI-made maths proofs that outside mathematicians have not yet checked. Axios reported that some staff at both firms doubt some unreleased models can be released safely; Dario Amodei called a related Axios claim about him \"absurd\". The FCC approved SpaceX's plan for up to a million AI computing satellites, and Reuters reported that US limits are delaying Chinese models. Amazon released its first open-weight model, Ergo, and the FT reported that OpenAI is struggling to raise $20 billion. On 2 December US security agencies urged a faster move to quantum-safe encryption after AI firms disclosed new findings. On 10 December Anthropic raised its rating of catastrophic misalignment risk, citing an unreleased model, and Time named Dario Amodei its Person of the Year; on 11 December OpenAI released GPT-6.3 Astra. On 14 December OpenAI launched Skydive, which operates a Mac by voice, Google added a free errand-running agent to the Gemini app, and banks began coverage of Anthropic's shares a day before the first insider shares could be sold. On 16 December Google agreed to pay $1 billion to settle FTC claims over Gemini and children's privacy, and launched Gemini Titanium, a cybersecurity model open only to vetted defenders.",
     "why": "AI is now in phones, offices and government services. Who builds it, who pays for it and what rules apply decide what you can use, what it costs and how safe it is.",
@@ -2076,6 +2076,49 @@
         }
       ],
       "added": "2026-12-18"
+    },
+    {
+      "date": "2026-12-18",
+      "dateLabel": "18 Dec 2026",
+      "phase": "market",
+      "title": "Anthropic shares jump 12.8% to a record $155.07 before joining the Nasdaq-100",
+      "summary": "Anthropic's shares rose 12.8% on Friday to close at a record $155.07, up from $137.50 on Thursday, per The Circuitry; Yahoo Finance gave the same close. That values the company at about $2.07 trillion on a fully diluted count, per The Circuitry and Benzinga; other tallies of its value are lower. Benzinga said the shares rose about 27% over the week and about 6% in the last 10 minutes of trading on Friday, as funds that track the Nasdaq-100 had to buy before the close. Anthropic joins that index before the open on Monday 21 December. The Circuitry cited a JPMorgan estimate that index funds must buy about $18.7 billion of the shares. Benzinga also linked the rise to reports that Anthropic is in talks to borrow about $17 billion to buy Nvidia chips. The close is about 87% above the $83 IPO price. What it means: the index entry forces some funds to buy, which can lift a share price for a time; more shares can be sold by early investors from January.",
+      "status": "Market data · The Circuitry, Benzinga",
+      "numbers": [
+        {
+          "k": "Close",
+          "v": "$155.07 (+12.8%)"
+        },
+        {
+          "k": "Value",
+          "v": "≈ $2.07 trn (fully diluted)"
+        },
+        {
+          "k": "Week",
+          "v": "≈ +27%"
+        },
+        {
+          "k": "Index buying (JPMorgan est.)",
+          "v": "≈ $18.7 bn"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Circuitry",
+          "url": "https://thecircuitry.to/article/anthropic-stock-closes-at-a-record-15507-up-128-mxthq36l",
+          "primary": true
+        },
+        {
+          "name": "Benzinga",
+          "url": "https://www.benzinga.com/markets/market-summary/26/12/64322185/anthropic-2-trillion-nike-worst-year-this-week-on-wall-street"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+        }
+      ],
+      "differs": "Market value depends on the share count used: The Circuitry and Benzinga give about $2.07 trillion (fully diluted); The Circuitry notes that Forbes ($1.27 trillion) and CNBC ($1.8 trillion) count fewer shares.",
+      "added": "2026-12-19"
     }
   ],
   "deltaTone": "neutral"

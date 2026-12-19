@@ -14,15 +14,15 @@
  "dek": "After Maduro's capture, the US cut off Cuba's oil. Blackouts followed. Now reports say Washington has offered Cuba's leaders exile, with military options in reserve.",
  "seoTitle": "US–Cuba crisis 2026: timeline",
  "importance": 4,
- "status": "Cuba pardons 709 prisoners; US reportedly wants an answer on exile by year-end",
+ "status": "Cuba revises emergency plans for possible US air strikes; economy set to shrink 12% this year",
  "tone": "hot",
  "big": "3–6",
  "delta": "Cuban leaders reportedly offered exile",
  "deltaTone": "neutral",
  "bigLabel": "Senior Cuban officials offered exile in Turkey, according to a New York Times report of 11 December citing anonymous US officials. Washington has not confirmed it.",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "glance": {
-  "what": "A US oil blockade has left Cuba with long daily blackouts. Reports say the US has offered Cuba's top leaders exile in Turkey and has military plans awaiting approval; ABC News reports the US wants an answer before the end of the year. Cuba calls the reports lies and has activated 'wartime structures' to raise its defences. On 15 December Cuba said it would pardon 709 prisoners before Christmas, calling it a gesture to the Pope.",
+  "what": "A US oil blockade has left Cuba with long daily blackouts, and its economy minister says GDP will shrink 12% this year. Reports say the US has offered Cuba's top leaders exile in Turkey and has military plans awaiting approval; ABC News reports the US wants an answer before the end of the year. Cuba calls the reports lies, has revised its emergency plans for possible US air strikes and is training more reservists. On 15 December it said it would pardon 709 prisoners before Christmas.",
   "why": "About 11 million people live in Cuba, and the UN says the shortages are costing lives. Any US military action against Cuba would be a major event for the Americas and could affect migration, oil markets and US relations with Russia and China.",
   "next": "Whether Trump approves military action or more talks; three of The Atlantic's sources said a decision could come this month, before the new US Congress meets in early January. Cuba says it will not hand over its sovereignty."
  },
@@ -31,6 +31,12 @@
    "label": "Officials offered exile",
    "value": "3–6",
    "note": "NYT report, unconfirmed",
+   "hot": true
+  },
+  {
+   "label": "Cuba's GDP, 2026",
+   "value": "−12%",
+   "note": "economy minister, 18 Dec",
    "hot": true
   },
   {
@@ -279,6 +285,54 @@
    ],
    "differs": "Counts of political prisoners freed come from a rights group and grew during 16 December: Al Jazeera gives at least four by early that day, Reuters at least 17 later.",
    "added": "2026-12-18"
+  },
+  {
+   "date": "2026-12-17",
+   "dateLabel": "17 Dec 2026",
+   "phase": "world",
+   "title": "Cuba revises its emergency plans for possible US air strikes; parliament says it would respond 'with all our forces'",
+   "summary": "General Roberto Legra Sotolongo, first deputy minister of Cuba's armed forces, told the National Assembly that Cuba had revised its emergency plans in case of US air strikes, per Reuters (via Al Jazeera). He said US reconnaissance flights had increased since February and that Cuba had held more than 1,700 local defence exercises. Authorities are training more reservists and militia members and reviewing plans to move civilians who live near possible military targets. In a declaration, parliament warned that US military action would cost many lives on both sides, pledged to respond \"with all our forces\", and called for dialogue. The Pentagon declined to confirm or deny reports of more US troops at Guantanamo Bay.",
+   "status": "Stated · Cuban armed forces, National Assembly",
+   "numbers": [
+    {
+     "k": "Local defence exercises",
+     "v": "1,700+"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera (with Reuters)",
+     "url": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts",
+     "primary": true
+    }
+   ],
+   "added": "2026-12-19"
+  },
+  {
+   "date": "2026-12-18",
+   "dateLabel": "18 Dec 2026",
+   "phase": "trade",
+   "title": "Cuba's economy minister says GDP will shrink 12% in 2026",
+   "summary": "Economy Minister Joaquín Alonso Vázquez said Cuba's economy is set to shrink by 12% this year, per AFP. He called outside pressure \"the most severe in over three decades\" but also blamed problems in Cuba's own economy. He said only 30% of expected tourists came, 73% of hotels closed, and seven international hotel chains pulled out. Nickel and cobalt production has stopped.",
+   "status": "Stated · Cuban government",
+   "numbers": [
+    {
+     "k": "GDP change, 2026",
+     "v": "−12%"
+    },
+    {
+     "k": "Hotels closed",
+     "v": "73%"
+    }
+   ],
+   "sources": [
+    {
+     "name": "AFP (via Yahoo News)",
+     "url": "https://www.yahoo.com/news/us/articles/cubas-gdp-fall-12-2026-155612883.html",
+     "primary": true
+    }
+   ],
+   "added": "2026-12-19"
   }
  ]
 }

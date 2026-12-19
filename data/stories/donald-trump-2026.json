@@ -1,0 +1,558 @@
+{
+ "slug": "donald-trump-2026",
+ "short": "Donald Trump",
+ "category": "People",
+ "regions": [
+  "US",
+  "World"
+ ],
+ "people": [
+  "Donald Trump"
+ ],
+ "companies": [],
+ "title": "Donald Trump in 2026: an Iran war, Maduro's capture, a tariff defeat in court and a veto overridden",
+ "dek": "The US President's second year back in office: war with Iran, Maduro's capture, a Supreme Court tariff loss, a G20 at his resort and a veto overridden.",
+ "seoTitle": "Donald Trump in 2026: timeline",
+ "importance": 3,
+ "status": "47th US President since 20 January 2025; second term",
+ "tone": "hot",
+ "big": "32%",
+ "delta": "unchanged since late Oct",
+ "deltaTone": "neutral",
+ "bigLabel": "Share of US adults who approve of Trump's performance in the Reuters/Ipsos poll completed 7 December 2026, the same as in its four previous polls",
+ "updated": "2026-12-19",
+ "glance": {
+  "what": "Donald Trump has been US President since January 2025, his second term after serving from 2017 to 2021. In 2026 he ordered the raid that captured Venezuela's Nicolás Maduro, launched strikes on Iran with Israel, lost a Supreme Court case on his emergency tariffs, hosted the G20 at his Doral resort, and saw Congress override his veto of an Epstein files bill.",
+  "why": "His decisions on tariffs, the Iran war and oil, and pressure on Cuba affect prices, trade and security around the world, including India's exports and fuel costs.",
+  "next": "He is due to meet Israel's new Prime Minister Gadi Eisenkot at Mar-a-Lago on 22 December. A Christmas ceasefire between Russia and Ukraine he announced is due on 24–26 December. The US–China trade truce ends on 10 January unless extended, and a new Congress meets in January."
+ },
+ "keyNumbers": [
+  {
+   "label": "Approval (Reuters/Ipsos)",
+   "value": "32%",
+   "note": "poll completed 7 Dec",
+   "hot": true
+  },
+  {
+   "label": "Epstein veto override",
+   "value": "415–5 · 98–1",
+   "note": "House · Senate, 17 Dec"
+  },
+  {
+   "label": "House Iran war powers vote",
+   "value": "213–208",
+   "note": "10 Dec"
+  },
+  {
+   "label": "Supreme Court tariff ruling",
+   "value": "6–3 against",
+   "note": "20 Feb"
+  }
+ ],
+ "forYou": "Trump's tariff deals decide what many Indian exporters pay to sell in the US, and the Iran war has moved oil prices, which feed into fuel costs. This is information, not advice.",
+ "links": [
+  "us-tariffs-2026",
+  "west-asia-oil",
+  "cuba-crisis-2026",
+  "epstein-files-law-2026",
+  "ukraine-peace-talks-2026",
+  "india-us-trade-deal",
+  "us-midterms-2026"
+ ],
+ "next": "Meeting with Israel's Prime Minister Eisenkot (22 Dec); Russia–Ukraine Christmas ceasefire he announced (24–26 Dec); US–China trade truce ends unless extended (10 Jan 2027).",
+ "upcoming": [
+  {
+   "date": "2026-12-22",
+   "label": "22 Dec",
+   "text": "Meets Israel's Prime Minister Gadi Eisenkot at Mar-a-Lago"
+  },
+  {
+   "date": "2026-12-24",
+   "label": "24–26 Dec",
+   "text": "Russia–Ukraine Christmas ceasefire announced by Trump is due"
+  },
+  {
+   "date": "2027-01-10",
+   "label": "10 Jan 2027",
+   "text": "US–China trade truce ends unless extended"
+  }
+ ],
+ "events": [
+  {
+   "date": "2025-01-20",
+   "dateLabel": "20 Jan 2025",
+   "phase": "leadership",
+   "title": "Trump is sworn in for a second term as the 47th US President",
+   "summary": "Chief Justice John Roberts swore Donald Trump in inside the Capitol Rotunda in Washington. In his speech he said \"the golden age of America begins right now\". He had first served as President from 2017 to 2021.",
+   "status": "Confirmed",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/amp/politics/donald-trump-sworn-in-as-47th-president-of-the-united-states",
+     "primary": true
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/amp/live-updates/trump-presidential-inauguration-day-2025"
+    }
+   ],
+   "key": true,
+   "added": "2026-12-19"
+  },
+  {
+   "date": "2025-11-19",
+   "dateLabel": "19 Nov 2025",
+   "phase": "law",
+   "title": "Trump signs the first Epstein files law",
+   "summary": "After the House passed it 427 to 1 and the Senate agreed without objection, Trump signed the Epstein Files Transparency Act. It required the Justice Department to release its files on Jeffrey Epstein, a financier who died in jail in 2019 while facing sex-trafficking charges.",
+   "status": "Confirmed · US Congress",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Wikipedia: Epstein Files Transparency Act",
+     "url": "https://en.wikipedia.org/wiki/Epstein_Files_Transparency_Act",
+     "primary": true
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+    }
+   ],
+   "link": "epstein-files-law-2026",
+   "added": "2026-12-19"
+  },
+  {
+   "date": "2026-01-03",
+   "dateLabel": "3 Jan 2026",
+   "phase": "world",
+   "title": "US forces capture Venezuela's Nicolás Maduro in Caracas",
+   "summary": "Trump approved an overnight raid, named Operation Absolute Resolve, on a heavily guarded compound in Caracas. Maduro and his wife were flown out by helicopter and taken to New York, where he faces federal charges including narco-terrorism conspiracy. Trump said the US would \"run the country until such time as we can do a safe, proper and judicious transition\". He and the top US general said no Americans were killed; Venezuela's vice president said Venezuelan civilians and soldiers died, without giving a number.",
+   "status": "Confirmed · Trump, US military; Venezuelan deaths Stated · Venezuelan government",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/how-u-s-forces-captured-venezuelan-leader-nicolas-maduro-in-caracas",
+     "primary": true
+    },
+    {
+     "name": "USNI News",
+     "url": "https://news.usni.org/2026/01/03/maduro-wife-captured-by-american-forces-u-s-to-oversee-venezuela-ahead-of-new-government-trump-says"
+    }
+   ],
+   "key": true,
+   "added": "2026-12-19"
+  },
+  {
+   "date": "2026-01-30",
+   "dateLabel": "30 Jan 2026",
+   "phase": "world",
+   "title": "Trump orders tariffs on countries that sell oil to Cuba",
+   "summary": "With Venezuelan oil to Cuba cut off after Maduro's capture, Trump signed an order calling Cuba's government an \"unusual and extraordinary threat\". It lets the US put extra tariffs on goods from any country that supplies Cuba with oil. Cuba has since suffered island-wide blackouts.",
+   "status": "Confirmed · White House",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/1/30/trump-threatens-tariffs-on-countries-supplying-cuba-with-much-needed-oil",
+     "primary": true
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/12/why-is-trump-ramping-up-pressure-on-cuba-and-where-does-turkiye-fit"
+    }
+   ],
+   "link": "cuba-crisis-2026",
+   "added": "2026-12-19"
+  },
+  {
+   "date": "2026-02-02",
+   "dateLabel": "2 Feb 2026",
+   "phase": "market",
+   "title": "Trump cuts the US tariff on Indian goods to 18% after a call with Modi",
+   "summary": "After a phone call with Prime Minister Narendra Modi, Trump said the US tariff on Indian goods would fall from 25% to 18%. He said Modi \"agreed to stop buying Russian Oil\"; Modi's own post did not mention oil.",
+   "status": "Stated · Trump; Modi",
+   "numbers": [
+    {
+     "k": "US tariff on Indian goods",
+     "v": "18%"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Business Today",
+     "url": "https://www.businesstoday.in/india/story/india-us-trade-deal-trump-cuts-indias-tariffs-from-25-to-18-effective-immediately-after-speaking-to-pm-modi-514298-2026-02-03",
+     "primary": true
+    },
+    {
+     "name": "ThePrint (PTI)",
+     "url": "https://theprint.in/india/president-trump-announces-us-india-trade-deal-lowers-tariffs-from-25-pc-to-18-pc/2844123"
+    }
+   ],
+   "link": "india-us-trade-deal",
+   "added": "2026-12-19"
+  },
+  {
+   "date": "2026-02-20",
+   "dateLabel": "20 Feb 2026",
+   "phase": "law",
+   "title": "Supreme Court rules his emergency tariffs unlawful; he replaces them with a temporary 10% tariff",
+   "summary": "In Learning Resources v. Trump, the Supreme Court ruled 6–3 that an emergency-powers law (IEEPA) does not let the President impose tariffs. That knocked out his 2025 'reciprocal' tariffs. The same day Trump signed an order for a 10% tariff on almost all imports under a different law, which allows such a tariff for up to 150 days.",
+   "status": "Confirmed · US Supreme Court",
+   "numbers": [
+    {
+     "k": "Court vote",
+     "v": "6–3"
+    },
+    {
+     "k": "Temporary tariff",
+     "v": "10%"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Troutman Pepper Locke",
+     "url": "https://www.troutman.com/insights/supreme-court-strikes-down-ieepa-tariffs-trump-responds-with-section-122-global-surcharge/",
+     "primary": true
+    },
+    {
+     "name": "Norton Rose Fulbright",
+     "url": "https://www.nortonrosefulbright.com/en/knowledge/publications/20f2de87/potential-refunds-us-supreme-court-overturns-ieepa-tariffs"
+    },
+    {
+     "name": "ExFreight",
+     "url": "https://www.exfreight.com/ieepa-reciprocal-tariffs-2025-2026-country-rates-and-importer-guide/"
+    }
+   ],
+   "link": "us-tariffs-2026",
+   "key": true,
+   "added": "2026-12-19"
+  },
+  {
+   "date": "2026-02-27",
+   "dateLabel": "27 Feb 2026",
+   "phase": "leadership",
+   "title": "Trump orders federal agencies to stop using Anthropic's AI",
+   "summary": "Trump wrote that he was \"directing EVERY Federal Agency\" to stop using technology from the AI company Anthropic, with six months to phase it out, after the company refused a Pentagon deal on its terms. A judge later blocked the ban for now.",
+   "status": "Stated · Trump",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/02/27/anthropic-pentagon-supply-chain-risk-claude",
+     "primary": true
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/02/27/pentagon-brands-anthropic-ceo-dario-amodei-a-liar-with-a-god-complex-as-deadline-looms-over-ai-use-in-weapons-and-surveillance/"
+    }
+   ],
+   "link": "anthropic-2026",
+   "added": "2026-12-19"
+  },
+  {
+   "date": "2026-02-28",
+   "dateLabel": "28 Feb 2026",
+   "phase": "world",
+   "title": "US and Israel launch strikes on Iran",
+   "summary": "Trump said the US had begun a \"major combat operation\" in Iran aimed at \"eliminating threats from the Iranian regime\", per Al Jazeera. The operation was called Epic Fury. Business Standard reported that the first strikes killed Supreme Leader Ali Khamenei and dozens of officials. Iran hit back across the region and at shipping in the Strait of Hormuz, a key route for the world's oil.",
+   "status": "Confirmed · Trump; Reported (Khamenei's death)",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/2/28/us-israel-bomb-iran-a-timeline-of-talks-and-threats-leading-up-to-attacks",
+     "primary": true
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/world-news/trump-says-iran-war-is-effectively-over-how-the-conflict-unfolded-126111000144_1.html"
+    }
+   ],
+   "link": "west-asia-oil",
+   "key": true,
+   "added": "2026-12-19"
+  },
+  {
+   "date": "2026-05-13",
+   "dateLabel": "13–15 May 2026",
+   "phase": "world",
+   "title": "Trump visits Beijing for talks with Xi Jinping",
+   "summary": "Trump held a summit with China's President Xi Jinping in Beijing, taking about a dozen US business leaders, including Elon Musk, Tim Cook and Jensen Huang. A White House official said the visit aimed at dialogue on \"trade barriers, AI development and geopolitical stability\". The trip had been planned for April and was postponed because of the Iran war.",
+   "status": "Reported",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "AppleInsider",
+     "url": "https://appleinsider.com/articles/26/05/14/tim-cook-is-back-in-china-this-time-with-trump-and-elon-musk",
+     "primary": true
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/business/2026/05/13/trump-china-visit-us-ceos-musk-cook-and-nvidias-huang-join-trade-talks"
+    },
+    {
+     "name": "Wikipedia (trips list)",
+     "url": "https://en.wikipedia.org/wiki/List_of_presidential_trips_made_by_Donald_Trump_(2026)"
+    }
+   ],
+   "added": "2026-12-19"
+  },
+  {
+   "date": "2026-06-14",
+   "dateLabel": "14 Jun 2026",
+   "phase": "world",
+   "title": "Trump announces a deal to end the Iran fighting; it falls apart within weeks",
+   "summary": "After a two-week ceasefire in April and failed talks, Trump announced an agreement to end hostilities, reopen the Strait of Hormuz and lift the US naval blockade of Iran's ports. Business Standard reports that he said in July he believed the ceasefire was over, and reinstated the blockade on 13 July. ABC News (via Good Morning America) said 18 US service members had died in the war by late August.",
+   "status": "Stated · Trump; Reported",
+   "numbers": [
+    {
+     "k": "US service members killed (to 28 Aug)",
+     "v": "18"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/world-news/trump-says-iran-war-is-effectively-over-how-the-conflict-unfolded-126111000144_1.html",
+     "primary": true
+    },
+    {
+     "name": "Good Morning America (ABC News)",
+     "url": "https://www.goodmorningamerica.com/news/story/us-marks-6-months-war-iran-means-americans-135980363"
+    }
+   ],
+   "link": "west-asia-oil",
+   "added": "2026-12-19"
+  },
+  {
+   "date": "2026-11-05",
+   "dateLabel": "5 Nov 2026",
+   "phase": "leadership",
+   "title": "After the midterm elections, Trump says: 'I have total veto power'",
+   "summary": "Two days after the US midterm elections, Trump told The New York Times that he has veto power over legislation and is open to good ideas. The new Congress meets in January 2027.",
+   "status": "Stated",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "WSOC (Cox Media)",
+     "url": "https://www.wsoctv.com/news/trending/election-2026-democrats-capture-both-houses-congress/5ILOWTVABVDPZFYP7VBBCX4EWE/?outputType=amp",
+     "primary": true
+    },
+    {
+     "name": "WFTV (Cox Media)",
+     "url": "https://www.wftv.com/news/trending/election-2026-democrats-capture-both-houses-congress/5ILOWTVABVDPZFYP7VBBCX4EWE/?outputType=amp"
+    }
+   ],
+   "link": "us-midterms-2026",
+   "added": "2026-12-19"
+  },
+  {
+   "date": "2026-11-09",
+   "dateLabel": "9 Nov 2026",
+   "phase": "world",
+   "title": "Trump says the Iran war is 'militarily, effectively over'",
+   "summary": "Speaking at the White House, Trump said the US war in Iran was \"militarily, effectively over\" but that US forces remained \"locked and loaded\". On 1 December he said: \"We're not looking really for an agreement.\" Attacks on tankers in and near the Strait of Hormuz have continued into December.",
+   "status": "Stated · Trump",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/world-news/trump-says-iran-war-is-effectively-over-how-the-conflict-unfolded-126111000144_1.html",
+     "primary": true
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
+     "primary": true
+    }
+   ],
+   "link": "west-asia-oil",
+   "added": "2026-12-19"
+  },
+  {
+   "date": "2026-11-19",
+   "dateLabel": "19 Nov 2026",
+   "phase": "world",
+   "title": "Trump, Xi and Putin meet together in Shenzhen",
+   "summary": "The three leaders met for the first time together, on the sidelines of the APEC summit in China. Their joint declaration did not mention Ukraine. Trump said \"things are happening\" to end the war.",
+   "status": "Confirmed · Kremlin; Stated · Trump",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/trump-sits-down-with-his-friend-putin-chinas-xi-for-unprecedented-trilateral-talks/",
+     "primary": true
+    },
+    {
+     "name": "UNITED24 Media",
+     "url": "https://united24media.com/world/trump-putin-and-xi-sign-joint-declaration-without-mentioning-ukraine-or-europe-24540"
+    },
+    {
+     "name": "The Moscow Times",
+     "url": "https://www.themoscowtimes.com/2026/11/19/us-china-can-help-end-ukraine-war-trump-tells-xi-before-trilateral-with-putin-a94307"
+    }
+   ],
+   "link": "ukraine-peace-talks-2026",
+   "key": true,
+   "added": "2026-12-19"
+  },
+  {
+   "date": "2026-12-07",
+   "dateLabel": "7 Dec 2026",
+   "phase": "leadership",
+   "title": "Polls put his approval in the low to mid 30s",
+   "summary": "A Reuters/Ipsos poll completed on 7 December found 32% of US adults approve of Trump's performance, the same as in its four previous polls since late October. An Emerson College poll of 6–7 December gave 35% approval and 57% disapproval, per Newsweek. Polls are estimates with margins of error.",
+   "status": "Reported · Reuters/Ipsos, Emerson College polls",
+   "numbers": [
+    {
+     "k": "Approval (Reuters/Ipsos)",
+     "v": "32%"
+    },
+    {
+     "k": "Approval (Emerson)",
+     "v": "35%"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Korea Times (Reuters)",
+     "url": "https://www.koreatimes.co.kr/world/20261208/trump-approval-holds-steady-rating-on-economy-edges-higher-reutersipsos-poll-finds",
+     "primary": true
+    },
+    {
+     "name": "Newsweek",
+     "url": "https://newsweek.com/donald-trump-ends-year-record-low-approval-rating-12815638"
+    }
+   ],
+   "added": "2026-12-19"
+  },
+  {
+   "date": "2026-12-10",
+   "dateLabel": "10 Dec 2026",
+   "phase": "law",
+   "title": "House votes 213–208 to direct him to withdraw US forces from the Iran war",
+   "summary": "The House passed a war powers resolution, with four Republicans voting for it, directing Trump to withdraw US forces from hostilities against Iran unless Congress authorises them. It sets no deadline and does not cut funding. The White House said it would create \"immediate, material risks to US forces\". Trump wrote that the US was \"in the process of winning the war with Iran\". It is not clear whether the Senate will vote on it this year.",
+   "status": "Confirmed · House vote; Stated · White House, Trump",
+   "numbers": [
+    {
+     "k": "House vote",
+     "v": "213–208"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans",
+     "primary": true
+    },
+    {
+     "name": "Stars and Stripes",
+     "url": "https://www.stripes.com/theaters/us/2026-12-10/house-passes-war-powers-resolution-23724676.html"
+    }
+   ],
+   "added": "2026-12-19"
+  },
+  {
+   "date": "2026-12-12",
+   "dateLabel": "12 Dec 2026",
+   "phase": "leadership",
+   "title": "Trump signs a stopgap law that funds most of the government to 19 March",
+   "summary": "Trump signed a stopgap spending law after the Senate passed it 82–14, avoiding a shutdown. Most of the government is funded until 19 March 2027. Asked the same day about military action against Cuba, he said: \"Something will probably happen with Cuba over the not-too-distant future.\"",
+   "status": "Confirmed · White House signing; Stated · Trump",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown",
+     "primary": true
+    },
+    {
+     "name": "Time",
+     "url": "https://time.com/article/2026/12/12/trump-signs-stopgap-funding-bill-to-fund-government-through-march/"
+    },
+    {
+     "name": "Roll Call (via The Spokesman-Review)",
+     "url": "https://www.spokesman.com/stories/2026/dec/12/trump-signs-funding-extension-averts-government-sh/"
+    },
+    {
+     "name": "Latin Post",
+     "url": "https://www.latinpost.com/articles/167893/20261214/cuba-says-fables-washington-says-not-yet-where-exile-standoff-stands.htm",
+     "primary": true
+    }
+   ],
+   "link": "us-shutdown-deadline",
+   "added": "2026-12-19"
+  },
+  {
+   "date": "2026-12-14",
+   "dateLabel": "14–15 Dec 2026",
+   "phase": "world",
+   "title": "Trump hosts the G20 at his Doral resort and signs or announces trade deals",
+   "summary": "Opening the G20 summit at Trump National Doral near Miami, Trump said Russia and Ukraine had agreed a \"complete ceasefire\" on 24–26 December. He signed a trade deal with Vietnam and, after meeting Modi, the US and India announced the \"substantial conclusion\" of an interim trade deal. No deal was reached with Mexico. On 15 December he hosted Xi Jinping for dinner; no extension of the US–China trade truce, which ends on 10 January, was announced.",
+   "status": "Confirmed · Reuters, AP; ceasefire Stated · Trump",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178",
+     "primary": true
+    },
+    {
+     "name": "Reuters (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/economy/policy/articles/trump-vietnamese-president-lam-sign-205829807.html",
+     "primary": true
+    },
+    {
+     "name": "The Tribune (ANI)",
+     "url": "https://www.tribuneindia.com/news/bilateral-trade-agreement/deal-about-jobs-exports-investment-innovation-piyush-goyal-hails-signing-of-landmark-india-us-trade-deal-calls-it-historic-big-win",
+     "primary": true
+    },
+    {
+     "name": "Bloomberg (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/technology/articles/china-says-trump-vowed-cooperate-055940542.html"
+    }
+   ],
+   "link": "us-tariffs-2026",
+   "key": true,
+   "added": "2026-12-19"
+  },
+  {
+   "date": "2026-12-16",
+   "dateLabel": "16–17 Dec 2026",
+   "phase": "law",
+   "title": "Trump vetoes a second Epstein files bill; Congress overrides him",
+   "summary": "Trump vetoed the Epstein Files Transparency Act II just before midnight on 16 December, calling it \"old, yesterday's\" news in his veto message. The next day the House voted 415 to 5 and the Senate 98 to 1 to override the veto, so the bill became law. Two-thirds of each chamber was needed.",
+   "status": "Confirmed · White House veto message; US Congress",
+   "numbers": [
+    {
+     "k": "House override vote",
+     "v": "415–5"
+    },
+    {
+     "k": "Senate override vote",
+     "v": "98–1"
+    }
+   ],
+   "sources": [
+    {
+     "name": "AP (via PBS NewsHour)",
+     "url": "https://www.pbs.org/newshour/politics/epstein-files-bill-becomes-law-after-senate-and-house-swiftly-override-trumps-veto",
+     "primary": true
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next"
+    }
+   ],
+   "link": "epstein-files-law-2026",
+   "key": true,
+   "added": "2026-12-19"
+  }
+ ]
+}

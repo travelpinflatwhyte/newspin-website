@@ -16,7 +16,7 @@
  "dek": "From GPT-4.5 to GPT-6 in 19 months, plus a confidential IPO filing, billions in losses and a race with Anthropic.",
  "seoTitle": "OpenAI timeline 2025–2026: GPT-5 to GPT-6, IPO",
  "importance": 4,
- "status": "Claims a proof of Beal's conjecture; sued by four states over high-risk AI",
+ "status": "Releases GPT-Live-1.2, a voice model that can watch video; sued by four states over high-risk AI",
  "tone": "live",
  "big": "≈ $50 bn",
  "delta": "annualised, end-Nov",
@@ -1222,7 +1222,33 @@
    ],
    "differs": "Fortune says the states ask the court to call high-risk AI development an 'abnormally dangerous activity'; NBC16 says 'ultrahazardous activity'. ABC News lists a further demand, that companies spend at least 10% of their computing power on safety research, which is not among the eight requests Fortune lists.",
    "added": "2026-12-17"
+  },
+  {
+   "date": "2026-12-18",
+   "dateLabel": "18 Dec 2026",
+   "phase": "ai",
+   "title": "OpenAI releases GPT-Live-1.2, a ChatGPT voice model that can watch video as it talks",
+   "summary": "OpenAI released GPT-Live-1.2, which replaces the model behind ChatGPT's voice mode. It can watch video, such as a shared screen, while talking, and OpenAI says it is better at following spoken instructions in noisy rooms or with several people talking. OpenAI says it tied or beat rival models on four video benchmarks (SiliconANGLE). Latent Space says it becomes the default voice model for paid ChatGPT plans, with a lighter version for free users, and adds 15 new voices. What it means: ChatGPT's voice assistant can now see what is on your screen or camera as you talk.",
+   "status": "Stated · OpenAI",
+   "sources": [
+    {
+     "name": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/18/google-openai-and-meta-release-new-ai-models",
+     "primary": true
+    },
+    {
+     "name": "Latent Space",
+     "url": "https://latent.space/p/ainews-gpt-live-1-2/"
+    }
+   ],
+   "added": "2026-12-19",
+   "numbers": [
+    {
+     "k": "New voices in ChatGPT",
+     "v": "15 (Latent Space)"
+    }
+   ]
   }
  ],
- "updated": "2026-12-17"
+ "updated": "2026-12-19"
 }

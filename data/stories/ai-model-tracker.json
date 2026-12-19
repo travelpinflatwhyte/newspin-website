@@ -12,10 +12,10 @@
   "importance": 4,
   "status": "Updated with each release",
   "tone": "live",
-  "big": "54",
+  "big": "57",
   "delta": "releases tracked",
   "bigLabel": "Major model launches from the leading AI companies since January 2025",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "glance": {
     "what": "Since January 2025, the leading labs have released a major model roughly every two weeks. OpenAI moved from GPT-4.5 to GPT-6.3 Astra, Anthropic from Claude 4 to Fable 5.2, Google from Gemini 3 to Gemini 4, Meta from Llama to Muse, and Chinese labs closed much of the gap with open models.",
     "why": "Each release changes which AI tools are best and cheapest for writing, coding, search and work. Launches often land within days of each other as companies compete.",
@@ -1355,6 +1355,92 @@
         }
       ],
       "added": "2026-12-18"
+    },
+    {
+      "date": "2026-12-18",
+      "dateLabel": "18 Dec 2026",
+      "phase": "ai",
+      "title": "Google: Gemini Helium",
+      "summary": "Google released Gemini Helium, a mid-priced, general-purpose model that follows Gemini 4 Hydrogen. Google says it is up to 30% more cost-efficient than its previous mid-range model on some coding tasks and made more than 50% fewer 'unrequested actions' in internal tests (SiliconANGLE). Latent Space lists its developer price at $1.50 per million tokens (chunks of text) in and $7.50 out, and says it is rolling out in the Gemini app, Search's AI Mode and Google's developer tools. What it means: a cheaper Gemini model for everyday tasks and for companies building on Google.",
+      "status": "Stated · Google",
+      "sources": [
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/18/google-openai-and-meta-release-new-ai-models",
+          "primary": true
+        },
+        {
+          "name": "Latent Space",
+          "url": "https://latent.space/p/ainews-gpt-live-1-2/"
+        }
+      ],
+      "added": "2026-12-19",
+      "numbers": [
+        {
+          "k": "Cost-efficiency, some coding tasks",
+          "v": "up to 30% better (Google)"
+        },
+        {
+          "k": "API price per 1M tokens",
+          "v": "$1.50 in / $7.50 out (Latent Space)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "dateLabel": "18 Dec 2026",
+      "phase": "ai",
+      "title": "OpenAI: GPT-Live-1.2",
+      "summary": "OpenAI released GPT-Live-1.2, which replaces the model behind ChatGPT's voice mode. It can watch video, such as a shared screen, while talking, and OpenAI says it is better at following spoken instructions in noisy rooms or with several people talking. OpenAI says it tied or beat rival models on four video benchmarks (SiliconANGLE). Latent Space says it becomes the default voice model for paid ChatGPT plans, with a lighter version for free users, and adds 15 new voices. What it means: ChatGPT's voice assistant can now see what is on your screen or camera as you talk.",
+      "status": "Stated · OpenAI",
+      "sources": [
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/18/google-openai-and-meta-release-new-ai-models",
+          "primary": true
+        },
+        {
+          "name": "Latent Space",
+          "url": "https://latent.space/p/ainews-gpt-live-1-2/"
+        }
+      ],
+      "added": "2026-12-19",
+      "numbers": [
+        {
+          "k": "New voices in ChatGPT",
+          "v": "15 (Latent Space)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "dateLabel": "18 Dec 2026",
+      "phase": "ai",
+      "title": "Meta: Muse Glimmer 1.5",
+      "summary": "Meta released Muse Glimmer 1.5, an open-weight model, meaning anyone can download and run it. It has 30 billion parameters and is built to run on an ordinary PC or Mac with a single consumer graphics card; Latent Space says it fits in 32 GB of memory with compression and uses the Apache 2.0 licence. Meta says it scored higher than four similar-sized models on all but one of 18 tests (SiliconANGLE). What it means: developers can run a capable AI model on their own computer without sending data to Meta.",
+      "status": "Stated · Meta",
+      "sources": [
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/18/google-openai-and-meta-release-new-ai-models",
+          "primary": true
+        },
+        {
+          "name": "Latent Space",
+          "url": "https://latent.space/p/ainews-gpt-live-1-2/"
+        }
+      ],
+      "added": "2026-12-19",
+      "numbers": [
+        {
+          "k": "Size",
+          "v": "30 billion parameters"
+        },
+        {
+          "k": "Licence",
+          "v": "Apache 2.0 (open)"
+        }
+      ]
     }
   ],
   "order": "desc"

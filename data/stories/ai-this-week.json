@@ -2119,6 +2119,26 @@
       ],
       "differs": "Market value depends on the share count used: The Circuitry and Benzinga give about $2.07 trillion (fully diluted); The Circuitry notes that Forbes ($1.27 trillion) and CNBC ($1.8 trillion) count fewer shares.",
       "added": "2026-12-19"
+    },
+    {
+      "date": "2026-12-18",
+      "dateLabel": "18 Dec 2026",
+      "phase": "ai",
+      "title": "Google, OpenAI and Meta release new models on the same day: Gemini Helium, GPT-Live-1.2 and Muse Glimmer 1.5",
+      "summary": "On 18 December Google released Gemini Helium, a cheaper mid-range model it says is up to 30% more cost-efficient on some coding tasks. OpenAI released GPT-Live-1.2, a new ChatGPT voice model that can watch video, such as a shared screen, while it talks. Meta released Muse Glimmer 1.5, a 30-billion-parameter open model that anyone can download and run on a single PC (SiliconANGLE). Thinking Machines Lab, a start-up, also previewed a real-time voice-and-video model, Inkling Interaction (SiliconANGLE, Latent Space). What it means: AI voice assistants that can see your screen, and capable models that run on home computers, are arriving quickly.",
+      "status": "Stated · Google, OpenAI, Meta",
+      "sources": [
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/18/google-openai-and-meta-release-new-ai-models",
+          "primary": true
+        },
+        {
+          "name": "Latent Space",
+          "url": "https://latent.space/p/ainews-gpt-live-1-2/"
+        }
+      ],
+      "added": "2026-12-19"
     }
   ],
   "deltaTone": "neutral"

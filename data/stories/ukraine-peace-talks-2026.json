@@ -14,14 +14,14 @@
   "dek": "US-brokered talks resumed in November and agreed a prisoner swap. Since then Ukraine has hit the Crimean bridge and Russia has kept striking Kyiv and the grid.",
   "seoTitle": "Russia–Ukraine peace talks 2026: timeline",
   "importance": 4,
-  "status": "Swap's second stage done: 1,002 freed from each side; holiday ceasefires from 24 December",
+  "status": "Zelenskyy expects the next Abu Dhabi round after the New Year holidays; holiday ceasefires from 24 December",
   "tone": "live",
   "big": "2,004",
   "delta": "prisoners freed in the swap",
   "bigLabel": "Prisoners of war freed in the first two stages of the Belarus swap, 15–16 Dec (1,002 from each side), per Russia's defence ministry and Ukrainian MP Davyd Arakhamia",
-  "updated": "2026-12-17",
+  "updated": "2026-12-19",
   "glance": {
-    "what": "Russia and Ukraine began their largest prisoner exchange in Belarus on 15 December, freeing 500 prisoners of war each in the first stage, with a second stage due on 16 December. Both sides have agreed to three holiday ceasefires: 24–26 December, 31 December–2 January and 6–8 January. The G20's final text, issued on 15 December, did not mention the war.",
+    "what": "Russia and Ukraine freed 1,002 prisoners of war each in Belarus on 15–16 December, the largest swap of the war, and a third stage of about 700 each is tentatively planned before year-end. Both sides have agreed to three holiday ceasefires: 24–26 December, 31 December–2 January and 6–8 January. On 18 December Zelenskyy said the next round of talks in Abu Dhabi would likely take place after the New Year holidays, if the US wants it.",
     "why": "It is Europe's largest war since 1945. Its course affects energy and food prices, sanctions on Russia (including on the oil India buys) and European security.",
     "next": "A swap of 3,404 prisoners began in Belarus on 15 December and is due to finish on 16 December. Russia's defence ministry ordered three 48-hour ceasefires from 24 December, 31 December and 6 January; Zelenskyy says Ukraine agreed to three ceasefire periods but the military details are still being worked out, and Kyiv and Trump gave longer windows. At the G20 Putin said Ukraine's leaders must \"confirm their legitimacy\" before a peace deal. Russia wants all of Donbas; Zelenskyy has offered a ceasefire along the current front line but will not recognise annexed land."
   },
@@ -66,7 +66,7 @@
       "text": "Orthodox Christmas ceasefire (Russia's order: 48 hours from 6 Jan)"
     }
   ],
-  "next": "A third swap stage of about 700 from each side before year-end; whether the holiday ceasefires hold.",
+  "next": "A third swap stage of about 700 from each side before year-end; whether the holiday ceasefires hold; a possible Abu Dhabi round after the New Year holidays.",
   "links": [
     "russian-oil",
     "russia-nato-eastern-flank"
@@ -1371,6 +1371,26 @@
         }
       ],
       "added": "2026-12-17"
+    },
+    {
+      "date": "2026-12-18",
+      "dateLabel": "18 Dec 2026",
+      "phase": "world",
+      "title": "Zelenskyy says the next round of talks in Abu Dhabi will likely come after the New Year holidays",
+      "summary": "Zelenskyy told journalists on 18 December that Ukraine has proposed to the US that peace talks continue in Abu Dhabi, and that the US side needs to discuss it with Moscow. \"If the American side wants it, the meeting in Abu Dhabi will take place after all these holidays,\" he said, per UNITED24 Media, citing hromadske. He gave no date. The last three-way round (Ukraine, US, Russia) was in Abu Dhabi on 10–11 November. Zelenskyy said he expects another prisoner swap during the holiday ceasefires, and that he and Trump discussed extending the ceasefire beyond 8 January: \"We shall see\" (Anadolu via A News). Politico, citing an unnamed official, reported that US Secretary of State Marco Rubio had stopped taking Zelenskyy's calls; Zelenskyy disputed this (A News). What it means: no new talks are expected before January.",
+      "status": "Stated · Zelenskyy",
+      "sources": [
+        {
+          "name": "UNITED24 Media",
+          "url": "https://united24media.com/latest-news/ukraine-proposes-new-round-of-peace-talks-in-abu-dhabi-after-winter-holidays-25372",
+          "primary": true
+        },
+        {
+          "name": "A News (Anadolu)",
+          "url": "https://www.anews.com.tr/world/2026/12/18/zelenskyy-says-new-round-of-ukraine-peace-talks-in-abu-dhabi-possible-after-new-year"
+        }
+      ],
+      "added": "2026-12-19"
     }
   ],
   "deltaTone": "neutral"

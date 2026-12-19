@@ -13,22 +13,22 @@
   "dek": "How the US–Iran conflict disrupted the world’s most important oil route, and why it matters so much to India.",
   "seoTitle": "Strait of Hormuz crisis 2026: oil and India",
   "importance": 4,
-  "status": "At least eight tankers reported attacked in a day; Brent up about 3%",
+  "status": "Iran says two more tankers hit mines (unverified); Brent ends the week near $90",
   "tone": "live",
-  "big": "$86.18",
-  "delta": "▲ 3.6%",
-  "bigLabel": "Brent crude, 16 Dec settle (Reuters, Bloomberg)",
-  "updated": "2026-12-18",
+  "big": "$90.01",
+  "delta": "▲ 0.4%",
+  "bigLabel": "Brent crude, 18 Dec settle (Reuters via EnergyNow); up about 6.2% for the week",
+  "updated": "2026-12-19",
   "glance": {
-    "what": "Brent crude jumped 3.6% to $86.18 on 16 December, its biggest one-day rise since 5 November, after Iran's Revolutionary Guards said four tankers were on fire in the Strait of Hormuz and declared a 'new phase' of control over shipping (Reuters could not verify the claim), and drones hit two tankers near Iraq's Basra port. Oil had been at a four-month low on 15 December.",
+    "what": "Brent crude settled at about $90 a barrel on 18 December, up about 6.2% for the week, after a run of reported attacks on tankers in and near the Strait of Hormuz. Iran's navy said two more tankers hit mines and caught fire on 18 December (not independently verified), and Iran's strait authority told ships that crossed without its approval to take 'remedial action' by 31 December. Oil had touched a four-month low of $82.61 on 15 December.",
     "why": "India imports most of its crude oil, and a large share of its oil, LNG and almost all its LPG has passed through Hormuz. The government says it absorbed ₹43 of a needed ₹50-a-litre diesel increase.",
     "next": "Brent fell just under 19% in November, its first monthly fall since June, then jumped nearly 5% on 1 December after Iran's Revolutionary Guards claimed more tankers hit mines near Hormuz (unconfirmed). It fell about 2% on 3 December as US stockpiles grew. The US says the main shipping lanes are clear of mines. Iran says it will keep restricting the strait until the US accepts its terms; Qatar says contacts continue to revive talks. OPEC+ put off decisions on later 2027 quotas to 6 June 2027. On 5 December the Indian-flagged tanker Desh Viraat was hit by an unknown projectile off Fujairah; all 33 Indian crew are safe. On 7 December a Qatari gas tanker was hit in the strait; Qatar blamed Iran. On 9 December a Houthi strike hit Riyadh's Kingdom Tower, injuring 13, but Brent fell to $89.70 as US fuel stocks rose. On 10 December Gadi Eisenkot replaced Benjamin Netanyahu as Israel's prime minister, and the US House voted 213–208 to end the Iran war unless Congress authorises it. Brent fell 6% to $84.77 on 11 December, its lowest since August. On 12 December the Houthis claimed attacks on Jeddah port and a Saudi oil pipeline (unverified). On 13 December Iran's Guards said five tankers hit mines in Hormuz; the US military called the claim false. Brent settled at $84.78 on 14 December."
   },
   "keyNumbers": [
     {
-      "label": "Brent, 14 Dec",
-      "value": "$84.78",
-      "note": "settlement, little changed (AP)",
+      "label": "Brent, 18 Dec",
+      "value": "$90.01",
+      "note": "settlement, +6.2% on the week (Reuters)",
       "hot": true
     },
     {
@@ -48,8 +48,14 @@
     }
   ],
   "forYou": "Higher oil prices feed into petrol, diesel, cooking gas and airfares, and weaken the rupee.",
-  "upcoming": [],
-  "next": "Whether attacks on tankers keep rising after Iran's declared 'new phase' in Hormuz; the fate of seven people missing from the tanker Lilac off Djibouti; whether Qatar's contacts revive US–Iran talks.",
+  "upcoming": [
+    {
+      "date": "2026-12-31",
+      "label": "31 Dec",
+      "text": "Deadline set by Iran's Persian Gulf Strait Authority for ships that crossed without approval to take 'remedial action' (IANS)"
+    }
+  ],
+  "next": "Whether attacks on tankers keep rising; what Iran's strait authority does after its 31 December deadline for ships that crossed without approval; whether Qatar's contacts revive US–Iran talks.",
   "links": [
     "rupee-slide-2026",
     "russian-oil",
@@ -2064,6 +2070,53 @@
       ],
       "differs": "Security sources counted at least eight tankers attacked; UKMTO reported at least five. Intraday Brent figures ranged from $88.69 to $89.50 across reports.",
       "added": "2026-12-18"
+    },
+    {
+      "date": "2026-12-18",
+      "dateLabel": "18 Dec 2026",
+      "phase": "world",
+      "title": "Iran's army says two more tankers hit mines and caught fire; Brent ends the week up about 6%",
+      "summary": "Iran's regular navy said on 18 December that two 'violating' oil tankers caught fire and stopped after hitting naval mines east of the Strait of Hormuz. It said the ships had switched off their identification systems and entered a 'forbidden' area. It gave no ship names, and the claim was not independently verified (IANS, citing Xinhua). A day earlier Reuters said it could not verify similar claims by the Revolutionary Guards and the navy (MarineLink, citing Reuters). Iran's Persian Gulf Strait Authority, which demands voyage details and transit fees, said ships that crossed without its approval in the past five months may get 'special consideration' if they take remedial action by 31 December. Brent crude settled at about $90 on 18 December, up 0.4% on the day and about 6.2% for the week; US crude (WTI) fell 0.3% to $81.25 (Reuters via Nation Thailand and EnergyNow). JPMorgan said the region's crude exports are running at 110% of pre-war levels. What it means: oil is back near $90 a barrel, which raises India's import bill.",
+      "status": "Allegation · Iran's navy (tanker claim); Market data (prices)",
+      "numbers": [
+        {
+          "k": "Brent, 18 Dec settle",
+          "v": "≈ $90.01 (+0.4%)"
+        },
+        {
+          "k": "Brent, week",
+          "v": "+6.2%"
+        },
+        {
+          "k": "WTI, 18 Dec settle",
+          "v": "$81.25 (−0.3%)"
+        },
+        {
+          "k": "Strait authority deadline",
+          "v": "31 Dec"
+        }
+      ],
+      "sources": [
+        {
+          "name": "IANS via ap7am",
+          "url": "https://www.ap7am.com/en/141743/irans-army-says-two-violating-tankers-ablaze-east-of-hormuz-strait",
+          "primary": true
+        },
+        {
+          "name": "MarineLink (Reuters)",
+          "url": "https://www.marinelink.com/news/iran-claims-two-tankers-hit-mines-545163"
+        },
+        {
+          "name": "Nation Thailand (Reuters)",
+          "url": "https://www.nationthailand.com/news/world/40074805"
+        },
+        {
+          "name": "EnergyNow",
+          "url": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
+        }
+      ],
+      "differs": "Reuters put Brent's 18 December settlement at $90.01 (per EnergyNow) or $90.02 (per Nation Thailand); the Wall Street Journal reported $90.02.",
+      "added": "2026-12-19"
     }
   ],
   "deltaTone": "bad"

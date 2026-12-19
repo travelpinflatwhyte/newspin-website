@@ -13,7 +13,7 @@
   "dek": "Google went from Gemini 3 to three Gemini 4 models in under a year, while pushing AI into Search, Android and free video tools.",
   "seoTitle": "Google Gemini timeline 2025–2026: Gemini 3 to 4",
   "importance": 4,
-  "status": "Releases Gemini Live Duplex 1 voice model; pays $1 billion to settle FTC children's privacy case",
+  "status": "Releases Gemini Helium, a cheaper mid-range model",
   "tone": "live",
   "big": "Gemini 4",
   "delta": "Argon, Carbon, Hydrogen, Neon",
@@ -809,7 +809,37 @@
         }
       ],
       "added": "2026-12-18"
+    },
+    {
+      "date": "2026-12-18",
+      "dateLabel": "18 Dec 2026",
+      "phase": "ai",
+      "title": "Google releases Gemini Helium, a cheaper mid-range model",
+      "summary": "Google released Gemini Helium, a mid-priced, general-purpose model that follows Gemini 4 Hydrogen. Google says it is up to 30% more cost-efficient than its previous mid-range model on some coding tasks and made more than 50% fewer 'unrequested actions' in internal tests (SiliconANGLE). Latent Space lists its developer price at $1.50 per million tokens (chunks of text) in and $7.50 out, and says it is rolling out in the Gemini app, Search's AI Mode and Google's developer tools. What it means: a cheaper Gemini model for everyday tasks and for companies building on Google.",
+      "status": "Stated · Google",
+      "sources": [
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/18/google-openai-and-meta-release-new-ai-models",
+          "primary": true
+        },
+        {
+          "name": "Latent Space",
+          "url": "https://latent.space/p/ainews-gpt-live-1-2/"
+        }
+      ],
+      "added": "2026-12-19",
+      "numbers": [
+        {
+          "k": "Cost-efficiency, some coding tasks",
+          "v": "up to 30% better (Google)"
+        },
+        {
+          "k": "API price per 1M tokens",
+          "v": "$1.50 in / $7.50 out (Latent Space)"
+        }
+      ]
     }
   ],
-  "updated": "2026-12-18"
+  "updated": "2026-12-19"
 }

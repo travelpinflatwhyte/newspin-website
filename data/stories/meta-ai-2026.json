@@ -16,7 +16,7 @@
  "dek": "After Llama 4 disappointed, Meta spent billions on a new superintelligence lab, dropped the Llama name and shipped the Muse models.",
  "seoTitle": "Meta AI timeline 2025–2026: Llama 4 to Muse",
  "importance": 3,
- "status": "Releases Muse Video 2 and Muse Image 2; Florida subpoenas Meta over its Muse agent",
+ "status": "Releases open model Muse Glimmer 1.5 to run on a single PC; Florida subpoenas Meta over its Muse agent",
  "tone": "live",
  "big": "6",
  "delta": "releases in 6 months",
@@ -617,7 +617,37 @@
     }
    ],
    "added": "2026-12-18"
+  },
+  {
+   "date": "2026-12-18",
+   "dateLabel": "18 Dec 2026",
+   "phase": "ai",
+   "title": "Meta releases Muse Glimmer 1.5, an open model that runs on a single PC",
+   "summary": "Meta released Muse Glimmer 1.5, an open-weight model, meaning anyone can download and run it. It has 30 billion parameters and is built to run on an ordinary PC or Mac with a single consumer graphics card; Latent Space says it fits in 32 GB of memory with compression and uses the Apache 2.0 licence. Meta says it scored higher than four similar-sized models on all but one of 18 tests (SiliconANGLE). What it means: developers can run a capable AI model on their own computer without sending data to Meta.",
+   "status": "Stated · Meta",
+   "sources": [
+    {
+     "name": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/18/google-openai-and-meta-release-new-ai-models",
+     "primary": true
+    },
+    {
+     "name": "Latent Space",
+     "url": "https://latent.space/p/ainews-gpt-live-1-2/"
+    }
+   ],
+   "added": "2026-12-19",
+   "numbers": [
+    {
+     "k": "Size",
+     "v": "30 billion parameters"
+    },
+    {
+     "k": "Licence",
+     "v": "Apache 2.0 (open)"
+    }
+   ]
   }
  ],
- "updated": "2026-12-18"
+ "updated": "2026-12-19"
 }

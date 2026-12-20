@@ -385,6 +385,17 @@
         "override the veto",
         "overrode the veto"
       ]
+    },
+    {
+      "term": "Central Military Commission",
+      "def": "The body that commands China's armed forces. Xi Jinping chairs it."
+    },
+    {
+      "term": "Kuomintang",
+      "also": [
+        "KMT"
+      ],
+      "def": "Taiwan's main opposition party. It favours closer ties with mainland China and opposes Taiwan independence."
     }
   ]
 }

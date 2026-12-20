@@ -9,17 +9,17 @@
   "dek": "An Ebola strain with no approved vaccine has spread across eastern Congo and into four other countries, and fighting is slowing the response.",
   "seoTitle": "Ebola outbreak in Congo 2026: timeline",
   "importance": 4,
-  "status": "Cases still rising in North Kivu and Ituri as fighting hampers the response",
+  "status": "UN extends Congo peacekeeping mission for a year as Ebola cases keep rising",
   "tone": "live",
   "big": "6,710",
   "delta": "deaths, 15 Dec (Congo, CDC)",
   "deltaTone": "bad",
   "bigLabel": "Confirmed Ebola deaths in Congo as of 15 December (CDC), with 13,392 confirmed cases. Counts may change.",
-  "updated": "2026-12-18",
+  "updated": "2026-12-20",
   "glance": {
     "what": "Congo's Ebola outbreak has passed 13,300 confirmed cases and 6,700 confirmed deaths (CDC, 15 December). Almost all new cases are in North Kivu and Ituri, where fighting is making the response harder. WHO has asked the UN Security Council for a truce of at least six months; the UN peacekeeping mission's mandate ends on 20 December.",
     "why": "Ebola spreads through contact with an infected person's body fluids and often kills. This strain has no approved vaccine or treatment. Fighting by armed groups in eastern Congo is hampering health workers, and travellers have carried the virus to other countries, which has led to airport screening and travel rules.",
-    "next": "WHO chief Tedros has asked the UN Security Council to call for a truce of at least six months; the UN peacekeeping mission's mandate, which could include it, ends on 20 December. The US rule that air passengers sign they have not been in Congo runs to 18 December unless changed. The first 200 trial volunteers in Congo began receiving an experimental vaccine on 30 November; WHO hopes for first results in January 2027."
+    "next": "The UN Security Council extended the peacekeeping mission to 20 December 2027 but did not set a specific truce for the Ebola response. The US rule that air passengers sign they have not been in Congo has been extended. The first 200 trial volunteers in Congo began receiving an experimental vaccine on 30 November; WHO hopes for first results in January 2027."
   },
   "keyNumbers": [
     {
@@ -44,14 +44,8 @@
     }
   ],
   "forYou": "The risk to people in India is low. India screens arrivals from Congo, Uganda and South Sudan and advises against non-essential travel there. Anyone flying to the US must sign that they have not been in Congo in the past 21 days, and the US bars foreign nationals who have been in Congo, Uganda or South Sudan in that time.",
-  "upcoming": [
-    {
-      "date": "2026-12-20",
-      "label": "20 Dec",
-      "text": "Mandate of the UN peacekeeping mission in Congo ends; renewal could include a truce demand (AP)"
-    }
-  ],
-  "next": "Whether the Security Council backs WHO's call for a truce when the peacekeeping mandate ends on 20 December; first vaccine trial results, hoped for in January (WHO); the end date of the extended US travel rule.",
+  "upcoming": [],
+  "next": "First vaccine trial results, hoped for in January (WHO); the end date of the extended US travel rule; whether fighting in the east eases after the UN's call on M23 to halt its offensive.",
   "links": [],
   "events": [
     {
@@ -808,6 +802,36 @@
         }
       ],
       "added": "2026-12-18"
+    },
+    {
+      "date": "2026-12-18",
+      "dateLabel": "18 Dec 2026 (New York)",
+      "phase": "world",
+      "title": "UN Security Council extends the Congo peacekeeping mission for a year; no truce demand in the text",
+      "summary": "The UN Security Council voted unanimously on 18 December, New York time, to extend its peacekeeping mission in Congo, known as MONUSCO, until 20 December 2027 (resolution 2845). The resolution urges the M23 rebel group to halt its offensive immediately and calls on Rwanda to withdraw its forces from eastern Congo, per AP. It clarifies the mission's role in supporting a permanent ceasefire, per the UN's meeting summary. The text does not include a specific truce for the Ebola response, which WHO had asked for; the US called in the meeting for an immediate, renewable one-month pause in fighting. The resolution keeps a ceiling of 11,500 troops, per AP. What it means: UN peacekeepers stay in eastern Congo, where fighting has slowed Ebola work.",
+      "status": "Confirmed · UN Security Council",
+      "numbers": [
+        {
+          "k": "Mandate extended to",
+          "v": "20 Dec 2027"
+        },
+        {
+          "k": "Troop ceiling",
+          "v": "11,500"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AP (via CP24)",
+          "url": "https://www.cp24.com/news/world/2026/12/19/un-extends-peacekeeping-mission-in-congo-for-a-year/",
+          "primary": true
+        },
+        {
+          "name": "UN meetings coverage (via National Tribune)",
+          "url": "https://www.nationaltribune.com.au/unanimously-adopting-resolution-2845-2026-security-council-renews-mandate-of-stabilization-mission-in-democratic-republic-of-congo"
+        }
+      ],
+      "added": "2026-12-20"
     }
   ]
 }

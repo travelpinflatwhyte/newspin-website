@@ -14,15 +14,15 @@
  "dek": "After Maduro's capture, the US cut off Cuba's oil. Blackouts followed. Now reports say Washington has offered Cuba's leaders exile, with military options in reserve.",
  "seoTitle": "US–Cuba crisis 2026: timeline",
  "importance": 4,
- "status": "Cuba revises emergency plans for possible US air strikes; economy set to shrink 12% this year",
+ "status": "Trump predicts 'very dramatic' change; Díaz-Canel warns of 'hell on Earth' for any invader but offers dialogue",
  "tone": "hot",
  "big": "3–6",
  "delta": "Cuban leaders reportedly offered exile",
  "deltaTone": "neutral",
  "bigLabel": "Senior Cuban officials offered exile in Turkey, according to a New York Times report of 11 December citing anonymous US officials. Washington has not confirmed it.",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "glance": {
-  "what": "A US oil blockade has left Cuba with long daily blackouts, and its economy minister says GDP will shrink 12% this year. Reports say the US has offered Cuba's top leaders exile in Turkey and has military plans awaiting approval; ABC News reports the US wants an answer before the end of the year. Cuba calls the reports lies, has revised its emergency plans for possible US air strikes and is training more reservists. On 15 December it said it would pardon 709 prisoners before Christmas.",
+  "what": "A US oil blockade has left Cuba with long daily blackouts, and its economy minister says GDP will shrink 12% this year. Reports say the US has offered Cuba's top leaders exile in Turkey and has military plans awaiting approval; ABC News reports the US wants an answer before the end of the year. Cuba calls the reports lies, has revised its emergency plans for possible US air strikes and is training more reservists. On 15 December it said it would pardon 709 prisoners before Christmas. On 18 December Trump said something \"very dramatic and positive\" would happen in Cuba within two years; on 19 December President Díaz-Canel said Cuba would be \"hell on Earth for any invader\" but was willing to talk.",
   "why": "About 11 million people live in Cuba, and the UN says the shortages are costing lives. Any US military action against Cuba would be a major event for the Americas and could affect migration, oil markets and US relations with Russia and China.",
   "next": "Whether Trump approves military action or more talks; three of The Atlantic's sources said a decision could come this month, before the new US Congress meets in early January. Cuba says it will not hand over its sovereignty."
  },
@@ -333,6 +333,31 @@
     }
    ],
    "added": "2026-12-19"
+  },
+  {
+   "date": "2026-12-19",
+   "dateLabel": "19 Dec 2026",
+   "phase": "world",
+   "title": "Trump predicts 'very dramatic' change in Cuba; Díaz-Canel says any invader would find 'hell on Earth'",
+   "summary": "On Friday 18 December Trump told reporters: \"I think something very dramatic and positive will happen with Cuba before two years. It may go faster than that.\" He said he did not want to talk about toppling a government \"right now\", but added that some leaders \"are going to topple\", per AFP. The same day Cuba's deputy foreign minister, Carlos Fernández de Cossío, wrote on X that a possible US military attack on Cuba \"is not a mistake, it's a crime\" (Rio Times). On Saturday 19 December President Miguel Díaz-Canel, closing a session of Cuba's parliament, said Cuba had prepared so that it would become \"hell on Earth for any invader\". He said he did not want a military confrontation with the US and that Cuba was \"genuinely willing\" to settle some differences through \"serious and responsible dialogue\", per AFP. What it means: both sides are trading warnings; no US decision on military action has been announced.",
+   "status": "Stated · Trump, Díaz-Canel",
+   "differs": "AFP says Trump spoke to reporters in Florida; the Rio Times says the remarks came during a White House event with South Korea's president.",
+   "sources": [
+    {
+     "name": "AFP (via Yahoo News)",
+     "url": "https://www.yahoo.com/news/us/articles/cuba-leader-vows-hell-earth-221228312.html",
+     "primary": true
+    },
+    {
+     "name": "Al Arabiya (AFP)",
+     "url": "https://english.alarabiya.net/News/world/2026/12/19/trump-predicts-very-dramatic-events-in-cuba"
+    },
+    {
+     "name": "Rio Times",
+     "url": "https://www.riotimesonline.com/trump-predicts-cuba-change-within-two-years-sanctions-2026-12-19/"
+    }
+   ],
+   "added": "2026-12-20"
   }
  ]
 }

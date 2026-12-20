@@ -9,22 +9,22 @@
   "dek": "From a clean October day to Diwali smog, Stage III curbs and their lifting. How Delhi's air turned this season, and what the rules mean for you.",
   "seoTitle": "Delhi AQI and GRAP 2026: winter pollution timeline",
   "importance": 4,
-  "status": "'Very poor' at 322 on 17 Dec; 'poor' forecast for 18–20 Dec",
+  "status": "Back to 'poor': 250 on 18 Dec, 286 on Sunday morning",
   "tone": "hot",
-  "big": "322",
-  "delta": "▲ from 287",
-  "bigLabel": "Delhi's 24-hour average AQI on 17 Dec (via PTI), in the 'very poor' band; 2 of 59 stations were 'severe'. The official forecast expects 'poor' air from 18 to 20 Dec.",
-  "updated": "2026-12-18",
+  "big": "250",
+  "delta": "▼ from 322",
+  "bigLabel": "Delhi's 24-hour average AQI on 18 Dec (via PTI), in the 'poor' band. On Sunday 20 Dec it was 286 at 7 am (CPCB). The official forecast expects 'poor' to 'very poor' air in the coming days.",
+  "updated": "2026-12-20",
   "glance": {
-    "what": "Delhi's daily AQI rose to 322 on 17 December, the first 'very poor' day since 6 December, up from 287 a day earlier. Two stations, Rohini and Sonia Vihar, were 'severe' at 403. Dense fog covered the city in the morning. GRAP curbs were unchanged.",
+    "what": "Delhi's daily AQI fell to 250 on 18 December, back in the 'poor' band after 322 ('very poor') on 17 December. On Sunday 20 December it was 286 at 7 am, with Punjabi Bagh near 'severe'. Fog and cold mornings continue. GRAP curbs were unchanged.",
     "why": "Air in the 'very poor' and 'severe' bands harms everyone's lungs, especially children, older people and anyone with asthma or heart disease. Each GRAP stage adds limits on construction, vehicles and burning.",
-    "next": "The official early-warning system forecasts 'poor' air from 18 to 20 December, then between 'poor' and 'very poor' for the six days after; whether GRAP curbs are tightened; the fog season."
+    "next": "The official early-warning system forecasts 'poor' to 'very poor' air in the coming days; whether GRAP curbs are tightened; the fog season."
   },
   "keyNumbers": [
     {
-      "label": "Daily AQI, 17 Dec",
-      "value": "322",
-      "note": "very poor; 287 on 16 Dec",
+      "label": "Daily AQI, 18 Dec",
+      "value": "250",
+      "note": "poor; 322 on 17 Dec",
       "hot": true
     },
     {
@@ -51,7 +51,7 @@
       "text": "Entry curbs on non-BS-VI outside vehicles end"
     }
   ],
-  "next": "The official forecast expects 'poor' air from 18 to 20 December, then 'poor' to 'very poor'; whether GRAP curbs are tightened; the fog season.",
+  "next": "The official forecast expects 'poor' to 'very poor' air in the coming days; whether GRAP curbs are tightened; the fog season.",
   "links": [
     "west-asia-oil"
   ],
@@ -1483,7 +1483,42 @@
         }
       ],
       "added": "2026-12-18"
+    },
+    {
+      "date": "2026-12-20",
+      "dateLabel": "20 Dec 2026",
+      "phase": "data",
+      "title": "Delhi's air eases back to 'poor': daily AQI 250 on 18 Dec, 286 on Sunday morning",
+      "summary": "Delhi's 24-hour average AQI fell to 250 on Friday 18 December, in the 'poor' band (201–300), from 322 a day earlier, per PTI; 13 of 59 stations were 'very poor' at 4 pm. On Sunday 20 December the AQI was 286 at 7 am, still 'poor', per CPCB data reported by Business Standard. Punjabi Bagh had the highest reading, near the 'severe' mark, and 26 of 53 stations were above 300. Morning fog and cold continued: the weather office expected a minimum of 7–9°C. The official early-warning system forecasts 'poor' to 'very poor' air for the coming days. No change to the GRAP curbs was reported. What it means: air is still unhealthy, especially for children, older people and anyone with breathing problems.",
+      "status": "Official data",
+      "differs": "For Sunday morning, Business Standard gives 286 (CPCB, 7 am) with Punjabi Bagh at 395; NationPress gives 287 with Punjabi Bagh at 398, citing Delhi's environment department.",
+      "numbers": [
+        {
+          "k": "Daily AQI, 18 Dec",
+          "v": "250"
+        },
+        {
+          "k": "AQI, 20 Dec 7 am",
+          "v": "286"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/india-news/india-news-delhi-air-quality-index-aqi-286-poor-fog-cold-weather-december-20-126122000053_1.html",
+          "primary": true
+        },
+        {
+          "name": "ThePrint (PTI)",
+          "url": "https://theprint.in/india/delhis-aqi-remains-in-poor-category-at-250-13-stations-in-very-poor/3130629/"
+        },
+        {
+          "name": "NationPress",
+          "url": "https://www.nationpress.com/national/delhi-aqi-287-punjabi-bagh-nears-severe-at-398"
+        }
+      ],
+      "added": "2026-12-20"
     }
   ],
-  "deltaTone": "bad"
+  "deltaTone": "good"
 }

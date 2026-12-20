@@ -13,12 +13,12 @@
   "dek": "How the US–Iran conflict disrupted the world’s most important oil route, and why it matters so much to India.",
   "seoTitle": "Strait of Hormuz crisis 2026: oil and India",
   "importance": 4,
-  "status": "Iran says two more tankers hit mines (unverified); Brent ends the week near $90",
+  "status": "Iran's Guards claim four more tankers on fire (unverified); Brent ended last week near $90",
   "tone": "live",
   "big": "$90.01",
   "delta": "▲ 0.4%",
   "bigLabel": "Brent crude, 18 Dec settle (Reuters via EnergyNow); up about 6.2% for the week",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "glance": {
     "what": "Brent crude settled at about $90 a barrel on 18 December, up about 6.2% for the week, after a run of reported attacks on tankers in and near the Strait of Hormuz. Iran's navy said two more tankers hit mines and caught fire on 18 December (not independently verified), and Iran's strait authority told ships that crossed without its approval to take 'remedial action' by 31 December. Oil had touched a four-month low of $82.61 on 15 December.",
     "why": "India imports most of its crude oil, and a large share of its oil, LNG and almost all its LPG has passed through Hormuz. The government says it absorbed ₹43 of a needed ₹50-a-litre diesel increase.",
@@ -2117,6 +2117,26 @@
       ],
       "differs": "Reuters put Brent's 18 December settlement at $90.01 (per EnergyNow) or $90.02 (per Nation Thailand); the Wall Street Journal reported $90.02.",
       "added": "2026-12-19"
+    },
+    {
+      "date": "2026-12-19",
+      "dateLabel": "19 Dec 2026",
+      "phase": "world",
+      "title": "Iran's Guards say four more tankers caught fire in Hormuz on Saturday (unverified)",
+      "summary": "Iran's Revolutionary Guards navy said four tankers caught fire in the Strait of Hormuz on Saturday 19 December, per Iranian state media. It said two struck naval mines early in the day, one north of Oman's Ghanam Island, and two more exploded in the afternoon while moving oil from ship to ship. The Guards said the ships had used 'unauthorised' routes with their tracking systems switched off. No ship was named. Reuters said it could not immediately verify the claim, and BSC News said the UK's maritime security agency UKMTO had posted no warning for that day as of 18:25 UTC. Oil markets were closed for the weekend. On 20 December Iran's parliament approved Hamid Bovard as oil minister, per Reuters (via Express Tribune). What it means: claims of attacks keep coming, but many cannot be checked; the price effect will show when trading reopens on Monday.",
+      "status": "Allegation · IRGC (unverified)",
+      "sources": [
+        {
+          "name": "Express Tribune (Reuters)",
+          "url": "https://tribune.com.pk/story/2646505/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says",
+          "primary": true
+        },
+        {
+          "name": "BSC News",
+          "url": "https://bsc.news/news/iran-four-hormuz-tankers-mines-fire"
+        }
+      ],
+      "added": "2026-12-20"
     }
   ],
   "deltaTone": "bad"

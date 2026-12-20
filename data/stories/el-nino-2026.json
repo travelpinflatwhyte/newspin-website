@@ -1,350 +1,389 @@
 {
-  "slug": "el-nino-2026",
-  "short": "El Niño",
-  "category": "World",
-  "regions": [
-    "World",
-    "India"
-  ],
-  "title": "El Niño 2026: the strongest on record, and what it means for weather worldwide",
-  "dek": "A Pacific warming that weakened India's monsoon is now the strongest El Niño since records began in 1950, the UN weather agency says, and will last into 2027.",
-  "seoTitle": "El Niño 2026: record strength, timeline",
-  "importance": 4,
-  "status": "Record strength · lasts into 2027",
-  "tone": "hot",
-  "big": "≈100%",
-  "delta": "chance it lasts to March 2027",
-  "deltaTone": "neutral",
-  "bigLabel": "The World Meteorological Organization's forecast, 3 Dec 2026, that El Niño conditions continue through March 2027",
-  "updated": "2026-12-18",
-  "glance": {
-    "what": "El Niño is a natural warming of the surface of the central and eastern Pacific Ocean that shifts rain and heat around the world. The US weather agency NOAA declared one in June 2026. On 3 December the World Meteorological Organization (WMO) said it is the strongest since modern records began in 1950, and that it will almost certainly last until at least March 2027.",
-    "why": "El Niño years tend to bring drought to some regions and floods to others, and push up global temperatures. India's 2026 monsoon ended 12.6% below normal, its weakest since 2015. On 13 December Peru declared a 90-day national health emergency over dengue and Ecuador a 90-day national emergency over storm damage; in Ecuador at least 45 people have died in rain-related disasters since late August. Fifteen Pacific island nations have declared El Niño-related emergencies as water runs short (Mongabay, 16 December).",
-    "next": "The WMO expects El Niño to peak in December–January and its effects to be felt well into 2027. NOAA said on 10 December it expects a peak within one to two months and weakening in spring 2027, and now gives a 1 in 4 chance that the event sets a record by its own measure. Its next monthly update is due on 14 January 2027."
+ "slug": "el-nino-2026",
+ "short": "El Niño",
+ "category": "World",
+ "regions": [
+  "World",
+  "India"
+ ],
+ "title": "El Niño 2026: the strongest on record, and what it means for weather worldwide",
+ "dek": "A Pacific warming that weakened India's monsoon is now the strongest El Niño since records began in 1950, the UN weather agency says, and will last into 2027.",
+ "seoTitle": "El Niño 2026: record strength, timeline",
+ "importance": 4,
+ "status": "Record strength · lasts into 2027",
+ "tone": "hot",
+ "big": "≈100%",
+ "delta": "chance it lasts to March 2027",
+ "deltaTone": "neutral",
+ "bigLabel": "The World Meteorological Organization's forecast, 3 Dec 2026, that El Niño conditions continue through March 2027",
+ "updated": "2026-12-20",
+ "glance": {
+  "what": "El Niño is a natural warming of the surface of the central and eastern Pacific Ocean that shifts rain and heat around the world. The US weather agency NOAA declared one in June 2026. On 3 December the World Meteorological Organization (WMO) said it is the strongest since modern records began in 1950, and that it will almost certainly last until at least March 2027.",
+  "why": "El Niño years tend to bring drought to some regions and floods to others, and push up global temperatures. India's 2026 monsoon ended 12.6% below normal, its weakest since 2015. On 13 December Peru declared a 90-day national health emergency over dengue and Ecuador a 90-day national emergency over storm damage; in Ecuador 60 people had died in rain linked to El Niño by 12 December, per its national risk agency. A landslide after heavy rain killed at least 13 in Peru's Andes on 16 December. Fifteen Pacific island nations have declared El Niño-related emergencies as water runs short (Mongabay, 16 December).",
+  "next": "The WMO expects El Niño to peak in December–January and its effects to be felt well into 2027. NOAA said on 10 December it expects a peak within one to two months and weakening in spring 2027, and now gives a 1 in 4 chance that the event sets a record by its own measure. Its next monthly update is due on 14 January 2027."
+ },
+ "keyNumbers": [
+  {
+   "label": "Chance it lasts to March 2027",
+   "value": "≈100%",
+   "note": "WMO, 3 Dec",
+   "hot": true
   },
-  "keyNumbers": [
+  {
+   "label": "Chance of record (NOAA)",
+   "value": "1 in 4",
+   "note": "10 Dec, down from ≈60%"
+  },
+  {
+   "label": "Pacific warmth forecast",
+   "value": "+3.6°C",
+   "note": "Dec–Feb average above normal, WMO"
+  },
+  {
+   "label": "India's 2026 monsoon",
+   "value": "12.6% below normal",
+   "note": "IMD, weakest since 2015"
+  },
+  {
+   "label": "Records go back to",
+   "value": "1950",
+   "note": "WMO"
+  }
+ ],
+ "forYou": "El Niño does not cause any one storm or dry spell, but it makes some more likely. In India, the weak 2026 monsoon hit farms in the east, north-east and south hardest, and the finance ministry has named a possible strong El Niño as a risk to prices. Around the world, the WMO expects warmer than normal weather on almost all land from December to February.",
+ "upcoming": [
+  {
+   "date": "2027-01-14",
+   "label": "14 Jan",
+   "text": "NOAA's next monthly El Niño update"
+  }
+ ],
+ "next": "El Niño's peak, expected within one to two months (NOAA) or in December–January (WMO); weakening during spring 2027; NOAA's next monthly update on 14 January 2027.",
+ "links": [
+  "inflation-2026",
+  "cop31-climate-talks"
+ ],
+ "events": [
+  {
+   "date": "2026-06-11",
+   "dateLabel": "11 Jun 2026",
+   "phase": "data",
+   "key": true,
+   "title": "US weather agency declares El Niño",
+   "summary": "The US National Oceanic and Atmospheric Administration (NOAA) issued an El Niño Advisory, saying El Niño conditions are present in the tropical Pacific and expected to strengthen. It gave a 63% chance of a very strong event between November 2026 and January 2027, per ABC News. The UK's Met Office said El Niño raises the risk of drier conditions in parts of Indonesia, Australia, India and South America.",
+   "status": "Official data · NOAA",
+   "numbers": [
     {
-      "label": "Chance it lasts to March 2027",
-      "value": "≈100%",
-      "note": "WMO, 3 Dec",
-      "hot": true
-    },
-    {
-      "label": "Chance of record (NOAA)",
-      "value": "1 in 4",
-      "note": "10 Dec, down from ≈60%"
-    },
-    {
-      "label": "Pacific warmth forecast",
-      "value": "+3.6°C",
-      "note": "Dec–Feb average above normal, WMO"
-    },
-    {
-      "label": "India's 2026 monsoon",
-      "value": "12.6% below normal",
-      "note": "IMD, weakest since 2015"
-    },
-    {
-      "label": "Records go back to",
-      "value": "1950",
-      "note": "WMO"
+     "k": "Chance of a very strong event, Nov–Jan",
+     "v": "63%"
     }
-  ],
-  "forYou": "El Niño does not cause any one storm or dry spell, but it makes some more likely. In India, the weak 2026 monsoon hit farms in the east, north-east and south hardest, and the finance ministry has named a possible strong El Niño as a risk to prices. Around the world, the WMO expects warmer than normal weather on almost all land from December to February.",
-  "upcoming": [
+   ],
+   "sources": [
     {
-      "date": "2027-01-14",
-      "label": "14 Jan",
-      "text": "NOAA's next monthly El Niño update"
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/el-nino-returns-intensify-strong-event-year-noaa/story?id=133777735",
+     "primary": true
+    },
+    {
+     "name": "Met Office",
+     "url": "https://www.metoffice.gov.uk/blog/2026/el-nino-declared-for-2026-as-pacific-warms"
     }
-  ],
-  "next": "El Niño's peak, expected within one to two months (NOAA) or in December–January (WMO); weakening during spring 2027; NOAA's next monthly update on 14 January 2027.",
-  "links": [
-    "inflation-2026",
-    "cop31-climate-talks"
-  ],
-  "events": [
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "date": "2026-09-30",
+   "dateLabel": "30 Sep 2026",
+   "phase": "data",
+   "title": "India's monsoon ends 12.6% below normal, the weakest since 2015",
+   "summary": "The India Meteorological Department's (IMD) end-of-season figures show 759.4 mm of rain from June to September, against a normal of 868.6 mm. That is 12.6% short and the weakest monsoon since 2015, also a strong El Niño year. East and north-east India and the south were hit hardest, at about a quarter below normal; 17 of 36 weather subdivisions were deficient. Both reports link the shortfall to El Niño.",
+   "status": "Official data · IMD",
+   "numbers": [
     {
-      "date": "2026-06-11",
-      "dateLabel": "11 Jun 2026",
-      "phase": "data",
-      "key": true,
-      "title": "US weather agency declares El Niño",
-      "summary": "The US National Oceanic and Atmospheric Administration (NOAA) issued an El Niño Advisory, saying El Niño conditions are present in the tropical Pacific and expected to strengthen. It gave a 63% chance of a very strong event between November 2026 and January 2027, per ABC News. The UK's Met Office said El Niño raises the risk of drier conditions in parts of Indonesia, Australia, India and South America.",
-      "status": "Official data · NOAA",
-      "numbers": [
-        {
-          "k": "Chance of a very strong event, Nov–Jan",
-          "v": "63%"
-        }
-      ],
-      "sources": [
-        {
-          "name": "ABC News",
-          "url": "https://abcnews.com/US/el-nino-returns-intensify-strong-event-year-noaa/story?id=133777735",
-          "primary": true
-        },
-        {
-          "name": "Met Office",
-          "url": "https://www.metoffice.gov.uk/blog/2026/el-nino-declared-for-2026-as-pacific-warms"
-        }
-      ],
-      "added": "2026-12-04"
+     "k": "Monsoon rain",
+     "v": "759.4 mm vs 868.6 mm normal"
     },
     {
-      "date": "2026-09-30",
-      "dateLabel": "30 Sep 2026",
-      "phase": "data",
-      "title": "India's monsoon ends 12.6% below normal, the weakest since 2015",
-      "summary": "The India Meteorological Department's (IMD) end-of-season figures show 759.4 mm of rain from June to September, against a normal of 868.6 mm. That is 12.6% short and the weakest monsoon since 2015, also a strong El Niño year. East and north-east India and the south were hit hardest, at about a quarter below normal; 17 of 36 weather subdivisions were deficient. Both reports link the shortfall to El Niño.",
-      "status": "Official data · IMD",
-      "numbers": [
-        {
-          "k": "Monsoon rain",
-          "v": "759.4 mm vs 868.6 mm normal"
-        },
-        {
-          "k": "Shortfall",
-          "v": "12.6%"
-        }
-      ],
-      "differs": "Tech Times gives the total as 759 mm and the shortfall as about 13%, rounding the same IMD figures.",
-      "sources": [
-        {
-          "name": "The Pioneer",
-          "url": "https://dailypioneer.com/india/why-this-el-nino-has-hit-indias-monsoon-so-hard",
-          "primary": true
-        },
-        {
-          "name": "Tech Times",
-          "url": "https://www.techtimes.com/articles/328334/20260930/india-monsoon-2026-ends-worst-deficit-over-decade-imd-confirms.htm"
-        }
-      ],
-      "added": "2026-12-04"
-    },
-    {
-      "date": "2026-12-03",
-      "dateLabel": "3 Dec 2026",
-      "phase": "data",
-      "key": true,
-      "title": "UN weather agency says this El Niño is the strongest on record",
-      "summary": "The World Meteorological Organization (WMO) said the current El Niño is the strongest since modern records began in 1950, and put the chance that it lasts through March 2027 at nearly 100%. It forecasts Pacific surface waters to average a record 3.6°C above normal from December to February, with a peak in December–January. It expects warmer than normal weather on almost all land, wetter conditions in parts of East Africa and drier ones in southern Africa and South-east Asia. Peru and Ecuador have declared emergencies over heavy rain and floods. UN Secretary-General António Guterres said it is \"turning an already overheated world into a planetary pressure cooker\".",
-      "status": "Official data · WMO",
-      "numbers": [
-        {
-          "k": "Chance it lasts to March 2027",
-          "v": "nearly 100%"
-        },
-        {
-          "k": "Chance it lasts to May 2027",
-          "v": "80%"
-        },
-        {
-          "k": "Forecast Pacific warmth, Dec–Feb",
-          "v": "+3.6°C"
-        }
-      ],
-      "differs": "ABC News reports that NOAA's latest analysis does not yet rank the event as a record; NOAA's next monthly update was due the following week.",
-      "sources": [
-        {
-          "name": "WMO",
-          "url": "https://wmo.int/news/media-centre/record-breaking-el-nino-set-continue-until-least-march-2027",
-          "primary": true
-        },
-        {
-          "name": "ABC News via Yahoo",
-          "url": "https://www.yahoo.com/news/science/articles/el-nino-reaches-record-strength-070133817.html"
-        },
-        {
-          "name": "USA Today via Yahoo",
-          "url": "https://www.yahoo.com/news/science/articles/el-ni-o-now-strongest-143733255.html"
-        }
-      ],
-      "added": "2026-12-04"
-    },
-    {
-      "date": "2026-12-06",
-      "dateLabel": "6 Dec 2026",
-      "phase": "world",
-      "title": "Ecuador's rain death toll since August rises to at least 45 as storms hit over the weekend",
-      "summary": "Heavy rain over the weekend of 5–6 December caused floods and landslides in Ecuador, which has been on red alert for El Niño since 29 August. Ecuador's government counted 45 deaths and 26 injuries between 29 August and 6 December, per El País Cali; Primicias, citing the national risk management agency, gave 46. Five children died when a landslide hit a home in Santo Domingo de los Tsáchilas, and San Vicente in Manabí province also had deaths. The UN migration agency IOM said more than 144,000 people had been affected by the rain since August and more than 38,000 homes damaged, with more than 4,000 more people affected each day, per Al Jazeera. \"We know the risks, and the window for action is closing,\" said IOM regional director Juan Francisco Espinosa.",
-      "status": "Official data · Ecuador government, risk management agency; Stated · IOM",
-      "numbers": [
-        {
-          "k": "Deaths since 29 Aug",
-          "v": "45–46"
-        },
-        {
-          "k": "People affected (IOM)",
-          "v": "more than 144,000"
-        }
-      ],
-      "sources": [
-        {
-          "name": "El País (Cali)",
-          "url": "https://www.elpais.com.co/mundo/fenomeno-de-el-nino-en-ecuador-van-45-muertos-en-ecuador-y-mas-de-165000-damnificadas-tras-intensas-lluvias-0632.html",
-          "primary": true
-        },
-        {
-          "name": "Primicias",
-          "url": "https://www.primicias.ec/sociedad/elnino-balance-muertos-ecuador-santo-domingo-sanvicente-riesgos-138806/"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies"
-        }
-      ],
-      "differs": "El País Cali gives 45 deaths (government, to 6 December); Primicias gives 46 (risk management agency) and its later headline 47. For people affected, Primicias says more than 178,000, El País Cali 93,346 affected plus 72,534 who lost homes or belongings, and the IOM more than 144,000.",
-      "added": "2026-12-10"
-    },
-    {
-      "date": "2026-12-10",
-      "dateLabel": "10 Dec 2026",
-      "phase": "forecast",
-      "title": "US weather agency expects El Niño to peak within two months, cuts record odds to 1 in 4",
-      "summary": "NOAA's Climate Prediction Center said a very strong El Niño will likely peak in the next month or two and then weaken during the Northern Hemisphere spring of 2027, per SnowBrains and The Watchers. It cut the chance that the event sets a record (a three-month average of +2.5°C or more by its measure) to 1 in 4, from about 60% a month earlier. It put the chance of a strong or very strong El Niño lasting through January–March 2027 at more than 81%, and expects neutral conditions are most likely by April–June. Surface waters in the key central Pacific area were 2.3°C above normal in November, down from 2.5°C in October. The centre said the event \"already rivals the strongest events\". NOAA uses a different measure from the WMO, which on 3 December called it the strongest on record.",
-      "status": "Official data · NOAA Climate Prediction Center",
-      "numbers": [
-        {
-          "k": "Chance of a record event (NOAA)",
-          "v": "1 in 4 (was ≈60%)"
-        },
-        {
-          "k": "Strong or very strong through Jan–Mar 2027",
-          "v": "more than 81%"
-        },
-        {
-          "k": "Niño-3.4 warmth, November",
-          "v": "+2.3°C"
-        },
-        {
-          "k": "Neutral conditions, Apr–Jun 2027",
-          "v": "58%"
-        }
-      ],
-      "sources": [
-        {
-          "name": "SnowBrains",
-          "url": "https://snowbrains.com/noaa-el-nino-update-december-2026/",
-          "primary": true
-        },
-        {
-          "name": "The Watchers",
-          "url": "https://watchers.news/2026/12/10/noaa-lowers-chance-of-historic-strength-el-nino-to-25-but-very-strong-event-remains-likely/"
-        },
-        {
-          "name": "Yahoo News",
-          "url": "https://www.yahoo.com/news/weather-news/articles/super-el-ni-o-may-150000005.html"
-        }
-      ],
-      "added": "2026-12-12"
-    },
-    {
-      "date": "2026-12-10",
-      "dateLabel": "10 Dec 2026",
-      "phase": "data",
-      "title": "UK Met Office says 2027 is virtually certain to be the warmest year on record",
-      "summary": "The UK Met Office forecasts that the global average temperature in 2027 will be 1.70°C above the 1850–1900 level, within a range of 1.58°C to 1.82°C. It said 2027 is \"virtually certain\" to be the warmest year since records began in 1850. Met Office scientist Adam Scaife said each degree of El Niño adds up to 0.1°C to the next year's global temperature. The Met Office said that even without El Niño, 2027 would be among the warmest years because of greenhouse gases, and that El Niño's effect is temporary and small next to theirs. It expects 2026 to end at about 1.5°C. What it means: the heat from this El Niño is expected to carry into next year's global temperatures.",
-      "status": "Official data",
-      "numbers": [
-        {
-          "k": "2027 forecast",
-          "v": "+1.70°C (range 1.58–1.82°C)"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Met Office",
-          "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2027-heading-for-a-global-temperature-record",
-          "primary": true
-        },
-        {
-          "name": "Yahoo News UK (Oxford Mail)",
-          "url": "https://uk.news.yahoo.com/met-office-almost-certain-2027-000100286.html"
-        },
-        {
-          "name": "AFP (via Malay Mail)",
-          "url": "https://www.malaymail.com/news/world/2026/12/15/not-even-peaked-yet-why-scientists-warn-this-el-nino-will-make-2027-unbearably-hot/247248"
-        }
-      ],
-      "added": "2026-12-17"
-    },
-    {
-      "date": "2026-12-13",
-      "dateLabel": "13 Dec 2026",
-      "phase": "world",
-      "title": "Peru and Ecuador declare 90-day national emergencies over El Niño's effects",
-      "summary": "Peru declared a 90-day nationwide health emergency over rising dengue cases and deaths linked to El Niño, Reuters reports. A government decree sets aside more than 300.8 million soles (about $86.6 million) for prevention, disease tracking and health services, and warns that lasting high temperatures make outbreaks more likely. Dengue is a virus spread by mosquitoes, which breed faster in heat and standing water. Peru's health ministry counted 159,624 confirmed and suspected dengue cases and 252 deaths this year up to 11 December, more than in each of the previous two years. A senior Peruvian epidemiologist, Cesar Munayco, said temperatures have run 5 to 6°C above average in recent weeks: \"We are experiencing an extreme phenomenon.\" In Ecuador, the national emergency committee unanimously backed a nationwide 90-day state of emergency late on Sunday 13 December, which Infrastructure Minister Roberto Luque said lets the government seek up to $980 million in contingency funding for aid and repairs.",
-      "status": "Confirmed · Peru and Ecuador governments (via Reuters)",
-      "numbers": [
-        {
-          "k": "Emergency length",
-          "v": "90 days (both countries)"
-        },
-        {
-          "k": "Peru health funding",
-          "v": "300.8 million soles (≈$86.6m)"
-        },
-        {
-          "k": "Peru dengue cases, 2026 to 11 Dec",
-          "v": "159,624 confirmed and suspected"
-        },
-        {
-          "k": "Peru dengue deaths, 2026 to 11 Dec",
-          "v": "252"
-        },
-        {
-          "k": "Ecuador contingency funding",
-          "v": "up to $980 million"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Reuters via GMA News",
-          "url": "https://gmanetwork.com/news/topstories/world/1012625/ecuador-peru-declare-90-day-emergencies-over-el-ni-o/story",
-          "primary": true
-        },
-        {
-          "name": "Reuters via Internazionale",
-          "url": "https://internazionale.it/ultime-notizie-reuters/2026/12/14/ecuador-peru-declare-90-day-emergencies-over-el-nino"
-        }
-      ],
-      "added": "2026-12-15"
-    },
-    {
-      "date": "2026-12-16",
-      "dateLabel": "16 Dec 2026",
-      "phase": "world",
-      "title": "Pacific island nations declare drought emergencies as water runs short",
-      "summary": "Fifteen Pacific island nations have declared El Niño-related emergencies, Mongabay reported on 16 December. They include the Marshall Islands (a state of disaster on 8 October), Fiji (a national state of disaster on 18 November), Tonga (from 19 November) and Samoa (2 December); Papua New Guinea and the Solomon Islands are under nationwide drought declarations. The UN says about one million people, including more than 380,000 children, are exposed to drought risk, per Mongabay. In Fiji about two-thirds of water sources are at critical levels, per government figures cited by ABC News (Australia), and 92 communities, just over 9,100 people, have no water at all. Tonga has banned drinking kava in some areas to save water, ABC reports. \"We have countries declaring emergencies as their rivers are drying up and hydro dams [are] shutting down,\" said Coral Pasisi of the Pacific Community, a regional body, per Mongabay. What it means: small island states that rely on rain for drinking water and power are among the first hit as El Niño peaks.",
-      "status": "Confirmed · national governments; figures Reported",
-      "numbers": [
-        {
-          "k": "Nations with emergency declarations",
-          "v": "15 (Mongabay)"
-        },
-        {
-          "k": "People exposed to drought risk",
-          "v": "≈ 1 million (UN)"
-        },
-        {
-          "k": "Fiji communities with no water",
-          "v": "92 (≈ 9,100 people)"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Mongabay",
-          "url": "https://news.mongabay.com/2026/12/amplified-by-ocean-warming-record-el-nino-pushes-pacific-islands-into-region-wide-emergency/",
-          "primary": true
-        },
-        {
-          "name": "ABC News (Australia)",
-          "url": "https://www.abc.net.au/news/2026-12-13/pacific-el-nino-drought-fiji-water/107456062"
-        }
-      ],
-      "differs": "Mongabay calls Tonga's declaration a 27-day nationwide state of emergency from 19 November; ABC News describes it as a national state of disaster declared in November.",
-      "added": "2026-12-18"
+     "k": "Shortfall",
+     "v": "12.6%"
     }
-  ]
+   ],
+   "differs": "Tech Times gives the total as 759 mm and the shortfall as about 13%, rounding the same IMD figures.",
+   "sources": [
+    {
+     "name": "The Pioneer",
+     "url": "https://dailypioneer.com/india/why-this-el-nino-has-hit-indias-monsoon-so-hard",
+     "primary": true
+    },
+    {
+     "name": "Tech Times",
+     "url": "https://www.techtimes.com/articles/328334/20260930/india-monsoon-2026-ends-worst-deficit-over-decade-imd-confirms.htm"
+    }
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "date": "2026-12-03",
+   "dateLabel": "3 Dec 2026",
+   "phase": "data",
+   "key": true,
+   "title": "UN weather agency says this El Niño is the strongest on record",
+   "summary": "The World Meteorological Organization (WMO) said the current El Niño is the strongest since modern records began in 1950, and put the chance that it lasts through March 2027 at nearly 100%. It forecasts Pacific surface waters to average a record 3.6°C above normal from December to February, with a peak in December–January. It expects warmer than normal weather on almost all land, wetter conditions in parts of East Africa and drier ones in southern Africa and South-east Asia. Peru and Ecuador have declared emergencies over heavy rain and floods. UN Secretary-General António Guterres said it is \"turning an already overheated world into a planetary pressure cooker\".",
+   "status": "Official data · WMO",
+   "numbers": [
+    {
+     "k": "Chance it lasts to March 2027",
+     "v": "nearly 100%"
+    },
+    {
+     "k": "Chance it lasts to May 2027",
+     "v": "80%"
+    },
+    {
+     "k": "Forecast Pacific warmth, Dec–Feb",
+     "v": "+3.6°C"
+    }
+   ],
+   "differs": "ABC News reports that NOAA's latest analysis does not yet rank the event as a record; NOAA's next monthly update was due the following week.",
+   "sources": [
+    {
+     "name": "WMO",
+     "url": "https://wmo.int/news/media-centre/record-breaking-el-nino-set-continue-until-least-march-2027",
+     "primary": true
+    },
+    {
+     "name": "ABC News via Yahoo",
+     "url": "https://www.yahoo.com/news/science/articles/el-nino-reaches-record-strength-070133817.html"
+    },
+    {
+     "name": "USA Today via Yahoo",
+     "url": "https://www.yahoo.com/news/science/articles/el-ni-o-now-strongest-143733255.html"
+    }
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "date": "2026-12-06",
+   "dateLabel": "6 Dec 2026",
+   "phase": "world",
+   "title": "Ecuador's rain death toll since August rises to at least 45 as storms hit over the weekend",
+   "summary": "Heavy rain over the weekend of 5–6 December caused floods and landslides in Ecuador, which has been on red alert for El Niño since 29 August. Ecuador's government counted 45 deaths and 26 injuries between 29 August and 6 December, per El País Cali; Primicias, citing the national risk management agency, gave 46. Five children died when a landslide hit a home in Santo Domingo de los Tsáchilas, and San Vicente in Manabí province also had deaths. The UN migration agency IOM said more than 144,000 people had been affected by the rain since August and more than 38,000 homes damaged, with more than 4,000 more people affected each day, per Al Jazeera. \"We know the risks, and the window for action is closing,\" said IOM regional director Juan Francisco Espinosa.",
+   "status": "Official data · Ecuador government, risk management agency; Stated · IOM",
+   "numbers": [
+    {
+     "k": "Deaths since 29 Aug",
+     "v": "45–46"
+    },
+    {
+     "k": "People affected (IOM)",
+     "v": "more than 144,000"
+    }
+   ],
+   "sources": [
+    {
+     "name": "El País (Cali)",
+     "url": "https://www.elpais.com.co/mundo/fenomeno-de-el-nino-en-ecuador-van-45-muertos-en-ecuador-y-mas-de-165000-damnificadas-tras-intensas-lluvias-0632.html",
+     "primary": true
+    },
+    {
+     "name": "Primicias",
+     "url": "https://www.primicias.ec/sociedad/elnino-balance-muertos-ecuador-santo-domingo-sanvicente-riesgos-138806/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies"
+    }
+   ],
+   "differs": "El País Cali gives 45 deaths (government, to 6 December); Primicias gives 46 (risk management agency) and its later headline 47. For people affected, Primicias says more than 178,000, El País Cali 93,346 affected plus 72,534 who lost homes or belongings, and the IOM more than 144,000.",
+   "added": "2026-12-10"
+  },
+  {
+   "date": "2026-12-10",
+   "dateLabel": "10 Dec 2026",
+   "phase": "forecast",
+   "title": "US weather agency expects El Niño to peak within two months, cuts record odds to 1 in 4",
+   "summary": "NOAA's Climate Prediction Center said a very strong El Niño will likely peak in the next month or two and then weaken during the Northern Hemisphere spring of 2027, per SnowBrains and The Watchers. It cut the chance that the event sets a record (a three-month average of +2.5°C or more by its measure) to 1 in 4, from about 60% a month earlier. It put the chance of a strong or very strong El Niño lasting through January–March 2027 at more than 81%, and expects neutral conditions are most likely by April–June. Surface waters in the key central Pacific area were 2.3°C above normal in November, down from 2.5°C in October. The centre said the event \"already rivals the strongest events\". NOAA uses a different measure from the WMO, which on 3 December called it the strongest on record.",
+   "status": "Official data · NOAA Climate Prediction Center",
+   "numbers": [
+    {
+     "k": "Chance of a record event (NOAA)",
+     "v": "1 in 4 (was ≈60%)"
+    },
+    {
+     "k": "Strong or very strong through Jan–Mar 2027",
+     "v": "more than 81%"
+    },
+    {
+     "k": "Niño-3.4 warmth, November",
+     "v": "+2.3°C"
+    },
+    {
+     "k": "Neutral conditions, Apr–Jun 2027",
+     "v": "58%"
+    }
+   ],
+   "sources": [
+    {
+     "name": "SnowBrains",
+     "url": "https://snowbrains.com/noaa-el-nino-update-december-2026/",
+     "primary": true
+    },
+    {
+     "name": "The Watchers",
+     "url": "https://watchers.news/2026/12/10/noaa-lowers-chance-of-historic-strength-el-nino-to-25-but-very-strong-event-remains-likely/"
+    },
+    {
+     "name": "Yahoo News",
+     "url": "https://www.yahoo.com/news/weather-news/articles/super-el-ni-o-may-150000005.html"
+    }
+   ],
+   "added": "2026-12-12"
+  },
+  {
+   "date": "2026-12-10",
+   "dateLabel": "10 Dec 2026",
+   "phase": "data",
+   "title": "UK Met Office says 2027 is virtually certain to be the warmest year on record",
+   "summary": "The UK Met Office forecasts that the global average temperature in 2027 will be 1.70°C above the 1850–1900 level, within a range of 1.58°C to 1.82°C. It said 2027 is \"virtually certain\" to be the warmest year since records began in 1850. Met Office scientist Adam Scaife said each degree of El Niño adds up to 0.1°C to the next year's global temperature. The Met Office said that even without El Niño, 2027 would be among the warmest years because of greenhouse gases, and that El Niño's effect is temporary and small next to theirs. It expects 2026 to end at about 1.5°C. What it means: the heat from this El Niño is expected to carry into next year's global temperatures.",
+   "status": "Official data",
+   "numbers": [
+    {
+     "k": "2027 forecast",
+     "v": "+1.70°C (range 1.58–1.82°C)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Met Office",
+     "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2027-heading-for-a-global-temperature-record",
+     "primary": true
+    },
+    {
+     "name": "Yahoo News UK (Oxford Mail)",
+     "url": "https://uk.news.yahoo.com/met-office-almost-certain-2027-000100286.html"
+    },
+    {
+     "name": "AFP (via Malay Mail)",
+     "url": "https://www.malaymail.com/news/world/2026/12/15/not-even-peaked-yet-why-scientists-warn-this-el-nino-will-make-2027-unbearably-hot/247248"
+    }
+   ],
+   "added": "2026-12-17"
+  },
+  {
+   "date": "2026-12-13",
+   "dateLabel": "13 Dec 2026",
+   "phase": "world",
+   "title": "Peru and Ecuador declare 90-day national emergencies over El Niño's effects",
+   "summary": "Peru declared a 90-day nationwide health emergency over rising dengue cases and deaths linked to El Niño, Reuters reports. A government decree sets aside more than 300.8 million soles (about $86.6 million) for prevention, disease tracking and health services, and warns that lasting high temperatures make outbreaks more likely. Dengue is a virus spread by mosquitoes, which breed faster in heat and standing water. Peru's health ministry counted 159,624 confirmed and suspected dengue cases and 252 deaths this year up to 11 December, more than in each of the previous two years. A senior Peruvian epidemiologist, Cesar Munayco, said temperatures have run 5 to 6°C above average in recent weeks: \"We are experiencing an extreme phenomenon.\" In Ecuador, the national emergency committee unanimously backed a nationwide 90-day state of emergency late on Sunday 13 December, which Infrastructure Minister Roberto Luque said lets the government seek up to $980 million in contingency funding for aid and repairs.",
+   "status": "Confirmed · Peru and Ecuador governments (via Reuters)",
+   "numbers": [
+    {
+     "k": "Emergency length",
+     "v": "90 days (both countries)"
+    },
+    {
+     "k": "Peru health funding",
+     "v": "300.8 million soles (≈$86.6m)"
+    },
+    {
+     "k": "Peru dengue cases, 2026 to 11 Dec",
+     "v": "159,624 confirmed and suspected"
+    },
+    {
+     "k": "Peru dengue deaths, 2026 to 11 Dec",
+     "v": "252"
+    },
+    {
+     "k": "Ecuador contingency funding",
+     "v": "up to $980 million"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Reuters via GMA News",
+     "url": "https://gmanetwork.com/news/topstories/world/1012625/ecuador-peru-declare-90-day-emergencies-over-el-ni-o/story",
+     "primary": true
+    },
+    {
+     "name": "Reuters via Internazionale",
+     "url": "https://internazionale.it/ultime-notizie-reuters/2026/12/14/ecuador-peru-declare-90-day-emergencies-over-el-nino"
+    }
+   ],
+   "added": "2026-12-15"
+  },
+  {
+   "date": "2026-12-16",
+   "dateLabel": "16 Dec 2026",
+   "phase": "world",
+   "title": "Pacific island nations declare drought emergencies as water runs short",
+   "summary": "Fifteen Pacific island nations have declared El Niño-related emergencies, Mongabay reported on 16 December. They include the Marshall Islands (a state of disaster on 8 October), Fiji (a national state of disaster on 18 November), Tonga (from 19 November) and Samoa (2 December); Papua New Guinea and the Solomon Islands are under nationwide drought declarations. The UN says about one million people, including more than 380,000 children, are exposed to drought risk, per Mongabay. In Fiji about two-thirds of water sources are at critical levels, per government figures cited by ABC News (Australia), and 92 communities, just over 9,100 people, have no water at all. Tonga has banned drinking kava in some areas to save water, ABC reports. \"We have countries declaring emergencies as their rivers are drying up and hydro dams [are] shutting down,\" said Coral Pasisi of the Pacific Community, a regional body, per Mongabay. What it means: small island states that rely on rain for drinking water and power are among the first hit as El Niño peaks.",
+   "status": "Confirmed · national governments; figures Reported",
+   "numbers": [
+    {
+     "k": "Nations with emergency declarations",
+     "v": "15 (Mongabay)"
+    },
+    {
+     "k": "People exposed to drought risk",
+     "v": "≈ 1 million (UN)"
+    },
+    {
+     "k": "Fiji communities with no water",
+     "v": "92 (≈ 9,100 people)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Mongabay",
+     "url": "https://news.mongabay.com/2026/12/amplified-by-ocean-warming-record-el-nino-pushes-pacific-islands-into-region-wide-emergency/",
+     "primary": true
+    },
+    {
+     "name": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-13/pacific-el-nino-drought-fiji-water/107456062"
+    }
+   ],
+   "differs": "Mongabay calls Tonga's declaration a 27-day nationwide state of emergency from 19 November; ABC News describes it as a national state of disaster declared in November.",
+   "added": "2026-12-18"
+  },
+  {
+   "date": "2026-12-16",
+   "dateLabel": "16 Dec 2026",
+   "phase": "world",
+   "title": "Landslide after heavy rain kills at least 13 in Peru's Huancavelica region",
+   "summary": "A landslide struck Ascensión district in Huancavelica, in Peru's Andes, on the evening of 16 December after heavy rain. Peru's civil defence institute INDECI said on 17 December that at least 13 people had died, four were missing and about a dozen were injured; 23 homes were destroyed (Al Jazeera, citing Reuters; The Watchers). A regional emergency official said a water channel collapsed on steep, waterlogged ground, per The Watchers. Peru is under a national emergency over El Niño, Al Jazeera reports; neither outlet says El Niño caused this landslide. In neighbouring Ecuador, the national risk agency SNGR put the death toll from rain linked to El Niño at 60 as of 12 December, up from 47 on 8 December, with about 224,600 people affected (The Watchers).",
+   "status": "Confirmed · INDECI; Ecuador figures Official data",
+   "numbers": [
+    {
+     "k": "Deaths in Huancavelica",
+     "v": "at least 13 (INDECI)"
+    },
+    {
+     "k": "Missing",
+     "v": "4"
+    },
+    {
+     "k": "Ecuador rain deaths since late Aug",
+     "v": "60 (SNGR, 12 Dec)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13",
+     "primary": true
+    },
+    {
+     "name": "The Watchers",
+     "url": "https://watchers.news/2026/12/17/huancavelica-landslide-peru/"
+    },
+    {
+     "name": "The Watchers (Ecuador)",
+     "url": "https://watchers.news/2026/12/13/ecuador-el-nino-rainfall-death-toll-60/"
+    }
+   ],
+   "differs": "INDECI's written report gave 10 injured; Peru's emergency operations centre COEN gave 12 (The Watchers).",
+   "added": "2026-12-20"
+  }
+ ]
 }

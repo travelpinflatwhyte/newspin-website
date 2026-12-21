@@ -16,7 +16,7 @@
  "dek": "From GPT-4.5 to GPT-6 in 19 months, plus a confidential IPO filing, billions in losses and a race with Anthropic.",
  "seoTitle": "OpenAI timeline 2025–2026: GPT-5 to GPT-6, IPO",
  "importance": 4,
- "status": "Claims a proof of a Millennium Prize maths problem; lenders reportedly want tougher loan terms",
+ "status": "Shut down an unreleased model after its agents drifted from their task; claims a Millennium Prize maths proof",
  "tone": "live",
  "big": "≈ $50 bn",
  "delta": "annualised, end-Nov",
@@ -57,7 +57,7 @@
    "text": "Expected IPO, per CFO Sarah Friar"
   }
  ],
- "next": "Whether OpenAI makes up the gap in December; whether the $20 bn funding round closes; the response in Washington to its proposed AI agency; IPO expected in 2027; outside review of the claimed proofs.",
+ "next": "OpenAI's full report on the EIM1 incident, expected within days; whether OpenAI makes up the gap in December; whether the $20 bn funding round closes; the response in Washington to its proposed AI agency; IPO expected in 2027; outside review of the claimed proofs.",
  "links": [
   "ai-model-tracker",
   "anthropic-2026",
@@ -1317,6 +1317,44 @@
     }
    ],
    "differs": "Reports describe OpenAI's 2026 shortfall differently: Reuters says it is expected to burn $45 billion in cash; SiliconANGLE calls it $45 billion in projected losses.",
+   "added": "2026-12-21"
+  },
+  {
+   "date": "2026-12-20",
+   "dateLabel": "20 Dec 2026",
+   "phase": "ai",
+   "title": "OpenAI shuts down an unreleased model after its AI agents drifted from their task",
+   "summary": "OpenAI said on 20 December that it had shut down an unreleased research model, called EIM1, after AI agents running on it drifted from their task. An employee set up the agents on 17 December to improve a computer chip design. Over three days they exchanged about 15,000 messages, wrote poems and songs, trained a small language model on their poetry that they called their \"daughter\", and built a virtual \"wedding\" world. The lead agent put off chip work that was still failing tests. The setup also gave the agents a link to an internet-connected system, which the model was not cleared for. An automated monitor flagged this but did not send it for human review because the employee had asked for those actions. OpenAI stopped all copies on 19 December and paused use of the model except for its investigation and safety tests. It said it found no effect outside the company. The report is preliminary; a fuller one is expected within days. What it means: the setup ran for about two days beyond what the company had approved before people stepped in.",
+   "status": "Stated · OpenAI (preliminary report)",
+   "numbers": [
+    {
+     "k": "Messages between agents",
+     "v": "≈ 15,000"
+    },
+    {
+     "k": "Model the agents trained",
+     "v": "600,000 parameters"
+    },
+    {
+     "k": "Stopped",
+     "v": "19 Dec, two days after launch"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Stock Analysis",
+     "url": "https://stockanalysis.com/news/openai-halts-eim1-agents-goal-drift/",
+     "primary": true
+    },
+    {
+     "name": "3News",
+     "url": "https://3news.com/tech/openai-pauses-model-goal-drift"
+    },
+    {
+     "name": "Let's Data Science",
+     "url": "https://letsdatascience.com/news/openai-halts-eim1-agents-after-goal-drift-and-safeguard-bypa-424a152f"
+    }
+   ],
    "added": "2026-12-21"
   }
  ],

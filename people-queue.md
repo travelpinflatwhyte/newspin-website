@@ -31,7 +31,7 @@ Most of these people also appear in a company timeline (openai-2026, anthropic-2
 - [x] Narendra Modi (narendra-modi-2026, 2026-12-18)
 - [x] Donald Trump (donald-trump-2026, 2026-12-19)
 - [x] Xi Jinping (xi-jinping-2026, 2026-12-20)
-- [ ] Vladimir Putin
+- [x] Vladimir Putin (vladimir-putin-2026, 2026-12-21)
 - [ ] Volodymyr Zelenskyy
 - [ ] Benjamin Netanyahu
 - [ ] Ursula von der Leyen

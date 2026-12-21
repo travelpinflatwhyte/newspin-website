@@ -12,16 +12,16 @@
   "dek": "How one of India's oldest budget airlines came to cancel one in five flights, what it owes, and how it plans to raise up to ₹5,500 crore.",
   "seoTitle": "SpiceJet crisis 2026: cancellations, dues, fundraising",
   "importance": 3,
-  "status": "Scheduled flights paused to 31 Dec (sources); shares suspended",
+  "status": "Staff call a protest over unpaid pay; scheduled flights paused to 31 Dec (sources); shares suspended",
   "tone": "hot",
   "big": "Suspended",
   "delta": "BSE trading halted from 10 Dec",
   "bigLabel": "The BSE suspended trading in SpiceJet's shares from 10 December because its quarterly results were not filed on time (Business Standard, NewsBytes). On 15 December the Securities Appellate Tribunal dismissed SpiceJet's appeal (The Federal, LawChakra).",
-  "updated": "2026-12-16",
+  "updated": "2026-12-21",
   "glance": {
     "what": "SpiceJet has run no scheduled flights since 5 December, and reports citing sources on 15 December say the pause now runs to 31 December. A tribunal dismissed its appeal against the BSE's share-trading suspension. The government says it wants the airline to survive.",
     "why": "Passengers face last-minute cancellations, long delays and slow refunds. The aviation minister said in September that the regulator was reviewing SpiceJet's operations and finances.",
-    "next": "On 15 December the Securities Appellate Tribunal dismissed SpiceJet's appeal, so its shares stay suspended on the BSE until it files its overdue results. SpiceJet named a new auditor, SRGA & Co, from 13 December and has committed to file its June-quarter results by 31 December. Its scheduled flights are paused until at least 17 December; National Herald reports, citing sources, that cancellations run to 31 December."
+    "next": "On 15 December the Securities Appellate Tribunal dismissed SpiceJet's appeal, so its shares stay suspended on the BSE until it files its overdue results. SpiceJet named a new auditor, SRGA & Co, from 13 December and has committed to file its June-quarter results by 31 December. Its scheduled flights are paused to 31 December, per reports citing sources. Staff called a protest over unpaid salaries on 21 December."
   },
   "keyNumbers": [
     {
@@ -1156,6 +1156,41 @@
         }
       ],
       "added": "2026-12-16"
+    },
+    {
+      "date": "2026-12-21",
+      "dateLabel": "21 Dec 2026",
+      "phase": "travel",
+      "title": "SpiceJet staff call a protest over unpaid salaries as the airline tells crew to look for other work",
+      "summary": "SpiceJet employees planned a protest outside the airline's Gurugram headquarters on Monday 21 December over unpaid salaries, provident fund dues and tax deducted from pay but not deposited, per an Economic Times report cited by Business Today. Staff quoted anonymously said some people had received as little as ₹5,000 against monthly pay of about ₹50,000, and put the number affected at 1,500 to 2,000. Business Today said this could not be independently verified. A SpiceJet spokesperson said clearing salaries and statutory dues \"remained a priority\". Separately, News18 reported internal messages telling staff not \"to stay behind\" if they have another opportunity, and saying flights are on hold until 31 December (via People Matters). What it means: provident fund money that is not deposited does not reach workers' retirement accounts.",
+      "status": "Reported · Economic Times, News18",
+      "numbers": [
+        {
+          "k": "Staff affected",
+          "v": "1,500–2,000 (staff estimate)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/latest/corporate/story/spicejet-employees-plan-protest-over-unpaid-salaries-pf-dues-today-report-574616-2026-12-21",
+          "primary": true
+        },
+        {
+          "name": "Free Press Journal",
+          "url": "https://freepressjournal.in/business/spicejet-faces-employee-revolt-unpaid-salaries-pf-dues-add-to-airlines-financial-turbulence"
+        },
+        {
+          "name": "People Matters",
+          "url": "https://peoplematters.in/news/business/spicejet-crisis-deepens-airline-tells-employees-to-explore-jobs-outside-aviation-54053"
+        },
+        {
+          "name": "India.com",
+          "url": "https://india.com/business/spicejet-national-carrier-pilots-cabin-crew-aviation-ministry-indigo-vistara-air-india-provident-fund-salary-ram-mohan-naidu-8555294"
+        }
+      ],
+      "differs": "Most reports say the protest was planned for 21 December; ThePeoplesBoard says staff had gathered. India.com says salaries are unpaid for six months and provident fund dues for nearly 14 months; the airline has not confirmed those figures.",
+      "added": "2026-12-21"
     }
   ],
   "deltaTone": "bad"

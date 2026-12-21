@@ -14,16 +14,16 @@
   "dek": "US-brokered talks resumed in November and agreed a prisoner swap. Since then Ukraine has hit the Crimean bridge and Russia has kept striking Kyiv and the grid.",
   "seoTitle": "Russia–Ukraine peace talks 2026: timeline",
   "importance": 4,
-  "status": "Zelenskyy expects the next Abu Dhabi round after the New Year holidays; holiday ceasefires from 24 December",
+  "status": "Trains halted on the Crimean bridge after new strikes; holiday ceasefires due from 24 December",
   "tone": "live",
   "big": "2,004",
   "delta": "prisoners freed in the swap",
   "bigLabel": "Prisoners of war freed in the first two stages of the Belarus swap, 15–16 Dec (1,002 from each side), per Russia's defence ministry and Ukrainian MP Davyd Arakhamia",
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "glance": {
     "what": "Russia and Ukraine freed 1,002 prisoners of war each in Belarus on 15–16 December, the largest swap of the war, and a third stage of about 700 each is tentatively planned before year-end. Both sides have agreed to three holiday ceasefires: 24–26 December, 31 December–2 January and 6–8 January. On 18 December Zelenskyy said the next round of talks in Abu Dhabi would likely take place after the New Year holidays, if the US wants it.",
     "why": "It is Europe's largest war since 1945. Its course affects energy and food prices, sanctions on Russia (including on the oil India buys) and European security.",
-    "next": "A swap of 3,404 prisoners began in Belarus on 15 December and is due to finish on 16 December. Russia's defence ministry ordered three 48-hour ceasefires from 24 December, 31 December and 6 January; Zelenskyy says Ukraine agreed to three ceasefire periods but the military details are still being worked out, and Kyiv and Trump gave longer windows. At the G20 Putin said Ukraine's leaders must \"confirm their legitimacy\" before a peace deal. Russia wants all of Donbas; Zelenskyy has offered a ceasefire along the current front line but will not recognise annexed land."
+    "next": "Ukraine struck the Crimean bridge on 18 and 20 December and Russia halted trains there. A third stage of the prisoner swap is tentatively planned before year-end. Russia's defence ministry ordered three 48-hour ceasefires from 24 December, 31 December and 6 January; Zelenskyy says Ukraine agreed to three ceasefire periods but the military details are still being worked out, and Kyiv and Trump gave longer windows. At the G20 Putin said Ukraine's leaders must \"confirm their legitimacy\" before a peace deal. Russia wants all of Donbas; Zelenskyy has offered a ceasefire along the current front line but will not recognise annexed land."
   },
   "keyNumbers": [
     {
@@ -45,7 +45,7 @@
     {
       "label": "Crimean bridge strikes",
       "value": "3",
-      "note": "in one week, Nov"
+      "note": "in one week, Nov; two more on 18 and 20 Dec"
     }
   ],
   "forYou": "The war affects global oil and grain prices, and US sanctions policy on Russian oil, which India buys in large amounts.",
@@ -66,7 +66,7 @@
       "text": "Orthodox Christmas ceasefire (Russia's order: 48 hours from 6 Jan)"
     }
   ],
-  "next": "A third swap stage of about 700 from each side before year-end; whether the holiday ceasefires hold; a possible Abu Dhabi round after the New Year holidays.",
+  "next": "Whether the holiday ceasefires hold, starting on 24 December; when trains return to the Crimean bridge; a third swap stage of about 700 from each side before year-end; a possible Abu Dhabi round after the New Year holidays.",
   "links": [
     "russian-oil",
     "russia-nato-eastern-flank"
@@ -1391,6 +1391,45 @@
         }
       ],
       "added": "2026-12-19"
+    },
+    {
+      "date": "2026-12-20",
+      "dateLabel": "18–20 Dec 2026",
+      "phase": "world",
+      "title": "Ukraine hits the Crimean bridge twice in three days; Russia halts trains days before the Christmas truce",
+      "summary": "Russia suspended trains on the Crimean bridge after an overnight attack into Sunday 20 December. Its transport ministry said specialists were inspecting the structure. Sergey Aksyonov, the Russian-installed head of Crimea, said more than 200 drones and missiles were used. Ukraine's General Staff said it hit the railway section more than 20 times, including with several Flamingo missiles, and that the link with Crimea \"has been completely halted\". Russia has not confirmed that level of damage. Later on Sunday a blackout hit occupied Crimea (Kyiv Independent). No casualties at the bridge were reported. An earlier attack on Friday 18 December stopped trains for some hours; Russian Deputy Prime Minister Marat Khusnullin said it caused no critical damage (AAP). Zelenskyy said the same day that he had urged Trump to try to extend the holiday ceasefires beyond 8 January. What it means: the strikes came days before the first holiday truce, due on 24 December.",
+      "status": "Confirmed · both sides (attack); Stated · Ukraine's General Staff (damage)",
+      "numbers": [
+        {
+          "k": "Drones and missiles",
+          "v": "200+ (Aksyonov)"
+        },
+        {
+          "k": "Hits claimed",
+          "v": "20+ (Ukraine)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/93474",
+          "primary": true
+        },
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/explosions-reported-near-crimean-bridge-amid-suspected-renewed-attack/"
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/International/ukraine-targets-crimea-bridge-200-munitions-russia-aligned/story?id=139070452"
+        },
+        {
+          "name": "AAP",
+          "url": "https://aapnews.aap.com.au/news/ukraine-hits-crimea-bridge-as-it-urges-extended-truce"
+        }
+      ],
+      "differs": "Ukraine says the railway is unusable; Russia says only that trains are suspended while the bridge is inspected. ABC News dates the earlier attack to Thursday; Kyiv Post and AAP say Friday 18 December.",
+      "added": "2026-12-21"
     }
   ],
   "deltaTone": "neutral"

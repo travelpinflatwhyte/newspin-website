@@ -13,7 +13,7 @@
   "dek": "The Philippine Senate convicted Vice-President Sara Duterte on 17 December over unexplained wealth, removing her from office and barring her from public office for life.",
   "seoTitle": "Sara Duterte impeachment verdict: timeline",
   "importance": 3,
-  "status": "Convicted 15–4 and removed from office; barred from public office for life",
+  "status": "Convicted 15–4 and barred for life; Senator Tito Sotto nominated to replace her",
   "tone": "hot",
   "big": "15–4",
   "delta": "Senate vote to convict",
@@ -23,7 +23,7 @@
   "glance": {
     "what": "On 17 December the Philippine Senate, sitting as an impeachment court, voted 15 to 4 to convict Vice-President Sara Duterte of amassing more than 817 million pesos ($12.7 million) in unexplained wealth. The verdict removes her from office and bars her from public office for life (AP). She has denied wrongdoing.",
     "why": "Duterte, elected in 2022, is the highest-ranking official removed by impeachment in the Philippines, a country of more than 110 million people. She had announced she would run for president in 2028; the lifetime ban blocks that under the Senate judgment as it stands (IBTimes UK). Her father, former president Rodrigo Duterte, is on trial at the International Criminal Court.",
-    "next": "President Ferdinand Marcos Jr. is expected to announce his choice for vice-president on Monday 21 December, GMA News reported, citing Palace sources. The nominee must come from Congress and be confirmed by both houses (Daily Tribune). Whether Duterte challenges the verdict in court is not known; her lawyer called for calm and respect for the law."
+    "next": "President Ferdinand Marcos Jr. nominated Senator Vicente 'Tito' Sotto III as vice-president on 21 December. Both houses of Congress must confirm him by majority, voting separately; the Senate is aiming for 23 December and no House date has been given. Reuters says Duterte accepted the conviction but maintained it was politically charged."
   },
   "keyNumbers": [
     {
@@ -51,12 +51,12 @@
   "forYou": "Nothing changes for travellers or trade with the Philippines right away. The verdict reshapes the race for the 2028 presidential election, which Duterte had been expected to contest.",
   "upcoming": [
     {
-      "date": "2026-12-21",
-      "label": "21 Dec",
-      "text": "Marcos expected to name his choice for vice-president (GMA News, citing Palace sources)"
+      "date": "2026-12-23",
+      "label": "23 Dec",
+      "text": "Senate aims to vote on Sotto as vice-president (Philippine News Agency); House date not given"
     }
   ],
-  "next": "Marcos's choice for vice-president, expected on 21 December per Palace sources quoted by GMA News; both houses of Congress must confirm the nominee; any court challenge by Duterte; her father's ICC trial resumes on 12 January 2027.",
+  "next": "Senate vote on Sotto's nomination, aimed for 23 December, and a separate House vote; any court challenge by Duterte; her father's ICC trial resumes on 12 January 2027.",
   "links": [
     "duterte-icc-trial"
   ],
@@ -162,6 +162,49 @@
       ],
       "differs": "AP gives the usual threshold as 16 votes before explaining why 14 applied; SunStar and IBTimes UK give only the 14-vote threshold.",
       "added": "2026-12-18"
+    },
+    {
+      "date": "2026-12-21",
+      "dateLabel": "21 Dec 2026",
+      "phase": "leadership",
+      "title": "Marcos picks Senator Tito Sotto as vice-president; Senate aims to vote on 23 December",
+      "summary": "President Ferdinand Marcos Jr. nominated Senator Vicente 'Tito' Sotto III, 78, to replace Sara Duterte as vice-president. \"I have chosen Senator Vicente 'Tito' Sotto III as my nominee for vice president of the Philippines, subject to confirmation by both Houses of Congress,\" he said in a video message. A majority of all members of the Senate and of the House must approve him, voting separately. Senate President Sherwin Gatchalian said the Senate is aiming to vote on Wednesday 23 December and needs at least 11 votes (Philippine News Agency). No House date was given. Senator Robin Padilla said the Senate minority will abstain (Daily Tribune). Sotto was one of the 15 senators who voted to convict Duterte. If confirmed, he would serve until 30 June 2028. Reuters says Duterte accepted the conviction but maintained it was politically charged.",
+      "status": "Confirmed · President Marcos",
+      "numbers": [
+        {
+          "k": "Senate votes needed",
+          "v": "at least 11"
+        },
+        {
+          "k": "Term, if confirmed",
+          "v": "to 30 Jun 2028"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Manila Bulletin",
+          "url": "https://mb.com.ph/2026/12/21/marcos-nominates-tito-sotto-as-next-vice-president",
+          "primary": true
+        },
+        {
+          "name": "Philippine News Agency",
+          "url": "https://www.pna.gov.ph/article/senate-targets-wednesday-confirmation-of-sotto-as-vp"
+        },
+        {
+          "name": "Reuters (via Interaksyon)",
+          "url": "https://interaksyon.philstar.com/politics-issues/2026/12/21/323826/marcos-nominates-tito-sotto-for-vice-president/"
+        },
+        {
+          "name": "Daily Tribune",
+          "url": "https://tribune.net.ph/2026/12/21/marcos-nominates-tito-sotto-as-vice-president"
+        },
+        {
+          "name": "Daily Tribune (minority)",
+          "url": "https://tribune.net.ph/2026/12/21/senate-minority-to-abstain-from-sottos-vp-nomination"
+        }
+      ],
+      "key": true,
+      "added": "2026-12-21"
     }
   ]
 }

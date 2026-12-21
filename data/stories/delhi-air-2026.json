@@ -9,22 +9,22 @@
   "dek": "From a clean October day to Diwali smog, Stage III curbs and their lifting. How Delhi's air turned this season, and what the rules mean for you.",
   "seoTitle": "Delhi AQI and GRAP 2026: winter pollution timeline",
   "importance": 4,
-  "status": "Back to 'poor': 250 on 18 Dec, 286 on Sunday morning",
+  "status": "'Very poor' again: daily AQI 304 on 20 Dec",
   "tone": "hot",
-  "big": "250",
-  "delta": "▼ from 322",
-  "bigLabel": "Delhi's 24-hour average AQI on 18 Dec (via PTI), in the 'poor' band. On Sunday 20 Dec it was 286 at 7 am (CPCB). The official forecast expects 'poor' to 'very poor' air in the coming days.",
-  "updated": "2026-12-20",
+  "big": "304",
+  "delta": "▲ from 248",
+  "bigLabel": "Delhi's 24-hour average AQI on Sunday 20 Dec (CPCB via PTI and Open), in the 'very poor' band. The official forecast expects 'very poor' air to 23 Dec.",
+  "updated": "2026-12-21",
   "glance": {
-    "what": "Delhi's daily AQI fell to 250 on 18 December, back in the 'poor' band after 322 ('very poor') on 17 December. On Sunday 20 December it was 286 at 7 am, with Punjabi Bagh near 'severe'. Fog and cold mornings continue. GRAP curbs were unchanged.",
+    "what": "Delhi's daily AQI rose to 304 on 20 December, back in the 'very poor' band, after 250 on 18 December and 248 on 19 December. Fog and cold mornings continue.",
     "why": "Air in the 'very poor' and 'severe' bands harms everyone's lungs, especially children, older people and anyone with asthma or heart disease. Each GRAP stage adds limits on construction, vehicles and burning.",
-    "next": "The official early-warning system forecasts 'poor' to 'very poor' air in the coming days; whether GRAP curbs are tightened; the fog season."
+    "next": "The official early-warning system expects 'very poor' air to 23 December; whether GRAP curbs are tightened; the fog season."
   },
   "keyNumbers": [
     {
-      "label": "Daily AQI, 18 Dec",
-      "value": "250",
-      "note": "poor; 322 on 17 Dec",
+      "label": "Daily AQI, 20 Dec",
+      "value": "304",
+      "note": "very poor; 248 on 19 Dec",
       "hot": true
     },
     {
@@ -51,7 +51,7 @@
       "text": "Entry curbs on non-BS-VI outside vehicles end"
     }
   ],
-  "next": "The official forecast expects 'poor' to 'very poor' air in the coming days; whether GRAP curbs are tightened; the fog season.",
+  "next": "The official early-warning system expects 'very poor' air to 23 December; whether GRAP curbs are tightened; the fog season.",
   "links": [
     "west-asia-oil"
   ],
@@ -1518,7 +1518,37 @@
         }
       ],
       "added": "2026-12-20"
+    },
+    {
+      "date": "2026-12-21",
+      "dateLabel": "20–21 Dec 2026",
+      "phase": "data",
+      "title": "Delhi's air slips back to 'very poor': daily AQI 304 on Sunday",
+      "summary": "Delhi's 24-hour average AQI rose to 304 on Sunday 20 December, just inside the 'very poor' band (301–400), from 248 on Saturday, per CPCB data reported by PTI and Open magazine. Of 58 stations, 29 were 'very poor' and 28 'poor'; Nehru Nagar was highest at 397. The official early-warning system expects 'very poor' air to 23 December. Shallow to moderate fog was seen on Monday morning. What it means: limit long outdoor exercise, especially for children, older people and anyone with breathing problems.",
+      "status": "Official data",
+      "numbers": [
+        {
+          "k": "Daily AQI, 20 Dec",
+          "v": "304"
+        },
+        {
+          "k": "Daily AQI, 19 Dec",
+          "v": "248"
+        },
+        {
+          "k": "Highest station",
+          "v": "397 (Nehru Nagar)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Open (PTI, CPCB)",
+          "url": "https://openthemagazine.com/india/delhi-weather-cold-mornings-dense-fog-and-very-poor-air-quality-grip-capital-ahead-of-christmas",
+          "primary": true
+        }
+      ],
+      "added": "2026-12-21"
     }
   ],
-  "deltaTone": "good"
+  "deltaTone": "bad"
 }

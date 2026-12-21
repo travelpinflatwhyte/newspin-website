@@ -1,0 +1,506 @@
+{
+  "slug": "vladimir-putin-2026",
+  "short": "Vladimir Putin",
+  "category": "People",
+  "regions": [
+    "World"
+  ],
+  "flag": "ru",
+  "people": [
+    "Vladimir Putin"
+  ],
+  "companies": [],
+  "title": "Vladimir Putin in 2026: war, a bigger army and a first three-way meeting with Trump and Xi",
+  "dek": "Russia's president kept up the war in Ukraine, met Trump and Xi together, visited Beijing and Delhi, and ordered three holiday truces.",
+  "seoTitle": "Vladimir Putin in 2026: timeline",
+  "importance": 3,
+  "status": "President of Russia; current term runs to 2030",
+  "tone": "quiet",
+  "big": "72.6%",
+  "delta": "▼ from 77.8% in January",
+  "deltaTone": "neutral",
+  "bigLabel": "Approval of Putin's work in a poll by the state-owned VTsIOM, 7–13 December (via EK Strategies)",
+  "updated": "2026-12-21",
+  "glance": {
+    "what": "Vladimir Putin has led Russia as president or prime minister since 1999. In 2026 he continued the war in Ukraine while taking part in US-brokered talks, enlarged the army four times, and met Donald Trump and Xi Jinping together for the first time. The party that backs him won a record majority in parliament.",
+    "why": "His decisions on the war affect energy and food prices, sanctions and security in Europe. Russia is also a major oil supplier to India, and he visited New Delhi in September.",
+    "next": "The first of three 48-hour holiday ceasefires he ordered in Ukraine starts on 24 December. Zelenskyy expects the next talks in Abu Dhabi after the New Year holidays, if the US wants them."
+  },
+  "keyNumbers": [
+    {
+      "label": "Approval, VTsIOM",
+      "value": "72.6%",
+      "note": "7–13 Dec; 77.8% in Jan",
+      "hot": true
+    },
+    {
+      "label": "United Russia seats",
+      "value": "349 of 450",
+      "note": "final result, 25 Sep"
+    },
+    {
+      "label": "Armed forces size",
+      "value": "2.44m",
+      "note": "decree, Sept"
+    },
+    {
+      "label": "Growth forecast",
+      "value": "≈ 1%",
+      "note": "Putin, 10 Dec"
+    }
+  ],
+  "forYou": "Russia sells large amounts of oil to India, so the war, sanctions and any peace deal can affect India's fuel import bill. This is information, not advice.",
+  "links": [
+    "ukraine-peace-talks-2026",
+    "xi-jinping-2026",
+    "donald-trump-2026",
+    "russian-oil",
+    "russia-nato-eastern-flank"
+  ],
+  "next": "Eurasian Economic Union summit (22 Dec); first of three holiday ceasefires in Ukraine (24 Dec); possible talks in Abu Dhabi after the New Year holidays.",
+  "upcoming": [
+    {
+      "date": "2026-12-22",
+      "label": "22 Dec",
+      "text": "Eurasian Economic Union summit in St Petersburg (Interfax)",
+      "minor": true
+    },
+    {
+      "date": "2026-12-24",
+      "label": "24 Dec",
+      "text": "First of three 48-hour ceasefires in Ukraine ordered by Putin begins"
+    }
+  ],
+  "events": [
+    {
+      "date": "1999-12-31",
+      "dateLabel": "31 Dec 1999",
+      "phase": "leadership",
+      "title": "Putin becomes acting president when Boris Yeltsin steps down",
+      "summary": "Vladimir Putin became Russia's acting president on 31 December 1999, succeeding Boris Yeltsin. He was elected in March 2000 and served until 2008, was prime minister from 2008 to 2012, and has been president again since 7 May 2012. He was born in Leningrad, now St Petersburg, on 7 October 1952 and earlier headed the FSB security service.",
+      "status": "Confirmed",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+          "primary": true
+        },
+        {
+          "name": "AP (via PBS NewsHour)",
+          "url": "https://www.pbs.org/newshour/world/putin-begins-new-six-year-term-as-president-with-more-power-over-russia-than-ever"
+        }
+      ],
+      "key": true,
+      "added": "2026-12-21"
+    },
+    {
+      "date": "2022-02-01",
+      "dateLabel": "Feb 2022",
+      "phase": "world",
+      "title": "Putin orders the full-scale invasion of Ukraine",
+      "summary": "In February 2022, during his fourth presidential term, Putin launched a full-scale invasion of Ukraine. The war was still going on in December 2026.",
+      "status": "Confirmed",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+          "primary": true
+        }
+      ],
+      "link": "ukraine-peace-talks-2026",
+      "added": "2026-12-21"
+    },
+    {
+      "date": "2023-03-01",
+      "dateLabel": "Mar 2023",
+      "phase": "law",
+      "title": "International Criminal Court issues an arrest warrant for Putin",
+      "summary": "The International Criminal Court issued an arrest warrant for Putin in March 2023 over alleged war crimes. It accuses him of responsibility for the abduction of children from Ukraine, per AP. He has not been tried.",
+      "status": "Allegation · International Criminal Court",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "AP (via PBS NewsHour)",
+          "url": "https://www.pbs.org/newshour/world/putin-begins-new-six-year-term-as-president-with-more-power-over-russia-than-ever",
+          "primary": true
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Vladimir_Putin"
+        }
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "date": "2024-05-07",
+      "dateLabel": "7 May 2024",
+      "phase": "leadership",
+      "title": "Putin starts a fifth term that runs to 2030",
+      "summary": "Putin was sworn in for a fifth term in the Kremlin on 7 May 2024. The term ends in 2030, when the constitution allows him to run again, per AP. Official results of the March 2024 election gave him 87.28% of the vote. AP described the re-election as \"orchestrated\".",
+      "status": "Confirmed · Kremlin; result Official data",
+      "numbers": [
+        {
+          "k": "Official 2024 vote share",
+          "v": "87.28%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AP (via PBS NewsHour)",
+          "url": "https://www.pbs.org/newshour/world/putin-begins-new-six-year-term-as-president-with-more-power-over-russia-than-ever",
+          "primary": true
+        },
+        {
+          "name": "Wikipedia (2026 election page)",
+          "url": "https://en.wikipedia.org/wiki/2026_Russian_legislative_election"
+        }
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "date": "2026-01-22",
+      "dateLabel": "22 Jan 2026",
+      "phase": "world",
+      "title": "Putin meets US envoys in the Kremlin and agrees to three-way talks with Ukraine",
+      "summary": "Putin met US envoys Steve Witkoff and Jared Kushner for three hours on 22 January. He then sent a delegation to Abu Dhabi for the first talks between Russia, the US and Ukraine the next day. His aide Yuri Ushakov said no lasting settlement was possible until territorial issues were resolved.",
+      "status": "Stated · Kremlin (Ushakov)",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Novaya Gazeta Europe",
+          "url": "https://novayagazeta.eu/en/articles/2026/01/23/putin-agrees-to-talks-with-ukraine-and-us-after-meeting-witkoff-in-kremlin-en-news",
+          "primary": true
+        }
+      ],
+      "link": "ukraine-peace-talks-2026",
+      "added": "2026-12-21"
+    },
+    {
+      "date": "2026-02-11",
+      "dateLabel": "11 Feb 2026",
+      "phase": "world",
+      "title": "Last US–Russia nuclear arms treaty lapses after Trump turns down Putin's offer",
+      "summary": "The New START treaty, which capped each side at 1,550 deployed long-range nuclear warheads, expired in early February. Putin had offered to keep the limits for another year; Trump rejected that and said he wanted a \"new, improved and modernised\" treaty, per Al Jazeera. On 11 February Foreign Minister Sergey Lavrov said Russia would keep to the limits as long as the US did.",
+      "status": "Stated · Lavrov",
+      "numbers": [
+        {
+          "k": "Treaty limit",
+          "v": "1,550 warheads each"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/2/11/russia-says-it-will-stick-to-limits-of-expired-nuclear-treaty-if-us",
+          "primary": true
+        }
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "date": "2026-02-20",
+      "dateLabel": "20 Feb 2026",
+      "phase": "law",
+      "title": "Putin signs a law letting the FSB order internet shutdowns",
+      "summary": "Putin signed a law on 20 February that lets the FSB security service tell internet providers to cut or limit access, in cases set by presidential order. RFE/RL reported that it lets Putin decide when a region or the whole country goes offline without giving a reason. Providers cannot be held liable for the cuts.",
+      "status": "Confirmed · RFE/RL",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "RFE/RL",
+          "url": "https://www.rferl.org/a/russia-internet-law-restriction-tech-censorship/33684027.html",
+          "primary": true
+        }
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "date": "2026-03-10",
+      "dateLabel": "Reported 10 Mar 2026",
+      "phase": "world",
+      "title": "Putin and Trump discuss the Iran war in a one-hour call",
+      "summary": "Putin and Trump spoke for about an hour, their first talks since December, India's public broadcaster reported on 10 March, citing the Kremlin. Aide Yuri Ushakov said Putin called for a quick political and diplomatic settlement of the US-Israeli war on Iran. They also discussed Ukraine.",
+      "status": "Stated · Kremlin (Ushakov)",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "News On AIR",
+          "url": "https://www.newsonair.gov.in/putin-trump-discuss-iran-war-and-ukraine-conflict-during-telephone-call",
+          "primary": true
+        }
+      ],
+      "link": "west-asia-oil",
+      "added": "2026-12-21"
+    },
+    {
+      "date": "2026-05-20",
+      "dateLabel": "19–20 May 2026",
+      "phase": "world",
+      "title": "Putin visits Xi in Beijing: dozens of deals, but no final agreement on a big gas pipeline",
+      "summary": "On a state visit to Beijing, Putin and Xi Jinping extended the two countries' 2001 friendship treaty and oversaw the signing of more than 40 cooperation agreements, per AP. There was no visible progress on Power of Siberia 2, a planned gas pipeline to China. Putin called Xi \"my dear friend\" and invited him to Russia in 2027.",
+      "status": "Confirmed · AP, Kyiv Independent",
+      "numbers": [
+        {
+          "k": "Agreements",
+          "v": "40+ (AP)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AP (via PBS NewsHour)",
+          "url": "https://www.pbs.org/newshour/world/putin-and-xi-hail-their-friendship-and-growing-energy-trade-at-their-meeting-in-beijing",
+          "primary": true
+        },
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/putin-xi-sign-cooperation-deals-in-beijing-but-key-pipeline-project-still-unresolved/"
+        }
+      ],
+      "link": "xi-jinping-2026",
+      "added": "2026-12-21"
+    },
+    {
+      "date": "2026-08-24",
+      "dateLabel": "24 Aug 2026",
+      "phase": "law",
+      "title": "Decree lets the state take temporary control of sites hit by Ukrainian drones",
+      "summary": "A decree by Putin, announced on 24 August, lets the government temporarily take over key sites, such as energy, transport and communications facilities, if private owners fail to protect them from drones or to rebuild them. Deputy Prime Minister Denis Manturov said it does not mean nationalisation. Putin said Moscow \"must and will improve the air defense system\".",
+      "status": "Confirmed · AP",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "AP (via Khaosod English)",
+          "url": "https://www.khaosodenglish.com/news/international/2026/08/25/putin-issues-decree-opening-door-to-state-control-of-key-sites-after-deep-ukrainian-drone-strikes/",
+          "primary": true
+        }
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "date": "2026-09-11",
+      "dateLabel": "11–13 Sep 2026",
+      "phase": "world",
+      "title": "Putin visits New Delhi for the BRICS summit and meets Modi",
+      "summary": "Putin arrived in India on 11 September for the BRICS summit and met Prime Minister Narendra Modi for talks on trade, energy, defence and space, per The Moscow Times and ETV Bharat. More than 300 Russian executives travelled with him. The Kremlin said a possible sale of Su-57 fighter jets to India was on the agenda.",
+      "status": "Confirmed · Moscow Times, ETV Bharat",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/09/11/putin-meets-modi-as-india-hosts-brics-summit-a93686",
+          "primary": true
+        },
+        {
+          "name": "ETV Bharat",
+          "url": "https://www.etvbharat.com/en/bharat/live-blog--brics-summit-2026-new-delhi-russia-president-vladimir-putin-prime-minister-narendra-modi-enn26091100817"
+        }
+      ],
+      "link": "narendra-modi-2026",
+      "added": "2026-12-21"
+    },
+    {
+      "date": "2026-09-25",
+      "dateLabel": "18–25 Sep 2026",
+      "phase": "leadership",
+      "title": "The pro-Putin United Russia party takes a record 349 of 450 seats in parliament",
+      "summary": "Final results announced on 25 September gave United Russia, the party that backs Putin, 349 of the 450 seats in the State Duma, up from its previous record of 343 in 2016. Changing the constitution needs 301. Officials put turnout at 59.8%, including occupied parts of Ukraine. Independent experts cited by The Moscow Times called it the least competitive election in modern Russian history. The liberal Yabloko party had been struck off the party-list ballot in August.",
+      "status": "Official data · Russia's election commission",
+      "numbers": [
+        {
+          "k": "United Russia",
+          "v": "349 of 450 seats"
+        },
+        {
+          "k": "Turnout (official)",
+          "v": "59.8%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/09/25/united-russia-wins-record-state-duma-majority-in-elections-dubbed-as-the-most-uncompetitive-in-modern-history-a93791",
+          "primary": true
+        },
+        {
+          "name": "Meduza",
+          "url": "https://meduza.io/en/news/2026/09/21/united-russia-secures-constitutional-majority-in-state-duma-with-355-seats-as-election-officials-report-record-59-turnout"
+        }
+      ],
+      "differs": "An early count with 95% of precincts in gave United Russia 355 seats and 59.32% turnout (Meduza); the final figures were 349 and 59.8%.",
+      "key": true,
+      "added": "2026-12-21"
+    },
+    {
+      "date": "2026-09-29",
+      "dateLabel": "29 Sep 2026",
+      "phase": "world",
+      "title": "Putin enlarges the army for the fourth time in the year",
+      "summary": "A decree raised the size of Russia's armed forces by 15,500 to 2,441,630 people, including 1,550,500 soldiers, Euronews reported on 29 September. It followed increases in March, June and July. The decree gave no reason. Putin has called talk of a new mobilisation \"utter nonsense\", per Euronews; Zelenskyy said Russia had already begun one.",
+      "status": "Confirmed · Euronews",
+      "numbers": [
+        {
+          "k": "Armed forces",
+          "v": "2,441,630"
+        },
+        {
+          "k": "Of which soldiers",
+          "v": "1,550,500"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/09/29/new-russian-mobilisation-putin-signs-decree-adding-15500-troops-to-army",
+          "primary": true
+        }
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "date": "2026-11-19",
+      "dateLabel": "19 Nov 2026",
+      "phase": "world",
+      "title": "Putin, Trump and Xi meet as a trio for the first time; Putin then rules out talks over the bridge strikes",
+      "summary": "The three leaders held closed-door talks for about 55 minutes at the APEC summit in Shenzhen, China, per Al Jazeera. Their joint declaration did not mention Ukraine (Kyiv Independent). At a press conference afterwards Putin said \"we will not negotiate\" after Ukraine's strikes on the bridge linking Russia to occupied Crimea.",
+      "status": "Confirmed · Kremlin; Stated · Putin",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/19/trump-meets-putin-and-xi-ahead-of-us-russia-china-trilateral-talks",
+          "primary": true
+        },
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/trump-sits-down-with-his-friend-putin-chinas-xi-for-unprecedented-trilateral-talks/"
+        },
+        {
+          "name": "Kyiv Independent (press conference)",
+          "url": "https://kyivindependent.com/we-will-not-negotiate-putin-addresses-ukraines-strikes-on-crimean-bridge/"
+        }
+      ],
+      "differs": "Translations differ: The National quotes Putin as saying \"there will be no negotiations\".",
+      "link": "ukraine-peace-talks-2026",
+      "key": true,
+      "added": "2026-12-21"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "10 Dec 2026",
+      "phase": "world",
+      "title": "At his year-end news conference, Putin calls taking all of Donetsk 'inevitable' and forecasts 1% growth",
+      "summary": "In a session of about four hours, Putin gave no timeline for ending the war and said it was \"inevitable\" that Russia would take the rest of Ukraine's Donetsk region. He said the economy would show \"modest growth\" of about 1%, acknowledged rising inflation and a \"small\" fuel shortage after Ukrainian strikes on refineries, and said the budget deficit was \"under control\". AP reported that the deficit has grown beyond forecasts. He also said Russia has far more battlefield nuclear weapons than NATO.",
+      "status": "Stated · Vladimir Putin",
+      "numbers": [
+        {
+          "k": "Growth forecast by Putin",
+          "v": "≈ 1%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AP (via PBS NewsHour)",
+          "url": "https://www.pbs.org/newshour/world/putin-boasts-about-russias-position-in-ukraine-and-nuclear-arsenal-in-his-year-end-news-conference",
+          "primary": true
+        },
+        {
+          "name": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/10/putin-doubles-down-on-ukraine-war-demands-in-annual-press-conference-a812500"
+        }
+      ],
+      "differs": "Putin claimed gains of about 8,100 sq km this year; Al Jazeera, citing the Institute for the Study of War, said analysts put it at under 600 sq km.",
+      "link": "ukraine-peace-talks-2026",
+      "key": true,
+      "added": "2026-12-21"
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "11–14 Dec 2026",
+      "phase": "world",
+      "title": "Russia orders three holiday ceasefires after a Putin–Trump call",
+      "summary": "Trump said on 11 December that Putin had agreed to holiday truces and a large prisoner swap. Kremlin aide Yuri Ushakov said Putin proposed them in a 45-minute call. On 14 December Russia's defence ministry announced, on Putin's order, three 48-hour ceasefires starting on 24 December, 31 December and 6 January. The same day Putin spoke to the G20 summit by video and denied that Russia had invaded Ukraine, per ABC News.",
+      "status": "Confirmed · Russian defence ministry",
+      "numbers": [
+        {
+          "k": "Ceasefires",
+          "v": "3, of 48 hours each"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AP (via PBS NewsHour)",
+          "url": "https://www.pbs.org/newshour/world/russia-announces-3-holiday-ceasefires-in-ukraine-urges-kyiv-to-reciprocate",
+          "primary": true
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178"
+        }
+      ],
+      "differs": "Ukraine and Trump give longer windows: 24–26 December, 31 December–2 January and 6–8 January.",
+      "link": "ukraine-peace-talks-2026",
+      "added": "2026-12-21"
+    },
+    {
+      "date": "2026-12-18",
+      "dateLabel": "18 Dec 2026",
+      "phase": "data",
+      "title": "Putin's approval is 72.6% in a VTsIOM poll, down from 77.8% in January",
+      "summary": "VTsIOM, a state-owned pollster, put approval of Putin's work at 72.6% in a survey on 7–13 December, down from 77.8% in January, per EK Strategies' ratings tracker. Another pollster, FOM, had 72%, down from 80%. The independent Levada Center had 79% in November, down from 85% in January. A separate VTsIOM question on trust in Putin gave 75.8% for the week to 6 December (IntelliNews).",
+      "status": "Reported · VTsIOM, FOM, Levada polls",
+      "numbers": [
+        {
+          "k": "VTsIOM",
+          "v": "72.6%"
+        },
+        {
+          "k": "FOM",
+          "v": "72%"
+        },
+        {
+          "k": "Levada, Nov",
+          "v": "79%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EK Strategies ratings tracker",
+          "url": "https://ekstrategies.org/russia-watch/kremlin-ratings-tracker",
+          "primary": true
+        },
+        {
+          "name": "IntelliNews",
+          "url": "https://www.intellinews.com/russias-putin-slips-to-75-8-trust-in-vtsiom-poll/"
+        }
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "date": "2026-12-21",
+      "dateLabel": "21 Dec 2026",
+      "phase": "world",
+      "title": "Putin hosts leaders of former Soviet states in St Petersburg",
+      "summary": "Leaders of the Commonwealth of Independent States, a group of former Soviet countries, were due to hold their informal year-end meeting in St Petersburg on 21 December at Putin's invitation, per the Kremlin press service. On 22 December he is due to attend the Eurasian Economic Union summit there, chaired by Kazakhstan's President Kassym-Jomart Tokayev. It is expected to consider observer status for Myanmar and Nicaragua. No results had been published when Newspin checked.",
+      "status": "Stated · Kremlin press service",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Interfax (in Russian)",
+          "url": "https://www.interfax.ru/russia/1137583",
+          "primary": true
+        },
+        {
+          "name": "RIA Novosti (in Russian)",
+          "url": "https://ria.ru/20261221/putin-2139929392.html"
+        }
+      ],
+      "added": "2026-12-21"
+    }
+  ]
+}

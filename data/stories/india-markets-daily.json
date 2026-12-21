@@ -9,43 +9,43 @@
   "dek": "How the Nifty 50 and Sensex opened and closed each trading day, the overnight gap, and the reasons reporters gave.",
   "seoTitle": "Sensex and Nifty today: open, close and gap, day by day",
   "importance": 4,
-  "status": "Nifty ends three-day fall as state-run banks and pharma rise",
+  "status": "Nifty falls 0.65% as state-run banks and pharma drop",
   "tone": "live",
-  "big": "25,728.55",
-  "delta": "▲ 68.30 (0.27%)",
-  "bigLabel": "Nifty 50 close on 18 Dec",
-  "updated": "2026-12-18",
+  "big": "25,562.55",
+  "delta": "▼ 166.00 (0.65%)",
+  "bigLabel": "Nifty 50 close on 21 Dec",
+  "updated": "2026-12-21",
   "market": {
     "index": "Nifty 50",
     "second": "Sensex",
     "tz": "IST, closes 3:30 pm"
   },
   "glance": {
-    "what": "The Nifty 50 closed at 25,728.55 on 18 December, up 68.30 points (0.27%). The Sensex rose 67.85 points to 83,654.40.",
-    "why": "State-run bank shares jumped on reports that the government may let foreign investors own more of them; pharma and IT shares also rose. High crude oil prices kept gains small.",
-    "next": "Markets reopen on Monday 21 December. Watch foreign investor flows, oil prices and the dollar."
+    "what": "The Nifty 50 closed at 25,562.55 on 21 December, down 166 points (0.65%). The Sensex fell 376.58 points to 83,277.82.",
+    "why": "State-run bank shares fell more than 4%, reversing Friday's gains, and drug makers also dropped. Reports also cited high crude oil prices, a stronger dollar and higher US bond yields.",
+    "next": "Next session: Tuesday 22 December. Watch foreign investor flows, oil prices and the dollar."
   },
   "keyNumbers": [
     {
-      "label": "Nifty 50, 18 Dec",
-      "value": "25,728.55",
-      "note": "+68.30 (0.27%)",
+      "label": "Nifty 50, 21 Dec",
+      "value": "25,562.55",
+      "note": "−166.00 (0.65%)",
       "hot": true
     },
     {
-      "label": "Sensex, 18 Dec",
-      "value": "83,654.40",
-      "note": "+67.85 (0.08%)"
+      "label": "Sensex, 21 Dec",
+      "value": "83,277.82",
+      "note": "−376.58 (0.45%)"
     },
     {
-      "label": "Nifty PSU Bank, 18 Dec",
-      "value": "+3.13%",
-      "note": "best sector (Kotak Neo)"
+      "label": "Nifty PSU Bank, 21 Dec",
+      "value": "−4.3%",
+      "note": "worst sector (HDFC Sky)"
     },
     {
-      "label": "Nifty Midcap 100, 18 Dec",
-      "value": "+0.57%",
-      "note": "Smallcap 100 +0.83%"
+      "label": "Nifty Midcap 100, 21 Dec",
+      "value": "−1.2%",
+      "note": "Smallcap 100 −0.9% (HDFC Sky)"
     }
   ],
   "forYou": "If you own an index fund or ETF that tracks the Nifty 50 or Sensex, its value moves roughly in step with these numbers. A gap at the open usually reflects news that broke while Indian markets were shut, such as overnight moves on Wall Street. This is information, not investment advice.",
@@ -1600,6 +1600,66 @@
         }
       ],
       "added": "2026-12-18"
+    },
+    {
+      "date": "2026-12-21",
+      "dateLabel": "21 Dec 2026",
+      "phase": "market",
+      "title": "Nifty falls 166 points to 25,562.55 as state-run banks drop more than 4%",
+      "summary": "The Nifty 50 closed at 25,562.55 on Monday, down 166 points (0.65%), per Business Standard and HDFC Sky. The Sensex fell 376.58 points (0.45%) to 83,277.82. The Nifty had opened almost flat at 25,730.15, per India TV. State-run bank shares, which led Friday's rise, fell the most: Nifty PSU Bank lost 4.3%, which HDFC Sky linked to worries about loan quality, including small loans in drought-hit parts of Maharashtra, and a possible delay in raising the foreign investment limit in state-run banks. HDFC Sky also cited \"elevated crude oil prices, a stronger dollar and higher US bond yields\". Titan (+1.94%), Trent (+1.63%) and Bharat Electronics (+1.53%) were among the biggest Nifty gainers; Adani Enterprises (−4.98%), Dr Reddy's (−4.38%) and Cipla (−3.82%) among the biggest fallers. HDFC Sky said the US drug regulator had declined to approve a Dr Reddy's medicine for now. Smaller companies fell too.",
+      "status": "Market data · Business Standard, HDFC Sky, Liquide, India TV",
+      "numbers": [
+        {
+          "k": "Sensex close",
+          "v": "83,277.82 (−376.58)"
+        },
+        {
+          "k": "Nifty open",
+          "v": "25,730.15 (India TV)"
+        },
+        {
+          "k": "Nifty PSU Bank",
+          "v": "−4.3%"
+        },
+        {
+          "k": "Bank Nifty",
+          "v": "62,906.95 (−1.57%)"
+        },
+        {
+          "k": "Titan",
+          "v": "+1.94%"
+        },
+        {
+          "k": "Adani Enterprises",
+          "v": "−4.98%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html",
+          "primary": true
+        },
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/market-close-report-today-december-21-2026-nifty-sensex-decline-as-psu-banks-pharma-stocks-drag"
+        },
+        {
+          "name": "Liquide",
+          "url": "https://blog.liquide.life/share-market-today-nifty-falls-166-points-sensex-ends-lower-as-banking-metal-and-pharma-stocks-drag-markets/"
+        },
+        {
+          "name": "India TV (opening report)",
+          "url": "https://www.indiatvnews.com/business/markets/21-december-2026-stock-market-updates-sensex-drops-40-points-nifty-flat-infosys-top-gainer-2026-12-21-1062430"
+        }
+      ],
+      "differs": "Business Standard says markets opened lower; India TV shows the Nifty opening 1.60 points higher and the Sensex 40.51 points lower. Nifty Midcap 100: −1.2% (HDFC Sky), −1.29% (Business Standard). HDFC Sky's article text gives Adani Enterprises −4.7% and Dr Reddy's −3.3%, smaller falls than in its own share table; Liquide gives −5.03% and −4.24%. No report read gives the day's high or low.",
+      "session": {
+        "prev": 25728.55,
+        "open": 25730.15,
+        "close": 25562.55
+      },
+      "added": "2026-12-21"
     }
   ],
   "deltaTone": "neutral"

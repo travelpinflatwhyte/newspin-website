@@ -17,7 +17,7 @@
  "dek": "A report that Nvidia's founder was targeted by Chinese intelligence led to his resignation, a share slide, regulator inquiries and, 11 days later, his return.",
  "seoTitle": "Jensen Huang reinstated as Nvidia CEO: timeline",
  "importance": 4,
- "status": "Senate passes AI chip export curbs; House could vote on 21 December",
+ "status": "House set to vote on AI chip export curbs on 21 December; China warns of measures",
  "tone": "hot",
  "big": "≈ +12%",
  "delta": "▲ Nvidia shares, 17 Dec",
@@ -26,7 +26,7 @@
  "glance": {
   "what": "Jensen Huang is back as Nvidia's chief executive, but Congress, the SEC and shareholders are pressing questions over how Nvidia chips reached China through Megaspeed. On 17 December Commerce Secretary Howard Lutnick told the Senate Banking Committee he expects a former Megaspeed executive to be indicted soon; the attorney general said he had not cleared that remark. Nvidia shares rose about 12% that day. On 20 December the Senate passed a package of AI chip export curbs without objection.",
   "why": "Nvidia makes the chips behind most of the world's AI and is one of the most valuable companies on earth. The board says senior US officials told it Huang's return poses no national security risk, but it has not named them, and several investigations are still open.",
-  "next": "The House could vote on the chip export package as soon as 21 December. The committee has asked Nvidia's board members, its general counsel and Commerce under secretary Jeffrey Kessler to appear by 29 January and says it may use subpoenas; it also wants to hear from Treasury Secretary Bessent and trade representative Greer. Rep. Maxine Waters has asked the SEC for a reply by 23 December. The board's own investigation continues."
+  "next": "The House planned to vote on the chip export package on 21 December, US time; China has warned of \"resolute measures\". The committee has asked Nvidia's board members, its general counsel and Commerce under secretary Jeffrey Kessler to appear by 29 January and says it may use subpoenas; it also wants to hear from Treasury Secretary Bessent and trade representative Greer. Rep. Maxine Waters has asked the SEC for a reply by 23 December. The board's own investigation continues."
  },
  "keyNumbers": [
   {
@@ -66,7 +66,7 @@
   {
    "date": "2026-12-21",
    "label": "21 Dec",
-   "text": "House could vote on the Senate's AI chip export package (Yahoo Finance)"
+   "text": "House due to vote on the Senate's AI chip export package (Roll Call)"
   },
   {
    "date": "2026-12-23",
@@ -79,7 +79,7 @@
    "text": "Deadline for Nvidia's general counsel, board members and Commerce's Jeffrey Kessler to appear before Senate Banking (ABC News)"
   }
  ],
- "next": "A House vote on the chip export package, possibly on 21 December; the SEC's reply to Rep. Waters, asked for by 23 December; Nvidia's general counsel, board members and Commerce's Jeffrey Kessler are asked to appear by 29 January; hearings for Bessent and Greer; possible indictments that Lutnick says he expects; the board's own investigation and the eight lawsuits.",
+ "next": "The House vote on the chip export package, planned for the evening of 21 December US time, and any response from China; the SEC's reply to Rep. Waters, asked for by 23 December; Nvidia's general counsel, board members and Commerce's Jeffrey Kessler are asked to appear by 29 January; hearings for Bessent and Greer; possible indictments that Lutnick says he expects; the board's own investigation and the eight lawsuits.",
  "links": [
   "india-us-trade-deal",
   "apple-story"
@@ -2058,10 +2058,40 @@
     }
    ],
    "added": "2026-12-21"
+  },
+  {
+   "date": "2026-12-21",
+   "dateLabel": "21 Dec 2026",
+   "phase": "trade",
+   "title": "China says it will take \"resolute measures\" over the US chip export package, hours before a House vote",
+   "summary": "China's foreign ministry criticised the US package of AI chip export curbs, saying China \"will take resolute measures to firmly safeguard its sovereignty, security and development interests\", per the BBC (via Yahoo News). It accused the US of stretching the idea of national security. The ministry did not say what the measures would be, in the reports read. The House planned to vote on Monday 21 December, US time, with a two-thirds majority needed, Roll Call reports; these are expected to be the last votes of this Congress. Brian Mast, who chairs the House Foreign Affairs Committee, said the package would then go to President Trump to sign. The result was not known when this was written. What it means: if the House passes it, the curbs are one signature from becoming law, and China may respond.",
+   "status": "Stated · China's foreign ministry",
+   "numbers": [
+    {
+     "k": "House vote planned",
+     "v": "21 Dec, evening US time"
+    },
+    {
+     "k": "Needed to pass",
+     "v": "two-thirds"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BBC (via Yahoo News)",
+     "url": "https://www.yahoo.com/news/politics/articles/china-threatens-measures-against-us-112110567.html",
+     "primary": true
+    },
+    {
+     "name": "Roll Call",
+     "url": "https://rollcall.com/2026/12/21/this-week-house-seeks-to-wrap-up-its-year-with-curbs-on-chip-exports-to-china"
+    }
+   ],
+   "added": "2026-12-21"
   }
  ],
- "heroTitle": "Senate passes AI chip export curbs aimed at China; House could vote on Monday",
- "heroDek": "No senator objected to the package, which would block top AI chips from going to China and require checks on where chips end up. It follows hearings on how Nvidia chips reached China through Megaspeed.",
+ "heroTitle": "House set to vote on AI chip export curbs; China warns of \"resolute measures\"",
+ "heroDek": "The Senate passed the package on 20 December with no objection. It would block top AI chips from going to China and require checks on where chips end up. The House needs a two-thirds majority.",
  "heroAsOf": "2026-12-21",
  "deltaTone": "neutral"
 }

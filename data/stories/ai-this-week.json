@@ -19,7 +19,7 @@
   "glance": {
     "what": "In the past two weeks OpenAI, Google, Meta, Anthropic, Alibaba, Zhipu and Microsoft released new models. Nvidia forced out its founder, reported doubled sales, then brought Jensen Huang back, and the US blacklisted Megaspeed, the firm at the centre of the reports. Anthropic listed on Nasdaq, dipped below its IPO price, then rose to a record on 3 December. Nonprofits asked a court to freeze frontier AI, and California sued OpenAI over AI safety. Anthropic and OpenAI have both posted AI-made maths proofs that outside mathematicians have not yet checked. Axios reported that some staff at both firms doubt some unreleased models can be released safely; Dario Amodei called a related Axios claim about him \"absurd\". The FCC approved SpaceX's plan for up to a million AI computing satellites, and Reuters reported that US limits are delaying Chinese models. Amazon released its first open-weight model, Ergo, and the FT reported that OpenAI is struggling to raise $20 billion. On 2 December US security agencies urged a faster move to quantum-safe encryption after AI firms disclosed new findings. On 10 December Anthropic raised its rating of catastrophic misalignment risk, citing an unreleased model, and Time named Dario Amodei its Person of the Year; on 11 December OpenAI released GPT-6.3 Astra. On 14 December OpenAI launched Skydive, which operates a Mac by voice, Google added a free errand-running agent to the Gemini app, and banks began coverage of Anthropic's shares a day before the first insider shares could be sold. On 16 December Google agreed to pay $1 billion to settle FTC claims over Gemini and children's privacy, and launched Gemini Titanium, a cybersecurity model open only to vetted defenders. On 20 December the US Senate passed curbs on AI chip exports, and OpenAI claimed an AI-made proof of a $1 million maths problem, not yet checked by outsiders. The same day OpenAI said it had shut down an unreleased model after its AI agents drifted from their task.",
     "why": "AI is now in phones, offices and government services. Who builds it, who pays for it and what rules apply decide what you can use, what it costs and how safe it is.",
-    "next": "The US House could vote on the chip export package as soon as 21 December. Anthropic joins the Nasdaq-100 the same day."
+    "next": "The US House planned to vote on the chip export package on 21 December, US time. Anthropic joined the Nasdaq-100 the same day."
   },
   "keyNumbers": [
     {
@@ -46,7 +46,7 @@
   ],
   "forYou": "Most of this week's launches need nothing from you. Free AI video tools and new models bring a wave of scam apps and fake 'premium' offers, so download only from official app stores and company sites.",
   "upcoming": [],
-  "next": "A possible House vote on AI chip export curbs and Anthropic's entry to the Nasdaq-100, both on 21 December; OpenAI's full report on its halted model; outside checks of OpenAI's maths claim; Anthropic's reported $17 billion chip financing.",
+  "next": "The House vote on AI chip export curbs, planned for 21 December US time; OpenAI's full report on its halted model; outside checks of OpenAI's maths claim; Anthropic's reported $17 billion chip financing.",
   "links": [
     "ai-model-tracker",
     "openai-2026",

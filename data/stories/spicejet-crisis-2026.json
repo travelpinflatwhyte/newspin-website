@@ -12,16 +12,16 @@
   "dek": "How one of India's oldest budget airlines came to cancel one in five flights, what it owes, and how it plans to raise up to ₹5,500 crore.",
   "seoTitle": "SpiceJet crisis 2026: cancellations, dues, fundraising",
   "importance": 3,
-  "status": "Staff call a protest over unpaid pay; scheduled flights paused to 31 Dec (sources); shares suspended",
+  "status": "Government confirms no scheduled flights to 31 Dec; audit made 46 findings; shares suspended",
   "tone": "hot",
   "big": "Suspended",
   "delta": "BSE trading halted from 10 Dec",
   "bigLabel": "The BSE suspended trading in SpiceJet's shares from 10 December because its quarterly results were not filed on time (Business Standard, NewsBytes). On 15 December the Securities Appellate Tribunal dismissed SpiceJet's appeal (The Federal, LawChakra).",
   "updated": "2026-12-21",
   "glance": {
-    "what": "SpiceJet has run no scheduled flights since 5 December, and reports citing sources on 15 December say the pause now runs to 31 December. A tribunal dismissed its appeal against the BSE's share-trading suspension. The government says it wants the airline to survive.",
+    "what": "SpiceJet has run no scheduled flights since 5 December, and the government has confirmed the suspension runs to 31 December. A regulator audit from 7 to 10 December made 46 findings. A tribunal dismissed its appeal against the BSE's share-trading suspension. The government says it wants the airline to survive.",
     "why": "Passengers face last-minute cancellations, long delays and slow refunds. The aviation minister said in September that the regulator was reviewing SpiceJet's operations and finances.",
-    "next": "On 15 December the Securities Appellate Tribunal dismissed SpiceJet's appeal, so its shares stay suspended on the BSE until it files its overdue results. SpiceJet named a new auditor, SRGA & Co, from 13 December and has committed to file its June-quarter results by 31 December. Its scheduled flights are paused to 31 December, per reports citing sources. Staff called a protest over unpaid salaries on 21 December."
+    "next": "On 15 December the Securities Appellate Tribunal dismissed SpiceJet's appeal, so its shares stay suspended on the BSE until it files its overdue results. SpiceJet named a new auditor, SRGA & Co, from 13 December and has committed to file its June-quarter results by 31 December. Its scheduled flights are paused to 31 December, the government says. Staff protested over unpaid salaries on 21 December. A US-based firm, Cow Group, says it wants to buy the airline, but no funding is confirmed."
   },
   "keyNumbers": [
     {
@@ -29,6 +29,11 @@
       "value": "0",
       "note": "reported, industry and airport sources",
       "hot": true
+    },
+    {
+      "label": "Audit findings",
+      "value": "46",
+      "note": "DGCA audits, 7–10 Dec; severity not disclosed"
     },
     {
       "label": "Staff dues",
@@ -71,10 +76,10 @@
     {
       "date": "2026-12-31",
       "label": "31 Dec",
-      "text": "End of SpiceJet's extended pause on scheduled flights (reported, PTI and ANI citing sources)"
+      "text": "End of SpiceJet's suspension of scheduled flights (government reply to parliament, per The Tribune)"
     }
   ],
-  "next": "Whether scheduled flights restart after 31 December; whether SpiceJet appeals the tribunal ruling to the Supreme Court; the June-quarter results SpiceJet has committed to file by 31 December; fresh money.",
+  "next": "Whether scheduled flights restart after 31 December; whether SpiceJet appeals the tribunal ruling to the Supreme Court; the June-quarter results SpiceJet has committed to file by 31 December; fresh money, including whether Cow Group's stated offer has funding behind it.",
   "links": [
     "india-flying-winter-2026",
     "airfares-jet-fuel-2026"
@@ -1190,6 +1195,79 @@
         }
       ],
       "differs": "Most reports say the protest was planned for 21 December; ThePeoplesBoard says staff had gathered. India.com says salaries are unpaid for six months and provident fund dues for nearly 14 months; the airline has not confirmed those figures.",
+      "added": "2026-12-21"
+    },
+    {
+      "date": "2026-12-21",
+      "dateLabel": "21 Dec 2026",
+      "phase": "travel",
+      "title": "Government tells parliament a December audit of SpiceJet produced 46 findings; staff protest at headquarters",
+      "summary": "India's aviation regulator, the DGCA, made 46 findings in audits of SpiceJet's aircraft upkeep between 7 and 10 December, junior aviation minister Murlidhar Mohol told the Rajya Sabha in a written reply on Monday, per The Tribune. The findings were \"issued to operator for necessary compliance\". The reply did not say how serious they are or whether SpiceJet has fixed them. The government also confirmed that all scheduled flights are suspended until 31 December, and did not say whether they could resume after that. The same day, staff protested at the airline's Gurugram headquarters over unpaid salaries and provident fund dues, per Business Standard and IANS. SpiceJet has blamed a delay in an expected emergency credit-scheme loan from its bank, Business Standard reports. What it means: passengers still have no official date for flights to return.",
+      "status": "Confirmed · Government reply to parliament (audit); Reported (protest)",
+      "numbers": [
+        {
+          "k": "Audit findings",
+          "v": "46"
+        },
+        {
+          "k": "Audit dates",
+          "v": "7–10 Dec"
+        },
+        {
+          "k": "Scheduled flights suspended until",
+          "v": "31 Dec (government)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Tribune",
+          "url": "https://www.tribuneindia.com/news/delhi/spicejet-financial-crisis-dgca-flags-46-findings-in-4-day-safety-audit-centre-silent-on-severity/",
+          "primary": true
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/industry/aviation/spicejet-employees-protest-at-gurugram-office-over-unpaid-salaries-pf-dues-126122100546_1.html"
+        },
+        {
+          "name": "IANS",
+          "url": "https://ianslive.in/spicejet-employees-protest-over-unpaid-salaries-pf-dues--20261221164736"
+        }
+      ],
+      "differs": "How long salaries have gone unpaid varies by report: The Tribune says reportedly six months, while some staff told Business Standard their dues go back to 2022.",
+      "added": "2026-12-21"
+    },
+    {
+      "date": "2026-12-21",
+      "dateLabel": "21 Dec 2026",
+      "phase": "market",
+      "title": "US-based Cow Group says it wants to buy SpiceJet; no confirmed funding, and SpiceJet's board has not accepted",
+      "summary": "Cow Group, a financial services company based in California, says it emailed an offer to acquire SpiceJet to the aviation ministry and the regulator on 17 December, per PTI. Its founder said on Monday 21 December that the group intended to formally table the offer that day, per Business Today. The group describes a €3 billion (about ₹30,000 crore) plan that would restructure SpiceJet's debt and grow its fleet to 180 aircraft, starting with ₹540 crore in early January, subject to approvals. National Herald reported on 18 December that there were \"no confirmed funding commitments\" and that SpiceJet's board had not formally accepted the offer. None of the reports read includes a response from SpiceJet or the ministry. What it means: this is a stated intention, not a deal, and it does not change anything yet for staff or ticket holders.",
+      "status": "Stated · Cow Group",
+      "numbers": [
+        {
+          "k": "Plan described",
+          "v": "€3 bn (≈ ₹30,000 crore)"
+        },
+        {
+          "k": "First payment proposed",
+          "v": "₹540 crore, 4–11 Jan"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/industry/story/us-based-cow-group-founder-to-formally-submit-acquisition-offer-for-spicejet-574771-2026-12-21",
+          "primary": true
+        },
+        {
+          "name": "PTI (via Millennium Post)",
+          "url": "https://www.millenniumpost.in/business/us-based-cow-group-submits-acquisition-offer-for-spicejet-687468"
+        },
+        {
+          "name": "National Herald",
+          "url": "https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government"
+        }
+      ],
       "added": "2026-12-21"
     }
   ],

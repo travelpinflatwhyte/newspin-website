@@ -9,29 +9,29 @@
   "dek": "An Ebola strain with no approved vaccine has spread across eastern Congo and into four other countries, and fighting is slowing the response.",
   "seoTitle": "Ebola outbreak in Congo 2026: timeline",
   "importance": 4,
-  "status": "UN extends Congo peacekeeping mission for a year as Ebola cases keep rising",
+  "status": "Deaths reach 6,800 in Congo; WHO chief appeals for six-month truces",
   "tone": "live",
-  "big": "6,710",
-  "delta": "deaths, 15 Dec (Congo, CDC)",
+  "big": "6,800",
+  "delta": "deaths, 18 Dec (Congo, WHO)",
   "deltaTone": "bad",
-  "bigLabel": "Confirmed Ebola deaths in Congo as of 15 December (CDC), with 13,392 confirmed cases. Counts may change.",
-  "updated": "2026-12-20",
+  "bigLabel": "Confirmed Ebola deaths in Congo as of 18 December (WHO), with 13,566 confirmed cases. Counts may change.",
+  "updated": "2026-12-21",
   "glance": {
-    "what": "Congo's Ebola outbreak has passed 13,300 confirmed cases and 6,700 confirmed deaths (CDC, 15 December). Almost all new cases are in North Kivu and Ituri, where fighting is making the response harder. WHO has asked the UN Security Council for a truce of at least six months; the UN peacekeeping mission's mandate ends on 20 December.",
+    "what": "Congo's Ebola outbreak has reached 13,566 confirmed cases and 6,800 confirmed deaths (WHO, 18 December). Almost all new cases are in North Kivu and Ituri, where fighting is making the response harder. WHO has asked the UN Security Council for a truce of at least six months.",
     "why": "Ebola spreads through contact with an infected person's body fluids and often kills. This strain has no approved vaccine or treatment. Fighting by armed groups in eastern Congo is hampering health workers, and travellers have carried the virus to other countries, which has led to airport screening and travel rules.",
     "next": "The UN Security Council extended the peacekeeping mission to 20 December 2027 but did not set a specific truce for the Ebola response. The US rule that air passengers sign they have not been in Congo has been extended. The first 200 trial volunteers in Congo began receiving an experimental vaccine on 30 November; WHO hopes for first results in January 2027."
   },
   "keyNumbers": [
     {
-      "label": "Confirmed cases, 15 Dec",
-      "value": "13,392",
-      "note": "Congo (CDC)",
+      "label": "Confirmed cases, 18 Dec",
+      "value": "13,566",
+      "note": "Congo (WHO)",
       "hot": true
     },
     {
-      "label": "Deaths, 15 Dec",
-      "value": "6,710",
-      "note": "Congo (CDC)"
+      "label": "Deaths, 18 Dec",
+      "value": "6,800",
+      "note": "Congo (WHO)"
     },
     {
       "label": "Congo provinces affected",
@@ -832,6 +832,40 @@
         }
       ],
       "added": "2026-12-20"
+    },
+    {
+      "date": "2026-12-20",
+      "dateLabel": "20 Dec 2026",
+      "phase": "world",
+      "title": "Confirmed Ebola deaths in Congo reach 6,800; WHO chief asks for six-month truces",
+      "summary": "Congo had recorded 13,566 confirmed Ebola cases and 6,800 deaths as of 18 December, the World Health Organization said on 20 December. WHO chief Tedros Adhanom Ghebreyesus ended a visit to the country by asking for truces of at least six months in North Kivu, Ituri and Haut-Uele. \"We need peace to stop Ebola,\" he said. WHO counts 138 attacks on health care since May, which killed seven people and injured 42. Tedros also said two armed attacks in Mabalako and Cantine in November killed nearly 100 civilians, and that cases in the affected areas have since doubled and deaths tripled (Bernama via Free Malaysia Today). A fifth vaccine trial site opened in Ituri. What it means: WHO says survival can reach 80% with early care, but six in ten deaths happen outside treatment centres.",
+      "status": "Official data · WHO",
+      "numbers": [
+        {
+          "k": "Confirmed cases in Congo, 18 Dec",
+          "v": "13,566"
+        },
+        {
+          "k": "Confirmed deaths in Congo, 18 Dec",
+          "v": "6,800"
+        },
+        {
+          "k": "Attacks on health care since May",
+          "v": "138"
+        }
+      ],
+      "sources": [
+        {
+          "name": "WHO",
+          "url": "https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola",
+          "primary": true
+        },
+        {
+          "name": "Bernama (via Free Malaysia Today)",
+          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/21/who-warns-violence-hampers-drc-ebola-fight-as-deaths-hit-6-800"
+        }
+      ],
+      "added": "2026-12-21"
     }
   ]
 }

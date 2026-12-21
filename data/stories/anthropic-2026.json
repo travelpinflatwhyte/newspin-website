@@ -16,15 +16,15 @@
   "dek": "From Claude 4 to the Mythos-class models, a pause under US export controls, and a Nasdaq listing on 19 November 2026.",
   "seoTitle": "Anthropic timeline 2025–2026: Claude models, IPO",
   "importance": 4,
-  "status": "Joins the Nasdaq-100 on 21 Dec after a record close; new limits on AI research draw criticism",
+  "status": "Joined the Nasdaq-100 on 21 Dec after a record close; new limits on AI research draw criticism",
   "tone": "hot",
   "big": "$155.07",
   "delta": "▲ 12.8% on 18 Dec",
   "bigLabel": "Anthropic's share price at the close on Friday 18 Dec (US time), a record, per The Circuitry and Yahoo Finance; IPO price $83",
   "glance": {
-    "what": "Anthropic has been listed on Nasdaq since 19 November at an IPO price of $83. On 15 December, the first day insiders could sell up to 303 million shares, the stock hit a record intraday high of $131.84 and closed at $129.22. The same day it signed a 15-year, A$3 billion-plus lease for a Sydney data centre. On 18 December the shares closed at a record $155.07. The company joins the Nasdaq-100 on 21 December.",
+    "what": "Anthropic has been listed on Nasdaq since 19 November at an IPO price of $83. On 15 December, the first day insiders could sell up to 303 million shares, the stock hit a record intraday high of $131.84 and closed at $129.22. The same day it signed a 15-year, A$3 billion-plus lease for a Sydney data centre. On 18 December the shares closed at a record $155.07. The company joined the Nasdaq-100 on 21 December.",
     "why": "Claude is one of the leading AI assistants, especially for coding and business use, and Anthropic's listing is a test of how investors value AI labs.",
-    "next": "Anthropic joins the Nasdaq-100 on 21 December. Bloomberg reports it is in talks with lenders for about $17 billion to buy Nvidia chips; Reuters says a deal is expected in the new year. More shares can be sold as lock-up limits lift on 5 and 19 January. Pretraining of its next model is on hold until January. Four US states have sued it and eight other AI firms to pause high-risk models."
+    "next": "Bloomberg reports it is in talks with lenders for about $17 billion to buy Nvidia chips; Reuters says a deal is expected in the new year. More shares can be sold as lock-up limits lift on 5 and 19 January. Pretraining of its next model is on hold until January. Four US states have sued it and eight other AI firms to pause high-risk models."
   },
   "keyNumbers": [
     {
@@ -52,11 +52,6 @@
   "forYou": "Anthropic's most capable model, Claude Fable, is public. A version with fewer safety limits, Claude Mythos, is available only to approved organisations working in cybersecurity and life sciences.",
   "upcoming": [
     {
-      "date": "2026-12-21",
-      "label": "21 Dec",
-      "text": "Joins the Nasdaq-100 index before trading opens (confirmed by Nasdaq)"
-    },
-    {
       "date": "2027-01-05",
       "label": "5 Jan",
       "text": "Up to 303 million more shares can be sold as lock-up limits lift (per Proactive)"
@@ -67,7 +62,7 @@
       "text": "Up to 353 million more shares can be sold (per Proactive)"
     }
   ],
-  "next": "Anthropic joins the Nasdaq-100 on 21 December; more shares can be sold from 5 and 19 January; pretraining of its next model is on hold until January; human review of the Riemann and VP ≠ VNP proofs.",
+  "next": "More shares can be sold from 5 and 19 January; pretraining of its next model is on hold until January; human review of the Riemann and VP ≠ VNP proofs.",
   "links": [
     "ai-model-tracker",
     "openai-2026",
@@ -1780,6 +1775,41 @@
           "url": "https://www.digitaltrends.com/computing/anthropic-is-limiting-claude-for-research-and-nvidia-and-elon-musk-arent-happy/"
         }
       ],
+      "added": "2026-12-21"
+    },
+    {
+      "date": "2026-12-21",
+      "dateLabel": "21 Dec 2026",
+      "phase": "market",
+      "title": "Anthropic joins the Nasdaq-100; its shares slip about 2% before the market opens",
+      "summary": "Anthropic joined the Nasdaq-100 on Monday 21 December, replacing CoreWeave in the index of large non-financial companies. Its shares were down 1.79% at $152.30 in trading before the market opened, Reuters reported (via Business Recorder). They had closed at a record on Friday after six days of gains, and were about 87% above the IPO price. J.P. Morgan estimated the company would make up 2.78% of the index and that index funds would need about $12.8 billion of its shares. The day's closing price was not available when this was written. What it means: people who own Nasdaq-100 funds now hold a small stake in Anthropic.",
+      "status": "Market data · Reuters, Investing.com",
+      "numbers": [
+        {
+          "k": "Price before the open",
+          "v": "$152.30 (−1.79%)"
+        },
+        {
+          "k": "Estimated index weight",
+          "v": "2.78% (J.P. Morgan)"
+        },
+        {
+          "k": "Estimated index-fund demand",
+          "v": "≈ $12.8 bn (J.P. Morgan)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters (via Business Recorder)",
+          "url": "https://www.brecorder.com/news/40454623/anthropic-poised-to-fall-on-first-day-in-nasdaq-100-as-index-driven-support-put-to-test",
+          "primary": true
+        },
+        {
+          "name": "Investing.com (via StreetInsider)",
+          "url": "https://www.streetinsider.com/Investing/Anthropic+shares+slip+after+joining+the+Nasdaq-100+index/27498507.html"
+        }
+      ],
+      "differs": "Investing.com says the pre-market fall was more than 2%. An earlier report cited a JPMorgan estimate of about $18.7 billion in index-fund buying, against the $12.8 billion given here.",
       "added": "2026-12-21"
     }
   ],

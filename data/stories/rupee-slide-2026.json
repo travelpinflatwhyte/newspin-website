@@ -9,23 +9,23 @@
   "dek": "From near 89 to the dollar in January to a record low near 96.90, then a rebound in November. What moved the rupee this year.",
   "seoTitle": "Rupee vs dollar 2026: record lows and the rebound",
   "importance": 4,
-  "status": "Rupee falls for a third day to 92.35 per dollar",
+  "status": "Rupee falls for a fourth day to 92.42 per dollar",
   "tone": "live",
-  "big": "92.35",
-  "delta": "▼ 8 paise",
+  "big": "92.42",
+  "delta": "▼ 4 paise",
   "deltaTone": "neutral",
-  "bigLabel": "Rupee per US dollar, 18 Dec close (provisional, PTI)",
-  "updated": "2026-12-18",
+  "bigLabel": "Rupee per US dollar, 21 Dec close (provisional)",
+  "updated": "2026-12-21",
   "glance": {
-    "what": "The rupee fell 15 paise to 92.28 per dollar on 17 December, its second daily fall, as Brent crude rose to about $87.57 a barrel after reports of explosions involving oil tankers in the Strait of Hormuz. On 15 December it had closed at 91.99, its strongest in nine months, per PTI.",
+    "what": "The rupee closed at 92.42 per dollar on 21 December, its fourth daily fall in a row, as Indian shares fell and the dollar stayed firm. On 15 December it had closed at 91.99, its strongest in nine months, per PTI.",
     "why": "A weaker rupee makes imports like oil, electronics and foreign travel or education more expensive, and adds to inflation.",
     "next": "The rupee rose to 92.43 on 11 December and to 92.19 on 14 December, its strongest since March, helped by lower commodity prices and foreign inflows, per Business Standard. India's November trade deficit was a record $49.63 billion, which adds to dollar demand. The Fed has signalled more rises in 2027, which could strengthen the dollar."
   },
   "keyNumbers": [
     {
-      "label": "Rupee per $, 17 Dec",
-      "value": "92.28",
-      "note": "close, provisional (PTI)",
+      "label": "Rupee per $, 21 Dec",
+      "value": "92.42",
+      "note": "close, provisional",
       "hot": true
     },
     {
@@ -1186,6 +1186,49 @@
         }
       ],
       "added": "2026-12-18"
+    },
+    {
+      "date": "2026-12-21",
+      "dateLabel": "21 Dec 2026",
+      "phase": "market",
+      "title": "Rupee slips to 92.42 per dollar, its fourth fall in a row",
+      "summary": "The rupee closed at 92.42 per US dollar (provisional) on Monday 21 December, down 4 paise from Friday, per Daily Excelsior and National Herald. It opened at 92.32 and touched 92.24 in early trade before giving up its gains; its weakest point was 92.45. It has lost 43 paise over four sessions. Falling Indian shares, a firm dollar and expectations of more US interest rate rises weighed on it, while foreign buying of Indian shares limited the fall. Foreign institutional investors bought shares worth ₹4,126.17 crore on Friday. India's foreign exchange reserves rose by $3.454 billion to $702.042 billion in the week to 11 December. What it means: a weaker rupee makes imports such as fuel, electronics and foreign travel slightly dearer.",
+      "status": "Market data · Daily Excelsior, National Herald",
+      "numbers": [
+        {
+          "k": "Rupee close",
+          "v": "92.42 per $ (provisional, −4 paise)"
+        },
+        {
+          "k": "Opening",
+          "v": "92.32"
+        },
+        {
+          "k": "Day's range",
+          "v": "92.24–92.45"
+        },
+        {
+          "k": "Forex reserves, 11 Dec",
+          "v": "$702.042 bn"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Daily Excelsior",
+          "url": "https://www.dailyexcelsior.com/rupee-falls-4-paise-to-close-at-92-42-against-us-dollar",
+          "primary": true
+        },
+        {
+          "name": "National Herald",
+          "url": "https://www.nationalheraldindia.com/business/rupee-falls-for-fourth-straight-session-closes-at-9242-against-us-dollar"
+        },
+        {
+          "name": "Free Press Journal (early trade)",
+          "url": "https://www.freepressjournal.in/business/rupee-climbs-14-paise-to-9224-against-us-dollar-foreign-fund-inflows-cushion-crude-oil-shock"
+        }
+      ],
+      "differs": "Monday's reports put Friday's close at 92.38; the provisional figure reported on Friday was 92.35.",
+      "added": "2026-12-21"
     }
   ]
 }

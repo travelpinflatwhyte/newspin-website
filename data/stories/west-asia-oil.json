@@ -13,14 +13,14 @@
   "dek": "How the US–Iran conflict disrupted the world’s most important oil route, and why it matters so much to India.",
   "seoTitle": "Strait of Hormuz crisis 2026: oil and India",
   "importance": 4,
-  "status": "Two more ships hit and set on fire in Hormuz (UKMTO); Brent near $90",
+  "status": "One killed at Saudi port of Jazan; two ships hit in Hormuz; Brent near $90",
   "tone": "live",
   "big": "$90.01",
   "delta": "▲ 0.4%",
   "bigLabel": "Brent crude, 18 Dec settle (Reuters via EnergyNow); up about 6.2% for the week",
   "updated": "2026-12-21",
   "glance": {
-    "what": "Brent crude settled at about $90 a barrel on 18 December, up about 6.2% for the week, after a run of reported attacks on tankers in and near the Strait of Hormuz. Iran's navy said two more tankers hit mines and caught fire on 18 December (not independently verified), and Iran's strait authority told ships that crossed without its approval to take 'remedial action' by 31 December. Oil had touched a four-month low of $82.61 on 15 December. On 20–21 December the UK maritime agency UKMTO said a bulk carrier and a tanker were hit by projectiles in the strait and caught fire.",
+    "what": "Brent crude settled at about $90 a barrel on 18 December, up about 6.2% for the week, after a run of reported attacks on tankers in and near the Strait of Hormuz. Iran's navy said two more tankers hit mines and caught fire on 18 December (not independently verified), and Iran's strait authority told ships that crossed without its approval to take 'remedial action' by 31 December. Oil had touched a four-month low of $82.61 on 15 December. On 20–21 December the UK maritime agency UKMTO said a bulk carrier and a tanker were hit by projectiles in the strait and caught fire. On 20 December an attack on Saudi Arabia's Jazan port killed one worker; the Saudi-led coalition blamed the Houthis.",
     "why": "India imports most of its crude oil, and a large share of its oil, LNG and almost all its LPG has passed through Hormuz. The government says it absorbed ₹43 of a needed ₹50-a-litre diesel increase.",
     "next": "Brent fell just under 19% in November, its first monthly fall since June, then jumped nearly 5% on 1 December after Iran's Revolutionary Guards claimed more tankers hit mines near Hormuz (unconfirmed). It fell about 2% on 3 December as US stockpiles grew. The US says the main shipping lanes are clear of mines. Iran says it will keep restricting the strait until the US accepts its terms; Qatar says contacts continue to revive talks. OPEC+ put off decisions on later 2027 quotas to 6 June 2027. On 5 December the Indian-flagged tanker Desh Viraat was hit by an unknown projectile off Fujairah; all 33 Indian crew are safe. On 7 December a Qatari gas tanker was hit in the strait; Qatar blamed Iran. On 9 December a Houthi strike hit Riyadh's Kingdom Tower, injuring 13, but Brent fell to $89.70 as US fuel stocks rose. On 10 December Gadi Eisenkot replaced Benjamin Netanyahu as Israel's prime minister, and the US House voted 213–208 to end the Iran war unless Congress authorises it. Brent fell 6% to $84.77 on 11 December, its lowest since August. On 12 December the Houthis claimed attacks on Jeddah port and a Saudi oil pipeline (unverified). On 13 December Iran's Guards said five tankers hit mines in Hormuz; the US military called the claim false. Brent settled at $84.78 on 14 December."
   },
@@ -2172,6 +2172,52 @@
         {
           "name": "Aaj English",
           "url": "https://english.aaj.tv/news/330485774/projectile-hits-oil-tanker-in-strait-of-hormuz-sparks-fire"
+        }
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "date": "2026-12-21",
+      "dateLabel": "20–21 Dec 2026",
+      "phase": "world",
+      "title": "One killed in attack on Saudi Arabia's Jazan port; Brent slips below $90",
+      "summary": "One worker was killed and two were wounded when a projectile hit a pier at Jazan's industrial port on the Red Sea on Sunday 20 December, Saudi state media said, citing an energy ministry official (Reuters via WTBX). The National says the worker killed was Filipino. The Saudi-led coalition blamed Yemen's Houthis; neither report mentions a Houthi claim. The ministry said a fire was quickly controlled and port operations were not affected. Separately, India's shipping minister Sarbananda Sonowal said 40 Indian seafarers were safe after two tankers were hit: a drone struck the MT SHT2, with 21 Indians aboard, near Khor Al Zubair in Iraq on 20 December, and a projectile hit the MT Ruha Gas, with 19 Indians aboard, at Yemen's Ras Isa terminal on 19 December (Deccan Herald). He did not say who was responsible. Brent crude rose as high as $90.84 a barrel on Monday, then slipped to $89.76 by 9:47 am in London, down 0.29% (Invezz). What it means: attacks have spread along the Red Sea as well as Hormuz, though the ministry says the port kept working.",
+      "status": "Confirmed · Saudi energy ministry (casualties), India's shipping minister (crews); Allegation · Saudi-led coalition (blame); Market data",
+      "numbers": [
+        {
+          "k": "Killed at Jazan",
+          "v": "1"
+        },
+        {
+          "k": "Wounded",
+          "v": "2"
+        },
+        {
+          "k": "Indian seafarers safe",
+          "v": "40"
+        },
+        {
+          "k": "Brent, 21 Dec",
+          "v": "$89.76 (−0.29%), 9:47 am London"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters (via WTBX)",
+          "url": "https://wtbx.com/2026/12/21/saudi-arabia-says-one-killed-two-wounded-in-attack-on-jazan-port/",
+          "primary": true
+        },
+        {
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/21/filipino-worker-killed-and-two-others-injured-in-houthi-attack-on-saudi-port-of-jazan/"
+        },
+        {
+          "name": "Deccan Herald (PTI)",
+          "url": "https://www.deccanherald.com/india/two-ships-carrying-40-indian-seafarers-targeted-in-drone-attacks-all-safe-shipping-minister-sonowal-4261910"
+        },
+        {
+          "name": "Invezz",
+          "url": "https://invezz.com/news/2026/12/21/oil-price-today-brent-tops-90-hormuz-strikes-jazan-attack/"
         }
       ],
       "added": "2026-12-21"

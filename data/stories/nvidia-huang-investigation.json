@@ -17,16 +17,16 @@
  "dek": "A report that Nvidia's founder was targeted by Chinese intelligence led to his resignation, a share slide, regulator inquiries and, 11 days later, his return.",
  "seoTitle": "Jensen Huang reinstated as Nvidia CEO: timeline",
  "importance": 4,
- "status": "Lutnick expects indictments in Megaspeed case; Senate panel summons Nvidia board",
+ "status": "Senate passes AI chip export curbs; House could vote on 21 December",
  "tone": "hot",
  "big": "≈ +12%",
  "delta": "▲ Nvidia shares, 17 Dec",
  "bigLabel": "Nvidia's rise on 17 Dec after Lutnick's Senate hearing, adding about $350 billion in market value (NBC News)",
- "updated": "2026-12-18",
+ "updated": "2026-12-21",
  "glance": {
-  "what": "Jensen Huang is back as Nvidia's chief executive, but Congress, the SEC and shareholders are pressing questions over how Nvidia chips reached China through Megaspeed. On 17 December Commerce Secretary Howard Lutnick told the Senate Banking Committee he expects a former Megaspeed executive to be indicted soon; the attorney general said he had not cleared that remark. Nvidia shares rose about 12% that day.",
+  "what": "Jensen Huang is back as Nvidia's chief executive, but Congress, the SEC and shareholders are pressing questions over how Nvidia chips reached China through Megaspeed. On 17 December Commerce Secretary Howard Lutnick told the Senate Banking Committee he expects a former Megaspeed executive to be indicted soon; the attorney general said he had not cleared that remark. Nvidia shares rose about 12% that day. On 20 December the Senate passed a package of AI chip export curbs without objection.",
   "why": "Nvidia makes the chips behind most of the world's AI and is one of the most valuable companies on earth. The board says senior US officials told it Huang's return poses no national security risk, but it has not named them, and several investigations are still open.",
-  "next": "The committee has asked Nvidia's board members, its general counsel and Commerce under secretary Jeffrey Kessler to appear by 29 January and says it may use subpoenas; it also wants to hear from Treasury Secretary Bessent and trade representative Greer. Rep. Maxine Waters has asked the SEC for a reply by 23 December. The board's own investigation continues."
+  "next": "The House could vote on the chip export package as soon as 21 December. The committee has asked Nvidia's board members, its general counsel and Commerce under secretary Jeffrey Kessler to appear by 29 January and says it may use subpoenas; it also wants to hear from Treasury Secretary Bessent and trade representative Greer. Rep. Maxine Waters has asked the SEC for a reply by 23 December. The board's own investigation continues."
  },
  "keyNumbers": [
   {
@@ -64,6 +64,11 @@
  "forYou": "If you hold Nvidia shares or tech funds, expect sharp swings while the investigations continue. No outlet has reported that Huang broke any law or that Nvidia secrets were lost; the espionage claims are allegations that China denies, and the board has not published findings. This is information, not investment advice.",
  "upcoming": [
   {
+   "date": "2026-12-21",
+   "label": "21 Dec",
+   "text": "House could vote on the Senate's AI chip export package (Yahoo Finance)"
+  },
+  {
    "date": "2026-12-23",
    "label": "23 Dec",
    "text": "Reply asked of the SEC by Rep. Waters"
@@ -74,7 +79,7 @@
    "text": "Deadline for Nvidia's general counsel, board members and Commerce's Jeffrey Kessler to appear before Senate Banking (ABC News)"
   }
  ],
- "next": "The SEC's reply to Rep. Waters, asked for by 23 December; Nvidia's general counsel, board members and Commerce's Jeffrey Kessler are asked to appear by 29 January; hearings for Bessent and Greer; possible indictments that Lutnick says he expects; the board's own investigation and the eight lawsuits.",
+ "next": "A House vote on the chip export package, possibly on 21 December; the SEC's reply to Rep. Waters, asked for by 23 December; Nvidia's general counsel, board members and Commerce's Jeffrey Kessler are asked to appear by 29 January; hearings for Bessent and Greer; possible indictments that Lutnick says he expects; the board's own investigation and the eight lawsuits.",
  "links": [
   "india-us-trade-deal",
   "apple-story"
@@ -2014,10 +2019,49 @@
    ],
    "differs": "Lutnick's remark that Huang should be investigated (ABC) sits alongside his answer, per Yahoo Finance, that Huang had not put national security at risk \"that I know of\" and should not be indicted.",
    "added": "2026-12-18"
+  },
+  {
+   "date": "2026-12-20",
+   "dateLabel": "20 Dec 2026",
+   "phase": "law",
+   "key": true,
+   "title": "Senate passes AI chip export curbs with no objection; House could vote on Monday",
+   "summary": "Early on Sunday 20 December the US Senate passed a package of AI chip export controls by unanimous consent, meaning no senator objected. It joins three bills. The AI Overwatch Act would bar sales of the most powerful AI chips to China, Iran and other US adversaries, and give Congress more say over which chips can go to China. The Chip Security Act would require checks on where advanced chips sold abroad end up. The Match Act would press foreign makers of chipmaking machines to limit sales to China. The measures had been part of a defence bill that failed to pass. The House could vote as soon as Monday 21 December, using a fast-track process that needs a two-thirds majority; the bill would then go to President Trump. Senator Andy Kim linked the vote to this month's hearings on Nvidia chips reaching China (The Next Web). What it means: if it becomes law, Nvidia would face tighter limits on what it can sell abroad and new duties to track its chips.",
+   "status": "Confirmed · US Senate",
+   "numbers": [
+    {
+     "k": "Senate vote",
+     "v": "unanimous consent"
+    },
+    {
+     "k": "Bill",
+     "v": "S. 6088"
+    },
+    {
+     "k": "Needed in the House",
+     "v": "two-thirds"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html",
+     "primary": true
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+    }
+   ],
+   "added": "2026-12-21"
   }
  ],
- "heroTitle": "Lutnick says he expects indictments in the Megaspeed case; Nvidia shares jump 12%",
- "heroDek": "At a three-hour Senate hearing the commerce secretary said a former Megaspeed executive will likely be charged; the attorney general said he had not cleared the remark. Senators summoned Nvidia's board by 29 January.",
- "heroAsOf": "2026-12-18",
+ "heroTitle": "Senate passes AI chip export curbs aimed at China; House could vote on Monday",
+ "heroDek": "No senator objected to the package, which would block top AI chips from going to China and require checks on where chips end up. It follows hearings on how Nvidia chips reached China through Megaspeed.",
+ "heroAsOf": "2026-12-21",
  "deltaTone": "neutral"
 }

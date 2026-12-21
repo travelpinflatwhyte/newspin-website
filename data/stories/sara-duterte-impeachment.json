@@ -19,11 +19,11 @@
   "delta": "Senate vote to convict",
   "deltaTone": "neutral",
   "bigLabel": "Senate vote on 17 December, with one abstention; 14 votes were needed because four senators could not take part (AP, SunStar)",
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "glance": {
     "what": "On 17 December the Philippine Senate, sitting as an impeachment court, voted 15 to 4 to convict Vice-President Sara Duterte of amassing more than 817 million pesos ($12.7 million) in unexplained wealth. The verdict removes her from office and bars her from public office for life (AP). She has denied wrongdoing.",
     "why": "Duterte, elected in 2022, is the highest-ranking official removed by impeachment in the Philippines, a country of more than 110 million people. She had announced she would run for president in 2028; the lifetime ban blocks that under the Senate judgment as it stands (IBTimes UK). Her father, former president Rodrigo Duterte, is on trial at the International Criminal Court.",
-    "next": "President Ferdinand Marcos Jr. is expected to nominate a new vice-president soon (AP). Whether Duterte challenges the verdict in court; her lawyer called for calm and respect for the law."
+    "next": "President Ferdinand Marcos Jr. is expected to announce his choice for vice-president on Monday 21 December, GMA News reported, citing Palace sources. The nominee must come from Congress and be confirmed by both houses (Daily Tribune). Whether Duterte challenges the verdict in court is not known; her lawyer called for calm and respect for the law."
   },
   "keyNumbers": [
     {
@@ -49,8 +49,14 @@
     }
   ],
   "forYou": "Nothing changes for travellers or trade with the Philippines right away. The verdict reshapes the race for the 2028 presidential election, which Duterte had been expected to contest.",
-  "upcoming": [],
-  "next": "Marcos's nomination of a new vice-president; any court challenge by Duterte; her father's ICC trial resumes on 12 January 2027.",
+  "upcoming": [
+    {
+      "date": "2026-12-21",
+      "label": "21 Dec",
+      "text": "Marcos expected to name his choice for vice-president (GMA News, citing Palace sources)"
+    }
+  ],
+  "next": "Marcos's choice for vice-president, expected on 21 December per Palace sources quoted by GMA News; both houses of Congress must confirm the nominee; any court challenge by Duterte; her father's ICC trial resumes on 12 January 2027.",
   "links": [
     "duterte-icc-trial"
   ],

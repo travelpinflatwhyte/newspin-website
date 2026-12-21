@@ -16,7 +16,7 @@
  "dek": "From GPT-4.5 to GPT-6 in 19 months, plus a confidential IPO filing, billions in losses and a race with Anthropic.",
  "seoTitle": "OpenAI timeline 2025–2026: GPT-5 to GPT-6, IPO",
  "importance": 4,
- "status": "Releases GPT-Live-1.2, a voice model that can watch video; sued by four states over high-risk AI",
+ "status": "Claims a proof of a Millennium Prize maths problem; lenders reportedly want tougher loan terms",
  "tone": "live",
  "big": "≈ $50 bn",
  "delta": "annualised, end-Nov",
@@ -24,7 +24,7 @@
  "glance": {
   "what": "OpenAI moved from GPT-5 in August 2025 to the GPT-6 family in September 2026, releasing a new GPT-5.x version roughly every quarter in between. It filed confidentially for an IPO in June 2026, but Sam Altman later ruled out listing this year. On 11 December it released GPT-6.3 Astra, which can take in sound and video directly. On 14 December it launched Skydive, which lets ChatGPT operate a Mac by voice.",
   "why": "ChatGPT is the most widely used AI assistant, so OpenAI's choices on models, prices and safety set the pace for the whole industry.",
-  "next": "An IPO is expected in 2027; the FT reports OpenAI is struggling to close a $20 billion funding round at a $1.25 trillion valuation. Lawsuits by California (16 November) and Oregon (17 November) are at an early stage. OpenAI's claimed AI-made proofs on matrix multiplication (24 November) and of the extended Riemann hypothesis and the abc conjecture (12 December) await checking by outside mathematicians. OpenAI and Apple are suing each other over device trade secrets; a trial is set for July 2027. The New York Times reports that the NSA asked OpenAI and Anthropic to pause cryptography research; neither has confirmed it."
+  "next": "An IPO is expected in 2027; the FT reports OpenAI is struggling to close a $20 billion funding round at a $1.25 trillion valuation. Lawsuits by California (16 November) and Oregon (17 November) are at an early stage. OpenAI's claimed AI-made proofs on matrix multiplication (24 November), of the extended Riemann hypothesis and the abc conjecture (12 December), and of the Birch and Swinnerton-Dyer rank conjecture (20 December) await checking by outside mathematicians. OpenAI and Apple are suing each other over device trade secrets; a trial is set for July 2027. The New York Times reports that the NSA asked OpenAI and Anthropic to pause cryptography research; neither has confirmed it."
  },
  "keyNumbers": [
   {
@@ -1248,7 +1248,77 @@
      "v": "15 (Latent Space)"
     }
    ]
+  },
+  {
+   "date": "2026-12-20",
+   "dateLabel": "20 Dec 2026",
+   "phase": "ai",
+   "key": true,
+   "title": "OpenAI claims an AI-made proof of a $1 million Millennium Prize maths problem; not yet checked by outsiders",
+   "summary": "OpenAI said an unreleased internal model has proved the rank part of the Birch and Swinnerton-Dyer conjecture, a famous open problem about the equations called elliptic curves. It is one of the Millennium Prize Problems, each carrying a $1 million prize. The main paper runs to 896 pages. OpenAI's repository says it resolves the problem \"in its Millennium Prize formulation\"; the paper does not settle a further part of the wider conjecture. The central result is written in Lean, a language that lets a computer check each step. The papers have not been peer reviewed, and none of the three reports we read found an outside check. Prize rules require publication, a wait of at least two years and general acceptance by mathematicians, per ShiftDelete. What it means: this is a claim, and could take years to be accepted or rejected.",
+   "status": "Stated · OpenAI (not independently verified)",
+   "numbers": [
+    {
+     "k": "Main paper",
+     "v": "896 pages"
+    },
+    {
+     "k": "Prize",
+     "v": "$1 million"
+    },
+    {
+     "k": "Peer review",
+     "v": "none yet"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ShiftDelete",
+     "url": "https://shiftdelete.net/en/openai-birch-swinnerton-dyer-conjecture-proof-claim",
+     "primary": true
+    },
+    {
+     "name": "VibeMath",
+     "url": "https://vibemathlab.com/news/birch-swinnerton-dyer-conjecture-openai-claim-millennium-prize-2026-12"
+    },
+    {
+     "name": "HOL",
+     "url": "https://hol.org/blog/openai-bsd-rank-claim"
+    }
+   ],
+   "added": "2026-12-21"
+  },
+  {
+   "date": "2026-12-20",
+   "dateLabel": "20 Dec 2026",
+   "phase": "market",
+   "title": "Lenders ask OpenAI for shorter loans and tougher terms, Financial Times reports",
+   "summary": "Lenders are setting stricter terms for loans that help OpenAI pay for AI computing equipment, the Financial Times reported on 20 December, per Reuters (via AOL) and SiliconANGLE. Some want loans repaid in three years rather than five. Private lenders want full repayment by the time the equipment leases end. Reuters said it could not immediately verify the report, and OpenAI did not respond to its request for comment. SiliconANGLE says OpenAI plans to spend $600 billion on AI infrastructure through 2030 and is still trying to close a $20 billion funding round. What it means: shorter loans must be paid back faster, which makes a large building plan harder to fund.",
+   "status": "Reported · Financial Times",
+   "numbers": [
+    {
+     "k": "Loan length sought",
+     "v": "3 years, not 5"
+    },
+    {
+     "k": "Infrastructure plan",
+     "v": "$600 bn through 2030"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Reuters (via AOL)",
+     "url": "https://www.aol.com/articles/openai-faces-harsher-demands-lenders-120322000.html",
+     "primary": true
+    },
+    {
+     "name": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/20/report-open-ai-lenders-demanding-shorter-repayment-periods-stricter-terms-to-fund-its-ai-infrastructure-buildout/"
+    }
+   ],
+   "differs": "Reports describe OpenAI's 2026 shortfall differently: Reuters says it is expected to burn $45 billion in cash; SiliconANGLE calls it $45 billion in projected losses.",
+   "added": "2026-12-21"
   }
  ],
- "updated": "2026-12-19"
+ "updated": "2026-12-21"
 }

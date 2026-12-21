@@ -16,16 +16,16 @@
   "dek": "How the world's largest rocket went from losing both stages on its first flight in 2023 to being caught by its launch tower after almost a day in space, and what comes next.",
   "seoTitle": "SpaceX Starship test flights timeline: Flight 1 to 15",
   "importance": 3,
-  "status": "FAA approval in hand; Flight 16 set for 20 December",
+  "status": "Flight 16 called off on 20 Dec by a pad fuel leak; next try 21 Dec",
   "tone": "hot",
   "big": "15",
   "delta": "test flights",
   "bigLabel": "Starship test flights since April 2023: 10 counted as successes and 5 as failures, as of 14 November 2026",
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "glance": {
     "what": "Starship is SpaceX's giant two-stage rocket: a Super Heavy booster and the Starship spacecraft on top, both meant to be reused. On Flight 15 the spacecraft was caught by the arms of its launch tower in Texas after about 22.5 hours in space, the first time a rocket's upper stage has been recovered this way. The booster's catch was called off and it came down in the Gulf of Mexico.",
     "why": "Reusing both stages, like an aircraft, could make launches much cheaper. Starship is central to SpaceX's next-generation Starlink satellites and to NASA's plan to land astronauts on the Moon.",
-    "next": "SpaceX says Flight 16 is targeting no earlier than 20 December, pending regulatory approval, and will try to catch both the booster and the ship. The booster for Flight 17, the first planned Florida launch, reached Kennedy Space Center on 12 December; Musk said on 7 December that launch will be in January 2027. Mexico has asked the US, through its embassy, for a joint working group on launches and has raised moving the launch site; its environment agency is weighing sanctions over suspected debris, which SpaceX says is not clearly its own. NASA's Moon plans need a demonstration of refuelling in orbit, planned for 2027."
+    "next": "Flight 16 was called off on 20 December because of a fuel leak in the launch pad's equipment. SpaceX plans to try again on 21 December and to catch both the booster and the ship. The booster for Flight 17, the first planned Florida launch, reached Kennedy Space Center on 12 December; Musk said on 7 December that launch will be in January 2027. Mexico has asked the US, through its embassy, for a joint working group on launches and has raised moving the launch site; its environment agency is weighing sanctions over suspected debris, which SpaceX says is not clearly its own. NASA's Moon plans need a demonstration of refuelling in orbit, planned for 2027."
   },
   "keyNumbers": [
     {
@@ -108,12 +108,12 @@
   "forYou": "Starship is how SpaceX plans to launch its next-generation Starlink internet satellites, which are bigger and faster than today's. If both stages can be caught and flown again quickly, the cost of getting things into space could fall sharply, which affects everything from satellite internet to Moon missions.",
   "upcoming": [
     {
-      "date": "2026-12-20",
-      "label": "20 Dec",
-      "text": "Flight 16 from Texas, no earlier than 3:00 pm Central (2:30 am IST on 21 Dec), with attempts to catch both stages"
+      "date": "2026-12-21",
+      "label": "21 Dec",
+      "text": "Flight 16 from Texas, second try, 3:00 pm Central (2:30 am IST on 22 Dec), with attempts to catch both stages"
     }
   ],
-  "next": "Flight 16 from Texas, no earlier than 20 December at 3:00 pm Central (2:30 am IST on 21 Dec), with an attempt to catch both stages; backup days 21 and 22 December, else early January. Flight 17's booster is on the Florida launch pad for fuelling and engine tests before the first launch there, which Musk says is in January 2027.",
+  "next": "Flight 16 from Texas, second try on 21 December at 3:00 pm Central (2:30 am IST on 22 Dec), with an attempt to catch both stages; 22 December is the last backup day, else 4 January. Flight 17's booster is in Florida for tests before the first launch there, which Musk says is in January 2027.",
   "links": [
     "xai-grok-2026",
     "us-flights-ground-stop"
@@ -692,6 +692,40 @@
         }
       ],
       "added": "2026-12-18"
+    },
+    {
+      "date": "2026-12-20",
+      "dateLabel": "20 Dec 2026",
+      "phase": "tech",
+      "title": "Starship Flight 16 called off by a ground-side fuel leak; SpaceX to try again on 21 December",
+      "summary": "SpaceX stopped Sunday's Flight 16 countdown during fuelling at Starbase, Texas, after what it called a \"significant leak in our ground side propellant system\", per Conservative Daily News, which quoted the company's post on X. The attempt was halted with about 21 minutes left on the clock. SpaceX's next try is Monday 21 December, in a 75-minute window opening at 3:00 pm Central time (2:30 am IST on 22 December), per investingLive. Tuesday 22 December is the last backup day; after that SpaceX would wait until 4 January. The plan is unchanged: to catch both the Super Heavy booster and the ship with the launch tower. The ship's catch would come about 22.5 hours after liftoff. What it means: the leak was in the launch pad's equipment, not reported to be in the rocket.",
+      "status": "Stated · SpaceX",
+      "numbers": [
+        {
+          "k": "Countdown stopped",
+          "v": "≈ 21 minutes before launch"
+        },
+        {
+          "k": "Next try",
+          "v": "21 Dec, 3:00 pm CT (2:30 am IST, 22 Dec)"
+        },
+        {
+          "k": "Last backup day",
+          "v": "22 Dec"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Conservative Daily News",
+          "url": "https://conservativedailynews.com/2026/12/spacex-scrubs-starship-flight-16-after-launchpad-propellant-leak-plans-to-try-again-monday/",
+          "primary": true
+        },
+        {
+          "name": "investingLive",
+          "url": "https://investinglive.com/stocks/spacex-retries-starship-double-catch-monday-after-ground-leak-result-lands-at-us-close"
+        }
+      ],
+      "added": "2026-12-21"
     }
   ]
 }

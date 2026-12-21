@@ -16,21 +16,21 @@
   "dek": "From Claude 4 to the Mythos-class models, a pause under US export controls, and a Nasdaq listing on 19 November 2026.",
   "seoTitle": "Anthropic timeline 2025–2026: Claude models, IPO",
   "importance": 4,
-  "status": "Shares close at a record $155.07 before joining the Nasdaq-100 on 21 Dec",
+  "status": "Joins the Nasdaq-100 on 21 Dec after a record close; new limits on AI research draw criticism",
   "tone": "hot",
   "big": "$155.07",
   "delta": "▲ 12.8% on 18 Dec",
   "bigLabel": "Anthropic's share price at the close on Friday 18 Dec (US time), a record, per The Circuitry and Yahoo Finance; IPO price $83",
   "glance": {
-    "what": "Anthropic has been listed on Nasdaq since 19 November at an IPO price of $83. On 15 December, the first day insiders could sell up to 303 million shares, the stock hit a record intraday high of $131.84 and closed at $129.22. The same day it signed a 15-year, A$3 billion-plus lease for a Sydney data centre. It joins the Nasdaq-100 on 21 December.",
+    "what": "Anthropic has been listed on Nasdaq since 19 November at an IPO price of $83. On 15 December, the first day insiders could sell up to 303 million shares, the stock hit a record intraday high of $131.84 and closed at $129.22. The same day it signed a 15-year, A$3 billion-plus lease for a Sydney data centre. On 18 December the shares closed at a record $155.07. The company joins the Nasdaq-100 on 21 December.",
     "why": "Claude is one of the leading AI assistants, especially for coding and business use, and Anthropic's listing is a test of how investors value AI labs.",
     "next": "Anthropic joins the Nasdaq-100 on 21 December. Bloomberg reports it is in talks with lenders for about $17 billion to buy Nvidia chips; Reuters says a deal is expected in the new year. More shares can be sold as lock-up limits lift on 5 and 19 January. Pretraining of its next model is on hold until January. Four US states have sued it and eight other AI firms to pause high-risk models."
   },
   "keyNumbers": [
     {
-      "label": "Price, 14 Dec",
-      "value": "≈ $123",
-      "note": "+1.3%; IPO price $83",
+      "label": "Price, 18 Dec",
+      "value": "$155.07",
+      "note": "+12.8%, record close; IPO price $83",
       "hot": true
     },
     {
@@ -1761,7 +1761,27 @@
       ],
       "differs": "Market value depends on the share count used: The Circuitry and Benzinga give about $2.07 trillion (fully diluted); The Circuitry notes that Forbes ($1.27 trillion) and CNBC ($1.8 trillion) count fewer shares.",
       "added": "2026-12-19"
+    },
+    {
+      "date": "2026-12-18",
+      "dateLabel": "18 Dec 2026",
+      "phase": "ai",
+      "title": "Anthropic says its next Opus model will block research on training AI models; Nvidia and Musk push back",
+      "summary": "Anthropic said its next Opus model will refuse work on how large language models are first trained, including training data, model design and scaling. The block applies to all outside users by default, and blocked requests in its apps will go to an earlier Claude model. Anthropic's own research models do not have the limits. It says the aim is to stop dangerous models spreading and to keep AI progress from outrunning human control, and that it expects the step to be \"unpopular\". Ordinary coding and work on other kinds of machine learning are not targeted. Critics objected: Hugging Face chief executive Clément Delangue called it \"a very bad decision that makes the world much more unsafe\", and Nvidia shared Jensen Huang's comments backing open research, to which Elon Musk replied \"Good point\" (Digital Trends). What it means: most users will see no change, but AI researchers who use Claude to build rival models will.",
+      "status": "Stated · Anthropic",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "primary": true
+        },
+        {
+          "name": "Digital Trends",
+          "url": "https://www.digitaltrends.com/computing/anthropic-is-limiting-claude-for-research-and-nvidia-and-elon-musk-arent-happy/"
+        }
+      ],
+      "added": "2026-12-21"
     }
   ],
-  "updated": "2026-12-19"
+  "updated": "2026-12-21"
 }

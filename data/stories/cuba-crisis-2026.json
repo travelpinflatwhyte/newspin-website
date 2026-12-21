@@ -14,13 +14,13 @@
  "dek": "After Maduro's capture, the US cut off Cuba's oil. Blackouts followed. Now reports say Washington has offered Cuba's leaders exile, with military options in reserve.",
  "seoTitle": "US–Cuba crisis 2026: timeline",
  "importance": 4,
- "status": "Trump predicts 'very dramatic' change; Díaz-Canel warns of 'hell on Earth' for any invader but offers dialogue",
+ "status": "Cuba's UN ambassador denies leaders are exploring exile, says Cuba is 'ready for dialogue'",
  "tone": "hot",
  "big": "3–6",
  "delta": "Cuban leaders reportedly offered exile",
  "deltaTone": "neutral",
- "bigLabel": "Senior Cuban officials offered exile in Turkey, according to a New York Times report of 11 December citing anonymous US officials. Washington has not confirmed it.",
- "updated": "2026-12-20",
+ "bigLabel": "Senior Cuban officials offered exile in Turkey, according to a New York Times report of 11 December citing anonymous US officials. Washington has not confirmed it; Cuba's UN ambassador says reports of leaders exploring exile are untrue.",
+ "updated": "2026-12-21",
  "glance": {
   "what": "A US oil blockade has left Cuba with long daily blackouts, and its economy minister says GDP will shrink 12% this year. Reports say the US has offered Cuba's top leaders exile in Turkey and has military plans awaiting approval; ABC News reports the US wants an answer before the end of the year. Cuba calls the reports lies, has revised its emergency plans for possible US air strikes and is training more reservists. On 15 December it said it would pardon 709 prisoners before Christmas. On 18 December Trump said something \"very dramatic and positive\" would happen in Cuba within two years; on 19 December President Díaz-Canel said Cuba would be \"hell on Earth for any invader\" but was willing to talk.",
   "why": "About 11 million people live in Cuba, and the UN says the shortages are costing lives. Any US military action against Cuba would be a major event for the Americas and could affect migration, oil markets and US relations with Russia and China.",
@@ -57,7 +57,7 @@
  ],
  "forYou": "For most readers nothing changes directly. A US military operation in the Caribbean could move oil prices and disrupt flights and travel to Cuba.",
  "upcoming": [],
- "next": "Whether Cuba's leaders respond to the reported exile offers before the end of the year; whether Trump approves a military operation or chooses more talks; the new US Congress meets in early January.",
+ "next": "Whether talks resume; whether Trump approves a military operation; the new US Congress meets in early January.",
  "links": [
   "west-asia-oil",
   "us-tariffs-2026"
@@ -358,6 +358,26 @@
     }
    ],
    "added": "2026-12-20"
+  },
+  {
+   "date": "2026-12-20",
+   "dateLabel": "20 Dec 2026",
+   "phase": "world",
+   "title": "Cuba's UN ambassador denies leaders are exploring exile and says Cuba is 'ready for dialogue'",
+   "summary": "Cuba's ambassador to the UN, Ernesto Soberón Guzmán, said on Sunday 20 December that reports of Cuban leaders exploring exile were not true, per Al Jazeera. \"Our priority is not a military confrontation with the US,\" he told Fox News. He said some people close to President Trump were giving him wrong information about Cuba. A day earlier President Miguel Díaz-Canel told parliament that \"it is possible to reach an understanding based on dialogue\" and that there had been direct contact with the US government this year, per CiberCuba. US Secretary of State Marco Rubio told Fox News that Cuba is \"a failed state, and it has to change\". What it means: Cuba has rejected the reported exile offers in public while asking for talks.",
+   "status": "Stated · Cuba's UN ambassador",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says",
+     "primary": true
+    },
+    {
+     "name": "CiberCuba",
+     "url": "https://en.cibercuba.com/noticias/2026-12-20-u1-e74-s27061-nid348768-posible-llegar-entendimiento-diaz-canel-afirma-cuba-eeuu"
+    }
+   ],
+   "added": "2026-12-21"
   }
  ]
 }

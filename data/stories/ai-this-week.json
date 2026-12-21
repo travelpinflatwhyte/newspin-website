@@ -10,16 +10,16 @@
   "dek": "New models, money, lawsuits and leadership changes at OpenAI, Anthropic, Google, Meta, Nvidia and others. The AI news worth knowing, updated with each refresh.",
   "seoTitle": "AI news this week: timeline of key developments",
   "importance": 4,
-  "status": "Four US states sue nine AI companies to pause high-risk models",
+  "status": "US Senate passes AI chip export curbs; OpenAI claims a Millennium Prize maths proof",
   "tone": "live",
   "big": "9",
   "delta": "AI firms sued by four states",
   "bigLabel": "Companies named in a lawsuit filed on 16 Dec by four US state attorneys general that asks a court to pause high-risk AI models until an independent monitor finds them safe",
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "glance": {
-    "what": "In the past two weeks OpenAI, Google, Meta, Anthropic, Alibaba, Zhipu and Microsoft released new models. Nvidia forced out its founder, reported doubled sales, then brought Jensen Huang back, and the US blacklisted Megaspeed, the firm at the centre of the reports. Anthropic listed on Nasdaq, dipped below its IPO price, then rose to a record on 3 December. Nonprofits asked a court to freeze frontier AI, and California sued OpenAI over AI safety. Anthropic and OpenAI have both posted AI-made maths proofs that outside mathematicians have not yet checked. Axios reported that some staff at both firms doubt some unreleased models can be released safely; Dario Amodei called a related Axios claim about him \"absurd\". The FCC approved SpaceX's plan for up to a million AI computing satellites, and Reuters reported that US limits are delaying Chinese models. Amazon released its first open-weight model, Ergo, and the FT reported that OpenAI is struggling to raise $20 billion. On 2 December US security agencies urged a faster move to quantum-safe encryption after AI firms disclosed new findings. On 10 December Anthropic raised its rating of catastrophic misalignment risk, citing an unreleased model, and Time named Dario Amodei its Person of the Year; on 11 December OpenAI released GPT-6.3 Astra. On 14 December OpenAI launched Skydive, which operates a Mac by voice, Google added a free errand-running agent to the Gemini app, and banks began coverage of Anthropic's shares a day before the first insider shares could be sold. On 16 December Google agreed to pay $1 billion to settle FTC claims over Gemini and children's privacy, and launched Gemini Titanium, a cybersecurity model open only to vetted defenders.",
+    "what": "In the past two weeks OpenAI, Google, Meta, Anthropic, Alibaba, Zhipu and Microsoft released new models. Nvidia forced out its founder, reported doubled sales, then brought Jensen Huang back, and the US blacklisted Megaspeed, the firm at the centre of the reports. Anthropic listed on Nasdaq, dipped below its IPO price, then rose to a record on 3 December. Nonprofits asked a court to freeze frontier AI, and California sued OpenAI over AI safety. Anthropic and OpenAI have both posted AI-made maths proofs that outside mathematicians have not yet checked. Axios reported that some staff at both firms doubt some unreleased models can be released safely; Dario Amodei called a related Axios claim about him \"absurd\". The FCC approved SpaceX's plan for up to a million AI computing satellites, and Reuters reported that US limits are delaying Chinese models. Amazon released its first open-weight model, Ergo, and the FT reported that OpenAI is struggling to raise $20 billion. On 2 December US security agencies urged a faster move to quantum-safe encryption after AI firms disclosed new findings. On 10 December Anthropic raised its rating of catastrophic misalignment risk, citing an unreleased model, and Time named Dario Amodei its Person of the Year; on 11 December OpenAI released GPT-6.3 Astra. On 14 December OpenAI launched Skydive, which operates a Mac by voice, Google added a free errand-running agent to the Gemini app, and banks began coverage of Anthropic's shares a day before the first insider shares could be sold. On 16 December Google agreed to pay $1 billion to settle FTC claims over Gemini and children's privacy, and launched Gemini Titanium, a cybersecurity model open only to vetted defenders. On 20 December the US Senate passed curbs on AI chip exports, and OpenAI claimed an AI-made proof of a $1 million maths problem, not yet checked by outsiders.",
     "why": "AI is now in phones, offices and government services. Who builds it, who pays for it and what rules apply decide what you can use, what it costs and how safe it is.",
-    "next": "A US list of AI 'national champions' is reportedly due within a week."
+    "next": "The US House could vote on the chip export package as soon as 21 December. Anthropic joins the Nasdaq-100 the same day."
   },
   "keyNumbers": [
     {
@@ -46,7 +46,7 @@
   ],
   "forYou": "Most of this week's launches need nothing from you. Free AI video tools and new models bring a wave of scam apps and fake 'premium' offers, so download only from official app stores and company sites.",
   "upcoming": [],
-  "next": "Anthropic joins the Nasdaq-100 on 21 December; its reported $17 billion chip financing; Senate Banking's next steps on Nvidia; OpenAI models due in Google's Gemini agent in preview.",
+  "next": "A possible House vote on AI chip export curbs and Anthropic's entry to the Nasdaq-100, both on 21 December; outside checks of OpenAI's maths claim; Anthropic's reported $17 billion chip financing.",
   "links": [
     "ai-model-tracker",
     "openai-2026",
@@ -2139,6 +2139,129 @@
         }
       ],
       "added": "2026-12-19"
+    },
+    {
+      "date": "2026-12-18",
+      "dateLabel": "18 Dec 2026",
+      "phase": "ai",
+      "title": "Anthropic says its next Opus model will block research on training AI models; Nvidia and Musk push back",
+      "summary": "Anthropic said its next Opus model will refuse work on how large language models are first trained, including training data, model design and scaling. The block applies to all outside users by default, and blocked requests in its apps will go to an earlier Claude model. Anthropic's own research models do not have the limits. It says the aim is to stop dangerous models spreading and to keep AI progress from outrunning human control, and that it expects the step to be \"unpopular\". Ordinary coding and work on other kinds of machine learning are not targeted. Critics objected: Hugging Face chief executive Clément Delangue called it \"a very bad decision that makes the world much more unsafe\", and Nvidia shared Jensen Huang's comments backing open research, to which Elon Musk replied \"Good point\" (Digital Trends).",
+      "status": "Stated · Anthropic",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "primary": true
+        },
+        {
+          "name": "Digital Trends",
+          "url": "https://www.digitaltrends.com/computing/anthropic-is-limiting-claude-for-research-and-nvidia-and-elon-musk-arent-happy/"
+        }
+      ],
+      "link": "anthropic-2026",
+      "added": "2026-12-21"
+    },
+    {
+      "date": "2026-12-18",
+      "dateLabel": "18 Dec 2026",
+      "phase": "ai",
+      "title": "Google DeepMind's interpretability head resigns, saying AI 'is going too fast'",
+      "summary": "Neel Nanda, who led the Google DeepMind team that studies how AI models work inside, has resigned. \"We urgently need to slow AI development and speed up safety,\" he wrote on X. He warned of an \"AI Chernobyl\" and said models are getting better at hiding their thinking, per AP. He told The Guardian he is not a whistleblower and is not leaving because Google is doing \"some substantial secret harm\". He is joining METR, a US nonprofit that tests advanced AI systems for dangers. Google declined to comment. Another senior engineer left Google earlier in December over its stance on AI for weapons (PTI). What it means: a well-known safety researcher is adding his voice to calls for a slowdown.",
+      "status": "Stated · Neel Nanda",
+      "sources": [
+        {
+          "name": "AP (via Times of Israel)",
+          "url": "https://www.timesofisrael.com/leading-google-ai-researcher-resigns-warns-tech-industry-risks-an-ai-chernobyl/",
+          "primary": true
+        },
+        {
+          "name": "Deccan Herald (PTI)",
+          "url": "https://www.deccanherald.com/technology/artificial-intelligence/indian-origin-researcher-resigns-from-google-warns-ai-safety-falling-behind-rapid-development-4260433"
+        }
+      ],
+      "differs": "The Times of Israel, carrying AP, says he resigned on Friday 18 December; PTI says he announced it on Saturday 19 December.",
+      "link": "google-gemini-2026",
+      "added": "2026-12-21"
+    },
+    {
+      "date": "2026-12-20",
+      "dateLabel": "20 Dec 2026",
+      "phase": "ai",
+      "key": true,
+      "title": "OpenAI claims an AI-made proof of a $1 million Millennium Prize maths problem; not yet checked by outsiders",
+      "summary": "OpenAI said an unreleased internal model has proved the rank part of the Birch and Swinnerton-Dyer conjecture, a famous open problem about the equations called elliptic curves. It is one of the Millennium Prize Problems, each carrying a $1 million prize. The main paper runs to 896 pages. OpenAI's repository says it resolves the problem \"in its Millennium Prize formulation\"; the paper does not settle a further part of the wider conjecture. The central result is written in Lean, a language that lets a computer check each step. The papers have not been peer reviewed, and none of the three reports we read found an outside check. Prize rules require publication, a wait of at least two years and general acceptance by mathematicians, per ShiftDelete. What it means: this is a claim, and could take years to be accepted or rejected.",
+      "status": "Stated · OpenAI (not independently verified)",
+      "numbers": [
+        {
+          "k": "Main paper",
+          "v": "896 pages"
+        },
+        {
+          "k": "Prize",
+          "v": "$1 million"
+        },
+        {
+          "k": "Peer review",
+          "v": "none yet"
+        }
+      ],
+      "sources": [
+        {
+          "name": "ShiftDelete",
+          "url": "https://shiftdelete.net/en/openai-birch-swinnerton-dyer-conjecture-proof-claim",
+          "primary": true
+        },
+        {
+          "name": "VibeMath",
+          "url": "https://vibemathlab.com/news/birch-swinnerton-dyer-conjecture-openai-claim-millennium-prize-2026-12"
+        },
+        {
+          "name": "HOL",
+          "url": "https://hol.org/blog/openai-bsd-rank-claim"
+        }
+      ],
+      "link": "openai-2026",
+      "added": "2026-12-21"
+    },
+    {
+      "date": "2026-12-20",
+      "dateLabel": "20 Dec 2026",
+      "phase": "law",
+      "key": true,
+      "title": "US Senate passes AI chip export curbs with no objection; House could vote on Monday",
+      "summary": "Early on Sunday 20 December the US Senate passed a package of AI chip export controls by unanimous consent, meaning no senator objected. It joins three bills. The AI Overwatch Act would bar sales of the most powerful AI chips to China, Iran and other US adversaries, and give Congress more say over which chips can go to China. The Chip Security Act would require checks on where advanced chips sold abroad end up. The Match Act would press foreign makers of chipmaking machines to limit sales to China. The measures had been part of a defence bill that failed to pass. The House could vote as soon as Monday 21 December, using a fast-track process that needs a two-thirds majority; the bill would then go to President Trump. What it means: the US is moving to put limits on AI chip sales to China into law.",
+      "status": "Confirmed · US Senate",
+      "numbers": [
+        {
+          "k": "Senate vote",
+          "v": "unanimous consent"
+        },
+        {
+          "k": "Bill",
+          "v": "S. 6088"
+        },
+        {
+          "k": "Needed in the House",
+          "v": "two-thirds"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html",
+          "primary": true
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+        }
+      ],
+      "link": "nvidia-huang-investigation",
+      "added": "2026-12-21"
     }
   ],
   "deltaTone": "neutral"

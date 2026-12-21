@@ -13,7 +13,7 @@
   "dek": "Google went from Gemini 3 to three Gemini 4 models in under a year, while pushing AI into Search, Android and free video tools.",
   "seoTitle": "Google Gemini timeline 2025–2026: Gemini 3 to 4",
   "importance": 4,
-  "status": "Releases Gemini Helium, a cheaper mid-range model",
+  "status": "Releases Gemini Helium; DeepMind safety researcher quits, urging a slowdown",
   "tone": "live",
   "big": "Gemini 4",
   "delta": "Argon, Carbon, Hydrogen, Neon",
@@ -839,7 +839,28 @@
           "v": "$1.50 in / $7.50 out (Latent Space)"
         }
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "dateLabel": "18 Dec 2026",
+      "phase": "ai",
+      "title": "Google DeepMind's interpretability head resigns, saying AI 'is going too fast'",
+      "summary": "Neel Nanda, who led the Google DeepMind team that studies how AI models work inside, has resigned. \"We urgently need to slow AI development and speed up safety,\" he wrote on X. He warned of an \"AI Chernobyl\" and said models are getting better at hiding their thinking, per AP. He told The Guardian he is not a whistleblower and is not leaving because Google is doing \"some substantial secret harm\". He is joining METR, a US nonprofit that tests advanced AI systems for dangers. Google declined to comment. Another senior engineer left Google earlier in December over its stance on AI for weapons (PTI). What it means: a well-known safety researcher is adding his voice to calls for a slowdown.",
+      "status": "Stated · Neel Nanda",
+      "sources": [
+        {
+          "name": "AP (via Times of Israel)",
+          "url": "https://www.timesofisrael.com/leading-google-ai-researcher-resigns-warns-tech-industry-risks-an-ai-chernobyl/",
+          "primary": true
+        },
+        {
+          "name": "Deccan Herald (PTI)",
+          "url": "https://www.deccanherald.com/technology/artificial-intelligence/indian-origin-researcher-resigns-from-google-warns-ai-safety-falling-behind-rapid-development-4260433"
+        }
+      ],
+      "differs": "The Times of Israel, carrying AP, says he resigned on Friday 18 December; PTI says he announced it on Saturday 19 December.",
+      "added": "2026-12-21"
     }
   ],
-  "updated": "2026-12-19"
+  "updated": "2026-12-21"
 }

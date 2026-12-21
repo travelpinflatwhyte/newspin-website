@@ -10,14 +10,14 @@
   "seoTitle": "Nipah virus Telangana 2026: timeline",
   "importance": 3,
   "tone": "hot",
-  "status": "No new cases on 17 Dec; 7 confirmed, 5 deaths",
+  "status": "No new cases since 12 Dec; 7 confirmed, 5 deaths",
   "big": "7",
-  "delta": "no new cases since 13 Dec",
+  "delta": "no new cases since 12 Dec",
   "deltaTone": "neutral",
-  "bigLabel": "People who have tested positive for Nipah in Telangana, out of 549 tested, per the state bulletin of 17 December. Five confirmed patients have died. Counts may change.",
-  "updated": "2026-12-18",
+  "bigLabel": "People who have tested positive for Nipah in Telangana, out of 600 samples tested, per the state government on 20 December (PTI). Five confirmed patients have died. Counts may change.",
+  "updated": "2026-12-21",
   "glance": {
-    "what": "Telangana has reported no new Nipah cases for five days running. Seven people have tested positive out of 549 tested. 187 contacts remain in home quarantine; reports differ on the number in hospital isolation (261 or 281). The health minister expects the situation to be under control in about six days. Most toddy curbs were lifted on 15 December on expert advice.",
+    "what": "Telangana has reported no new Nipah cases since 12 December. Seven people have tested positive in 600 samples, and five have died. 177 contacts remain in home quarantine and 248 in hospital isolation, per the state on 20 December. Most toddy curbs were lifted on 15 December on expert advice.",
     "why": "Nipah kills 40% to 75% of people it infects, per WHO, and there is no vaccine or specific treatment. It spreads from fruit bats, often through raw palm sap, and can pass between people, so tracing contacts early is how outbreaks are stopped.",
     "next": "Test results for suspected cases; whether officials confirm how the nurse was infected; when the last toddy sales curbs in Metpally and Raikal mandals are lifted."
   },
@@ -30,8 +30,8 @@
     },
     {
       "label": "Home quarantine",
-      "value": "187",
-      "note": "17 Dec; 261–281 more in hospital isolation (reports differ)"
+      "value": "177",
+      "note": "20 Dec; 248 more in hospital isolation (PTI)"
     },
     {
       "label": "Death rate",
@@ -636,6 +636,40 @@
       ],
       "differs": "Siasat gives 281 people in hospital isolation; Deccan Chronicle gives 261.",
       "added": "2026-12-18"
+    },
+    {
+      "date": "2026-12-20",
+      "dateLabel": "20 Dec 2026",
+      "phase": "data",
+      "title": "Telangana goes more than a week without a new Nipah case",
+      "summary": "Telangana reported no new Nipah cases and no deaths on Sunday 20 December, per the state government (PTI via ThePrint). The last positive case was reported on 12 December (PTI, Deccan Chronicle). In all, 600 samples have been tested, with seven positive, and five people have died. 177 people are in home quarantine and 248 in hospital isolation, down from 261 a day earlier in Deccan Chronicle's report. Thirteen high-risk contacts have finished their quarantine. What it means: the numbers keep improving, but the state is still tracing and testing contacts and has not declared the outbreak over.",
+      "status": "Official data",
+      "numbers": [
+        {
+          "k": "Total tested",
+          "v": "600 (7 positive)"
+        },
+        {
+          "k": "Home quarantine",
+          "v": "177"
+        },
+        {
+          "k": "Hospital isolation",
+          "v": "248"
+        }
+      ],
+      "sources": [
+        {
+          "name": "PTI (via ThePrint)",
+          "url": "https://theprint.in/india/no-new-nipah-case-reported-telangana-govt/3132074/",
+          "primary": true
+        },
+        {
+          "name": "Deccan Chronicle",
+          "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-reports-no-nipah-cases-for-a-week-2015670"
+        }
+      ],
+      "added": "2026-12-21"
     }
   ]
 }

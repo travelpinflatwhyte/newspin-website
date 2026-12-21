@@ -9,16 +9,16 @@
   "dek": "A bill that would let the government take over assets of NGOs that lose their foreign-funding licence is now with a parliamentary committee.",
   "seoTitle": "FCRA Amendment Bill 2026: timeline and status",
   "importance": 3,
-  "status": "In committee; report likely in Winter Session (21–30 Dec)",
+  "status": "In committee; will not be taken up in the Winter Session",
   "tone": "wait",
   "big": "31",
   "delta": "MPs reviewing",
   "bigLabel": "Members of the joint committee examining the bill",
-  "updated": "2026-12-05",
+  "updated": "2026-12-21",
   "glance": {
     "what": "The Foreign Contribution (Regulation) Amendment Bill, 2026 is being examined by a 31-member joint parliamentary committee. It is not yet law.",
     "why": "It would affect thousands of NGOs, charities and religious bodies that receive foreign funding, including what happens to their assets if they lose registration.",
-    "next": "The committee’s report is due by the end of the first week of the 2026 Winter Session."
+    "next": "The committee has asked the Speaker for more time, until the Budget Session, to finish its report. The bill is not on the agenda for the Winter Session (21–30 December)."
   },
   "keyNumbers": [
     {
@@ -41,17 +41,13 @@
   "forYou": "If you run or work with an FCRA-registered organisation, the current Act and the 2026 Rules still apply. The bill changes nothing until Parliament passes it.",
   "upcoming": [
     {
-      "date": "2026-12-21",
-      "label": "21 Dec",
-      "text": "Winter Session of Parliament begins; FCRA committee report likely during the session (reported)"
-    },
-    {
       "date": "2026-12-30",
       "label": "30 Dec",
-      "text": "Winter Session ends"
+      "text": "Winter Session ends (FCRA bill not on the agenda)",
+      "minor": true
     }
   ],
-  "next": "The joint committee's report, likely during the Winter Session from 21 to 30 December; the bill may then be taken up (PTI, sources).",
+  "next": "The Speaker's decision on giving the committee until the Budget Session; the committee's report.",
   "links": [],
   "events": [
     {
@@ -188,6 +184,37 @@
         }
       ],
       "added": "2026-12-05"
+    },
+    {
+      "date": "2026-12-20",
+      "dateLabel": "20 Dec 2026",
+      "phase": "policy",
+      "key": true,
+      "title": "FCRA bill will not come up in the Winter Session; committee asks for time until the Budget Session",
+      "summary": "Sanjay Jaiswal, the BJP MP who chairs the joint committee, said on 20 December that it has asked Lok Sabha Speaker Om Birla for more time, until the Budget Session, to finish its report, per The Pioneer. \"We have heard more than 250 people, but there are still more people who need to be heard,\" he said. The bill is not on the government's agenda for the Winter Session, which runs from 21 to 30 December with seven sittings, per Open Magazine. The government lists six other bills, including changes to GST laws and to how public sector banks are governed. The committee had been due to report in the first week of the session. What it means: the current FCRA law and rules stay in force, and Parliament cannot pass the bill before the Budget Session at the earliest if the committee gets its extension.",
+      "status": "Stated · committee chair",
+      "numbers": [
+        {
+          "k": "People heard so far",
+          "v": "250+"
+        },
+        {
+          "k": "Extension sought",
+          "v": "until the Budget Session"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Pioneer",
+          "url": "https://dailypioneer.com/india/fcra-amendment-bill-2026-controversy",
+          "primary": true
+        },
+        {
+          "name": "Open Magazine",
+          "url": "https://openthemagazine.com/india/all-party-meet-ahead-of-parliaments-winter-session-6-bills-on-agenda-congress-pushes-for-chhattisgarh-sir-debates"
+        }
+      ],
+      "added": "2026-12-21"
     }
   ]
 }

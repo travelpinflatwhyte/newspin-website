@@ -15,15 +15,15 @@
  "dek": "The Supreme Court threw out Trump's emergency tariffs in February. Washington has been rebuilding them, law by law, ever since. Here is where they stand.",
  "seoTitle": "US tariffs 2026: Supreme Court ruling, Section 122 and Section 301 explained",
  "importance": 4,
- "status": "Trump–Xi dinner ends with no truce extension announced; China says Trump offered more chip exports",
+ "status": "China says both sides are working to extend the truce that ends 10 January; Canada auto tariffs could be delayed",
  "tone": "hot",
  "big": "25%",
  "delta": "proposed for India",
  "deltaTone": "neutral",
  "bigLabel": "Highest proposed US tariff on Indian goods under the 25 Nov plan (now 10%)",
- "updated": "2026-12-18",
+ "updated": "2026-12-21",
  "glance": {
-  "what": "The US has rebuilt its tariffs under new laws after a court struck down the earlier ones. At the G20 in Miami, Trump signed a deal with Vietnam and concluded talks with India. US trade chief Greer said a short extension of the US–China truce, which ends on 10 January, is likely; no extension had been announced after the Trump–Xi dinner on 15 December.",
+  "what": "The US has rebuilt its tariffs under new laws after a court struck down the earlier ones. At the G20 in Miami, Trump signed a deal with Vietnam and concluded talks with India. US trade chief Greer said a short extension of the US–China truce, which ends on 10 January, is likely; on 17 December China said both sides were working on it, but no terms had been announced.",
   "why": "Tariffs are taxes paid by US importers on foreign goods. Higher rates make exports such as Indian textiles, gems and engineering goods dearer in the US, and can raise prices for US shoppers.",
   "next": "The US–China truce ends on 10 January unless extended. Trump has threatened to double tariffs on Canadian vehicles and parts to 50% on 1 January; his ambassador says that could be delayed if talks progress. Comments on the new tariff proposal are due by 5 January 2027 and hearings begin on 25 January. USTR Jamieson Greer said none of the new tariffs is likely to take effect for at least a couple of months. An appeal over the temporary 10% tariff is still pending."
  },
@@ -697,6 +697,36 @@
     }
    ],
    "added": "2026-12-18"
+  },
+  {
+   "date": "2026-12-17",
+   "dateLabel": "17 Dec 2026",
+   "phase": "trade",
+   "title": "China says it is working with the US on extending the trade truce that ends 10 January",
+   "summary": "China's commerce ministry said on Thursday 17 December that the two sides would \"continue to strengthen communication\" and \"implement the further extension\" of their trade arrangement, per Fortune. The truce, agreed in October 2025, holds US tariffs on Chinese goods at an agreed 20% and eases China's export controls on critical minerals. It has already been extended once by two months and now ends on 10 January 2027. President Trump had said on 10 December: \"We'll extend it, yeah, and we'll do better\" (Fortune, The Deep Dive). No length or start date has been announced. What it means: both governments say they want the truce to go on, but nothing is final yet.",
+   "status": "Stated · China's commerce ministry",
+   "numbers": [
+    {
+     "k": "Truce ends",
+     "v": "10 Jan 2027"
+    },
+    {
+     "k": "Agreed US tariff level",
+     "v": "20%"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/12/18/china-confirms-its-working-with-the-u-s-to-extend-fragile-trade-truce-ahead-of-jan-10-deadline/",
+     "primary": true
+    },
+    {
+     "name": "The Deep Dive",
+     "url": "https://thedeepdive.ca/china-gets-trade-assurances-from-trump-while-canada-waits/"
+    }
+   ],
+   "added": "2026-12-21"
   }
  ]
 }

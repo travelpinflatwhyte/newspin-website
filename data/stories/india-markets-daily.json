@@ -9,43 +9,43 @@
   "dek": "How the Nifty 50 and Sensex opened and closed each trading day, the overnight gap, and the reasons reporters gave.",
   "seoTitle": "Sensex and Nifty today: open, close and gap, day by day",
   "importance": 4,
-  "status": "Nifty falls 0.65% as state-run banks and pharma drop",
+  "status": "Nifty falls for a second day as oil stays above $90",
   "tone": "live",
-  "big": "25,562.55",
-  "delta": "▼ 166.00 (0.65%)",
-  "bigLabel": "Nifty 50 close on 21 Dec",
-  "updated": "2026-12-21",
+  "big": "25,465.20",
+  "delta": "▼ 97.35 (0.38%)",
+  "bigLabel": "Nifty 50 close on 22 Dec",
+  "updated": "2026-12-22",
   "market": {
     "index": "Nifty 50",
     "second": "Sensex",
     "tz": "IST, closes 3:30 pm"
   },
   "glance": {
-    "what": "The Nifty 50 closed at 25,562.55 on 21 December, down 166 points (0.65%). The Sensex fell 376.58 points to 83,277.82.",
-    "why": "State-run bank shares fell more than 4%, reversing Friday's gains, and drug makers also dropped. Reports also cited high crude oil prices, a stronger dollar and higher US bond yields.",
-    "next": "Next session: Tuesday 22 December. Watch foreign investor flows, oil prices and the dollar."
+    "what": "The Nifty 50 closed at 25,465.20 on 22 December, down 97.35 points (0.38%). The Sensex fell 446.26 points to 82,831.56.",
+    "why": "Reports cited selling across most sectors, Brent crude above $90 a barrel, worries about global interest rates and profit-taking after November's rally. Drug makers were the main sector to rise.",
+    "next": "Next session: Wednesday 23 December. Watch foreign investor flows, oil prices and the dollar."
   },
   "keyNumbers": [
     {
-      "label": "Nifty 50, 21 Dec",
-      "value": "25,562.55",
-      "note": "−166.00 (0.65%)",
+      "label": "Nifty 50, 22 Dec",
+      "value": "25,465.20",
+      "note": "−97.35 (0.38%)",
       "hot": true
     },
     {
-      "label": "Sensex, 21 Dec",
-      "value": "83,277.82",
-      "note": "−376.58 (0.45%)"
+      "label": "Sensex, 22 Dec",
+      "value": "82,831.56",
+      "note": "−446.26 (0.54%)"
     },
     {
-      "label": "Nifty PSU Bank, 21 Dec",
-      "value": "−4.3%",
-      "note": "worst sector (HDFC Sky)"
+      "label": "Bank Nifty, 22 Dec",
+      "value": "62,739.00",
+      "note": "−0.27% (Liquide)"
     },
     {
-      "label": "Nifty Midcap 100, 21 Dec",
-      "value": "−1.2%",
-      "note": "Smallcap 100 −0.9% (HDFC Sky)"
+      "label": "Nifty Smallcap 100, 22 Dec",
+      "value": "−1.1%",
+      "note": "Midcap 100 −0.6% (HDFC Sky)"
     }
   ],
   "forYou": "If you own an index fund or ETF that tracks the Nifty 50 or Sensex, its value moves roughly in step with these numbers. A gap at the open usually reflects news that broke while Indian markets were shut, such as overnight moves on Wall Street. This is information, not investment advice.",
@@ -1660,6 +1660,66 @@
         "close": 25562.55
       },
       "added": "2026-12-21"
+    },
+    {
+      "date": "2026-12-22",
+      "dateLabel": "22 Dec 2026",
+      "phase": "market",
+      "title": "Nifty slips 97 points to 25,465.20 in a second day of losses",
+      "summary": "The Nifty 50 closed at 25,465.20 on Tuesday, down 97.35 points (0.38%), per HDFC Sky and Liquide. The Sensex fell 446.26 points (0.54%) to 82,831.56. The Nifty had opened slightly higher at 25,570.90, per India TV, before falling through the morning; HDFC Sky said the Sensex was down more than 1,100 points at one point during the day. HDFC Sky blamed \"persistent selling across sectors, elevated crude oil prices and concerns over global interest rates\", along with profit-taking after November's rally, and said Brent crude stayed above $90 a barrel. Most sector indices fell; drug makers were the main exception. Titan (+1.22%) and JSW Steel were among the biggest Nifty gainers; Asian Paints, SBI Life Insurance and Shriram Finance were among the biggest fallers. Smaller companies fell more than the Nifty: the Nifty Smallcap 100 lost 1.1%, per HDFC Sky. The rupee closed at 92.78 to the dollar, per HDFC Sky.",
+      "status": "Market data · HDFC Sky, Liquide, India TV, ChiniMandi",
+      "numbers": [
+        {
+          "k": "Sensex close",
+          "v": "82,831.56 (−446.26)"
+        },
+        {
+          "k": "Nifty open",
+          "v": "25,570.90 (India TV)"
+        },
+        {
+          "k": "Bank Nifty",
+          "v": "62,739.00 (−0.27%)"
+        },
+        {
+          "k": "Nifty Smallcap 100",
+          "v": "−1.1%"
+        },
+        {
+          "k": "Titan",
+          "v": "+1.22%"
+        },
+        {
+          "k": "Rupee",
+          "v": "92.78 per dollar"
+        }
+      ],
+      "sources": [
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/market-close-report-today-december-22-2026-sensex-nifty-decline-for-second-day-as-oil-remains-on-boil",
+          "primary": true
+        },
+        {
+          "name": "Liquide",
+          "url": "https://blog.liquide.life/share-market-today-nifty-falls-97-points-sensex-drops-446-points-as-financial-services-fmcg-and-realty-stocks-drag-markets/"
+        },
+        {
+          "name": "ChiniMandi",
+          "url": "https://www.chinimandi.com/sensex-down-440-points-nifty-near-25460/"
+        },
+        {
+          "name": "India TV (opening report)",
+          "url": "https://www.indiatvnews.com/business/markets/22-december-2026-stock-market-updates-sensex-drops-86-points-nifty-holds-25-550-it-stocks-rally-2026-12-22-1062508"
+        }
+      ],
+      "differs": "Univest gives a lower close (Nifty 25,446.30, Sensex 82,806.55); HDFC Sky, Liquide and ChiniMandi agree on 25,465.20 and 82,831.56. India TV gives the Nifty opening 8.35 points higher; Business Upturn reports the same 25,570.90 but calls it a fall. Asian Paints: −2.45% (HDFC Sky), −2.55% (Liquide). Rupee close: 92.78 (HDFC Sky, ChiniMandi), 92.64 (Univest). Only Univest gives the day's high and low, so they are left out.",
+      "session": {
+        "prev": 25562.55,
+        "open": 25570.9,
+        "close": 25465.2
+      },
+      "added": "2026-12-22"
     }
   ],
   "deltaTone": "neutral"

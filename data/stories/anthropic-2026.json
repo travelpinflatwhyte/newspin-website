@@ -16,13 +16,13 @@
   "dek": "From Claude 4 to the Mythos-class models, a pause under US export controls, and a Nasdaq listing on 19 November 2026.",
   "seoTitle": "Anthropic timeline 2025–2026: Claude models, IPO",
   "importance": 4,
-  "status": "Shares slip 4.2% on their first Nasdaq-100 day; FT reports a collapse at a data-centre site",
+  "status": "Releases Claude Opus 5.6 and Sonnet 5.6; shares slip 4.2% on their first Nasdaq-100 day",
   "tone": "hot",
   "big": "$148.50",
   "delta": "▼ 4.2% on 21 Dec",
   "bigLabel": "Anthropic's share price at the close on Monday 21 Dec (US time), its first day in the Nasdaq-100, per Investing.com and Yahoo Finance; IPO price $83",
   "glance": {
-    "what": "Anthropic has been listed on Nasdaq since 19 November at an IPO price of $83. On 15 December, the first day insiders could sell up to 303 million shares, the stock hit a record intraday high of $131.84 and closed at $129.22. The same day it signed a 15-year, A$3 billion-plus lease for a Sydney data centre. On 18 December the shares closed at a record $155.07. The company joined the Nasdaq-100 on 21 December, when its shares fell 4.2% to $148.50.",
+    "what": "Anthropic has been listed on Nasdaq since 19 November at an IPO price of $83. On 15 December, the first day insiders could sell up to 303 million shares, the stock hit a record intraday high of $131.84 and closed at $129.22. The same day it signed a 15-year, A$3 billion-plus lease for a Sydney data centre. On 18 December the shares closed at a record $155.07. The company joined the Nasdaq-100 on 21 December, when its shares fell 4.2% to $148.50. The same day it released Claude Opus 5.6 and Sonnet 5.6 at unchanged prices, with some sensitive topics passed to older models.",
     "why": "Claude is one of the leading AI assistants, especially for coding and business use, and Anthropic's listing is a test of how investors value AI labs.",
     "next": "Bloomberg reports it is in talks with lenders for about $17 billion to buy Nvidia chips; Reuters says a deal is expected in the new year. More shares can be sold as lock-up limits lift on 5 and 19 January. Pretraining of its next model is on hold until January. Four US states have sued it and eight other AI firms to pause high-risk models."
   },
@@ -45,8 +45,8 @@
     },
     {
       "label": "Latest model",
-      "value": "Fable 5.2",
-      "note": "9 Nov 2026"
+      "value": "Opus 5.6",
+      "note": "21 Dec 2026, with Sonnet 5.6"
     }
   ],
   "forYou": "Anthropic's most capable model, Claude Fable, is public. A version with fewer safety limits, Claude Mythos, is available only to approved organisations working in cybersecurity and life sciences.",
@@ -1883,6 +1883,50 @@
         }
       ],
       "differs": "Yahoo Finance's ticker strip showed −5.06% while its quote box showed −4.24%; intraday reports ranged from about −7% to −12%.",
+      "added": "2026-12-22"
+    },
+    {
+      "date": "2026-12-21",
+      "dateLabel": "21 Dec 2026",
+      "phase": "ai",
+      "key": true,
+      "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6, with some topics routed to older models",
+      "summary": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on Monday 21 December (US time), per The Decoder, Quartz and Yahoo Finance. Anthropic says Opus 5.6 is better at computer use, spatial reasoning, reading dense charts and making visuals with code, and checks more of its own work. It says Sonnet 5.6 caught 94% of mistakes planted in a 540-page document, against 65% for Sonnet 5.5. Prices are unchanged: $4 per million input tokens and $20 per million output tokens for Opus, $2 and $10 for Sonnet (a token is a small chunk of text). Opus 5.6 needs a paid Claude plan; Sonnet 5.6 becomes the default on the free plan. Both are also on AWS, Google Cloud and Microsoft Foundry. A new beta feature, 3D Builds, makes and edits 3D models. Some requests about cybersecurity, biology, cryptography and research into training AI models are passed to an older model instead; Quartz says Opus 5.6 hands AI-training research to Opus 5.5, and that Anthropic says this affects fewer than 0.1% of sessions. Anthropic says the safeguards are conservative and may block some valuable work. Co-founder Sam McCandlish wrote: \"We expect this approach to be unpopular, and we know it's already frustrated some of our customers.\" Hugging Face's chief executive, Clément Delangue, called the policy \"a very bad decision\", per Quartz. What it means: Claude users get newer models at the same price, but some technical questions will be answered by an older model.",
+      "status": "Confirmed · Anthropic",
+      "numbers": [
+        {
+          "k": "Opus 5.6 price",
+          "v": "$4 in / $20 out per million tokens"
+        },
+        {
+          "k": "Sonnet 5.6 price",
+          "v": "$2 in / $10 out"
+        },
+        {
+          "k": "Planted errors caught (Sonnet)",
+          "v": "94% vs 65% for Sonnet 5.5 (Anthropic)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+          "primary": true
+        },
+        {
+          "name": "Quartz",
+          "url": "https://qz.com/anthropic-claude-opus-sonnet-5-6-launch-safeguards-122126"
+        },
+        {
+          "name": "Android Authority",
+          "url": "https://www.androidauthority.com/claude-opus-5-6-sonnet-5-6-released-3748981/"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/article/anthropic-launches-claude-opus-56-and-sonnet-56-on-the-same-day-openai-debuts-new-model-214847850.html"
+        }
+      ],
+      "differs": "The Decoder says both new models fall back to an older model for AI-training (pretraining) questions; Quartz says Sonnet 5.6 lacks that filter. On The Decoder's own table, both new models score lower than their predecessors on one test (AA-Briefcase), while Yahoo Finance and Android Authority describe broad gains.",
       "added": "2026-12-22"
     }
   ],

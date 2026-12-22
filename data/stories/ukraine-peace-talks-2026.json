@@ -14,12 +14,12 @@
   "dek": "US-brokered talks resumed in November and agreed a prisoner swap. Since then Ukraine has hit the Crimean bridge and Russia has kept striking Kyiv and the grid.",
   "seoTitle": "Russia–Ukraine peace talks 2026: timeline",
   "importance": 4,
-  "status": "Trains halted on the Crimean bridge after new strikes; holiday ceasefires due from 24 December",
+  "status": "Trains back on the Crimean bridge; holiday ceasefires due from 24 December",
   "tone": "live",
   "big": "2,004",
   "delta": "prisoners freed in the swap",
   "bigLabel": "Prisoners of war freed in the first two stages of the Belarus swap, 15–16 Dec (1,002 from each side), per Russia's defence ministry and Ukrainian MP Davyd Arakhamia",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "glance": {
     "what": "Russia and Ukraine freed 1,002 prisoners of war each in Belarus on 15–16 December, the largest swap of the war, and a third stage of about 700 each is tentatively planned before year-end. Both sides have agreed to three holiday ceasefires: 24–26 December, 31 December–2 January and 6–8 January. On 18 December Zelenskyy said the next round of talks in Abu Dhabi would likely take place after the New Year holidays, if the US wants it.",
     "why": "It is Europe's largest war since 1945. Its course affects energy and food prices, sanctions on Russia (including on the oil India buys) and European security.",
@@ -66,7 +66,7 @@
       "text": "Orthodox Christmas ceasefire (Russia's order: 48 hours from 6 Jan)"
     }
   ],
-  "next": "Whether the holiday ceasefires hold, starting on 24 December; when trains return to the Crimean bridge; a third swap stage of about 700 from each side before year-end; a possible Abu Dhabi round after the New Year holidays.",
+  "next": "Whether the holiday ceasefires hold, starting on 24 December; a third swap stage of about 700 from each side before year-end; a possible Abu Dhabi round after the New Year holidays.",
   "links": [
     "russian-oil",
     "russia-nato-eastern-flank"
@@ -1430,6 +1430,36 @@
       ],
       "differs": "Ukraine says the railway is unusable; Russia says only that trains are suspended while the bridge is inspected. ABC News dates the earlier attack to Thursday; Kyiv Post and AAP say Friday 18 December.",
       "added": "2026-12-21"
+    },
+    {
+      "date": "2026-12-21",
+      "dateLabel": "21 Dec 2026",
+      "phase": "world",
+      "title": "Trains run again on the Crimean bridge; Russian attacks kill six in Zaporizhzhia region",
+      "summary": "Rail traffic over the Kerch (Crimean) bridge resumed on 21 December, a day after Ukrainian strikes, the AP reported, citing Russian-installed officials in Crimea. Commuter trains were running, but long-distance trains were being moved by ferry. Russian attacks killed six people and injured 17 in and around Zaporizhzhia, the AP reported. Ukraine is still pressing for one unbroken truce from 24 December to 8 January; Zelenskyy has said Moscow gave no positive signal (OilPrice.com). What it means: fighting goes on in the days before the short holiday truces are due to start on 24 December.",
+      "status": "Reported",
+      "numbers": [
+        {
+          "k": "Killed in Zaporizhzhia attacks",
+          "v": "6 (AP)"
+        },
+        {
+          "k": "Injured",
+          "v": "17 (AP)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AP via ABC News",
+          "url": "https://abcnews.com/International/wireStory/rail-traffic-resumes-crimeas-kerch-bridge-day-after-139087421",
+          "primary": true
+        },
+        {
+          "name": "OilPrice.com",
+          "url": "https://oilprice.com/Geopolitics/Europe/Ukraine-Hits-Crimea-Bridge-as-Russia-Pounds-Power-Grid-Ahead-of-Holiday-Truce.html"
+        }
+      ],
+      "added": "2026-12-22"
     }
   ],
   "deltaTone": "neutral"

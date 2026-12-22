@@ -19,7 +19,7 @@
  "big": "260",
  "delta": "lives lost",
  "bigLabel": "241 of the 242 people on board and 19 people on the ground died when Air India flight 171 crashed in Ahmedabad on 12 June 2025",
- "updated": "2026-12-16",
+ "updated": "2026-12-22",
  "glance": {
   "what": "The AAIB's final report on the June 2025 crash is in its last stage, the government says. On 15 December the Supreme Court ordered it filed in a sealed cover so the judges can read it first and decide whether and how to publish it.",
   "why": "It is the deadliest crash of a Boeing 787 and the type's first fatal accident. The investigation, by India's Aircraft Accident Investigation Bureau (AAIB), decides what changes airlines, Boeing and regulators may have to make. Its purpose is safety, not deciding who is to blame or who pays compensation.",
@@ -372,6 +372,27 @@
     }
    ],
    "added": "2026-12-16"
+  },
+  {
+   "date": "2026-12-21",
+   "dateLabel": "21 Dec 2026",
+   "phase": "law",
+   "title": "Government tells Rajya Sabha the AI171 final report will go on the AAIB website once the probe ends; no date given",
+   "summary": "Minister of State for Civil Aviation Murlidhar Mohol told the Rajya Sabha on 21 December that the investigation is still looking at all possible causes, and that the final report will be posted on the AAIB website once it is complete. He said it follows the global rules for air crash investigations (ICAO Annex 13), under which the draft is first shared with foreign investigators. No interim safety recommendations have been issued. \"Safety recommendations will be part of the final investigation report,\" Mohol said. The government gave no publication date. What it means: families and the public still have no date for the official answer on why the plane crashed.",
+   "status": "Stated · Ministry of Civil Aviation",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "ANI via webindia123",
+     "url": "https://news.webindia123.com/news/Articles/India/20261221/4535754.html",
+     "primary": true
+    },
+    {
+     "name": "The Week",
+     "url": "https://www.theweek.in/news/india/2026/12/21/air-india-crash-final-investigation-report-to-be-made-public-after-probe-is-complete.html"
+    }
+   ],
+   "added": "2026-12-22"
   }
  ]
 }

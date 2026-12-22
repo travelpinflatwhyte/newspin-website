@@ -10,53 +10,53 @@
   "dek": "How the S&P 500, Dow and Nasdaq opened and closed each trading day, the gap at the open, and the reasons reporters gave. Dates are US dates; the close comes at 2:30 am IST.",
   "seoTitle": "S&P 500, Dow and Nasdaq today: open, close and gap, day by day",
   "importance": 4,
-  "status": "S&P 500 rises 1.5% for a third day; up 3.3% on the week",
+  "status": "S&P 500 up 0.7% for a fourth day; 10-year yield back above 5%",
   "tone": "live",
-  "big": "7,301.33",
-  "delta": "▲ 1.5%",
-  "bigLabel": "S&P 500 close on Friday 18 Dec (US time), up 104.73 points (Yahoo Finance, The Company Chronicle)",
-  "updated": "2026-12-19",
+  "big": "7,349.16",
+  "delta": "▲ 0.7%",
+  "bigLabel": "S&P 500 close on Monday 21 Dec (US time), up 47.83 points (AP, Eurasia Business News)",
+  "updated": "2026-12-22",
   "market": {
     "index": "S&P 500",
     "second": "Dow and Nasdaq",
     "tz": "US time; closes 2:30 am IST"
   },
   "glance": {
-    "what": "On Friday 18 December the S&P 500 rose 1.46% to 7,301.33, the Dow 1.23% to 49,574.63 and the Nasdaq 1.92% to 24,888.18, a third day of gains. Over the week the S&P 500 rose 3.3% and the Nasdaq 5.5%. Micron fell 6.2% on a weaker-than-hoped sales forecast; Anthropic rose 12.8% before joining the Nasdaq-100.",
-    "why": "The week swung from worry about the investigations into Nvidia to a strong rebound after Commerce Secretary Howard Lutnick's Senate hearing on Thursday. Big US moves often set the tone for Indian markets the next trading day.",
-    "next": "Monday 21 December is the next session, when Anthropic joins the Nasdaq-100."
+    "what": "On Monday 21 December the S&P 500 rose 0.66% to 7,349.16, the Dow 0.45% to 49,799.83 and the Nasdaq 0.52% to 25,017.28, a fourth day of gains. Anthropic fell 4.2% on its first day in the Nasdaq-100 and General Motors, also added to the index, rose 7.4%. The 10-year Treasury yield went back above 5%.",
+    "why": "Shares have recovered from worry over the Nvidia investigations, but rising bond yields and oil near $90 are a weight. Big US moves often set the tone for Indian markets the next trading day.",
+    "next": "Christmas week: a shortened week of trading in the US."
   },
   "keyNumbers": [
     {
-      "label": "S&P 500, 17 Dec",
-      "value": "7,196.60",
-      "note": "+3.2%",
+      "label": "S&P 500, 21 Dec",
+      "value": "7,349.16",
+      "note": "+0.66%",
       "hot": true
     },
     {
       "label": "Dow",
-      "value": "48,973.79",
-      "note": "+2.2%"
+      "value": "49,799.83",
+      "note": "+0.45%"
     },
     {
       "label": "Nasdaq",
-      "value": "24,420.18",
-      "note": "+4.1%"
+      "value": "25,017.28",
+      "note": "+0.52%"
     },
     {
-      "label": "Nvidia",
-      "value": "≈ +12%",
-      "note": "≈ $350 bn added (NBC)"
+      "label": "10-year yield",
+      "value": "≈ 5.01%",
+      "note": "AP"
     },
     {
-      "label": "Nasdaq 100",
-      "value": "+4.4%",
-      "note": "> $1.5 trn added (NBC)"
+      "label": "Anthropic",
+      "value": "−4.2%",
+      "note": "first day in the Nasdaq-100"
     }
   ],
   "forYou": "Indian IT companies earn much of their money in the US, and foreign investors move money between the two markets, so a sharp Wall Street fall often shows up in Indian shares the next morning. This is information, not investment advice.",
   "upcoming": [],
-  "next": "Next session: Monday 21 December.",
+  "next": "Next session: Tuesday 22 December.",
   "links": [
     "india-markets-daily",
     "nvidia-huang-investigation",
@@ -1565,6 +1565,61 @@
       ],
       "differs": "The 10-year yield is given as 4.98% (Treasury par yield, The Company Chronicle) and 4.97% (Yahoo Finance text).",
       "added": "2026-12-19"
+    },
+    {
+      "date": "2026-12-21",
+      "dateLabel": "21 Dec 2026",
+      "phase": "market",
+      "title": "S&P 500 rises 0.7% for a fourth day of gains; Anthropic falls 4.2% on its first day in the Nasdaq-100",
+      "summary": "The S&P 500 rose 47.83 points, or 0.66%, to 7,349.16 on Monday, its fourth gain in a row, per AP and Eurasia Business News. The Dow rose 225.20 points (0.45%) to 49,799.83 and the Nasdaq composite 129.10 points (0.52%) to 25,017.28. Treasury yields and oil rose: the 10-year yield went above 5% for the first time in about two weeks, AP said. Anthropic fell as much as about 11% in early trading on its first day in the Nasdaq-100 (Reuters), then closed down 4.2% (AP). General Motors, which also joined the index, rose 7.4%, the S&P 500's best performer (AP). Chip-equipment makers KLA, Applied Materials and Lam Research fell more than 5% around midday, Benzinga reported, as the House passed a bill limiting chip and chipmaking-machine sales to China 331–0. Nvidia ended up 0.2% (AP). No report read gave the S&P 500's opening level. What it means: shares kept recovering from the previous week's fall, but higher borrowing costs and oil prices weigh on the market. Indian markets trade next on Tuesday 22 December.",
+      "status": "Market data · AP, Eurasia Business News",
+      "numbers": [
+        {
+          "k": "S&P 500",
+          "v": "7,349.16 (+47.83, +0.66%)"
+        },
+        {
+          "k": "Dow",
+          "v": "49,799.83 (+225.20, +0.45%)"
+        },
+        {
+          "k": "Nasdaq",
+          "v": "25,017.28 (+129.10, +0.52%)"
+        },
+        {
+          "k": "10-year yield",
+          "v": "≈ 5.01%"
+        },
+        {
+          "k": "Anthropic",
+          "v": "−4.2%"
+        },
+        {
+          "k": "General Motors",
+          "v": "+7.4%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AP via BNN Bloomberg",
+          "url": "https://bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october",
+          "primary": true
+        },
+        {
+          "name": "Eurasia Business News",
+          "url": "https://eurasiabusinessnews.com/2026/12/22/stock-market-today-december-21-2026-dow-sp-500-and-nasdaq-extend-rally-to-four-straight-gains/"
+        },
+        {
+          "name": "Benzinga (midday)",
+          "url": "https://www.benzinga.com/markets/equities/26/12/64351916/stock-market-today-anthropic-nasdaq-100-debut-chip-equipment-10-year-yield-5"
+        },
+        {
+          "name": "Reuters via CTV News",
+          "url": "https://www.ctvnews.ca/business/article/anthropic-slumps-on-first-day-in-nasdaq-100-as-index-driven-support-put-to-test/"
+        }
+      ],
+      "differs": "The 10-year yield is given as 5.01% (AP) and 5.02% (Treasury data via Eurasia Business News). Eurasia Business News says Anthropic fell 'nearly 10%', which matches its early-trading low; AP gives a 4.2% fall at the close.",
+      "added": "2026-12-22"
     }
   ]
 }

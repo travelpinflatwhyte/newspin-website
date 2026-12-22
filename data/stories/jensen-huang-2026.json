@@ -16,13 +16,13 @@
   "dek": "Nvidia's founder sold chips at record pace, then resigned over a spy report and affairs, returned 11 days later and testified to Congress under oath.",
   "seoTitle": "Jensen Huang in 2026: timeline",
   "importance": 3,
-  "status": "Lutnick tells senators 'trust but verify' on Huang; Nvidia shares jump",
+  "status": "Apologises again to staff; Congress sends chip export curbs to Trump",
   "tone": "hot",
   "big": "$133bn",
   "delta": "▼ $44bn since Nov",
   "deltaTone": "neutral",
   "bigLabel": "Huang's net worth in Forbes's 1 December ranking, down from about $177 billion in November (via IBTimes UK)",
-  "updated": "2026-12-18",
+  "updated": "2026-12-22",
   "glance": {
     "what": "Huang returned as Nvidia's chief executive 11 days after resigning, and is under scrutiny from Congress, the SEC and shareholders. On 15 December Nvidia paused some China chip shipments, per Reuters, and its shares closed at their lowest since May 2025.",
     "why": "Nvidia's sales and share price move global markets, and Huang has pushed to sell chips in China while saying it should not get the newest ones. In December he testified under oath to House and Senate committees, where he said Nvidia chips are being smuggled into China.",
@@ -63,7 +63,7 @@
     "elon-musk-2026",
     "sam-altman-2026"
   ],
-  "next": "The SEC's reply to Rep. Waters, asked for by 23 December; Nvidia's board members asked to appear before Senate Banking by 29 January; the board's investigation; eight shareholder lawsuits.",
+  "next": "Trump's decision on the chip export package; the SEC's reply to Rep. Waters, asked for by 23 December; Nvidia's board members asked to appear before Senate Banking by 29 January; the board's investigation; eight shareholder lawsuits.",
   "upcoming": [],
   "events": [
     {
@@ -661,6 +661,75 @@
         }
       ],
       "added": "2026-12-18"
+    },
+    {
+      "date": "2026-12-21",
+      "dateLabel": "21 Dec 2026",
+      "phase": "law",
+      "title": "Congress passes the AI chip export package 331–0 in the House, sending it to Trump",
+      "summary": "The House of Representatives passed the Export Controls Modernization Act by 331 votes to 0 on Monday 21 December, ABC News and Reuters report. The Senate had passed it without objection a day earlier, so the package now goes to President Trump. It combines three bills: the AI Overwatch Act, the Chip Security Act and the MATCH Act. It gives Congress oversight of licences to export advanced AI chips and sets up two tiers: Nvidia's Blackwell chips are 'restricted' and the older H200 is 'covered' (ABC). Exported chips must carry location checks or other tracking to stop smuggling. Per Quartz, US allies get 150 days to bring their rules on chipmaking equipment in line, and civil penalties rise from two to four times the value of the deal. The White House did not immediately say whether Trump will sign it (Reuters). China's foreign ministry said it would urge the US not to politicise and weaponise trade issues (Reuters). What it means: if Trump signs it, Congress gets a say over which AI chips can be sold to China, and companies will have to track their chips after export.",
+      "status": "Confirmed · US House",
+      "numbers": [
+        {
+          "k": "House vote",
+          "v": "331–0"
+        },
+        {
+          "k": "Senate",
+          "v": "passed without objection, 20 Dec"
+        },
+        {
+          "k": "Allies to align equipment rules",
+          "v": "150 days (Quartz)"
+        },
+        {
+          "k": "Civil penalty",
+          "v": "up from 2x to 4x the deal value (Quartz)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+          "primary": true
+        },
+        {
+          "name": "Reuters via CP24",
+          "url": "https://www.cp24.com/news/world/2026/12/21/us-senate-house-approve-chips-export-control-legislation-send-bill-to-trump/"
+        },
+        {
+          "name": "Quartz",
+          "url": "https://qz.com/house-passes-ai-chip-export-controls-trump-122126"
+        }
+      ],
+      "link": "nvidia-huang-investigation",
+      "added": "2026-12-22"
+    },
+    {
+      "date": "2026-12-21",
+      "dateLabel": "21 Dec 2026",
+      "phase": "leadership",
+      "title": "Huang apologises again to Nvidia staff in an email: 'I'm all in'",
+      "summary": "Jensen Huang sent Nvidia's staff an email on Monday 21 December apologising again, The National reports; a senior Nvidia employee confirmed the email to the paper, and Quartz also reports it. \"I let you down ... I deeply regret my personal failings and the pain they brought you,\" he wrote. He said he would work to win back staff trust and \"be a better leader\", and ended with \"I'm all in\". The National puts Nvidia's staff at 42,000. What it means: Huang is trying to steady the company after weeks of turmoil, as Congress passes tighter rules on chip sales to China.",
+      "status": "Reported",
+      "numbers": [
+        {
+          "k": "Nvidia staff",
+          "v": "42,000 (The National)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The National",
+          "url": "https://thenationalnews.com/future/technology/2026/12/21/jensen-huang-email-apology-nvidia-chip-exports",
+          "primary": true
+        },
+        {
+          "name": "Quartz",
+          "url": "https://qz.com/house-passes-ai-chip-export-controls-trump-122126"
+        }
+      ],
+      "added": "2026-12-22"
     }
   ]
 }

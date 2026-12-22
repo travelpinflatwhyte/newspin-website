@@ -16,13 +16,13 @@
   "dek": "On 17 December Congress overrode Trump's veto of a second law on releasing the Jeffrey Epstein files. The Justice Department says it will fight parts of it.",
   "seoTitle": "Epstein files veto override: what the new law does",
   "importance": 4,
-  "status": "Law in force after a 415–5 and 98–1 override; Justice Department to challenge parts in court",
+  "status": "Law in force; survivors and Oklahoma sue; Justice Department to challenge parts",
   "tone": "hot",
   "big": "98–1",
   "delta": "Senate vote to override",
   "deltaTone": "neutral",
   "bigLabel": "Senate vote on 17 December to override the veto; the House voted 415–5 the same day (AP, ABC News, Al Jazeera)",
-  "updated": "2026-12-19",
+  "updated": "2026-12-22",
   "glance": {
     "what": "On 17 December the House voted 415 to 5 and the Senate 98 to 1 to override President Trump's veto of the Epstein Files Transparency Act II, so it became law without his signature. It lets members of Congress, state attorneys general and survivors sue the Justice Department in federal court to force the release of more files on Jeffrey Epstein and Ghislaine Maxwell, and limits the reasons the department can give for holding documents back (ABC News, AP).",
     "why": "Overriding a veto needs a two-thirds vote in both chambers, which is rare. Trump called the bill \"old, yesterday's news\" and said it would hurt victims' privacy; most of his own party voted against him. Under a first law signed in November 2025, the department released about 3 million of roughly 6 million pages and withheld the rest.",
@@ -59,7 +59,7 @@
       "text": "Date by which the incoming House Oversight chair asked the Justice Department for documents (a letter request, not a legal deadline)"
     }
   ],
-  "next": "Court fights over the parts of the law the Justice Department says it will not follow; the new Congress meets in early January.",
+  "next": "The lawsuits by survivors and Oklahoma; court fights over the parts of the law the Justice Department says it will not follow; the incoming House Oversight chair’s 24 December document deadline; the new Congress in early January.",
   "links": [],
   "events": [
     {
@@ -192,6 +192,45 @@
         }
       ],
       "added": "2026-12-19"
+    },
+    {
+      "date": "2026-12-18",
+      "dateLabel": "18 Dec 2026",
+      "phase": "law",
+      "title": "Survivors and Oklahoma sue the Justice Department under the new Epstein files law",
+      "summary": "Lawsuits started within two days of the law taking effect. Oklahoma's Attorney General Gentner Drummond sued Attorney General Todd Blanche in federal court on 18 December, asking a judge to order the department to list all withheld or redacted records within 14 days and release those not covered by an exception within 30 days. Separately, a group of survivors sued in Manhattan asking a judge to block further releases until an independent 'special master' checks redactions, after earlier releases exposed victims' names, ABC News reports. Another survivor sued asking for the withheld files to be released. Blanche has said he will challenge parts of the law as unconstitutional; no response to the suits has been reported. What it means: courts, not just Congress, may now decide when and how more files come out, which NPR reports could take months or longer.",
+      "status": "Filed · not ruled on",
+      "numbers": [
+        {
+          "k": "Oklahoma asks for list of withheld records",
+          "v": "within 14 days"
+        },
+        {
+          "k": "Oklahoma asks for release",
+          "v": "within 30 days"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Oklahoma Attorney General",
+          "url": "https://oklahoma.gov/oag/news/newsroom/2026/december/drummond-sues-u-s-department-of-justice-to-force-release-of-withheld-epstein-files.html",
+          "primary": true
+        },
+        {
+          "name": "KOSU",
+          "url": "https://www.kosu.org/local-news/2026-12-18/drummond-sues-doj-for-unreleased-records-after-new-epstein-files-transparency-act"
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/epstein-victims-sue-new-law-rep-garcia-demands/story?id=139040339"
+        },
+        {
+          "name": "NPR via WGLT",
+          "url": "https://www.wglt.org/2026-12-21/the-lawsuits-are-starting-when-could-we-see-more-epstein-files"
+        }
+      ],
+      "differs": "Reports differ on when the survivors' suits were filed: Quartz says 17 December; NPR says about 48 hours after the law passed.",
+      "added": "2026-12-22"
     }
   ]
 }

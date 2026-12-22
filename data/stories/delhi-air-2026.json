@@ -9,16 +9,16 @@
   "dek": "From a clean October day to Diwali smog, Stage III curbs and their lifting. How Delhi's air turned this season, and what the rules mean for you.",
   "seoTitle": "Delhi AQI and GRAP 2026: winter pollution timeline",
   "importance": 4,
-  "status": "'Very poor' again: daily AQI 304 on 20 Dec",
+  "status": "'Very poor' and worsening: daily AQI 359 on 21 Dec",
   "tone": "hot",
-  "big": "304",
-  "delta": "▲ from 248",
-  "bigLabel": "Delhi's 24-hour average AQI on Sunday 20 Dec (CPCB via PTI and Open), in the 'very poor' band. The official forecast expects 'very poor' air to 23 Dec.",
-  "updated": "2026-12-21",
+  "big": "359",
+  "delta": "▲ from 304",
+  "bigLabel": "Delhi's 24-hour average AQI on Monday 21 Dec (PTI), in the 'very poor' band. The early-warning system says 'severe' is possible by 23 Dec.",
+  "updated": "2026-12-22",
   "glance": {
-    "what": "Delhi's daily AQI rose to 304 on 20 December, back in the 'very poor' band, after 250 on 18 December and 248 on 19 December. Fog and cold mornings continue.",
+    "what": "Delhi's daily AQI rose to 359 on 21 December, up from 304 a day earlier and 248 on 19 December, in the 'very poor' band. Fog and cold mornings continue.",
     "why": "Air in the 'very poor' and 'severe' bands harms everyone's lungs, especially children, older people and anyone with asthma or heart disease. Each GRAP stage adds limits on construction, vehicles and burning.",
-    "next": "The official early-warning system expects 'very poor' air to 23 December; whether GRAP curbs are tightened; the fog season."
+    "next": "The official early-warning system says the air may turn 'severe' by 23 December; whether GRAP curbs are tightened; the fog season."
   },
   "keyNumbers": [
     {
@@ -51,7 +51,7 @@
       "text": "Entry curbs on non-BS-VI outside vehicles end"
     }
   ],
-  "next": "The official early-warning system expects 'very poor' air to 23 December; whether GRAP curbs are tightened; the fog season.",
+  "next": "The official early-warning system says the air may turn 'severe' by 23 December; whether GRAP curbs are tightened; the fog season.",
   "links": [
     "west-asia-oil"
   ],
@@ -1548,6 +1548,40 @@
         }
       ],
       "added": "2026-12-21"
+    },
+    {
+      "date": "2026-12-21",
+      "dateLabel": "21 Dec 2026",
+      "phase": "data",
+      "title": "Delhi's air worsens to a daily AQI of 359; forecast says 'severe' is possible by Wednesday",
+      "summary": "Delhi's 24-hour average AQI was 359 on Monday 21 December, in the 'very poor' band, PTI reported. It was 304 on Sunday. PM2.5 was the main pollutant. The government's Decision Support System put transport inside Delhi at 19.6% of the pollution. The Air Quality Early Warning System expects the air may reach 'severe' by Wednesday, because low wind and a shallow mixing layer will keep pollution from spreading out. What it means: children, older people and anyone with heart or lung disease should limit time outdoors, and tighter GRAP curbs are possible if the air turns severe.",
+      "status": "Official data",
+      "numbers": [
+        {
+          "k": "Daily AQI, 21 Dec",
+          "v": "359 (very poor)"
+        },
+        {
+          "k": "Daily AQI, 20 Dec",
+          "v": "304"
+        },
+        {
+          "k": "Transport share",
+          "v": "19.6%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "ThePrint (PTI)",
+          "url": "https://theprint.in/india/delhis-air-quality-very-poor-with-359-aqi-likely-to-turn-severe-by-wednesday/3132808/",
+          "primary": true
+        },
+        {
+          "name": "Millennium Post (PTI)",
+          "url": "https://www.millenniumpost.in/delhi/delhis-air-quality-very-poor-with-359-aqi-likely-to-turn-severe-by-wednesday-687758"
+        }
+      ],
+      "added": "2026-12-22"
     }
   ],
   "deltaTone": "bad"

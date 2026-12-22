@@ -16,16 +16,16 @@
   "dek": "How the world's largest rocket went from losing both stages on its first flight in 2023 to being caught by its launch tower after almost a day in space, and what comes next.",
   "seoTitle": "SpaceX Starship test flights timeline: Flight 1 to 15",
   "importance": 3,
-  "status": "Flight 16 called off on 20 Dec by a pad fuel leak; next try 21 Dec",
+  "status": "Flight 16 in orbit; booster caught; ship catch planned for 22 Dec",
   "tone": "hot",
-  "big": "15",
+  "big": "16",
   "delta": "test flights",
-  "bigLabel": "Starship test flights since April 2023: 10 counted as successes and 5 as failures, as of 14 November 2026",
-  "updated": "2026-12-21",
+  "bigLabel": "Starship test flights since April 2023, counting Flight 16 on 21 December. Of the first 15, 10 were counted as successes and 5 as failures as of 14 November 2026.",
+  "updated": "2026-12-22",
   "glance": {
-    "what": "Starship is SpaceX's giant two-stage rocket: a Super Heavy booster and the Starship spacecraft on top, both meant to be reused. On Flight 15 the spacecraft was caught by the arms of its launch tower in Texas after about 22.5 hours in space, the first time a rocket's upper stage has been recovered this way. The booster's catch was called off and it came down in the Gulf of Mexico.",
+    "what": "Starship is SpaceX's giant two-stage rocket: a Super Heavy booster and the Starship spacecraft on top, both meant to be reused. On Flight 15 the spacecraft was caught by the arms of its launch tower in Texas after about 22.5 hours in space. On Flight 16, on 21 December, the tower caught the booster minutes after launch, and the ship reached orbit and released 24 Starlink satellites.",
     "why": "Reusing both stages, like an aircraft, could make launches much cheaper. Starship is central to SpaceX's next-generation Starlink satellites and to NASA's plan to land astronauts on the Moon.",
-    "next": "Flight 16 was called off on 20 December because of a fuel leak in the launch pad's equipment. SpaceX plans to try again on 21 December and to catch both the booster and the ship. The booster for Flight 17, the first planned Florida launch, reached Kennedy Space Center on 12 December; Musk said on 7 December that launch will be in January 2027. Mexico has asked the US, through its embassy, for a joint working group on launches and has raised moving the launch site; its environment agency is weighing sanctions over suspected debris, which SpaceX says is not clearly its own. NASA's Moon plans need a demonstration of refuelling in orbit, planned for 2027."
+    "next": "SpaceX plans to try to catch Flight 16's ship at the tower about 22.5 hours after launch, on 22 December US time, if its systems are healthy. The booster for Flight 17, the first planned Florida launch, reached Kennedy Space Center on 12 December; Musk said on 7 December that launch will be in January 2027. Mexico has asked the US for a joint working group on launches; its environment agency is weighing sanctions over suspected debris, which SpaceX says is not clearly its own. NASA's Moon plans need a demonstration of refuelling in orbit, planned for 2027."
   },
   "keyNumbers": [
     {
@@ -108,12 +108,12 @@
   "forYou": "Starship is how SpaceX plans to launch its next-generation Starlink internet satellites, which are bigger and faster than today's. If both stages can be caught and flown again quickly, the cost of getting things into space could fall sharply, which affects everything from satellite internet to Moon missions.",
   "upcoming": [
     {
-      "date": "2026-12-21",
-      "label": "21 Dec",
-      "text": "Flight 16 from Texas, second try, 3:00 pm Central (2:30 am IST on 22 Dec), with attempts to catch both stages"
+      "date": "2026-12-22",
+      "label": "22 Dec",
+      "text": "Attempt to catch the Flight 16 ship at the tower, about 2:45 pm Eastern (about 1:15 am IST on 23 Dec), if its systems check out"
     }
   ],
-  "next": "Flight 16 from Texas, second try on 21 December at 3:00 pm Central (2:30 am IST on 22 Dec), with an attempt to catch both stages; 22 December is the last backup day, else 4 January. Flight 17's booster is in Florida for tests before the first launch there, which Musk says is in January 2027.",
+  "next": "The attempt to catch Flight 16’s ship at the tower on 22 December, about 2:45 pm Eastern, if its systems check out. Flight 17, the first planned Florida launch, which Musk says is in January 2027.",
   "links": [
     "xai-grok-2026",
     "us-flights-ground-stop"
@@ -726,6 +726,54 @@
         }
       ],
       "added": "2026-12-21"
+    },
+    {
+      "date": "2026-12-21",
+      "dateLabel": "21 Dec 2026",
+      "phase": "tech",
+      "title": "Starship Flight 16 launches; the tower catches the Super Heavy booster and 24 Starlink satellites are released",
+      "summary": "Starship Flight 16 lifted off from Starbase, Texas, at 3:14 pm Central time on 21 December (2:44 am IST on 22 December), Starlust reports, a day after a leak in ground equipment stopped the first attempt. About six to seven minutes after liftoff the launch tower caught Booster 23. SpaceX posted: \"Super Heavy has been caught by Mechazilla!\" (Teslarati, Yahoo Finance). Starlust says it is the first catch of a third-generation (V3) booster. SpaceX said Ship 43 reached orbit, about 275 km up per Teslarati, and the ship released 24 Starlink V3 satellites (StockAnalysis, citing Reuters and SpaceX; Starlust). SpaceX plans to catch the ship at the tower about 22.5 hours after launch, around 2:45 pm Eastern on 22 December, only if flight controllers confirm its re-entry and landing systems are healthy; otherwise it comes down in the ocean. What it means: SpaceX is trying for the first time to recover both stages of the rocket from one flight, which is key to cutting launch costs.",
+      "status": "Confirmed · SpaceX",
+      "numbers": [
+        {
+          "k": "Liftoff",
+          "v": "3:14 pm CT, 21 Dec (Starlust)"
+        },
+        {
+          "k": "Booster",
+          "v": "B23, caught by the tower"
+        },
+        {
+          "k": "Starlink V3 satellites released",
+          "v": "24"
+        },
+        {
+          "k": "Orbit",
+          "v": "about 275 km (Teslarati)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Teslarati",
+          "url": "https://teslarati.com/spacex-starship-flight-16-booster-catch",
+          "primary": true
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/article/spacex-catches-super-heavy-booster-for-first-time-in-latest-starship-launch-220345941.html"
+        },
+        {
+          "name": "StockAnalysis (citing Reuters, SpaceX)",
+          "url": "https://stockanalysis.com/news/spacex-starship-flight-16-booster-catch"
+        },
+        {
+          "name": "Starlust",
+          "url": "https://starlust.org/spacex-launches-starship-flight-16-catches-first-v3-booster-at-starbase-texas/"
+        }
+      ],
+      "differs": "Teslarati says the release of the 24 satellites was 'underway'; StockAnalysis and Starlust say all 24 were released.",
+      "key": true,
+      "added": "2026-12-22"
     }
   ]
 }

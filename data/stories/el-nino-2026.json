@@ -16,10 +16,10 @@
  "delta": "chance it lasts to March 2027",
  "deltaTone": "neutral",
  "bigLabel": "The World Meteorological Organization's forecast, 3 Dec 2026, that El Niño conditions continue through March 2027",
- "updated": "2026-12-20",
+ "updated": "2026-12-22",
  "glance": {
   "what": "El Niño is a natural warming of the surface of the central and eastern Pacific Ocean that shifts rain and heat around the world. The US weather agency NOAA declared one in June 2026. On 3 December the World Meteorological Organization (WMO) said it is the strongest since modern records began in 1950, and that it will almost certainly last until at least March 2027.",
-  "why": "El Niño years tend to bring drought to some regions and floods to others, and push up global temperatures. India's 2026 monsoon ended 12.6% below normal, its weakest since 2015. On 13 December Peru declared a 90-day national health emergency over dengue and Ecuador a 90-day national emergency over storm damage; in Ecuador 60 people had died in rain linked to El Niño by 12 December, per its national risk agency. A landslide after heavy rain killed at least 13 in Peru's Andes on 16 December. Fifteen Pacific island nations have declared El Niño-related emergencies as water runs short (Mongabay, 16 December).",
+  "why": "El Niño years tend to bring drought to some regions and floods to others, and push up global temperatures. India's 2026 monsoon ended 12.6% below normal, its weakest since 2015. On 13 December Peru declared a 90-day national health emergency over dengue and Ecuador a 90-day national emergency over storm damage; in Ecuador 85 people had died in the rainy season by 20 December, per its national risk agency. A landslide after heavy rain killed at least 13 in Peru's Andes on 16 December. Fifteen Pacific island nations have declared El Niño-related emergencies as water runs short (Mongabay, 16 December).",
   "next": "The WMO expects El Niño to peak in December–January and its effects to be felt well into 2027. NOAA said on 10 December it expects a peak within one to two months and weakening in spring 2027, and now gives a 1 in 4 chance that the event sets a record by its own measure. Its next monthly update is due on 14 January 2027."
  },
  "keyNumbers": [
@@ -384,6 +384,37 @@
    ],
    "differs": "INDECI's written report gave 10 injured; Peru's emergency operations centre COEN gave 12 (The Watchers).",
    "added": "2026-12-20"
+  },
+  {
+   "date": "2026-12-21",
+   "dateLabel": "21 Dec 2026",
+   "phase": "world",
+   "title": "Ecuador's El Niño rains: 85 dead since August as floods hit Manabí",
+   "summary": "Flash floods and mudslides in San Vicente and Manta, in Ecuador's Manabí province, have killed 19 people in December, Al Jazeera reported on 21 December. Ecuador's national risk agency (SNGR) said 85 people have died and 307,746 have been affected in the rainy season since 29 August, Teleamazonas reported, using data up to 20 December. Manabí has the most deaths, 32. Al Jazeera reported EU aid of about $1.3 million. What it means: El Niño rains are hitting Ecuador's coast hardest, and the emergency is expected to last into early 2027.",
+   "status": "Official data",
+   "numbers": [
+    {
+     "k": "Deaths since 29 Aug (SNGR)",
+     "v": "85"
+    },
+    {
+     "k": "People affected (SNGR)",
+     "v": "307,746"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Teleamazonas",
+     "url": "https://teleamazonas.com/actualidad/noticias/ecuador/nino-ecuador-85-fallecidos-307000-afectados-lluvias-136452",
+     "primary": true
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino"
+    }
+   ],
+   "differs": "Teleamazonas says the 90-day national emergency started on 13 December; Al Jazeera reports a nationwide emergency declared on Sunday 20 December. Al Jazeera does not say where its December toll of 19 comes from.",
+   "added": "2026-12-22"
   }
  ]
 }

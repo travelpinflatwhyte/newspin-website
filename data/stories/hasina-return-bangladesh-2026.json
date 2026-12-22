@@ -1,0 +1,325 @@
+{
+  "slug": "hasina-return-bangladesh-2026",
+  "short": "Hasina's return",
+  "category": "World",
+  "regions": [
+    "India",
+    "World"
+  ],
+  "people": [
+    "Sheikh Hasina"
+  ],
+  "title": "Sheikh Hasina's return: Bangladesh's ex-PM, a death sentence and a 31 December deadline",
+  "dek": "Ousted in 2024 and sentenced to death in absentia, Sheikh Hasina says she will go home from India by 31 December. Dhaka wants her extradited.",
+  "seoTitle": "Sheikh Hasina's return to Bangladesh: timeline",
+  "importance": 4,
+  "status": "Deadly clashes and a lockdown; Hasina says she will return by 31 Dec",
+  "tone": "hot",
+  "big": "7+",
+  "delta": "killed in 19 Dec clashes",
+  "deltaTone": "bad",
+  "bigLabel": "At least seven people killed when security forces fired on Awami League supporters blocking highways in Gopalganj and Madaripur on 19 December, per Prothom Alo (via Al Jazeera and The Week). The Awami League claims more.",
+  "updated": "2026-12-22",
+  "glance": {
+    "what": "Sheikh Hasina was Bangladesh's prime minister for 15 years. She fled to India in August 2024 after a deadly crackdown on protests, and in November 2025 a tribunal in Dhaka sentenced her to death in absentia. She says she will return home by 31 December 2026.",
+    "why": "Her plan has set off deadly clashes between supporters of her banned party and security forces. It also puts India in a hard spot: Bangladesh's government has formally asked Delhi to extradite her, and India says it is examining the request.",
+    "next": "The Awami League's five-day lockdown runs to 24 December (Daily Star). Hasina says her return will not be put off beyond 31 December. Dhaka says she will face the law if she enters."
+  },
+  "keyNumbers": [
+    {
+      "label": "Killed in 2024 crackdown",
+      "value": "up to 1,400",
+      "note": "UN estimate (Al Jazeera, AP)"
+    },
+    {
+      "label": "Killed, 19 Dec clashes",
+      "value": "at least 7",
+      "note": "Prothom Alo; Awami League claims more",
+      "hot": true
+    },
+    {
+      "label": "BNP and allies, Feb 2026 vote",
+      "value": "212 of 350",
+      "note": "seats (AP)"
+    },
+    {
+      "label": "Return deadline she set",
+      "value": "31 Dec 2026",
+      "note": "aide to Reuters"
+    }
+  ],
+  "forYou": "For readers in India this is about a neighbour and about Delhi's choices: India has said it is examining Dhaka's extradition request and that a voluntary return is a separate matter. Anyone travelling to or doing business in Bangladesh, especially around Gopalganj and Madaripur, may face road blockades and closed shops during the lockdown.",
+  "upcoming": [
+    {
+      "date": "2026-12-24",
+      "label": "24 Dec",
+      "text": "Awami League's five-day lockdown due to end (Daily Star)"
+    },
+    {
+      "date": "2026-12-31",
+      "label": "31 Dec",
+      "text": "Deadline Hasina has set for her return"
+    }
+  ],
+  "next": "The end of the lockdown on 24 December; whether Hasina tries to return by 31 December; India's answer to Dhaka's extradition request.",
+  "links": [],
+  "events": [
+    {
+      "date": "2024-08-05",
+      "dateLabel": "5 Aug 2024",
+      "phase": "leadership",
+      "title": "Hasina resigns and flees to India after weeks of protests",
+      "summary": "Sheikh Hasina resigned as Bangladesh's prime minister after weeks of student-led protests and fled the country, Al Jazeera reported. The protests began in July over quotas for government jobs and turned violent after a crackdown. Protesters stormed the prime minister's residence. She went to India, where she has lived since. Muhammad Yunus took over an interim government three days later, AP reported. What it means: Hasina's 15-year rule ended, and India became host to a leader the new authorities in Dhaka wanted back.",
+      "status": "Confirmed · Al Jazeera, AP",
+      "numbers": [
+        {
+          "k": "Years in power",
+          "v": "15"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2024/8/5/timeline-sheikh-hasinas-reign-ends-after-15-years",
+          "primary": true
+        },
+        {
+          "name": "PBS NewsHour (AP)",
+          "url": "https://www.pbs.org/newshour/world/bangladeshs-ousted-leader-sheikh-hasina-sentenced-to-death-in-absentia"
+        }
+      ],
+      "key": true,
+      "added": "2026-12-22"
+    },
+    {
+      "date": "2025-11-17",
+      "dateLabel": "17 Nov 2025",
+      "phase": "law",
+      "title": "Tribunal sentences Hasina to death in absentia",
+      "summary": "Bangladesh's International Crimes Tribunal in Dhaka found Hasina guilty of crimes against humanity over the 2024 crackdown and sentenced her to death. She was not in court. Former home minister Asaduzzaman Khan was also sentenced to death. The UN estimates up to 1,400 people were killed in the crackdown. Hasina called the verdict 'biased and politically motivated', and Dhaka urged India to hand her over. India said it noted the verdict and would 'engage constructively'. What it means: if she goes home, she faces arrest under a death sentence.",
+      "status": "Confirmed · International Crimes Tribunal",
+      "numbers": [
+        {
+          "k": "UN estimate of deaths in 2024 crackdown",
+          "v": "up to 1,400"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/11/17/tension-high-as-bangladesh-tribunal-convicts-ex-pm-hasina",
+          "primary": true
+        },
+        {
+          "name": "PBS NewsHour (AP)",
+          "url": "https://www.pbs.org/newshour/world/bangladeshs-ousted-leader-sheikh-hasina-sentenced-to-death-in-absentia"
+        }
+      ],
+      "differs": "Al Jazeera reports conviction on three counts; AP says five charges of crimes against humanity.",
+      "key": true,
+      "added": "2026-12-22"
+    },
+    {
+      "date": "2026-02-12",
+      "dateLabel": "12 Feb 2026",
+      "phase": "leadership",
+      "title": "BNP wins Bangladesh's election with Hasina's party barred",
+      "summary": "Bangladesh voted on 12 February with the Awami League barred from taking part, The Star reported. The BNP and its partners won 212 of 350 seats, AP reported, and a Jamaat-e-Islami-led alliance won 77 seats and became the opposition. Tarique Rahman of the BNP was sworn in as prime minister on 17 February. What it means: the government Hasina now faces is led by her long-time rivals.",
+      "status": "Confirmed · Election Commission, AP",
+      "numbers": [
+        {
+          "k": "BNP and allies",
+          "v": "212 of 350 seats"
+        },
+        {
+          "k": "Jamaat-led alliance",
+          "v": "77 seats"
+        }
+      ],
+      "sources": [
+        {
+          "name": "PBS NewsHour (AP)",
+          "url": "https://www.pbs.org/newshour/world/new-bangladesh-prime-minister-sworn-in-after-partys-landslide-win",
+          "primary": true
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/2/17/incoming-bangladesh-pm-tarique-rahman-lawmakers-sworn-into-parliament"
+        },
+        {
+          "name": "The Star",
+          "url": "https://www.thestar.com.my/news/world/2026/02/13/bangladesh039s-bnp-wins-two-thirds-majority-in-landmark-election"
+        }
+      ],
+      "differs": "Early Election Commission counts reported by The Star (BNP 181) were lower than later totals for the BNP and its allies (212).",
+      "key": true,
+      "added": "2026-12-22"
+    },
+    {
+      "date": "2026-07-10",
+      "dateLabel": "10 Jul 2026",
+      "phase": "world",
+      "title": "Hasina tells Reuters she will return in December",
+      "summary": "In a phone interview with Reuters from New Delhi, Hasina said she would return to Bangladesh in December with senior party officials to challenge the ban on the Awami League, Al Jazeera reported. \"They may arrest me on my return, they may even kill me. Still, I have to go,\" she said. Bangladesh's home minister had earlier called her a \"mass murderer\". What it means: she put a return on the calendar for the first time.",
+      "status": "Stated · Sheikh Hasina",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Al Jazeera (with Reuters)",
+          "url": "https://aljazeera.com/news/2026/7/10/condemned-ex-pm-hasina-plans-december-return-to-bangladesh",
+          "primary": true
+        }
+      ],
+      "added": "2026-12-22"
+    },
+    {
+      "date": "2026-11-24",
+      "dateLabel": "24 Nov 2026",
+      "phase": "world",
+      "title": "Hasina names 16 December as her return date and asks for a state flight",
+      "summary": "Hasina's spokesperson said she would return on 16 December, Bangladesh's Victory Day, and asked the government to fly her from Delhi on the national airline, Al Jazeera and Reuters reported. The prime minister's press secretary said the government would keep seeking her extradition as a convicted person. The tribunal's chief prosecutor said it was unreasonable for a convicted fugitive to expect the state to arrange her return. What it means: a set date raised tension on both sides of the border.",
+      "status": "Stated · Hasina's spokesperson",
+      "numbers": [
+        {
+          "k": "Planned date",
+          "v": "16 Dec 2026"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/amp/news/2026/11/24/sheikh-hasina-plans-to-return-to-bangladesh-from-exile-on-december-16",
+          "primary": true
+        },
+        {
+          "name": "The News International (Reuters)",
+          "url": "https://www.thenews.com.pk/latest/1424872-ousted-bangladeshi-prime-minister-sheikh-hasina-announces-return-report"
+        }
+      ],
+      "key": true,
+      "added": "2026-12-22"
+    },
+    {
+      "date": "2026-11-25",
+      "dateLabel": "25 Nov 2026",
+      "phase": "world",
+      "title": "India: a voluntary return is separate from Dhaka's extradition request",
+      "summary": "India's foreign ministry spokesperson Randhir Jaiswal said Dhaka's extradition request \"is being examined in line with our established processes\". He said a citizen's voluntary return on a travel document \"is a matter separate from the extradition request\" (ETV Bharat, Prothom Alo). What it means: India neither blocked her return nor agreed to hand her over.",
+      "status": "Stated · India's Ministry of External Affairs",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "ETV Bharat",
+          "url": "https://www.etvbharat.com/en/bharat/sheikh-hasina-voluntary-return-to-bangladesh-separate-from-extradition-request-says-mea-randhir-jaiswal-enn26112506668",
+          "primary": true
+        },
+        {
+          "name": "Prothom Alo",
+          "url": "https://en.prothomalo.com/international/india/m2psjurwf4"
+        }
+      ],
+      "added": "2026-12-22"
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "3 Dec 2026",
+      "phase": "world",
+      "title": "Hasina drops the 16 December date and says she will return by 31 December",
+      "summary": "In an audio message, Hasina said she could not get a flight ticket for 16 December. \"Whatever fate may hold, I will return,\" she said, bdnews24 reported. Her aide told Reuters she will not announce her date or route in advance and that her return \"will not be postponed beyond 31 December\" (The Business Standard). The government says she cannot get a new passport because she has been convicted, and border guards were put on alert. What it means: the date moved, but the standoff did not.",
+      "status": "Stated · Hasina, her aide",
+      "numbers": [
+        {
+          "k": "New deadline",
+          "v": "31 Dec 2026"
+        }
+      ],
+      "sources": [
+        {
+          "name": "bdnews24",
+          "url": "https://bdnews24.com/bangladesh/r5wys6q6pg",
+          "primary": true
+        },
+        {
+          "name": "The Business Standard (Bangladesh)",
+          "url": "https://www.tbsnews.net/bangladesh/bangladesh-ex-pm-hasina-defers-planned-homecoming-local-media-and-party-leader-say"
+        },
+        {
+          "name": "Outlook India",
+          "url": "https://www.outlookindia.com/international/sheikh-hasina-bangladesh-return-december-31-awami-league-bnp-extradition"
+        }
+      ],
+      "added": "2026-12-22"
+    },
+    {
+      "date": "2026-12-19",
+      "dateLabel": "19 Dec 2026",
+      "phase": "world",
+      "title": "At least seven killed as Hasina's supporters clash with security forces",
+      "summary": "Supporters of Hasina's banned Awami League blocked highways in Gopalganj and Madaripur to back her return, and security forces opened fire, Al Jazeera reported. Prothom Alo counted at least seven dead, three in Gopalganj and four in Madaripur. The Week put the injured at more than 80. Al Jazeera said nearly 20 people have died in protests since she announced her return. The Awami League says more were killed. What it means: her return plan has become a cause of deadly street violence.",
+      "status": "Reported",
+      "numbers": [
+        {
+          "k": "Dead",
+          "v": "at least 7 (Prothom Alo)"
+        },
+        {
+          "k": "Injured",
+          "v": "60 to more than 80"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces",
+          "primary": true
+        },
+        {
+          "name": "The Week",
+          "url": "https://www.theweek.in/news/world/2026/12/20/violence-grips-bangladesh-ahead-of-sheikh-hasinas-possible-return-7-killed-in-street-clashes.html"
+        }
+      ],
+      "differs": "Prothom Alo counts 7 dead; an Awami League leader claimed at least 13 (Daily Star) and Hasina alleged at least 12 (IANS). Injury counts range from 61 (Prothom Alo) to more than 80 (The Week).",
+      "key": true,
+      "added": "2026-12-22"
+    },
+    {
+      "date": "2026-12-20",
+      "dateLabel": "20 Dec 2026",
+      "phase": "world",
+      "title": "Awami League starts a five-day lockdown; Dhaka repeats its extradition demand",
+      "summary": "The Awami League began a five-day lockdown from 20 to 24 December, the Daily Star reported. By 21 December road links between Gopalganj and at least 15 districts, including Dhaka, were cut, The Business Standard and IANS reported. Highways were blocked and shops were closed except those selling essentials, and 86 border guard platoons were deployed. Home Minister Salahuddin Ahmed said the government was \"not taking into account what any fugitive mass murderer\" says, that Dhaka has formally asked India to extradite her under the treaty, and that she would face the law if she returns. What it means: the district is largely shut, and Dhaka's line has not changed.",
+      "status": "Confirmed · Daily Star, The Business Standard; Stated · Bangladesh Home Minister",
+      "numbers": [
+        {
+          "k": "Districts cut off from Gopalganj",
+          "v": "at least 15"
+        },
+        {
+          "k": "Border guard platoons deployed",
+          "v": "86"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/news/gopalganj-paralysed-amid-als-five-day-lockdown-4365291",
+          "primary": true
+        },
+        {
+          "name": "The Business Standard (Bangladesh)",
+          "url": "https://www.tbsnews.net/bangladesh/gopalganj-remains-cut-15-districts-al-lockdown-enters-second-day-1639351"
+        },
+        {
+          "name": "IANS",
+          "url": "https://ianslive.in/bangladesh-gopalganj-remains-cut-off-from-dhaka-15-districts-amid-120-hour-blockade--20261221185111"
+        },
+        {
+          "name": "The Daily Star (Home Minister)",
+          "url": "https://www.thedailystar.net/news/governance/news/were-not-taking-account-what-any-fugitive-mass-murderer-says-salahuddin-4365446"
+        }
+      ],
+      "differs": "The Daily Star, citing the Home Minister, calls it a 'four-day' lockdown; its own lockdown report, The Business Standard and IANS say five days (120 hours).",
+      "added": "2026-12-22"
+    }
+  ]
+}

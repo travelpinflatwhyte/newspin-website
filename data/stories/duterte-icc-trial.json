@@ -12,17 +12,17 @@
  "dek": "The former Philippine president faces crimes-against-humanity charges over drug-war killings. His ICC trial opened on 30 November 2026.",
  "seoTitle": "Duterte ICC trial: charges and timeline",
  "importance": 3,
- "status": "Hearings end for the year; trial resumes 12 Jan",
+ "status": "Winter break; shorter hearings from 12 Jan",
  "tone": "wait",
  "big": "3",
  "delta": "counts of crimes against humanity",
  "deltaTone": "neutral",
  "bigLabel": "Counts Duterte faces at the ICC: murder and attempted murder as crimes against humanity, covering 2011 to 2019 (Coalition for the ICC, Human Rights Watch). He pleaded not guilty on 30 November.",
- "updated": "2026-12-11",
+ "updated": "2026-12-22",
  "glance": {
   "what": "Rodrigo Duterte, president of the Philippines from 2016 to 2022, was arrested in Manila in March 2025 on an International Criminal Court warrant and taken to The Hague. Judges confirmed three counts of crimes against humanity in April 2026, covering killings during his time as Davao City mayor and as president. His trial opened on 30 November 2026 and he pleaded not guilty.",
   "why": "Thousands of people were killed in his anti-drug campaign: more than 6,000 according to Philippine police, and up to 30,000 according to human rights groups (AP, Al Jazeera). It is the first ICC trial of a former Asian head of state, and a test of whether the court can try a former leader of a country that has left it.",
-  "next": "The prosecution's fifth and last witness of the year finished on 10 December. Hearings resume on 12 January 2027. No ruling on the defence's request to dismiss the case has been reported. Any verdict is likely far off."
+  "next": "Hearings resume on 12 January 2027, now two 90-minute sessions a day, four days a week. The 2027 blocks run to 19 February, 24 March and 30 April. No ruling on the defence's request to dismiss the case has been reported. Any verdict is likely far off."
  },
  "keyNumbers": [
   {
@@ -408,6 +408,41 @@
     }
    ],
    "added": "2026-12-11"
+  },
+  {
+   "date": "2026-12-17",
+   "dateLabel": "17 Dec 2026",
+   "phase": "law",
+   "title": "ICC cuts Duterte's trial to two short sessions a day, four days a week, from January",
+   "summary": "Judges in the ICC's Trial Chamber III cut daily hearings in Rodrigo Duterte's trial from four sessions to two, each lasting 90 minutes, the Inquirer and Philstar reported. Hearings will run four days a week, with Wednesdays off, from 12 January 2027. The defence had pointed to a decline in his health; Philstar said the judges found no new medical evidence but made the change so he can keep taking part. Victims' lawyers had called the cuts 'unjustified and disproportionate'. The judges kept the 2027 hearing blocks: 12 January–19 February, 1–24 March and 5–30 April. In a separate decision dated 15 December, the court admitted the earlier recorded statements of two prosecution witnesses; the defence did not object (Philstar). What it means: the trial goes on, but more slowly.",
+   "status": "Confirmed · ICC Trial Chamber III",
+   "numbers": [
+    {
+     "k": "Daily sessions",
+     "v": "2 × 90 minutes (was 4)"
+    },
+    {
+     "k": "Hearing blocks, 2027",
+     "v": "12 Jan–19 Feb; 1–24 Mar; 5–30 Apr"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Inquirer",
+     "url": "https://globalnation.inquirer.net/353225/icc-halves-rodrigo-dutertes-daily-trial-hours",
+     "primary": true
+    },
+    {
+     "name": "Philstar",
+     "url": "https://www.philstar.com/headlines/2026/12/19/2577901/icc-cuts-rodrigo-duterte-trial-hearings-four-days-week-2027"
+    },
+    {
+     "name": "Philstar (recorded testimony)",
+     "url": "https://www.philstar.com/headlines/2026/12/17/2577330/icc-oks-2-witnesses-recorded-testimony-vs-duterte"
+    }
+   ],
+   "differs": "The Inquirer dates the decision 17 December; Philstar says it was made public on 18 December.",
+   "added": "2026-12-22"
   }
  ]
 }

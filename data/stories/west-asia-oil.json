@@ -13,12 +13,12 @@
   "dek": "How the US–Iran conflict disrupted the world’s most important oil route, and why it matters so much to India.",
   "seoTitle": "Strait of Hormuz crisis 2026: oil and India",
   "importance": 4,
-  "status": "One killed at Saudi port of Jazan; two ships hit in Hormuz; Brent near $90",
+  "status": "Attacks on tankers and Saudi sites continue; Brent settles at $90.61",
   "tone": "live",
-  "big": "$90.01",
-  "delta": "▲ 0.4%",
-  "bigLabel": "Brent crude, 18 Dec settle (Reuters via EnergyNow); up about 6.2% for the week",
-  "updated": "2026-12-21",
+  "big": "$90.61",
+  "delta": "▲ 0.7%",
+  "bigLabel": "Brent crude, 21 Dec settle (Reuters)",
+  "updated": "2026-12-22",
   "glance": {
     "what": "Brent crude settled at about $90 a barrel on 18 December, up about 6.2% for the week, after a run of reported attacks on tankers in and near the Strait of Hormuz. Iran's navy said two more tankers hit mines and caught fire on 18 December (not independently verified), and Iran's strait authority told ships that crossed without its approval to take 'remedial action' by 31 December. Oil had touched a four-month low of $82.61 on 15 December. On 20–21 December the UK maritime agency UKMTO said a bulk carrier and a tanker were hit by projectiles in the strait and caught fire. On 20 December an attack on Saudi Arabia's Jazan port killed one worker; the Saudi-led coalition blamed the Houthis.",
     "why": "India imports most of its crude oil, and a large share of its oil, LNG and almost all its LPG has passed through Hormuz. The government says it absorbed ₹43 of a needed ₹50-a-litre diesel increase.",
@@ -2180,7 +2180,7 @@
       "date": "2026-12-21",
       "dateLabel": "20–21 Dec 2026",
       "phase": "world",
-      "title": "One killed in attack on Saudi Arabia's Jazan port; Brent slips below $90",
+      "title": "One killed in attack on Saudi Arabia's Jazan port; Brent dips below $90 in early trading",
       "summary": "One worker was killed and two were wounded when a projectile hit a pier at Jazan's industrial port on the Red Sea on Sunday 20 December, Saudi state media said, citing an energy ministry official (Reuters via WTBX). The National says the worker killed was Filipino. The Saudi-led coalition blamed Yemen's Houthis; neither report mentions a Houthi claim. The ministry said a fire was quickly controlled and port operations were not affected. Separately, India's shipping minister Sarbananda Sonowal said 40 Indian seafarers were safe after two tankers were hit: a drone struck the MT SHT2, with 21 Indians aboard, near Khor Al Zubair in Iraq on 20 December, and a projectile hit the MT Ruha Gas, with 19 Indians aboard, at Yemen's Ras Isa terminal on 19 December (Deccan Herald). He did not say who was responsible. Brent crude rose as high as $90.84 a barrel on Monday, then slipped to $89.76 by 9:47 am in London, down 0.29% (Invezz). What it means: attacks have spread along the Red Sea as well as Hormuz, though the ministry says the port kept working.",
       "status": "Confirmed · Saudi energy ministry (casualties), India's shipping minister (crews); Allegation · Saudi-led coalition (blame); Market data",
       "numbers": [
@@ -2221,6 +2221,36 @@
         }
       ],
       "added": "2026-12-21"
+    },
+    {
+      "date": "2026-12-21",
+      "dateLabel": "21 Dec 2026",
+      "phase": "market",
+      "title": "Brent settles at $90.61 as tanker attacks and strikes on Saudi sites outweigh surplus forecasts",
+      "summary": "Brent crude settled at $90.61 a barrel on Monday 21 December, up 59 cents or 0.66%, Reuters reported, after briefly falling into negative territory during the day. US crude (WTI) for January, which expired that day, settled at $81.94, up 0.85%. Reuters said attacks on tankers in the region and Houthi missile and drone attacks on Saudi oil and gas sites, including at Jazan, outweighed forecasts of an oil surplus next year. Goldman Sachs said shipping costs would likely stay high until the conflict ends. What it means: oil is holding around $90, which keeps fuel import costs high for countries like India.",
+      "status": "Market data · Reuters",
+      "numbers": [
+        {
+          "k": "Brent settle, 21 Dec",
+          "v": "$90.61 (+0.66%)"
+        },
+        {
+          "k": "WTI January settle",
+          "v": "$81.94 (+0.85%)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters via Bernews",
+          "url": "https://bbc.bm/oil-settles-higher-as-middle-east-attacks-outweigh-concerns-about-oversupply",
+          "primary": true
+        },
+        {
+          "name": "The Circuitry (citing Reuters)",
+          "url": "https://thecircuitry.to/article/brent-settles-at-9061-and-wti-at-8194-on-middle-east-attacks-mxxsllq9"
+        }
+      ],
+      "added": "2026-12-22"
     }
   ],
   "deltaTone": "bad"

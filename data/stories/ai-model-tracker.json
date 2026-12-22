@@ -12,10 +12,10 @@
   "importance": 4,
   "status": "Updated with each release",
   "tone": "live",
-  "big": "57",
+  "big": "58",
   "delta": "releases tracked",
   "bigLabel": "Major model launches from the leading AI companies since January 2025",
-  "updated": "2026-12-19",
+  "updated": "2026-12-22",
   "glance": {
     "what": "Since January 2025, the leading labs have released a major model roughly every two weeks. OpenAI moved from GPT-4.5 to GPT-6.3 Astra, Anthropic from Claude 4 to Fable 5.2, Google from Gemini 3 to Gemini 4, Meta from Llama to Muse, and Chinese labs closed much of the gap with open models.",
     "why": "Each release changes which AI tools are best and cheapest for writing, coding, search and work. Launches often land within days of each other as companies compete.",
@@ -1441,6 +1441,36 @@
           "v": "Apache 2.0 (open)"
         }
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "dateLabel": "21 Dec 2026",
+      "phase": "ai",
+      "title": "OpenAI: GPT-Ada (limited preview, not public)",
+      "summary": "OpenAI launched Voyager on Monday 21 December, an invitation-only programme that gives selected companies and research groups access to models it had kept for internal use (VentureBeat, BetaNews). The first is GPT-Ada, a reasoning model that OpenAI says has worked on chip design, robotics, games and large software projects. Partners named by OpenAI include AMD, Epic Games and Shopify. GPT-Ada is not in ChatGPT or the public API, and no prices were published. OpenAI rated it 'Critical' for cybersecurity risk and 'High' for biological and chemical risk under its own Preparedness Framework. OpenAI says it is starting small to study the risks before deciding whether to widen access. What it means: OpenAI's newest model is, for now, open only to a few large partners; ordinary users cannot use it.",
+      "status": "Stated · OpenAI",
+      "numbers": [
+        {
+          "k": "Cyber risk rating",
+          "v": "Critical (OpenAI)"
+        },
+        {
+          "k": "Bio/chem risk rating",
+          "v": "High (OpenAI)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "VentureBeat",
+          "url": "https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program",
+          "primary": true
+        },
+        {
+          "name": "BetaNews",
+          "url": "https://betanews.com/article/gpt-ada-model-openai-voyager/"
+        }
+      ],
+      "added": "2026-12-22"
     }
   ],
   "order": "desc"

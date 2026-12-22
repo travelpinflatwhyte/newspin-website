@@ -18,7 +18,7 @@
   "big": "17%",
   "delta": "planned under the deal",
   "bigLabel": "US tariff on eligible Indian goods once the interim deal takes effect, per an Indian government briefing (14 Dec). The current 10% duty applies until then.",
-  "updated": "2026-12-17",
+  "updated": "2026-12-22",
   "glance": {
     "what": "The US and India announced a deal in February to cut US tariffs on Indian goods to 18% from 50%, but it was never signed. On 14 December, at the G20 summit near Miami, the two countries said they had reached a \"substantial conclusion\" of talks on an interim trade deal. Eligible Indian goods would face a 17% US tariff, with more than 1,850 product categories exempt, per an Indian government briefing.",
     "why": "US tariffs decide how competitive Indian exports like textiles, gems, engineering goods and pharma are in India’s biggest export market.",
@@ -657,6 +657,36 @@
         }
       ],
       "added": "2026-12-17"
+    },
+    {
+      "date": "2026-12-21",
+      "dateLabel": "21 Dec 2026",
+      "phase": "trade",
+      "title": "Goyal tells Rajya Sabha that dairy, wheat, rice and poultry are protected in the US, EU and Canada deals",
+      "summary": "Commerce Minister Piyush Goyal told the Rajya Sabha on 21 December that India's three new trade deals together give Indian firms access to markets worth 'over $60 trillion'. He said dairy, wheat, rice and poultry are 'fully safeguarded' in all three. He said the US interim deal supports a target of $500 billion in two-way trade by 2030, and gives zero extra duty on $1.8 billion of Indian farm exports. What it means: the government says farmers will not face new import competition in these products, but the US deal has still not been signed.",
+      "status": "Stated · Piyush Goyal",
+      "numbers": [
+        {
+          "k": "Combined markets",
+          "v": "over $60 trillion (Goyal)"
+        },
+        {
+          "k": "Farm exports with zero extra US duty",
+          "v": "$1.8 billion (Goyal)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Morung Express (IANS)",
+          "url": "https://www.morungexpress.com/indias-three-trade-deals-unlock-60-trillion-market-without-compromising-domestic-interests-piyush-goyal-in-rs",
+          "primary": true
+        },
+        {
+          "name": "India TV",
+          "url": "https://www.indiatvnews.com/business/markets/farmers-interests-fully-protected-in-trade-deals-with-us-eu-and-canada-says-piyush-goyal-in-rajya-sabha-2026-12-21-1062471"
+        }
+      ],
+      "added": "2026-12-22"
     }
   ],
   "deltaTone": "neutral"

@@ -16,13 +16,13 @@
   "dek": "From Claude 4 to the Mythos-class models, a pause under US export controls, and a Nasdaq listing on 19 November 2026.",
   "seoTitle": "Anthropic timeline 2025–2026: Claude models, IPO",
   "importance": 4,
-  "status": "Joined the Nasdaq-100 on 21 Dec after a record close; new limits on AI research draw criticism",
+  "status": "Shares slip 4.2% on their first Nasdaq-100 day; FT reports a collapse at a data-centre site",
   "tone": "hot",
-  "big": "$155.07",
-  "delta": "▲ 12.8% on 18 Dec",
-  "bigLabel": "Anthropic's share price at the close on Friday 18 Dec (US time), a record, per The Circuitry and Yahoo Finance; IPO price $83",
+  "big": "$148.50",
+  "delta": "▼ 4.2% on 21 Dec",
+  "bigLabel": "Anthropic's share price at the close on Monday 21 Dec (US time), its first day in the Nasdaq-100, per Investing.com and Yahoo Finance; IPO price $83",
   "glance": {
-    "what": "Anthropic has been listed on Nasdaq since 19 November at an IPO price of $83. On 15 December, the first day insiders could sell up to 303 million shares, the stock hit a record intraday high of $131.84 and closed at $129.22. The same day it signed a 15-year, A$3 billion-plus lease for a Sydney data centre. On 18 December the shares closed at a record $155.07. The company joined the Nasdaq-100 on 21 December.",
+    "what": "Anthropic has been listed on Nasdaq since 19 November at an IPO price of $83. On 15 December, the first day insiders could sell up to 303 million shares, the stock hit a record intraday high of $131.84 and closed at $129.22. The same day it signed a 15-year, A$3 billion-plus lease for a Sydney data centre. On 18 December the shares closed at a record $155.07. The company joined the Nasdaq-100 on 21 December, when its shares fell 4.2% to $148.50.",
     "why": "Claude is one of the leading AI assistants, especially for coding and business use, and Anthropic's listing is a test of how investors value AI labs.",
     "next": "Bloomberg reports it is in talks with lenders for about $17 billion to buy Nvidia chips; Reuters says a deal is expected in the new year. More shares can be sold as lock-up limits lift on 5 and 19 January. Pretraining of its next model is on hold until January. Four US states have sued it and eight other AI firms to pause high-risk models."
   },
@@ -1778,6 +1778,36 @@
       "added": "2026-12-21"
     },
     {
+      "date": "2026-12-20",
+      "dateLabel": "20 Dec 2026",
+      "phase": "tech",
+      "title": "Part of the steel frame collapses at the data centre Nscale is building for Anthropic, FT reports",
+      "summary": "Part of the steel frame of a building at Nscale's West Virginia data-centre site, which it is building for Anthropic, collapsed in early December, the Financial Times reported, citing people familiar with the matter. The FT said high winds caused it. A crane and at least two forklifts were damaged; the site was empty and no injuries were reported. Reuters could not immediately confirm the report. Nscale has opened an investigation. Nscale had already paused work while it seeks full financing and expects to restart in the first quarter of 2027. Reuters reports Anthropic gave Nscale until February to secure financing and can end the $45 billion contract if deadlines are missed. What it means: one of the large computing sites Anthropic is counting on faces more delays.",
+      "status": "Reported",
+      "numbers": [
+        {
+          "k": "Deal value",
+          "v": "$45 billion"
+        },
+        {
+          "k": "Financing deadline",
+          "v": "February 2027"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters via KELO",
+          "url": "https://kelo.com/2026/12/20/nscales-data-centre-for-anthropic-suffered-partial-collapse-days-before-work-halt-ft-reports/",
+          "primary": true
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-4-on-its-first-day-in-the-nasdaq-100-214358443.html"
+        }
+      ],
+      "added": "2026-12-22"
+    },
+    {
       "date": "2026-12-21",
       "dateLabel": "21 Dec 2026",
       "phase": "market",
@@ -1811,7 +1841,50 @@
       ],
       "differs": "Investing.com says the pre-market fall was more than 2%. An earlier report cited a JPMorgan estimate of about $18.7 billion in index-fund buying, against the $12.8 billion given here.",
       "added": "2026-12-21"
+    },
+    {
+      "date": "2026-12-21",
+      "dateLabel": "21 Dec 2026",
+      "phase": "market",
+      "title": "Anthropic shares fall 4.2% on their first day in the Nasdaq-100",
+      "summary": "Anthropic shares closed down 4.2% at $148.50 on Monday 21 December, their first day in the Nasdaq-100, Investing.com and Yahoo Finance report. Earlier in the day they fell as much as 12%, to $136.66 (Investing.com). Reuters says investors took profits after a rally in the run-up to joining the index; the shares had risen nearly 13% on Friday. J.P. Morgan estimated index funds would need to buy about $12.8 billion of the stock (Reuters). Investing.com also links the fall to calls from some AI researchers to cancel Claude subscriptions, after Anthropic's plan to limit use of its next Opus model for training research. What it means: joining a big index brings steady buying from funds, but much of that was priced in before the first day.",
+      "status": "Market data · Investing.com, Yahoo Finance, Reuters",
+      "numbers": [
+        {
+          "k": "Close",
+          "v": "$148.50, −4.2%"
+        },
+        {
+          "k": "Intraday low",
+          "v": "$136.66, −12%"
+        },
+        {
+          "k": "Estimated index-fund buying",
+          "v": "≈ $12.8 billion (J.P. Morgan via Reuters)"
+        },
+        {
+          "k": "IPO price",
+          "v": "$83"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/anthropic-shares-sink-on-first-day-in-nasdaq-100-5098606",
+          "primary": true
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-4-on-its-first-day-in-the-nasdaq-100-214358443.html"
+        },
+        {
+          "name": "Reuters via Spokesman-Review",
+          "url": "https://www.spokesman.com/stories/2026/dec/21/anthropic-slumps-on-first-day-in-nasdaq-100-as-ind/"
+        }
+      ],
+      "differs": "Yahoo Finance's ticker strip showed −5.06% while its quote box showed −4.24%; intraday reports ranged from about −7% to −12%.",
+      "added": "2026-12-22"
     }
   ],
-  "updated": "2026-12-21"
+  "updated": "2026-12-22"
 }

@@ -15,13 +15,13 @@
  "dek": "The Supreme Court threw out Trump's emergency tariffs in February. Washington has been rebuilding them, law by law, ever since. Here is where they stand.",
  "seoTitle": "US tariffs 2026: Supreme Court ruling, Section 122 and Section 301 explained",
  "importance": 4,
- "status": "China says both sides are working to extend the truce that ends 10 January; Canada auto tariffs could be delayed",
+ "status": "Court widens tariff refunds to importers that never sued; China truce and Canada auto tariffs pending",
  "tone": "hot",
  "big": "25%",
  "delta": "proposed for India",
  "deltaTone": "neutral",
  "bigLabel": "Highest proposed US tariff on Indian goods under the 25 Nov plan (now 10%)",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "glance": {
   "what": "The US has rebuilt its tariffs under new laws after a court struck down the earlier ones. At the G20 in Miami, Trump signed a deal with Vietnam and concluded talks with India. US trade chief Greer said a short extension of the US–China truce, which ends on 10 January, is likely; on 17 December China said both sides were working on it, but no terms had been announced.",
   "why": "Tariffs are taxes paid by US importers on foreign goods. Higher rates make exports such as Indian textiles, gems and engineering goods dearer in the US, and can raise prices for US shoppers.",
@@ -727,6 +727,40 @@
     }
    ],
    "added": "2026-12-21"
+  },
+  {
+   "date": "2026-12-18",
+   "dateLabel": "18 Dec 2026",
+   "phase": "law",
+   "title": "Trade court orders tariff refunds for importers that never sued",
+   "summary": "Judge Richard Eaton of the US Court of International Trade ruled on 18 December that refunds of the tariffs struck down by the Supreme Court must also go to importers that did not file their own lawsuits. The class covers importers that paid the emergency-law (IEEPA) duties between 1 February 2025 and 19 February 2026. Customs must update its refund system within 60 days to accept their claims, including on older entries that would otherwise be barred. Sourcing Journal and FreightWaves say this could unlock more than $30 billion in further refunds. The government has returned about $138 billion of the $166 billion it collected under those tariffs, Sourcing Journal reports. The government says it is considering an appeal. What it means: many more businesses could get tariff money back, probably from around March.",
+   "status": "Confirmed · Court of International Trade (appeal possible)",
+   "numbers": [
+    {
+     "k": "Possible further refunds",
+     "v": "more than $30 billion (Sourcing Journal, FreightWaves)"
+    },
+    {
+     "k": "Refunded so far",
+     "v": "≈ $138bn of $166bn (Sourcing Journal)"
+    },
+    {
+     "k": "Deadline for Customs",
+     "v": "60 days"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sourcing Journal via Yahoo Finance",
+     "url": "https://finance.yahoo.com/economy/policy/articles/trade-court-rules-government-must-230203070.html",
+     "primary": true
+    },
+    {
+     "name": "FreightWaves",
+     "url": "https://www.freightwaves.com/news/trade-court-extends-ieepa-tariff-refunds-to-importers-who-never-sued-opening-door-to-30-billion"
+    }
+   ],
+   "added": "2026-12-22"
   }
  ]
 }

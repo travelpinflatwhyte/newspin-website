@@ -12,12 +12,12 @@
   "dek": "How one of India's oldest budget airlines came to cancel one in five flights, what it owes, and how it plans to raise up to ₹5,500 crore.",
   "seoTitle": "SpiceJet crisis 2026: cancellations, dues, fundraising",
   "importance": 3,
-  "status": "Government confirms no scheduled flights to 31 Dec; audit made 46 findings; shares suspended",
+  "status": "Grounded to 31 Dec; Cow Group sends a ₹29,400 crore offer, funding unconfirmed",
   "tone": "hot",
   "big": "Suspended",
   "delta": "BSE trading halted from 10 Dec",
   "bigLabel": "The BSE suspended trading in SpiceJet's shares from 10 December because its quarterly results were not filed on time (Business Standard, NewsBytes). On 15 December the Securities Appellate Tribunal dismissed SpiceJet's appeal (The Federal, LawChakra).",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "glance": {
     "what": "SpiceJet has run no scheduled flights since 5 December, and the government has confirmed the suspension runs to 31 December. A regulator audit from 7 to 10 December made 46 findings. A tribunal dismissed its appeal against the BSE's share-trading suspension. The government says it wants the airline to survive.",
     "why": "Passengers face last-minute cancellations, long delays and slow refunds. The aviation minister said in September that the regulator was reviewing SpiceJet's operations and finances.",
@@ -1269,6 +1269,44 @@
         }
       ],
       "added": "2026-12-21"
+    },
+    {
+      "date": "2026-12-21",
+      "dateLabel": "21 Dec 2026",
+      "phase": "market",
+      "title": "Cow Group says it is sending SpiceJet a formal ₹29,400 crore offer and wants about ₹3,000 crore in temporary government support",
+      "summary": "Cow Group, a US-based firm, said it would send a formal offer on 21 December to take control of SpiceJet, worth ₹29,400 crore, Business Today and CNBC-TV18 report. Its founder told CNBC-TV18 the whole amount is 'underwritten' but did not name any investors. The group is asking for about ₹3,000 crore in temporary, repayable support from the government, which it called 'desirable but not mandatory'. SpiceJet has not commented, and none of the funding has been independently confirmed. Separately, the pilots' body ALPA India asked the DGCA not to let SpiceJet fly again until it pays safety staff, The Pioneer reported; SpiceJet said salaries are a priority. What it means: there is still no confirmed money to restart SpiceJet, and its flights stay suspended until 31 December.",
+      "status": "Stated · Cow Group",
+      "numbers": [
+        {
+          "k": "Offer",
+          "v": "₹29,400 crore (stated by Cow Group)"
+        },
+        {
+          "k": "Government support sought",
+          "v": "≈ ₹3,000 crore, temporary"
+        },
+        {
+          "k": "Flights suspended until",
+          "v": "31 Dec"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/industry/story/us-based-cow-group-founder-to-formally-submit-acquisition-offer-for-spicejet-574771-2026-12-21",
+          "primary": true
+        },
+        {
+          "name": "CNBC-TV18 via TheReader",
+          "url": "https://thereader.ai/news/business/tv18-exclusive-spicejet-takeover-bidder-explains-his-29400-6b2920918cced4d0e6bd7f31"
+        },
+        {
+          "name": "The Pioneer",
+          "url": "https://dailypioneer.com/india/spicejet-employees-protest-unpaid-salaries-dgca-flight-restart"
+        }
+      ],
+      "added": "2026-12-22"
     }
   ],
   "deltaTone": "bad"

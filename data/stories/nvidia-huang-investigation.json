@@ -17,16 +17,16 @@
  "dek": "A report that Nvidia's founder was targeted by Chinese intelligence led to his resignation, a share slide, regulator inquiries and, 11 days later, his return.",
  "seoTitle": "Jensen Huang reinstated as Nvidia CEO: timeline",
  "importance": 4,
- "status": "House set to vote on AI chip export curbs on 21 December; China warns of measures",
+ "status": "Congress passes AI chip export curbs; bill awaits Trump’s signature",
  "tone": "hot",
  "big": "≈ +12%",
  "delta": "▲ Nvidia shares, 17 Dec",
  "bigLabel": "Nvidia's rise on 17 Dec after Lutnick's Senate hearing, adding about $350 billion in market value (NBC News)",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "glance": {
-  "what": "Jensen Huang is back as Nvidia's chief executive, but Congress, the SEC and shareholders are pressing questions over how Nvidia chips reached China through Megaspeed. On 17 December Commerce Secretary Howard Lutnick told the Senate Banking Committee he expects a former Megaspeed executive to be indicted soon; the attorney general said he had not cleared that remark. Nvidia shares rose about 12% that day. On 20 December the Senate passed a package of AI chip export curbs without objection.",
+  "what": "Jensen Huang is back as Nvidia's chief executive, but Congress, the SEC and shareholders are pressing questions over how Nvidia chips reached China through Megaspeed. On 17 December Commerce Secretary Howard Lutnick told the Senate Banking Committee he expects a former Megaspeed executive to be indicted soon; the attorney general said he had not cleared that remark. Nvidia shares rose about 12% that day. On 20 December the Senate passed a package of AI chip export curbs without objection. On 21 December the House passed it 331–0, sending it to President Trump, and Huang apologised again to staff in an email.",
   "why": "Nvidia makes the chips behind most of the world's AI and is one of the most valuable companies on earth. The board says senior US officials told it Huang's return poses no national security risk, but it has not named them, and several investigations are still open.",
-  "next": "The House planned to vote on the chip export package on 21 December, US time; China has warned of \"resolute measures\". The committee has asked Nvidia's board members, its general counsel and Commerce under secretary Jeffrey Kessler to appear by 29 January and says it may use subpoenas; it also wants to hear from Treasury Secretary Bessent and trade representative Greer. Rep. Maxine Waters has asked the SEC for a reply by 23 December. The board's own investigation continues."
+  "next": "Trump must decide whether to sign the chip export package; the White House has not said. China says it will urge the US not to weaponise trade. The committee has asked Nvidia's board members, its general counsel and Commerce under secretary Jeffrey Kessler to appear by 29 January and says it may use subpoenas. Rep. Maxine Waters has asked the SEC for a reply by 23 December. The board's own investigation continues."
  },
  "keyNumbers": [
   {
@@ -64,11 +64,6 @@
  "forYou": "If you hold Nvidia shares or tech funds, expect sharp swings while the investigations continue. No outlet has reported that Huang broke any law or that Nvidia secrets were lost; the espionage claims are allegations that China denies, and the board has not published findings. This is information, not investment advice.",
  "upcoming": [
   {
-   "date": "2026-12-21",
-   "label": "21 Dec",
-   "text": "House due to vote on the Senate's AI chip export package (Roll Call)"
-  },
-  {
    "date": "2026-12-23",
    "label": "23 Dec",
    "text": "Reply asked of the SEC by Rep. Waters"
@@ -79,7 +74,7 @@
    "text": "Deadline for Nvidia's general counsel, board members and Commerce's Jeffrey Kessler to appear before Senate Banking (ABC News)"
   }
  ],
- "next": "The House vote on the chip export package, planned for the evening of 21 December US time, and any response from China; the SEC's reply to Rep. Waters, asked for by 23 December; Nvidia's general counsel, board members and Commerce's Jeffrey Kessler are asked to appear by 29 January; hearings for Bessent and Greer; possible indictments that Lutnick says he expects; the board's own investigation and the eight lawsuits.",
+ "next": "Trump's decision on the chip export package; the SEC's reply to Rep. Waters, asked for by 23 December; appearances asked of Nvidia's board, general counsel and Commerce's Jeffrey Kessler by 29 January; possible indictments that Lutnick says he expects; the board's investigation and the eight lawsuits.",
  "links": [
   "india-us-trade-deal",
   "apple-story"
@@ -2088,10 +2083,79 @@
     }
    ],
    "added": "2026-12-21"
+  },
+  {
+   "date": "2026-12-21",
+   "dateLabel": "21 Dec 2026",
+   "phase": "trade",
+   "title": "House passes the AI chip export package 331–0, sending it to Trump",
+   "summary": "The House of Representatives passed the Export Controls Modernization Act by 331 votes to 0 on Monday 21 December, ABC News and Reuters report. The Senate had passed it without objection a day earlier, so the package now goes to President Trump. It combines three bills: the AI Overwatch Act, the Chip Security Act and the MATCH Act. It gives Congress oversight of licences to export advanced AI chips and sets up two tiers: Nvidia's Blackwell chips are 'restricted' and the older H200 is 'covered' (ABC). Exported chips must carry location checks or other tracking to stop smuggling. Per Quartz, US allies get 150 days to bring their rules on chipmaking equipment in line, and civil penalties rise from two to four times the value of the deal. The White House did not immediately say whether Trump will sign it (Reuters). China's foreign ministry said it would urge the US not to politicise and weaponise trade issues (Reuters). What it means: if Trump signs it, Congress gets a say over which AI chips can be sold to China, and companies will have to track their chips after export.",
+   "status": "Confirmed · US House",
+   "numbers": [
+    {
+     "k": "House vote",
+     "v": "331–0"
+    },
+    {
+     "k": "Senate",
+     "v": "passed without objection, 20 Dec"
+    },
+    {
+     "k": "Allies to align equipment rules",
+     "v": "150 days (Quartz)"
+    },
+    {
+     "k": "Civil penalty",
+     "v": "up from 2x to 4x the deal value (Quartz)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+     "primary": true
+    },
+    {
+     "name": "Reuters via CP24",
+     "url": "https://www.cp24.com/news/world/2026/12/21/us-senate-house-approve-chips-export-control-legislation-send-bill-to-trump/"
+    },
+    {
+     "name": "Quartz",
+     "url": "https://qz.com/house-passes-ai-chip-export-controls-trump-122126"
+    }
+   ],
+   "key": true,
+   "added": "2026-12-22"
+  },
+  {
+   "date": "2026-12-21",
+   "dateLabel": "21 Dec 2026",
+   "phase": "leadership",
+   "title": "Huang apologises again to Nvidia staff in an email: 'I'm all in'",
+   "summary": "Jensen Huang sent Nvidia's staff an email on Monday 21 December apologising again, The National reports; a senior Nvidia employee confirmed the email to the paper, and Quartz also reports it. \"I let you down ... I deeply regret my personal failings and the pain they brought you,\" he wrote. He said he would work to win back staff trust and \"be a better leader\", and ended with \"I'm all in\". The National puts Nvidia's staff at 42,000. What it means: Huang is trying to steady the company after weeks of turmoil, as Congress passes tighter rules on chip sales to China.",
+   "status": "Reported",
+   "numbers": [
+    {
+     "k": "Nvidia staff",
+     "v": "42,000 (The National)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The National",
+     "url": "https://thenationalnews.com/future/technology/2026/12/21/jensen-huang-email-apology-nvidia-chip-exports",
+     "primary": true
+    },
+    {
+     "name": "Quartz",
+     "url": "https://qz.com/house-passes-ai-chip-export-controls-trump-122126"
+    }
+   ],
+   "added": "2026-12-22"
   }
  ],
- "heroTitle": "House set to vote on AI chip export curbs; China warns of \"resolute measures\"",
- "heroDek": "The Senate passed the package on 20 December with no objection. It would block top AI chips from going to China and require checks on where chips end up. The House needs a two-thirds majority.",
- "heroAsOf": "2026-12-21",
+ "heroTitle": "Congress passes AI chip export curbs 331–0; the bill now goes to Trump",
+ "heroDek": "The House passed the package on 21 December, a day after the Senate. It tightens control of AI chip sales to China and requires tracking of exported chips. The White House has not said whether Trump will sign.",
+ "heroAsOf": "2026-12-22",
  "deltaTone": "neutral"
 }

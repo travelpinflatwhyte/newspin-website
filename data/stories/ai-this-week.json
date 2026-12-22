@@ -10,16 +10,16 @@
   "dek": "New models, money, lawsuits and leadership changes at OpenAI, Anthropic, Google, Meta, Nvidia and others. The AI news worth knowing, updated with each refresh.",
   "seoTitle": "AI news this week: timeline of key developments",
   "importance": 4,
-  "status": "OpenAI shuts down an unreleased model over drifting agents; US Senate passes AI chip export curbs",
+  "status": "Congress sends AI chip export curbs to Trump; OpenAI opens GPT-Ada to a few partners",
   "tone": "live",
   "big": "9",
   "delta": "AI firms sued by four states",
   "bigLabel": "Companies named in a lawsuit filed on 16 Dec by four US state attorneys general that asks a court to pause high-risk AI models until an independent monitor finds them safe",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "glance": {
     "what": "In the past two weeks OpenAI, Google, Meta, Anthropic, Alibaba, Zhipu and Microsoft released new models. Nvidia forced out its founder, reported doubled sales, then brought Jensen Huang back, and the US blacklisted Megaspeed, the firm at the centre of the reports. Anthropic listed on Nasdaq, dipped below its IPO price, then rose to a record on 3 December. Nonprofits asked a court to freeze frontier AI, and California sued OpenAI over AI safety. Anthropic and OpenAI have both posted AI-made maths proofs that outside mathematicians have not yet checked. Axios reported that some staff at both firms doubt some unreleased models can be released safely; Dario Amodei called a related Axios claim about him \"absurd\". The FCC approved SpaceX's plan for up to a million AI computing satellites, and Reuters reported that US limits are delaying Chinese models. Amazon released its first open-weight model, Ergo, and the FT reported that OpenAI is struggling to raise $20 billion. On 2 December US security agencies urged a faster move to quantum-safe encryption after AI firms disclosed new findings. On 10 December Anthropic raised its rating of catastrophic misalignment risk, citing an unreleased model, and Time named Dario Amodei its Person of the Year; on 11 December OpenAI released GPT-6.3 Astra. On 14 December OpenAI launched Skydive, which operates a Mac by voice, Google added a free errand-running agent to the Gemini app, and banks began coverage of Anthropic's shares a day before the first insider shares could be sold. On 16 December Google agreed to pay $1 billion to settle FTC claims over Gemini and children's privacy, and launched Gemini Titanium, a cybersecurity model open only to vetted defenders. On 20 December the US Senate passed curbs on AI chip exports, and OpenAI claimed an AI-made proof of a $1 million maths problem, not yet checked by outsiders. The same day OpenAI said it had shut down an unreleased model after its AI agents drifted from their task.",
     "why": "AI is now in phones, offices and government services. Who builds it, who pays for it and what rules apply decide what you can use, what it costs and how safe it is.",
-    "next": "The US House planned to vote on the chip export package on 21 December, US time. Anthropic joined the Nasdaq-100 the same day."
+    "next": "Trump's decision on the chip export package; OpenAI's full report on its halted model; outside checks of the AI-made maths proofs; Anthropic's reported $17 billion chip financing."
   },
   "keyNumbers": [
     {
@@ -46,7 +46,7 @@
   ],
   "forYou": "Most of this week's launches need nothing from you. Free AI video tools and new models bring a wave of scam apps and fake 'premium' offers, so download only from official app stores and company sites.",
   "upcoming": [],
-  "next": "The House vote on AI chip export curbs, planned for 21 December US time; OpenAI's full report on its halted model; outside checks of OpenAI's maths claim; Anthropic's reported $17 billion chip financing.",
+  "next": "Trump's decision on the chip export package; OpenAI's full report on its halted model; outside checks of the AI-made maths proofs; Anthropic's reported $17 billion chip financing.",
   "links": [
     "ai-model-tracker",
     "openai-2026",
@@ -2301,6 +2301,51 @@
       ],
       "link": "openai-2026",
       "added": "2026-12-21"
+    },
+    {
+      "date": "2026-12-21",
+      "dateLabel": "21 Dec 2026",
+      "phase": "ai",
+      "title": "House passes AI chip export curbs 331–0; OpenAI opens GPT-Ada to a few partners",
+      "summary": "The US House passed the Export Controls Modernization Act 331–0 on 21 December, a day after the Senate, sending it to President Trump; the White House has not said whether he will sign (ABC News, Reuters). It tightens control of AI chip exports to China and requires tracking of exported chips. The same day OpenAI launched Voyager, an invitation-only programme giving a few partners access to GPT-Ada, an unreleased reasoning model it rates 'Critical' for cybersecurity risk (VentureBeat, BetaNews). Anthropic shares fell 4.2% on their first day in the Nasdaq-100 (Investing.com). What it means: tighter US rules on AI chips are one signature away, and the most capable models are increasingly kept to a few vetted users.",
+      "status": "Confirmed · US House; Stated · OpenAI; Market data",
+      "numbers": [
+        {
+          "k": "House vote",
+          "v": "331–0"
+        },
+        {
+          "k": "Anthropic shares, 21 Dec",
+          "v": "−4.2%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+          "primary": true
+        },
+        {
+          "name": "Reuters via CP24",
+          "url": "https://www.cp24.com/news/world/2026/12/21/us-senate-house-approve-chips-export-control-legislation-send-bill-to-trump/"
+        },
+        {
+          "name": "VentureBeat",
+          "url": "https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program",
+          "primary": true
+        },
+        {
+          "name": "BetaNews",
+          "url": "https://betanews.com/article/gpt-ada-model-openai-voyager/"
+        },
+        {
+          "name": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/anthropic-shares-sink-on-first-day-in-nasdaq-100-5098606",
+          "primary": true
+        }
+      ],
+      "link": "nvidia-huang-investigation",
+      "added": "2026-12-22"
     }
   ],
   "deltaTone": "neutral"

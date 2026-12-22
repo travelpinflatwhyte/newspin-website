@@ -12,17 +12,17 @@
   "dek": "Pedro Sánchez called an early election after parliament rejected his housing plans. Polls put the conservative PP ahead, with the far-right Vox third.",
   "seoTitle": "Spain snap election 2026: timeline",
   "importance": 3,
-  "status": "PP and Vox near a deal on parliament’s boards; government pact delayed",
+  "status": "PP and Vox agree on running parliament; government pact aimed for 30 Dec",
   "tone": "hot",
   "big": "184",
   "delta": "PP + Vox seats",
   "deltaTone": "neutral",
   "bigLabel": "Seats for the PP (132) and Vox (52) together after votes from abroad were added, per the provisional count reported by El Español on 4 December. 176 of 350 is a majority. Election-night figures from Reuters (99% counted) gave 187 (PP 135). The count is official only after provincial boards finish by 7 December.",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "glance": {
     "what": "Spain voted on 29 November in a general election called early by Socialist (PSOE) prime minister Pedro Sánchez, after parliament rejected his government's bills to protect renters from eviction. The conservative People's Party (PP), led by Alberto Núñez Feijóo, came first, and together with the far-right Vox it holds a majority of seats in the provisional count. Sánchez is caretaker prime minister, and on 14 December he and Feijóo set up teams to hand over power. On 15 December a court sentenced Jorge Fernández Díaz, a PP interior minister under Rajoy, to 12 years and 3 months over an illegal police operation; he will appeal.",
     "why": "Spain is the European Union's fourth-largest economy. Some polls project that the PP and Vox together could win a majority, which could bring Vox into national government talks for the first time. Housing costs, corruption cases around the Socialists, and migration are the main campaign issues.",
-    "next": "The new parliament meets on 23 December and votes on the boards that run each house. The PP–Vox government programme is running late, and PP sources expect the vote on a prime minister in the week of 11 to 15 January. A candidate needs 176 votes in the first investiture vote, or more yes than no votes 48 hours later."
+    "next": "The new parliament meets on 23 December; the PP will chair both houses under its 21 December deal with Vox. The PP now aims to close a government pact with Vox by 30 December, and PP sources expect the vote on a prime minister in the week of 11 to 15 January. A candidate needs 176 votes in the first investiture vote, or more yes than no votes 48 hours later."
   },
   "keyNumbers": [
     {
@@ -48,9 +48,14 @@
       "date": "2026-12-23",
       "label": "23 Dec",
       "text": "New parliament meets and votes on the boards that run each house"
+    },
+    {
+      "date": "2026-12-30",
+      "label": "30 Dec",
+      "text": "PP's new target for a government pact with Vox (elDiario.es)"
     }
   ],
-  "next": "The PP–Vox deal on parliament's boards, expected by 22 December; the first sitting on 23 December; a delayed programme deal; an investiture vote, which PP sources expect on 11–15 January.",
+  "next": "The first sitting on 23 December; a PP–Vox government pact, now aimed for 30 December; an investiture vote, which PP sources expect on 11–15 January.",
   "links": [],
   "events": [
     {
@@ -657,6 +662,33 @@
         }
       ],
       "added": "2026-12-21"
+    },
+    {
+      "date": "2026-12-21",
+      "dateLabel": "21 Dec 2026",
+      "phase": "world",
+      "title": "PP and Vox agree the PP will chair both houses of parliament; government pact target moves to 30 December",
+      "summary": "The People's Party (PP) and Vox agreed on 21 December that the PP will hold the presidencies of the Congress and the Senate, elDiario.es and Moncloa.com reported, citing party sources. Vox will have seats on the boards that run both chambers. It is the parties' first deal since the 29 November election. elDiario.es reported that the PP now sees 30 December, not 23 December, as the target for a wider government agreement. The new parliament meets on 23 December. What it means: the PP and Vox will run parliament's agenda, but a deal to make Alberto Núñez Feijóo prime minister is not yet done.",
+      "status": "Reported",
+      "numbers": [
+        {
+          "k": "Government-pact target",
+          "v": "30 Dec (was 23 Dec), per elDiario.es"
+        }
+      ],
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/pp-presidira-congreso-senado-llegar-primer-acuerdo-vox_1_13751086.html",
+          "primary": true
+        },
+        {
+          "name": "Moncloa.com",
+          "url": "https://www.moncloa.com/2026/12/21/acuerdo-pp-vox-presidir-congreso-senado-3491245"
+        }
+      ],
+      "differs": "elDiario.es says Vox will get one vice-presidency and one secretary post on the Congress board; Moncloa.com says the posts are still to be decided.",
+      "added": "2026-12-22"
     }
   ]
 }

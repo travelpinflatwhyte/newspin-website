@@ -1,0 +1,414 @@
+{
+ "slug": "volodymyr-zelenskyy-2026",
+ "short": "Volodymyr Zelenskyy",
+ "category": "People",
+ "regions": [
+  "World"
+ ],
+ "people": [
+  "Volodymyr Zelenskyy"
+ ],
+ "companies": [],
+ "title": "Volodymyr Zelenskyy in 2026: war, truce talks with Trump and a corruption case close to home",
+ "dek": "Ukraine's president replaced his chief of staff and prime minister, pushed for a ceasefire, and now trails a rival on trust in a new poll.",
+ "seoTitle": "Volodymyr Zelenskyy in 2026: timeline",
+ "importance": 3,
+ "status": "President of Ukraine since 2019; elections on hold under martial law",
+ "tone": "hot",
+ "big": "27.5%",
+ "delta": "▼ from 31.0% in late November",
+ "deltaTone": "neutral",
+ "bigLabel": "Share who would vote for Zelenskyy in a presidential election's first round, Rating Group poll, 16–17 December",
+ "updated": "2026-12-22",
+ "glance": {
+  "what": "Volodymyr Zelenskyy has been Ukraine's president since May 2019 and has led the country through Russia's full-scale invasion since February 2022. In 2026 he named a new chief of staff and a new prime minister, signed a large defence deal with Germany, and took part in US-brokered talks with Russia.",
+  "why": "Any ceasefire or peace deal he agrees to would shape security in Europe and could affect energy and food prices worldwide. His former chief of staff is a suspect in a corruption case, a test for Ukraine's anti-corruption agencies.",
+  "next": "Holiday ceasefires are due from 24 December. A third prisoner swap is planned before year-end, and Zelenskyy expects the next Abu Dhabi talks after the New Year holidays. He said he would announce new ambassadors around 22 December."
+ },
+ "keyNumbers": [
+  {
+   "label": "First-round vote",
+   "value": "27.5%",
+   "note": "Rating Group, 16–17 Dec",
+   "hot": true
+  },
+  {
+   "label": "Trust in Zelenskyy",
+   "value": "60%",
+   "note": "Zaluzhnyi 63%"
+  },
+  {
+   "label": "In office since",
+   "value": "20 May 2019"
+  },
+  {
+   "label": "German defence package",
+   "value": "≈ €4bn",
+   "note": "14 Apr"
+  }
+ ],
+ "forYou": "The war affects global prices for grain, cooking oil and energy. A lasting ceasefire could ease some of that pressure; renewed fighting could add to it. This is information, not advice.",
+ "links": [
+  "ukraine-peace-talks-2026",
+  "vladimir-putin-2026",
+  "donald-trump-2026",
+  "russia-nato-eastern-flank",
+  "eu-budget-ukraine-loan"
+ ],
+ "next": "First holiday ceasefire from 24 December; third stage of the prisoner swap before year-end; next Abu Dhabi talks expected after the New Year holidays.",
+ "upcoming": [
+  {
+   "date": "2026-12-24",
+   "label": "24 Dec",
+   "text": "First holiday ceasefire due to begin"
+  },
+  {
+   "date": "2026-12-31",
+   "label": "By 31 Dec",
+   "text": "Third stage of the prisoner swap, about 700 each side, planned before year-end"
+  }
+ ],
+ "events": [
+  {
+   "date": "2019-05-20",
+   "dateLabel": "20 May 2019",
+   "phase": "leadership",
+   "title": "Zelenskyy takes office as Ukraine's sixth president",
+   "summary": "Volodymyr Zelenskyy became Ukraine's sixth president on 20 May 2019, succeeding Petro Poroshenko. He was born on 25 January 1978 in Kryvyi Rih, then part of Soviet Ukraine.",
+   "status": "Confirmed",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy",
+     "primary": true
+    }
+   ],
+   "key": true,
+   "added": "2026-12-22"
+  },
+  {
+   "date": "2022-02-24",
+   "dateLabel": "24 Feb 2022",
+   "phase": "world",
+   "title": "Russia's full-scale invasion; Zelenskyy declares martial law",
+   "summary": "On 24 February 2022, as Russia launched its full-scale invasion, Zelenskyy declared martial law. Under martial law Ukraine has not held new elections, so he remains in office. The war was still going on in December 2026.",
+   "status": "Confirmed",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy",
+     "primary": true
+    }
+   ],
+   "key": true,
+   "link": "ukraine-peace-talks-2026",
+   "added": "2026-12-22"
+  },
+  {
+   "date": "2025-11-28",
+   "dateLabel": "28 Nov 2025",
+   "phase": "law",
+   "title": "Anti-corruption officers search his chief of staff's home; Andriy Yermak later resigns",
+   "summary": "Ukraine's anti-corruption bureau (NABU) and anti-corruption prosecutors (SAPO) searched the home of Andriy Yermak, head of Zelenskyy's office, on 28 November 2025. Yermak said he would cooperate. He then resigned. Euronews links his exit to raids in an inquiry into alleged graft in the energy sector.",
+   "status": "Confirmed · NABU, SAPO (search); Reported (resignation)",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Ukrainska Pravda",
+     "url": "https://www.pravda.com.ua/eng/news/2026/05/11/8034239/",
+     "primary": true
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/01/02/zelenskyy-names-ukraines-military-intelligence-chief-kyrylo-budanov-as-new-top-aide"
+    }
+   ],
+   "added": "2026-12-22"
+  },
+  {
+   "date": "2026-01-02",
+   "dateLabel": "2 Jan 2026",
+   "phase": "leadership",
+   "title": "Zelenskyy makes spy chief Kyrylo Budanov head of his office",
+   "summary": "On 2 January Zelenskyy signed decrees naming Kyrylo Budanov, head of military intelligence, as head of the President's Office, the post Yermak had left. Oleh Ivashchenko took over military intelligence. Zelenskyy said the office needed more focus on security, defence and peace talks.",
+   "status": "Confirmed · presidential decrees",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Ukrainska Pravda",
+     "url": "https://www.pravda.com.ua/eng/news/2026/01/02/8014417",
+     "primary": true
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/01/02/zelenskyy-names-ukraines-military-intelligence-chief-kyrylo-budanov-as-new-top-aide"
+    }
+   ],
+   "key": true,
+   "added": "2026-12-22"
+  },
+  {
+   "date": "2026-04-14",
+   "dateLabel": "14 Apr 2026",
+   "phase": "world",
+   "title": "In Berlin, Zelenskyy and Merz sign a €4 billion defence package",
+   "summary": "At the first German-Ukrainian government talks since 2004, the two countries signed 10 agreements, Zelenskyy said. The defence package, worth about €4 billion, includes Patriot and IRIS-T air defence and joint production of 5,000 mid-range strike drones. Zelenskyy called it the \"biggest agreement of its kind in Europe\" and said: \"We simply don't have enough money.\"",
+   "status": "Confirmed · German and Ukrainian governments",
+   "numbers": [
+    {
+     "k": "Package",
+     "v": "≈ €4bn"
+    },
+    {
+     "k": "Strike drones",
+     "v": "5,000"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/my-europe/2026/04/14/berlin-and-kyiv-seal-sweeping-pact-on-drones-data-and-missiles",
+     "primary": true
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/4/14/ukraine-strikes-drone-production-deal-with-germany"
+    }
+   ],
+   "added": "2026-12-22"
+  },
+  {
+   "date": "2026-05-11",
+   "dateLabel": "11 May 2026",
+   "phase": "law",
+   "title": "His former chief of staff Yermak is named a suspect in a money-laundering case",
+   "summary": "NABU and SAPO notified Andriy Yermak, Zelenskyy's former chief of staff, that he is a suspect in laundering UAH 460 million (about $6 million, per Ukrainska Pravda), linked to a project to build four mansions near Kyiv. These are allegations; no court has ruled. Neither report names Zelenskyy as a suspect.",
+   "status": "Allegation · NABU, SAPO",
+   "numbers": [
+    {
+     "k": "Sum alleged",
+     "v": "UAH 460m"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Ukrainska Pravda",
+     "url": "https://www.pravda.com.ua/eng/news/2026/05/11/8034239/",
+     "primary": true
+    },
+    {
+     "name": "Ukrinform",
+     "url": "https://www.ukrinform.net/rubric-polytics/4122173-nabu-names-yermak-suspect-in-uah-460m-money-laundering-case.html"
+    }
+   ],
+   "key": true,
+   "added": "2026-12-22"
+  },
+  {
+   "date": "2026-07-16",
+   "dateLabel": "16 Jul 2026",
+   "phase": "leadership",
+   "title": "Parliament approves Zelenskyy's pick, Serhii Koretskyi, as prime minister",
+   "summary": "After Prime Minister Yulia Svyrydenko resigned and her cabinet was dismissed, parliament approved Zelenskyy's nominee Serhii Koretskyi, head of the state energy company Naftogaz, as prime minister with 289 votes. He is the fourth head of government under Zelenskyy.",
+   "status": "Confirmed · Cabinet of Ministers, Ukrinform",
+   "numbers": [
+    {
+     "k": "Votes for",
+     "v": "289"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Government of Ukraine",
+     "url": "https://www.kmu.gov.ua/en/news/verkhovna-rada-pryznachyla-serhiia-koretskoho-premier-ministrom-ukrainy",
+     "primary": true
+    },
+    {
+     "name": "Ukrinform",
+     "url": "https://www.ukrinform.net/rubric-polytics/4144865-parliament-appoints-koretskyi-as-ukraines-new-prime-minister.html"
+    }
+   ],
+   "key": true,
+   "added": "2026-12-22"
+  },
+  {
+   "date": "2026-08-03",
+   "dateLabel": "3 Aug 2026",
+   "phase": "world",
+   "title": "Ukraine's ambassador to the US leaves; the post stays empty",
+   "summary": "Zelenskyy's decree removed Olha Stefanishyna as ambassador to the United States on 3 August. She cited personal reasons; anti-corruption agencies had raised allegations about her asset declarations, which she has not been found guilty of. In December the Financial Times reported that several candidates had turned the job down.",
+   "status": "Confirmed · presidential decree; Reported · FT (candidates)",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/93490",
+     "primary": true
+    },
+    {
+     "name": "Meduza",
+     "url": "https://meduza.io/en/news/2026/12/21/zelensky-can-t-find-anyone-willing-to-serve-as-ukraine-s-ambassador-to-the-u-s-amid-strained-relations-with-washington-ft-reports"
+    }
+   ],
+   "added": "2026-12-22"
+  },
+  {
+   "date": "2026-11-29",
+   "dateLabel": "29 Nov 2026",
+   "phase": "world",
+   "title": "Zelenskyy offers a ceasefire on the current front line",
+   "summary": "Zelenskyy said Ukraine was ready to stop fighting along the current front line, calling it a \"very big compromise\". He has said Ukraine will not recognise land Russia has annexed. Russia wants all of the Donbas region.",
+   "status": "Stated · Zelenskyy",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Türkiye Today",
+     "url": "https://www.turkiyetoday.com/world/ukraine-ready-to-freeze-front-line-with-russia-in-major-compromise-zelenskyy-3233460",
+     "primary": true
+    },
+    {
+     "name": "ZeroHedge",
+     "url": "https://www.zerohedge.com/geopolitical/zelensky-offers-his-very-big-compromise-russia-says-it-downed-over-1000-ukrainian"
+    }
+   ],
+   "key": true,
+   "link": "ukraine-peace-talks-2026",
+   "added": "2026-12-22"
+  },
+  {
+   "date": "2026-12-11",
+   "dateLabel": "11 Dec 2026",
+   "phase": "world",
+   "title": "Tense call with Trump, then agreement on holiday truces and a prisoner swap",
+   "summary": "In a call of about 50 minutes, Trump raised his voice and said he doubted Kyiv wanted the war to end, according to Axios and the Financial Times, citing unnamed sources. He urged Zelenskyy to go to Moscow to negotiate. Zelenskyy reportedly replied: \"Come to Ukraine and see for yourself.\" The same day Trump announced holiday ceasefires and a swap of 1,702 prisoners each way, which Zelenskyy welcomed. There is no official readout of the call.",
+   "status": "Reported · Axios, FT (unnamed sources)",
+   "numbers": [
+    {
+     "k": "Call",
+     "v": "≈ 50 min"
+    }
+   ],
+   "sources": [
+    {
+     "name": "NV (citing Axios)",
+     "url": "https://english.nv.ua/russian-war/zelenskyy-trump-talks-tense-call-ceasefire-pow-swap-50667466.html",
+     "primary": true
+    },
+    {
+     "name": "UNITED24 Media (citing FT)",
+     "url": "https://united24media.com/war-in-ukraine/trump-raised-his-voice-at-zelenskyy-told-him-to-go-to-moscow-to-negotiate-with-putin-ft-reports-25180"
+    }
+   ],
+   "key": true,
+   "link": "ukraine-peace-talks-2026",
+   "added": "2026-12-22"
+  },
+  {
+   "date": "2026-12-16",
+   "dateLabel": "15–16 Dec 2026",
+   "phase": "world",
+   "title": "Largest prisoner swap of the war brings home 1,002 Ukrainians",
+   "summary": "In two stages in Belarus on 15 and 16 December, Ukraine and Russia each freed 500 and then 502 prisoners of war, both sides said. A third stage of about 700 each is planned before the end of the year.",
+   "status": "Confirmed · Russian defence ministry, Zelenskyy",
+   "numbers": [
+    {
+     "k": "Freed each side",
+     "v": "1,002"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Meduza",
+     "url": "https://meduza.io/en/news/2026/12/16/russia-and-ukraine-complete-largest-prisoner-exchange-of-the-war",
+     "primary": true
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/15/ukraine-and-russia-swap-500-pows-each-in-large-scale-exchange-zelenskyy-says"
+    }
+   ],
+   "link": "ukraine-peace-talks-2026",
+   "added": "2026-12-22"
+  },
+  {
+   "date": "2026-12-18",
+   "dateLabel": "18 Dec 2026",
+   "phase": "world",
+   "title": "Zelenskyy says next talks in Abu Dhabi will likely come after New Year",
+   "summary": "Zelenskyy said the next round of US-brokered talks with Russia in Abu Dhabi would likely be held after the New Year holidays.",
+   "status": "Stated · Zelenskyy",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "UNITED24 Media",
+     "url": "https://united24media.com/latest-news/ukraine-proposes-new-round-of-peace-talks-in-abu-dhabi-after-winter-holidays-25372",
+     "primary": true
+    },
+    {
+     "name": "A News",
+     "url": "https://www.anews.com.tr/world/2026/12/18/zelenskyy-says-new-round-of-ukraine-peace-talks-in-abu-dhabi-possible-after-new-year"
+    }
+   ],
+   "link": "ukraine-peace-talks-2026",
+   "added": "2026-12-22"
+  },
+  {
+   "date": "2026-12-21",
+   "dateLabel": "21 Dec 2026",
+   "phase": "leadership",
+   "title": "Poll: Zelenskyy leads a hypothetical election, but Zaluzhnyi is more trusted",
+   "summary": "In a Rating Group poll of 1,200 people on 16–17 December, 27.5% would vote for Zelenskyy in a presidential election's first round, down from 31.0% in late November. Former army chief Valerii Zaluzhnyi had 19.6%. 63% said they trust Zaluzhnyi and 60% Zelenskyy.",
+   "status": "Reported · Rating Group poll",
+   "numbers": [
+    {
+     "k": "Zelenskyy, 1st round",
+     "v": "27.5%"
+    },
+    {
+     "k": "Zaluzhnyi",
+     "v": "19.6%"
+    },
+    {
+     "k": "Trust Zelenskyy",
+     "v": "60%"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Interfax-Ukraine",
+     "url": "https://en.interfax.com.ua/news/general/1255545.html",
+     "primary": true
+    },
+    {
+     "name": "IntelliNews",
+     "url": "https://www.intellinews.com/zelenskiys-lead-over-zaluzhnyi-narrows-to-eight-points-in-ukraine-poll/"
+    }
+   ],
+   "added": "2026-12-22"
+  },
+  {
+   "date": "2026-12-21",
+   "dateLabel": "21 Dec 2026",
+   "phase": "world",
+   "title": "Zelenskyy approves new long-range strikes inside Russia and warns of missile attacks before Christmas",
+   "summary": "After meeting defence chiefs, Zelenskyy approved new strikes on targets deep in Russia, saying Ukraine \"has the right to respond\". In his evening address he said intelligence showed Russia preparing new missile strikes, days before the planned Christmas truce, and asked partners for \"much more regular\" air-defence deliveries after a call with NATO chief Mark Rutte.",
+   "status": "Stated · Zelenskyy",
+   "numbers": [],
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/zelensky-approves-new-long-range-strikes-against-russia/",
+     "primary": true
+    },
+    {
+     "name": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/93606"
+    }
+   ],
+   "link": "ukraine-peace-talks-2026",
+   "added": "2026-12-22"
+  }
+ ]
+}

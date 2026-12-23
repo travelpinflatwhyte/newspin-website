@@ -13,13 +13,13 @@
  "dek": "The former army chief started his own party in 2025, came second in October's election and has now replaced Benjamin Netanyahu as prime minister.",
  "seoTitle": "Gadi Eisenkot in 2026: timeline",
  "importance": 3,
- "status": "Prime minister since 10 December; overhaul laws repealed; meets Trump 22 Dec",
+ "status": "Prime minister since 10 December; first meeting with Trump held 22 Dec",
  "tone": "hot",
  "big": "58–50",
  "delta": "Knesset confidence vote, 10 Dec",
  "deltaTone": "neutral",
  "bigLabel": "The Knesset approved Eisenkot's government by 58 votes to 50 on 10 December, and he was sworn in as prime minister the same night (Times of Israel, Axios, Al Jazeera).",
- "updated": "2026-12-18",
+ "updated": "2026-12-23",
  "glance": {
   "what": "Gadi Eisenkot is a former chief of staff of Israel's military. He left Benny Gantz's National Unity party in 2025, launched his own party, Yashar, and came second to Netanyahu's Likud in the October 2026 election. On 10 December the Knesset approved his coalition government, ending Benjamin Netanyahu's time as prime minister.",
   "why": "Israel's prime minister shapes the wars and ceasefires in Gaza and the wider region, relations with the US and Iran, and oil and shipping routes through the Middle East. Eisenkot has said he will carry out Trump's Gaza plan; on 14 December his cabinet approved a state inquiry into the 7 October 2023 attack. By 17 December his coalition had repealed the three main laws of Netanyahu's judicial overhaul.",
@@ -53,14 +53,8 @@
   "israel-coalition-talks-2026",
   "west-asia-oil"
  ],
- "next": "A first meeting with Trump at Mar-a-Lago on 22 December; appointment of the 7 October inquiry; Ra'am's demand to join the coalition; Netanyahu's moves as opposition leader.",
- "upcoming": [
-  {
-   "date": "2026-12-22",
-   "label": "22 Dec",
-   "text": "Eisenkot's first meeting with Trump, at Mar-a-Lago, 4 pm Eastern time (Reuters)"
-  }
- ],
+ "next": "Appointment of the 7 October inquiry; talks with the US on military aid; Ra'am's demand to join the coalition; Netanyahu's moves as opposition leader. JFeed, citing Reuters, says a broader visit to Washington is expected in January.",
+ "upcoming": [],
  "events": [
   {
    "date": "2023-12-01",
@@ -556,6 +550,30 @@
     }
    ],
    "added": "2026-12-18"
+  },
+  {
+   "date": "2026-12-22",
+   "dateLabel": "22 Dec 2026",
+   "phase": "world",
+   "title": "Trump and Eisenkot meet at Mar-a-Lago; Trump says there is 'no immediate plan' for new military action against Iran",
+   "summary": "Prime Minister Gadi Eisenkot met President Trump at Mar-a-Lago in Florida on Tuesday 22 December for more than an hour, their first face-to-face meeting, AP reports. Afterwards Trump said Iran was weak militarily and economically and, per JFeed, \"We have no immediate plan\" for new military action. AP says Netanyahu had urged strikes earlier that day. Trump said they discussed trade, Iran, Hamas and Hezbollah (JFeed). He said he would discuss ending US military aid to Israel and moving to arms sales (AP), and called Saudi Arabia \"very close\" to joining the Abraham Accords (JFeed). AP says Trump wants Israel to scale back its military operations in Syria. Trump called Eisenkot \"a great general, one of the best\" and also praised Netanyahu (Times of Israel). Trump took questions; Eisenkot did not. He called the talks \"a very good meeting\" (JFeed). No agreements were announced. What it means: the new government starts with Trump signalling no new strikes on Iran for now, while US aid to Israel and Israel's operations in Syria and Gaza are open questions.",
+   "status": "Stated · Trump, Eisenkot",
+   "sources": [
+    {
+     "name": "AP via WSAZ/2News",
+     "url": "https://www.2news.com/news/world/trump-says-he-and-israels-eisenkot-have-no-immediate-plan-for-new-military-action-against/article_6a73b134-393e-5197-ab69-468ceb2f0884.html",
+     "primary": true
+    },
+    {
+     "name": "Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog_entry/at-white-house-meeting-trump-praises-eisenkot-and-netanyahu/"
+    },
+    {
+     "name": "JFeed",
+     "url": "https://www.jfeed.com/news-world/trump-no-immediate-iran-plan-after-eisenkot-talks"
+    }
+   ],
+   "added": "2026-12-23"
   }
  ]
 }

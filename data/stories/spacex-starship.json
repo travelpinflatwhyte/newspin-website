@@ -16,32 +16,32 @@
   "dek": "How the world's largest rocket went from losing both stages on its first flight in 2023 to being caught by its launch tower after almost a day in space, and what comes next.",
   "seoTitle": "SpaceX Starship test flights timeline: Flight 1 to 15",
   "importance": 3,
-  "status": "Flight 16 in orbit; booster caught; ship catch planned for 22 Dec",
+  "status": "Flight 16: booster and ship both caught by the tower",
   "tone": "hot",
   "big": "16",
   "delta": "test flights",
-  "bigLabel": "Starship test flights since April 2023, counting Flight 16 on 21 December. Of the first 15, 10 were counted as successes and 5 as failures as of 14 November 2026.",
-  "updated": "2026-12-22",
+  "bigLabel": "Starship test flights since April 2023, counting Flight 16, whose booster (21 Dec) and ship (22 Dec) were both caught by the tower. Of the first 15, 10 were counted as successes and 5 as failures as of 14 November 2026.",
+  "updated": "2026-12-23",
   "glance": {
-    "what": "Starship is SpaceX's giant two-stage rocket: a Super Heavy booster and the Starship spacecraft on top, both meant to be reused. On Flight 15 the spacecraft was caught by the arms of its launch tower in Texas after about 22.5 hours in space. On Flight 16, on 21 December, the tower caught the booster minutes after launch, and the ship reached orbit and released 24 Starlink satellites.",
+    "what": "Starship is SpaceX's giant two-stage rocket: a Super Heavy booster and the Starship spacecraft on top, both meant to be reused. On Flight 15 the spacecraft was caught by the arms of its launch tower in Texas. On Flight 16 the tower caught the booster minutes after launch on 21 December and, after more than 22 hours in orbit, caught the ship on 22 December: the first time both stages of one rocket were recovered.",
     "why": "Reusing both stages, like an aircraft, could make launches much cheaper. Starship is central to SpaceX's next-generation Starlink satellites and to NASA's plan to land astronauts on the Moon.",
     "next": "SpaceX plans to try to catch Flight 16's ship at the tower about 22.5 hours after launch, on 22 December US time, if its systems are healthy. The booster for Flight 17, the first planned Florida launch, reached Kennedy Space Center on 12 December; Musk said on 7 December that launch will be in January 2027. Mexico has asked the US for a joint working group on launches; its environment agency is weighing sanctions over suspected debris, which SpaceX says is not clearly its own. NASA's Moon plans need a demonstration of refuelling in orbit, planned for 2027."
   },
   "keyNumbers": [
     {
       "label": "Test flights",
-      "value": "15",
+      "value": "16",
       "note": "since April 2023"
     },
     {
-      "label": "Booster catches",
-      "value": "3",
-      "note": "Flights 5, 7 and 8"
+      "label": "Double catches",
+      "value": "1",
+      "note": "Flight 16, 21–22 Dec"
     },
     {
       "label": "Ship catches",
-      "value": "1",
-      "note": "Flight 15, 14 Nov 2026"
+      "value": "2",
+      "note": "Flights 15 and 16"
     },
     {
       "label": "Starlink V3 launched",
@@ -106,14 +106,8 @@
     }
   ],
   "forYou": "Starship is how SpaceX plans to launch its next-generation Starlink internet satellites, which are bigger and faster than today's. If both stages can be caught and flown again quickly, the cost of getting things into space could fall sharply, which affects everything from satellite internet to Moon missions.",
-  "upcoming": [
-    {
-      "date": "2026-12-22",
-      "label": "22 Dec",
-      "text": "Attempt to catch the Flight 16 ship at the tower, about 2:45 pm Eastern (about 1:15 am IST on 23 Dec), if its systems check out"
-    }
-  ],
-  "next": "The attempt to catch Flight 16’s ship at the tower on 22 December, about 2:45 pm Eastern, if its systems check out. Flight 17, the first planned Florida launch, which Musk says is in January 2027.",
+  "upcoming": [],
+  "next": "Flight 17, the first planned Florida launch, which Musk says is in January 2027.",
   "links": [
     "xai-grok-2026",
     "us-flights-ground-stop"
@@ -774,6 +768,46 @@
       "differs": "Teslarati says the release of the 24 satellites was 'underway'; StockAnalysis and Starlust say all 24 were released.",
       "key": true,
       "added": "2026-12-22"
+    },
+    {
+      "date": "2026-12-22",
+      "dateLabel": "22 Dec 2026",
+      "phase": "tech",
+      "title": "The tower catches Flight 16's ship, a day after its booster: the first time both stages of one Starship are recovered",
+      "summary": "Ship 43 returned from orbit and was caught by the arms of the Starbase launch tower at about 2:45 pm Eastern on 22 December (about 1:15 am IST on 23 December), Gizmodo and Teslarati report. Teslarati's timeline puts the catch at 2:46 pm and the deorbit burn at 1:49 pm. The ship had circled Earth for more than 22 hours (Gizmodo). The tower had caught Booster 23 about half an hour after launch on 21 December, so both stages of the same rocket were recovered, which both outlets describe as a first. Gizmodo reports that one of the booster's three centre engines failed to relight during its landing burn, and the flight computer used a replacement engine. Neither report describes a problem with the ship. What it means: fully reusing both stages, like an aircraft, is SpaceX's route to much cheaper launches; this shows it can be done, though not yet routinely.",
+      "status": "Confirmed · SpaceX",
+      "key": true,
+      "numbers": [
+        {
+          "k": "Ship catch",
+          "v": "≈ 2:45 pm ET, 22 Dec"
+        },
+        {
+          "k": "Time in orbit",
+          "v": "more than 22 hours (Gizmodo)"
+        },
+        {
+          "k": "Ship",
+          "v": "Ship 43"
+        },
+        {
+          "k": "Booster",
+          "v": "B23, caught 21 Dec"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Teslarati",
+          "url": "https://www.teslarati.com/spacex-completes-first-ever-double-catch-starship-booster-16/",
+          "primary": true
+        },
+        {
+          "name": "Gizmodo",
+          "url": "https://gizmodo.com/watch-live-as-spacex-tries-to-complete-the-first-double-starship-catch-today-2000855204"
+        }
+      ],
+      "differs": "Gizmodo gives the catch time as 2:45 pm ET; Teslarati's timeline gives 2:46 pm.",
+      "added": "2026-12-23"
     }
   ]
 }

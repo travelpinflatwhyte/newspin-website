@@ -17,12 +17,12 @@
  "dek": "A report that Nvidia's founder was targeted by Chinese intelligence led to his resignation, a share slide, regulator inquiries and, 11 days later, his return.",
  "seoTitle": "Jensen Huang reinstated as Nvidia CEO: timeline",
  "importance": 4,
- "status": "Congress passes AI chip export curbs; bill awaits Trump’s signature",
+ "status": "S&P cuts Nvidia's rating; chip export bill awaits Trump’s signature",
  "tone": "hot",
  "big": "≈ +12%",
  "delta": "▲ Nvidia shares, 17 Dec",
  "bigLabel": "Nvidia's rise on 17 Dec after Lutnick's Senate hearing, adding about $350 billion in market value (NBC News)",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "glance": {
   "what": "Jensen Huang is back as Nvidia's chief executive, but Congress, the SEC and shareholders are pressing questions over how Nvidia chips reached China through Megaspeed. On 17 December Commerce Secretary Howard Lutnick told the Senate Banking Committee he expects a former Megaspeed executive to be indicted soon; the attorney general said he had not cleared that remark. Nvidia shares rose about 12% that day. On 20 December the Senate passed a package of AI chip export curbs without objection. On 21 December the House passed it 331–0, sending it to President Trump, and Huang apologised again to staff in an email.",
   "why": "Nvidia makes the chips behind most of the world's AI and is one of the most valuable companies on earth. The board says senior US officials told it Huang's return poses no national security risk, but it has not named them, and several investigations are still open.",
@@ -2152,10 +2152,41 @@
     }
    ],
    "added": "2026-12-22"
+  },
+  {
+   "date": "2026-12-22",
+   "dateLabel": "22 Dec 2026",
+   "phase": "market",
+   "title": "S&P Global cuts Nvidia's credit rating by one notch, citing governance; shares fall about 4%",
+   "summary": "S&P Global Ratings lowered Nvidia's credit rating by one notch to AA− on Tuesday 22 December, AFP reports (via the South China Morning Post). The agency pointed to \"deficiencies in executive oversight, management accountability and risk management\" raised by the scandal around Jensen Huang. AFP says S&P is the first major ratings agency to downgrade Nvidia; it had put the company on watch for a downgrade in late November. The same day Nvidia shares fell 3.95% (Yahoo Finance market data), as chip stocks dropped after Congress passed tighter curbs on AI chip sales to China. The reports read give no response from Nvidia. What it means: a credit rating measures how safe a company's debt is; AA− is still very high, but the cut signals concern about how Nvidia is run.",
+   "status": "Confirmed · S&P Global (via AFP)",
+   "numbers": [
+    {
+     "k": "New rating",
+     "v": "AA−"
+    },
+    {
+     "k": "Nvidia shares, 22 Dec",
+     "v": "−3.95%"
+    }
+   ],
+   "sources": [
+    {
+     "name": "AFP via South China Morning Post",
+     "url": "https://scmp.com/news/world/united-states-canada/article/3379046/sp-downgrades-nvidia-credit-rating-over-jensen-huang-scandal",
+     "primary": true
+    },
+    {
+     "name": "AP via Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html",
+     "primary": true
+    }
+   ],
+   "added": "2026-12-23"
   }
  ],
- "heroTitle": "Congress passes AI chip export curbs 331–0; the bill now goes to Trump",
- "heroDek": "The House passed the package on 21 December, a day after the Senate. It tightens control of AI chip sales to China and requires tracking of exported chips. The White House has not said whether Trump will sign.",
- "heroAsOf": "2026-12-22",
+ "heroTitle": "S&P cuts Nvidia's credit rating over governance as chip export bill awaits Trump",
+ "heroDek": "S&P Global lowered Nvidia one notch to AA− on 22 December, citing oversight and risk management. Nvidia shares fell about 4% as chip stocks dropped after Congress passed China export curbs.",
+ "heroAsOf": "2026-12-23",
  "deltaTone": "neutral"
 }

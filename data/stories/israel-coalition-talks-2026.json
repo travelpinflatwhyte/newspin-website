@@ -13,13 +13,13 @@
   "dek": "Netanyahu's bloc lost its majority in October. On 6 December Gadi Eisenkot said he had formed a minority government; it still needs a Knesset vote.",
   "seoTitle": "Israel coalition talks 2026: Eisenkot vs Netanyahu",
   "importance": 3,
-  "status": "Eisenkot's coalition repeals the main overhaul laws; Trump meeting set for 22 Dec",
+  "status": "Eisenkot's coalition repeals the main overhaul laws; first Trump meeting held 22 Dec",
   "tone": "hot",
   "big": "58–50",
   "delta": "confidence vote, 10 Dec",
   "deltaTone": "neutral",
   "bigLabel": "Knesset vote approving Gadi Eisenkot's government on 10 December, with 11 abstentions (Al Jazeera, GV Wire). A simple majority was needed.",
-  "updated": "2026-12-18",
+  "updated": "2026-12-23",
   "glance": {
     "what": "Gadi Eisenkot has been prime minister since 10 December. His cabinet approved a state inquiry into 7 October on 14 December, and by 17 December the Knesset had repealed the three main laws of Netanyahu's judicial overhaul. The government took office with the votes of Ra'am, an Arab party that is not in the coalition; Ra'am's leader now says its support is conditional and that it wants to join. Netanyahu leads the opposition.",
     "why": "Israel and the US attacked Iran on 28 February (AP), starting the war that has disrupted oil shipping and pushed up fuel prices worldwide. A new prime minister after Netanyahu's long time in office could shift Israel's approach to Iran, Gaza and the US.",
@@ -49,14 +49,8 @@
     }
   ],
   "forYou": "Who governs Israel affects the course of the war with Iran, and so oil prices, fuel costs and flights over West Asia, including for Indian travellers and workers in the Gulf.",
-  "upcoming": [
-    {
-      "date": "2026-12-22",
-      "label": "22 Dec",
-      "text": "Eisenkot's first meeting with Trump, at Mar-a-Lago, 4 pm Eastern time (Reuters)"
-    }
-  ],
-  "next": "Eisenkot's first meeting with Trump at Mar-a-Lago on 22 December; appointment of the 7 October inquiry's members; whether Ra'am gets a formal coalition role.",
+  "upcoming": [],
+  "next": "Appointment of the 7 October inquiry's members; whether Ra'am gets a formal coalition role; the 2027 budget.",
   "links": [
     "west-asia-oil",
     "gadi-eisenkot-2026"
@@ -831,6 +825,30 @@
         }
       ],
       "added": "2026-12-18"
+    },
+    {
+      "date": "2026-12-22",
+      "dateLabel": "22 Dec 2026",
+      "phase": "world",
+      "title": "Trump and Eisenkot meet at Mar-a-Lago; Trump says there is 'no immediate plan' for new military action against Iran",
+      "summary": "Prime Minister Gadi Eisenkot met President Trump at Mar-a-Lago in Florida on Tuesday 22 December for more than an hour, their first face-to-face meeting, AP reports. Afterwards Trump said Iran was weak militarily and economically and, per JFeed, \"We have no immediate plan\" for new military action. AP says Netanyahu had urged strikes earlier that day. Trump said they discussed trade, Iran, Hamas and Hezbollah (JFeed). He said he would discuss ending US military aid to Israel and moving to arms sales (AP), and called Saudi Arabia \"very close\" to joining the Abraham Accords (JFeed). AP says Trump wants Israel to scale back its military operations in Syria. Trump called Eisenkot \"a great general, one of the best\" and also praised Netanyahu (Times of Israel). Trump took questions; Eisenkot did not. He called the talks \"a very good meeting\" (JFeed). No agreements were announced. What it means: the new government starts with Trump signalling no new strikes on Iran for now, while US aid to Israel and Israel's operations in Syria and Gaza are open questions.",
+      "status": "Stated · Trump, Eisenkot",
+      "sources": [
+        {
+          "name": "AP via WSAZ/2News",
+          "url": "https://www.2news.com/news/world/trump-says-he-and-israels-eisenkot-have-no-immediate-plan-for-new-military-action-against/article_6a73b134-393e-5197-ab69-468ceb2f0884.html",
+          "primary": true
+        },
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/at-white-house-meeting-trump-praises-eisenkot-and-netanyahu/"
+        },
+        {
+          "name": "JFeed",
+          "url": "https://www.jfeed.com/news-world/trump-no-immediate-iran-plan-after-eisenkot-talks"
+        }
+      ],
+      "added": "2026-12-23"
     }
   ]
 }

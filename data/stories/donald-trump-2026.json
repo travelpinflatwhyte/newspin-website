@@ -20,7 +20,7 @@
  "delta": "unchanged since late Oct",
  "deltaTone": "neutral",
  "bigLabel": "Share of US adults who approve of Trump's performance in the Reuters/Ipsos poll completed 7 December 2026, the same as in its four previous polls",
- "updated": "2026-12-19",
+ "updated": "2026-12-23",
  "glance": {
   "what": "Donald Trump has been US President since January 2025, his second term after serving from 2017 to 2021. In 2026 he ordered the raid that captured Venezuela's Nicolás Maduro, launched strikes on Iran with Israel, lost a Supreme Court case on his emergency tariffs, hosted the G20 at his Doral resort, and saw Congress override his veto of an Epstein files bill.",
   "why": "His decisions on tariffs, the Iran war and oil, and pressure on Cuba affect prices, trade and security around the world, including India's exports and fuel costs.",
@@ -59,13 +59,8 @@
   "india-us-trade-deal",
   "us-midterms-2026"
  ],
- "next": "Meeting with Israel's Prime Minister Eisenkot (22 Dec); Russia–Ukraine Christmas ceasefire he announced (24–26 Dec); US–China trade truce ends unless extended (10 Jan 2027).",
+ "next": "Russia–Ukraine Christmas ceasefire he announced (24–26 Dec); his decision on the AI chip export bill passed by Congress; US–China trade truce ends unless extended (10 Jan 2027).",
  "upcoming": [
-  {
-   "date": "2026-12-22",
-   "label": "22 Dec",
-   "text": "Meets Israel's Prime Minister Gadi Eisenkot at Mar-a-Lago"
-  },
   {
    "date": "2026-12-24",
    "label": "24–26 Dec",
@@ -553,6 +548,30 @@
    "link": "epstein-files-law-2026",
    "key": true,
    "added": "2026-12-19"
+  },
+  {
+   "date": "2026-12-22",
+   "dateLabel": "22 Dec 2026",
+   "phase": "law",
+   "title": "Trump and Eisenkot meet at Mar-a-Lago; Trump says there is 'no immediate plan' for new military action against Iran",
+   "summary": "Prime Minister Gadi Eisenkot met President Trump at Mar-a-Lago in Florida on Tuesday 22 December for more than an hour, their first face-to-face meeting, AP reports. Afterwards Trump said Iran was weak militarily and economically and, per JFeed, \"We have no immediate plan\" for new military action. AP says Netanyahu had urged strikes earlier that day. Trump said they discussed trade, Iran, Hamas and Hezbollah (JFeed). He said he would discuss ending US military aid to Israel and moving to arms sales (AP), and called Saudi Arabia \"very close\" to joining the Abraham Accords (JFeed). AP says Trump wants Israel to scale back its military operations in Syria. Trump called Eisenkot \"a great general, one of the best\" and also praised Netanyahu (Times of Israel). Trump took questions; Eisenkot did not. He called the talks \"a very good meeting\" (JFeed). No agreements were announced. What it means: the new government starts with Trump signalling no new strikes on Iran for now, while US aid to Israel and Israel's operations in Syria and Gaza are open questions.",
+   "status": "Stated · Trump, Eisenkot",
+   "sources": [
+    {
+     "name": "AP via WSAZ/2News",
+     "url": "https://www.2news.com/news/world/trump-says-he-and-israels-eisenkot-have-no-immediate-plan-for-new-military-action-against/article_6a73b134-393e-5197-ab69-468ceb2f0884.html",
+     "primary": true
+    },
+    {
+     "name": "Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog_entry/at-white-house-meeting-trump-praises-eisenkot-and-netanyahu/"
+    },
+    {
+     "name": "JFeed",
+     "url": "https://www.jfeed.com/news-world/trump-no-immediate-iran-plan-after-eisenkot-talks"
+    }
+   ],
+   "added": "2026-12-23"
   }
  ]
 }

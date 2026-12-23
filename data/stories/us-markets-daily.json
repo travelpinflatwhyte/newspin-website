@@ -10,53 +10,53 @@
   "dek": "How the S&P 500, Dow and Nasdaq opened and closed each trading day, the gap at the open, and the reasons reporters gave. Dates are US dates; the close comes at 2:30 am IST.",
   "seoTitle": "S&P 500, Dow and Nasdaq today: open, close and gap, day by day",
   "importance": 4,
-  "status": "S&P 500 up 0.7% for a fourth day; 10-year yield back above 5%",
+  "status": "S&P 500 down 0.4% as chip stocks fall; Nasdaq −1.1%",
   "tone": "live",
-  "big": "7,349.16",
-  "delta": "▲ 0.7%",
-  "bigLabel": "S&P 500 close on Monday 21 Dec (US time), up 47.83 points (AP, Eurasia Business News)",
-  "updated": "2026-12-22",
+  "big": "7,318.07",
+  "delta": "▼ 0.4%",
+  "bigLabel": "S&P 500 close on Tuesday 22 Dec (US time), down 31.09 points (AP)",
+  "updated": "2026-12-23",
   "market": {
     "index": "S&P 500",
     "second": "Dow and Nasdaq",
     "tz": "US time; closes 2:30 am IST"
   },
   "glance": {
-    "what": "On Monday 21 December the S&P 500 rose 0.66% to 7,349.16, the Dow 0.45% to 49,799.83 and the Nasdaq 0.52% to 25,017.28, a fourth day of gains. Anthropic fell 4.2% on its first day in the Nasdaq-100 and General Motors, also added to the index, rose 7.4%. The 10-year Treasury yield went back above 5%.",
-    "why": "Shares have recovered from worry over the Nvidia investigations, but rising bond yields and oil near $90 are a weight. Big US moves often set the tone for Indian markets the next trading day.",
+    "what": "On Tuesday 22 December the S&P 500 fell 0.4% to 7,318.07, ending a four-day run of gains. The Dow was almost flat at 49,781.23 and the Nasdaq fell 1.1% to 24,745.98. Chipmakers led the fall after Congress passed curbs on AI chip sales to China; Nvidia fell about 4%. Consumer confidence fell more than expected.",
+    "why": "Chip companies are among the biggest in the US market, so their moves sway the indexes. Big US moves often set the tone for Indian markets the next trading day.",
     "next": "Christmas week: a shortened week of trading in the US."
   },
   "keyNumbers": [
     {
-      "label": "S&P 500, 21 Dec",
-      "value": "7,349.16",
-      "note": "+0.66%",
+      "label": "S&P 500, 22 Dec",
+      "value": "7,318.07",
+      "note": "−0.4%",
       "hot": true
     },
     {
       "label": "Dow",
-      "value": "49,799.83",
-      "note": "+0.45%"
+      "value": "49,781.23",
+      "note": "<0.1% lower"
     },
     {
       "label": "Nasdaq",
-      "value": "25,017.28",
-      "note": "+0.52%"
+      "value": "24,745.98",
+      "note": "−1.1%"
     },
     {
       "label": "10-year yield",
       "value": "≈ 5.01%",
-      "note": "AP"
+      "note": "TheStreet"
     },
     {
-      "label": "Anthropic",
-      "value": "−4.2%",
-      "note": "first day in the Nasdaq-100"
+      "label": "Consumer confidence",
+      "value": "92.2",
+      "note": "December, down 10.2 points"
     }
   ],
   "forYou": "Indian IT companies earn much of their money in the US, and foreign investors move money between the two markets, so a sharp Wall Street fall often shows up in Indian shares the next morning. This is information, not investment advice.",
   "upcoming": [],
-  "next": "Next session: Tuesday 22 December.",
+  "next": "Next session: Wednesday 23 December.",
   "links": [
     "india-markets-daily",
     "nvidia-huang-investigation",
@@ -1620,6 +1620,57 @@
       ],
       "differs": "The 10-year yield is given as 5.01% (AP) and 5.02% (Treasury data via Eurasia Business News). Eurasia Business News says Anthropic fell 'nearly 10%', which matches its early-trading low; AP gives a 4.2% fall at the close.",
       "added": "2026-12-22"
+    },
+    {
+      "date": "2026-12-22",
+      "dateLabel": "22 Dec 2026",
+      "phase": "market",
+      "title": "S&P 500 falls 0.4%, ending a four-day run, as chip stocks drop after Congress passes China export curbs",
+      "summary": "The S&P 500 fell 31.09 points, or 0.4%, to 7,318.07 on Tuesday, its first loss in five days, AP reported. The Dow slipped 18.60 points to 49,781.23 and the Nasdaq composite fell 271.30 points (1.1%) to 24,745.98. AP said chip stocks \"sank after Congress approved a bill designed to keep the most advanced U.S. chips out of China\"; the House passed it 331–0 on Monday and it now goes to President Trump. The Philadelphia semiconductor index was down 5.8% at midday, TheStreet reported, and Nvidia ended down 3.95% per Yahoo Finance's market data. Most S&P 500 stocks rose: eight of 11 sectors were higher at midday (TheStreet). US oil rose about 3% to around $84 a barrel after more tanker attacks near the Strait of Hormuz, and the 10-year Treasury yield was little changed at 5.01% (TheStreet). The Conference Board's consumer confidence index fell 10.2 points to 92.2 in December, below the 101.5 economists expected (TheStreet). No report read gave the S&P 500's opening level. What it means: losses were concentrated in chip companies, which are a large part of the index, while the rest of the market held up. Indian markets trade next on Wednesday 23 December.",
+      "status": "Market data · AP, TheStreet",
+      "numbers": [
+        {
+          "k": "S&P 500",
+          "v": "7,318.07 (−31.09, −0.4%)"
+        },
+        {
+          "k": "Dow",
+          "v": "49,781.23 (−18.60, <0.1%)"
+        },
+        {
+          "k": "Nasdaq",
+          "v": "24,745.98 (−271.30, −1.1%)"
+        },
+        {
+          "k": "10-year yield",
+          "v": "≈ 5.01%"
+        },
+        {
+          "k": "Consumer confidence (Dec)",
+          "v": "92.2 (−10.2)"
+        },
+        {
+          "k": "Nvidia",
+          "v": "−3.95%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AP via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html",
+          "primary": true
+        },
+        {
+          "name": "TheStreet Pro (live updates)",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-22"
+        },
+        {
+          "name": "Alain Guillot market recap",
+          "url": "https://alainguillot.com/stock-market-recap-u-s-and-canada-december-22-2026"
+        }
+      ],
+      "differs": "For the chip-stock index, TheStreet gives a 5.8% fall at midday; another market site's headline gives 4.57% at the close. Neither is a closing figure confirmed by a second report.",
+      "added": "2026-12-23"
     }
   ]
 }

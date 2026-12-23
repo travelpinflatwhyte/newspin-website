@@ -12,17 +12,17 @@
   "dek": "Pedro Sánchez called an early election after parliament rejected his housing plans. Polls put the conservative PP ahead, with the far-right Vox third.",
   "seoTitle": "Spain snap election 2026: timeline",
   "importance": 3,
-  "status": "PP and Vox agree on running parliament; government pact aimed for 30 Dec",
+  "status": "Parliament opens with a PP Speaker; PP–Vox government deal still pending",
   "tone": "hot",
   "big": "184",
   "delta": "PP + Vox seats",
   "deltaTone": "neutral",
   "bigLabel": "Seats for the PP (132) and Vox (52) together after votes from abroad were added, per the provisional count reported by El Español on 4 December. 176 of 350 is a majority. Election-night figures from Reuters (99% counted) gave 187 (PP 135). The count is official only after provincial boards finish by 7 December.",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "glance": {
     "what": "Spain voted on 29 November in a general election called early by Socialist (PSOE) prime minister Pedro Sánchez, after parliament rejected his government's bills to protect renters from eviction. The conservative People's Party (PP), led by Alberto Núñez Feijóo, came first, and together with the far-right Vox it holds a majority of seats in the provisional count. Sánchez is caretaker prime minister, and on 14 December he and Feijóo set up teams to hand over power. On 15 December a court sentenced Jorge Fernández Díaz, a PP interior minister under Rajoy, to 12 years and 3 months over an illegal police operation; he will appeal.",
     "why": "Spain is the European Union's fourth-largest economy. Some polls project that the PP and Vox together could win a majority, which could bring Vox into national government talks for the first time. Housing costs, corruption cases around the Socialists, and migration are the main campaign issues.",
-    "next": "The new parliament meets on 23 December; the PP will chair both houses under its 21 December deal with Vox. The PP now aims to close a government pact with Vox by 30 December, and PP sources expect the vote on a prime minister in the week of 11 to 15 January. A candidate needs 176 votes in the first investiture vote, or more yes than no votes 48 hours later."
+    "next": "The Speaker will inform King Felipe VI, who then consults party leaders on a candidate for prime minister. The PP aims to close a government pact with Vox by 30 December, and PP sources expect the investiture vote in the week of 11 to 15 January. A candidate needs 176 votes in the first vote, or more yes than no votes 48 hours later."
   },
   "keyNumbers": [
     {
@@ -45,17 +45,12 @@
   "forYou": "Nothing changes for travellers or Spanish residents on election day itself. Policies on housing and migration, the main campaign issues, would change only after a new government is formed and passes new laws.",
   "upcoming": [
     {
-      "date": "2026-12-23",
-      "label": "23 Dec",
-      "text": "New parliament meets and votes on the boards that run each house"
-    },
-    {
       "date": "2026-12-30",
       "label": "30 Dec",
       "text": "PP's new target for a government pact with Vox (elDiario.es)"
     }
   ],
-  "next": "The first sitting on 23 December; a PP–Vox government pact, now aimed for 30 December; an investiture vote, which PP sources expect on 11–15 January.",
+  "next": "The King's consultations with party leaders; a PP–Vox government pact, aimed for 30 December; an investiture vote, which PP sources expect on 11–15 January.",
   "links": [],
   "events": [
     {
@@ -689,6 +684,45 @@
       ],
       "differs": "elDiario.es says Vox will get one vice-presidency and one secretary post on the Congress board; Moncloa.com says the posts are still to be decided.",
       "added": "2026-12-22"
+    },
+    {
+      "date": "2026-12-23",
+      "dateLabel": "23 Dec 2026",
+      "phase": "world",
+      "title": "New parliament opens; the PP's Cayetana Álvarez de Toledo is elected Speaker with Vox votes",
+      "summary": "Spain's new parliament held its first sitting on 23 December. Cayetana Álvarez de Toledo of the People's Party (PP) was elected president (Speaker) of the Congress with 186 votes, from the PP, Vox and UPN, Público and Libertad Digital reported. The Socialist candidate, outgoing Speaker Francina Armengol, got 157 votes and seven deputies voted blank. Libertad Digital reported that Vox's Pepa Millán won the first vice-presidency of the Congress board and that the Catalan party ERC won one of its four secretary posts. The new Speaker will tell King Felipe VI how the chamber is made up so he can begin talks with party leaders on who should try to form a government. The investiture debate has no date yet, and Telecinco noted that the PP and Vox still have no agreement on a government. What it means: the PP and Vox now run parliament, but Alberto Núñez Feijóo still needs a majority vote to become prime minister.",
+      "status": "Confirmed · Congress vote",
+      "numbers": [
+        {
+          "k": "Álvarez de Toledo",
+          "v": "186 votes"
+        },
+        {
+          "k": "Armengol (PSOE)",
+          "v": "157 votes"
+        },
+        {
+          "k": "Blank",
+          "v": "7"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Público",
+          "url": "https://www.publico.es/politica/congreso/constitucion-cortes-generales-directo.html",
+          "primary": true
+        },
+        {
+          "name": "Libertad Digital",
+          "url": "https://www.libertaddigital.com/espana/politica/2026-12-23/constitucion-cortes-en-directo-7508649/"
+        },
+        {
+          "name": "Telecinco",
+          "url": "https://www.telecinco.es/noticias/espana/20261223/ultima-hora-constitucion-congreso-senado-xvi-legislatura_18_021038121.html"
+        }
+      ],
+      "key": true,
+      "added": "2026-12-23"
     }
   ]
 }

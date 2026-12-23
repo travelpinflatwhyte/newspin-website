@@ -13,12 +13,12 @@
   "dek": "How the US–Iran conflict disrupted the world’s most important oil route, and why it matters so much to India.",
   "seoTitle": "Strait of Hormuz crisis 2026: oil and India",
   "importance": 4,
-  "status": "Attacks on tankers and Saudi sites continue; Brent settles at $90.61",
+  "status": "Oil falls after Trump says no immediate plan for new action against Iran",
   "tone": "live",
-  "big": "$90.61",
-  "delta": "▲ 0.7%",
-  "bigLabel": "Brent crude, 21 Dec settle (Reuters)",
-  "updated": "2026-12-22",
+  "big": "$91.48",
+  "delta": "▼ 2.6%",
+  "bigLabel": "Brent crude at 08:53 GMT on 23 Dec (Reuters), after rising more than 3% on 22 Dec",
+  "updated": "2026-12-23",
   "glance": {
     "what": "Brent crude settled at about $90 a barrel on 18 December, up about 6.2% for the week, after a run of reported attacks on tankers in and near the Strait of Hormuz. Iran's navy said two more tankers hit mines and caught fire on 18 December (not independently verified), and Iran's strait authority told ships that crossed without its approval to take 'remedial action' by 31 December. Oil had touched a four-month low of $82.61 on 15 December. On 20–21 December the UK maritime agency UKMTO said a bulk carrier and a tanker were hit by projectiles in the strait and caught fire. On 20 December an attack on Saudi Arabia's Jazan port killed one worker; the Saudi-led coalition blamed the Houthis.",
     "why": "India imports most of its crude oil, and a large share of its oil, LNG and almost all its LPG has passed through Hormuz. The government says it absorbed ₹43 of a needed ₹50-a-litre diesel increase.",
@@ -26,9 +26,9 @@
   },
   "keyNumbers": [
     {
-      "label": "Brent, 18 Dec",
-      "value": "$90.01",
-      "note": "settlement, +6.2% on the week (Reuters)",
+      "label": "Brent, 23 Dec",
+      "value": "$91.48",
+      "note": "−2.6% at 08:53 GMT (Reuters)",
       "hot": true
     },
     {
@@ -2251,7 +2251,50 @@
         }
       ],
       "added": "2026-12-22"
+    },
+    {
+      "date": "2026-12-23",
+      "dateLabel": "23 Dec 2026",
+      "phase": "market",
+      "title": "Oil falls after Trump says the US has no immediate plan for new action against Iran",
+      "summary": "Oil prices fell on Wednesday 23 December after US President Donald Trump said on Tuesday, after talks with visiting Israeli Prime Minister Gadi Eisenkot, that the US had no \"immediate plan\" for new action against Iran, Reuters reported. Brent crude was down $2.42 (2.6%) at $91.48 a barrel at 08:53 GMT, and US crude (WTI) was down 2.3% at $82.41. Both had risen more than 3% on Tuesday to near three-week closing highs, after the Houthis claimed attacks on Saudi energy sites and Iran's Revolutionary Guards said explosives hit four tankers in the Strait of Hormuz. Reuters said at least four tankers were hit this week off the UAE and Iraq. Later in the day Brent was around $90.6–90.8, per Kotak Neo and HDFC Sky. What it means: a lower oil price eases India's fuel import bill, and Indian shares recovered on the news.",
+      "status": "Market data · Reuters",
+      "numbers": [
+        {
+          "k": "Brent, 08:53 GMT",
+          "v": "$91.48 (−2.6%)"
+        },
+        {
+          "k": "WTI, 08:53 GMT",
+          "v": "$82.41 (−2.3%)"
+        },
+        {
+          "k": "Tuesday's rise",
+          "v": "more than 3%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters via AOL",
+          "url": "https://www.aol.com/articles/oil-prices-fall-slightly-trump-015358000.html",
+          "primary": true
+        },
+        {
+          "name": "Reuters via Business Standard",
+          "url": "https://www.business-standard.com/markets/commodities/oil-prices-fall-slightly-after-trump-says-no-immediate-plan-to-attack-iran-126122300083_1.html"
+        },
+        {
+          "name": "Grafa",
+          "url": "https://grafa.com/en/news/united-states/oil-prices-fall-trump-iran-strikes-brent-wti"
+        },
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/closing-bell-23-december-2026-sensex-snaps-two-day-losing-streak-gains-134-points-nifty-above-25500/"
+        }
+      ],
+      "differs": "Reuters quotes Trump as saying there was no \"immediate plan\"; Grafa quotes him as saying \"We're not looking for anything immediate.\"",
+      "added": "2026-12-23"
     }
   ],
-  "deltaTone": "bad"
+  "deltaTone": "neutral"
 }

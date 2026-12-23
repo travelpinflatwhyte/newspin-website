@@ -9,43 +9,43 @@
   "dek": "How the Nifty 50 and Sensex opened and closed each trading day, the overnight gap, and the reasons reporters gave.",
   "seoTitle": "Sensex and Nifty today: open, close and gap, day by day",
   "importance": 4,
-  "status": "Nifty falls for a second day as oil stays above $90",
+  "status": "Nifty ends a two-day fall as oil eases; IT shares lag",
   "tone": "live",
-  "big": "25,465.20",
-  "delta": "▼ 97.35 (0.38%)",
-  "bigLabel": "Nifty 50 close on 22 Dec",
-  "updated": "2026-12-22",
+  "big": "25,526.00",
+  "delta": "▲ 60.80 (0.24%)",
+  "bigLabel": "Nifty 50 close on 23 Dec",
+  "updated": "2026-12-23",
   "market": {
     "index": "Nifty 50",
     "second": "Sensex",
     "tz": "IST, closes 3:30 pm"
   },
   "glance": {
-    "what": "The Nifty 50 closed at 25,465.20 on 22 December, down 97.35 points (0.38%). The Sensex fell 446.26 points to 82,831.56.",
-    "why": "Reports cited selling across most sectors, Brent crude above $90 a barrel, worries about global interest rates and profit-taking after November's rally. Drug makers were the main sector to rise.",
-    "next": "Next session: Wednesday 23 December. Watch foreign investor flows, oil prices and the dollar."
+    "what": "The Nifty 50 closed at 25,526 on 23 December, up 60.80 points (0.24%). The Sensex rose 133.77 points to 82,965.33. Both had been lower in the morning.",
+    "why": "Reports said oil prices fell after President Trump said the US had no immediate plan for new action against Iran. Banks, car makers and consumer-goods shares led the recovery; technology shares fell about 1.3%.",
+    "next": "Next session: Thursday 24 December. Markets are shut on Friday 25 December for Christmas. Watch oil prices, foreign investor flows and the dollar."
   },
   "keyNumbers": [
     {
-      "label": "Nifty 50, 22 Dec",
-      "value": "25,465.20",
-      "note": "−97.35 (0.38%)",
+      "label": "Nifty 50, 23 Dec",
+      "value": "25,526.00",
+      "note": "+60.80 (0.24%)",
       "hot": true
     },
     {
-      "label": "Sensex, 22 Dec",
-      "value": "82,831.56",
-      "note": "−446.26 (0.54%)"
+      "label": "Sensex, 23 Dec",
+      "value": "82,965.33",
+      "note": "+133.77 (0.16%)"
     },
     {
-      "label": "Bank Nifty, 22 Dec",
-      "value": "62,739.00",
-      "note": "−0.27% (Liquide)"
+      "label": "Nifty IT, 23 Dec",
+      "value": "−1.3%",
+      "note": "worst sector (HDFC Sky)"
     },
     {
-      "label": "Nifty Smallcap 100, 22 Dec",
-      "value": "−1.1%",
-      "note": "Midcap 100 −0.6% (HDFC Sky)"
+      "label": "Smallcap / Midcap, 23 Dec",
+      "value": "+1.2% / +0.3%",
+      "note": "HDFC Sky, Kotak Neo"
     }
   ],
   "forYou": "If you own an index fund or ETF that tracks the Nifty 50 or Sensex, its value moves roughly in step with these numbers. A gap at the open usually reflects news that broke while Indian markets were shut, such as overnight moves on Wall Street. This is information, not investment advice.",
@@ -1720,6 +1720,61 @@
         "close": 25465.2
       },
       "added": "2026-12-22"
+    },
+    {
+      "date": "2026-12-23",
+      "dateLabel": "23 Dec 2026",
+      "phase": "market",
+      "title": "Nifty ends a two-day fall, closing 61 points higher at 25,526 as oil eases",
+      "summary": "The Nifty 50 closed at 25,526 on Wednesday, up 60.80 points (0.24%), and the Sensex rose 133.77 points (0.16%) to 82,965.33, per HDFC Sky, Kotak Neo and The Week. Both indices started lower: HDFC Sky said the Nifty fell to 25,390.50 in the morning and the Sensex to 82,630.11. They recovered later in the day as oil prices fell after US President Donald Trump said the US had no immediate plan for new action against Iran; HDFC Sky put Brent crude at about $90.7 a barrel after a 3.4% drop. Kotak Neo said banks, car makers and consumer-goods companies led the recovery, and 13 of 16 sector indices rose. Technology shares fell: the Nifty IT index lost about 1.3%, and Tech Mahindra was the biggest Nifty faller. Drug maker Cipla was the biggest gainer. Smaller companies did better than the Nifty: the smallcap index rose about 1.2% and the midcap index 0.3%. The rupee closed at 92.845 to the dollar, per Kotak Neo.",
+      "status": "Market data · HDFC Sky, Kotak Neo, The Week",
+      "numbers": [
+        {
+          "k": "Sensex close",
+          "v": "82,965.33 (+133.77)"
+        },
+        {
+          "k": "Nifty low",
+          "v": "25,390.50 (HDFC Sky)"
+        },
+        {
+          "k": "Nifty IT",
+          "v": "−1.3%"
+        },
+        {
+          "k": "Smallcap / Midcap",
+          "v": "+1.2% / +0.3%"
+        },
+        {
+          "k": "Cipla",
+          "v": "+3.0% to +3.4%"
+        },
+        {
+          "k": "Rupee",
+          "v": "92.845 per dollar"
+        }
+      ],
+      "sources": [
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/market-close-report-today-december-23-2026-sensex-nifty-snap-two-day-losing-streak-as-crude-oil-reverses-gains",
+          "primary": true
+        },
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/closing-bell-23-december-2026-sensex-snaps-two-day-losing-streak-gains-134-points-nifty-above-25500/"
+        },
+        {
+          "name": "The Week",
+          "url": "https://www.theweek.in/news/biz-tech/2026/12/23/how-nifty-sensex-made-a-late-session-comeback-on-wednesday.html"
+        },
+        {
+          "name": "HDFC Sky (opening report)",
+          "url": "https://hdfcsky.com/news/bse-nse-sensex-december-23-2026-open-report-sensex-nifty-open-lower-as-oil-us-inflation-test-keep-investors-cautious"
+        }
+      ],
+      "differs": "Cipla: +3.00% (HDFC Sky), +3.38% (Kotak Neo, The Week). Tech Mahindra: −3.14% (HDFC Sky), −2.80% (Kotak Neo). The sources read do not give an official opening level for either index, so this day has no open-to-close chart.",
+      "added": "2026-12-23"
     }
   ],
   "deltaTone": "neutral"

@@ -9,43 +9,43 @@
   "dek": "How the Nifty 50 and Sensex opened and closed each trading day, the overnight gap, and the reasons reporters gave.",
   "seoTitle": "Sensex and Nifty today: open, close and gap, day by day",
   "importance": 4,
-  "status": "Nifty ends a two-day fall as oil eases; IT shares lag",
+  "status": "Nifty falls about 1% before the Christmas break as US rate worries hit IT and consumer-goods shares",
   "tone": "live",
-  "big": "25,526.00",
-  "delta": "▲ 60.80 (0.24%)",
-  "bigLabel": "Nifty 50 close on 23 Dec",
-  "updated": "2026-12-23",
+  "big": "25,280.40",
+  "delta": "▼ 245.60 (0.96%)",
+  "bigLabel": "Nifty 50 close on 24 Dec",
+  "updated": "2026-12-24",
   "market": {
     "index": "Nifty 50",
     "second": "Sensex",
     "tz": "IST, closes 3:30 pm"
   },
   "glance": {
-    "what": "The Nifty 50 closed at 25,526 on 23 December, up 60.80 points (0.24%). The Sensex rose 133.77 points to 82,965.33. Both had been lower in the morning.",
-    "why": "Reports said oil prices fell after President Trump said the US had no immediate plan for new action against Iran. Banks, car makers and consumer-goods shares led the recovery; technology shares fell about 1.3%.",
-    "next": "Next session: Thursday 24 December. Markets are shut on Friday 25 December for Christmas. Watch oil prices, foreign investor flows and the dollar."
+    "what": "The Nifty 50 closed at 25,280.40 on 24 December, down 245.60 points (0.96%). The Sensex fell about 786 points to 82,179.20. That wiped out Wednesday's gain.",
+    "why": "Reports pointed to strong US inflation data, which kept talk of more US interest-rate rises alive, and to oil prices near $90 a barrel. Technology and consumer-goods shares fell about 2% each; bank shares were almost flat.",
+    "next": "Markets are shut on Friday 25 December for Christmas. Next session: Monday 28 December. Watch oil prices, foreign investor flows and the dollar."
   },
   "keyNumbers": [
     {
-      "label": "Nifty 50, 23 Dec",
-      "value": "25,526.00",
-      "note": "+60.80 (0.24%)",
+      "label": "Nifty 50, 24 Dec",
+      "value": "25,280.40",
+      "note": "−245.60 (0.96%)",
       "hot": true
     },
     {
-      "label": "Sensex, 23 Dec",
-      "value": "82,965.33",
-      "note": "+133.77 (0.16%)"
+      "label": "Sensex, 24 Dec",
+      "value": "82,179.20",
+      "note": "−786.13 (0.95%)"
     },
     {
-      "label": "Nifty IT, 23 Dec",
-      "value": "−1.3%",
-      "note": "worst sector (HDFC Sky)"
+      "label": "Nifty IT, 24 Dec",
+      "value": "−2.38%",
+      "note": "worst sector (DSIJ, Liquide)"
     },
     {
-      "label": "Smallcap / Midcap, 23 Dec",
-      "value": "+1.2% / +0.3%",
-      "note": "HDFC Sky, Kotak Neo"
+      "label": "Midcap / Smallcap 100, 24 Dec",
+      "value": "−0.94% / −0.5%",
+      "note": "DSIJ, NationPress"
     }
   ],
   "forYou": "If you own an index fund or ETF that tracks the Nifty 50 or Sensex, its value moves roughly in step with these numbers. A gap at the open usually reflects news that broke while Indian markets were shut, such as overnight moves on Wall Street. This is information, not investment advice.",
@@ -1775,6 +1775,65 @@
       ],
       "differs": "Cipla: +3.00% (HDFC Sky), +3.38% (Kotak Neo, The Week). Tech Mahindra: −3.14% (HDFC Sky), −2.80% (Kotak Neo). The sources read do not give an official opening level for either index, so this day has no open-to-close chart.",
       "added": "2026-12-23"
+    },
+    {
+      "date": "2026-12-24",
+      "dateLabel": "24 Dec 2026",
+      "phase": "market",
+      "title": "Nifty falls 246 points to 25,280.40 before the Christmas break; IT and consumer-goods shares lead losses",
+      "summary": "The Nifty 50 closed at 25,280.40 on Thursday, down 245.60 points (0.96%), per HDFC Sky, Liquide, DSIJ and NewsDrum. The Sensex fell about 786 points (0.95%) to 82,179.20. NewsDrum said the Nifty opened at 25,490.45, below Wednesday's close of 25,526, and fell as low as 25,253 during the day. NationPress said \"stronger-than-expected US inflation data\" kept expectations of further US interest-rate rises in focus; HDFC Sky also pointed to high oil prices, with Brent crude around $90 a barrel. All the main sector indices fell, per DSIJ: the Nifty IT index lost 2.38%, consumer goods (FMCG) 2.09% and property shares about 1.9%, while the Bank Nifty was almost flat (−0.02%). Tech Mahindra was the biggest Nifty faller, followed by Hindustan Unilever and Bharat Electronics; Adani Enterprises, Grasim and Bajaj Auto were among the few gainers. Smaller companies fell less than the Nifty: the Nifty Midcap 100 lost 0.94% and the Smallcap 100 about 0.5%. HDFC Sky put the rupee's close at 92.93 to the dollar. Indian markets are shut on Friday 25 December for Christmas.",
+      "status": "Market data · HDFC Sky, Liquide, DSIJ, NewsDrum",
+      "numbers": [
+        {
+          "k": "Sensex close",
+          "v": "82,179.20 (−786.13)"
+        },
+        {
+          "k": "Nifty open",
+          "v": "25,490.45 (NewsDrum)"
+        },
+        {
+          "k": "Nifty low",
+          "v": "25,253 (NewsDrum)"
+        },
+        {
+          "k": "Nifty IT",
+          "v": "−2.38%"
+        },
+        {
+          "k": "Midcap 100 / Smallcap 100",
+          "v": "−0.94% / about −0.5%"
+        },
+        {
+          "k": "Rupee",
+          "v": "92.93 per dollar (HDFC Sky)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/market-close-report-today-december-24-2026-nifty-sensex-plunge-as-oil-fed-scare-stocks",
+          "primary": true
+        },
+        {
+          "name": "Liquide",
+          "url": "https://blog.liquide.life/share-market-today-nifty-falls-246-points-sensex-drops-786-points-as-it-fmcg-and-realty-stocks-drag-markets/"
+        },
+        {
+          "name": "DSIJ",
+          "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-falls-over-800-points-nifty-50-ends-below-25300-it-and-fmcg-stocks-lead-losses-61198"
+        },
+        {
+          "name": "NewsDrum",
+          "url": "https://www.newsdrum.in/business/stock-market-closing-december-24-2026-christmas-eve-selloff-sensex-nifty-it-stocks-12944614"
+        },
+        {
+          "name": "NationPress",
+          "url": "https://www.nationpress.com/business/sensex-sheds-786-as-us-rate-fears-bite"
+        }
+      ],
+      "differs": "Sensex fall: 786.13 points (Liquide, NewsDrum, NationPress), 786.12 (HDFC Sky); the body of DSIJ's report gives 82,185.83 (−779.50) while its headline figures match the others. Tech Mahindra: −3.61% (Liquide, DSIJ), −3.44% (NewsDrum), −3.42% (HDFC Sky). Smallcap 100: −0.48% (DSIJ), −0.45% (NationPress), −0.5% (HDFC Sky). Only NewsDrum gives the opening level and the day's range. Reasons differ in emphasis: HDFC Sky, NewsDrum and NationPress point to US inflation and rate worries; Liquide stresses sector selling, oil and the rupee. Because only one report gives the opening level, this day has no open-to-close chart.",
+      "added": "2026-12-24"
     }
   ],
   "deltaTone": "neutral"

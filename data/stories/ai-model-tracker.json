@@ -15,7 +15,7 @@
   "big": "61",
   "delta": "releases tracked",
   "bigLabel": "Major model launches from the leading AI companies since January 2025",
-  "updated": "2026-12-22",
+  "updated": "2026-12-24",
   "glance": {
     "what": "Since January 2025, the leading labs have released a major model roughly every two weeks. OpenAI moved from GPT-4.5 to GPT-6.3 Astra, Anthropic from Claude 4 to Fable 5.2 and Opus 5.6, Google from Gemini 3 to Gemini 4, Meta from Llama to Muse, and Chinese labs closed much of the gap with open models.",
     "why": "Each release changes which AI tools are best and cheapest for writing, coding, search and work. Launches often land within days of each other as companies compete.",
@@ -1355,6 +1355,41 @@
         }
       ],
       "added": "2026-12-18"
+    },
+    {
+      "date": "2026-12-17",
+      "dateLabel": "17 Dec 2026",
+      "phase": "ai",
+      "title": "Mistral: Mistral 5 Flash and Mistral 5 Nano (open weights, preview)",
+      "summary": "French company Mistral AI released previews of Mistral 5 Flash and Mistral 5 Nano, the first models in its Mistral 5 family, on 17 December, SiliconANGLE and MarkTechPost reported. Both are open-weight: anyone can download and run them. Flash has about 422 billion parameters, of which about 24 billion are used for each word; Nano has about 95 billion, with about 7 billion in use. Pretraining was done with Nvidia's Nemotron teams, and Mistral did the later training. Mistral's API price for Flash is $0.21 per million input tokens and $0.60 per million output tokens (both outlets). On the Artificial Analysis benchmark index, Flash scores 40 and Nano 36, close to DeepSeek's latest Flash model (41), but Flash trails it on coding tests (MarkTechPost). Mistral calls them \"the best open models ever released\" for their size. What it means: a cheaper European open model that companies can run on their own servers.",
+      "status": "Stated · Mistral AI; Reported · SiliconANGLE, MarkTechPost",
+      "numbers": [
+        {
+          "k": "Flash size",
+          "v": "422B total, 24B active"
+        },
+        {
+          "k": "Nano size",
+          "v": "95B total, about 7B active"
+        },
+        {
+          "k": "Flash API price",
+          "v": "$0.21 in / $0.60 out per million tokens"
+        }
+      ],
+      "sources": [
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/",
+          "primary": true
+        },
+        {
+          "name": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/"
+        }
+      ],
+      "differs": "Nano's input price: $0.105 per million tokens (MarkTechPost) vs 1.05 cents (SiliconANGLE). Nano's active size: 6.7B (MarkTechPost) vs 7B (SiliconANGLE).",
+      "added": "2026-12-24"
     },
     {
       "date": "2026-12-18",

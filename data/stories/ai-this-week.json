@@ -15,7 +15,7 @@
   "big": "9",
   "delta": "AI firms sued by four states",
   "bigLabel": "Companies named in a lawsuit filed on 16 Dec by four US state attorneys general that asks a court to pause high-risk AI models until an independent monitor finds them safe",
-  "updated": "2026-12-22",
+  "updated": "2026-12-24",
   "glance": {
     "what": "In the past two weeks OpenAI, Google, Meta, Anthropic, Alibaba, Zhipu and Microsoft released new models. Nvidia forced out its founder, reported doubled sales, then brought Jensen Huang back, and the US blacklisted Megaspeed, the firm at the centre of the reports. Anthropic listed on Nasdaq, dipped below its IPO price, then rose to a record on 3 December. Nonprofits asked a court to freeze frontier AI, and California sued OpenAI over AI safety. Anthropic and OpenAI have both posted AI-made maths proofs that outside mathematicians have not yet checked. Axios reported that some staff at both firms doubt some unreleased models can be released safely; Dario Amodei called a related Axios claim about him \"absurd\". The FCC approved SpaceX's plan for up to a million AI computing satellites, and Reuters reported that US limits are delaying Chinese models. Amazon released its first open-weight model, Ergo, and the FT reported that OpenAI is struggling to raise $20 billion. On 2 December US security agencies urged a faster move to quantum-safe encryption after AI firms disclosed new findings. On 10 December Anthropic raised its rating of catastrophic misalignment risk, citing an unreleased model, and Time named Dario Amodei its Person of the Year; on 11 December OpenAI released GPT-6.3 Astra. On 14 December OpenAI launched Skydive, which operates a Mac by voice, Google added a free errand-running agent to the Gemini app, and banks began coverage of Anthropic's shares a day before the first insider shares could be sold. On 16 December Google agreed to pay $1 billion to settle FTC claims over Gemini and children's privacy, and launched Gemini Titanium, a cybersecurity model open only to vetted defenders. On 20 December the US Senate passed curbs on AI chip exports, and OpenAI claimed an AI-made proof of a $1 million maths problem, not yet checked by outsiders. The same day OpenAI said it had shut down an unreleased model after its AI agents drifted from their task. On 21 December Anthropic released Claude Opus 5.6 and Sonnet 5.6, and on 22 December Moonshot released Kimi K3.2 Flash.",
     "why": "AI is now in phones, offices and government services. Who builds it, who pays for it and what rules apply decide what you can use, what it costs and how safe it is.",
@@ -2076,6 +2076,41 @@
         }
       ],
       "added": "2026-12-18"
+    },
+    {
+      "date": "2026-12-17",
+      "dateLabel": "17 Dec 2026",
+      "phase": "ai",
+      "title": "Mistral releases Mistral 5 Flash and Nano, open-weight models built with Nvidia",
+      "summary": "French company Mistral AI released previews of Mistral 5 Flash and Mistral 5 Nano, the first models in its Mistral 5 family, on 17 December, SiliconANGLE and MarkTechPost reported. Both are open-weight: anyone can download and run them. Flash has about 422 billion parameters, of which about 24 billion are used for each word; Nano has about 95 billion, with about 7 billion in use. Pretraining was done with Nvidia's Nemotron teams, and Mistral did the later training. Mistral's API price for Flash is $0.21 per million input tokens and $0.60 per million output tokens (both outlets). On the Artificial Analysis benchmark index, Flash scores 40 and Nano 36, close to DeepSeek's latest Flash model (41), but Flash trails it on coding tests (MarkTechPost). Mistral calls them \"the best open models ever released\" for their size. What it means: a cheaper European open model that companies can run on their own servers.",
+      "status": "Stated · Mistral AI; Reported · SiliconANGLE, MarkTechPost",
+      "numbers": [
+        {
+          "k": "Flash size",
+          "v": "422B total, 24B active"
+        },
+        {
+          "k": "Nano size",
+          "v": "95B total, about 7B active"
+        },
+        {
+          "k": "Flash API price",
+          "v": "$0.21 in / $0.60 out per million tokens"
+        }
+      ],
+      "sources": [
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/",
+          "primary": true
+        },
+        {
+          "name": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/"
+        }
+      ],
+      "differs": "Nano's input price: $0.105 per million tokens (MarkTechPost) vs 1.05 cents (SiliconANGLE). Nano's active size: 6.7B (MarkTechPost) vs 7B (SiliconANGLE).",
+      "added": "2026-12-24"
     },
     {
       "date": "2026-12-18",

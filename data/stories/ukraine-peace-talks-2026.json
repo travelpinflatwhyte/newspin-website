@@ -14,12 +14,12 @@
   "dek": "US-brokered talks resumed in November and agreed a prisoner swap. Since then Ukraine has hit the Crimean bridge and Russia has kept striking Kyiv and the grid.",
   "seoTitle": "Russia–Ukraine peace talks 2026: timeline",
   "importance": 4,
-  "status": "Christmas ceasefire in effect from late 23 December after strikes killed at least 20",
+  "status": "Christmas truce largely holds amid claims of violations; Kremlin rebuffs extension call",
   "tone": "live",
   "big": "2,004",
   "delta": "prisoners freed in the swap",
   "bigLabel": "Prisoners of war freed in the first two stages of the Belarus swap, 15–16 Dec (1,002 from each side), per Russia's defence ministry and Ukrainian MP Davyd Arakhamia",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "glance": {
     "what": "A 48-hour Christmas ceasefire began at 11:01 pm Kyiv time on 23 December, the first of three US-brokered holiday truces (Al Jazeera). In the day before it, Russian missiles and drones killed at least 20 people across Ukraine (Al Jazeera, The Independent). Russia and Ukraine freed 1,002 prisoners of war each in Belarus on 15–16 December, and the next round of talks in Abu Dhabi is likely after the New Year holidays, Zelenskyy said.",
     "why": "It is Europe's largest war since 1945. Its course affects energy and food prices, sanctions on Russia (including on the oil India buys) and European security.",
@@ -66,7 +66,7 @@
       "text": "Orthodox Christmas ceasefire (Russia's order: 48 hours from 6 Jan)"
     }
   ],
-  "next": "Whether the Christmas ceasefire holds to its end on 25 or 26 December (sources differ); a New Year truce from 31 December; a third swap stage of about 700 from each side before year-end; a possible Abu Dhabi round after the New Year holidays.",
+  "next": "Whether the Christmas ceasefire holds to its end on 25 or 26 December (sources differ); whether Russia accepts Zelenskyy's call to extend the pauses to 7 January; a New Year truce from 31 December; a third swap stage of about 700 from each side before year-end.",
   "links": [
     "russian-oil",
     "russia-nato-eastern-flank"
@@ -1544,6 +1544,42 @@
       "differs": "End time: Al Jazeera says the pause runs to the end of Friday 25 December; Trump's post says it continues through 26 December. Deaths in Zaporizhzhia region: 11 (Al Jazeera) vs nine (The Independent, citing local authorities). The next truce: Al Jazeera puts the Orthodox Christmas pause at 5–7 January; Russia's order (via Kyiv Independent) gives 48 hours from 6 January.",
       "link": "volodymyr-zelenskyy-2026",
       "added": "2026-12-24"
+    },
+    {
+      "date": "2026-12-24",
+      "dateLabel": "24 Dec 2026",
+      "phase": "world",
+      "title": "Christmas truce largely holds as each side accuses the other of violations; Kremlin rebuffs Zelenskyy's call to extend it",
+      "summary": "The ceasefire began with no major assaults or strikes reported, Reuters said in a report carried by SBS, though both sides alleged breaches. Russia's defence ministry said it recorded 346 Ukrainian violations, without describing them (Interfax via Reuters); Al Jazeera, citing AFP, gave its breakdown as 337 drone launches, 80 munitions drops and nine artillery and mortar attacks. Ukraine's military said it had logged more than 100 Russian violations. Zelenskyy said most of the front was \"calm\", with FPV drone attacks and shelling but no missile strikes or mass drone attacks, and said a number of civilians had died at the front, without details. He proposed keeping the pause \"at least from Christmas and throughout these two weeks\", to 7 January. Kremlin spokesman Dmitry Peskov said there had \"so far been no talk of an extension\" (AFP), and Putin said Russia had received no such proposal and called the violations \"not really significant\" (Reuters). What it means: the first truce has mostly held, but there is no deal yet to join it up with the New Year and Orthodox Christmas pauses.",
+      "status": "Allegation · Russian defence ministry; Allegation · Ukrainian military; Stated · Zelenskyy, Kremlin",
+      "numbers": [
+        {
+          "k": "Ukrainian violations claimed by Russia",
+          "v": "346 (Reuters)"
+        },
+        {
+          "k": "Russian violations claimed by Ukraine",
+          "v": "more than 100 (Reuters)"
+        },
+        {
+          "k": "Extension Zelenskyy proposed",
+          "v": "to 7 January"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters via SBS News",
+          "url": "https://www.sbs.com.au/news/article/christmas-truce-holds-despite-russia-and-ukraine-accusing-each-other-of-violations/j1gf86oe8",
+          "primary": true
+        },
+        {
+          "name": "Al Jazeera (AFP)",
+          "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+        }
+      ],
+      "differs": "Russia's count of Ukrainian violations: 346 in total (Reuters, citing Interfax) vs 337 drone launches, 80 munitions drops and nine artillery and mortar attacks (AFP via Al Jazeera). End of the truce: end of 25 December (Al Jazeera) vs through 26 December (Trump).",
+      "link": "volodymyr-zelenskyy-2026",
+      "added": "2026-12-25"
     }
   ],
   "deltaTone": "neutral"

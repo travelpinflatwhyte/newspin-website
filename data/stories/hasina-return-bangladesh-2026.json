@@ -13,13 +13,13 @@
   "dek": "Ousted in 2024 and sentenced to death in absentia, Sheikh Hasina now says she may go home from India between 25 and 27 December. Dhaka wants her extradited.",
   "seoTitle": "Sheikh Hasina's return to Bangladesh: timeline",
   "importance": 4,
-  "status": "Hasina says she may return 25–27 Dec; Dhaka calls it a 'bluff' and widens army powers",
+  "status": "Lockdown over; Hasina's 25–27 Dec return window opens; Dhaka calls it 'political drama'",
   "tone": "hot",
   "big": "9",
   "delta": "killed in 19 Dec clashes (police)",
   "deltaTone": "bad",
   "bigLabel": "People killed when security forces and Awami League supporters clashed in Gopalganj and Madaripur on 19 December, per police (PTI, Metrovaartha). Earlier counts said at least seven; the Awami League claims more.",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "glance": {
     "what": "Sheikh Hasina was Bangladesh's prime minister for 15 years. She fled to India in August 2024 after a deadly crackdown on protests, and in November 2025 a tribunal in Dhaka sentenced her to death in absentia. On 22 December she said she may return home between 25 and 27 December 2026.",
     "why": "Her plan has set off deadly clashes between supporters of her banned party and security forces. It also puts India in a hard spot: Bangladesh's government has formally asked Delhi to extradite her, and India says it is examining the request.",
@@ -50,11 +50,6 @@
   ],
   "forYou": "For readers in India this is about a neighbour and about Delhi's choices: India has said it is examining Dhaka's extradition request and that a voluntary return is a separate matter. Anyone travelling to or doing business in Bangladesh, especially around Gopalganj and Madaripur, may face road blockades and closed shops during the lockdown.",
   "upcoming": [
-    {
-      "date": "2026-12-24",
-      "label": "24 Dec",
-      "text": "Awami League's five-day lockdown due to end (Daily Star)"
-    },
     {
       "date": "2026-12-25",
       "label": "25–27 Dec",
@@ -356,6 +351,36 @@
       ],
       "differs": "Deaths on 19 December: police now say nine (PTI, Metrovaartha); Prothom Alo's earlier count was at least seven; Hasina says at least 12 (NewsCord, not verified). NewsCord says the army powers apply to officers of captain rank and above until 19 June 2027; PTI gives no rank or end date.",
       "added": "2026-12-24"
+    },
+    {
+      "date": "2026-12-24",
+      "dateLabel": "24 Dec 2026",
+      "phase": "world",
+      "title": "Awami League's five-day lockdown ends; Dhaka calls Hasina's planned return a 'political drama'",
+      "summary": "The Awami League's five-day lockdown, called after the 19 December killings, ended on 24 December despite scattered incidents and clashes, ANI reported. The border force said \"traffic on the roads has begun to normalise\" after troops and residents cleared highways towards Jashore, Benapole, Khulna and Barishal. The government called Sheikh Hasina's plan to return between 25 and 27 December a \"political drama\" and said she \"cannot re-enter the country through illegal means\" (ANI via Asianet, India TV). Hasina, who is in India, was sentenced to death in absentia in November 2025; ANI reported that her only option on return would be to seek a presidential pardon. Security was stepped up in border areas. No report read said whether or how she will travel. What it means: the protests have paused, but the return window she set starts on Christmas Day.",
+      "status": "Reported · ANI; Stated · Bangladesh government",
+      "numbers": [
+        {
+          "k": "Lockdown length",
+          "v": "5 days, ended 24 Dec"
+        },
+        {
+          "k": "Killed on 19 Dec",
+          "v": "at least 9 (ANI)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "ANI via Asianet Newsable",
+          "url": "https://newsable.asianetnews.com/world/bangladesh-lockdown-concludes-as-govt-dismisses-hasina-return-plans-articleshow-2wk2dxm",
+          "primary": true
+        },
+        {
+          "name": "India TV",
+          "url": "https://www.indiatvnews.com/news/world/five-day-shutdown-ends-in-bangladesh-tensions-simmer-over-sheikh-hasina-s-planned-return-2026-12-24-1062785"
+        }
+      ],
+      "added": "2026-12-25"
     }
   ]
 }

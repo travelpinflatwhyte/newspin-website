@@ -10,53 +10,53 @@
   "dek": "How the S&P 500, Dow and Nasdaq opened and closed each trading day, the gap at the open, and the reasons reporters gave. Dates are US dates; the close comes at 2:30 am IST.",
   "seoTitle": "S&P 500, Dow and Nasdaq today: open, close and gap, day by day",
   "importance": 4,
-  "status": "S&P 500 up 0.8% as chip stocks steady; Dow back above 50,000",
+  "status": "S&P 500 up 0.7% on Christmas Eve; second straight winning week",
   "tone": "live",
-  "big": "7,378.44",
-  "delta": "▲ 0.8%",
-  "bigLabel": "S&P 500 close on Wednesday 23 Dec (US time), up 60.37 points (AP)",
-  "updated": "2026-12-24",
+  "big": "7,430.93",
+  "delta": "▲ 0.7%",
+  "bigLabel": "S&P 500 close on Thursday 24 Dec (US time, shortened session), up 52.49 points (AP via El-Balad, Ad-Hoc News)",
+  "updated": "2026-12-25",
   "market": {
     "index": "S&P 500",
     "second": "Dow and Nasdaq",
     "tz": "US time; closes 2:30 am IST"
   },
   "glance": {
-    "what": "On Wednesday 23 December the S&P 500 rose 0.8% to 7,378.44, the Dow rose 0.7% to 50,106.46 and the Nasdaq rose 1.1% to 25,028.96 (AP). Chip stocks held steady after Tuesday's fall, and easing oil prices lifted airline shares. AP called it the last full day of trading in a holiday-shortened week.",
+    "what": "On Thursday 24 December, in a session that closed early, the S&P 500 rose 0.7% to 7,430.93, the Dow rose 0.9% to 50,539.15 and the Nasdaq rose 0.6% to 25,187.15 (AP figures via El-Balad). Reports pointed to AI data-centre stocks and the extended US–China trade truce. It was the second straight winning week.",
     "why": "Chip companies are among the biggest in the US market, so their moves sway the indexes. Big US moves often set the tone for Indian markets the next trading day.",
-    "next": "Christmas week: a shortened week of trading in the US."
+    "next": "US markets are shut on Christmas Day and reopen on Monday 28 December."
   },
   "keyNumbers": [
     {
-      "label": "S&P 500, 23 Dec",
-      "value": "7,378.44",
-      "note": "+0.8%",
+      "label": "S&P 500, 24 Dec",
+      "value": "7,430.93",
+      "note": "+0.7%",
       "hot": true
     },
     {
       "label": "Dow",
-      "value": "50,106.46",
-      "note": "+0.7%"
+      "value": "50,539.15",
+      "note": "+0.9%"
     },
     {
       "label": "Nasdaq",
-      "value": "25,028.96",
-      "note": "+1.1%"
+      "value": "25,187.15",
+      "note": "+0.6%"
     },
     {
       "label": "10-year yield",
-      "value": "5.02%",
-      "note": "Motley Fool"
+      "value": "5.03%",
+      "note": "El-Balad"
     },
     {
-      "label": "S&P 500 in 2026",
-      "value": "+7.8%",
-      "note": "year to date (AP)"
+      "label": "Brent crude",
+      "value": "$88.22",
+      "note": "−0.3%"
     }
   ],
   "forYou": "Indian IT companies earn much of their money in the US, and foreign investors move money between the two markets, so a sharp Wall Street fall often shows up in Indian shares the next morning. This is information, not investment advice.",
   "upcoming": [],
-  "next": "Thursday 24 December, Christmas Eve, then Christmas Day.",
+  "next": "Markets closed Friday 25 December for Christmas; trading resumes Monday 28 December.",
   "links": [
     "india-markets-daily",
     "nvidia-huang-investigation",
@@ -1722,6 +1722,49 @@
       ],
       "differs": "The Motley Fool gives the Nasdaq's gain as 1.15%; AP gives 1.1%. The closing levels match.",
       "added": "2026-12-24"
+    },
+    {
+      "date": "2026-12-24",
+      "dateLabel": "24 Dec 2026",
+      "phase": "market",
+      "title": "S&P 500 rises 0.7% in a shortened Christmas Eve session; the Dow gains 0.9%",
+      "summary": "In a session that ended early at 1 pm Eastern time, the S&P 500 rose 52.49 points, or 0.7%, to 7,430.93 on Thursday, according to AP figures reported by El-Balad and Ad-Hoc News. The Dow rose 432.69 points (0.9%) to 50,539.15 and the Nasdaq composite rose 158.19 points (0.6%) to 25,187.15 (El-Balad, citing AP). El-Balad, citing AP, pointed to \"renewed strength in stocks tied to building out artificial intelligence data centers\" and the US–China agreement to extend their trade truce by six months, to 10 July 2027. Trading was thin. The 10-year Treasury yield was 5.03%, unchanged from late Wednesday, and Brent crude eased 0.3% to $88.22 a barrel (El-Balad). No report read gave the opening level. US markets are closed on Friday for Christmas and reopen on Monday 28 December. What it means: stocks ended a second straight winning week.",
+      "status": "Market data · AP (via El-Balad, Ad-Hoc News)",
+      "numbers": [
+        {
+          "k": "S&P 500",
+          "v": "7,430.93 (+52.49, +0.7%)"
+        },
+        {
+          "k": "Dow",
+          "v": "50,539.15 (+432.69, +0.9%)"
+        },
+        {
+          "k": "Nasdaq",
+          "v": "25,187.15 (+158.19, +0.6%)"
+        },
+        {
+          "k": "10-year yield",
+          "v": "5.03% (El-Balad)"
+        },
+        {
+          "k": "Brent crude",
+          "v": "$88.22 (−0.3%)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "El-Balad (citing AP)",
+          "url": "https://el-balad.com/17079010",
+          "primary": true
+        },
+        {
+          "name": "Ad-Hoc News (citing AP)",
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/s-und-p-500-closes-0-71-prozent-higher-at-7-430-93-on-christmas-eve/70700408"
+        }
+      ],
+      "differs": "The Dow and Nasdaq figures and the yield and oil prices come from one of the two reports read; the S&P 500 close matches in both.",
+      "added": "2026-12-25"
     }
   ]
 }

@@ -22,7 +22,7 @@
   "delta": "Senate vote to override",
   "deltaTone": "neutral",
   "bigLabel": "Senate vote on 17 December to override the veto; the House voted 415–5 the same day (AP, ABC News, Al Jazeera)",
-  "updated": "2026-12-22",
+  "updated": "2026-12-25",
   "glance": {
     "what": "On 17 December the House voted 415 to 5 and the Senate 98 to 1 to override President Trump's veto of the Epstein Files Transparency Act II, so it became law without his signature. It lets members of Congress, state attorneys general and survivors sue the Justice Department in federal court to force the release of more files on Jeffrey Epstein and Ghislaine Maxwell, and limits the reasons the department can give for holding documents back (ABC News, AP).",
     "why": "Overriding a veto needs a two-thirds vote in both chambers, which is rare. Trump called the bill \"old, yesterday's news\" and said it would hurt victims' privacy; most of his own party voted against him. Under a first law signed in November 2025, the department released about 3 million of roughly 6 million pages and withheld the rest.",
@@ -52,14 +52,8 @@
     }
   ],
   "forYou": "Nothing changes for most people right away. The law gives Congress and others a way to go to court for more documents, so further releases, if any, may come slowly and be fought over.",
-  "upcoming": [
-    {
-      "date": "2026-12-24",
-      "label": "24 Dec",
-      "text": "Date by which the incoming House Oversight chair asked the Justice Department for documents (a letter request, not a legal deadline)"
-    }
-  ],
-  "next": "The lawsuits by survivors and Oklahoma; court fights over the parts of the law the Justice Department says it will not follow; the incoming House Oversight chair’s 24 December document deadline; the new Congress in early January.",
+  "upcoming": [],
+  "next": "The lawsuits by survivors and Oklahoma; court fights over the parts of the law the Justice Department says it will not follow; whether the department answers the incoming House Oversight chair's request (its 24 December date passed with no reply reported); the new Congress in early January.",
   "links": [],
   "events": [
     {

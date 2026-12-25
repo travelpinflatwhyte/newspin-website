@@ -22,7 +22,7 @@
   "big": "≈ +12%",
   "delta": "▲ Nvidia shares, 17 Dec",
   "bigLabel": "Nvidia's rise on 17 Dec after Lutnick's Senate hearing, adding about $350 billion in market value (NBC News)",
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "glance": {
     "what": "Jensen Huang is back as Nvidia's chief executive, but Congress, the SEC and shareholders are pressing questions over how Nvidia chips reached China through Megaspeed. On 17 December Commerce Secretary Howard Lutnick told the Senate Banking Committee he expects a former Megaspeed executive to be indicted soon; the attorney general said he had not cleared that remark. Nvidia shares rose about 12% that day. On 20 December the Senate passed a package of AI chip export curbs without objection. On 21 December the House passed it 331–0, sending it to President Trump, and Huang apologised again to staff in an email.",
     "why": "Nvidia makes the chips behind most of the world's AI and is one of the most valuable companies on earth. The board says senior US officials told it Huang's return poses no national security risk, but it has not named them, and several investigations are still open.",
@@ -69,7 +69,7 @@
       "text": "Deadline for Nvidia's general counsel, board members and Commerce's Jeffrey Kessler to appear before Senate Banking (ABC News)"
     }
   ],
-  "next": "Trump's decision on the chip export package; the SEC's reply to Rep. Waters (asked for by 23 December; none reported yet); appearances asked of Nvidia's board, general counsel and Commerce's Jeffrey Kessler by 29 January; possible indictments that Lutnick says he expects; the board's investigation and the eight lawsuits.",
+  "next": "Trump's signature on the chip export bill, which he told NBC News on 24 December he will sign; the SEC's reply to Rep. Waters (asked for by 23 December; none reported yet); appearances asked of Nvidia's board, general counsel and Commerce's Jeffrey Kessler by 29 January; possible indictments that Lutnick says he expects; the board's investigation and the eight lawsuits.",
   "links": [
     "india-us-trade-deal",
     "apple-story"

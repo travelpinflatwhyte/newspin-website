@@ -13,7 +13,7 @@
   "dek": "Ousted in 2024 and sentenced to death in absentia, Sheikh Hasina now says she may go home from India between 25 and 27 December. Dhaka wants her extradited.",
   "seoTitle": "Sheikh Hasina's return to Bangladesh: timeline",
   "importance": 4,
-  "status": "Lockdown over; Hasina's 25–27 Dec return window opens; Dhaka calls it 'political drama'",
+  "status": "Return window opens 25 Dec; reports differ on route and date; Dhaka calls it a 'political bluff'",
   "tone": "hot",
   "big": "9",
   "delta": "killed in 19 Dec clashes (police)",
@@ -23,7 +23,7 @@
   "glance": {
     "what": "Sheikh Hasina was Bangladesh's prime minister for 15 years. She fled to India in August 2024 after a deadly crackdown on protests, and in November 2025 a tribunal in Dhaka sentenced her to death in absentia. On 22 December she said she may return home between 25 and 27 December 2026.",
     "why": "Her plan has set off deadly clashes between supporters of her banned party and security forces. It also puts India in a hard spot: Bangladesh's government has formally asked Delhi to extradite her, and India says it is examining the request.",
-    "next": "The Awami League's lockdown was due to end on 24 December. Hasina's stated window to return is 25–27 December. Dhaka calls her plan a 'bluff' and says she will face the law if she enters."
+    "next": "Hasina's stated window to return is 25–27 December; reports differ on whether she would come by air on 27 December or by land through Benapole. Dhaka calls the plan a 'bluff' and says she will face the law if she enters."
   },
   "keyNumbers": [
     {
@@ -380,6 +380,37 @@
           "url": "https://www.indiatvnews.com/news/world/five-day-shutdown-ends-in-bangladesh-tensions-simmer-over-sheikh-hasina-s-planned-return-2026-12-24-1062785"
         }
       ],
+      "added": "2026-12-25"
+    },
+    {
+      "date": "2026-12-24",
+      "dateLabel": "24 Dec 2026",
+      "phase": "world",
+      "title": "Reports differ on how and when Hasina would travel; Dhaka deploys about 10,000 security personnel",
+      "summary": "Reports gave different plans for Sheikh Hasina's return. AFP quoted an aide who said she would come by land through the Benapole–Petrapole border on 26 December, while NDTV quoted an Awami League spokesperson who said she would fly from Delhi on 27 December and \"will certainly return before December 31\" if that date slipped (The Week). Daily Times of Bangladesh, citing unnamed party sources, said the plan agreed at a meeting in Kolkata on 23 December is to try a flight to Dhaka on 27 December and, if she is stopped, to cross at Benapole, with supporters gathering there on 28 December. PTI reported that about 140 Awami League leaders had booked Kolkata–Dhaka flights for 25–27 December. Information Minister Andaleeve Rahman called the campaign a \"political bluff\", and about 10,000 security personnel were deployed across six districts (Daily Times of Bangladesh). What it means: no confirmed date or route; any attempt could bring a stand-off at Dhaka airport or the main land border with India.",
+      "status": "Reported · AFP, NDTV, PTI, Daily Times of Bangladesh; Stated · Bangladesh government",
+      "numbers": [
+        {
+          "k": "Security personnel deployed",
+          "v": "about 10,000, six districts"
+        },
+        {
+          "k": "AL leaders booked on flights",
+          "v": "about 140 (PTI)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Week (PTI, AFP, NDTV)",
+          "url": "https://www.theweek.in/news/world/2026/12/24/sheikh-hasina-return-to-bangladesh-weekend.html",
+          "primary": true
+        },
+        {
+          "name": "Daily Times of Bangladesh",
+          "url": "https://tob.news/air-first-benapole-as-fallback-al-draws-up-two-pronged-return-plan-for-hasina/"
+        }
+      ],
+      "differs": "Route and date: by land via Benapole on 26 December (AFP, citing an aide) vs by air from Delhi on 27 December (NDTV, citing a spokesperson) vs a flight attempt on 27 December with Benapole as a fallback on 28 December (Daily Times of Bangladesh, citing unnamed party sources).",
       "added": "2026-12-25"
     }
   ]

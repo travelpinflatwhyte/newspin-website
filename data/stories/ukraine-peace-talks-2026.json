@@ -14,7 +14,7 @@
   "dek": "US-brokered talks resumed in November and agreed a prisoner swap. Since then Ukraine has hit the Crimean bridge and Russia has kept striking Kyiv and the grid.",
   "seoTitle": "Russia–Ukraine peace talks 2026: timeline",
   "importance": 4,
-  "status": "Christmas truce largely holds amid claims of violations; Kremlin rebuffs extension call",
+  "status": "Christmas truce mostly holds to its last day; Putin says both sides observe it; no extension agreed",
   "tone": "live",
   "big": "2,004",
   "delta": "prisoners freed in the swap",
@@ -52,8 +52,8 @@
   "upcoming": [
     {
       "date": "2026-12-25",
-      "label": "25–26 Dec",
-      "text": "Christmas ceasefire due to end: end of 25 Dec (Al Jazeera) or through 26 Dec (Trump)"
+      "label": "25 Dec",
+      "text": "Christmas ceasefire due to end at 11:01 pm Kyiv time (AP); Trump had said through 26 Dec"
     },
     {
       "date": "2026-12-31",
@@ -66,7 +66,7 @@
       "text": "Orthodox Christmas ceasefire (Russia's order: 48 hours from 6 Jan)"
     }
   ],
-  "next": "Whether the Christmas ceasefire holds to its end on 25 or 26 December (sources differ); whether Russia accepts Zelenskyy's call to extend the pauses to 7 January; a New Year truce from 31 December; a third swap stage of about 700 from each side before year-end.",
+  "next": "Whether fighting resumes after the Christmas truce ends at 11:01 pm on 25 December (Trump had said 26 December); whether Russia accepts Zelenskyy's call to extend the pauses to 7 January; a New Year truce from 31 December; a third swap stage of about 700 from each side before year-end.",
   "links": [
     "russian-oil",
     "russia-nato-eastern-flank"
@@ -1579,6 +1579,34 @@
       ],
       "differs": "Russia's count of Ukrainian violations: 346 in total (Reuters, citing Interfax) vs 337 drone launches, 80 munitions drops and nine artillery and mortar attacks (AFP via Al Jazeera). End of the truce: end of 25 December (Al Jazeera) vs through 26 December (Trump).",
       "link": "volodymyr-zelenskyy-2026",
+      "added": "2026-12-25"
+    },
+    {
+      "date": "2026-12-25",
+      "dateLabel": "25 Dec 2026",
+      "phase": "world",
+      "title": "Putin says the Christmas truce is being observed by both sides; it is due to end at 11:01 pm Kyiv time on Christmas Day",
+      "summary": "Putin said any violations of the Christmas ceasefire were minor: \"As of now, it is being observed by both sides,\" he said (Euronews, with AP). Both sides kept accusing each other of breaches, but gave no new counts. Zelenskyy said \"virtually all the violations\" were in frontline communities and along the line of contact, and that Russia had held off on long-range strikes. Officials in Kramatorsk said a Russian attack cut power to the city, and officials in Russia's Rostov region said a Ukrainian drone killed one person; it was not clear whether that was before or after the truce began. AP said it could not verify either side's claims. The truce is due to end at 11:01 pm on 25 December, and Moscow had not answered calls to extend it (Euronews, PBS/AP). Zelenskyy said teams were working on another prisoner swap \"in the near future\" (PBS/AP). What it means: the first of three holiday pauses has mostly held, but nothing yet joins it to the New Year pause from 31 December.",
+      "status": "Stated · Putin, Zelenskyy; Allegation · Russian defence ministry; Allegation · Ukrainian officials",
+      "numbers": [
+        {
+          "k": "Truce due to end",
+          "v": "11:01 pm, 25 Dec (AP)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Euronews (AP)",
+          "url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i",
+          "primary": true
+        },
+        {
+          "name": "PBS NewsHour (AP)",
+          "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire"
+        }
+      ],
+      "differs": "End of the truce: 11:01 pm on 25 December (AP via Euronews and PBS) vs through 26 December (Trump, earlier).",
+      "link": "vladimir-putin-2026",
       "added": "2026-12-25"
     }
   ],

@@ -1,0 +1,349 @@
+{
+  "slug": "mohammed-bin-salman-2026",
+  "short": "Mohammed bin Salman",
+  "category": "People",
+  "regions": [
+    "World"
+  ],
+  "people": [
+    "Mohammed bin Salman"
+  ],
+  "companies": [],
+  "title": "Mohammed bin Salman in 2026: the Iran war, a Makkah defence pact and a scaled-back NEOM",
+  "dek": "Saudi Arabia's crown prince faced a war on his doorstep, signed a defence pact with Turkey and Pakistan and cut back NEOM. In December he skipped the G20.",
+  "seoTitle": "Mohammed bin Salman in 2026: timeline",
+  "importance": 3,
+  "status": "Crown Prince of Saudi Arabia since 21 Jun 2017 and Prime Minister since 27 Sep 2022",
+  "tone": "quiet",
+  "big": "58%",
+  "delta": "from 46% in 2016",
+  "deltaTone": "neutral",
+  "bigLabel": "Non-oil sector's share of Saudi GDP in 2026, as the crown prince told the G20 on 14 December (Saudi Gazette, Arab News). This is his government's figure.",
+  "updated": "2026-12-25",
+  "glance": {
+    "what": "Mohammed bin Salman, 41, is Saudi Arabia's crown prince and prime minister and runs the kingdom day to day. In 2026 Saudi Arabia was hit by Iranian and Houthi missiles and drones after the US–Israeli war on Iran began on 28 February. He signed a defence pact with Turkey and Pakistan in August, and NEOM, his flagship city project, was scaled back in January.",
+    "why": "Saudi Arabia is one of the world's largest oil exporters, so attacks on its oil sites and shipping through the Strait of Hormuz move fuel prices worldwide, including in India. Reports that he pushed Trump towards war with Iran, which Saudi officials deny, are part of the debate over how the war started.",
+    "next": "Houthi attacks on Saudi cities and oil sites continued in December. He has called for shipping in Hormuz to return to how it was before the war."
+  },
+  "keyNumbers": [
+    {
+      "label": "Non-oil share of GDP",
+      "value": "58%",
+      "note": "2026, his G20 figure",
+      "hot": true
+    },
+    {
+      "label": "Vision 2030 aims met",
+      "value": "93%",
+      "note": "his figure, 30 Sep"
+    },
+    {
+      "label": "Crown prince since",
+      "value": "21 Jun 2017"
+    },
+    {
+      "label": "Prime minister since",
+      "value": "27 Sep 2022"
+    }
+  ],
+  "forYou": "Attacks on Saudi oil sites and on ships in the Strait of Hormuz have pushed oil prices up and down through 2026, which feeds into fuel and travel costs in India; see the West Asia oil story. Air India's Saudi flights have also been suspended (see the winter flying story). This is information, not advice.",
+  "links": [
+    "west-asia-oil",
+    "donald-trump-2026",
+    "india-flying-winter-2026"
+  ],
+  "next": "Further Houthi attacks on the kingdom and the Saudi response; whether US–Iran talks resume; Vision 2030 project reviews.",
+  "upcoming": [],
+  "events": [
+    {
+      "date": "2017-06-21",
+      "dateLabel": "21 Jun 2017",
+      "phase": "leadership",
+      "title": "Background: named crown prince by his father, King Salman",
+      "summary": "Mohammed bin Salman, born on 31 August 1985 in Riyadh, became crown prince on 21 June 2017, replacing Muhammad bin Nayef as heir to the throne. On 27 September 2022 King Salman also appointed him prime minister. He is widely described as the kingdom's day-to-day ruler.",
+      "status": "Official data",
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mohammed_bin_Salman",
+          "primary": true
+        }
+      ],
+      "added": "2026-12-25"
+    },
+    {
+      "date": "2026-01-26",
+      "dateLabel": "26 Jan 2026",
+      "phase": "market",
+      "title": "Saudi Arabia scales back NEOM, his flagship desert megacity project",
+      "summary": "NEOM, the giant development in the north-west that the crown prince chairs, is to be \"significantly downscaled\", the Financial Times reported, citing people close to a review (Middle East Monitor). The Line, planned as a 170 km city of tall towers, is expected to become a more modest version, and the 2029 Asian Winter Games, due at the Trojena mountain resort, were postponed indefinitely (Euronews). NEOM told the FT it was \"phasing and prioritising\" projects. What it means: the kingdom is cutting back the costliest parts of Vision 2030, its plan to reduce dependence on oil.",
+      "status": "Reported · Financial Times; Stated · NEOM",
+      "key": true,
+      "numbers": [
+        {
+          "k": "The Line, original length",
+          "v": "170 km"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/01/26/neom-no-more-saudi-arabia-reduces-ambitious-plans-for-the-line-and-futuristic-megacity",
+          "primary": true
+        },
+        {
+          "name": "Middle East Monitor",
+          "url": "https://www.middleeastmonitor.com/20260126-saudi-arabia-to-drastically-scale-back-neom-megaproject-amid-mounting-costs-and-failures/"
+        }
+      ],
+      "differs": "The Line's planned towers: 500 metres tall (Euronews) vs 488 metres (Seoul Economic Daily, citing the Wall Street Journal).",
+      "added": "2026-12-25"
+    },
+    {
+      "date": "2026-01-27",
+      "dateLabel": "27 Jan 2026",
+      "phase": "world",
+      "title": "He tells Iran's president Saudi airspace will not be used to attack Iran",
+      "summary": "In a phone call with Iranian President Masoud Pezeshkian, the crown prince said Riyadh will not allow its airspace or territory to be used for military action against Tehran, the Saudi state news agency SPA reported (Reuters via Jerusalem Post). The call came as a US aircraft carrier and warships arrived in the region.",
+      "status": "Stated · Mohammed bin Salman (SPA)",
+      "sources": [
+        {
+          "name": "Jerusalem Post (Reuters)",
+          "url": "https://www.jpost.com/middle-east/article-884772",
+          "primary": true
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mohammed_bin_Salman"
+        }
+      ],
+      "added": "2026-12-25"
+    },
+    {
+      "date": "2026-03-02",
+      "dateLabel": "2 Mar 2026",
+      "phase": "world",
+      "title": "After US and Israeli strikes on Iran start a war, Saudi Arabia denies a report that it lobbied Trump to attack",
+      "summary": "The war began with US and Israeli strikes on Iran on 28 February, and Iran then fired missiles and drones at targets across Saudi Arabia, including the US embassy in Riyadh (Wikipedia). The Washington Post reported that Trump decided to strike after weeks of lobbying by Israel and Saudi Arabia. Fahad Nazer, spokesperson for the Saudi embassy in Washington, denied it: \"At no point in all our communication with the Trump Administration did we lobby the President to adopt a different policy\" (Saudi Gazette, Arab News).",
+      "status": "Allegation · Washington Post (unnamed sources); Stated · Saudi embassy (denial)",
+      "key": true,
+      "sources": [
+        {
+          "name": "Arab News",
+          "url": "https://www.arabnews.com/node/2635016/saudi-arabia",
+          "primary": true
+        },
+        {
+          "name": "Saudi Gazette",
+          "url": "https://saudigazette.com.sa/article/659343"
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Saudi_Arabia_in_the_2026_Iran_war"
+        }
+      ],
+      "link": "west-asia-oil",
+      "added": "2026-12-25"
+    },
+    {
+      "date": "2026-03-24",
+      "dateLabel": "24 Mar 2026",
+      "phase": "world",
+      "title": "New York Times reports say he urged Trump to keep up the war; Saudi officials deny it",
+      "summary": "The New York Times reported in mid-March that the crown prince advised Trump to \"keep hitting the Iranians hard\"; an unnamed Saudi source told Al Arabiya the report was false (Saudi Gazette, 16 March). On 24 March the NYT reported that he had called the campaign a \"historic opportunity\" to reshape the region. The Saudi government said: \"The kingdom of Saudi Arabia has always supported a peaceful resolution to this conflict, even before it began\" (Salon).",
+      "status": "Allegation · New York Times (unnamed sources); Stated · Saudi government (denial)",
+      "sources": [
+        {
+          "name": "Salon",
+          "url": "https://www.salon.com/2026/03/24/saudi-arabia-tells-trump-to-seize-historic-moment-and-continue-war-on-iran-report",
+          "primary": true
+        },
+        {
+          "name": "Saudi Gazette",
+          "url": "https://saudigazette.com.sa/article/659797/saudi-arabia/saudi-source-denies-nyt-report-on-kingdom-encouraging-war-with-iran"
+        }
+      ],
+      "added": "2026-12-25"
+    },
+    {
+      "date": "2026-04-08",
+      "dateLabel": "8 Apr 2026",
+      "phase": "market",
+      "title": "Report: most core Vision 2030 projects put under review as war costs mount",
+      "summary": "Most core projects under Vision 2030 have entered a review stage, the Wall Street Journal reported, citing Saudi officials (Seoul Economic Daily). The report said war-related revenue losses and costs had passed $10 billion and that Iran's disruption of the Strait of Hormuz had cut Saudi oil exports to about half their normal level. Saudi officials did not comment on the record in the report read.",
+      "status": "Reported · Wall Street Journal",
+      "numbers": [
+        {
+          "k": "War losses and costs (reported)",
+          "v": "over $10 billion"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Seoul Economic Daily (citing WSJ)",
+          "url": "https://en.sedaily.com/international/2026/04/08/saudi-vision-2030-under-full-review-as-middle-east-war",
+          "primary": true
+        }
+      ],
+      "added": "2026-12-25"
+    },
+    {
+      "date": "2026-05-04",
+      "dateLabel": "4 May 2026",
+      "phase": "world",
+      "title": "Saudi Arabia refuses US use of its airspace for a Hormuz shipping operation, the NYT reports",
+      "summary": "Trump spoke to the crown prince on 4 May, the first day of \"Project Freedom\", a US plan to guide ships through the Strait of Hormuz, and on the next two days, US officials told the New York Times. Saudi officials said US forces could not use Saudi airspace for the operation, which was shut down within 48 hours. A preliminary ceasefire was announced on 14 June. The NYT also reported, from people briefed by US officials, that he had urged Trump to continue the fighting; Saudi Arabia has denied this (Business Standard, reprinting the NYT).",
+      "status": "Reported · New York Times; Stated · Saudi officials",
+      "sources": [
+        {
+          "name": "Business Standard (NYT)",
+          "url": "https://www.business-standard.com/world-news/how-iran-war-ignited-a-clash-between-trump-and-saudi-crown-prince-126070200115_1.html",
+          "primary": true
+        }
+      ],
+      "added": "2026-12-25"
+    },
+    {
+      "date": "2026-08-01",
+      "dateLabel": "1 Aug 2026",
+      "phase": "world",
+      "title": "He raises concerns with Trump over planned strikes on Iran's energy sites, Axios reports",
+      "summary": "In a call with Trump, the crown prince expressed concern about planned large new strikes on Iranian energy targets, Axios reported, citing two US officials and a third source. \"The Saudis expressed concern and asked for clarity about the plan of action,\" one official said. The White House and the Saudi embassy declined to comment.",
+      "status": "Reported · Axios (unnamed sources)",
+      "sources": [
+        {
+          "name": "Axios",
+          "url": "https://axios.com/2026/08/01/saudi-crown-prince-trump-iran-attacks",
+          "primary": true
+        }
+      ],
+      "added": "2026-12-25"
+    },
+    {
+      "date": "2026-08-07",
+      "dateLabel": "7 Aug 2026",
+      "phase": "world",
+      "title": "He signs a joint defence pact with Turkey and Pakistan in Makkah",
+      "summary": "The crown prince, Turkish President Recep Tayyip Erdogan and Pakistani Prime Minister Shehbaz Sharif signed the Makkah Joint Defence Agreement. Under it, \"any armed attack on any one of the three countries will be regarded as an attack against them all\" (Asharq Al-Awsat). The statement gave no detail on each country's commitments (The National). Erdogan said the pact \"does not target any country\".",
+      "status": "Confirmed · Saudi, Turkish and Pakistani governments",
+      "key": true,
+      "sources": [
+        {
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/news/mena/2026/08/07/saudi-arabia-pakistan-and-turkey-sign-joint-defence-pact/",
+          "primary": true
+        },
+        {
+          "name": "Asharq Al-Awsat",
+          "url": "https://english.aawsat.com/gulf/5304626-%E2%80%98makkah-agreement%E2%80%99-defense-pact-between-saudi-arabia-t%C3%BCrkiye-and-pakistan"
+        }
+      ],
+      "added": "2026-12-25"
+    },
+    {
+      "date": "2026-09-30",
+      "dateLabel": "30 Sep 2026",
+      "phase": "leadership",
+      "title": "In his annual Shura Council speech he says Gulf security is 'indivisible' and vows a firm response to attacks",
+      "summary": "Giving the annual royal address to the Shura Council, the kingdom's appointed advisory body, the crown prince said attacks on Gulf states \"underscore that Gulf security and stability are indivisible\" and \"we will not hesitate to respond firmly to any threat or attack\" (The National). He announced a multinational maritime defence alliance to protect sea lanes, and said 93% of Vision 2030's programme aims had been achieved in ten years and that non-oil exports were up 155% on 2016 (Arab News).",
+      "status": "Stated · Mohammed bin Salman",
+      "key": true,
+      "numbers": [
+        {
+          "k": "Vision 2030 aims achieved (his figure)",
+          "v": "93%"
+        },
+        {
+          "k": "Non-oil exports vs 2016 (his figure)",
+          "v": "+155%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Arab News",
+          "url": "https://www.arabnews.pk/saudi-arabia/saudi-crown-prince-warns-of-regional-threats-hails-indivisibility-of-gulf-security-3002780",
+          "primary": true
+        },
+        {
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/news/gulf/2026/10/01/saudi-crown-prince-says-gulf-security-indivisible-amid-iran-threats/"
+        }
+      ],
+      "differs": "His pledge is translated as \"respond firmly\" (The National) and \"respond decisively\" (Arab News).",
+      "added": "2026-12-25"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "10 Dec 2026",
+      "phase": "world",
+      "title": "He skips the G20 summit in Florida after Houthi strikes on Riyadh",
+      "summary": "A senior Saudi official said the crown prince would stay in the kingdom to \"oversee efforts to protect the security of the Kingdom and the safety of its people and residents\" instead of attending the G20 summit at Trump National Doral near Miami (AP via WSB-TV, Al Arabiya). The decision followed a Houthi strike on Riyadh's Kingdom Tower that injured more than a dozen people. Foreign Minister Prince Faisal bin Farhan led the Saudi delegation instead.",
+      "status": "Stated · senior Saudi official",
+      "sources": [
+        {
+          "name": "AP via WSB-TV",
+          "url": "https://www.wsbtv.com/news/world/saudi-crown-prince/NDYSG5AS3Q6Z3O4MN47J242JQM/",
+          "primary": true
+        },
+        {
+          "name": "Al Arabiya",
+          "url": "https://english.alarabiya.net/News/saudi-arabia/2026/12/11/mbs-to-remain-in-saudi-arabia-to-oversee-efforts-to-protect-the-security-of-the-kingdom"
+        }
+      ],
+      "link": "west-asia-oil",
+      "added": "2026-12-25"
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "14 Dec 2026",
+      "phase": "world",
+      "title": "By video to the G20, he calls for shipping through Hormuz to return to pre-war conditions",
+      "summary": "Addressing the G20 summit by video, the crown prince called for sea traffic to return to conditions \"prevailing before Feb. 28\" and said protecting the Strait of Hormuz and Bab al-Mandab is a shared responsibility (Saudi Gazette, Arab News). Instability is pushing up \"energy, food and financing costs\", he said. He said the non-oil sector's share of Saudi GDP had risen from 46% in 2016 to 58% in 2026. Trump replied: \"Take care of yourself, Mohammed, we are with you\" (Reuters via Ynet).",
+      "status": "Stated · Mohammed bin Salman, Trump",
+      "key": true,
+      "numbers": [
+        {
+          "k": "Non-oil share of GDP (his figure)",
+          "v": "58% in 2026, from 46% in 2016"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Saudi Gazette",
+          "url": "https://saudigazette.com.sa/article/666961/saudi-arabia/saudi-crown-prince-tells-g20-cost-of-instability-extends-to-entire-global-economy",
+          "primary": true
+        },
+        {
+          "name": "Arab News",
+          "url": "https://www.arabnews.pk/saudi-arabia/saudi-crown-prince-calls-for-normal-shipping-in-hormuz-during-g20-video-address-3009972"
+        },
+        {
+          "name": "Ynet (Reuters)",
+          "url": "https://www.ynetnews.com/article/3cy84uz3s"
+        }
+      ],
+      "link": "donald-trump-2026",
+      "added": "2026-12-25"
+    },
+    {
+      "date": "2026-12-23",
+      "dateLabel": "23 Dec 2026",
+      "phase": "leadership",
+      "title": "He chairs the cabinet and receives Uzbekistan's presidential administration chief in Riyadh",
+      "summary": "As prime minister he chaired the weekly cabinet session in Riyadh on 22 December, which reviewed recent contacts with other countries, including a message from Bahrain's King Hamad (SPA). On 23 December he met Saida Mirziyoyeva, head of Uzbekistan's presidential administration, to discuss cooperation (Al Arabiya, citing SPA).",
+      "status": "Official data · SPA",
+      "sources": [
+        {
+          "name": "Saudi Press Agency",
+          "url": "https://www.spa.gov.sa/en/N2762403",
+          "primary": true
+        },
+        {
+          "name": "Al Arabiya",
+          "url": "https://english.alarabiya.net/News/saudi-arabia/2026/12/23/saudi-crown-prince-meets-uzbekistan-s-presidential-administration-chief-in-riyadh"
+        }
+      ],
+      "added": "2026-12-25"
+    }
+  ]
+}

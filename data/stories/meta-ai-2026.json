@@ -16,7 +16,7 @@
  "dek": "After Llama 4 disappointed, Meta spent billions on a new superintelligence lab, dropped the Llama name and shipped the Muse models.",
  "seoTitle": "Meta AI timeline 2025–2026: Llama 4 to Muse",
  "importance": 3,
- "status": "Releases open model Muse Glimmer 1.5 to run on a single PC; Florida subpoenas Meta over its Muse agent",
+ "status": "Dutch court bans sales of Meta's AI glasses in the Netherlands; Meta to appeal",
  "tone": "live",
  "big": "6",
  "delta": "releases in 6 months",
@@ -647,7 +647,33 @@
      "v": "Apache 2.0 (open)"
     }
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "dateLabel": "24 Dec 2026",
+   "phase": "law",
+   "title": "Dutch court bans sales of Meta's AI glasses in the Netherlands over privacy",
+   "summary": "A court in Amsterdam ordered an immediate ban on sales of Meta's AI glasses in the Netherlands on 24 December, in a case brought by Dutch privacy and consumer groups, AP reported. The court said it was \"sufficiently plausible that the glasses are also used to record others unnoticed\". It also barred Meta from using recordings of people living in the Netherlands to train AI models. If Meta does not comply, it faces fines of €100,000 a day from 18 January, up to €10 million. Meta said the ruling was \"based on an incorrect assessment\" of its products and that it would appeal. What it means: people in the Netherlands cannot buy the glasses for now; other European regulators may look at the ruling.",
+   "status": "Confirmed · Amsterdam court; appeal planned by Meta",
+   "numbers": [
+    {
+     "k": "Fine if Meta does not comply",
+     "v": "€100,000 a day, max €10 m"
+    }
+   ],
+   "sources": [
+    {
+     "name": "AP via PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns",
+     "primary": true
+    },
+    {
+     "name": "AP via ABC News",
+     "url": "https://abcnews.com/International/wireStory/dutch-court-bans-sales-meta-glasses-netherlands-citing-139164747"
+    }
+   ],
+   "added": "2026-12-25"
   }
  ],
- "updated": "2026-12-19"
+ "updated": "2026-12-25"
 }

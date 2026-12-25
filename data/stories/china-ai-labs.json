@@ -14,7 +14,7 @@
   "dek": "Cheap, open models from DeepSeek, Alibaba, Moonshot and Zhipu closed much of the gap with US labs, and sparked accusations of copying.",
   "seoTitle": "Chinese AI models 2025–2026: DeepSeek V4, Qwen, Kimi",
   "importance": 3,
-  "status": "DeepSeek, Alibaba, Moonshot and Z.ai among nine AI firms sued by four US states",
+  "status": "Zhipu publishes GLM-5.4 weights; Moonshot releases Kimi K3.2 Flash",
   "tone": "live",
   "big": "6",
   "delta": "releases in ~2 months",
@@ -737,7 +737,37 @@
       ],
       "differs": "TechNode and STAR Market Daily say all users get access within 24 hours; Let's Data Science says up to 12 hours. Let's Data Science names the Alibaba chip Zhenwu M890.",
       "added": "2026-12-22"
+    },
+    {
+      "date": "2026-12-23",
+      "dateLabel": "23 Dec 2026",
+      "phase": "tech",
+      "title": "Zhipu publishes the weights of GLM-5.4, its 754-billion-parameter loop model",
+      "summary": "Zhipu (Z.ai) released the weights of GLM-5.4 on Hugging Face and ModelScope on 23 December, a month after it launched the model, Pandaily and PANews reported, citing IT Home. The model has about 754 billion parameters and a one-million-token context window, and reads video, images, text and files (Pandaily). It uses a custom licence: free commercial use for most users, but AI service providers with more than $1 billion in yearly revenue must pass a Zhipu security review (Pandaily). What it means: developers can now download and run one of China's largest models themselves, if they have the hardware; the main files are about 780 GB.",
+      "status": "Reported · Pandaily, PANews (citing IT Home)",
+      "numbers": [
+        {
+          "k": "Parameters",
+          "v": "≈ 754 bn"
+        },
+        {
+          "k": "Context window",
+          "v": "1 m tokens"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Pandaily",
+          "url": "https://pandaily.com/zhipu-ai-glm-5-4-open-weights-754b-loop-transformer",
+          "primary": true
+        },
+        {
+          "name": "PANews",
+          "url": "https://panews.io/articles/01a2a55c-df0e-72d5-92d8-26ffadf739fe"
+        }
+      ],
+      "added": "2026-12-25"
     }
   ],
-  "updated": "2026-12-22"
+  "updated": "2026-12-25"
 }

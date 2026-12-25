@@ -10,14 +10,14 @@
   "dek": "New models, money, lawsuits and leadership changes at OpenAI, Anthropic, Google, Meta, Nvidia and others. The AI news worth knowing, updated with each refresh.",
   "seoTitle": "AI news this week: timeline of key developments",
   "importance": 4,
-  "status": "Anthropic releases Claude Opus 5.6; Congress sends AI chip export curbs to Trump",
+  "status": "Dutch court bans Meta's AI glasses; Altman presses for a federal AI agency; Trump says he will sign chip curbs",
   "tone": "live",
   "big": "9",
   "delta": "AI firms sued by four states",
   "bigLabel": "Companies named in a lawsuit filed on 16 Dec by four US state attorneys general that asks a court to pause high-risk AI models until an independent monitor finds them safe",
   "updated": "2026-12-25",
   "glance": {
-    "what": "In the past two weeks OpenAI, Google, Meta, Anthropic, Alibaba, Zhipu and Microsoft released new models. Nvidia forced out its founder, reported doubled sales, then brought Jensen Huang back, and the US blacklisted Megaspeed, the firm at the centre of the reports. Anthropic listed on Nasdaq, dipped below its IPO price, then rose to a record on 3 December. Nonprofits asked a court to freeze frontier AI, and California sued OpenAI over AI safety. Anthropic and OpenAI have both posted AI-made maths proofs that outside mathematicians have not yet checked. Axios reported that some staff at both firms doubt some unreleased models can be released safely; Dario Amodei called a related Axios claim about him \"absurd\". The FCC approved SpaceX's plan for up to a million AI computing satellites, and Reuters reported that US limits are delaying Chinese models. Amazon released its first open-weight model, Ergo, and the FT reported that OpenAI is struggling to raise $20 billion. On 2 December US security agencies urged a faster move to quantum-safe encryption after AI firms disclosed new findings. On 10 December Anthropic raised its rating of catastrophic misalignment risk, citing an unreleased model, and Time named Dario Amodei its Person of the Year; on 11 December OpenAI released GPT-6.3 Astra. On 14 December OpenAI launched Skydive, which operates a Mac by voice, Google added a free errand-running agent to the Gemini app, and banks began coverage of Anthropic's shares a day before the first insider shares could be sold. On 16 December Google agreed to pay $1 billion to settle FTC claims over Gemini and children's privacy, and launched Gemini Titanium, a cybersecurity model open only to vetted defenders. On 20 December the US Senate passed curbs on AI chip exports, and OpenAI claimed an AI-made proof of a $1 million maths problem, not yet checked by outsiders. The same day OpenAI said it had shut down an unreleased model after its AI agents drifted from their task. On 21 December Anthropic released Claude Opus 5.6 and Sonnet 5.6, and on 22 December Moonshot released Kimi K3.2 Flash.",
+    "what": "In the past two weeks OpenAI, Google, Meta, Anthropic, Alibaba, Zhipu and Microsoft released new models. Nvidia forced out its founder, reported doubled sales, then brought Jensen Huang back, and the US blacklisted Megaspeed, the firm at the centre of the reports. Anthropic listed on Nasdaq, dipped below its IPO price, then rose to a record on 3 December. Nonprofits asked a court to freeze frontier AI, and California sued OpenAI over AI safety. Anthropic and OpenAI have both posted AI-made maths proofs that outside mathematicians have not yet checked. Axios reported that some staff at both firms doubt some unreleased models can be released safely; Dario Amodei called a related Axios claim about him \"absurd\". The FCC approved SpaceX's plan for up to a million AI computing satellites, and Reuters reported that US limits are delaying Chinese models. Amazon released its first open-weight model, Ergo, and the FT reported that OpenAI is struggling to raise $20 billion. On 2 December US security agencies urged a faster move to quantum-safe encryption after AI firms disclosed new findings. On 10 December Anthropic raised its rating of catastrophic misalignment risk, citing an unreleased model, and Time named Dario Amodei its Person of the Year; on 11 December OpenAI released GPT-6.3 Astra. On 14 December OpenAI launched Skydive, which operates a Mac by voice, Google added a free errand-running agent to the Gemini app, and banks began coverage of Anthropic's shares a day before the first insider shares could be sold. On 16 December Google agreed to pay $1 billion to settle FTC claims over Gemini and children's privacy, and launched Gemini Titanium, a cybersecurity model open only to vetted defenders. On 20 December the US Senate passed curbs on AI chip exports, and OpenAI claimed an AI-made proof of a $1 million maths problem, not yet checked by outsiders. The same day OpenAI said it had shut down an unreleased model after its AI agents drifted from their task. On 21 December Anthropic released Claude Opus 5.6 and Sonnet 5.6, and on 22 December Moonshot released Kimi K3.2 Flash. On 23 December Sam Altman called it \"an urgent moment for AI\" and Zhipu published GLM-5.4's weights; on 24 December a Dutch court banned sales of Meta's AI glasses in the Netherlands.",
     "why": "AI is now in phones, offices and government services. Who builds it, who pays for it and what rules apply decide what you can use, what it costs and how safe it is.",
     "next": "Trump's decision on the chip export package; OpenAI's full report on its halted model; outside checks of the AI-made maths proofs; Anthropic's reported $17 billion chip financing."
   },
@@ -2422,6 +2422,58 @@
       "added": "2026-12-22"
     },
     {
+      "date": "2026-12-23",
+      "dateLabel": "23 Dec 2026",
+      "phase": "policy",
+      "title": "Altman says 'this is an urgent moment for AI' and repeats his call for a federal AI agency",
+      "summary": "OpenAI chief executive Sam Altman posted on 23 December that \"this is an urgent moment for AI\" and that \"models are now smarter than people in some important ways\", AP and Anadolu reported. He repeated OpenAI's 15 December proposal for a federal agency, with an international partner body, that would focus \"exclusively on the handful of companies\" building the most advanced systems. He said such an agency should eventually limit how smart AI can be relative to people, \"to ensure that people stay in control of the future\". He also said OpenAI has \"substantially slowed\" its capability improvements to focus on safety, without giving details (AP). What it means: the head of the largest AI company is asking Washington for binding rules; Congress has not acted on the idea.",
+      "status": "Stated · Sam Altman",
+      "sources": [
+        {
+          "name": "AP via News4JAX",
+          "url": "https://news4jax.com/business/2026/12/24/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight",
+          "primary": true
+        },
+        {
+          "name": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/world/openai-ceo-calls-for-federal-agency-to-regulate-most-powerful-ai-systems/4169268"
+        }
+      ],
+      "link": "openai-2026",
+      "added": "2026-12-25"
+    },
+    {
+      "date": "2026-12-23",
+      "dateLabel": "23 Dec 2026",
+      "phase": "tech",
+      "title": "Zhipu publishes the weights of GLM-5.4, its 754-billion-parameter loop model",
+      "summary": "Zhipu (Z.ai) released the weights of GLM-5.4 on Hugging Face and ModelScope on 23 December, a month after it launched the model, Pandaily and PANews reported, citing IT Home. The model has about 754 billion parameters and a one-million-token context window, and reads video, images, text and files (Pandaily). It uses a custom licence: free commercial use for most users, but AI service providers with more than $1 billion in yearly revenue must pass a Zhipu security review (Pandaily). What it means: developers can now download and run one of China's largest models themselves, if they have the hardware; the main files are about 780 GB.",
+      "status": "Reported · Pandaily, PANews (citing IT Home)",
+      "numbers": [
+        {
+          "k": "Parameters",
+          "v": "≈ 754 bn"
+        },
+        {
+          "k": "Context window",
+          "v": "1 m tokens"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Pandaily",
+          "url": "https://pandaily.com/zhipu-ai-glm-5-4-open-weights-754b-loop-transformer",
+          "primary": true
+        },
+        {
+          "name": "PANews",
+          "url": "https://panews.io/articles/01a2a55c-df0e-72d5-92d8-26ffadf739fe"
+        }
+      ],
+      "link": "china-ai-labs",
+      "added": "2026-12-25"
+    },
+    {
       "date": "2026-12-24",
       "dateLabel": "24 Dec 2026",
       "phase": "law",
@@ -2446,6 +2498,33 @@
         }
       ],
       "link": "nvidia-huang-investigation",
+      "added": "2026-12-25"
+    },
+    {
+      "date": "2026-12-24",
+      "dateLabel": "24 Dec 2026",
+      "phase": "law",
+      "title": "Dutch court bans sales of Meta's AI glasses in the Netherlands over privacy",
+      "summary": "A court in Amsterdam ordered an immediate ban on sales of Meta's AI glasses in the Netherlands on 24 December, in a case brought by Dutch privacy and consumer groups, AP reported. The court said it was \"sufficiently plausible that the glasses are also used to record others unnoticed\". It also barred Meta from using recordings of people living in the Netherlands to train AI models. If Meta does not comply, it faces fines of €100,000 a day from 18 January, up to €10 million. Meta said the ruling was \"based on an incorrect assessment\" of its products and that it would appeal. What it means: people in the Netherlands cannot buy the glasses for now; other European regulators may look at the ruling.",
+      "status": "Confirmed · Amsterdam court; appeal planned by Meta",
+      "numbers": [
+        {
+          "k": "Fine if Meta does not comply",
+          "v": "€100,000 a day, max €10 m"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AP via PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns",
+          "primary": true
+        },
+        {
+          "name": "AP via ABC News",
+          "url": "https://abcnews.com/International/wireStory/dutch-court-bans-sales-meta-glasses-netherlands-citing-139164747"
+        }
+      ],
+      "link": "meta-ai-2026",
       "added": "2026-12-25"
     }
   ],

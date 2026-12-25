@@ -14,15 +14,15 @@
  "dek": "After Maduro's capture, the US cut off Cuba's oil. Blackouts followed. Now reports say Washington has offered Cuba's leaders exile, with military options in reserve.",
  "seoTitle": "US–Cuba crisis 2026: timeline",
  "importance": 4,
- "status": "Cuba's UN ambassador denies leaders are exploring exile, says Cuba is 'ready for dialogue'",
+ "status": "Trinidad and Tobago downgrades ties and withdraws diplomats; Havana on edge over reports of US military plans",
  "tone": "hot",
  "big": "3–6",
  "delta": "Cuban leaders reportedly offered exile",
  "deltaTone": "neutral",
  "bigLabel": "Senior Cuban officials offered exile in Turkey, according to a New York Times report of 11 December citing anonymous US officials. Washington has not confirmed it; Cuba's UN ambassador says reports of leaders exploring exile are untrue.",
- "updated": "2026-12-21",
+ "updated": "2026-12-25",
  "glance": {
-  "what": "A US oil blockade has left Cuba with long daily blackouts, and its economy minister says GDP will shrink 12% this year. Reports say the US has offered Cuba's top leaders exile in Turkey and has military plans awaiting approval; ABC News reports the US wants an answer before the end of the year. Cuba calls the reports lies, has revised its emergency plans for possible US air strikes and is training more reservists. On 15 December it said it would pardon 709 prisoners before Christmas. On 18 December Trump said something \"very dramatic and positive\" would happen in Cuba within two years; on 19 December President Díaz-Canel said Cuba would be \"hell on Earth for any invader\" but was willing to talk.",
+  "what": "A US oil blockade has left Cuba with long daily blackouts, and its economy minister says GDP will shrink 12% this year. Reports say the US has offered Cuba's top leaders exile in Turkey and has military plans awaiting approval; ABC News reports the US wants an answer before the end of the year. Cuba calls the reports lies, has revised its emergency plans for possible US air strikes and is training more reservists. On 15 December it said it would pardon 709 prisoners before Christmas. On 18 December Trump said something \"very dramatic and positive\" would happen in Cuba within two years; on 19 December President Díaz-Canel said Cuba would be \"hell on Earth for any invader\" but was willing to talk. On 24 December Trinidad and Tobago downgraded diplomatic ties with Cuba and withdrew its diplomats, about ten days after Colombia cut ties.",
   "why": "About 11 million people live in Cuba, and the UN says the shortages are costing lives. Any US military action against Cuba would be a major event for the Americas and could affect migration, oil markets and US relations with Russia and China.",
   "next": "Whether Trump approves military action or more talks; three of The Atlantic's sources said a decision could come this month, before the new US Congress meets in early January. Cuba says it will not hand over its sovereignty."
  },
@@ -378,6 +378,34 @@
     }
    ],
    "added": "2026-12-21"
+  },
+  {
+   "date": "2026-12-24",
+   "dateLabel": "24 Dec 2026",
+   "phase": "world",
+   "title": "Trinidad and Tobago downgrades ties with Cuba and pulls its diplomats out of Havana",
+   "summary": "Trinidad and Tobago's foreign ministry said on 24 December that it was downgrading diplomatic relations with Cuba \"effective immediately\" and withdrawing its diplomats from Havana. It said the move \"does not imply the breakdown of consular relations\" and that it would make arrangements for its citizens in Cuba, including students (TTT News). It gave no public reason. Cuba's foreign ministry said the decision showed \"total submission to the US policy\" (Al Jazeera). It comes about ten days after Colombia cut ties with Cuba (CiberCuba). Separately, Reuters reported from Havana that residents are on edge over US media reports, citing anonymous sources, that Washington is weighing military action; a US defence official called recent Caribbean exercises \"a routine part of maintaining military readiness\". What it means: Cuba is losing diplomatic partners in its own region as US pressure grows.",
+   "status": "Confirmed · Trinidad and Tobago foreign ministry; Stated · Cuban foreign ministry",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount",
+     "primary": true
+    },
+    {
+     "name": "TTT News",
+     "url": "https://www.ttt.live/government-moves-to-downgrade-diplomatic-ties-with-cuba-withdraw-personnel-from-havana/"
+    },
+    {
+     "name": "Reuters via Hawaii Tribune-Herald",
+     "url": "https://www.hawaiitribune-herald.com/2026/12/25/nation-world-news/cuba-on-edge-as-rumors-of-potential-us-military-action-rattle-island/"
+    },
+    {
+     "name": "CiberCuba",
+     "url": "https://en.cibercuba.com/noticias/2026-12-25-u1-e135253-s27061-nid349132-otro-reves-diplomatico-regimen-cubano-trinidad"
+    }
+   ],
+   "added": "2026-12-25"
   }
  ]
 }

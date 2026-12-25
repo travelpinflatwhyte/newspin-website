@@ -16,7 +16,7 @@
  "dek": "From GPT-4.5 to GPT-6 in 19 months, plus a confidential IPO filing, billions in losses and a race with Anthropic.",
  "seoTitle": "OpenAI timeline 2025–2026: GPT-5 to GPT-6, IPO",
  "importance": 4,
- "status": "Opens unreleased GPT-Ada to a few partners; shut down another model after its agents drifted",
+ "status": "Altman calls it 'an urgent moment for AI' and presses for a federal agency; GPT-Ada opened to a few partners",
  "tone": "live",
  "big": "≈ $50 bn",
  "delta": "annualised, end-Nov",
@@ -1386,7 +1386,27 @@
     }
    ],
    "added": "2026-12-22"
+  },
+  {
+   "date": "2026-12-23",
+   "dateLabel": "23 Dec 2026",
+   "phase": "policy",
+   "title": "Altman says 'this is an urgent moment for AI' and repeats his call for a federal AI agency",
+   "summary": "OpenAI chief executive Sam Altman posted on 23 December that \"this is an urgent moment for AI\" and that \"models are now smarter than people in some important ways\", AP and Anadolu reported. He repeated OpenAI's 15 December proposal for a federal agency, with an international partner body, that would focus \"exclusively on the handful of companies\" building the most advanced systems. He said such an agency should eventually limit how smart AI can be relative to people, \"to ensure that people stay in control of the future\". He also said OpenAI has \"substantially slowed\" its capability improvements to focus on safety, without giving details (AP). What it means: the head of the largest AI company is asking Washington for binding rules; Congress has not acted on the idea.",
+   "status": "Stated · Sam Altman",
+   "sources": [
+    {
+     "name": "AP via News4JAX",
+     "url": "https://news4jax.com/business/2026/12/24/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight",
+     "primary": true
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/world/openai-ceo-calls-for-federal-agency-to-regulate-most-powerful-ai-systems/4169268"
+    }
+   ],
+   "added": "2026-12-25"
   }
  ],
- "updated": "2026-12-22"
+ "updated": "2026-12-25"
 }

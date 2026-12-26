@@ -9,12 +9,12 @@
   "dek": "From a clean October day to Diwali smog, Stage III curbs and their lifting. How Delhi's air turned this season, and what the rules mean for you.",
   "seoTitle": "Delhi AQI and GRAP 2026: winter pollution timeline",
   "importance": 4,
-  "status": "'Very poor' and worsening: daily AQI 359 on 21 Dec",
+  "status": "'Very poor' over Christmas; some stations 'severe'; light rain forecast",
   "tone": "hot",
-  "big": "359",
-  "delta": "▲ from 304",
-  "bigLabel": "Delhi's 24-hour average AQI on Monday 21 Dec (PTI), in the 'very poor' band. The early-warning system says 'severe' is possible by 23 Dec.",
-  "updated": "2026-12-22",
+  "big": "340",
+  "delta": "▼ from 359 on 21 Dec",
+  "bigLabel": "Delhi's 24-hour average AQI on Wednesday 23 Dec (CPCB via ANI), still 'very poor'. Some stations read above 400 ('severe') on 24 and 26 Dec.",
+  "updated": "2026-12-26",
   "glance": {
     "what": "Delhi's daily AQI rose to 359 on 21 December, up from 304 a day earlier and 248 on 19 December, in the 'very poor' band. Fog and cold mornings continue.",
     "why": "Air in the 'very poor' and 'severe' bands harms everyone's lungs, especially children, older people and anyone with asthma or heart disease. Each GRAP stage adds limits on construction, vehicles and burning.",
@@ -22,9 +22,9 @@
   },
   "keyNumbers": [
     {
-      "label": "Daily AQI, 20 Dec",
-      "value": "304",
-      "note": "very poor; 248 on 19 Dec",
+      "label": "Daily AQI, 23 Dec",
+      "value": "340",
+      "note": "very poor; 359 on 21 Dec",
       "hot": true
     },
     {
@@ -51,7 +51,7 @@
       "text": "Entry curbs on non-BS-VI outside vehicles end"
     }
   ],
-  "next": "The official early-warning system says the air may turn 'severe' by 23 December; whether GRAP curbs are tightened; the fog season.",
+  "next": "Light rain forecast for 26–27 December; whether it clears the air; whether GRAP curbs change; the fog season.",
   "links": [
     "west-asia-oil"
   ],
@@ -1582,7 +1582,41 @@
         }
       ],
       "added": "2026-12-22"
+    },
+    {
+      "date": "2026-12-26",
+      "dateLabel": "26 Dec 2026",
+      "phase": "data",
+      "title": "Delhi's air stays 'very poor' over Christmas, with some stations 'severe'; light rain forecast",
+      "summary": "Delhi's 24-hour average AQI was 340 on the afternoon of Wednesday 23 December, in the 'very poor' band, and the 7 am reading on Christmas Eve was 367, with 10 stations in the 'severe' band led by Jahangirpuri at 463 (CPCB data via ANI, Open). Dense fog cut visibility at Delhi airport to 50 metres on 23 December, causing 11 cancellations. Early on Saturday 26 December Sonia Vihar read 428, and Wazirpur, Jahangirpuri and Vivek Vihar were also above 400 (CPCB, Business Standard). The weather office forecasts very light to light rain on Saturday evening and on Sunday. What it means: children, older people and anyone with heart or lung disease should limit time outdoors.",
+      "status": "Official data",
+      "numbers": [
+        {
+          "k": "Daily AQI, 23 Dec",
+          "v": "340 (very poor)"
+        },
+        {
+          "k": "AQI, 24 Dec 7 am",
+          "v": "367; 10 stations severe"
+        },
+        {
+          "k": "Sonia Vihar, 26 Dec 1 am",
+          "v": "428"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Open (ANI)",
+          "url": "https://openthemagazine.com/india/delhi-aqi-jumps-to-367-on-christmas-eve-10-areas-in-severe-zone-as-dense-fog-triggers-airport-advisory",
+          "primary": true
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/india-news/delhi-air-very-poor-as-aqi-tops-400-at-many-stations-rain-likely-today-126122600110_1.html"
+        }
+      ],
+      "added": "2026-12-26"
     }
   ],
-  "deltaTone": "bad"
+  "deltaTone": "neutral"
 }

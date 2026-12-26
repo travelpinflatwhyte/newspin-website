@@ -36,5 +36,5 @@ Most of these people also appear in a company timeline (openai-2026, anthropic-2
 - [x] Benjamin Netanyahu (benjamin-netanyahu-2026, 2026-12-23)
 - [x] Ursula von der Leyen (ursula-von-der-leyen-2026, 2026-12-24)
 - [x] Mohammed bin Salman (mohammed-bin-salman-2026, 2026-12-25)
-- [ ] Luiz Inácio Lula da Silva
+- [x] Luiz Inácio Lula da Silva (luiz-inacio-lula-da-silva-2026, 2026-12-26)
 - [ ] Mukesh Ambani

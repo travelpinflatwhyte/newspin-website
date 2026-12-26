@@ -9,11 +9,11 @@
   "people": [
     "Sheikh Hasina"
   ],
-  "title": "Sheikh Hasina's return: Bangladesh's ex-PM, a death sentence and a 25–27 December window",
-  "dek": "Ousted in 2024 and sentenced to death in absentia, Sheikh Hasina now says she may go home from India between 25 and 27 December. Dhaka wants her extradited.",
+  "title": "Sheikh Hasina's return: Bangladesh's ex-PM, a death sentence and a 28 December border plan",
+  "dek": "Ousted in 2024 and sentenced to death in absentia, Sheikh Hasina's party now says she will cross from India at Benapole on 28 December. Dhaka says she will be arrested.",
   "seoTitle": "Sheikh Hasina's return to Bangladesh: timeline",
   "importance": 4,
-  "status": "No return on 25 Dec; spokesperson says plan for 27 Dec stands; SWAT and prison vans at Dhaka airport",
+  "status": "Awami League says she will cross at Benapole on 28 Dec; Dhaka says she will be arrested",
   "tone": "hot",
   "big": "9",
   "delta": "killed in 19 Dec clashes (police)",
@@ -23,7 +23,7 @@
   "glance": {
     "what": "Sheikh Hasina was Bangladesh's prime minister for 15 years. She fled to India in August 2024 after a deadly crackdown on protests, and in November 2025 a tribunal in Dhaka sentenced her to death in absentia. On 22 December she said she may return home between 25 and 27 December 2026.",
     "why": "Her plan has set off deadly clashes between supporters of her banned party and security forces. It also puts India in a hard spot: Bangladesh's government has formally asked Delhi to extradite her, and India says it is examining the request.",
-    "next": "Hasina's spokesperson says she still plans to return by 27 December. Indian media report a possible flight from Kolkata on 27 December, with the Benapole land crossing on 28 December as a fallback. Dhaka says she has no legal way to enter and will face the law."
+    "next": "The Awami League says she will cross by land at Benapole on the morning of 28 December and has asked supporters to gather in Jashore. Bangladesh's High Commission calls this propaganda and says she would be arrested; India says she needs a Bangladeshi travel document."
   },
   "keyNumbers": [
     {
@@ -51,12 +51,12 @@
   "forYou": "For readers in India this is about a neighbour and about Delhi's choices: India has said it is examining Dhaka's extradition request and that a voluntary return is a separate matter. Anyone travelling to or doing business in Bangladesh, especially around Gopalganj and Madaripur, may face road blockades and closed shops during the lockdown.",
   "upcoming": [
     {
-      "date": "2026-12-27",
-      "label": "27 Dec",
-      "text": "Date Hasina's spokesperson gave for a Kolkata–Dhaka flight (NDTV via Free Press Journal); an Awami League leader mentioned a road crossing at Benapole on 28 Dec as a fallback (News Karnataka)"
+      "date": "2026-12-28",
+      "label": "28 Dec",
+      "text": "Date the Awami League gave for Hasina to cross by land at Benapole, in the morning (ANI, PTI)"
     }
   ],
-  "next": "Whether Hasina tries to return on 26–27 December (or by land on 28 December) and how Dhaka responds; India's answer to Dhaka's extradition request.",
+  "next": "Whether Hasina tries to cross at Benapole on 28 December and how Dhaka and Delhi respond; India's answer to Dhaka's extradition request.",
   "links": [],
   "events": [
     {
@@ -451,6 +451,30 @@
       ],
       "differs": "Security deployment: about 10,000 personnel across six districts (Daily Times of Bangladesh, 24 Dec) vs about 10,000 including 135 BGB platoons across Dhaka, border crossings and 11 districts (PTI, 25 Dec).",
       "added": "2026-12-25"
+    },
+    {
+      "date": "2026-12-25",
+      "dateLabel": "25 Dec 2026",
+      "phase": "world",
+      "title": "Awami League now says Hasina will cross by land at Benapole on 28 December; Dhaka calls it 'misleading propaganda'",
+      "summary": "In a statement on Friday 25 December, Sheikh Hasina's Awami League said she would return \"on the morning of December 28, 2026\" through the Benapole land port on the India–Bangladesh border, and asked supporters to gather in Sharsha, in Jashore district (ANI, PTI). This replaces the plan, given by her spokesperson earlier, for a flight on 27 December. Saidur Rahman, press minister at Bangladesh's High Commission in New Delhi, called the announcement \"misleading propaganda\" and said she has no valid passport or travel permit (PTI). The High Commission warned she would be arrested immediately (Tribune). India's foreign ministry has said she needs a travel document from Bangladesh. What it means: the stand-off now centres on the Petrapole–Benapole crossing on 28 December.",
+      "status": "Stated · Awami League, Bangladesh High Commission",
+      "sources": [
+        {
+          "name": "The Tribune (ANI)",
+          "url": "https://www.tribuneindia.com/news/world/sheikh-hasina-to-return-to-bangladesh-on-december-28-says-awami-league/",
+          "primary": true
+        },
+        {
+          "name": "DT Next (PTI)",
+          "url": "https://www.dtnext.in/news/world/bangladesh-tightens-security-ahead-of-ousted-pm-hasinas-new-return-date"
+        },
+        {
+          "name": "The Tribune",
+          "url": "https://www.tribuneindia.com/news/india/sheikh-hasina-pushes-bangladesh-return-date-to-december-28-via-benapole/"
+        }
+      ],
+      "added": "2026-12-26"
     }
   ]
 }

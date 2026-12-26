@@ -14,17 +14,17 @@
  "dek": "After Maduro's capture, the US cut off Cuba's oil. Blackouts followed. Now reports say Washington has offered Cuba's leaders exile, with military options in reserve.",
  "seoTitle": "US–Cuba crisis 2026: timeline",
  "importance": 4,
- "status": "Trinidad and Tobago downgrades ties and withdraws diplomats; Havana on edge over reports of US military plans",
+ "status": "US warship filmed about 12 km off Cuba; Trump says he will decide on military action \"in the next couple of weeks\"",
  "tone": "hot",
  "big": "3–6",
  "delta": "Cuban leaders reportedly offered exile",
  "deltaTone": "neutral",
  "bigLabel": "Senior Cuban officials offered exile in Turkey, according to a New York Times report of 11 December citing anonymous US officials. Washington has not confirmed it; Cuba's UN ambassador says reports of leaders exploring exile are untrue.",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "glance": {
-  "what": "A US oil blockade has left Cuba with long daily blackouts, and its economy minister says GDP will shrink 12% this year. Reports say the US has offered Cuba's top leaders exile in Turkey and has military plans awaiting approval; ABC News reports the US wants an answer before the end of the year. Cuba calls the reports lies, has revised its emergency plans for possible US air strikes and is training more reservists. On 15 December it said it would pardon 709 prisoners before Christmas. On 18 December Trump said something \"very dramatic and positive\" would happen in Cuba within two years; on 19 December President Díaz-Canel said Cuba would be \"hell on Earth for any invader\" but was willing to talk. On 24 December Trinidad and Tobago downgraded diplomatic ties with Cuba and withdrew its diplomats, about ten days after Colombia cut ties.",
+  "what": "A US oil blockade has left Cuba with long daily blackouts, and its economy minister says GDP will shrink 12% this year. Reports say the US has offered Cuba's top leaders exile in Turkey and has military plans awaiting approval; ABC News reports the US wants an answer before the end of the year. Cuba calls the reports lies, has revised its emergency plans for possible US air strikes and is training more reservists. On 15 December it said it would pardon 709 prisoners before Christmas. On 18 December Trump said something \"very dramatic and positive\" would happen in Cuba within two years; on 19 December President Díaz-Canel said Cuba would be \"hell on Earth for any invader\" but was willing to talk. On 24 December Trinidad and Tobago downgraded diplomatic ties with Cuba and withdrew its diplomats, about ten days after Colombia cut ties. On 25 December Reuters verified a video of the US Navy ship USS Hershel \"Woody\" Williams about 12 km off Cuba's coast; the US has not said why it was there. Trump said on 24 December he would decide \"in the next couple of weeks\" whether military operations were necessary.",
   "why": "About 11 million people live in Cuba, and the UN says the shortages are costing lives. Any US military action against Cuba would be a major event for the Americas and could affect migration, oil markets and US relations with Russia and China.",
-  "next": "Whether Trump approves military action or more talks; three of The Atlantic's sources said a decision could come this month, before the new US Congress meets in early January. Cuba says it will not hand over its sovereignty."
+  "next": "Whether Trump approves military action or more talks; he said on 24 December he would decide \"in the next couple of weeks\". The new US Congress meets in early January. Cuba says it will not hand over its sovereignty."
  },
  "keyNumbers": [
   {
@@ -57,7 +57,7 @@
  ],
  "forYou": "For most readers nothing changes directly. A US military operation in the Caribbean could move oil prices and disrupt flights and travel to Cuba.",
  "upcoming": [],
- "next": "Whether talks resume; whether Trump approves a military operation; the new US Congress meets in early January.",
+ "next": "Trump's decision on military action, which he says will come \"in the next couple of weeks\"; whether talks resume; the new US Congress meets in early January.",
  "links": [
   "west-asia-oil",
   "us-tariffs-2026"
@@ -406,6 +406,32 @@
     }
    ],
    "added": "2026-12-25"
+  },
+  {
+   "date": "2026-12-25",
+   "dateLabel": "25 Dec 2026",
+   "phase": "world",
+   "title": "Reuters verifies video of a US Navy warship about 12 km off Cuba's coast",
+   "summary": "Reuters said on 25 December it had verified a video, filmed on 24 December by passengers on the cruise ship MS Volendam, showing the US Navy ship USS Hershel \"Woody\" Williams about 12 km (7.5 miles) off Playa Covarrubias, roughly a 10-hour drive from Havana. Reuters identified the ship by matching its stern and deck with archive images, and ship-tracking data showed it passing alongside the cruise ship. Al Jazeera describes the vessel as an expeditionary sea base, a floating staging hub for helicopters and special operations. US Southern Command and Cuba's embassy in the US did not immediately respond to Reuters (Irish Times). Separately, Trump said on 24 December he would decide \"in the next couple of weeks\" whether military operations were necessary (Al Jazeera). What it means: a US military ship has been seen close to Cuba's shore while Washington weighs its options; its purpose has not been stated.",
+   "status": "Confirmed · Reuters (video verified); Stated · Trump",
+   "numbers": [
+    {
+     "k": "Distance from Cuban shore",
+     "v": "about 12 km (7.5 miles)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow",
+     "primary": true
+    },
+    {
+     "name": "Reuters via Irish Times",
+     "url": "https://www.irishtimes.com/world/americas/2026/12/26/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount/"
+    }
+   ],
+   "added": "2026-12-26"
   }
  ]
 }

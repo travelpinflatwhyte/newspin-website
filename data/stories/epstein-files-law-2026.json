@@ -10,23 +10,24 @@
   "people": [
     "Donald Trump",
     "Thomas Massie",
-    "Todd Blanche"
+    "Todd Blanche",
+    "Robert Garcia"
   ],
   "title": "The Epstein files: Congress overrides Trump's veto",
   "dek": "On 17 December Congress overrode Trump's veto of a second law on releasing the Jeffrey Epstein files. The Justice Department says it will fight parts of it.",
   "seoTitle": "Epstein files veto override: what the new law does",
   "importance": 4,
-  "status": "Law in force; survivors and Oklahoma sue; Justice Department to challenge parts",
+  "status": "Justice Department turns down Oversight Democrats' request for copies; lawsuits pending",
   "tone": "hot",
   "big": "98–1",
   "delta": "Senate vote to override",
   "deltaTone": "neutral",
   "bigLabel": "Senate vote on 17 December to override the veto; the House voted 415–5 the same day (AP, ABC News, Al Jazeera)",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "glance": {
     "what": "On 17 December the House voted 415 to 5 and the Senate 98 to 1 to override President Trump's veto of the Epstein Files Transparency Act II, so it became law without his signature. It lets members of Congress, state attorneys general and survivors sue the Justice Department in federal court to force the release of more files on Jeffrey Epstein and Ghislaine Maxwell, and limits the reasons the department can give for holding documents back (ABC News, AP).",
     "why": "Overriding a veto needs a two-thirds vote in both chambers, which is rare. Trump called the bill \"old, yesterday's news\" and said it would hurt victims' privacy; most of his own party voted against him. Under a first law signed in November 2025, the department released about 3 million of roughly 6 million pages and withheld the rest.",
-    "next": "Attorney General Todd Blanche said the department will fight parts of the law in court and comply with the parts it considers constitutional. The incoming House Oversight chair has asked for documents by 24 December."
+    "next": "Attorney General Todd Blanche said the department will fight parts of the law in court. On 24 December the department turned down the incoming House Oversight chair's request for copies of the files, pointing him to its reading room; he says Democrats will press the issue when they take the House majority in January. The lawsuits by survivors and Oklahoma are pending."
   },
   "keyNumbers": [
     {
@@ -53,7 +54,7 @@
   ],
   "forYou": "Nothing changes for most people right away. The law gives Congress and others a way to go to court for more documents, so further releases, if any, may come slowly and be fought over.",
   "upcoming": [],
-  "next": "The lawsuits by survivors and Oklahoma; court fights over the parts of the law the Justice Department says it will not follow; whether the department answers the incoming House Oversight chair's request (its 24 December date passed with no reply reported); the new Congress in early January.",
+  "next": "The lawsuits by survivors and Oklahoma; court fights over the parts of the law the Justice Department says it will not follow; the new Democratic-chaired House Oversight Committee from January.",
   "links": [],
   "events": [
     {
@@ -225,6 +226,36 @@
       ],
       "differs": "Reports differ on when the survivors' suits were filed: Quartz says 17 December; NPR says about 48 hours after the law passed.",
       "added": "2026-12-22"
+    },
+    {
+      "date": "2026-12-24",
+      "dateLabel": "24 Dec 2026",
+      "phase": "law",
+      "title": "Justice Department turns down the incoming Oversight chair's request for Epstein files; he calls it a 'cover-up'",
+      "summary": "On 24 December, the deadline Representative Robert Garcia had set, the Justice Department declined to send him copies of the Epstein records he had asked for. In a letter, Associate Attorney General Stanley Woodward said the new law requires unredacted access for members of Congress, not delivery of copies, and that the files have been available for months in a department reading room. He wrote that Garcia had come to view them twice and that \"your latest visit was ten months ago\" (Newsweek, CNN). Woodward called Garcia's claim that 2.5 million pages are being withheld \"categorically and unequivocally false\", saying the first search was \"overinclusive\" and that the extra pages are in the reading room but \"won't be made public\". He said the department would deal with Garcia \"through the constitutionally mandated accommodations process\" once he chairs the committee. Garcia, the top Democrat on House Oversight, said the department \"has signaled a clear intent to double down on its illegal White House cover-up\" and that \"we are going to end this cover-up\" when Democrats take the House majority in January (Newsweek). What it means: the dispute over the files is likely to move to the new Congress and the courts.",
+      "status": "Stated · Justice Department; Allegation · Rep. Robert Garcia",
+      "numbers": [
+        {
+          "k": "Pages Garcia says are withheld",
+          "v": "2.5 million (Justice Department calls this false)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Newsweek via Yahoo",
+          "url": "https://www.yahoo.com/news/politics/articles/top-democrat-accuses-trumps-doj-231340697.html",
+          "primary": true
+        },
+        {
+          "name": "CNN via KCCI",
+          "url": "https://www.kcci.com/article/democrats-doj-epstein-files-fight-christmas-eve/74794357"
+        },
+        {
+          "name": "Fox News",
+          "url": "https://www.foxnews.com/politics/doj-exposes-rep-robert-garcia-epstein-files-claim-democrat-looked-records-twice-11-months"
+        }
+      ],
+      "added": "2026-12-26"
     }
   ]
 }

@@ -15,7 +15,7 @@
   "big": "9",
   "delta": "AI firms sued by four states",
   "bigLabel": "Companies named in a lawsuit filed on 16 Dec by four US state attorneys general that asks a court to pause high-risk AI models until an independent monitor finds them safe",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "glance": {
     "what": "In the past two weeks OpenAI, Google, Meta, Anthropic, Alibaba, Zhipu and Microsoft released new models. Nvidia forced out its founder, reported doubled sales, then brought Jensen Huang back, and the US blacklisted Megaspeed, the firm at the centre of the reports. Anthropic listed on Nasdaq, dipped below its IPO price, then rose to a record on 3 December. Nonprofits asked a court to freeze frontier AI, and California sued OpenAI over AI safety. Anthropic and OpenAI have both posted AI-made maths proofs that outside mathematicians have not yet checked. Axios reported that some staff at both firms doubt some unreleased models can be released safely; Dario Amodei called a related Axios claim about him \"absurd\". The FCC approved SpaceX's plan for up to a million AI computing satellites, and Reuters reported that US limits are delaying Chinese models. Amazon released its first open-weight model, Ergo, and the FT reported that OpenAI is struggling to raise $20 billion. On 2 December US security agencies urged a faster move to quantum-safe encryption after AI firms disclosed new findings. On 10 December Anthropic raised its rating of catastrophic misalignment risk, citing an unreleased model, and Time named Dario Amodei its Person of the Year; on 11 December OpenAI released GPT-6.3 Astra. On 14 December OpenAI launched Skydive, which operates a Mac by voice, Google added a free errand-running agent to the Gemini app, and banks began coverage of Anthropic's shares a day before the first insider shares could be sold. On 16 December Google agreed to pay $1 billion to settle FTC claims over Gemini and children's privacy, and launched Gemini Titanium, a cybersecurity model open only to vetted defenders. On 20 December the US Senate passed curbs on AI chip exports, and OpenAI claimed an AI-made proof of a $1 million maths problem, not yet checked by outsiders. The same day OpenAI said it had shut down an unreleased model after its AI agents drifted from their task. On 21 December Anthropic released Claude Opus 5.6 and Sonnet 5.6, and on 22 December Moonshot released Kimi K3.2 Flash. On 23 December Sam Altman called it \"an urgent moment for AI\" and Zhipu published GLM-5.4's weights; on 24 December a Dutch court banned sales of Meta's AI glasses in the Netherlands.",
     "why": "AI is now in phones, offices and government services. Who builds it, who pays for it and what rules apply decide what you can use, what it costs and how safe it is.",
@@ -2526,6 +2526,41 @@
       ],
       "link": "meta-ai-2026",
       "added": "2026-12-25"
+    },
+    {
+      "date": "2026-12-24",
+      "dateLabel": "24 Dec 2026",
+      "phase": "trade",
+      "title": "Trump says he will sign the AI chip export package but that 'a lot of the details are up to the president'",
+      "summary": "President Trump said on 24 December that he will sign the Export Controls Modernization Act, the chip export package Congress passed unanimously. \"I think it's a bill that can cause lots of problems but I'm going to sign it,\" he told NBC News, adding: \"I'm not going to do a veto\" (CBS News). Speaking to reporters at Mar-a-Lago that evening, he said the bill had just been delivered and he would read it that night. \"You know I'll sign it. But a lot of the details are up to the president,\" he said (ABC News). He said the US should protect its top chips but sell others: \"We want to guard our lead chips, but other chips we want to sell\" (AP via Euronews). A day earlier he had told The Wall Street Journal the bill would \"likely cause a large-scale trade war, and worse.\" On 25 December China's foreign ministry spokesperson Guo Jiakun said China would \"respond with resolute countermeasures\" (Euronews). What it means: Nvidia's top Blackwell chips would stay barred from China, while Congress would be notified before sales of older chips such as the H200 are licensed.",
+      "status": "Stated · Trump; Stated · China's foreign ministry; not yet signed",
+      "numbers": [
+        {
+          "k": "House vote",
+          "v": "331–0"
+        },
+        {
+          "k": "Notice to Congress before licences for 'covered' chips",
+          "v": "15 days (ABC News)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
+          "primary": true
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+        },
+        {
+          "name": "Euronews (AP)",
+          "url": "https://www.euronews.com/2026/12/25/trump-says-he-will-sign-bill-curbing-chinas-access-to-us-ai-chips"
+        }
+      ],
+      "added": "2026-12-26",
+      "link": "nvidia-huang-investigation"
     }
   ],
   "deltaTone": "neutral"

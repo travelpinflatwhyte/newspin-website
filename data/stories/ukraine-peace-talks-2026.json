@@ -14,14 +14,14 @@
   "dek": "US-brokered talks resumed in November and agreed a prisoner swap. Since then Ukraine has hit the Crimean bridge and Russia has kept striking Kyiv and the grid.",
   "seoTitle": "Russia–Ukraine peace talks 2026: timeline",
   "importance": 4,
-  "status": "Christmas truce mostly holds to its last day; Putin says both sides observe it; no extension agreed",
+  "status": "Christmas truce ends without an extension; missiles target Kyiv about an hour later",
   "tone": "live",
   "big": "2,004",
   "delta": "prisoners freed in the swap",
   "bigLabel": "Prisoners of war freed in the first two stages of the Belarus swap, 15–16 Dec (1,002 from each side), per Russia's defence ministry and Ukrainian MP Davyd Arakhamia",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "glance": {
-    "what": "A 48-hour Christmas ceasefire began at 11:01 pm Kyiv time on 23 December, the first of three US-brokered holiday truces (Al Jazeera). In the day before it, Russian missiles and drones killed at least 20 people across Ukraine (Al Jazeera, The Independent). Russia and Ukraine freed 1,002 prisoners of war each in Belarus on 15–16 December, and the next round of talks in Abu Dhabi is likely after the New Year holidays, Zelenskyy said.",
+    "what": "A 48-hour Christmas ceasefire, the first of three US-brokered holiday truces, ran from 11:01 pm Kyiv time on 23 December to 11:01 pm on 25 December (AFP, TASS). It mostly held, though each side accused the other of thousands of violations. Russia rejected calls to extend it, and missiles targeted Kyiv about an hour after it ended (Kyiv Independent). Russia and Ukraine freed 1,002 prisoners of war each in Belarus on 15–16 December, and the next round of talks in Abu Dhabi is likely after the New Year holidays, Zelenskyy said.",
     "why": "It is Europe's largest war since 1945. Its course affects energy and food prices, sanctions on Russia (including on the oil India buys) and European security.",
     "next": "Ukraine struck the Crimean bridge on 18 and 20 December and Russia halted trains there. A third stage of the prisoner swap is tentatively planned before year-end. Russia's defence ministry ordered three 48-hour ceasefires from 24 December, 31 December and 6 January; Zelenskyy says Ukraine agreed to three ceasefire periods but the military details are still being worked out, and Kyiv and Trump gave longer windows. At the G20 Putin said Ukraine's leaders must \"confirm their legitimacy\" before a peace deal. Russia wants all of Donbas; Zelenskyy has offered a ceasefire along the current front line but will not recognise annexed land."
   },
@@ -51,11 +51,6 @@
   "forYou": "The war affects global oil and grain prices, and US sanctions policy on Russian oil, which India buys in large amounts.",
   "upcoming": [
     {
-      "date": "2026-12-25",
-      "label": "25 Dec",
-      "text": "Christmas ceasefire due to end at 11:01 pm Kyiv time (AP); Trump had said through 26 Dec"
-    },
-    {
       "date": "2026-12-31",
       "label": "31 Dec–2 Jan",
       "text": "New Year ceasefire (Russia's order: 48 hours from 31 Dec); third swap stage of about 700 from each side tentatively agreed before year-end (Arakhamia via Meduza)"
@@ -66,7 +61,7 @@
       "text": "Orthodox Christmas ceasefire (Russia's order: 48 hours from 6 Jan)"
     }
   ],
-  "next": "Whether fighting resumes after the Christmas truce ends at 11:01 pm on 25 December (Trump had said 26 December); whether Russia accepts Zelenskyy's call to extend the pauses to 7 January; a New Year truce from 31 December; a third swap stage of about 700 from each side before year-end.",
+  "next": "Damage and casualty reports from the Kyiv attack; whether the New Year ceasefire from 31 December goes ahead; a third swap stage of about 700 from each side before year-end; the Orthodox Christmas pause from 6 January; the next round of talks in Abu Dhabi after the New Year holidays.",
   "links": [
     "russian-oil",
     "russia-nato-eastern-flank"
@@ -1608,6 +1603,45 @@
       "differs": "End of the truce: 11:01 pm on 25 December (AP via Euronews and PBS) vs through 26 December (Trump, earlier).",
       "link": "vladimir-putin-2026",
       "added": "2026-12-25"
+    },
+    {
+      "date": "2026-12-26",
+      "dateLabel": "26 Dec 2026",
+      "phase": "world",
+      "title": "Christmas truce ends with no extension; missiles target Kyiv about an hour later",
+      "summary": "The 48-hour Christmas ceasefire ended at 2101 GMT on 25 December (11:01 pm Kyiv time), AFP and TASS report. Russia rejected Ukrainian and European calls to extend it, and the Kremlin said Putin had received no \"concrete proposals\" to prolong it (AFP via Free Malaysia Today). Russia's defence ministry said it registered 3,556 Ukrainian violations during the truce, mostly drone strikes (TASS, AFP). Ukraine said Russian strikes killed two people on the Donetsk front during the pause (AFP). Explosions were heard in Kyiv at 12:05 am on 26 December, and Mayor Vitali Klitschko told residents to stay in shelters as several missiles approached the city, the Kyiv Independent reported; there was no early word on damage or casualties. What it means: the first of three holiday pauses is over without being joined to the next one, the New Year ceasefire due from 31 December.",
+      "status": "Reported; Allegation · Russian defence ministry; Allegation · Ukrainian officials; Stated · Kremlin",
+      "numbers": [
+        {
+          "k": "Truce ended",
+          "v": "2101 GMT, 25 Dec (AFP, TASS)"
+        },
+        {
+          "k": "Ukrainian violations claimed by Russia",
+          "v": "3,556 (TASS, AFP)"
+        },
+        {
+          "k": "Deaths on Donetsk front during the truce, per Ukraine",
+          "v": "2 (AFP)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Free Malaysia Today (AFP)",
+          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/26/christmas-truce-between-russia-and-ukraine-comes-to-end",
+          "primary": true
+        },
+        {
+          "name": "TASS",
+          "url": "https://tass.com/defense/2241419"
+        },
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+        }
+      ],
+      "differs": "Missiles fired at Kyiv: the Kyiv Independent's headline says ballistic missiles, but its report gives no type or number; UNN cited monitoring channels on possible Zircon missiles, with no official confirmation. Next truce dates: 31 Dec–2 Jan and 6–8 Jan in Russia's order vs 30 Dec–1 Jan and 5–7 Jan (Kyiv Independent).",
+      "added": "2026-12-26"
     }
   ],
   "deltaTone": "neutral"

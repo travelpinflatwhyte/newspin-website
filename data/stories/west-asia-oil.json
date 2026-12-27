@@ -13,12 +13,12 @@
   "dek": "How the US–Iran conflict disrupted the world’s most important oil route, and why it matters so much to India.",
   "seoTitle": "Strait of Hormuz crisis 2026: oil and India",
   "importance": 4,
-  "status": "Oil falls after Trump says no immediate plan for new action against Iran",
+  "status": "Iraqi militia claims a drone attack on a US base in Kuwait",
   "tone": "live",
   "big": "$91.48",
   "delta": "▼ 2.6%",
   "bigLabel": "Brent crude at 08:53 GMT on 23 Dec (Reuters), after rising more than 3% on 22 Dec",
-  "updated": "2026-12-23",
+  "updated": "2026-12-27",
   "glance": {
     "what": "Brent crude settled at about $90 a barrel on 18 December, up about 6.2% for the week, after a run of reported attacks on tankers in and near the Strait of Hormuz. Iran's navy said two more tankers hit mines and caught fire on 18 December (not independently verified), and Iran's strait authority told ships that crossed without its approval to take 'remedial action' by 31 December. Oil had touched a four-month low of $82.61 on 15 December. On 20–21 December the UK maritime agency UKMTO said a bulk carrier and a tanker were hit by projectiles in the strait and caught fire. On 20 December an attack on Saudi Arabia's Jazan port killed one worker; the Saudi-led coalition blamed the Houthis.",
     "why": "India imports most of its crude oil, and a large share of its oil, LNG and almost all its LPG has passed through Hormuz. The government says it absorbed ₹43 of a needed ₹50-a-litre diesel increase.",
@@ -2294,6 +2294,26 @@
       ],
       "differs": "Reuters quotes Trump as saying there was no \"immediate plan\"; Grafa quotes him as saying \"We're not looking for anything immediate.\"",
       "added": "2026-12-23"
+    },
+    {
+      "date": "2026-12-25",
+      "dateLabel": "25 Dec 2026",
+      "phase": "world",
+      "title": "Iraqi militia Kataib Hezbollah claims a drone attack on a US base in Kuwait; Kuwait condemns 'heinous' strikes",
+      "summary": "Kataib Hezbollah, an Iran-backed militia in Iraq, said it targeted a US military base in Kuwait on Thursday 24 December in retaliation for US strikes on Iraq, AP reports; the claim could not be verified. Kuwait condemned \"heinous\" drone strikes it said Iraq-based groups launched that night but gave no details of damage or casualties (AP). On 26 December the group told residents within 250 metres of the US embassy in Baghdad to move away, and Iraqi security forces arrested several of its members, an Iraqi security official said (The National). Iraq's Counter-Terrorism Service said the country's sovereignty \"is not subject to threat\". An Iranian Revolutionary Guards spokesman warned the US could \"say goodbye\" to oil passing through Hormuz if strikes resume (AP). What it means: attacks between the US and Iran-backed groups now include a claimed strike on Kuwait, a major Gulf oil exporter.",
+      "status": "Allegation · Kataib Hezbollah; Stated · Kuwait, Iraqi officials",
+      "sources": [
+        {
+          "name": "AP via KSTP",
+          "url": "https://kstp.com/ap-top-news/ap-top-news-international/an-iran-backed-militia-in-iraq-claims-it-targeted-a-us-base-in-kuwait-and-other-mideast-news/",
+          "primary": true
+        },
+        {
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/26/iran-backed-kataib-hezbollah-threatens-to-attack-us-embassy-in-baghdad-as-commanders-arrested/"
+        }
+      ],
+      "added": "2026-12-27"
     }
   ],
   "deltaTone": "neutral"

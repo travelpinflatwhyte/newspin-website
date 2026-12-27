@@ -13,13 +13,13 @@
   "dek": "Ousted in 2024 and sentenced to death in absentia, Sheikh Hasina's party now says she will cross from India at Benapole on 28 December. Dhaka says she will be arrested.",
   "seoTitle": "Sheikh Hasina's return to Bangladesh: timeline",
   "importance": 4,
-  "status": "Awami League says she will cross at Benapole on 28 Dec; Dhaka says she will be arrested",
+  "status": "Benapole on alert before 28 Dec; Awami League says she will cross, Dhaka says she will be arrested",
   "tone": "hot",
   "big": "9",
   "delta": "killed in 19 Dec clashes (police)",
   "deltaTone": "bad",
   "bigLabel": "People killed when security forces and Awami League supporters clashed in Gopalganj and Madaripur on 19 December, per police (PTI, Metrovaartha). Earlier counts said at least seven; the Awami League claims more.",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "glance": {
     "what": "Sheikh Hasina was Bangladesh's prime minister for 15 years. She fled to India in August 2024 after a deadly crackdown on protests, and in November 2025 a tribunal in Dhaka sentenced her to death in absentia. On 22 December she said she may return home between 25 and 27 December 2026.",
     "why": "Her plan has set off deadly clashes between supporters of her banned party and security forces. It also puts India in a hard spot: Bangladesh's government has formally asked Delhi to extradite her, and India says it is examining the request.",
@@ -475,6 +475,40 @@
         }
       ],
       "added": "2026-12-26"
+    },
+    {
+      "date": "2026-12-26",
+      "dateLabel": "26 Dec 2026",
+      "phase": "world",
+      "title": "Benapole on edge before 28 December: rival rallies, bunkers on the Bangladesh side, BSF on 'high alert'",
+      "summary": "Two days before the Awami League says Sheikh Hasina will cross at Benapole, BNP-linked volunteers and land port workers held rallies at the checkpost on 26 December, some carrying sticks and sickles, and said Awami League leaders including Hasina would be \"resisted\" (The Business Standard, Dhaka). Bangladesh's border force (BGB) has built sandbag bunkers and put up barbed wire near the zero point, and uses thermal drones and night-vision cameras; police are searching vehicles at eight checkpoints on the Jashore–Benapole highway (TBS, Daily Times of Bangladesh). On the Indian side, a senior Border Security Force (BSF) official said the force was on \"high alert\" but had received no official word about her return (News24). The Awami League has sent a security team to Kolkata, and a party leader said Hasina would hold a press conference in West Bengal, with time and place announced a few hours ahead (Daily Times of Bangladesh). Normal trade and passport travel continue at the crossing (TBS). What it means: both sides of the border are preparing for a confrontation on Monday.",
+      "status": "Reported; Stated · BSF official, Awami League",
+      "numbers": [
+        {
+          "k": "Highway checkpoints",
+          "v": "8 (TBS)"
+        },
+        {
+          "k": "Border on alert",
+          "v": "about 102 km (TBS)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Business Standard (Dhaka)",
+          "url": "https://www.tbsnews.net/bangladesh/law-order/hasina-return-announcement-sparks-tension-benapole-bnp-activists-port-workers",
+          "primary": true
+        },
+        {
+          "name": "News24",
+          "url": "https://news24online.com/india/sheikh-hasinas-bangladesh-return-bsf-on-high-alert-as-awami-league-announces-december-28-date/966186"
+        },
+        {
+          "name": "Daily Times of Bangladesh",
+          "url": "https://tob.news/hasinas-possible-return-al-sets-28-dec-security-team-in-kolkata-border-on-edge/"
+        }
+      ],
+      "added": "2026-12-27"
     }
   ]
 }

@@ -14,15 +14,15 @@
  "dek": "After Maduro's capture, the US cut off Cuba's oil. Blackouts followed. Now reports say Washington has offered Cuba's leaders exile, with military options in reserve.",
  "seoTitle": "US–Cuba crisis 2026: timeline",
  "importance": 4,
- "status": "US warship filmed about 12 km off Cuba; Trump says he will decide on military action \"in the next couple of weeks\"",
+ "status": "Trump says Rubio is talking to Cuba; lawmakers in both parties warn against a strike",
  "tone": "hot",
  "big": "3–6",
  "delta": "Cuban leaders reportedly offered exile",
  "deltaTone": "neutral",
  "bigLabel": "Senior Cuban officials offered exile in Turkey, according to a New York Times report of 11 December citing anonymous US officials. Washington has not confirmed it; Cuba's UN ambassador says reports of leaders exploring exile are untrue.",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "glance": {
-  "what": "A US oil blockade has left Cuba with long daily blackouts, and its economy minister says GDP will shrink 12% this year. Reports say the US has offered Cuba's top leaders exile in Turkey and has military plans awaiting approval; ABC News reports the US wants an answer before the end of the year. Cuba calls the reports lies, has revised its emergency plans for possible US air strikes and is training more reservists. On 15 December it said it would pardon 709 prisoners before Christmas. On 18 December Trump said something \"very dramatic and positive\" would happen in Cuba within two years; on 19 December President Díaz-Canel said Cuba would be \"hell on Earth for any invader\" but was willing to talk. On 24 December Trinidad and Tobago downgraded diplomatic ties with Cuba and withdrew its diplomats, about ten days after Colombia cut ties. On 25 December Reuters verified a video of the US Navy ship USS Hershel \"Woody\" Williams about 12 km off Cuba's coast; the US has not said why it was there. Trump said on 24 December he would decide \"in the next couple of weeks\" whether military operations were necessary.",
+  "what": "A US oil blockade has left Cuba with long daily blackouts, and its economy minister says GDP will shrink 12% this year. Reports say the US has offered Cuba's top leaders exile in Turkey and has military plans awaiting approval; ABC News reports the US wants an answer before the end of the year. Cuba calls the reports lies, has revised its emergency plans for possible US air strikes and is training more reservists. On 15 December it said it would pardon 709 prisoners before Christmas. On 18 December Trump said something \"very dramatic and positive\" would happen in Cuba within two years; on 19 December President Díaz-Canel said Cuba would be \"hell on Earth for any invader\" but was willing to talk. On 24 December Trinidad and Tobago downgraded diplomatic ties with Cuba and withdrew its diplomats, about ten days after Colombia cut ties. On 25 December Reuters verified a video of the US Navy ship USS Hershel \"Woody\" Williams about 12 km off Cuba's coast; the US has not said why it was there. Trump said on 24 December he would decide \"in the next couple of weeks\" whether military operations were necessary. On 24 December Trump said Rubio was \"speaking to Cuba a lot\"; lawmakers in both parties have since warned against military action.",
   "why": "About 11 million people live in Cuba, and the UN says the shortages are costing lives. Any US military action against Cuba would be a major event for the Americas and could affect migration, oil markets and US relations with Russia and China.",
   "next": "Whether Trump approves military action or more talks; he said on 24 December he would decide \"in the next couple of weeks\". The new US Congress meets in early January. Cuba says it will not hand over its sovereignty."
  },
@@ -432,6 +432,30 @@
     }
    ],
    "added": "2026-12-26"
+  },
+  {
+   "date": "2026-12-26",
+   "dateLabel": "26 Dec 2026",
+   "phase": "world",
+   "title": "Trump says Rubio is 'speaking to Cuba a lot'; lawmakers in both parties warn against military action",
+   "summary": "Speaking to reporters on Christmas Eve, Trump said: \"We talked to Cuba, and Marco has been speaking to Cuba a lot,\" referring to Secretary of State Marco Rubio, and \"We have Cuba in a very weakened state.\" Asked whether the goal was a change of government, he said \"We'll see what happens\" (Al Jazeera; Reuters via Devdiscourse). On 25–26 December lawmakers from both parties warned against a strike. Republican Senator Bill Cassidy said there had been \"zero effort\" to show Cuba is a significant security risk; Democratic Representative Jim Himes, incoming chair of the House Intelligence Committee, said any action now \"would be blatantly illegal and profoundly unwise\". Republican Representative Carlos Gimenez wrote \"Let whatever needs to happen happen\" (Al Jazeera). No vote or resolution has been announced. What it means: Trump is pointing to talks while keeping military options open, and opposition in Congress is growing before the new session in January.",
+   "status": "Stated · Trump, members of Congress",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba",
+     "primary": true
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation"
+    },
+    {
+     "name": "Reuters World News Summary (Devdiscourse)",
+     "url": "https://www.devdiscourse.com/article/international/4025928-reuters-world-news-summary"
+    }
+   ],
+   "added": "2026-12-27"
   }
  ]
 }

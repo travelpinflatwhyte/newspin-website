@@ -14,12 +14,12 @@
   "dek": "US-brokered talks resumed in November and agreed a prisoner swap. Since then Ukraine has hit the Crimean bridge and Russia has kept striking Kyiv and the grid.",
   "seoTitle": "Russia–Ukraine peace talks 2026: timeline",
   "importance": 4,
-  "status": "Christmas truce ends without an extension; missiles target Kyiv about an hour later",
+  "status": "One killed, 13 injured in Kyiv as attacks resume after the Christmas truce",
   "tone": "live",
   "big": "2,004",
   "delta": "prisoners freed in the swap",
   "bigLabel": "Prisoners of war freed in the first two stages of the Belarus swap, 15–16 Dec (1,002 from each side), per Russia's defence ministry and Ukrainian MP Davyd Arakhamia",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "glance": {
     "what": "A 48-hour Christmas ceasefire, the first of three US-brokered holiday truces, ran from 11:01 pm Kyiv time on 23 December to 11:01 pm on 25 December (AFP, TASS). It mostly held, though each side accused the other of thousands of violations. Russia rejected calls to extend it, and missiles targeted Kyiv about an hour after it ended (Kyiv Independent). Russia and Ukraine freed 1,002 prisoners of war each in Belarus on 15–16 December, and the next round of talks in Abu Dhabi is likely after the New Year holidays, Zelenskyy said.",
     "why": "It is Europe's largest war since 1945. Its course affects energy and food prices, sanctions on Russia (including on the oil India buys) and European security.",
@@ -61,7 +61,7 @@
       "text": "Orthodox Christmas ceasefire (Russia's order: 48 hours from 6 Jan)"
     }
   ],
-  "next": "Damage and casualty reports from the Kyiv attack; whether the New Year ceasefire from 31 December goes ahead; a third swap stage of about 700 from each side before year-end; the Orthodox Christmas pause from 6 January; the next round of talks in Abu Dhabi after the New Year holidays.",
+  "next": "Whether the New Year ceasefire goes ahead from 30 or 31 December; a third swap stage of about 700 from each side before year-end; the Orthodox Christmas pause from 6 January; the next round of talks in Abu Dhabi after the New Year holidays.",
   "links": [
     "russian-oil",
     "russia-nato-eastern-flank"
@@ -1642,6 +1642,41 @@
       ],
       "differs": "Missiles fired at Kyiv: the Kyiv Independent's headline says ballistic missiles, but its report gives no type or number; UNN cited monitoring channels on possible Zircon missiles, with no official confirmation. Next truce dates: 31 Dec–2 Jan and 6–8 Jan in Russia's order vs 30 Dec–1 Jan and 5–7 Jan (Kyiv Independent).",
       "added": "2026-12-26"
+    },
+    {
+      "date": "2026-12-26",
+      "dateLabel": "26 Dec 2026",
+      "phase": "world",
+      "title": "Night attack on Kyiv after the truce kills one person and injures 13, emergency service says",
+      "summary": "Russia's first attack on Kyiv after the Christmas truce killed one person and injured 13, Ukraine's State Emergency Service said on the morning of 26 December (LIGA.net). Missiles damaged a five-storey apartment block in the Desnianskyi district and hit an infrastructure site, cutting water to the city's left bank and part of the right bank (Kyiv Independent, LIGA.net). Mayor Vitali Klitschko said ballistic missiles were used. President Zelenskyy said Russia targeted energy, water and transport, particularly in Kyiv (Kyiv Independent). Ukraine's General Staff says Russia broke the 48-hour truce 7,383 times; Russia says Ukraine broke it 3,556 times. Neither claim has been independently checked. What it means: for people in Kyiv, the war's pressure on heating and water resumed within hours of the pause.",
+      "status": "Official data · Ukraine State Emergency Service; Allegation · Ukraine's General Staff; Allegation · Russian defence ministry",
+      "numbers": [
+        {
+          "k": "Killed in Kyiv",
+          "v": "1 (State Emergency Service)"
+        },
+        {
+          "k": "Injured in Kyiv",
+          "v": "13 (State Emergency Service)"
+        },
+        {
+          "k": "Truce violations claimed by Ukraine",
+          "v": "7,383 (LIGA.net)"
+        }
+      ],
+      "differs": "Early reports from the Kyiv City Military Administration said at least 11 injured and no deaths (Kyiv Independent); the later State Emergency Service count is one killed and 13 injured (LIGA.net). Reports also differ on the New Year pause: the Kyiv Independent gives 30 December–1 January, while Russia's order was 48 hours from 31 December.",
+      "sources": [
+        {
+          "name": "LIGA.net",
+          "url": "https://news.liga.net/en/war/news/russia-attacked-with-ballistic-missiles-after-the-christmas-truce-11-injured-in-kyiv",
+          "primary": true
+        },
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+        }
+      ],
+      "added": "2026-12-27"
     }
   ],
   "deltaTone": "neutral"

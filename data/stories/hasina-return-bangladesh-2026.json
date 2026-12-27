@@ -13,7 +13,7 @@
   "dek": "Ousted in 2024 and sentenced to death in absentia, Sheikh Hasina's party now says she will cross from India at Benapole on 28 December. Dhaka says she will be arrested.",
   "seoTitle": "Sheikh Hasina's return to Bangladesh: timeline",
   "importance": 4,
-  "status": "Benapole on alert before 28 Dec; Awami League says she will cross, Dhaka says she will be arrested",
+  "status": "Awami League says Hasina is in Kolkata and will head for Benapole at dawn on 28 Dec; India silent, Dhaka says she will be arrested",
   "tone": "hot",
   "big": "9",
   "delta": "killed in 19 Dec clashes (police)",
@@ -56,7 +56,7 @@
       "text": "Date the Awami League gave for Hasina to cross by land at Benapole, in the morning (ANI, PTI)"
     }
   ],
-  "next": "Whether Hasina tries to cross at Benapole on 28 December and how Dhaka and Delhi respond; India's answer to Dhaka's extradition request.",
+  "next": "Whether Hasina tries to cross at Petrapole–Benapole on 28 December and how Dhaka and Delhi respond; India's answer to Dhaka's extradition request.",
   "links": [],
   "events": [
     {
@@ -506,6 +506,40 @@
         {
           "name": "Daily Times of Bangladesh",
           "url": "https://tob.news/hasinas-possible-return-al-sets-28-dec-security-team-in-kolkata-border-on-edge/"
+        }
+      ],
+      "added": "2026-12-27"
+    },
+    {
+      "date": "2026-12-27",
+      "dateLabel": "27 Dec 2026",
+      "phase": "world",
+      "title": "Awami League says Hasina reaches Kolkata on Sunday and will head for the border at dawn on Monday",
+      "summary": "Awami League leader and former foreign minister Hasan Mahmud told PTI that Sheikh Hasina would reach Kolkata on Sunday 27 December and go to the Petrapole–Benapole border on Monday \"to return to Bangladesh by land\". Her arrival time is being kept secret for security reasons (Business Standard/PTI). Another party leader told ANI that \"almost 800 to 900\" party leaders and workers would go with her and that the convoy would leave Kolkata at about 6 am on Monday (Open/ANI). On the Indian side, the BSF has added patrols and is watching the zero point with drones, night-vision and thermal cameras; barricades are up about 200 metres from the border, gatherings near it are banned, and cargo trucks will not cross for two days, a customs association said (ETV Bharat, Business Standard). Indian authorities have not commented officially, and neither the Indian government nor the BSF has confirmed the route (Business Standard, Open). Bangladesh's government says she cannot bypass arrest warrants and travel rules; it has revoked her passport and asked India to extradite her (Open, citing Reuters). What it means: trade at one of the busiest India–Bangladesh crossings is paused while both sides brace for Monday.",
+      "status": "Stated · Awami League; Reported",
+      "numbers": [
+        {
+          "k": "Supporters the party says will go with her",
+          "v": "800–900 (Awami League, via ANI)"
+        },
+        {
+          "k": "Cargo pause at Benapole",
+          "v": "2 days (customs association, via ETV Bharat)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Standard (PTI)",
+          "url": "https://www.business-standard.com/india-news/sheikh-hasina-to-arrive-in-kolkata-today-security-tightened-along-border-126122700179_1.html",
+          "primary": true
+        },
+        {
+          "name": "Open (ANI)",
+          "url": "https://openthemagazine.com/world/sheikh-hasinas-bangladesh-return-awami-league-says-900-supporters-will-accompany-her-on-december-28"
+        },
+        {
+          "name": "ETV Bharat",
+          "url": "https://www.etvbharat.com/en/bharat/tight-security-by-bsf-at-petrapole-border-after-sheikh-hasina-announces-to-return-to-bangladesh-enn26122606180"
         }
       ],
       "added": "2026-12-27"

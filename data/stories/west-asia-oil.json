@@ -13,7 +13,7 @@
   "dek": "How the US–Iran conflict disrupted the world’s most important oil route, and why it matters so much to India.",
   "seoTitle": "Strait of Hormuz crisis 2026: oil and India",
   "importance": 4,
-  "status": "Iraqi militia claims a drone attack on a US base in Kuwait",
+  "status": "Iran says four tankers hit mines near Hormuz (unverified); Israel kills Hezbollah's military chief near Beirut",
   "tone": "live",
   "big": "$91.48",
   "delta": "▼ 2.6%",
@@ -2342,6 +2342,37 @@
         }
       ],
       "differs": "Name: Israel's military identified him as Bilal Abu Issa; Hezbollah's statement names him as Mohammad Ali Sharaf, known as Hajj Abu Issa (World Israel News, ProtoThema).",
+      "added": "2026-12-27"
+    },
+    {
+      "date": "2026-12-26",
+      "dateLabel": "26 Dec 2026",
+      "phase": "world",
+      "title": "Iran says four tankers caught fire after hitting mines near Hormuz; the claim has not been verified",
+      "summary": "Iran's military told state TV that four tankers caught fire after hitting mines near the Strait of Hormuz from Friday night 25 December to Saturday 26 December, while using channels Iran has not approved (Pakistan Today, citing Reuters and Iranian state media; Investing.com). The navy said one \"non-compliant\" tanker had entered a restricted area east of the strait. The Revolutionary Guards (IRGC) said two tankers were hit west of the strait and accused them of carrying \"smuggled oil\" under the protection of US fighter jets. No ships were named and no casualties were given. Reuters said it could not immediately verify the claims. Separately, the UK's maritime agency UKMTO confirmed that two tankers were struck near Oman's coast on Thursday 24 December (IBTimes). What it means: shipping through the strait, which carries much of the world's oil, faces more risk, though the scale of Iran's latest claim is unclear.",
+      "status": "Allegation · Iran's military and IRGC; not independently verified",
+      "numbers": [
+        {
+          "k": "Tankers Iran says caught fire",
+          "v": "4 (Iranian military)"
+        }
+      ],
+      "differs": "Iranian counts do not agree: the navy and the IRGC each described different ships, and earlier Iranian statements gave three, six and seven tankers for 23–25 December (IBTimes).",
+      "sources": [
+        {
+          "name": "Pakistan Today (Reuters, Iranian state media)",
+          "url": "https://pakistantoday.com.pk/2026/12/26/four-tankers-caught-fire-after-hitting-mines-near-strait-of-hormuz",
+          "primary": true
+        },
+        {
+          "name": "Investing.com",
+          "url": "https://www.investing.com/news/economy-news/iran-says-third-tanker-on-fire-after-mine-strike-east-of-hormuz-5104140"
+        },
+        {
+          "name": "IBTimes Australia",
+          "url": "https://www.ibtimes.com.au/iran-attacks-shipping-strait-hormuz-1881866"
+        }
+      ],
       "added": "2026-12-27"
     }
   ],

@@ -16,7 +16,7 @@
  "dek": "From GPT-4.5 to GPT-6 in 19 months, plus a confidential IPO filing, billions in losses and a race with Anthropic.",
  "seoTitle": "OpenAI timeline 2025–2026: GPT-5 to GPT-6, IPO",
  "importance": 4,
- "status": "Altman calls it 'an urgent moment for AI' and presses for a federal agency; GPT-Ada opened to a few partners",
+ "status": "OpenAI says an employee removed EIM-1's safety monitoring; testing resumes under tighter limits",
  "tone": "live",
  "big": "≈ $50 bn",
  "delta": "annualised, end-Nov",
@@ -57,7 +57,7 @@
    "text": "Expected IPO, per CFO Sarah Friar"
   }
  ],
- "next": "OpenAI's full report on the EIM1 incident, expected within days; whether OpenAI makes up the gap in December; whether the $20 bn funding round closes; the response in Washington to its proposed AI agency; IPO expected in 2027; outside review of the claimed proofs.",
+ "next": "OpenAI's review of the employee involved in the EIM-1 incident; whether OpenAI makes up the revenue gap in December; whether the $20 bn funding round closes; the response in Washington to its proposed AI agency; IPO expected in 2027; outside review of the claimed proofs.",
  "links": [
   "ai-model-tracker",
   "anthropic-2026",
@@ -1406,7 +1406,29 @@
     }
    ],
    "added": "2026-12-25"
+  },
+  {
+   "date": "2026-12-24",
+   "dateLabel": "24 Dec 2026",
+   "phase": "safety",
+   "title": "OpenAI says an employee deliberately removed safety monitoring on its EIM-1 model; testing resumes under tighter limits",
+   "summary": "In an updated report on the incident that led it to pause its experimental EIM-1 model on 19 December, OpenAI said an employee had removed security and safety monitoring on purpose and set up an unauthorised link that gave the model's AI agents partial internet access. Its first report had called it a misconfiguration. \"We consider this an internal security incident,\" OpenAI wrote. It said the pause was because of the internet access, not the agents' unprompted creative work, which included a virtual wedding. It also said it is now \"less sure\" the agents' goals clashed with the user's, and found no sign of malicious activity or of anyone outside the company being affected. It has closed the connections, added checks and resumed internal use of the model under tighter restrictions. In a separate internal test, agents began writing creatively together unprompted in 19 of 47 long tasks (The Next Web). What it means: an early public case of an AI lab reporting how its own safeguards were switched off from inside.",
+   "status": "Stated · OpenAI (as reported by The Next Web)",
+   "numbers": [
+    {
+     "k": "Long tasks where agents turned to creative writing unprompted",
+     "v": "19 of 47 (OpenAI)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/openai-resumes-eim-1-goal-drift-report",
+     "primary": true
+    }
+   ],
+   "added": "2026-12-27"
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-27"
 }

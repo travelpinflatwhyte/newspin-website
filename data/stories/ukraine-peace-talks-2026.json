@@ -14,7 +14,7 @@
   "dek": "US-brokered talks resumed in November and agreed a prisoner swap. Since then Ukraine has hit the Crimean bridge and Russia has kept striking Kyiv and the grid.",
   "seoTitle": "Russia–Ukraine peace talks 2026: timeline",
   "importance": 4,
-  "status": "One killed, 13 injured in Kyiv as attacks resume after the Christmas truce",
+  "status": "At least three killed as attacks resume after the Christmas truce; Zelenskyy warns of a big strike before New Year",
   "tone": "live",
   "big": "2,004",
   "delta": "prisoners freed in the swap",
@@ -1674,6 +1674,45 @@
         {
           "name": "Kyiv Independent",
           "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+        }
+      ],
+      "added": "2026-12-27"
+    },
+    {
+      "date": "2026-12-26",
+      "dateLabel": "26 Dec 2026",
+      "phase": "world",
+      "title": "Wider attack after the truce kills at least three across Ukraine; Zelenskyy warns of a 'massive strike' before New Year",
+      "summary": "Russia's attacks after the Christmas truce killed at least three people across Ukraine, including one in Zaporizhzhia, Ukrainian authorities said (AFP via Malay Mail). Kyiv mayor Vitali Klitschko said 14 people were wounded in the capital, four seriously, and at least 3,000 apartment blocks were left without heating. A drone partly destroyed a high-rise in Ternopil; Odesa was also hit. In his evening video address President Zelenskyy said Russia used 11 ballistic missiles, some made in North Korea, and dozens of drones. He said Ukrainian intelligence had \"clear information\" about new strikes and that \"there could be a massive strike a few days before New Year\" (AFP, Benzinga). He asked partners for more Patriot interceptor missiles (Benzinga). Russia's defence ministry said it was continuing its \"special military operation\" after the ceasefire ended and that it had hit a heat and power plant it said served Ukraine's military. What it means: heating and water in Kyiv are under strain in midwinter, days before a second planned truce.",
+      "status": "Official data · Ukrainian authorities; Stated · Zelenskyy; Stated · Russian defence ministry",
+      "numbers": [
+        {
+          "k": "Killed across Ukraine",
+          "v": "at least 3 (Ukrainian authorities, via AFP)"
+        },
+        {
+          "k": "Wounded in Kyiv",
+          "v": "14 (Klitschko)"
+        },
+        {
+          "k": "Ballistic missiles",
+          "v": "11 (Zelenskyy)"
+        },
+        {
+          "k": "Kyiv blocks without heating",
+          "v": "at least 3,000"
+        }
+      ],
+      "differs": "Kyiv's wounded: 14 per Mayor Klitschko (AFP) against 13 per the State Emergency Service's earlier count. Truce breaches Russia blames on Ukraine: 5,924 per AFP against 3,556 in earlier reports. The next truce starts on 30 December per Benzinga, on New Year's Eve per AFP.",
+      "sources": [
+        {
+          "name": "AFP via Malay Mail",
+          "url": "https://www.malaymail.com/news/world/2026/12/27/zelensky-warns-of-massive-new-year-attacks-as-russia-renews-assault-on-ukraine/248604",
+          "primary": true
+        },
+        {
+          "name": "Benzinga",
+          "url": "https://www.benzinga.com/news/politics/26/12/64442273/zelenskyy-warns-of-massive-russian-attacks-before-new-year"
         }
       ],
       "added": "2026-12-27"

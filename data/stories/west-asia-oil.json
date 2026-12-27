@@ -2314,6 +2314,35 @@
         }
       ],
       "added": "2026-12-27"
+    },
+    {
+      "date": "2026-12-26",
+      "dateLabel": "26 Dec 2026",
+      "phase": "world",
+      "title": "Israel strikes Hezbollah's military chief south of Beirut; Hezbollah confirms he was killed",
+      "summary": "Israel's military said it struck Hezbollah's chief of staff, whom it named as Bilal Abu Issa, at a hideout in the Dohat al-Hoss area of Mount Lebanon, south of Beirut, on the evening of Saturday 26 December, \"to remove an immediate threat\" (Al Jazeera, CBS/AFP). An Israeli official accused him of being \"the engine behind\" Hezbollah's efforts to rebuild its military. Early on Sunday 27 December Hezbollah confirmed the death of its senior commander, whom it named as Mohammad Ali Sharaf, known as \"Hajj Abu Issa\", in what it called a \"treacherous Israeli attack\" (World Israel News, ProtoThema). Lebanon's state news agency said the strike hit an apartment in a residential complex; no other casualty figures were given. Israeli officials said the US was told in advance. It was Israel's first strike near Beirut since Gadi Eisenkot became prime minister on 10 December, and the closest to the capital since a US-brokered ceasefire took effect in June (CBS, World Israel News). What it means: a new escalation risk in Lebanon adds to the tension that keeps oil prices high.",
+      "status": "Confirmed · Hezbollah (death); Stated · Israeli military",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut",
+          "primary": true
+        },
+        {
+          "name": "CBS News / AFP",
+          "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/"
+        },
+        {
+          "name": "World Israel News",
+          "url": "https://worldisraelnews.com/hezbollah-confirms-military-chief-was-killed-in-idf-strike-israel-says-it-gave-us-heads-up/"
+        },
+        {
+          "name": "ProtoThema English",
+          "url": "https://en.protothema.gr/2026/12/27/hezbollah-confirms-its-top-military-commander-was-killed-in-an-israeli-strike-south-of-beirut/"
+        }
+      ],
+      "differs": "Name: Israel's military identified him as Bilal Abu Issa; Hezbollah's statement names him as Mohammad Ali Sharaf, known as Hajj Abu Issa (World Israel News, ProtoThema).",
+      "added": "2026-12-27"
     }
   ],
   "deltaTone": "neutral"

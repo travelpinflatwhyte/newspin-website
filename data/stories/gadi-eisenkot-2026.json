@@ -13,13 +13,13 @@
  "dek": "The former army chief started his own party in 2025, came second in October's election and has now replaced Benjamin Netanyahu as prime minister.",
  "seoTitle": "Gadi Eisenkot in 2026: timeline",
  "importance": 3,
- "status": "Prime minister since 10 December; first meeting with Trump held 22 Dec",
+ "status": "Prime minister since 10 December; Israel struck Hezbollah's military chief near Beirut on 26 Dec",
  "tone": "hot",
  "big": "58–50",
  "delta": "Knesset confidence vote, 10 Dec",
  "deltaTone": "neutral",
  "bigLabel": "The Knesset approved Eisenkot's government by 58 votes to 50 on 10 December, and he was sworn in as prime minister the same night (Times of Israel, Axios, Al Jazeera).",
- "updated": "2026-12-23",
+ "updated": "2026-12-27",
  "glance": {
   "what": "Gadi Eisenkot is a former chief of staff of Israel's military. He left Benny Gantz's National Unity party in 2025, launched his own party, Yashar, and came second to Netanyahu's Likud in the October 2026 election. On 10 December the Knesset approved his coalition government, ending Benjamin Netanyahu's time as prime minister.",
   "why": "Israel's prime minister shapes the wars and ceasefires in Gaza and the wider region, relations with the US and Iran, and oil and shipping routes through the Middle East. Eisenkot has said he will carry out Trump's Gaza plan; on 14 December his cabinet approved a state inquiry into the 7 October 2023 attack. By 17 December his coalition had repealed the three main laws of Netanyahu's judicial overhaul.",
@@ -574,6 +574,35 @@
     }
    ],
    "added": "2026-12-23"
+  },
+  {
+   "date": "2026-12-26",
+   "dateLabel": "26 Dec 2026",
+   "phase": "world",
+   "title": "Israel strikes Hezbollah's military chief south of Beirut; Hezbollah confirms he was killed",
+   "summary": "Israel's military said it struck Hezbollah's chief of staff, whom it named as Bilal Abu Issa, at a hideout in the Dohat al-Hoss area of Mount Lebanon, south of Beirut, on the evening of Saturday 26 December, \"to remove an immediate threat\" (Al Jazeera, CBS/AFP). An Israeli official accused him of being \"the engine behind\" Hezbollah's efforts to rebuild its military. Early on Sunday 27 December Hezbollah confirmed the death of its senior commander, whom it named as Mohammad Ali Sharaf, known as \"Hajj Abu Issa\", in what it called a \"treacherous Israeli attack\" (World Israel News, ProtoThema). Lebanon's state news agency said the strike hit an apartment in a residential complex; no other casualty figures were given. Israeli officials said the US was told in advance. It was Israel's first strike near Beirut since Gadi Eisenkot became prime minister on 10 December, and the closest to the capital since a US-brokered ceasefire took effect in June (CBS, World Israel News). What it means: a new escalation risk in Lebanon adds to the tension that keeps oil prices high.",
+   "status": "Confirmed · Hezbollah (death); Stated · Israeli military",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut",
+     "primary": true
+    },
+    {
+     "name": "CBS News / AFP",
+     "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/"
+    },
+    {
+     "name": "World Israel News",
+     "url": "https://worldisraelnews.com/hezbollah-confirms-military-chief-was-killed-in-idf-strike-israel-says-it-gave-us-heads-up/"
+    },
+    {
+     "name": "ProtoThema English",
+     "url": "https://en.protothema.gr/2026/12/27/hezbollah-confirms-its-top-military-commander-was-killed-in-an-israeli-strike-south-of-beirut/"
+    }
+   ],
+   "differs": "Name: Israel's military identified him as Bilal Abu Issa; Hezbollah's statement names him as Mohammad Ali Sharaf, known as Hajj Abu Issa (World Israel News, ProtoThema).",
+   "added": "2026-12-27"
   }
  ]
 }

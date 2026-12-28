@@ -9,43 +9,43 @@
   "dek": "How the Nifty 50 and Sensex opened and closed each trading day, the overnight gap, and the reasons reporters gave.",
   "seoTitle": "Sensex and Nifty today: open, close and gap, day by day",
   "importance": 4,
-  "status": "Nifty falls about 1% before the Christmas break as US rate worries hit IT and consumer-goods shares",
+  "status": "Nifty rises 0.44% on 28 December after recovering from early losses",
   "tone": "live",
-  "big": "25,280.40",
-  "delta": "▼ 245.60 (0.96%)",
-  "bigLabel": "Nifty 50 close on 24 Dec",
-  "updated": "2026-12-24",
+  "big": "25,390.65",
+  "delta": "▲ 110.25 (0.44%)",
+  "bigLabel": "Nifty 50 close on 28 Dec",
+  "updated": "2026-12-28",
   "market": {
     "index": "Nifty 50",
     "second": "Sensex",
     "tz": "IST, closes 3:30 pm"
   },
   "glance": {
-    "what": "The Nifty 50 closed at 25,280.40 on 24 December, down 245.60 points (0.96%). The Sensex fell about 786 points to 82,179.20. That wiped out Wednesday's gain.",
-    "why": "Reports pointed to strong US inflation data, which kept talk of more US interest-rate rises alive, and to oil prices near $90 a barrel. Technology and consumer-goods shares fell about 2% each; bank shares were almost flat.",
-    "next": "Markets are shut on Friday 25 December for Christmas. Next session: Monday 28 December. Watch oil prices, foreign investor flows and the dollar."
+    "what": "The Nifty 50 closed at 25,390.65 on 28 December, up 0.44% (about 110 points). The Sensex rose 0.41% to 82,519.08. Both had fallen in the morning before recovering.",
+    "why": "Buying in IT, property and private-bank shares lifted the indices after a weak start. HDFC Sky linked the early fall to reports of cybersecurity incidents at two banks and to US bond yields and the dollar; other reports named no single cause. The rupee weakened to about 93.5 per dollar.",
+    "next": "Next session: Tuesday 29 December. Watch oil prices, foreign investor flows, the rupee and the dollar."
   },
   "keyNumbers": [
     {
-      "label": "Nifty 50, 24 Dec",
-      "value": "25,280.40",
-      "note": "−245.60 (0.96%)",
+      "label": "Nifty 50, 28 Dec",
+      "value": "25,390.65",
+      "note": "+0.44%",
       "hot": true
     },
     {
-      "label": "Sensex, 24 Dec",
-      "value": "82,179.20",
-      "note": "−786.13 (0.95%)"
+      "label": "Sensex, 28 Dec",
+      "value": "82,519.08",
+      "note": "+0.41%"
     },
     {
-      "label": "Nifty IT, 24 Dec",
-      "value": "−2.38%",
-      "note": "worst sector (DSIJ, Liquide)"
+      "label": "Nifty low, 28 Dec",
+      "value": "25,163.55",
+      "note": "about 10:05 am (Univest)"
     },
     {
-      "label": "Midcap / Smallcap 100, 24 Dec",
-      "value": "−0.94% / −0.5%",
-      "note": "DSIJ, NationPress"
+      "label": "Rupee, 28 Dec",
+      "value": "93.495",
+      "note": "per dollar (Univest)"
     }
   ],
   "forYou": "If you own an index fund or ETF that tracks the Nifty 50 or Sensex, its value moves roughly in step with these numbers. A gap at the open usually reflects news that broke while Indian markets were shut, such as overnight moves on Wall Street. This is information, not investment advice.",
@@ -1834,6 +1834,53 @@
       ],
       "differs": "Sensex fall: 786.13 points (Liquide, NewsDrum, NationPress), 786.12 (HDFC Sky); the body of DSIJ's report gives 82,185.83 (−779.50) while its headline figures match the others. Tech Mahindra: −3.61% (Liquide, DSIJ), −3.44% (NewsDrum), −3.42% (HDFC Sky). Smallcap 100: −0.48% (DSIJ), −0.45% (NationPress), −0.5% (HDFC Sky). Only NewsDrum gives the opening level and the day's range. Reasons differ in emphasis: HDFC Sky, NewsDrum and NationPress point to US inflation and rate worries; Liquide stresses sector selling, oil and the rupee. Because only one report gives the opening level, this day has no open-to-close chart.",
       "added": "2026-12-24"
+    },
+    {
+      "date": "2026-12-28",
+      "dateLabel": "28 Dec 2026",
+      "phase": "market",
+      "title": "Nifty recovers from early losses to close 110 points higher at 25,390.65",
+      "summary": "The Nifty 50 closed at 25,390.65 on Monday, up 0.44%, or about 110 points from Thursday's close, per Kotak Neo, HDFC Sky and Univest. The Sensex rose 0.41% to 82,519.08 (Kotak Neo, Univest). Both indices fell in the morning: Univest put the Nifty's low at 25,163.55 at about 10:05 am, before buying in IT, property and private-bank shares lifted them. HDFC Sky said early weakness followed reports of cybersecurity incidents at Bank of India and Axis Bank, along with high US bond yields and a stronger dollar; Univest said the reports it reviewed named no single trigger. The Nifty IT index rose about 0.9% and the Nifty Bank about 0.7%; media shares fell about 1.4% (Univest, HDFC Sky). Max Healthcare, Dr Reddy's and Adani Ports were among the biggest Nifty gainers; Tata Consumer Products, Shriram Finance and Adani Enterprises among the biggest fallers (Kotak Neo, Univest). Smaller companies were mixed: the Nifty Midcap 100 rose about 0.35% while the Smallcap 100 fell about 0.4% (Kotak Neo, HDFC Sky). More shares fell than rose on the NSE (HDFC Sky). Univest put the rupee's close at 93.495 to the dollar, down about 0.6%.",
+      "status": "Market data · Kotak Neo, HDFC Sky, Univest",
+      "numbers": [
+        {
+          "k": "Sensex close",
+          "v": "82,519.08 (+0.41%)"
+        },
+        {
+          "k": "Nifty low",
+          "v": "25,163.55 (Univest)"
+        },
+        {
+          "k": "Nifty IT",
+          "v": "about +0.9%"
+        },
+        {
+          "k": "Midcap 100 / Smallcap 100",
+          "v": "+0.35% / −0.38% (Kotak Neo)"
+        },
+        {
+          "k": "Rupee",
+          "v": "93.495 per dollar (Univest)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/closing-bell-28-december-2026-bse-sensex-and-nifty-50-finish-higher-after-recovering-from-early-losses/",
+          "primary": true
+        },
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/market-close-report-today-december-28-2026-sensex-nifty-recover-from-early-losses-rise-0-4percent-each"
+        },
+        {
+          "name": "Univest",
+          "url": "https://univest.in/blogs/stock-market-recovery-today-sensex-nifty-rebound-28-december-2026"
+        }
+      ],
+      "differs": "Sensex close: 82,519.08 (Kotak Neo, Univest), 82,519.50 (HDFC Sky); HDFC Sky's headline says a 330-point gain, while the change from Thursday's close is about 340 points. Brent crude: about $91 (HDFC Sky), about $88.6–88.7 (Kotak Neo, Univest). Gainer and loser percentages differ between reports. Reasons differ: HDFC Sky cites bank cybersecurity incidents and global factors; Univest names no single trigger; Kotak Neo gives none. Only Univest gives the opening level (25,280.80), so this day has no open-to-close chart.",
+      "added": "2026-12-28"
     }
   ],
   "deltaTone": "neutral"

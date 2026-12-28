@@ -13,17 +13,17 @@
   "dek": "Ousted in 2024 and sentenced to death in absentia, Sheikh Hasina's party now says she will cross from India at Benapole on 28 December. Dhaka says she will be arrested.",
   "seoTitle": "Sheikh Hasina's return to Bangladesh: timeline",
   "importance": 4,
-  "status": "Awami League says Hasina is in Kolkata and will head for Benapole at dawn on 28 Dec; India silent, Dhaka says she will be arrested",
+  "status": "Hasina's whereabouts unconfirmed as 28 Dec begins; India says her travel papers must come from Dhaka, which calls her a fugitive",
   "tone": "hot",
   "big": "9",
   "delta": "killed in 19 Dec clashes (police)",
   "deltaTone": "bad",
   "bigLabel": "People killed when security forces and Awami League supporters clashed in Gopalganj and Madaripur on 19 December, per police (PTI, Metrovaartha). Earlier counts said at least seven; the Awami League claims more.",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "glance": {
     "what": "Sheikh Hasina was Bangladesh's prime minister for 15 years. She fled to India in August 2024 after a deadly crackdown on protests, and in November 2025 a tribunal in Dhaka sentenced her to death in absentia. On 22 December she said she may return home between 25 and 27 December 2026.",
     "why": "Her plan has set off deadly clashes between supporters of her banned party and security forces. It also puts India in a hard spot: Bangladesh's government has formally asked Delhi to extradite her, and India says it is examining the request.",
-    "next": "The Awami League says she will cross by land at Benapole on the morning of 28 December and has asked supporters to gather in Jashore. Bangladesh's High Commission calls this propaganda and says she would be arrested; India says she needs a Bangladeshi travel document."
+    "next": "The Awami League says she will move to the Benapole border on the morning of 28 December and has called supporters there. Her location was unconfirmed on the night of 27 December. India's foreign ministry says she must get a travel document from Bangladesh's missions; Dhaka says she is a fugitive and can return only through extradition."
   },
   "keyNumbers": [
     {
@@ -543,6 +543,41 @@
         }
       ],
       "added": "2026-12-27"
+    },
+    {
+      "date": "2026-12-27",
+      "dateLabel": "27 Dec 2026",
+      "phase": "world",
+      "title": "Hasina's whereabouts unconfirmed on the eve of the planned crossing; India says her travel papers must come from Dhaka",
+      "summary": "On the evening of 27 December no outlet had confirmed that Sheikh Hasina had reached Kolkata. Awami League leader Hasan Mahmud told journalists she \"might already have arrived in the city\", while party spokesperson Syed Mozammel Ali said she was in New Delhi until late on Sunday and would travel to the border on Monday (Deccan Herald/PTI). Outlook India called her arrival unconfirmed and the Benapole entry \"a party announcement and not a confirmed travel plan\". An Indian foreign ministry spokesperson said that for a travel document she \"would have to obtain it from\" Bangladesh's missions (Deccan Herald). West Bengal Chief Minister Suvendu Adhikari said the state would ensure her security \"up to the border\". In an audio message Hasina told supporters: \"March to Benapole, you all should come to Benapole, we will return together.\" Bangladesh's minister of state for foreign affairs, Humaiun Kobir, said she \"remained a fugitive\" and could return only if extradited (Deccan Herald). On the Bangladesh side, about 160 police were on duty at Benapole and 43 police checkpoints were set up in Jashore, local police said; the BSF installed three more barriers on the Indian side (Outlook India). Bangladesh Railway halted trains to Benapole until 28 December and bus services were halted until 30 December (Deccan Herald). A police sub-inspector was shot dead in Jashore on Sunday (Deccan Herald). What it means: as Monday began, whether and where she would try to cross was still known only from her party's statements.",
+      "status": "Stated · Awami League, Indian MEA, Bangladesh government; Reported",
+      "numbers": [
+        {
+          "k": "Police at Benapole, 27 Dec",
+          "v": "about 160 (local police, via Outlook India)"
+        },
+        {
+          "k": "Police checkpoints in Jashore",
+          "v": "43 (Outlook India)"
+        }
+      ],
+      "differs": "Party accounts of where she was on 27 December differ: Hasan Mahmud said she might already be in Kolkata; spokesperson Syed Mozammel Ali said she was in New Delhi until late Sunday (Deccan Herald). Earlier party statements put the convoy's departure from Kolkata at about 6 am (ANI) or 8 am (Business Today) on Monday.",
+      "sources": [
+        {
+          "name": "Deccan Herald (PTI)",
+          "url": "https://www.deccanherald.com/world/rest-of-world/we-will-return-together-sheikh-hasina-calls-awami-league-cadres-to-benapole-petrapole-border-4269386",
+          "primary": true
+        },
+        {
+          "name": "Outlook India",
+          "url": "https://www.outlookindia.com/international/sheikh-hasina-return-benapole-border-security-bunkers-drones"
+        },
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/india/story/hasina-return-standoff-former-bangladesh-pm-expected-in-kolkata-today-heres-the-planned-crossing-575787-2026-12-27"
+        }
+      ],
+      "added": "2026-12-28"
     }
   ]
 }

@@ -14,12 +14,12 @@
   "dek": "US-brokered talks resumed in November and agreed a prisoner swap. Since then Ukraine has hit the Crimean bridge and Russia has kept striking Kyiv and the grid.",
   "seoTitle": "Russia–Ukraine peace talks 2026: timeline",
   "importance": 4,
-  "status": "At least three killed as attacks resume after the Christmas truce; Zelenskyy warns of a big strike before New Year",
+  "status": "Drone strikes kill one in Kyiv and four elsewhere on 27 Dec; New Year truce due from 30–31 Dec",
   "tone": "live",
   "big": "2,004",
   "delta": "prisoners freed in the swap",
   "bigLabel": "Prisoners of war freed in the first two stages of the Belarus swap, 15–16 Dec (1,002 from each side), per Russia's defence ministry and Ukrainian MP Davyd Arakhamia",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "glance": {
     "what": "A 48-hour Christmas ceasefire, the first of three US-brokered holiday truces, ran from 11:01 pm Kyiv time on 23 December to 11:01 pm on 25 December (AFP, TASS). It mostly held, though each side accused the other of thousands of violations. Russia rejected calls to extend it, and missiles targeted Kyiv about an hour after it ended (Kyiv Independent). Russia and Ukraine freed 1,002 prisoners of war each in Belarus on 15–16 December, and the next round of talks in Abu Dhabi is likely after the New Year holidays, Zelenskyy said.",
     "why": "It is Europe's largest war since 1945. Its course affects energy and food prices, sanctions on Russia (including on the oil India buys) and European security.",
@@ -1716,6 +1716,41 @@
         }
       ],
       "added": "2026-12-27"
+    },
+    {
+      "date": "2026-12-27",
+      "dateLabel": "27 Dec 2026",
+      "phase": "world",
+      "title": "Daytime drone strikes on Kyiv kill one; four more killed in other regions",
+      "summary": "Russian drones hit Kyiv on 27 December, killing one person, Mayor Vitali Klitschko said; a 13-year-old was among the injured and one person was in critical condition (Kyiv Independent, Reuters via The Spokesman-Review). Drones hit apartment buildings on both sides of the Dnipro; an 18-storey block in Desnianskyi district caught fire (Kyiv Independent). Regional officials reported four more deaths: in Kremenchuk, the Mykolaiv region (a pregnant woman), Ivano-Frankivsk and Kovel in Volyn (Reuters). Ukraine's Air Force said Russia launched 229 drones overnight, and the Energy Ministry said people in Kyiv and five regions were without power; parts of Kyiv were without running water during the day (Kyiv Independent). Zelenskyy said Ukraine had struck a Russian plant using only Ukrainian-made missiles for the first time; early reports placed it in Russia's Bryansk region (Kyiv Independent). What it means: attacks continued for a second day after the Christmas truce, with the New Year pause days away.",
+      "status": "Official data · Ukrainian authorities; Stated · Zelenskyy",
+      "numbers": [
+        {
+          "k": "Killed in Kyiv",
+          "v": "1 (Klitschko)"
+        },
+        {
+          "k": "Killed in other regions",
+          "v": "4 (regional officials, via Reuters)"
+        },
+        {
+          "k": "Drones overnight",
+          "v": "229 (Ukrainian Air Force)"
+        }
+      ],
+      "differs": "Injured in Kyiv: eight (Reuters) against six (Kyiv Independent). Injured in Kremenchuk: 29 per the regional governor (Reuters) against 26 in an earlier Kyiv Independent report.",
+      "sources": [
+        {
+          "name": "Reuters via The Spokesman-Review",
+          "url": "https://www.spokesman.com/stories/2026/dec/27/russian-drone-strikes-on-ukraines-kyiv-kill-one-fo/",
+          "primary": true
+        },
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russian-daytime-drone-strikes-on-kyiv-kill-1-injure-4-including-child-as-city-braces-for-mass-attack/"
+        }
+      ],
+      "added": "2026-12-28"
     }
   ],
   "deltaTone": "neutral"

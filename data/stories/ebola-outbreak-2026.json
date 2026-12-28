@@ -9,29 +9,29 @@
   "dek": "An Ebola strain with no approved vaccine has spread across eastern Congo and into four other countries, and fighting is slowing the response.",
   "seoTitle": "Ebola outbreak in Congo 2026: timeline",
   "importance": 4,
-  "status": "Kenya declares its outbreak over; Congo's keeps growing",
+  "status": "Congo's Ebola deaths pass 7,000; four provinces have gone 42 days without a new case",
   "tone": "live",
-  "big": "6,800",
-  "delta": "deaths, 18 Dec (Congo, WHO)",
+  "big": "7,021",
+  "delta": "deaths, 26 Dec (Congo health ministry)",
   "deltaTone": "bad",
-  "bigLabel": "Confirmed Ebola deaths in Congo as of 18 December (WHO), with 13,566 confirmed cases. Counts may change.",
-  "updated": "2026-12-24",
+  "bigLabel": "Ebola deaths in Congo reported by the health ministry on 26 December, with 13,946 confirmed cases (AP). Counts may change.",
+  "updated": "2026-12-28",
   "glance": {
-    "what": "Congo's Ebola outbreak has reached 13,566 confirmed cases and 6,800 confirmed deaths (WHO, 18 December). Almost all new cases are in North Kivu and Ituri, where fighting is making the response harder. WHO has asked the UN Security Council for a truce of at least six months.",
+    "what": "Congo's Ebola outbreak has reached 13,946 confirmed cases and 7,021 deaths, the health ministry reported on 26 December (AP). Almost all new cases are in North Kivu and Ituri, where fighting is making the response harder; four other provinces have gone 42 days without a new case. WHO has asked for a truce.",
     "why": "Ebola spreads through contact with an infected person's body fluids and often kills. This strain has no approved vaccine or treatment. Fighting by armed groups in eastern Congo is hampering health workers, and travellers have carried the virus to other countries, which has led to airport screening and travel rules.",
     "next": "The UN Security Council extended the peacekeeping mission to 20 December 2027 but did not set a specific truce for the Ebola response. The US rule that air passengers sign they have not been in Congo has been extended. The first 200 trial volunteers in Congo began receiving an experimental vaccine on 30 November; WHO hopes for first results in January 2027."
   },
   "keyNumbers": [
     {
-      "label": "Confirmed cases, 18 Dec",
-      "value": "13,566",
-      "note": "Congo (WHO)",
+      "label": "Confirmed cases, 26 Dec",
+      "value": "13,946",
+      "note": "Congo health ministry (AP)",
       "hot": true
     },
     {
-      "label": "Deaths, 18 Dec",
-      "value": "6,800",
-      "note": "Congo (WHO)"
+      "label": "Deaths, 26 Dec",
+      "value": "7,021",
+      "note": "Congo health ministry (AP)"
     },
     {
       "label": "Congo provinces affected",
@@ -909,6 +909,44 @@
       ],
       "differs": "Al Jazeera's Congo totals (13,759 cases, 6,917 deaths) do not give a date of count and are higher than WHO's 18 December figures; WHO's own newer update was not read.",
       "added": "2026-12-24"
+    },
+    {
+      "date": "2026-12-26",
+      "dateLabel": "26 Dec 2026",
+      "phase": "world",
+      "title": "Congo's Ebola deaths pass 7,000, health ministry says; violence still slows the response",
+      "summary": "Congo's health ministry reported 7,021 deaths among 13,946 confirmed cases, with 3,921 people recovered, the AP reported on 26 December, citing government data. More than 130 attacks on health facilities have been reported since the outbreak was declared in May, and four of the eight affected provinces are in areas of fighting (AP). Four provinces, South Kivu, Nord-Ubangi, Sud-Ubangi and Bas-Uélé, have gone 42 days without a new confirmed case, a step towards being declared free of Ebola (AP). WHO chief Tedros Adhanom Ghebreyesus visited Bunia and other hot spots and called for a ceasefire (AP). There is still no approved vaccine or treatment for this strain; trials are under way (AP, ABC). What it means: the outbreak is easing in calmer areas but still growing where there is fighting.",
+      "status": "Official data · Congo health ministry",
+      "numbers": [
+        {
+          "k": "Deaths",
+          "v": "7,021"
+        },
+        {
+          "k": "Confirmed cases",
+          "v": "13,946"
+        },
+        {
+          "k": "Recovered",
+          "v": "3,921"
+        },
+        {
+          "k": "Attacks on health facilities",
+          "v": "more than 130"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AP via PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/health/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response",
+          "primary": true
+        },
+        {
+          "name": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-26/conflict-in-congo-disrupts-ebola-treament-as-death-toll-rises/107538296"
+        }
+      ],
+      "added": "2026-12-28"
     }
   ]
 }

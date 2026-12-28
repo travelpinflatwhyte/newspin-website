@@ -38,3 +38,4 @@ Most of these people also appear in a company timeline (openai-2026, anthropic-2
 - [x] Mohammed bin Salman (mohammed-bin-salman-2026, 2026-12-25)
 - [x] Luiz Inácio Lula da Silva (luiz-inacio-lula-da-silva-2026, 2026-12-26)
 - [x] Mukesh Ambani (mukesh-ambani-2026, 2026-12-27)
+- [x] Radomir Saičić (radomir-saicic-2026, 2026-12-28; covered first: won Serbia's presidential election on 27 Dec. Queue now empty: owner to add names)

@@ -17,14 +17,14 @@
   "dek": "A report that Nvidia's founder was targeted by Chinese intelligence led to his resignation, a share slide, regulator inquiries and, 11 days later, his return.",
   "seoTitle": "Jensen Huang reinstated as Nvidia CEO: timeline",
   "importance": 4,
-  "status": "Trump says he will sign the chip export package; China vows countermeasures",
+  "status": "Trump says he won't sign the chip export bill but will let it become law on 1 Jan",
   "tone": "hot",
   "big": "≈ +12%",
   "delta": "▲ Nvidia shares, 17 Dec",
   "bigLabel": "Nvidia's rise on 17 Dec after Lutnick's Senate hearing, adding about $350 billion in market value (NBC News)",
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "glance": {
-    "what": "Jensen Huang is back as Nvidia's chief executive, but Congress, the SEC and shareholders are pressing questions over how Nvidia chips reached China through Megaspeed. On 17 December Commerce Secretary Howard Lutnick told the Senate Banking Committee he expects a former Megaspeed executive to be indicted soon; the attorney general said he had not cleared that remark. Nvidia shares rose about 12% that day. On 20 December the Senate passed a package of AI chip export curbs without objection. On 21 December the House passed it 331–0, sending it to President Trump, and Huang apologised again to staff in an email. On 24 December Trump said he will sign it, though he has called it a bill that \"can cause lots of problems\" (CBS News).",
+    "what": "Jensen Huang is back as Nvidia's chief executive, but Congress, the SEC and shareholders are pressing questions over how Nvidia chips reached China through Megaspeed. On 17 December Commerce Secretary Howard Lutnick told the Senate Banking Committee he expects a former Megaspeed executive to be indicted soon; the attorney general said he had not cleared that remark. Nvidia shares rose about 12% that day. On 20 December the Senate passed a package of AI chip export curbs without objection. On 21 December the House passed it 331–0, sending it to President Trump, and Huang apologised again to staff in an email. On 24 December Trump said he would sign it, but on 27 December he said he would not; AP reports it becomes law on 1 January without his signature.",
     "why": "Nvidia makes the chips behind most of the world's AI and is one of the most valuable companies on earth. The board says senior US officials told it Huang's return poses no national security risk, but it has not named them, and several investigations are still open.",
     "next": "Trump says he will sign the chip export package but that many details are up to him. China says it will respond with \"resolute countermeasures\". The committee has asked Nvidia's board members, its general counsel and Commerce under secretary Jeffrey Kessler to appear by 29 January and says it may use subpoenas. Rep. Maxine Waters asked the SEC for a reply by 23 December; none had been reported by that evening. The board's own investigation continues."
   },
@@ -64,12 +64,17 @@
   "forYou": "If you hold Nvidia shares or tech funds, expect sharp swings while the investigations continue. No outlet has reported that Huang broke any law or that Nvidia secrets were lost; the espionage claims are allegations that China denies, and the board has not published findings. This is information, not investment advice.",
   "upcoming": [
     {
+      "date": "2027-01-01",
+      "label": "1 Jan",
+      "text": "AI chip export bill becomes law without Trump's signature (AP)"
+    },
+    {
       "date": "2027-01-29",
       "label": "29 Jan",
       "text": "Deadline for Nvidia's general counsel, board members and Commerce's Jeffrey Kessler to appear before Senate Banking (ABC News)"
     }
   ],
-  "next": "Trump's signature on the chip export package, which he said on 24 December he will sign; how China responds; the SEC's reply to Rep. Waters (asked for by 23 December; none reported yet); appearances asked of Nvidia's board, general counsel and Commerce's Jeffrey Kessler by 29 January; possible indictments that Lutnick says he expects; the board's investigation and the eight lawsuits.",
+  "next": "The chip export law taking effect on 1 January without Trump's signature; how China responds; the SEC's reply to Rep. Waters; appearances asked of Nvidia's board, general counsel and Commerce's Jeffrey Kessler by 29 January; possible indictments that Lutnick says he expects; the board's investigation and the eight lawsuits.",
   "links": [
     "india-us-trade-deal",
     "apple-story"
@@ -2218,10 +2223,37 @@
       ],
       "added": "2026-12-26",
       "link": "china-ai-labs"
+    },
+    {
+      "date": "2026-12-27",
+      "dateLabel": "27 Dec 2026",
+      "phase": "trade",
+      "key": true,
+      "title": "Trump reverses course: he will not sign the AI chip export bill but will let it become law on 1 January",
+      "summary": "Three days after saying he would sign it, President Trump wrote on Truth Social on 27 December: \"I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China.\" He said it \"hurts the Farmers of the United States more than any other Legislation ever put forth\" and added: \"I will allow this misguided Legislation to move forward, but will not sign it\" (Fox Business, AP via Yahoo). AP reported that the bill will become law on 1 January without his signature or a veto. It requires exported advanced chips to carry location checks to stop them being diverted, raises penalties for export violations, bans sales of Nvidia's top Blackwell chips to China and requires Congress to be told when certain chips are approved for sale there (AP via Yahoo). Senator Tim Scott said it \"strengthens our ability to keep America's most advanced technology out of the hands of our adversaries\" (AP). What it means: the curbs take effect even though the president opposes them.",
+      "status": "Stated · Trump; Reported · AP (becomes law 1 Jan)",
+      "differs": "AP describes a ban on Blackwell chip sales to China; Forbes describes a full ban on Nvidia's most advanced chips for 18 months.",
+      "sources": [
+        {
+          "name": "AP via Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/trump-says-won-t-sign-215410752.html",
+          "primary": true
+        },
+        {
+          "name": "Fox Business",
+          "url": "https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties"
+        },
+        {
+          "name": "Forbes",
+          "url": "https://www.forbes.com/sites/saradorn/2026/12/27/trump-walks-back-support-for-ai-chip-control-bill-says-he-will-not-sign-it/"
+        }
+      ],
+      "added": "2026-12-28",
+      "link": "ai-this-week"
     }
   ],
-  "heroTitle": "Trump says he will sign the AI chip export curbs passed after the Nvidia hearings",
-  "heroDek": "Trump said on 24 December he will sign the package Congress passed 331–0, while saying \"a lot of the details are up to the president\". China says it will respond with countermeasures.",
-  "heroAsOf": "2026-12-26",
+  "heroTitle": "Trump won't sign the AI chip export curbs, but lets them become law on 1 January",
+  "heroDek": "Three days after saying he would sign the package Congress passed unanimously, Trump called it \"not necessary\" and said it damages ties with China. AP says it takes effect on 1 January anyway.",
+  "heroAsOf": "2026-12-28",
   "deltaTone": "neutral"
 }

@@ -10,10 +10,10 @@
     "Sheikh Hasina"
   ],
   "title": "Sheikh Hasina's return: Bangladesh's ex-PM, a death sentence and a 28 December border plan",
-  "dek": "Ousted in 2024 and sentenced to death in absentia, Sheikh Hasina's party now says she will cross from India at Benapole on 28 December. Dhaka says she will be arrested.",
+  "dek": "Ousted in 2024 and sentenced to death in absentia, Sheikh Hasina headed for the Benapole crossing from India on 28 December. Dhaka says she will be arrested.",
   "seoTitle": "Sheikh Hasina's return to Bangladesh: timeline",
   "importance": 4,
-  "status": "Hasina's whereabouts unconfirmed as 28 Dec begins; India says her travel papers must come from Dhaka, which calls her a fugitive",
+  "status": "Hasina's convoy reaches the Petrapole border area, per reports; Dhaka blocks the road and says she will be arrested on entry",
   "tone": "hot",
   "big": "9",
   "delta": "killed in 19 Dec clashes (police)",
@@ -23,7 +23,7 @@
   "glance": {
     "what": "Sheikh Hasina was Bangladesh's prime minister for 15 years. She fled to India in August 2024 after a deadly crackdown on protests, and in November 2025 a tribunal in Dhaka sentenced her to death in absentia. On 22 December she said she may return home between 25 and 27 December 2026.",
     "why": "Her plan has set off deadly clashes between supporters of her banned party and security forces. It also puts India in a hard spot: Bangladesh's government has formally asked Delhi to extradite her, and India says it is examining the request.",
-    "next": "The Awami League says she will move to the Benapole border on the morning of 28 December and has called supporters there. Her location was unconfirmed on the night of 27 December. India's foreign ministry says she must get a travel document from Bangladesh's missions; Dhaka says she is a fugitive and can return only through extradition."
+    "next": "On 28 December Hasina's convoy headed from Kolkata to the Petrapole–Benapole crossing; by late morning she was reported to be at Petrapole, but no crossing had been reported. Bangladesh has blocked the road on its side and says she will be arrested if she enters. India has not said whether it will let her cross."
   },
   "keyNumbers": [
     {
@@ -49,14 +49,8 @@
     }
   ],
   "forYou": "For readers in India this is about a neighbour and about Delhi's choices: India has said it is examining Dhaka's extradition request and that a voluntary return is a separate matter. Anyone travelling to or doing business in Bangladesh, especially around Gopalganj and Madaripur, may face road blockades and closed shops during the lockdown.",
-  "upcoming": [
-    {
-      "date": "2026-12-28",
-      "label": "28 Dec",
-      "text": "Date the Awami League gave for Hasina to cross by land at Benapole, in the morning (ANI, PTI)"
-    }
-  ],
-  "next": "Whether Hasina tries to cross at Petrapole–Benapole on 28 December and how Dhaka and Delhi respond; India's answer to Dhaka's extradition request.",
+  "upcoming": [],
+  "next": "Whether Hasina crosses at Petrapole–Benapole and is arrested; how Delhi and Dhaka respond; India's answer to Dhaka's extradition request.",
   "links": [],
   "events": [
     {
@@ -575,6 +569,42 @@
         {
           "name": "Business Today",
           "url": "https://www.businesstoday.in/india/story/hasina-return-standoff-former-bangladesh-pm-expected-in-kolkata-today-heres-the-planned-crossing-575787-2026-12-27"
+        }
+      ],
+      "added": "2026-12-28"
+    },
+    {
+      "date": "2026-12-28",
+      "dateLabel": "28 Dec 2026",
+      "phase": "world",
+      "key": true,
+      "title": "Hasina's convoy heads from Kolkata to the Petrapole border; Dhaka blocks the road and says she will be arrested",
+      "summary": "On the morning of 28 December an unmarked convoy of SUVs, with an ambulance and an Indian Army vehicle, left Kolkata airport's cargo terminal and was later seen in Nadia district, about 50 km from Petrapole (ETV Bharat). The Awami League said Hasina was in the convoy; Business Standard reported that neither the Indian government nor the police had confirmed her presence. By late morning ETV Bharat reported that she had reached Petrapole and was speaking to the media: \"Whatever my fate may be, I want to return home... even with a death sentence hanging over my head.\" By about 11:30 am IST no outlet had reported her crossing into Bangladesh. On the Bangladesh side, trucks and tankers blocked the road at least 500 feet from the checkpost (Daily Star, via ETV Bharat), the home ministry asked for army troops in Jashore (Prothom Alo, via ETV Bharat), and chief prosecutor Aminul Islam said she would be arrested on arrival (Business Standard). Prime Minister Tarique Rahman called party leaders to a meeting in Dhaka (The Quint, ETV Bharat). West Bengal police said they arrested three men near Petrapole with two firearms and are investigating an alleged plot against her (ETV Bharat). On 27 December a police detective was shot dead in Jashore; Bangladesh's home minister Salahuddin Ahmed blamed Awami League members, and the party denied it (Business Standard). The Awami League alleges that border guards fired on its supporters at a bridge in Narail and that 22 people were killed; no official figure has been given.",
+      "status": "Reported; Stated · Awami League (Hasina's location); Allegation · Awami League (Narail deaths)",
+      "differs": "The Quint's headline says Hasina arrived at Petrapole, but its text says only that she proceeded towards the border. Outlets differ on whether Tarique Rahman's meeting was with all parties (The Quint) or 11 allied parties (ETV Bharat).",
+      "numbers": [
+        {
+          "k": "Killed, Narail (Awami League claim)",
+          "v": "22, unverified"
+        },
+        {
+          "k": "Distance of road block from checkpost",
+          "v": "at least 500 feet (Daily Star)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "ETV Bharat (live updates)",
+          "url": "https://www.etvbharat.com/en/international/live-blog--sheikh-hasina-bangladesh-return-live-updates-december-28-kolkata-security-tightened-at-petrapole-benapole-border-clash-awami-league-enn26122800818",
+          "primary": true
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/world-news/sheikh-hasina-bangladesh-return-awami-league-border-march-kolkata-126122800140_1.html"
+        },
+        {
+          "name": "The Quint",
+          "url": "https://www.thequint.com/news/breaking-news/sheikh-hasina-petrapole-border-security-all-party"
         }
       ],
       "added": "2026-12-28"

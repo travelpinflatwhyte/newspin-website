@@ -14,7 +14,7 @@
   "dek": "After Maduro's capture, the US cut off Cuba's oil and blackouts followed. On 28 December the US bombed a military site in Havana, and Cuba cut ties.",
   "seoTitle": "US–Cuba crisis 2026: timeline",
   "importance": 4,
-  "status": "US strikes a military site in Havana; Cuba cuts diplomatic ties",
+  "status": "US strikes a military site in Havana; Cuba cuts ties; UN Security Council to meet",
   "tone": "hot",
   "big": "32",
   "delta": "bombs on a Havana shipyard, Trump says",
@@ -24,7 +24,7 @@
   "glance": {
     "what": "A year-long US oil blockade has left Cuba with long daily blackouts, and its economy minister says GDP will shrink 12% this year. Through December the US built up forces near Cuba, and reports said it had offered Cuba's leaders exile. Early on 28 December the US struck what the White House calls a military facility and naval shipyard at the Port of Havana, saying Cuba was building attack drones. Trump said the US dropped 32 bombs and that \"we may go all the way\", but offered no evidence of a planned Cuban attack. Cuba denies having offensive weapons, says one person was injured, and has cut diplomatic ties with the US. Democratic leaders say Congress was not consulted and plan a war powers vote.",
     "why": "About 11 million people live in Cuba, and the UN says the shortages are costing lives. Any US military action against Cuba would be a major event for the Americas and could affect migration, oil markets and US relations with Russia and China.",
-    "next": "Whether there are more strikes: Trump warned of \"a much more powerful and severe attack\" if Cuba hits back, while US officials call the strike limited \"for now\". The new Congress sits from 3 January, and House Democrats plan a war powers resolution."
+    "next": "The UN Security Council meets on 29 December at the request of Russia and China. Trump warned of \"a much more powerful and severe attack\" if Cuba hits back, while US officials call the strike limited \"for now\". The new Congress sits from 3 January, and House Democrats plan a war powers resolution."
   },
   "keyNumbers": [
     {
@@ -56,8 +56,19 @@
     }
   ],
   "forYou": "For most readers nothing changes directly. US military action in the Caribbean can move oil prices, and flights and travel to Cuba may be disrupted; Americans in Cuba have been told to shelter in place.",
-  "upcoming": [],
-  "next": "Whether the US strikes again (Trump says it will if Cuba retaliates); the war powers resolution Democrats plan when the new Congress sits from 3 January; when US diplomats must leave Havana.",
+  "upcoming": [
+    {
+      "date": "2026-12-29",
+      "label": "29 Dec",
+      "text": "Emergency UN Security Council meeting on Cuba, 10 am New York time (8:30 pm IST)"
+    },
+    {
+      "date": "2027-01-03",
+      "label": "3 Jan",
+      "text": "New US Congress sits; Democrats plan a war powers resolution on Cuba"
+    }
+  ],
+  "next": "The UN Security Council's emergency meeting on 29 December; whether the US strikes again (Trump says it will if Cuba retaliates); the war powers resolution Democrats plan when the new Congress sits from 3 January; when US diplomats must leave Havana.",
   "links": [
     "west-asia-oil",
     "us-tariffs-2026",
@@ -556,6 +567,56 @@
         {
           "name": "Times of Israel",
           "url": "https://www.timesofisrael.com/trump-says-us-launched-precision-strike-on-cuba-over-drone-missile-program-buildup/"
+        }
+      ],
+      "added": "2026-12-29"
+    },
+    {
+      "date": "2026-12-28",
+      "dateLabel": "28 Dec 2026",
+      "phase": "world",
+      "title": "UN chief condemns the strike; Russia and China call an emergency Security Council meeting",
+      "summary": "UN Secretary-General António Guterres said: \"I condemn this attack which is in violation of international law\" and called for \"de-escalation, dialogue and diplomacy\" (The Tribune, via ANI; Al Jazeera). Russia's UN mission said Russia and China had requested an emergency meeting of the Security Council over \"the illegal use of force against Cuba by the United States\" (TASS). Cuba also asked for urgent meetings of the Security Council and the General Assembly (TASS). The UN said the Council would meet on 29 December at 10 am New York time (8:30 pm IST). China's foreign ministry called the strike a \"serious violation of international law\". Brazil, Mexico, South Africa, Iran and several European governments criticised it, and the UK said it was not involved. Argentina's President Javier Milei and Colombia's President Abelardo De La Espriella welcomed it (Al Jazeera). What it means: the US can veto any Security Council resolution, so the meeting is mainly a forum for countries to state positions.",
+      "status": "Stated · Guterres, Russian UN mission, governments",
+      "sources": [
+        {
+          "name": "The Tribune (ANI)",
+          "url": "https://www.tribuneindia.com/news/cuba-military-strikes/unsc-to-hold-emergency-meeting-on-cuba-after-us-strikes-guterres-calls-for-restraint",
+          "primary": true
+        },
+        {
+          "name": "TASS",
+          "url": "https://tass.com/politics/2242439"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba"
+        }
+      ],
+      "added": "2026-12-29"
+    },
+    {
+      "date": "2026-12-28",
+      "dateLabel": "28 Dec 2026",
+      "phase": "market",
+      "title": "Airlines halt flights to Havana and avoid Cuban airspace; oil barely moves",
+      "summary": "After warnings from the US Federal Aviation Administration (FAA) and the EU's aviation safety agency, American Airlines, Delta and Southwest, the three US airlines that fly to Cuba, suspended Monday's flights. The FAA extended its airspace restrictions until 9 am US Eastern time on 29 December. Air Europa cancelled its Monday and Tuesday Madrid–Havana flights, and the Lufthansa group stopped flying through Cuban airspace for at least 24 hours (Al Jazeera). US shares opened lower and defence stocks rose. Brent crude was up 8 cents at $90.88 a barrel in early trading (Al Jazeera). What it means: travellers to and through Cuba, including some flights between the US and Mexico, Jamaica and Venezuela, face cancellations and reroutes.",
+      "status": "Reported",
+      "numbers": [
+        {
+          "k": "Brent crude",
+          "v": "$90.88 (+0.09%)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera (airlines)",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes",
+          "primary": true
+        },
+        {
+          "name": "Al Jazeera (markets)",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike"
         }
       ],
       "added": "2026-12-29"

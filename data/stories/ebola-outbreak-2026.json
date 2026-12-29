@@ -9,28 +9,28 @@
   "dek": "An Ebola strain with no approved vaccine has spread across eastern Congo and into four other countries, and fighting is slowing the response.",
   "seoTitle": "Ebola outbreak in Congo 2026: timeline",
   "importance": 4,
-  "status": "Congo's Ebola deaths pass 7,000; four provinces have gone 42 days without a new case",
+  "status": "Congo's confirmed Ebola cases pass 14,000, with 7,066 deaths",
   "tone": "live",
-  "big": "7,021",
-  "delta": "deaths, 26 Dec (Congo health ministry)",
+  "big": "7,066",
+  "delta": "deaths, 27 Dec (Congo health ministry)",
   "deltaTone": "bad",
-  "bigLabel": "Ebola deaths in Congo reported by the health ministry on 26 December, with 13,946 confirmed cases (AP). Counts may change.",
-  "updated": "2026-12-28",
+  "bigLabel": "Ebola deaths in Congo reported by the health ministry on 27 December, with 14,001 confirmed cases (AP). Counts may change.",
+  "updated": "2026-12-29",
   "glance": {
-    "what": "Congo's Ebola outbreak has reached 13,946 confirmed cases and 7,021 deaths, the health ministry reported on 26 December (AP). Almost all new cases are in North Kivu and Ituri, where fighting is making the response harder; four other provinces have gone 42 days without a new case. WHO has asked for a truce.",
+    "what": "Congo's Ebola outbreak has reached 14,001 confirmed cases and 7,066 deaths, the health ministry reported on 27 December (AP). Almost all new cases are in North Kivu and Ituri, where fighting is making the response harder; four other provinces have gone 42 days without a new case. WHO has asked for a truce.",
     "why": "Ebola spreads through contact with an infected person's body fluids and often kills. This strain has no approved vaccine or treatment. Fighting by armed groups in eastern Congo is hampering health workers, and travellers have carried the virus to other countries, which has led to airport screening and travel rules.",
     "next": "The UN Security Council extended the peacekeeping mission to 20 December 2027 but did not set a specific truce for the Ebola response. The US rule that air passengers sign they have not been in Congo has been extended. The first 200 trial volunteers in Congo began receiving an experimental vaccine on 30 November; WHO hopes for first results in January 2027."
   },
   "keyNumbers": [
     {
-      "label": "Confirmed cases, 26 Dec",
-      "value": "13,946",
+      "label": "Confirmed cases, 27 Dec",
+      "value": "14,001",
       "note": "Congo health ministry (AP)",
       "hot": true
     },
     {
-      "label": "Deaths, 26 Dec",
-      "value": "7,021",
+      "label": "Deaths, 27 Dec",
+      "value": "7,066",
       "note": "Congo health ministry (AP)"
     },
     {
@@ -947,6 +947,36 @@
         }
       ],
       "added": "2026-12-28"
+    },
+    {
+      "date": "2026-12-27",
+      "dateLabel": "27 Dec 2026",
+      "phase": "world",
+      "title": "Confirmed Ebola cases in Congo pass 14,000",
+      "summary": "Congo's health ministry reported 14,001 confirmed cases and 7,066 deaths since the outbreak was declared in May, the AP reported on 27 December. That is up from 13,946 cases and 7,021 deaths a day earlier (Al Jazeera). Ituri province in the north-east has more than 8,800 confirmed cases, and North Kivu almost 4,400 (AP, Al Jazeera). The state news agency ACP said seven young people were arrested in Beni for trying to set fire to a health centre (AP). What it means: about half of confirmed patients have died, and attacks on clinics continue to slow the response.",
+      "status": "Official data · Congo health ministry",
+      "numbers": [
+        {
+          "k": "Confirmed cases",
+          "v": "14,001"
+        },
+        {
+          "k": "Deaths",
+          "v": "7,066"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AP via OPB",
+          "url": "https://www.opb.org/article/2026/12/27/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says/",
+          "primary": true
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo"
+        }
+      ],
+      "added": "2026-12-29"
     }
   ]
 }

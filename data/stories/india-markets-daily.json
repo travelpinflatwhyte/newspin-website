@@ -9,43 +9,43 @@
   "dek": "How the Nifty 50 and Sensex opened and closed each trading day, the overnight gap, and the reasons reporters gave.",
   "seoTitle": "Sensex and Nifty today: open, close and gap, day by day",
   "importance": 4,
-  "status": "Nifty rises 0.44% on 28 December after recovering from early losses",
+  "status": "Nifty falls 0.46% on 29 December, an expiry day, as oil rises on Hormuz attacks",
   "tone": "live",
-  "big": "25,390.65",
-  "delta": "▲ 110.25 (0.44%)",
-  "bigLabel": "Nifty 50 close on 28 Dec",
-  "updated": "2026-12-28",
+  "big": "25,274.85",
+  "delta": "▼ 115.80 (0.46%)",
+  "bigLabel": "Nifty 50 close on 29 Dec",
+  "updated": "2026-12-29",
   "market": {
     "index": "Nifty 50",
     "second": "Sensex",
     "tz": "IST, closes 3:30 pm"
   },
   "glance": {
-    "what": "The Nifty 50 closed at 25,390.65 on 28 December, up 0.44% (about 110 points). The Sensex rose 0.41% to 82,519.08. Both had fallen in the morning before recovering.",
-    "why": "Buying in IT, property and private-bank shares lifted the indices after a weak start. HDFC Sky linked the early fall to reports of cybersecurity incidents at two banks and to US bond yields and the dollar; other reports named no single cause. The rupee weakened to about 93.5 per dollar.",
-    "next": "Next session: Tuesday 29 December. Watch oil prices, foreign investor flows, the rupee and the dollar."
+    "what": "The Nifty 50 closed at 25,274.85 on 29 December, down 0.46% (about 116 points). The Sensex fell 0.41% to 82,181.98. Both were lower still in the afternoon before recovering in the last hour.",
+    "why": "Reports linked the fall to higher oil prices after two tankers were struck near the Strait of Hormuz, a weaker rupee and high US bond yields. It was also the monthly futures-and-options expiry day, which can make trading choppy. Bank, property and metal shares fell most; drug makers rose.",
+    "next": "Next session: Wednesday 30 December. Watch oil prices, foreign investor flows, the rupee and the dollar."
   },
   "keyNumbers": [
     {
-      "label": "Nifty 50, 28 Dec",
-      "value": "25,390.65",
-      "note": "+0.44%",
+      "label": "Nifty 50, 29 Dec",
+      "value": "25,274.85",
+      "note": "−0.46%",
       "hot": true
     },
     {
-      "label": "Sensex, 28 Dec",
-      "value": "82,519.08",
-      "note": "+0.41%"
+      "label": "Sensex, 29 Dec",
+      "value": "82,181.98",
+      "note": "−0.41%"
     },
     {
-      "label": "Nifty low, 28 Dec",
-      "value": "25,163.55",
-      "note": "about 10:05 am (Univest)"
+      "label": "Nifty in 2026",
+      "value": "about −3.3%",
+      "note": "so far this year (HDFC Sky)"
     },
     {
-      "label": "Rupee, 28 Dec",
-      "value": "93.495",
-      "note": "per dollar (Univest)"
+      "label": "Rupee, 29 Dec",
+      "value": "93.57",
+      "note": "per dollar"
     }
   ],
   "forYou": "If you own an index fund or ETF that tracks the Nifty 50 or Sensex, its value moves roughly in step with these numbers. A gap at the open usually reflects news that broke while Indian markets were shut, such as overnight moves on Wall Street. This is information, not investment advice.",
@@ -1881,6 +1881,53 @@
       ],
       "differs": "Sensex close: 82,519.08 (Kotak Neo, Univest), 82,519.50 (HDFC Sky); HDFC Sky's headline says a 330-point gain, while the change from Thursday's close is about 340 points. Brent crude: about $91 (HDFC Sky), about $88.6–88.7 (Kotak Neo, Univest). Gainer and loser percentages differ between reports. Reasons differ: HDFC Sky cites bank cybersecurity incidents and global factors; Univest names no single trigger; Kotak Neo gives none. Only Univest gives the opening level (25,280.80), so this day has no open-to-close chart.",
       "added": "2026-12-28"
+    },
+    {
+      "date": "2026-12-29",
+      "dateLabel": "29 Dec 2026",
+      "phase": "market",
+      "title": "Nifty falls 116 points to 25,274.85 on a volatile expiry day as oil rises",
+      "summary": "The Nifty 50 closed at 25,274.85 on Tuesday, down 115.80 points or 0.46%, and the Sensex fell 337.10 points or 0.41% to 82,181.98 (HDFC Sky, Liquide). It was the monthly expiry day for futures and options, which HDFC Sky said made trading volatile. In the afternoon the Sensex was down nearly 700 points and the Nifty slipped towards 25,150 before both recovered in the last hour (HDFC Sky). Both reports linked the fall to higher oil prices after attacks on ships near the Strait of Hormuz; Liquide also cited a weaker rupee, high US bond yields, thin holiday trading and worries about cybersecurity incidents at Indian banks. Bank, property and metal shares fell most: the Bank Nifty lost 0.86% (Liquide) and realty 0.86%, while pharma rose 0.54%, the only sector gain both reports name. Bharat Electronics was the biggest Nifty faller, down about 3.3%, followed by Tata Consumer Products and Hindalco; Trent, Bajaj Auto and Sun Pharma rose most. More shares fell than rose on the NSE: 2,398 against 1,783 (HDFC Sky). The rupee ended at about 93.57 per dollar. HDFC Sky said the Sensex is down about 3.6% and the Nifty about 3.3% so far in 2026, on course for their first yearly fall in 11 years.",
+      "status": "Market data · HDFC Sky, Liquide",
+      "numbers": [
+        {
+          "k": "Nifty 50 close",
+          "v": "25,274.85 (−0.46%)"
+        },
+        {
+          "k": "Sensex close",
+          "v": "82,181.98 (−0.41%)"
+        },
+        {
+          "k": "Bank Nifty",
+          "v": "62,849.75 (−0.86%, Liquide)"
+        },
+        {
+          "k": "Advances / declines (NSE)",
+          "v": "1,783 / 2,398 (HDFC Sky)"
+        },
+        {
+          "k": "Rupee",
+          "v": "about 93.57 per dollar"
+        },
+        {
+          "k": "Brent crude",
+          "v": "about $91.17 (Liquide)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/market-close-report-today-december-29-2026-sensex-nifty-end-lower-as-oil-expiry-day-weigh",
+          "primary": true
+        },
+        {
+          "name": "Liquide",
+          "url": "https://blog.liquide.life/share-market-today-nifty-falls-116-points-sensex-drops-337-points-as-banking-realty-and-metal-stocks-drag-markets/"
+        }
+      ],
+      "differs": "Stock moves differ between reports, probably taken at different times: Trent +1.33% to +1.65%, Tata Consumer −2.58% to −2.88%, Hindalco −1.57% to −1.78%. Neither report gives the opening level, so this day has no open-to-close chart. Midcap and smallcap moves come from HDFC Sky only (−0.22% and −0.14%).",
+      "added": "2026-12-29"
     }
   ],
   "deltaTone": "neutral"

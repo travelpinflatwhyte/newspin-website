@@ -13,12 +13,12 @@
   "dek": "How the US–Iran conflict disrupted the world’s most important oil route, and why it matters so much to India.",
   "seoTitle": "Strait of Hormuz crisis 2026: oil and India",
   "importance": 4,
-  "status": "Iran says four tankers hit mines near Hormuz (unverified); Israel kills Hezbollah's military chief near Beirut",
+  "status": "Two tankers struck near Oman in the Strait of Hormuz (UKMTO); Brent rises above $91",
   "tone": "live",
-  "big": "$91.48",
-  "delta": "▼ 2.6%",
-  "bigLabel": "Brent crude at 08:53 GMT on 23 Dec (Reuters), after rising more than 3% on 22 Dec",
-  "updated": "2026-12-27",
+  "big": "$91.21",
+  "delta": "▲ 1.2%",
+  "bigLabel": "Brent crude early on 29 Dec (about 05:00 GMT, Reuters), after two tankers were struck near Hormuz",
+  "updated": "2026-12-29",
   "glance": {
     "what": "Brent crude settled at about $90 a barrel on 18 December, up about 6.2% for the week, after a run of reported attacks on tankers in and near the Strait of Hormuz. Iran's navy said two more tankers hit mines and caught fire on 18 December (not independently verified), and Iran's strait authority told ships that crossed without its approval to take 'remedial action' by 31 December. Oil had touched a four-month low of $82.61 on 15 December. On 20–21 December the UK maritime agency UKMTO said a bulk carrier and a tanker were hit by projectiles in the strait and caught fire. On 20 December an attack on Saudi Arabia's Jazan port killed one worker; the Saudi-led coalition blamed the Houthis.",
     "why": "India imports most of its crude oil, and a large share of its oil, LNG and almost all its LPG has passed through Hormuz. The government says it absorbed ₹43 of a needed ₹50-a-litre diesel increase.",
@@ -2374,7 +2374,46 @@
         }
       ],
       "added": "2026-12-27"
+    },
+    {
+      "date": "2026-12-28",
+      "dateLabel": "28 Dec 2026",
+      "phase": "conflict",
+      "title": "Two tankers struck near Oman in the Strait of Hormuz; oil rises about 1% the next morning",
+      "summary": "Two tankers were struck on Monday 28 December near Oman while passing through the Strait of Hormuz, the UK maritime agency UKMTO said (Reuters via Arab News; Iran International). The ships were not named, no one was blamed and no casualties were reported. The same day the US military said it destroyed an Iranian sea drone suspected of trying to lay mines in the strait (Reuters via Arab News). Iran said it would not negotiate with Washington unless sanctions were lifted and the US naval blockade ended. Brent crude settled at $90.15 on Monday, down 0.7%, then rose 1.2% to $91.21 early on Tuesday 29 December, Reuters reported. Brent is up nearly 50% this year. Higher oil prices weighed on Indian shares on 29 December.",
+      "status": "Confirmed · UKMTO",
+      "numbers": [
+        {
+          "k": "Tankers struck",
+          "v": "2 (UKMTO)"
+        },
+        {
+          "k": "Brent, 28 Dec settle",
+          "v": "$90.15 (−0.7%)"
+        },
+        {
+          "k": "Brent, 29 Dec morning",
+          "v": "$91.21 (+1.2%, about 05:00 GMT)"
+        },
+        {
+          "k": "Brent in 2026",
+          "v": "up nearly 50%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Arab News (Reuters)",
+          "url": "https://www.arabnews.com/business/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern-3018119",
+          "primary": true
+        },
+        {
+          "name": "Iran International",
+          "url": "https://www.iranintl.com/en/202612292984"
+        }
+      ],
+      "differs": "Brent's rise on 29 December was 0.5% to $90.56 at 01:05 GMT (Iran International, citing Reuters) and 1.2% to $91.21 about four hours later (Arab News); the difference is timing. Brent's gain this year: 'more than 48%' (Iran International) or 'nearly 50 percent' (Arab News).",
+      "added": "2026-12-29"
     }
   ],
-  "deltaTone": "neutral"
+  "deltaTone": "bad"
 }

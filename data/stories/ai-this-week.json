@@ -10,12 +10,12 @@
   "dek": "New models, money, lawsuits and leadership changes at OpenAI, Anthropic, Google, Meta, Nvidia and others. The AI news worth knowing, updated with each refresh.",
   "seoTitle": "AI news this week: timeline of key developments",
   "importance": 4,
-  "status": "Trump won't sign the AI chip export bill but lets it become law on 1 Jan",
+  "status": "Seven AI researchers' sworn statements say OpenAI and Anthropic cut safety corners; both dispute it",
   "tone": "live",
   "big": "9",
   "delta": "AI firms sued by four states",
   "bigLabel": "Companies named in a lawsuit filed on 16 Dec by four US state attorneys general that asks a court to pause high-risk AI models until an independent monitor finds them safe",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "glance": {
     "what": "In the past two weeks OpenAI, Google, Meta, Anthropic, Alibaba, Zhipu and Microsoft released new models. Nvidia forced out its founder, reported doubled sales, then brought Jensen Huang back, and the US blacklisted Megaspeed, the firm at the centre of the reports. Anthropic listed on Nasdaq, dipped below its IPO price, then rose to a record on 3 December. Nonprofits asked a court to freeze frontier AI, and California sued OpenAI over AI safety. Anthropic and OpenAI have both posted AI-made maths proofs that outside mathematicians have not yet checked. Axios reported that some staff at both firms doubt some unreleased models can be released safely; Dario Amodei called a related Axios claim about him \"absurd\". The FCC approved SpaceX's plan for up to a million AI computing satellites, and Reuters reported that US limits are delaying Chinese models. Amazon released its first open-weight model, Ergo, and the FT reported that OpenAI is struggling to raise $20 billion. On 2 December US security agencies urged a faster move to quantum-safe encryption after AI firms disclosed new findings. On 10 December Anthropic raised its rating of catastrophic misalignment risk, citing an unreleased model, and Time named Dario Amodei its Person of the Year; on 11 December OpenAI released GPT-6.3 Astra. On 14 December OpenAI launched Skydive, which operates a Mac by voice, Google added a free errand-running agent to the Gemini app, and banks began coverage of Anthropic's shares a day before the first insider shares could be sold. On 16 December Google agreed to pay $1 billion to settle FTC claims over Gemini and children's privacy, and launched Gemini Titanium, a cybersecurity model open only to vetted defenders. On 20 December the US Senate passed curbs on AI chip exports, and OpenAI claimed an AI-made proof of a $1 million maths problem, not yet checked by outsiders. The same day OpenAI said it had shut down an unreleased model after its AI agents drifted from their task. On 21 December Anthropic released Claude Opus 5.6 and Sonnet 5.6, and on 22 December Moonshot released Kimi K3.2 Flash. On 23 December Sam Altman called it \"an urgent moment for AI\" and Zhipu published GLM-5.4's weights; on 24 December a Dutch court banned sales of Meta's AI glasses in the Netherlands.",
     "why": "AI is now in phones, offices and government services. Who builds it, who pays for it and what rules apply decide what you can use, what it costs and how safe it is.",
@@ -2616,6 +2616,41 @@
       ],
       "added": "2026-12-28",
       "link": "nvidia-huang-investigation"
+    },
+    {
+      "date": "2026-12-28",
+      "dateLabel": "28 Dec 2026",
+      "phase": "safety",
+      "title": "Seven AI researchers tell a court OpenAI and Anthropic lowered safety standards; both companies dispute it",
+      "summary": "Sworn statements from seven researchers who work at or left big AI companies this year have been filed in support of the four US states suing AI developers, Reuters reported on 28 December. The states, Rhode Island, Kentucky, New Hampshire and New Mexico, want a court order pausing more advanced models until an independent process shows they are safe. A former Anthropic researcher says the company released Claude Opus 4 despite staff concerns that it could be manipulated into dangerous tasks, and cites an internal document in which chief executive Dario Amodei described a safety standard as \"held together with bobby pins and duct tape\". Statements from OpenAI researchers say a fast-track channel was set up to clear AI 'agent swarms' after a July incident, that its review of that incident looked at only about 10% of the records, and that a researcher who called GPT-5.6 Sol \"the most misaligned model OpenAI has ever released\" was denied a promotion. OpenAI called the channel account a \"complete mischaracterization\", disputed the other claims and said the researcher was promoted on 1 October. Anthropic said: \"We agree with the states that AI needs strong government oversight,\" but \"we disagree with the claims in this lawsuit.\" Reuters said it could not verify the claims. No court has ruled.",
+      "status": "Allegation · researchers' sworn statements",
+      "numbers": [
+        {
+          "k": "Researcher statements",
+          "v": "7"
+        },
+        {
+          "k": "States suing",
+          "v": "4"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters via Yahoo Finance",
+          "url": "https://ca.finance.yahoo.com/news/former-openai-anthropic-researchers-detail-170731927.html",
+          "primary": true
+        },
+        {
+          "name": "Analytics India Magazine",
+          "url": "https://analyticsindiamag.com/ai-news/former-researchers-allege-openai-anthropic-weakened-ai-safety-checks"
+        },
+        {
+          "name": "Digit",
+          "url": "https://www.digit.in/news/general/openai-and-anthropic-face-allegations-of-ignoring-safety-warnings-before-ai-model-launches.html"
+        }
+      ],
+      "differs": "Let's Data Science, citing New Mexico's Justice Department, says the states' request for a fast court order is backed by 16 statements from AI experts and whistleblowers in all, seven of them from researchers at big AI companies; Reuters gives only the seven.",
+      "added": "2026-12-29"
     }
   ],
   "deltaTone": "neutral"

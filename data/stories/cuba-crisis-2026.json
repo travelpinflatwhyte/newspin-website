@@ -10,34 +10,39 @@
     "Donald Trump",
     "Marco Rubio"
   ],
-  "title": "US and Cuba in 2026: oil blockade, blackouts and talk of exile or force",
-  "dek": "After Maduro's capture, the US cut off Cuba's oil. Blackouts followed. Now reports say Washington has offered Cuba's leaders exile, with military options in reserve.",
+  "title": "US and Cuba in 2026: oil blockade, blackouts and a US strike on Havana",
+  "dek": "After Maduro's capture, the US cut off Cuba's oil and blackouts followed. On 28 December the US bombed a military site in Havana, and Cuba cut ties.",
   "seoTitle": "US–Cuba crisis 2026: timeline",
   "importance": 4,
-  "status": "Caribbean leaders call for restraint as US tankers move to Florida; Cuba says 'no surrender'",
+  "status": "US strikes a military site in Havana; Cuba cuts diplomatic ties",
   "tone": "hot",
-  "big": "3–6",
-  "delta": "Cuban leaders reportedly offered exile",
+  "big": "32",
+  "delta": "bombs on a Havana shipyard, Trump says",
   "deltaTone": "neutral",
-  "bigLabel": "Senior Cuban officials offered exile in Turkey, according to a New York Times report of 11 December citing anonymous US officials. Washington has not confirmed it; Cuba's UN ambassador says reports of leaders exploring exile are untrue.",
-  "updated": "2026-12-28",
+  "bigLabel": "Precision-guided bombs the US dropped on a military site at the Port of Havana on 28 December, according to Trump (via ABC News). Cuba says one person was injured.",
+  "updated": "2026-12-29",
   "glance": {
-    "what": "A US oil blockade has left Cuba with long daily blackouts, and its economy minister says GDP will shrink 12% this year. Reports say the US has offered Cuba's top leaders exile in Turkey and has military plans awaiting approval; ABC News reports the US wants an answer before the end of the year. Cuba calls the reports lies, has revised its emergency plans for possible US air strikes and is training more reservists. On 15 December it said it would pardon 709 prisoners before Christmas. On 18 December Trump said something \"very dramatic and positive\" would happen in Cuba within two years; on 19 December President Díaz-Canel said Cuba would be \"hell on Earth for any invader\" but was willing to talk. On 24 December Trinidad and Tobago downgraded diplomatic ties with Cuba and withdrew its diplomats, about ten days after Colombia cut ties. On 25 December Reuters verified a video of the US Navy ship USS Hershel \"Woody\" Williams about 12 km off Cuba's coast; the US has not said why it was there. Trump said on 24 December he would decide \"in the next couple of weeks\" whether military operations were necessary. On 24 December Trump said Rubio was \"speaking to Cuba a lot\"; lawmakers in both parties have since warned against military action. On 27 December the Caribbean Community (CARICOM) called for restraint, and US refuelling tankers were reported moving to Florida.",
+    "what": "A year-long US oil blockade has left Cuba with long daily blackouts, and its economy minister says GDP will shrink 12% this year. Through December the US built up forces near Cuba, and reports said it had offered Cuba's leaders exile. Early on 28 December the US struck what the White House calls a military facility and naval shipyard at the Port of Havana, saying Cuba was building attack drones. Trump said the US dropped 32 bombs and that \"we may go all the way\", but offered no evidence of a planned Cuban attack. Cuba denies having offensive weapons, says one person was injured, and has cut diplomatic ties with the US. Democratic leaders say Congress was not consulted and plan a war powers vote.",
     "why": "About 11 million people live in Cuba, and the UN says the shortages are costing lives. Any US military action against Cuba would be a major event for the Americas and could affect migration, oil markets and US relations with Russia and China.",
-    "next": "Whether Trump approves military action or more talks; he said on 24 December he would decide \"in the next couple of weeks\". The new US Congress meets in early January. Cuba says it will not hand over its sovereignty."
+    "next": "Whether there are more strikes: Trump warned of \"a much more powerful and severe attack\" if Cuba hits back, while US officials call the strike limited \"for now\". The new Congress sits from 3 January, and House Democrats plan a war powers resolution."
   },
   "keyNumbers": [
     {
-      "label": "Officials offered exile",
-      "value": "3–6",
-      "note": "NYT report, unconfirmed",
+      "label": "Bombs dropped, 28 Dec",
+      "value": "32",
+      "note": "Trump, via ABC",
+      "hot": true
+    },
+    {
+      "label": "Injured",
+      "value": "1",
+      "note": "Díaz-Canel",
       "hot": true
     },
     {
       "label": "Cuba's GDP, 2026",
       "value": "−12%",
-      "note": "economy minister, 18 Dec",
-      "hot": true
+      "note": "economy minister, 18 Dec"
     },
     {
       "label": "Cuba's population",
@@ -45,22 +50,18 @@
       "note": "NPR"
     },
     {
-      "label": "Infant mortality",
-      "value": "9.9 / 1,000",
-      "note": "doubled (UN, June)"
-    },
-    {
       "label": "Medicines supply",
       "value": "≈ 30%",
       "note": "of normal (UN, June)"
     }
   ],
-  "forYou": "For most readers nothing changes directly. A US military operation in the Caribbean could move oil prices and disrupt flights and travel to Cuba.",
+  "forYou": "For most readers nothing changes directly. US military action in the Caribbean can move oil prices, and flights and travel to Cuba may be disrupted; Americans in Cuba have been told to shelter in place.",
   "upcoming": [],
-  "next": "Trump's decision on military action, which he says will come \"in the next couple of weeks\"; whether talks resume; the new US Congress meets in early January.",
+  "next": "Whether the US strikes again (Trump says it will if Cuba retaliates); the war powers resolution Democrats plan when the new Congress sits from 3 January; when US diplomats must leave Havana.",
   "links": [
     "west-asia-oil",
-    "us-tariffs-2026"
+    "us-tariffs-2026",
+    "us-markets-daily"
   ],
   "events": [
     {
@@ -491,6 +492,73 @@
         }
       ],
       "added": "2026-12-28"
+    },
+    {
+      "date": "2026-12-28",
+      "dateLabel": "28 Dec 2026",
+      "phase": "world",
+      "key": true,
+      "title": "US carries out a 'precision strike' on a military site at the Port of Havana",
+      "summary": "The US struck Cuba early on Monday 28 December; the Times of Israel says the strikes began at 3 am Cuban time. The White House says the target was a \"military facility and naval shipyard in the Port of Havana\" where Cuba was \"building, assembling, and testing attack drones\". Defense Secretary Pete Hegseth said F-35 jets hit the shipyard, and Trump told Fox News the US \"dropped 32 precision-guided bombs\" (ABC News). Trump called the strike a \"complete success\" and said \"we may go all the way\"; asked for evidence of a planned Cuban attack, he said: \"Did we find a statement somewhere along the line going they will be attacking? No\" (ABC News). He also warned on Truth Social that \"a much more powerful and severe attack\" would follow if Cuba hit back (ABC News live blog). Cuba says it has no offensive weapons (see the next entry). The Times of Israel noted it was \"not clear if Havana has such a program\". What it means: this is the first US military strike on Cuba in this crisis; US officials told ABC it was limited, \"at least for now\".",
+      "status": "Confirmed · White House; Stated · Trump, Hegseth",
+      "numbers": [
+        {
+          "k": "Bombs dropped",
+          "v": "32 (Trump, to Fox News, via ABC)"
+        },
+        {
+          "k": "Injured",
+          "v": "1 (Cuban President Díaz-Canel, via ABC)"
+        }
+      ],
+      "differs": "What was hit: a military facility and naval shipyard (White House, Hegseth); a facility of the armed forces' business system (Díaz-Canel); 'four warehouse units' (Times of Israel). Whether Cuba was warned: a US official told ABC senior Cuban leaders were warned and Trump told the Wall Street Journal 'we spoke to them'; Cuba's UN ambassador denies any dialogue.",
+      "sources": [
+        {
+          "name": "White House fact sheet",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/",
+          "primary": true
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908"
+        },
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/trump-says-us-launched-precision-strike-on-cuba-over-drone-missile-program-buildup/"
+        }
+      ],
+      "added": "2026-12-29"
+    },
+    {
+      "date": "2026-12-28",
+      "dateLabel": "28 Dec 2026",
+      "phase": "world",
+      "key": true,
+      "title": "Cuba calls the strike 'cowardly' and cuts diplomatic ties with the US; Democrats plan a war powers vote",
+      "summary": "President Miguel Díaz-Canel called the strike \"cowardly\", said \"Cuba has neither acquired nor developed offensive weapons to attack U.S. territory\" and said one person was injured (ABC News). He said Cuba would try to avoid a military escalation. Foreign Minister Bruno Rodríguez said Cuba was severing diplomatic relations and gave US diplomats a deadline to leave Havana (ABC News live blog). Cuba's UN ambassador called it \"a flagrant violation of international law\" (ABC News). Americans in Cuba were told to shelter in place. In Washington, Chuck Schumer, the incoming Senate majority leader, said \"neither I nor Congress was consulted\"; an administration official told ABC the top eight congressional leaders were told before the strike. Hakeem Jeffries said the new House \"will take up a war powers resolution\" (a vote to limit the president's use of force) on Cuba and Iran (ABC News live blog). Iran condemned the strike (Times of Israel). What it means: Cuba and the US no longer have formal diplomatic ties, and Congress may try to limit further strikes once it sits in January.",
+      "status": "Stated · Díaz-Canel, Cuban foreign ministry, Schumer, Jeffries",
+      "numbers": [
+        {
+          "k": "Injured",
+          "v": "1 (Díaz-Canel)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "ABC News live blog",
+          "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
+          "primary": true
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908"
+        },
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/trump-says-us-launched-precision-strike-on-cuba-over-drone-missile-program-buildup/"
+        }
+      ],
+      "added": "2026-12-29"
     }
   ]
 }

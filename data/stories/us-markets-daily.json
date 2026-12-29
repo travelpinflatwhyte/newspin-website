@@ -10,57 +10,58 @@
   "dek": "How the S&P 500, Dow and Nasdaq opened and closed each trading day, the gap at the open, and the reasons reporters gave. Dates are US dates; the close comes at 2:30 am IST.",
   "seoTitle": "S&P 500, Dow and Nasdaq today: open, close and gap, day by day",
   "importance": 4,
-  "status": "S&P 500 up 0.7% on Christmas Eve; second straight winning week",
+  "status": "S&P 500 dips 0.2% after a US strike on Cuba and the chip export bill",
   "tone": "live",
-  "big": "7,430.93",
-  "delta": "▲ 0.7%",
-  "bigLabel": "S&P 500 close on Thursday 24 Dec (US time, shortened session), up 52.49 points (AP via El-Balad, Ad-Hoc News)",
-  "updated": "2026-12-25",
+  "big": "7,418.97",
+  "delta": "▼ 0.2%",
+  "bigLabel": "S&P 500 close on Monday 28 Dec (US time), down 11.96 points (Motley Fool; TheStreet)",
+  "updated": "2026-12-29",
   "market": {
     "index": "S&P 500",
     "second": "Dow and Nasdaq",
     "tz": "US time; closes 2:30 am IST"
   },
   "glance": {
-    "what": "On Thursday 24 December, in a session that closed early, the S&P 500 rose 0.7% to 7,430.93, the Dow rose 0.9% to 50,539.15 and the Nasdaq rose 0.6% to 25,187.15 (AP figures via El-Balad). Reports pointed to AI data-centre stocks and the extended US–China trade truce. It was the second straight winning week.",
+    "what": "On Monday 28 December the S&P 500 fell 0.16% to 7,418.97, the Dow fell 0.1% to 50,481.92 and the Nasdaq fell 0.4% to 25,090.63 (Motley Fool market data). Reports linked the dip to a US strike on Cuba and to the AI chip export bill that becomes law on 1 January. Big tech shares fell; chip stocks recovered to close higher.",
     "why": "Chip companies are among the biggest in the US market, so their moves sway the indexes. Big US moves often set the tone for Indian markets the next trading day.",
-    "next": "US markets are shut on Christmas Day and reopen on Monday 28 December."
+    "next": "US markets trade on 29–31 December and are closed on New Year's Day, 1 January."
   },
   "keyNumbers": [
     {
-      "label": "S&P 500, 24 Dec",
-      "value": "7,430.93",
-      "note": "+0.7%",
+      "label": "S&P 500, 28 Dec",
+      "value": "7,418.97",
+      "note": "−0.16%",
       "hot": true
     },
     {
       "label": "Dow",
-      "value": "50,539.15",
-      "note": "+0.9%"
+      "value": "50,481.92",
+      "note": "−0.1%"
     },
     {
       "label": "Nasdaq",
-      "value": "25,187.15",
-      "note": "+0.6%"
+      "value": "25,090.63",
+      "note": "−0.4%"
     },
     {
       "label": "10-year yield",
       "value": "5.03%",
-      "note": "El-Balad"
+      "note": "little changed"
     },
     {
-      "label": "Brent crude",
-      "value": "$88.22",
-      "note": "−0.3%"
+      "label": "US crude (WTI)",
+      "value": "$80.81",
+      "note": "Babypips"
     }
   ],
   "forYou": "Indian IT companies earn much of their money in the US, and foreign investors move money between the two markets, so a sharp Wall Street fall often shows up in Indian shares the next morning. This is information, not investment advice.",
   "upcoming": [],
-  "next": "Markets closed Friday 25 December for Christmas; trading resumes Monday 28 December.",
+  "next": "Trading continues 29–31 December; markets are closed on 1 January for New Year's Day.",
   "links": [
     "india-markets-daily",
     "nvidia-huang-investigation",
-    "anthropic-2026"
+    "anthropic-2026",
+    "cuba-crisis-2026"
   ],
   "events": [
     {
@@ -1765,6 +1766,53 @@
       ],
       "differs": "The Dow and Nasdaq figures and the yield and oil prices come from one of the two reports read; the S&P 500 close matches in both.",
       "added": "2026-12-25"
+    },
+    {
+      "date": "2026-12-28",
+      "dateLabel": "28 Dec 2026",
+      "phase": "market",
+      "title": "S&P 500 slips 0.2% after a US strike on Cuba and the chip export bill; the Nasdaq falls 0.4%",
+      "summary": "On Monday the S&P 500 fell 11.96 points, or 0.16%, to 7,418.97, the Dow fell 57.23 points (0.1%) to 50,481.92 and the Nasdaq composite fell 96.52 points (0.4%) to 25,090.63 (Motley Fool market data; TheStreet gives the same S&P 500 close of 7,419). The Motley Fool wrote that \"the U.S. military strike against Cuba coupled with the Export Controls Modernization Act of 2026\" rattled markets; TheStreet said \"mega-caps did the damage\", with Alphabet, Meta, Tesla and Apple lower. Chip stocks recovered during the day: the Philadelphia semiconductor index opened down 1.7% and closed up 0.8% (TheStreet). The 10-year Treasury yield was little changed at 5.03% (TheStreet, Babypips). US crude (WTI) rose nearly 2% after the strike and then gave the gain back (Babypips). No report read gave the opening levels. What it means: a small fall after two winning weeks; the year's last trading days are usually quiet.",
+      "status": "Market data · Motley Fool, TheStreet, Babypips",
+      "numbers": [
+        {
+          "k": "S&P 500",
+          "v": "7,418.97 (−11.96, −0.16%)"
+        },
+        {
+          "k": "Dow",
+          "v": "50,481.92 (−57.23, −0.1%)"
+        },
+        {
+          "k": "Nasdaq",
+          "v": "25,090.63 (−96.52, −0.4%)"
+        },
+        {
+          "k": "10-year yield",
+          "v": "5.03%"
+        },
+        {
+          "k": "US crude (WTI)",
+          "v": "$80.81 (−0.5%, Babypips)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-grab-shares-slip-amid-tech-sector-decline-as-traders-eye-full-year-earnings-next/",
+          "primary": true
+        },
+        {
+          "name": "TheStreet Pro",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-28"
+        },
+        {
+          "name": "Babypips",
+          "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-28"
+        }
+      ],
+      "differs": "Babypips puts the S&P 500 at about 7,419 but calls the day 'about flat' (−0.01%), while the Motley Fool and TheStreet give −0.16% to −0.2%. WTI's close: $80.81 (Babypips) against about $80.22 at 4 pm (TheStreet). Point changes for the Dow and Nasdaq come from one source.",
+      "added": "2026-12-29"
     }
   ]
 }

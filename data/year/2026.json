@@ -344,7 +344,89 @@
       }
     ]
   },
-  "sports": [],
+  "sports": [
+    {
+      "icon": "cricket",
+      "feature": true,
+      "kicker": "Cricket · 8 Mar · Ahmedabad",
+      "title": "India win the men's T20 World Cup, beating New Zealand by 96 runs",
+      "line": "India made 255 for 5 and bowled New Zealand out for 159. It is India's third T20 title, and the first time any team has defended the trophy.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/3/8/t20-world-cup-final-india-defeat-new-zealand-by-96-runs-for-third-title"
+        },
+        {
+          "name": "AP via KSAT",
+          "url": "https://www.ksat.com/sports/2026/03/08/india-wins-crickets-twenty20-world-cup-with-96-run-victory-over-new-zealand/"
+        }
+      ]
+    },
+    {
+      "icon": "football",
+      "kicker": "Football · 19 Jul · New Jersey",
+      "title": "Spain win the football World Cup",
+      "line": "Substitute Ferran Torres scored in the 106th minute to beat 10-man Argentina 1–0 after extra time. It is Spain's second title, after 2010.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/7/19/spain-battle-past-10-man-argentina-1-0-in-extra-time-to-win-2026-world-cup"
+        },
+        {
+          "name": "AP via Boston.com",
+          "url": "https://www.boston.com/sports/world-cup/2026/07/19/spain-wins-the-world-cup-by-beating-argentina-1-0-on-ferran-torres-goal-in-extra-time/"
+        }
+      ]
+    },
+    {
+      "icon": "run",
+      "kicker": "Athletics · 26 Apr · London",
+      "title": "First marathon under two hours in a race",
+      "line": "Kenya's Sabastian Sawe won the London Marathon in 1:59:30, 65 seconds inside the old world record. World Athletics says the record is subject to ratification.",
+      "sources": [
+        {
+          "name": "World Athletics",
+          "url": "https://worldathletics.org/news/report/sawe-two-hour-assefa-world-record-london-marathon"
+        },
+        {
+          "name": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/marathon-milestone-shattered-as-sawe-breaks-2-hour-barrier-by-30-seconds"
+        }
+      ]
+    },
+    {
+      "icon": "ski",
+      "kicker": "Winter Olympics · Feb · Milan–Cortina",
+      "title": "Norway top the Winter Olympics medal table",
+      "line": "Norway won 18 golds and 41 medals in all; the US was second with 12 golds.",
+      "sources": [
+        {
+          "name": "theScore",
+          "url": "https://thescore.com/wolym/news/3483894"
+        },
+        {
+          "name": "The Star (Xinhua table)",
+          "url": "https://www.thestar.com.my/news/world/2026/02/23/final-medal-table-at-milan-cortina-winter-olympics"
+        }
+      ]
+    },
+    {
+      "icon": "medal",
+      "kicker": "Commonwealth Games · Jul – Aug · Glasgow",
+      "title": "India finish fourth with 39 medals",
+      "line": "13 gold, 17 silver and 9 bronze. The next Games, in 2030, are in Ahmedabad.",
+      "sources": [
+        {
+          "name": "Tribune India",
+          "url": "https://www.tribuneindia.com/news/sports/cwg-2026-india-sign-off-fourth-with-39-medals-jaismine-lamboria-to-lead-tricolour-before-ahmedabad-2030-handover/"
+        },
+        {
+          "name": "ThePrint",
+          "url": "https://theprint.in/sport/india-finish-fourth-on-medals-table-as-australia-top-chart-yet-again/3003744/"
+        }
+      ]
+    }
+  ],
   "cards": [
     {
       "story": "nepal-glacier-flood-2026",

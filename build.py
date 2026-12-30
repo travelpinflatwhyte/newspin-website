@@ -1667,7 +1667,7 @@ def build_year(site, stories, yr, today):
 {more_html}
 <p class="yr-wrap yr-fine yr-end">Every moment on this page links to a sourced timeline or to its news sources. Figures may be revised; see <a href="/about/#corrections">corrections</a>.</p>
 </div>"""
-    return page(site, title=f"{year} in review: {yr['title']} | Newspin", desc=yr["dek"], path=f"/{year}/", body=body, nav="year",
+    return page(site, title=f"{yr['title']} | Newspin", desc=yr["dek"], path=f"/{year}/", body=body, nav="year",
                 noindex=not yr.get("published"))
 
 

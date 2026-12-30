@@ -1551,7 +1551,7 @@ def yr_chart(ch, year):
 
 
 SPORT_ICONS = {
-    "cricket": '<svg viewBox="0 0 56 56" aria-hidden="true"><rect x="24" y="4" width="8" height="34" rx="3" transform="rotate(32 28 28)"/><rect x="25.5" y="34" width="5" height="16" rx="2" transform="rotate(32 28 28)"/><circle cx="44" cy="44" r="6"/></svg>',
+    "cricket": '<svg viewBox="0 0 56 56" aria-hidden="true" fill="currentColor" stroke="none"><rect x="24" y="4" width="8" height="34" rx="3" transform="rotate(32 28 28)"/><rect x="25.5" y="34" width="5" height="16" rx="2" transform="rotate(32 28 28)"/><circle cx="44" cy="44" r="6"/></svg>',
     "football": '<svg viewBox="0 0 56 56" aria-hidden="true" fill="none" stroke-width="2.5"><circle cx="28" cy="28" r="24"/><path d="M28 16l9 6.5-3.4 10.5H22.4L19 22.5z" fill="currentColor"/><path d="M28 16V5M37 22.5l10-3.5M33.6 33l6.5 9M22.4 33l-6.5 9M19 22.5l-10-3.5"/></svg>',
     "ski": '<svg viewBox="0 0 56 56" aria-hidden="true" fill="none" stroke-width="2.5" stroke-linecap="round"><path d="M6 44l44-14M10 50l40-10M14 8l12 30M38 6l-4 30"/></svg>',
     "run": '<svg viewBox="0 0 56 56" aria-hidden="true" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="34" cy="9" r="4" fill="currentColor"/><path d="M32 16l-8 14 9 6-3 14M24 30l-10 4M30 21l10 7 7-3"/></svg>',

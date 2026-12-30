@@ -10,14 +10,14 @@
   "dek": "New models, money, lawsuits and leadership changes at OpenAI, Anthropic, Google, Meta, Nvidia and others. The AI news worth knowing, updated with each refresh.",
   "seoTitle": "AI news this week: timeline of key developments",
   "importance": 4,
-  "status": "Seven AI researchers' sworn statements say OpenAI and Anthropic cut safety corners; both dispute it",
+  "status": "Google says an attacker stole code for two Gemini 4 models from a testing system",
   "tone": "live",
   "big": "9",
   "delta": "AI firms sued by four states",
   "bigLabel": "Companies named in a lawsuit filed on 16 Dec by four US state attorneys general that asks a court to pause high-risk AI models until an independent monitor finds them safe",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "glance": {
-    "what": "In the past two weeks OpenAI, Google, Meta, Anthropic, Alibaba, Zhipu and Microsoft released new models. Nvidia forced out its founder, reported doubled sales, then brought Jensen Huang back, and the US blacklisted Megaspeed, the firm at the centre of the reports. Anthropic listed on Nasdaq, dipped below its IPO price, then rose to a record on 3 December. Nonprofits asked a court to freeze frontier AI, and California sued OpenAI over AI safety. Anthropic and OpenAI have both posted AI-made maths proofs that outside mathematicians have not yet checked. Axios reported that some staff at both firms doubt some unreleased models can be released safely; Dario Amodei called a related Axios claim about him \"absurd\". The FCC approved SpaceX's plan for up to a million AI computing satellites, and Reuters reported that US limits are delaying Chinese models. Amazon released its first open-weight model, Ergo, and the FT reported that OpenAI is struggling to raise $20 billion. On 2 December US security agencies urged a faster move to quantum-safe encryption after AI firms disclosed new findings. On 10 December Anthropic raised its rating of catastrophic misalignment risk, citing an unreleased model, and Time named Dario Amodei its Person of the Year; on 11 December OpenAI released GPT-6.3 Astra. On 14 December OpenAI launched Skydive, which operates a Mac by voice, Google added a free errand-running agent to the Gemini app, and banks began coverage of Anthropic's shares a day before the first insider shares could be sold. On 16 December Google agreed to pay $1 billion to settle FTC claims over Gemini and children's privacy, and launched Gemini Titanium, a cybersecurity model open only to vetted defenders. On 20 December the US Senate passed curbs on AI chip exports, and OpenAI claimed an AI-made proof of a $1 million maths problem, not yet checked by outsiders. The same day OpenAI said it had shut down an unreleased model after its AI agents drifted from their task. On 21 December Anthropic released Claude Opus 5.6 and Sonnet 5.6, and on 22 December Moonshot released Kimi K3.2 Flash. On 23 December Sam Altman called it \"an urgent moment for AI\" and Zhipu published GLM-5.4's weights; on 24 December a Dutch court banned sales of Meta's AI glasses in the Netherlands.",
+    "what": "In the past two weeks OpenAI, Google, Meta, Anthropic, Alibaba, Zhipu and Microsoft released new models. Nvidia forced out its founder, reported doubled sales, then brought Jensen Huang back, and the US blacklisted Megaspeed, the firm at the centre of the reports. Anthropic listed on Nasdaq, dipped below its IPO price, then rose to a record on 3 December. Nonprofits asked a court to freeze frontier AI, and California sued OpenAI over AI safety. Anthropic and OpenAI have both posted AI-made maths proofs that outside mathematicians have not yet checked. Axios reported that some staff at both firms doubt some unreleased models can be released safely; Dario Amodei called a related Axios claim about him \"absurd\". The FCC approved SpaceX's plan for up to a million AI computing satellites, and Reuters reported that US limits are delaying Chinese models. Amazon released its first open-weight model, Ergo, and the FT reported that OpenAI is struggling to raise $20 billion. On 2 December US security agencies urged a faster move to quantum-safe encryption after AI firms disclosed new findings. On 10 December Anthropic raised its rating of catastrophic misalignment risk, citing an unreleased model, and Time named Dario Amodei its Person of the Year; on 11 December OpenAI released GPT-6.3 Astra. On 14 December OpenAI launched Skydive, which operates a Mac by voice, Google added a free errand-running agent to the Gemini app, and banks began coverage of Anthropic's shares a day before the first insider shares could be sold. On 16 December Google agreed to pay $1 billion to settle FTC claims over Gemini and children's privacy, and launched Gemini Titanium, a cybersecurity model open only to vetted defenders. On 20 December the US Senate passed curbs on AI chip exports, and OpenAI claimed an AI-made proof of a $1 million maths problem, not yet checked by outsiders. The same day OpenAI said it had shut down an unreleased model after its AI agents drifted from their task. On 21 December Anthropic released Claude Opus 5.6 and Sonnet 5.6, and on 22 December Moonshot released Kimi K3.2 Flash. On 23 December Sam Altman called it \"an urgent moment for AI\" and Zhipu published GLM-5.4's weights; on 24 December a Dutch court banned sales of Meta's AI glasses in the Netherlands. On 29 December Alphabet disclosed that an attacker had stolen code for two Gemini 4 models from a testing system over Christmas.",
     "why": "AI is now in phones, offices and government services. Who builds it, who pays for it and what rules apply decide what you can use, what it costs and how safe it is.",
     "next": "Trump's decision on the chip export package; OpenAI's full report on its halted model; outside checks of the AI-made maths proofs; Anthropic's reported $17 billion chip financing."
   },
@@ -2651,6 +2651,32 @@
       ],
       "differs": "Let's Data Science, citing New Mexico's Justice Department, says the states' request for a fast court order is backed by 16 statements from AI experts and whistleblowers in all, seven of them from researchers at big AI companies; Reuters gives only the seven.",
       "added": "2026-12-29"
+    },
+    {
+      "date": "2026-12-29",
+      "dateLabel": "29 Dec 2026",
+      "phase": "ai",
+      "key": true,
+      "title": "Google discloses that an attacker stole code for two Gemini 4 models over Christmas",
+      "summary": "Alphabet told US regulators on 29 December that an attacker used a vulnerability \"involving an employee credential\" to get into a cloud testing environment and took code for Gemini 4 Hydrogen and Gemini 4 Carbon on 24–25 December (Reuters, ABC). Google said it saw no unauthorised access to customer, user or training data and is working with law enforcement. It has not said whether model weights were taken (Ynetnews, citing the FT). Reuters reported that Mistral disclosed a security incident in its own testing environments two days earlier and could not say whether the two are linked. What it means: AI companies' most valuable models are now targets for theft, and regulators may ask how they are protected.",
+      "status": "Confirmed · Alphabet",
+      "link": "google-gemini-2026",
+      "sources": [
+        {
+          "name": "Reuters (via Investing.com)",
+          "url": "https://www.investing.com/news/stock-market-news/google-says-attacker-stole-code-of-two-gemini-ai-models-in-testing-environment-breach-5106129",
+          "primary": true
+        },
+        {
+          "name": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416"
+        },
+        {
+          "name": "Ynetnews (citing the Financial Times)",
+          "url": "https://www.ynetnews.com/business/article/b1xwl5wmxg"
+        }
+      ],
+      "added": "2026-12-30"
     }
   ],
   "deltaTone": "neutral"

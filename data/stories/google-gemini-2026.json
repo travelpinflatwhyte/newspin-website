@@ -13,13 +13,13 @@
   "dek": "Google went from Gemini 3 to three Gemini 4 models in under a year, while pushing AI into Search, Android and free video tools.",
   "seoTitle": "Google Gemini timeline 2025–2026: Gemini 3 to 4",
   "importance": 4,
-  "status": "Releases Gemini Helium; DeepMind safety researcher quits, urging a slowdown",
+  "status": "Google says an attacker stole code for two Gemini 4 models; customer data not affected, it says",
   "tone": "live",
   "big": "Gemini 4",
   "delta": "Argon, Carbon, Hydrogen, Neon",
   "bigLabel": "Google's newest model family, announced from 30 Sep 2026",
   "glance": {
-    "what": "Google launched Gemini 3 in November 2025, then a fast series of cheaper 'Flash' models, and in late 2026 the Gemini 4 family: Argon (30 September), Carbon (28 October), the faster, cheaper Hydrogen (12 November) and the mid-priced Neon (18 November).",
+    "what": "Google launched Gemini 3 in November 2025, then a fast series of cheaper 'Flash' models, and in late 2026 the Gemini 4 family: Argon (30 September), Carbon (28 October), the faster, cheaper Hydrogen (12 November) and the mid-priced Neon (18 November). On 29 December Alphabet disclosed that an attacker had stolen code for Gemini 4 Hydrogen and Carbon from a cloud testing system on 24–25 December.",
     "why": "Gemini sits inside Search, Android, Gmail and YouTube, so Google's models reach more people by default than any rival's.",
     "next": "Wider rollout of Gemini 4 Neon in the API and Google products, and the new setting to keep search activity out of AI training, due to roll out worldwide over the coming months."
   },
@@ -48,7 +48,7 @@
   ],
   "forYou": "Many Gemini features arrive free on Android phones and in Google apps. The most capable models usually go first to paid Google AI Ultra subscribers and developers.",
   "upcoming": [],
-  "next": "Search without AI features for schools and parents in the coming months; wider access to Gemini Titanium; OpenAI models arriving in the Gemini agent for work; the AI-training opt-out reaching users.",
+  "next": "Whether Google says if model weights were taken; any law-enforcement action over the break-in; wider access to Gemini Titanium; OpenAI models arriving in the Gemini agent for work; the AI-training opt-out reaching users.",
   "links": [
     "ai-model-tracker",
     "ai-this-week"
@@ -860,7 +860,47 @@
       ],
       "differs": "The Times of Israel, carrying AP, says he resigned on Friday 18 December; PTI says he announced it on Saturday 19 December.",
       "added": "2026-12-21"
+    },
+    {
+      "date": "2026-12-29",
+      "dateLabel": "29 Dec 2026",
+      "phase": "ai",
+      "key": true,
+      "title": "Google says an attacker stole code for two Gemini 4 models from a testing system",
+      "summary": "Alphabet told US regulators on 29 December that an attacker took software code for two of its AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, on 24 and 25 December. The filing was made under the rules for material cybersecurity incidents (Reuters). In a blog post Google said the attacker used a vulnerability \"involving an employee credential\" to break into a cloud testing environment that hosts Gemini models. Google said there were \"no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data\", and that it is \"working with law enforcement\". The FBI declined to comment; the Financial Times reported that the FBI is investigating (ABC, Ynetnews). Google did not say whether the models' weights, the core files that make a model work, were taken (Ynetnews). Reuters says Carbon, released in late October, has advanced cybersecurity abilities and has been withheld from the public. Alphabet shares fell nearly 2% before paring losses (Reuters). An expert quoted by Reuters called it \"the first disclosed theft of AI technology from a major Silicon Valley firm\". What it means: for ordinary users, Google says their data was not touched; the bigger question is whether a powerful model could end up outside Google's control.",
+      "status": "Confirmed · Alphabet",
+      "numbers": [
+        {
+          "k": "Models affected",
+          "v": "2 (Gemini 4 Hydrogen, Gemini 4 Carbon)"
+        },
+        {
+          "k": "Break-in",
+          "v": "24–25 Dec"
+        },
+        {
+          "k": "Alphabet shares",
+          "v": "down nearly 2% at one point (Reuters)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters (via Investing.com)",
+          "url": "https://www.investing.com/news/stock-market-news/google-says-attacker-stole-code-of-two-gemini-ai-models-in-testing-environment-breach-5106129",
+          "primary": true
+        },
+        {
+          "name": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416"
+        },
+        {
+          "name": "Ynetnews (citing the Financial Times)",
+          "url": "https://www.ynetnews.com/business/article/b1xwl5wmxg"
+        }
+      ],
+      "link": "ai-this-week",
+      "added": "2026-12-30"
     }
   ],
-  "updated": "2026-12-21"
+  "updated": "2026-12-30"
 }

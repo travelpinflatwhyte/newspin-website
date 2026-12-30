@@ -14,12 +14,12 @@
   "dek": "US-brokered talks resumed in November and agreed a prisoner swap. Since then Ukraine has hit the Crimean bridge and Russia has kept striking Kyiv and the grid.",
   "seoTitle": "Russia–Ukraine peace talks 2026: timeline",
   "importance": 4,
-  "status": "Drone strikes kill one in Kyiv and four elsewhere on 27 Dec; New Year truce due from 30–31 Dec",
+  "status": "Last 1,400 prisoners due to be freed 30–31 Dec; Kyiv hit hours before the New Year truce",
   "tone": "live",
-  "big": "2,004",
-  "delta": "prisoners freed in the swap",
-  "bigLabel": "Prisoners of war freed in the first two stages of the Belarus swap, 15–16 Dec (1,002 from each side), per Russia's defence ministry and Ukrainian MP Davyd Arakhamia",
-  "updated": "2026-12-28",
+  "big": "1,400",
+  "delta": "prisoners due to be freed 30–31 Dec",
+  "bigLabel": "Prisoners of war, 700 from each side, in the final stage of the US-brokered swap in Belarus on 30–31 December, per Trump; December's total passes 3,400 (AP)",
+  "updated": "2026-12-30",
   "glance": {
     "what": "A 48-hour Christmas ceasefire, the first of three US-brokered holiday truces, ran from 11:01 pm Kyiv time on 23 December to 11:01 pm on 25 December (AFP, TASS). It mostly held, though each side accused the other of thousands of violations. Russia rejected calls to extend it, and missiles targeted Kyiv about an hour after it ended (Kyiv Independent). Russia and Ukraine freed 1,002 prisoners of war each in Belarus on 15–16 December, and the next round of talks in Abu Dhabi is likely after the New Year holidays, Zelenskyy said.",
     "why": "It is Europe's largest war since 1945. Its course affects energy and food prices, sanctions on Russia (including on the oil India buys) and European security.",
@@ -53,7 +53,7 @@
     {
       "date": "2026-12-31",
       "label": "31 Dec–2 Jan",
-      "text": "New Year ceasefire (Russia's order: 48 hours from 31 Dec); third swap stage of about 700 from each side tentatively agreed before year-end (Arakhamia via Meduza)"
+      "text": "New Year ceasefire: 12:01 am Moscow time on 31 Dec to 12:01 am on 2 Jan, per Trump's post (The Independent); final swap stage of 1,400 prisoners on 30–31 Dec"
     },
     {
       "date": "2027-01-06",
@@ -61,7 +61,7 @@
       "text": "Orthodox Christmas ceasefire (Russia's order: 48 hours from 6 Jan)"
     }
   ],
-  "next": "Whether the New Year ceasefire goes ahead from 30 or 31 December; a third swap stage of about 700 from each side before year-end; the Orthodox Christmas pause from 6 January; the next round of talks in Abu Dhabi after the New Year holidays.",
+  "next": "Whether the New Year ceasefire holds from 31 December to 2 January; completion of the final 1,400-prisoner swap; the Orthodox Christmas pause from 6 January; the next round of talks in Abu Dhabi after the New Year holidays.",
   "links": [
     "russian-oil",
     "russia-nato-eastern-flank"
@@ -1751,6 +1751,61 @@
         }
       ],
       "added": "2026-12-28"
+    },
+    {
+      "date": "2026-12-29",
+      "dateLabel": "29 Dec 2026",
+      "phase": "world",
+      "title": "Trump says the last 1,400 prisoners in the swap will be freed on 30–31 December; Zelenskyy warns of a big strike first",
+      "summary": "Trump wrote that \"the final 1,400 Prisoners of War\" covered by the agreement his team negotiated in Abu Dhabi, 700 from each side, will be exchanged in Belarus on 30 and 31 December (ABC News, AP). That brings this month's swaps to just over 3,400 people (AP). Trump called the swaps \"a powerful reminder of what can be achieved through Diplomacy\". The 48-hour New Year ceasefire runs from 12:01 am Moscow time on 31 December to 12:01 am on 2 January, according to Trump's post as cited by The Independent. Zelenskyy said Russia was \"preparing dozens of missiles, around 70\" aimed at energy, infrastructure and water systems before the pause (The Independent). Officials said three people were killed in two attacks in Zaporizhzhia on 29 December (AP). What it means: the third and last stage of the swap is under way, but Kyiv expects heavy attacks before the truce.",
+      "status": "Stated · Trump; Stated · Zelenskyy",
+      "numbers": [
+        {
+          "k": "Prisoners in final stage",
+          "v": "1,400 (700 per side)"
+        },
+        {
+          "k": "December total",
+          "v": "just over 3,400 (AP)"
+        }
+      ],
+      "differs": "ABC News says the ceasefire runs from Wednesday to Friday; AP gives Thursday to 2 January, local time. Trump's post, as cited by The Independent, gives 12:01 am Moscow time on 31 December to 12:01 am on 2 January.",
+      "sources": [
+        {
+          "name": "AP (via Military.com)",
+          "url": "https://www.military.com/russia-and-ukraine-will-swap-more-pows-as-kyiv-warns-of-a-major-missile-strike-before-ceasefire",
+          "primary": true
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-touts-us-brokered-russia-ukraine-prisoner-swap/story?id=139236391"
+        },
+        {
+          "name": "The Independent (via Yahoo News UK)",
+          "url": "https://uk.news.yahoo.com/ukraine-russia-war-latest-putin-034333372.html"
+        },
+        {
+          "name": "ABC News (Australia, AP)",
+          "url": "https://www.abc.net.au/news/2026-12-30/ukraine-russia-pow-swap-new-years/107544344"
+        }
+      ],
+      "added": "2026-12-30"
+    },
+    {
+      "date": "2026-12-30",
+      "dateLabel": "30 Dec 2026",
+      "phase": "world",
+      "title": "Russian drones hit Kyiv hours before the New Year ceasefire; no casualties reported at first",
+      "summary": "Russian forces attacked Kyiv early on 30 December, hours before the 48-hour New Year ceasefire was due to begin, The Independent reported. Mayor Vitali Klitschko said a social services building on the east bank of the Dnipro was hit and drone debris struck a garage complex. No casualties were immediately reported. AFP reported at least four explosions after midnight. What it means: attacks are continuing up to the start of the truce.",
+      "status": "Reported",
+      "sources": [
+        {
+          "name": "The Independent (via Yahoo News UK)",
+          "url": "https://uk.news.yahoo.com/ukraine-russia-war-latest-putin-034333372.html",
+          "primary": true
+        }
+      ],
+      "added": "2026-12-30"
     }
   ],
   "deltaTone": "neutral"

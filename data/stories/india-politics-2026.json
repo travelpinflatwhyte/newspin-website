@@ -1,0 +1,267 @@
+{
+  "slug": "india-politics-2026",
+  "short": "India's political year",
+  "category": "Policy",
+  "regions": [
+    "India"
+  ],
+  "people": [
+    "Mamata Banerjee",
+    "Suvendu Adhikari",
+    "Vijay",
+    "Dharmendra Pradhan"
+  ],
+  "title": "India in 2026: new governments in the states, a cancelled exam and a youth movement",
+  "dek": "The BJP won Bengal, Vijay's TVK took Tamil Nadu and the UDF returned in Kerala. Then a NEET paper leak set off protests that forced the education minister out.",
+  "seoTitle": "India politics 2026: timeline",
+  "importance": 4,
+  "status": "Delimitation law signed in December, after a year of state upsets and youth protests",
+  "tone": "quiet",
+  "big": "22.79 lakh",
+  "delta": "NEET candidates",
+  "deltaTone": "neutral",
+  "bigLabel": "Candidates registered for NEET-UG 2026. The 3 May exam was cancelled after a paper leak and held again on 21 June (IANS, via The News Minute).",
+  "updated": "2026-12-30",
+  "glance": {
+    "what": "In May the BJP won West Bengal for the first time, ending 15 years of Trinamool Congress rule; Mamata Banerjee lost her own seat. In Tamil Nadu, actor Vijay's new party, TVK, formed the first government in nearly six decades not led by the DMK or AIADMK. In Kerala the Congress-led UDF returned after ten years. The same month, the national medical entrance exam, NEET-UG, was cancelled after a paper leak. Youth protests over exams and jobs grew through June and July, and Education Minister Dharmendra Pradhan resigned on 25 July.",
+    "why": "State governments run schools, hospitals, police and much of daily life. The NEET leak affected more than 22 lakh students hoping to study medicine, and the protests showed how angry many young Indians are about exams and jobs.",
+    "next": "Parliament has approved more Lok Sabha seats and a one-in-three quota for women; a delimitation commission will now redraw constituencies (see the delimitation timeline)."
+  },
+  "keyNumbers": [
+    {
+      "label": "BJP seats in Bengal",
+      "value": "206",
+      "note": "of 294 (PTI, AFP)",
+      "hot": true
+    },
+    {
+      "label": "TVK seats in Tamil Nadu",
+      "value": "108",
+      "note": "of 234; majority 118 (Scroll)"
+    },
+    {
+      "label": "UDF seats in Kerala",
+      "value": "102",
+      "note": "of 140 (GKToday)"
+    },
+    {
+      "label": "NEET candidates",
+      "value": "22.79 lakh",
+      "note": "re-exam 21 June"
+    }
+  ],
+  "forYou": "If you or your child sat NEET-UG in 2026, the 3 May exam was cancelled and the 21 June re-exam is the one that counts. If you live in Bengal, Tamil Nadu or Kerala, a new state government now runs schools, hospitals and police.",
+  "upcoming": [],
+  "next": "The delimitation commission's work on new constituencies; how the new state governments use their first full year.",
+  "links": [
+    "delimitation-lok-sabha-bills",
+    "union-budget-2027"
+  ],
+  "events": [
+    {
+      "date": "2026-05-04",
+      "dateLabel": "4 May 2026",
+      "phase": "leadership",
+      "key": true,
+      "title": "BJP wins West Bengal for the first time; Mamata Banerjee loses her seat",
+      "summary": "The BJP won 206 of the 294 seats, its first win in the state, ending 15 years of Trinamool Congress (TMC) rule (PTI, via ThePrint; AFP, via Gulf News). The TMC had won 79 seats and led in two at midnight, per Election Commission data cited by PTI. Chief Minister Mamata Banerjee lost Bhabanipur to the BJP's Suvendu Adhikari by 15,105 votes. Prime Minister Modi called it a record win.",
+      "status": "Official data · Election Commission",
+      "numbers": [
+        {
+          "k": "BJP",
+          "v": "206 of 294"
+        },
+        {
+          "k": "TMC",
+          "v": "79 won, 2 leading (midnight count)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "ThePrint (PTI)",
+          "url": "https://theprint.in/india/wb-poll-bjp-scripts-history-mamata-loses-bengal-and-bhabanipur/2922259/",
+          "primary": true
+        },
+        {
+          "name": "Gulf News (AFP)",
+          "url": "https://gulfnews.com/amp/story/world%2Fasia%2Findia%2Findias-modi-celebrates-record-win-in-opposition-held-west-bengal-1.500528148"
+        },
+        {
+          "name": "India TV",
+          "url": "https://www.indiatvnews.com/west-bengal/news-bjp-storms-to-power-in-west-bengal-with-206-seats-ends-mamata-banerjee-15-year-rule-latest-updates-2026-05-04-1039925"
+        }
+      ],
+      "added": "2026-12-30"
+    },
+    {
+      "date": "2026-05-04",
+      "dateLabel": "4 May 2026",
+      "phase": "leadership",
+      "title": "Congress-led UDF returns to power in Kerala after ten years",
+      "summary": "The United Democratic Front won 102 of Kerala's 140 seats, the Left Democratic Front 35 and the BJP-led NDA three, according to GKToday. Chief Minister Pinarayi Vijayan resigned and stayed on as caretaker until a new government was formed.",
+      "status": "Official data · Election Commission",
+      "numbers": [
+        {
+          "k": "UDF",
+          "v": "102 of 140"
+        },
+        {
+          "k": "LDF",
+          "v": "35"
+        },
+        {
+          "k": "NDA",
+          "v": "3"
+        }
+      ],
+      "sources": [
+        {
+          "name": "GKToday",
+          "url": "https://www.gktoday.in/udf-wins-102-seats-in-kerala-assembly-election/",
+          "primary": true
+        },
+        {
+          "name": "ThePrint",
+          "url": "https://theprint.in/elections/congress-led-udf-scripts-path-to-a-kerala-comeback-after-decade-out-of-power/2920718/"
+        }
+      ],
+      "differs": "ThePrint's counting-day report, written before the final count, gives the UDF 'over 90' seats and the LDF 32. Both give the NDA three.",
+      "added": "2026-12-30"
+    },
+    {
+      "date": "2026-05-10",
+      "dateLabel": "10 May 2026",
+      "phase": "leadership",
+      "key": true,
+      "title": "Vijay is sworn in as Tamil Nadu's chief minister",
+      "summary": "Actor C. Joseph Vijay took the oath in Chennai after his party, Tamilaga Vettri Kazhagam (TVK), won 108 of 234 seats in its first election, short of the 118 needed for a majority. Congress, the CPI, the CPI(M) and the VCK backed him (Scroll; The News Minute); Scroll also lists the IUML. It is the first Tamil Nadu government in nearly six decades not led by the DMK or AIADMK. The DMK won 59 seats and the AIADMK–BJP alliance 53 (Scroll).",
+      "status": "Confirmed",
+      "numbers": [
+        {
+          "k": "TVK",
+          "v": "108 of 234"
+        },
+        {
+          "k": "Majority",
+          "v": "118"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Scroll",
+          "url": "https://scroll.in/latest/1092734/scroll_in",
+          "primary": true
+        },
+        {
+          "name": "The News Minute",
+          "url": "https://www.thenewsminute.com/tamil-nadu/joseph-vijay-takes-oath-as-tamil-nadu-cm-shattering-decades-of-dravidian-duopoly"
+        }
+      ],
+      "added": "2026-12-30"
+    },
+    {
+      "date": "2026-05-15",
+      "dateLabel": "15 May 2026",
+      "phase": "policy",
+      "key": true,
+      "title": "NEET-UG is cancelled after a paper leak; re-exam set for 21 June",
+      "summary": "The National Testing Agency (NTA) said the medical entrance exam held on 3 May was cancelled after central agencies raised concerns about a leak, and on 15 May set a re-exam for 21 June. Students did not need to register again (Gulf News; IANS, via The News Minute). About 22.79 lakh candidates had registered. The government ordered a CBI investigation; Business Today reports that a 'guess paper' matching more than 120 questions spread on WhatsApp and Telegram, and that the CBI arrested five people. What it means: more than 22 lakh students had to sit the exam again.",
+      "status": "Confirmed · NTA",
+      "numbers": [
+        {
+          "k": "Candidates",
+          "v": "22.79 lakh"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The News Minute (IANS)",
+          "url": "https://www.thenewsminute.com/news/neet-ug-2026-re-examination-scheduled-for-june-21-announces-nta",
+          "primary": true
+        },
+        {
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/world/asia/india/neet-ug-2026-re-exam-date-announced-after-paper-leak-controversy-1.500541256"
+        },
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/education/exams/story/neet-ug-2026-re-exam-to-take-place-on-june-21-over-22-lakh-students-affected-531620-2026-05-15"
+        }
+      ],
+      "differs": "Business Today says the Supreme Court cancelled the exam; the NTA statements reported by IANS and Gulf News say the NTA cancelled it with government approval.",
+      "added": "2026-12-30"
+    },
+    {
+      "date": "2026-07-20",
+      "dateLabel": "20 Jul 2026",
+      "phase": "policy",
+      "title": "Police break up a youth march to Parliament",
+      "summary": "Protesters from the 'Cockroach' movement, which campaigns over exam leaks and jobs, marched towards Parliament during the monsoon session. Police used tear gas and batons; Al Jazeera reports more than 100 protesters were hurt, and AP says several students were injured. NPR says the movement grew from a May remark by Chief Justice Surya Kant likening unemployed young people to 'cockroaches', which he later said had been misquoted.",
+      "status": "Reported",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/7/25/we-have-done-it-joy-as-cockroach-protests-push-india-minister-out",
+          "primary": true
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/07/25/g-s1-135483/india-cockroach-movement"
+        },
+        {
+          "name": "KSAT (AP)",
+          "url": "https://www.ksat.com/news/world/2026/07/25/indias-education-minister-resigns-after-weeks-of-student-led-protests/"
+        }
+      ],
+      "differs": "Injury figures differ: 'more than 100' (Al Jazeera) against 'several students' (AP). NPR dates the start of the protests to 7 June; Al Jazeera's '36-day' count implies mid-June.",
+      "added": "2026-12-30"
+    },
+    {
+      "date": "2026-07-25",
+      "dateLabel": "25 Jul 2026",
+      "phase": "leadership",
+      "key": true,
+      "title": "Education Minister Dharmendra Pradhan resigns after weeks of youth protests",
+      "summary": "Pradhan announced his resignation on X, the main demand of protests that had spread to more than a dozen cities (NPR). He wrote that he was stepping down so the anger would not be exploited by 'anti-national forces' (NPR). The movement called off its protests the same day, saying the government had accepted its demands, which also included compensation for families of students who died by suicide (AP; Al Jazeera). Prime Minister Modi wrote that 'paper leak is no ordinary subject' and that those accused were in jail (NPR).",
+      "status": "Confirmed",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/7/25/we-have-done-it-joy-as-cockroach-protests-push-india-minister-out",
+          "primary": true
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/07/25/g-s1-135483/india-cockroach-movement"
+        },
+        {
+          "name": "KSAT (AP)",
+          "url": "https://www.ksat.com/news/world/2026/07/25/indias-education-minister-resigns-after-weeks-of-student-led-protests/"
+        }
+      ],
+      "differs": "Al Jazeera and AP report the movement saying all its demands were accepted; NPR describes some demands as still open.",
+      "added": "2026-12-30"
+    },
+    {
+      "date": "2026-12-12",
+      "dateLabel": "12 Dec 2026",
+      "phase": "law",
+      "title": "Delimitation bills become law: more seats, and one in three for women",
+      "summary": "President Droupadi Murmu signed the constitutional amendment and two linked bills, which raise each state's Lok Sabha and assembly seats by 50% and bring in a one-third quota for women (PTI, via Business Today; The Tribune). A delimitation commission will now redraw constituencies. Full details are on the delimitation timeline.",
+      "status": "Confirmed",
+      "sources": [
+        {
+          "name": "Business Today (PTI)",
+          "url": "https://www.businesstoday.in/india/story/delimitation-bill-2026-president-droupadi-murmu-gives-assent-to-amendment-linked-to-womens-reservation-572864-2026-12-12",
+          "primary": true
+        },
+        {
+          "name": "The Tribune",
+          "url": "https://www.tribuneindia.com/news/india/president-murmu-gives-assent-to-delimitation-bills-linked-to-womens-quota/"
+        }
+      ],
+      "link": "delimitation-lok-sabha-bills",
+      "added": "2026-12-30"
+    }
+  ]
+}

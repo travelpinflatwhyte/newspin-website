@@ -275,31 +275,6 @@
       "dark": true
     },
     {
-      "id": "india",
-      "story": "delimitation-lok-sabha-bills",
-      "short": "India: more seats",
-      "kicker": "India · Apr – Dec",
-      "title": "India redraws Parliament: more seats and one in three for women",
-      "big": "50%",
-      "bigLabel": "Rise in every state's Lok Sabha seats under the bill the Cabinet approved on 27 Nov",
-      "why": "Delimitation decides how many MPs and MLAs each state gets. Since 1976 each state's share of Lok Sabha seats has been frozen on 1971 population figures.",
-      "india": "Your state will get more MPs and MLAs, and constituency boundaries will be redrawn. One in three seats will be reserved for women. Nothing changes for voters until a delimitation commission redraws the map.",
-      "moments": [
-        {
-          "ref": "delimitation-lok-sabha-bills#u-2026-04-17"
-        },
-        {
-          "ref": "delimitation-lok-sabha-bills#u-2026-12-01-2"
-        },
-        {
-          "ref": "delimitation-lok-sabha-bills#u-2026-12-03-3"
-        },
-        {
-          "ref": "delimitation-lok-sabha-bills#u-2026-12-12-2"
-        }
-      ]
-    },
-    {
       "id": "ai",
       "story": "ai-model-tracker",
       "short": "The AI race",
@@ -323,6 +298,34 @@
         },
         {
           "ref": "openai-2026#u-2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "story": "india-politics-2026",
+      "short": "India's year",
+      "kicker": "India · May – Dec",
+      "title": "India's year: upsets in the states, a cancelled exam and a youth movement",
+      "big": "22.79 lakh",
+      "bigLabel": "Students registered for NEET-UG, which was cancelled after a paper leak and held again on 21 June",
+      "why": "New parties took power in Bengal, Tamil Nadu and Kerala. The NEET leak and the protests that followed brought down the education minister, and Parliament later approved more seats and a women's quota.",
+      "india": "If you live in Bengal, Tamil Nadu or Kerala, a new state government now runs your schools, hospitals and police. Under the delimitation law, your state will also get more MPs, and one seat in three will be reserved for women.",
+      "moments": [
+        {
+          "ref": "india-politics-2026#u-2026-05-04"
+        },
+        {
+          "ref": "india-politics-2026#u-2026-05-10"
+        },
+        {
+          "ref": "india-politics-2026#u-2026-05-15"
+        },
+        {
+          "ref": "india-politics-2026#u-2026-07-25"
+        },
+        {
+          "ref": "delimitation-lok-sabha-bills#u-2026-12-12-2"
         }
       ],
       "dark": true

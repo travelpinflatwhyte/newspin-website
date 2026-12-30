@@ -1,0 +1,284 @@
+{
+  "slug": "venezuela-2026",
+  "short": "Venezuela",
+  "category": "World",
+  "regions": [
+    "World",
+    "US"
+  ],
+  "people": [
+    "Nicolás Maduro",
+    "Delcy Rodríguez",
+    "Donald Trump"
+  ],
+  "title": "Venezuela in 2026: Maduro's capture, twin earthquakes and a US oil deal",
+  "dek": "US forces seized Nicolás Maduro on 3 January. Since then: an interim government, deadly earthquakes, a 100-year oil deal with the US and a trial set for 2027.",
+  "seoTitle": "Venezuela 2026: Maduro capture timeline",
+  "importance": 4,
+  "status": "Interim president pardons more than 1,000 people; Maduro's trial set for 1 June 2027",
+  "tone": "live",
+  "big": "1 Jun 2027",
+  "delta": "Maduro's trial date",
+  "deltaTone": "neutral",
+  "bigLabel": "Trial date set by a federal judge in New York on 22 July (Reuters, via Dawn). Maduro and his wife have pleaded not guilty.",
+  "updated": "2026-12-30",
+  "glance": {
+    "what": "On 3 January US forces captured President Nicolás Maduro and his wife in Caracas and flew them to New York to face drug-trafficking and narco-terrorism charges. Both pleaded not guilty. His vice-president, Delcy Rodríguez, was sworn in as interim president on 5 January. On 24 June twin earthquakes of magnitude 7.2 and 7.5 struck northern Venezuela; the official toll reached 6,509 by late August. In August the US and Venezuela agreed a 100-year deal to develop 17 oilfields. In December Rodríguez pardoned more than 1,000 people.",
+    "why": "The US–Venezuela oil deal covers about 65 billion barrels, so who controls Venezuela's oil affects world supply and prices. US action there has also shaped its policy towards Cuba and the wider region.",
+    "next": "Maduro's trial is set for 1 June 2027. On 28 December Trump said a second case would be filed against him in Miami."
+  },
+  "keyNumbers": [
+    {
+      "label": "Earthquake deaths",
+      "value": "6,509",
+      "note": "official toll, 24 Aug",
+      "hot": true
+    },
+    {
+      "label": "Oil reserves in the US deal",
+      "value": "65 bn barrels",
+      "note": "17 fields (AP, Al Jazeera)"
+    },
+    {
+      "label": "People pardoned, 14 Dec",
+      "value": "> 1,000",
+      "note": "AP"
+    },
+    {
+      "label": "Trial date",
+      "value": "1 Jun 2027",
+      "note": "Reuters"
+    }
+  ],
+  "forYou": "For India, Venezuela is a growing oil supplier: Reliance and ONGC Videsh signed in December to develop a Venezuelan oil block. More Venezuelan oil on the world market can ease prices for import-dependent countries like India.",
+  "upcoming": [
+    {
+      "date": "2027-06-01",
+      "label": "1 Jun 2027",
+      "text": "Maduro's trial due to start in federal court in New York"
+    }
+  ],
+  "next": "Maduro's trial (set for 1 June 2027); the second case Trump says will be filed in Miami; whether more prisoners are freed.",
+  "links": [
+    "cuba-crisis-2026",
+    "donald-trump-2026",
+    "mukesh-ambani-2026",
+    "russian-oil"
+  ],
+  "events": [
+    {
+      "date": "2026-01-03",
+      "dateLabel": "3 Jan 2026",
+      "phase": "world",
+      "key": true,
+      "title": "US forces capture Nicolás Maduro in Caracas",
+      "summary": "Trump approved an overnight raid, named Operation Absolute Resolve, on a heavily guarded compound in Caracas. Maduro and his wife were flown out by helicopter and taken to New York, where he faces federal charges including narco-terrorism conspiracy. Trump said the US would \"run the country until such time as we can do a safe, proper and judicious transition\". He and the top US general said no Americans were killed; Venezuela's vice-president said Venezuelan civilians and soldiers died, without giving a number.",
+      "status": "Confirmed · Trump, US military; Venezuelan deaths Stated · Venezuelan government",
+      "sources": [
+        {
+          "name": "PBS NewsHour (AP)",
+          "url": "https://www.pbs.org/newshour/world/how-u-s-forces-captured-venezuelan-leader-nicolas-maduro-in-caracas",
+          "primary": true
+        },
+        {
+          "name": "USNI News",
+          "url": "https://news.usni.org/2026/01/03/maduro-wife-captured-by-american-forces-u-s-to-oversee-venezuela-ahead-of-new-government-trump-says"
+        }
+      ],
+      "added": "2026-12-30"
+    },
+    {
+      "date": "2026-01-05",
+      "dateLabel": "5 Jan 2026",
+      "phase": "leadership",
+      "key": true,
+      "title": "Delcy Rodríguez is sworn in as interim president",
+      "summary": "Maduro's vice-president took the oath before the National Assembly, which is led by her brother, Jorge Rodríguez. She said she came \"with pain over the kidnapping of two heroes\" (Al Jazeera). Trump told The Atlantic that if she did not \"do what's right\" she would \"pay a very big price\". She has led the country since, described as interim president.",
+      "status": "Confirmed",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/1/5/delcy-rodriguez-sworn-in-as-venezuelas-president-after-maduro-abduction",
+          "primary": true
+        },
+        {
+          "name": "UK House of Commons Library",
+          "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-12211/"
+        }
+      ],
+      "added": "2026-12-30"
+    },
+    {
+      "date": "2026-01-05",
+      "dateLabel": "5 Jan 2026",
+      "phase": "law",
+      "title": "Maduro and his wife plead not guilty in New York",
+      "summary": "In federal court in Manhattan, Maduro pleaded not guilty to four charges: narco-terrorism conspiracy, cocaine importation conspiracy and two weapons charges. His wife, Cilia Flores, pleaded not guilty to the three charges against her. Maduro told the court: \"I am a kidnapped president, prisoner of war\" (JURIST). Both stayed in custody.",
+      "status": "Filed · not ruled on",
+      "sources": [
+        {
+          "name": "JURIST",
+          "url": "https://www.jurist.org/news/2026/01/maduro-and-flores-plead-not-guilty-in-manhattan-federal-court/",
+          "primary": true
+        },
+        {
+          "name": "The Signal (AP)",
+          "url": "https://signalscv.com/2026/01/maduro-and-wife-plead-not-guilty-to-narco-terrorism-charges/"
+        }
+      ],
+      "added": "2026-12-30"
+    },
+    {
+      "date": "2026-06-24",
+      "dateLabel": "24 Jun 2026",
+      "phase": "world",
+      "key": true,
+      "title": "Twin earthquakes strike northern Venezuela",
+      "summary": "Two earthquakes, of magnitude 7.2 and 7.5, struck 32 seconds apart in the early evening, according to US Geological Survey data cited by DisasterAWARE. The worst damage was on the coast of La Guaira state and in Caracas. The UN said more than 2,000 rescuers from 27 countries joined the search. The official death toll rose over the summer and stood at 6,509 in the government's update of 24 August (DisasterAWARE); the UK House of Commons Library gives more than 6,500 and a World Bank estimate of $19.6 billion in direct damage.",
+      "status": "Official data · Venezuelan government",
+      "numbers": [
+        {
+          "k": "Deaths (official, 24 Aug)",
+          "v": "6,509"
+        },
+        {
+          "k": "Magnitudes",
+          "v": "7.2 and 7.5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "DisasterAWARE",
+          "url": "https://www.disasteraware.com/news-event/venezuela-earthquake-doublet-why-it-killed-june-2026",
+          "primary": true
+        },
+        {
+          "name": "UK House of Commons Library",
+          "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-12211/"
+        },
+        {
+          "name": "UN News",
+          "url": "https://news.un.org/en/story/2026/06/1167837"
+        }
+      ],
+      "differs": "The toll rose over time: 1,719 on 29 June (UN News, citing Venezuelan authorities), 4,490 in mid-July (TRT World, citing Reuters) and 6,509 on 24 August (DisasterAWARE, citing the official update). Estimates of the missing range from 157 (official) to tens of thousands (NGOs and a UN estimate).",
+      "added": "2026-12-30"
+    },
+    {
+      "date": "2026-07-22",
+      "dateLabel": "22 Jul 2026",
+      "phase": "law",
+      "title": "Judge sets Maduro's trial for 1 June 2027",
+      "summary": "US District Judge Alvin Hellerstein set a trial date of 1 June 2027 for Maduro and his wife, with a deadline of 2 September for motions to dismiss and a hearing on them on 17 November (Reuters, via Dawn). In September the defence asked the court to dismiss the drug and narco-terrorism charges (House of Commons Library).",
+      "status": "Confirmed · court",
+      "sources": [
+        {
+          "name": "Dawn (Reuters)",
+          "url": "https://www.dawn.com/news/2017664/us-judge-sets-june-2027-trial-date-for-maduro",
+          "primary": true
+        },
+        {
+          "name": "UK House of Commons Library",
+          "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-12211/"
+        }
+      ],
+      "differs": "A 28 December Denver Gazette report gives the trial start as 14 June 2027 in its text but 1 June in a photo caption.",
+      "added": "2026-12-30"
+    },
+    {
+      "date": "2026-08-28",
+      "dateLabel": "28 Aug 2026",
+      "phase": "market",
+      "key": true,
+      "title": "US and Venezuela agree a 100-year deal for 17 oilfields",
+      "summary": "Trump announced what he called \"THE BIGGEST OIL DEAL IN WORLD HISTORY!\" (AP). A White House fact sheet released on 31 August said a private company, North American Blue Energy Partners, gets 100-year rights to develop 17 fields holding about 65 billion barrels, and promised $100 billion of new investment. The Pentagon's Office of Strategic Capital takes a 35% stake, and the US can buy 20% of the output at cost (Al Jazeera). What it means: a US-backed company and the US government will control a large share of Venezuela's oil.",
+      "status": "Confirmed · White House",
+      "numbers": [
+        {
+          "k": "Reserves covered",
+          "v": "≈ 65 bn barrels"
+        },
+        {
+          "k": "Length of rights",
+          "v": "100 years"
+        }
+      ],
+      "sources": [
+        {
+          "name": "OPB (AP)",
+          "url": "https://www.opb.org/article/2026/08/29/trump-says-u-s-has-entered-deal-with-venezuela-to-take-control-of-65-billion-barrels-of-oil-reserves/",
+          "primary": true
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/9/1/white-house-unveils-more-details-of-trumps-venezuela-oil-deal"
+        }
+      ],
+      "differs": "Before the fact sheet, an anonymous US official told AP the US would get \"55% effective output\"; the fact sheet describes a 35% ownership stake plus the right to buy 20% of output at cost.",
+      "added": "2026-12-30"
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "14 Dec 2026",
+      "phase": "law",
+      "title": "Rodríguez pardons more than 1,000 people",
+      "summary": "Two weeks after promising pardons for people jailed over opposition protests (Al Jazeera, 1 Dec), Rodríguez signed a decree pardoning more than 1,000 people charged with or convicted of \"acts of violence and political destabilization\". She said about 300 of them were in custody and called it \"the largest pardon in history\". US Secretary of State Marco Rubio welcomed it. The rights group Foro Penal says about 321 people remain in custody for political reasons (AP).",
+      "status": "Confirmed · Venezuelan government",
+      "numbers": [
+        {
+          "k": "Pardoned",
+          "v": "> 1,000"
+        }
+      ],
+      "sources": [
+        {
+          "name": "ABC News (AP)",
+          "url": "https://abcnews.com/International/wireStory/venezuelas-delcy-rodrguez-announces-pardons-1000-people-138926506",
+          "primary": true
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/2/venezuelas-interim-president-announces-pardons-for-jailed-protesters"
+        }
+      ],
+      "added": "2026-12-30"
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "16 Dec 2026",
+      "phase": "market",
+      "title": "Reliance, ONGC Videsh and Repsol sign to develop a Venezuelan oil block",
+      "summary": "India's Reliance and state-run ONGC Videsh signed with Spain's Repsol and Venezuela's state oil company PDVSA to develop the Carabobo 1 Centro Norte block, each with a one-third share. The block produces about 7,000 barrels a day; the partners aim to raise that to 210,000. Rodríguez, who attended the signing in Caracas, put the deal's value at $7.5 billion. What it means: Indian companies now have a direct stake in Venezuelan oil production.",
+      "status": "Confirmed",
+      "sources": [
+        {
+          "name": "Offshore Technology",
+          "url": "https://www.offshore-technology.com/news/reliance-ongc-repsol-venezuelan-oil/",
+          "primary": true
+        },
+        {
+          "name": "Billionaires.Africa",
+          "url": "https://www.billionaires.africa/2026/12/17/indian-billionaire-mukesh-ambanis-reliance-signs-deal-to-lift-venezuela-oil-output-30-fold/"
+        }
+      ],
+      "link": "mukesh-ambani-2026",
+      "added": "2026-12-30"
+    },
+    {
+      "date": "2026-12-28",
+      "dateLabel": "28 Dec 2026",
+      "phase": "law",
+      "title": "Trump says Maduro will face a second case, in Miami",
+      "summary": "At a press conference in Florida, Trump said: \"We're going to be filing another case, I understand, against him in Miami\", over claims that Maduro freed prisoners and sent them to the US. He gave no charges or timing, and no case had been made public (Denver Gazette).",
+      "status": "Stated · Trump",
+      "sources": [
+        {
+          "name": "Denver Gazette",
+          "url": "https://denvergazette.com/2026/12/28/trump-says-maduro-to-face-new-legal-action-over-foreign-prisoners/",
+          "primary": true
+        }
+      ],
+      "added": "2026-12-30"
+    }
+  ]
+}

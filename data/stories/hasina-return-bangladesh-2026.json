@@ -13,17 +13,17 @@
   "dek": "Ousted in 2024 and sentenced to death in absentia, Sheikh Hasina tried to cross into Bangladesh at Benapole on 28 December and was turned back.",
   "seoTitle": "Sheikh Hasina's return to Bangladesh: timeline",
   "importance": 4,
-  "status": "Hasina is turned back at the zero point on 28 December; she says Bangladesh locked the gate and she will try again next month",
+  "status": "Dhaka summons India's envoy over Hasina's return bid; India rejects its allegations and points to the extradition process",
   "tone": "hot",
   "big": "9",
   "delta": "killed in 19 Dec clashes (police)",
   "deltaTone": "bad",
   "bigLabel": "People killed when security forces and Awami League supporters clashed in Gopalganj and Madaripur on 19 December, per police (PTI, Metrovaartha). Earlier counts said at least seven; the Awami League claims more.",
-  "updated": "2026-12-28",
+  "updated": "2026-12-30",
   "glance": {
     "what": "Sheikh Hasina was Bangladesh's prime minister for 15 years. She fled to India in August 2024 after a deadly crackdown on protests, and in November 2025 a tribunal in Dhaka sentenced her to death in absentia. On 22 December she said she may return home between 25 and 27 December 2026.",
     "why": "Her plan has set off deadly clashes between supporters of her banned party and security forces. It also puts India in a hard spot: Bangladesh's government has formally asked Delhi to extradite her, and India says it is examining the request.",
-    "next": "On 28 December Hasina reached the zero point at Petrapole–Benapole but was not let into Bangladesh; reports say border guards kept the gate shut. She says she will try again next month and will announce a date after meeting party leaders. Dhaka says she can return only through extradition, and India is examining that request."
+    "next": "On 28 December Hasina reached the zero point at Petrapole–Benapole but was not let into Bangladesh; reports say border guards kept the gate shut. She says she will try again next month and will announce a date after meeting party leaders. Dhaka says she can return only through extradition, and India is examining that request. On 29 December Bangladesh summoned India's High Commissioner, and India rejected Dhaka's allegations as baseless."
   },
   "keyNumbers": [
     {
@@ -643,6 +643,36 @@
       ],
       "differs": "Where she went next: NationPress says she left Bongaon in a BSF helicopter; Dainik Jagran's text says she headed towards Kolkata while its headline says Delhi; other reports do not say. Dainik Jagran alone reports stone-pelting from the Bangladesh side. IANS says the attempt was on Monday afternoon; The Hawk describes it as a morning event. Some headlines say she will retry in \"January\"; in the quotes she says \"next month\".",
       "added": "2026-12-28"
+    },
+    {
+      "date": "2026-12-29",
+      "dateLabel": "29 Dec 2026",
+      "phase": "world",
+      "title": "Dhaka summons India's envoy over Hasina's return bid; India rejects its \"baseless allegations\"",
+      "summary": "Bangladesh's foreign ministry summoned Indian High Commissioner Dinesh Trivedi on 29 December and handed him a protest letter over Sheikh Hasina's attempt to cross at Petrapole–Benapole, which it called a \"carefully staged event\", Anadolu reported (via Dawn). The ministry urged India to act quickly on its extradition request. State Minister Humaiun Kobir said Bangladesh \"will not accept Sheikh Hasina back through any means other than the existing extradition treaty\". India's Ministry of External Affairs said the same day that it \"completely reject[s] the baseless allegations\", ANI reported. It said Hasina came to India legally in August 2024 at the request of the then government, told India's Foreign Secretary on 24 December that she wanted to return, and turned back on 28 December after finding the gates locked and \"machete- and gun-wielding miscreants\" throwing stones into Indian territory. It said extradition involves legal steps including judicial scrutiny, and added: \"As she has opted to return to Bangladesh of her own free will, that would seem the obvious course to pursue.\" Anadolu reported that at least 11 people were killed and nearly 150 injured in violence after the attempt, citing security and hospital sources. What it means: the two governments now publicly blame each other, and Hasina has not given a new date.",
+      "status": "Stated · Bangladesh and Indian foreign ministries",
+      "numbers": [
+        {
+          "k": "Killed after the attempt",
+          "v": "at least 11 (Anadolu, security and hospital sources)"
+        },
+        {
+          "k": "Injured",
+          "v": "nearly 150 (Anadolu)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Dawn (Anadolu)",
+          "url": "https://www.dawn.com/news/2054539/bangladesh-summons-indian-envoy-over-ousted-sheikh-hasinas-staged-return-bid",
+          "primary": true
+        },
+        {
+          "name": "Indian Defence News (ANI)",
+          "url": "https://www.indiandefensenews.in/2026/12/india-rejects-bangladeshs-baseless.html"
+        }
+      ],
+      "added": "2026-12-30"
     }
   ]
 }

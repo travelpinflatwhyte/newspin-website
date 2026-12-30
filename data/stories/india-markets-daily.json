@@ -9,42 +9,42 @@
   "dek": "How the Nifty 50 and Sensex opened and closed each trading day, the overnight gap, and the reasons reporters gave.",
   "seoTitle": "Sensex and Nifty today: open, close and gap, day by day",
   "importance": 4,
-  "status": "Nifty falls 0.46% on 29 December, an expiry day, as oil rises on Hormuz attacks",
+  "status": "Nifty falls 0.78% on 30 December after giving up early gains; second lower close in a row",
   "tone": "live",
-  "big": "25,274.85",
-  "delta": "▼ 115.80 (0.46%)",
-  "bigLabel": "Nifty 50 close on 29 Dec",
-  "updated": "2026-12-29",
+  "big": "25,078.65",
+  "delta": "▼ 196.20 (0.78%)",
+  "bigLabel": "Nifty 50 close on 30 Dec",
+  "updated": "2026-12-30",
   "market": {
     "index": "Nifty 50",
     "second": "Sensex",
     "tz": "IST, closes 3:30 pm"
   },
   "glance": {
-    "what": "The Nifty 50 closed at 25,274.85 on 29 December, down 0.46% (about 116 points). The Sensex fell 0.41% to 82,181.98. Both were lower still in the afternoon before recovering in the last hour.",
-    "why": "Reports linked the fall to higher oil prices after two tankers were struck near the Strait of Hormuz, a weaker rupee and high US bond yields. It was also the monthly futures-and-options expiry day, which can make trading choppy. Bank, property and metal shares fell most; drug makers rose.",
-    "next": "Next session: Wednesday 30 December. Watch oil prices, foreign investor flows, the rupee and the dollar."
+    "what": "The Nifty 50 closed at 25,078.65 on 30 December, down 0.78% (about 196 points). The Sensex fell 0.77% to 81,546.42. Both were up about 0.9% early in the day before selling took over.",
+    "why": "Reports linked the fall to selling in banks, finance companies and metal makers, worries about cybersecurity incidents at Indian financial firms, uncertainty about US interest rates and thin year-end trading. Lower oil prices did not lift the market. Small-company shares fell almost 2%.",
+    "next": "Next session: Thursday 31 December, the last trading day of 2026. Watch foreign investor flows, oil prices, the rupee and the dollar."
   },
   "keyNumbers": [
     {
-      "label": "Nifty 50, 29 Dec",
-      "value": "25,274.85",
-      "note": "−0.46%",
+      "label": "Nifty 50, 30 Dec",
+      "value": "25,078.65",
+      "note": "−0.78%",
       "hot": true
     },
     {
-      "label": "Sensex, 29 Dec",
-      "value": "82,181.98",
-      "note": "−0.41%"
+      "label": "Sensex, 30 Dec",
+      "value": "81,546.42",
+      "note": "−0.77%"
     },
     {
       "label": "Nifty in 2026",
-      "value": "about −3.3%",
+      "value": "about −4%",
       "note": "so far this year (HDFC Sky)"
     },
     {
-      "label": "Rupee, 29 Dec",
-      "value": "93.57",
+      "label": "Rupee, 30 Dec",
+      "value": "about 93.6",
       "note": "per dollar"
     }
   ],
@@ -1928,6 +1928,61 @@
       ],
       "differs": "Stock moves differ between reports, probably taken at different times: Trent +1.33% to +1.65%, Tata Consumer −2.58% to −2.88%, Hindalco −1.57% to −1.78%. Neither report gives the opening level, so this day has no open-to-close chart. Midcap and smallcap moves come from HDFC Sky only (−0.22% and −0.14%).",
       "added": "2026-12-29"
+    },
+    {
+      "date": "2026-12-30",
+      "dateLabel": "30 Dec 2026",
+      "phase": "market",
+      "title": "Nifty gives up early gains and falls 196 points to 25,078.65; metals and small companies fall most",
+      "summary": "The Nifty 50 closed at 25,078.65 on Wednesday, down 196.20 points or 0.78%, and the Sensex fell 635.55 points or 0.77% to 81,546.42 (HDFC Sky, Kotak Neo, Univest). It was the second lower close in a row. Both indices rose about 0.9% in early trade before turning lower (HDFC Sky); Univest put the Nifty's day high at 25,496.30 and its low at 25,027.25. HDFC Sky said selling in financial, metal and other large shares outweighed support from lower oil prices, and pointed to worries about cybersecurity incidents at Indian financial firms and thin year-end trading; Kotak Neo and Univest cited uncertainty about US interest-rate policy and mixed global cues. HDFC Sky said 15 of 16 sector indices fell: metals lost more than 2% and financial services about 1.5%, while realty rose 1.68% and IT 0.71%. Smaller companies fell more than large ones: the Nifty Midcap 100 lost 0.87% and the Smallcap 100 1.94% (Kotak Neo). BSE was among the biggest Nifty fallers in all three reports; HDFC Sky put its fall at 4.87%. Trent, TCS and InterGlobe Aviation (IndiGo) were among the gainers named by HDFC Sky and Univest. Jio Financial said a cyber incident at Jio Payments Bank had not had any significant effect on its business (Kotak Neo). HDFC Sky said the Sensex is down about 4.3% and the Nifty about 4% so far in 2026.",
+      "status": "Market data · HDFC Sky, Kotak Neo, Univest",
+      "numbers": [
+        {
+          "k": "Nifty 50 close",
+          "v": "25,078.65 (−0.78%)"
+        },
+        {
+          "k": "Sensex close",
+          "v": "81,546.42 (−0.77%)"
+        },
+        {
+          "k": "Nifty day range",
+          "v": "25,027.25 to 25,496.30 (Univest)"
+        },
+        {
+          "k": "Bank Nifty",
+          "v": "62,653.45 (−0.31%, Univest)"
+        },
+        {
+          "k": "Midcap 100 / Smallcap 100",
+          "v": "−0.87% / −1.94% (Kotak Neo)"
+        },
+        {
+          "k": "Rupee",
+          "v": "about 93.6–93.67 per dollar"
+        },
+        {
+          "k": "Brent crude",
+          "v": "$85.35 at 3:36 pm (Kotak Neo)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/market-close-report-today-december-30-2026-sensex-nifty-plunge-as-oil-fails-to-inspire-initial-gains",
+          "primary": true
+        },
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/closing-bell-30-december-2026-bse-sensex-and-nifty-50-end-in-the-red-after-witnessing-volatile-trade/"
+        },
+        {
+          "name": "Univest",
+          "url": "https://univest.in/blogs/stock-market-closing-today-sensex-falls-636-points-81546-nifty-ends-25079-metals-pharma-smallcaps-drag-closing-bell-30-december-2026"
+        }
+      ],
+      "differs": "Rupee close: 93.67 (HDFC Sky), 93.60 (Univest). Smallcap 100: −1.94% (Kotak Neo), nearly −2% (HDFC Sky), −1.8% (Univest). The lists of top gainers and losers differ between all three reports (Kotak Neo lists Bajaj Finance as a gainer; HDFC Sky and Univest as a faller). Pharma: Kotak Neo names Sun Pharma among gainers, while HDFC Sky and Univest say pharma fell. Only Univest gives the opening level (25,322.30), so this day has no open-to-close chart. Year-to-date: HDFC Sky says the Nifty is down about 4%; an earlier HDFC Sky report (29 Dec) said about 3.3%.",
+      "added": "2026-12-30"
     }
   ],
   "deltaTone": "neutral"

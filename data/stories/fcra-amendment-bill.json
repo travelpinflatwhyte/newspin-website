@@ -9,16 +9,16 @@
   "dek": "A bill that would let the government take over assets of NGOs that lose their foreign-funding licence is now with a parliamentary committee.",
   "seoTitle": "FCRA Amendment Bill 2026: timeline and status",
   "importance": 3,
-  "status": "In committee; will not be taken up in the Winter Session",
+  "status": "In committee; not taken up in the Winter Session, which ended on 30 December",
   "tone": "wait",
   "big": "31",
   "delta": "MPs reviewing",
   "bigLabel": "Members of the joint committee examining the bill",
-  "updated": "2026-12-21",
+  "updated": "2026-12-30",
   "glance": {
     "what": "The Foreign Contribution (Regulation) Amendment Bill, 2026 is being examined by a 31-member joint parliamentary committee. It is not yet law.",
     "why": "It would affect thousands of NGOs, charities and religious bodies that receive foreign funding, including what happens to their assets if they lose registration.",
-    "next": "The committee has asked the Speaker for more time, until the Budget Session, to finish its report. The bill is not on the agenda for the Winter Session (21–30 December)."
+    "next": "The committee has asked the Speaker for more time, until the Budget Session, to finish its report. Parliament's Winter Session ended on 30 December without the bill coming up."
   },
   "keyNumbers": [
     {
@@ -39,14 +39,7 @@
     }
   ],
   "forYou": "If you run or work with an FCRA-registered organisation, the current Act and the 2026 Rules still apply. The bill changes nothing until Parliament passes it.",
-  "upcoming": [
-    {
-      "date": "2026-12-30",
-      "label": "30 Dec",
-      "text": "Winter Session ends (FCRA bill not on the agenda)",
-      "minor": true
-    }
-  ],
+  "upcoming": [],
   "next": "The Speaker's decision on giving the committee until the Budget Session; the committee's report.",
   "links": [],
   "events": [

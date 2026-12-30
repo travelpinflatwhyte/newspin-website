@@ -12,17 +12,17 @@
   "dek": "Pedro Sánchez called an early election after parliament rejected his housing plans. Polls put the conservative PP ahead, with the far-right Vox third.",
   "seoTitle": "Spain snap election 2026: timeline",
   "importance": 3,
-  "status": "Parliament opens with a PP Speaker; PP–Vox government deal still pending",
+  "status": "Feijóo's investiture debate set for 12–13 January; PP–Vox government deal still being negotiated",
   "tone": "hot",
   "big": "184",
   "delta": "PP + Vox seats",
   "deltaTone": "neutral",
   "bigLabel": "Seats for the PP (132) and Vox (52) together after votes from abroad were added, per the provisional count reported by El Español on 4 December. 176 of 350 is a majority. Election-night figures from Reuters (99% counted) gave 187 (PP 135). The count is official only after provincial boards finish by 7 December.",
-  "updated": "2026-12-23",
+  "updated": "2026-12-30",
   "glance": {
     "what": "Spain voted on 29 November in a general election called early by Socialist (PSOE) prime minister Pedro Sánchez, after parliament rejected his government's bills to protect renters from eviction. The conservative People's Party (PP), led by Alberto Núñez Feijóo, came first, and together with the far-right Vox it holds a majority of seats in the provisional count. Sánchez is caretaker prime minister, and on 14 December he and Feijóo set up teams to hand over power. On 15 December a court sentenced Jorge Fernández Díaz, a PP interior minister under Rajoy, to 12 years and 3 months over an illegal police operation; he will appeal.",
     "why": "Spain is the European Union's fourth-largest economy. Some polls project that the PP and Vox together could win a majority, which could bring Vox into national government talks for the first time. Housing costs, corruption cases around the Socialists, and migration are the main campaign issues.",
-    "next": "The Speaker will inform King Felipe VI, who then consults party leaders on a candidate for prime minister. The PP aims to close a government pact with Vox by 30 December, and PP sources expect the investiture vote in the week of 11 to 15 January. A candidate needs 176 votes in the first vote, or more yes than no votes 48 hours later."
+    "next": "Feijóo's investiture debate is set for 12 and 13 January. The PP and Vox are still negotiating a programme deal that will decide whether Vox joins the government; the PP now aims to close it by 6 January. A candidate needs 176 votes in the first vote, or more yes than no votes 48 hours later."
   },
   "keyNumbers": [
     {
@@ -45,12 +45,17 @@
   "forYou": "Nothing changes for travellers or Spanish residents on election day itself. Policies on housing and migration, the main campaign issues, would change only after a new government is formed and passes new laws.",
   "upcoming": [
     {
-      "date": "2026-12-30",
-      "label": "30 Dec",
-      "text": "PP's new target for a government pact with Vox (elDiario.es)"
+      "date": "2027-01-06",
+      "label": "6 Jan",
+      "text": "PP's new aim for a government deal with Vox (elDiario.es)"
+    },
+    {
+      "date": "2027-01-12",
+      "label": "12–13 Jan",
+      "text": "Investiture debate for Feijóo in Congress"
     }
   ],
-  "next": "The King's consultations with party leaders; a PP–Vox government pact, aimed for 30 December; an investiture vote, which PP sources expect on 11–15 January.",
+  "next": "The PP–Vox programme deal, and whether Vox joins the government; the investiture debate on 12–13 January.",
   "links": [],
   "events": [
     {
@@ -723,6 +728,40 @@
       ],
       "key": true,
       "added": "2026-12-23"
+    },
+    {
+      "date": "2026-12-29",
+      "dateLabel": "29 Dec 2026",
+      "phase": "world",
+      "title": "Feijóo's investiture debate set for 12–13 January, with no PP–Vox government pact yet",
+      "summary": "King Felipe VI met party leaders at the Zarzuela palace on 28 and 29 December to hear who should try to form a government, elDiario.es reported. The investiture debate for the People's Party (PP) leader Alberto Núñez Feijóo is set for 12 and 13 January, infoLibre and El Español reported; elDiario.es said Congress Speaker Cayetana Álvarez de Toledo called it. infoLibre reported that Feijóo can count on the votes of Vox's 52 deputies, but the PP and Vox still have no government agreement. As of 30 December the two parties were still negotiating a programme deal that will decide whether or not they form a coalition government, El Español reported. elDiario.es reported that the PP wants Vox in the government, while Vox sources put the chance of joining at \"50%\"; it said foreign policy and Vox's \"remigration\" proposal are sticking points, and that the PP is now aiming for a deal by 6 January. What it means: the 30 December target for a pact has passed; Feijóo needs 176 votes in the first vote, or more yes than no votes in a second vote 48 hours later.",
+      "status": "Reported",
+      "numbers": [
+        {
+          "k": "Investiture debate",
+          "v": "12–13 Jan"
+        },
+        {
+          "k": "Vox deputies",
+          "v": "52"
+        }
+      ],
+      "sources": [
+        {
+          "name": "infoLibre",
+          "url": "https://www.infolibre.es/politica/feijoo-fecha-investidura-no-pacto-gobierno-vox_1_2243674.html",
+          "primary": true
+        },
+        {
+          "name": "El Español",
+          "url": "https://www.elespanol.com/espana/politica/20261230/ultima-hora-politica-directo-pp-vox-siguen-negociando-acuerdo-programatico-determinara-no-gobierno-coalicion/1003744510902_10.html"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/feijoo-llega-ronda-consultas-acuerdo-vox-ofrecer-rey_1_13758203.html"
+        }
+      ],
+      "added": "2026-12-30"
     }
   ]
 }

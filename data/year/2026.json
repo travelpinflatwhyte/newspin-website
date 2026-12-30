@@ -1,0 +1,389 @@
+{
+  "year": 2026,
+  "published": false,
+  "title": "2026: the stories that shaped the year",
+  "dek": "The world's biggest stories of the year, and what each one meant for India. Every moment is sourced and links to its full timeline.",
+  "howChosen": "How we chose: stories that reached many countries or millions of people, still mattered in December, and can be fully sourced. Sections are in date order, not ranked.",
+  "pins": [
+    {
+      "label": "Havana",
+      "lon": -82.4,
+      "lat": 23.1,
+      "href": "#cuba",
+      "flip": true
+    },
+    {
+      "label": "Kyiv",
+      "lon": 30.5,
+      "lat": 50.4,
+      "href": "#ukraine",
+      "flip": true
+    },
+    {
+      "label": "Strait of Hormuz",
+      "lon": 56.3,
+      "lat": 26.5,
+      "href": "#iran-war",
+      "flip": true
+    },
+    {
+      "label": "Eastern Congo",
+      "lon": 29.2,
+      "lat": -1.7,
+      "href": "#ebola"
+    },
+    {
+      "label": "India",
+      "lon": 77.2,
+      "lat": 28.6,
+      "href": "#india",
+      "india": true
+    }
+  ],
+  "numbers": [
+    {
+      "label": "Brent crude, high of the year",
+      "value": "≈ $118",
+      "note": "about 30 Oct · West Asia timeline"
+    },
+    {
+      "label": "Ebola cases in Congo",
+      "value": "14,001",
+      "note": "confirmed by 27 Dec (AP) · counts may change"
+    },
+    {
+      "label": "Nepal flood toll",
+      "value": "5,366",
+      "note": "official toll, 3 Dec (AFP); AP gives 4,027"
+    },
+    {
+      "label": "RBI repo rate",
+      "value": "6.00%",
+      "note": "after the 4 Dec hike"
+    },
+    {
+      "label": "S&P 500, full year",
+      "value": "",
+      "note": "after the 31 Dec close",
+      "pending": true
+    },
+    {
+      "label": "Nifty 50, full year",
+      "value": "",
+      "note": "after the 31 Dec close",
+      "pending": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "ukraine",
+      "story": "ukraine-peace-talks-2026",
+      "short": "Russia–Ukraine",
+      "kicker": "World · Jan – Dec",
+      "title": "Russia and Ukraine: talks, a bridge strike and a Christmas truce",
+      "big": "2,004",
+      "bigLabel": "Prisoners of war freed in the first two stages of the Belarus swap, 15–16 Dec, per Russia's defence ministry",
+      "why": "It is Europe's largest war since 1945. Its course affects energy and food prices, sanctions on Russia and European security.",
+      "india": "The war affects global oil and grain prices, and US sanctions policy on Russian oil, which India buys in large amounts.",
+      "moments": [
+        {
+          "ref": "ukraine-peace-talks-2026#u-2026-01-24"
+        },
+        {
+          "ref": "ukraine-peace-talks-2026#u-2026-11-17"
+        },
+        {
+          "ref": "ukraine-peace-talks-2026#u-2026-12-15"
+        },
+        {
+          "ref": "ukraine-peace-talks-2026#u-2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": "cuba",
+      "story": "cuba-crisis-2026",
+      "short": "US and Cuba",
+      "kicker": "World · Jan – Dec",
+      "title": "The US squeezes Cuba, then strikes Havana",
+      "big": "−12%",
+      "bigLabel": "Cuba's GDP in 2026, according to its economy minister (18 Dec)",
+      "why": "About 11 million people live in Cuba, and the UN says the shortages are costing lives. US military action against Cuba affects migration, oil markets and US relations with Russia and China.",
+      "moments": [
+        {
+          "ref": "cuba-crisis-2026#u-2026-01-30"
+        },
+        {
+          "ref": "cuba-crisis-2026#u-2026-03-16"
+        },
+        {
+          "ref": "cuba-crisis-2026#u-2026-12-28"
+        },
+        {
+          "ref": "cuba-crisis-2026#u-2026-12-29"
+        }
+      ],
+      "dark": true
+    },
+    {
+      "id": "tariffs",
+      "story": "us-tariffs-2026",
+      "short": "US tariffs",
+      "kicker": "Trade · Feb – Dec",
+      "title": "US tariffs: struck down in court, then rebuilt",
+      "big": "17%",
+      "bigLabel": "US tariff on eligible Indian goods once the interim deal takes effect, per an Indian government briefing (14 Dec)",
+      "why": "Tariffs are taxes paid by US importers on foreign goods. Higher rates make exports dearer in the US and can raise prices for US shoppers.",
+      "india": "India and the US concluded talks on an interim trade deal at the G20 on 14 Dec. India says only about 30% of its exports to the US would face the 17% rate; the text is still to be signed.",
+      "moments": [
+        {
+          "ref": "us-tariffs-2026#u-2026-02-20"
+        },
+        {
+          "ref": "us-tariffs-2026#u-2026-07-24"
+        },
+        {
+          "ref": "us-tariffs-2026#u-2026-11-25"
+        },
+        {
+          "ref": "india-us-trade-deal#u-2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "iran-war",
+      "story": "west-asia-oil",
+      "short": "Iran war and oil",
+      "kicker": "World · Mar – Dec",
+      "title": "War with Iran closes the Strait of Hormuz",
+      "big": "$118",
+      "bigLabel": "Brent crude's peak, about 30 Oct, up from about $73 on 1 Mar",
+      "why": "Israel and the US attacked Iran on 28 February (AP), starting a war that disrupted oil shipping. Higher oil prices feed into petrol, diesel, cooking gas and airfares, and weaken the rupee.",
+      "india": "India imports most of its crude oil, and almost all its LPG has passed through Hormuz. The government says it absorbed ₹43 of a needed ₹50-a-litre diesel increase.",
+      "chart": {
+        "alt": "Brent crude price through 2026, from about 73 dollars in March to about 118 in late October and about 91 in late December",
+        "caption": "Brent crude, US$ a barrel. Points as reported on the West Asia timeline (some approximate). 29 Dec: $91.21 (Reuters).",
+        "unit": "$",
+        "min": 60,
+        "max": 125,
+        "grid": [
+          80,
+          100,
+          120
+        ],
+        "points": [
+          [
+            "2026-03-01",
+            73
+          ],
+          [
+            "2026-03-17",
+            100
+          ],
+          [
+            "2026-04-24",
+            102.4
+          ],
+          [
+            "2026-06-15",
+            84
+          ],
+          [
+            "2026-08-21",
+            90
+          ],
+          [
+            "2026-09-03",
+            100
+          ],
+          [
+            "2026-09-14",
+            107
+          ],
+          [
+            "2026-10-30",
+            118
+          ],
+          [
+            "2026-11-02",
+            104.77
+          ],
+          [
+            "2026-11-12",
+            95.82
+          ],
+          [
+            "2026-12-11",
+            84.77
+          ],
+          [
+            "2026-12-28",
+            91.21
+          ]
+        ]
+      },
+      "moments": [
+        {
+          "ref": "west-asia-oil#u-2026-03-01"
+        },
+        {
+          "ref": "west-asia-oil#u-2026-03-17"
+        },
+        {
+          "ref": "west-asia-oil#u-2026-10-30"
+        },
+        {
+          "ref": "west-asia-oil#u-2026-12-05-2",
+          "t": "Indian-flagged tanker Desh Viraat hit by a projectile off Fujairah"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "story": "delimitation-lok-sabha-bills",
+      "short": "India: more seats",
+      "kicker": "India · Apr – Dec",
+      "title": "India redraws Parliament: more seats and one in three for women",
+      "big": "50%",
+      "bigLabel": "Rise in every state's Lok Sabha seats under the bill the Cabinet approved on 27 Nov",
+      "why": "Delimitation decides how many MPs and MLAs each state gets. Since 1976 each state's share of Lok Sabha seats has been frozen on 1971 population figures.",
+      "india": "Your state will get more MPs and MLAs, and constituency boundaries will be redrawn. One in three seats will be reserved for women. Nothing changes for voters until a delimitation commission redraws the map.",
+      "moments": [
+        {
+          "ref": "delimitation-lok-sabha-bills#u-2026-04-17"
+        },
+        {
+          "ref": "delimitation-lok-sabha-bills#u-2026-12-01-2"
+        },
+        {
+          "ref": "delimitation-lok-sabha-bills#u-2026-12-03-3"
+        },
+        {
+          "ref": "delimitation-lok-sabha-bills#u-2026-12-12-2"
+        }
+      ],
+      "dark": true
+    },
+    {
+      "id": "ai",
+      "story": "ai-model-tracker",
+      "short": "The AI race",
+      "kicker": "AI · Feb – Dec",
+      "title": "The AI race: new models every few weeks, and AI labs go public",
+      "big": "$83",
+      "bigLabel": "Anthropic's IPO price; its shares started trading on Nasdaq on 19 Nov",
+      "why": "Each release changes which AI tools are best and cheapest for writing, coding, search and work. Late in the year, four US states sued nine AI companies to pause 'high-risk' models.",
+      "moments": [
+        {
+          "ref": "ai-model-tracker#u-2026-04-23"
+        },
+        {
+          "ref": "ai-model-tracker#u-2026-06-09"
+        },
+        {
+          "ref": "ai-model-tracker#u-2026-09-30"
+        },
+        {
+          "ref": "anthropic-2026#u-2026-11-19"
+        },
+        {
+          "ref": "openai-2026#u-2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "ebola",
+      "story": "ebola-outbreak-2026",
+      "short": "Ebola in Congo",
+      "kicker": "World · May – Dec",
+      "title": "Ebola in Congo becomes a global health emergency",
+      "big": "14,001",
+      "bigLabel": "Confirmed cases in Congo by 27 Dec, with 7,066 deaths (health ministry, via AP). Counts may change.",
+      "why": "This strain has no approved vaccine or treatment. Fighting in eastern Congo is hampering health workers, and travellers have carried the virus to other countries.",
+      "india": "The risk to people in India is low. India screens arrivals from Congo, Uganda and South Sudan and advises against non-essential travel there.",
+      "moments": [
+        {
+          "ref": "ebola-outbreak-2026#u-2026-05-17"
+        },
+        {
+          "ref": "ebola-outbreak-2026#u-2026-10-20"
+        },
+        {
+          "ref": "ebola-outbreak-2026#u-2026-11-30"
+        },
+        {
+          "ref": "ebola-outbreak-2026#u-2026-12-27"
+        }
+      ],
+      "dark": true
+    }
+  ],
+  "markets": {
+    "title": "A war, an oil shock and a chip-maker's crisis",
+    "pendingNote": "Full-year figures for the S&P 500, Nifty, Sensex, the rupee, gold and Brent are added after the 31 Dec closes. Information only, not investment advice.",
+    "tilesNote": "Full-year change. Information only, not investment advice.",
+    "tiles": [],
+    "moments": [
+      {
+        "ref": "west-asia-oil#u-2026-03-17",
+        "t": "Brent crosses $100 as the Strait of Hormuz closes"
+      },
+      {
+        "ref": "nvidia-huang-investigation#u-2026-11-23-2",
+        "when": "12–23 Nov",
+        "t": "Jensen Huang resigns as Nvidia's CEO; the board reinstates him 11 days later"
+      },
+      {
+        "ref": "anthropic-2026#u-2026-11-19"
+      },
+      {
+        "ref": "rbi-rate-cycle#u-2026-12-04"
+      },
+      {
+        "ref": "rupee-slide-2026#u-2026-12-21"
+      }
+    ]
+  },
+  "sports": [],
+  "cards": [
+    {
+      "story": "nepal-glacier-flood-2026",
+      "kicker": "World · Aug – Dec",
+      "title": "Nepal's glacier flood",
+      "big": "5,366",
+      "line": "Official toll after the missing were declared dead on 3 Dec (AFP). India pledged about $1.6 billion for recovery."
+    },
+    {
+      "story": "israel-coalition-talks-2026",
+      "kicker": "World · Oct – Dec",
+      "title": "Netanyahu leaves office as Eisenkot forms a government",
+      "big": "58–50",
+      "line": "Knesset vote approving the new government on 10 Dec."
+    },
+    {
+      "story": "hasina-return-bangladesh-2026",
+      "kicker": "World · Feb – Dec",
+      "title": "Sheikh Hasina tries to go home",
+      "line": "Turned back at the border on 28 Dec; she says she will try again next month."
+    },
+    {
+      "story": "el-nino-2026",
+      "kicker": "World · Jun – Dec",
+      "title": "The strongest El Niño on record",
+      "line": "The UN weather agency's verdict on 3 Dec. India's 2026 monsoon ended 12.6% below normal, its weakest since 2015."
+    },
+    {
+      "story": "us-midterms-2026",
+      "kicker": "World · Nov – Dec",
+      "title": "US midterms and a new Congress",
+      "line": "The new Congress sits from 3 Jan 2027."
+    },
+    {
+      "story": "rbi-rate-cycle",
+      "kicker": "India · Feb – Dec",
+      "title": "RBI turns from cuts to hikes",
+      "big": "6.00%",
+      "line": "Repo rate after the 4 Dec hike, with retail inflation above 6%."
+    }
+  ]
+}

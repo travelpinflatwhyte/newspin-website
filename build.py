@@ -331,6 +331,7 @@ N_STORIES = 0
 
 
 YEAR_LINKS = []  # published year pages, linked from the footer (set in main)
+YEAR_BANNER = None  # (year, title) for the home-page banner: a published year page, shown until 15 Jan of the next year
 
 
 def page(site, *, title, desc, path, body, story_slug=None, og_image="/og/home.png", jsonld=None, nav="home", noindex=False, og_alt="Newspin", published=None, modified=None):
@@ -898,8 +899,11 @@ def build_home(site, stories, order, axis):
                   f'<span class="note">No news in {QUIET_DAYS} days; they come back up when something happens.</span></p>') if quiet else ""
     moving_note = "News in the last 48 hours" if all_moved else "The most active stories right now"
 
+    yb = (f'<a class="yr-banner" href="/{YEAR_BANNER[0]}/"><span class="yb-k">{YEAR_BANNER[0]} in review</span>'
+          f'<span class="yb-t">{e(YEAR_BANNER[1])}</span><span class="yb-go" aria-hidden="true">→</span></a>') if YEAR_BANNER else ""
     body = f"""
 <div class="wrap">
+{yb}
 {top_html}
   <div class="home-grid">
     <section class="moving-sec" aria-labelledby="moving-h">
@@ -1798,6 +1802,8 @@ def main():
     N_STORIES = len(order)
     years = load_years()
     YEAR_LINKS[:] = sorted((y for y, yr in years.items() if yr.get("published")), reverse=True)
+    global YEAR_BANNER
+    YEAR_BANNER = next(((y, years[y]["title"]) for y in YEAR_LINKS if today <= dt.date(int(y) + 1, 1, 15)), None)
     idx = []
     for slug in order:
         st = stories[slug]

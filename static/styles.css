@@ -878,6 +878,11 @@ button.gl:focus-visible{outline:2px solid var(--pin);outline-offset:2px;border-r
 }
 
 /* ---------- year in review (/2026/) ---------- */
+.yr-banner{display:flex;align-items:center;gap:8px 16px;flex-wrap:wrap;margin:16px 0 0;padding:14px 20px;border-radius:14px;background:var(--pin-bg);color:var(--ink);text-decoration:none;border:1px solid transparent}
+.yr-banner:hover{border-color:var(--pin);color:var(--ink)}
+.yr-banner .yb-k{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#fff;background:var(--pin-ink);border-radius:999px;padding:4px 10px}
+.yr-banner .yb-t{font-family:var(--serif);font-size:20px;font-weight:600;flex:1 1 240px}
+.yr-banner .yb-go{font-size:20px;color:var(--pin-ink)}
 .yr{--yr-w:1240px}
 .yr-wrap{max-width:var(--yr-w);margin:0 auto;padding:56px 24px 0}
 .yr-hero{padding-top:72px}

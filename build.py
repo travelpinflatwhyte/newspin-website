@@ -330,6 +330,9 @@ def track_label(s):
 N_STORIES = 0
 
 
+YEAR_LINKS = []  # published year pages, linked from the footer (set in main)
+
+
 def page(site, *, title, desc, path, body, story_slug=None, og_image="/og/home.png", jsonld=None, nav="home", noindex=False, og_alt="Newspin", published=None, modified=None):
     url = site["domain"].rstrip("/") + path
     ld = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>' if jsonld else ""
@@ -392,7 +395,7 @@ def page(site, *, title, desc, path, body, story_slug=None, og_image="/og/home.p
 <footer class="site-footer"><div class="wrap">
   <span>© {dt.date.today().year} Newspin · {e(site['tagline'])}</span>
   <nav class="foot-secs" aria-label="Sections">{''.join(f'<a href="/{v[0]}/"{cur("sec-" + v[0])}>{e(k)}</a>' for k, v in SECTIONS.items())}</nav>
-  <nav aria-label="Footer"><a href="/week/">This week</a><a href="/about/">How it works</a><a href="/about/#corrections">Corrections</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms &amp; disclaimer</a></nav>
+  <nav aria-label="Footer"><a href="/week/">This week</a>{''.join(f'<a href="/{y}/"{cur("year")}>{y} in review</a>' for y in YEAR_LINKS)}<a href="/about/">How it works</a><a href="/about/#corrections">Corrections</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms &amp; disclaimer</a></nav>
   <p class="foot-note">Newspin summarises reporting from the sources linked on each timeline. It is general information, not financial, legal or medical advice.</p>
   <button type="button" class="theme-btn" id="theme-btn" aria-label="Switch to dark mode"><svg class="i-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg><svg class="i-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg></button>
 </div></footer>
@@ -1493,6 +1496,181 @@ def build_og(site, stories, order, axis):
         card(out / f"{slug}.png", s["category"] + " · " + s["status"], s["big"], s["title"], s)
 
 
+# ---------- the year in review ----------
+# data/year/<year>.json drives /<year>/. Lead sections and cards point at events on existing timelines
+# ("slug#u-date" refs), so every moment stays sourced where it already is; market and sports cards carry
+# their own sources. Items marked "pending": true (e.g. year-end figures before the last close) are skipped.
+MAP_W, MAP_LON0, MAP_LON1, MAP_LAT0, MAP_LAT1 = 1200, -170, 190, 78, -58
+
+
+def map_xy(lon, lat):
+    lon = lon + 360 if lon < MAP_LON0 else lon
+    return ((lon - MAP_LON0) / (MAP_LON1 - MAP_LON0) * 100, (MAP_LAT0 - lat) / (MAP_LAT0 - MAP_LAT1) * 100)
+
+
+def load_years():
+    out = {}
+    for p in sorted((DATA / "year").glob("*.json")) if (DATA / "year").exists() else []:
+        out[p.stem] = json.loads(p.read_text())
+    return out
+
+
+def year_ref(stories, ref):
+    """'slug#aid' -> (story, event). Raises with a clear message if it doesn't exist (check.py reports it first)."""
+    slug, _, aid = ref.partition("#")
+    s = stories[slug]
+    for ev in s["events"]:
+        if ev["aid"] == aid:
+            return s, ev
+    raise KeyError(f"year page: no event {ref}")
+
+
+def src_links(sources):
+    return " · ".join(f'<a href="{e(x["url"])}" rel="noopener">{e(x["name"])}</a>' for x in sources)
+
+
+def yr_chart(ch, year):
+    """A small line chart from sourced points: [["2026-03-01", 73], ...]."""
+    W, H = 600, 180
+    vals = [v for _, v in ch["points"]]
+    lo, hi = ch.get("min", min(vals) * 0.9), ch.get("max", max(vals) * 1.06)
+    y0 = dt.date(year, 1, 1)
+    X = lambda ds: (d(ds) - y0).days / 364 * W
+    Y = lambda v: (hi - v) / (hi - lo) * H
+    pts = " ".join(f"{X(ds):.0f},{Y(v):.0f}" for ds, v in ch["points"])
+    grid = "".join(f'<line x1="0" y1="{Y(g):.0f}" x2="{W}" y2="{Y(g):.0f}"/>' for g in ch.get("grid", []))
+    glab = "".join(f'<text x="0" y="{Y(g) - 5:.0f}">{e(ch.get("unit", ""))}{g}</text>' for g in ch.get("grid", []))
+    months = "".join(f'<text x="{X(f"{year}-{m:02d}-01"):.0f}" y="{H + 30}">{dt.date(year, m, 1).strftime("%b")}</text>' for m in (1, 3, 5, 7, 9, 11))
+    peak = max(ch["points"], key=lambda p: p[1])
+    last = ch["points"][-1]
+    return (f'<figure class="yr-chart"><svg viewBox="0 0 {W} {H + 40}" role="img" aria-label="{e(ch["alt"])}">'
+            f'<g class="g">{grid}</g><g class="t">{glab}{months}</g>'
+            f'<polyline points="{pts}" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>'
+            f'<circle class="pk" cx="{X(peak[0]):.0f}" cy="{Y(peak[1]):.0f}" r="6"/><circle class="ls" cx="{X(last[0]):.0f}" cy="{Y(last[1]):.0f}" r="6"/></svg>'
+            f'<figcaption>{e(ch["caption"])}</figcaption></figure>')
+
+
+SPORT_ICONS = {
+    "cricket": '<svg viewBox="0 0 56 56" aria-hidden="true" fill="currentColor" stroke="none"><rect x="24" y="4" width="8" height="34" rx="3" transform="rotate(32 28 28)"/><rect x="25.5" y="34" width="5" height="16" rx="2" transform="rotate(32 28 28)"/><circle cx="44" cy="44" r="6"/></svg>',
+    "football": '<svg viewBox="0 0 56 56" aria-hidden="true" fill="none" stroke-width="2.5"><circle cx="28" cy="28" r="24"/><path d="M28 16l9 6.5-3.4 10.5H22.4L19 22.5z" fill="currentColor"/><path d="M28 16V5M37 22.5l10-3.5M33.6 33l6.5 9M22.4 33l-6.5 9M19 22.5l-10-3.5"/></svg>',
+    "ski": '<svg viewBox="0 0 56 56" aria-hidden="true" fill="none" stroke-width="2.5" stroke-linecap="round"><path d="M6 44l44-14M10 50l40-10M14 8l12 30M38 6l-4 30"/></svg>',
+    "run": '<svg viewBox="0 0 56 56" aria-hidden="true" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="34" cy="9" r="4" fill="currentColor"/><path d="M32 16l-8 14 9 6-3 14M24 30l-10 4M30 21l10 7 7-3"/></svg>',
+    "medal": '<svg viewBox="0 0 56 56" aria-hidden="true" fill="none" stroke-width="2.5" stroke-linejoin="round"><path d="M18 4l10 18 10-18"/><circle cx="28" cy="36" r="14"/><path d="M28 29l2 5h5l-4 3 2 5-5-3-5 3 2-5-4-3h5z" fill="currentColor"/></svg>',
+}
+
+
+def build_year(site, stories, yr, today):
+    year = int(yr["year"])
+    live = lambda xs: [x for x in xs if not x.get("pending")]
+    # opening map
+    pins = []
+    for p in yr.get("pins", []):
+        x, y = map_xy(p["lon"], p["lat"])
+        side = " flip" if p.get("flip") else ""
+        pins.append(f'<a class="yr-pin{side}{" in" if p.get("india") else ""}" href="{e(p["href"])}" style="left:{x:.1f}%;top:{y:.1f}%">'
+                    f'<span class="dot" aria-hidden="true"></span><span class="lbl">{e(p["label"])}</span></a>')
+    # year at a glance: one row per lead section, a dot per moment
+    y0, y1 = dt.date(year, 1, 1), dt.date(year, 12, 31)
+    pos = lambda ds: max(0, min(100, (d(ds) - y0).days / (y1 - y0).days * 100))
+    rows = []
+    for i, sec in enumerate(yr["sections"]):
+        evs = [year_ref(stories, m["ref"])[1] for m in sec["moments"]]
+        first, lastd = min(ev["date"] for ev in evs), max(ev["date"] for ev in evs)
+        dots = "".join(f'<span class="d" style="left:{pos(ev["date"]):.1f}%" title="{e(nice_date(ev["date"]))}"></span>' for ev in evs)
+        rows.append(f'<li class="c{i % 4}"><a href="#{e(sec["id"])}">{e(sec["short"])}</a><span class="tr"><span class="sp" style="left:{pos(first):.1f}%;width:{pos(lastd) - pos(first):.1f}%"></span>{dots}</span></li>')
+    months = "".join(f"<span>{dt.date(year, m, 1).strftime('%b')}</span>" for m in range(1, 13))
+    # year in numbers
+    nums = "".join(f'<div class="yr-num"><span class="k">{e(n["label"])}</span><span class="v">{e(n["value"])}</span><span class="n">{e(n["note"])}'
+                   + (f' · {src_links(n["sources"])}' if n.get("sources") else "") + "</span></div>" for n in live(yr.get("numbers", [])))
+    # lead sections
+    secs = []
+    for i, sec in enumerate(yr["sections"]):
+        s = stories[sec["story"]]
+        lis = []
+        for m in sec["moments"]:
+            ms, ev = year_ref(stories, m["ref"])
+            lis.append(f'<li><a href="/stories/{e(ms["slug"])}/#{e(ev["aid"])}"><span class="w">{e(d(ev["date"]).strftime("%-d %b"))}</span>'
+                       f'<span class="t">{e(m.get("t") or ev["title"])}</span></a></li>')
+        india = f'<div class="yr-india"><span class="tag">India</span><p>{e(sec["india"])}</p></div>' if sec.get("india") else ""
+        chart = yr_chart(sec["chart"], year) if sec.get("chart") else ""
+        now = sec.get("now") or s["status"]
+        secs.append(f"""<section class="yr-sec {'dark' if sec.get('dark') else 'light'} {cat_class(s['category'])}" id="{e(sec['id'])}" aria-labelledby="{e(sec['id'])}-h">
+  <div class="yr-sec-in">
+    <div class="yr-sec-a">
+      <p class="yr-kick">{i + 1:02d} · {e(sec['kicker'])}</p>
+      <h2 id="{e(sec['id'])}-h">{e(sec['title'])}</h2>
+      <div class="yr-big"><span class="v">{e(sec['big'])}</span><span class="l">{e(sec['bigLabel'])}</span></div>
+      <h3 class="yr-h3">What happened</h3>
+      <ol class="yr-moments">{''.join(lis)}</ol>
+    </div>
+    <div class="yr-sec-b">
+      {chart}
+      <div class="yr-pair"><div><h3 class="yr-h3">Why it mattered</h3><p>{e(sec['why'])}</p></div><div><h3 class="yr-h3">Where it stands now</h3><p>{e(now)}</p></div></div>
+      {india}
+      <a class="yr-more" href="/stories/{e(s['slug'])}/">Read the full timeline →</a>
+    </div>
+  </div>
+</section>""")
+    # markets
+    mk = yr.get("markets")
+    mk_html = ""
+    if mk:
+        tiles = "".join(f'<div class="t"><span class="k">{e(x["label"])}</span><span class="v">{e(x["value"])}</span><span class="n">{src_links(x["sources"])}</span></div>' for x in live(mk.get("tiles", [])))
+        cards = []
+        for c in live(mk.get("moments", [])):
+            if c.get("ref"):
+                ms, ev = year_ref(stories, c["ref"])
+                cards.append(f'<a class="c" href="/stories/{e(ms["slug"])}/#{e(ev["aid"])}"><span class="w">{e(c.get("when") or nice_date(ev["date"]))}</span><span class="h">{e(c.get("t") or ev["title"])}</span><span class="s">{e(ms["short"])} timeline →</span></a>')
+            else:
+                cards.append(f'<div class="c"><span class="w">{e(c["when"])}</span><span class="h">{e(c["t"])}</span><span class="s">{src_links(c["sources"])}</span></div>')
+        tiles_sec = (f'<div class="yr-mk-tiles">{tiles}</div><p class="yr-fine">{e(mk["tilesNote"])}</p>') if tiles else f'<p class="yr-fine">{e(mk.get("pendingNote", ""))}</p>'
+        mk_html = f"""<section class="yr-mk" id="markets" aria-labelledby="mk-h"><div class="yr-mk-in">
+  <p class="yr-kick">Markets · the year in money</p><h2 id="mk-h">{e(mk['title'])}</h2>
+  {tiles_sec}
+  <h3 class="yr-h3">The moments that moved markets</h3><div class="yr-mk-cards">{''.join(cards)}</div>
+</div></section>"""
+    # sports
+    sp = live(yr.get("sports", []))
+    sp_html = ""
+    if sp:
+        cards = "".join(f'<article class="yr-sp{" feat" if c.get("feature") else ""}">{SPORT_ICONS.get(c.get("icon"), "")}'
+                        f'<div><p class="k">{e(c["kicker"])}</p><h3>{e(c["title"])}</h3><p class="l">{e(c["line"])}</p><p class="s">{src_links(c["sources"])}</p></div></article>' for c in sp)
+        sp_html = f'<section class="yr-wrap" id="sport" aria-labelledby="sp-h"><p class="yr-kick">Sport</p><h2 class="yr-h2" id="sp-h">The year in sport</h2><div class="yr-sp-grid">{cards}</div></section>'
+    # more of the year
+    more = []
+    for c in yr.get("cards", []):
+        s = stories[c["story"]]
+        more.append(f'<a class="yr-card {cat_class(s["category"])}" href="/stories/{e(s["slug"])}/"><span class="k">{e(c["kicker"])}</span>'
+                    f'<span class="h">{e(c["title"])}</span>' + (f'<span class="v">{e(c["big"])}</span>' if c.get("big") else "")
+                    + f'<span class="l">{e(c["line"])}</span></a>')
+    more_html = f'<section class="yr-wrap" aria-labelledby="more-h"><h2 class="yr-h2" id="more-h">More of the year</h2><div class="yr-cards">{"".join(more)}</div></section>' if more else ""
+    dom = site["domain"].rstrip("/")
+    body = f"""<div class="yr">
+<section class="yr-wrap yr-hero" id="top">
+  <p class="yr-eyebrow">The year in review · 1 Jan – 31 Dec {year}</p>
+  <h1>{e(yr['title'])}</h1>
+  <p class="yr-dek">{e(yr['dek'])}</p>
+  <div class="hero-actions"><a class="btn btn-dark" href="#{e(yr['sections'][0]['id'])}">Start reading</a><button type="button" class="btn btn-light" data-share="{dom}/{year}/" data-share-text="{e(yr['title'])}">{ICON_SHARE}Share</button></div>
+</section>
+<section class="yr-wrap" aria-label="Where the year's stories happened">
+  <div class="yr-map"><img src="/world-dots.svg" alt="" width="1200" height="453">{''.join(pins)}</div>
+  <p class="yr-fine">{e(yr['howChosen'])}</p>
+</section>
+<section class="yr-wrap" aria-labelledby="gl-h"><h2 class="yr-h2" id="gl-h">The year at a glance</h2>
+  <div class="yr-glance"><div class="in"><div class="mo"><span></span>{months}</div><ol>{''.join(rows)}</ol>
+  <p class="yr-fine">Each dot is a turning point; tap a story to jump to it.</p></div></div>
+</section>
+{('<section class="yr-wrap" aria-labelledby="num-h"><h2 class="yr-h2" id="num-h">The year in numbers</h2><div class="yr-nums">' + nums + '</div></section>') if nums else ''}
+{''.join(secs)}
+{mk_html}
+{sp_html}
+{more_html}
+<p class="yr-wrap yr-fine yr-end">Every moment on this page links to a sourced timeline or to its news sources. Figures may be revised; see <a href="/about/#corrections">corrections</a>.</p>
+</div>"""
+    return page(site, title=f"{year} in review: {yr['title']} | Newspin", desc=yr["dek"], path=f"/{year}/", body=body, nav="year",
+                noindex=not yr.get("published"))
+
+
 # ---------- the week in review ----------
 def week_items(stories, order, start, end):
     """Events added between start and end (inclusive), grouped by story, most active story first.
@@ -1618,6 +1796,8 @@ def main():
     (DIST / "favicon.svg").write_text(FAVICON)
     global N_STORIES
     N_STORIES = len(order)
+    years = load_years()
+    YEAR_LINKS[:] = sorted((y for y, yr in years.items() if yr.get("published")), reverse=True)
     idx = []
     for slug in order:
         st = stories[slug]
@@ -1635,13 +1815,16 @@ def main():
     (DIST / "week").mkdir()
     (DIST / "week" / "index.html").write_text(build_week(site, stories, order, today))
     (DIST / "week" / "feed.xml").write_text(build_week_feed(site, stories, order, today))
+    for y, yr in years.items():
+        (DIST / y).mkdir()
+        (DIST / y / "index.html").write_text(build_year(site, stories, yr, today))
     for g in HOME_GROUPS:
         (DIST / SECTIONS[g][0]).mkdir()
         (DIST / SECTIONS[g][0] / "index.html").write_text(build_section(site, stories, order, axis, g))
     (DIST / "404.html").write_text(build_404(site))
     dom = site["domain"].rstrip("/")
     newest = max(stories[x]["updated"] for x in order)
-    urls = [("/", newest), ("/week/", newest)] + [(f"/{SECTIONS[g][0]}/", max([stories[x]["updated"] for x in order if home_group(stories[x]) == g] or [newest])) for g in HOME_GROUPS] + [(f"/stories/{s}/", stories[s]["updated"]) for s in order] + [("/about/", site["today"]), ("/privacy/", site["today"]), ("/terms/", site["today"])]
+    urls = [("/", newest), ("/week/", newest)] + [(f"/{y}/", newest) for y, yr in years.items() if yr.get("published")] + [(f"/{SECTIONS[g][0]}/", max([stories[x]["updated"] for x in order if home_group(stories[x]) == g] or [newest])) for g in HOME_GROUPS] + [(f"/stories/{s}/", stories[s]["updated"]) for s in order] + [("/about/", site["today"]), ("/privacy/", site["today"]), ("/terms/", site["today"])]
     sm = "".join(f"<url><loc>{dom}{u}</loc><lastmod>{m}</lastmod></url>" for u, m in urls)
     (DIST / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>\n')
     (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {dom}/sitemap.xml\n")

@@ -1,0 +1,510 @@
+{
+  "year": 2026,
+  "published": true,
+  "title": "2026: the stories that shaped the year",
+  "dek": "The world's biggest stories of the year, and what each one meant for India. Every moment is sourced and links to its full timeline.",
+  "howChosen": "How we chose: stories that reached many countries or millions of people, still mattered in December, and can be fully sourced. Sections are in date order, not ranked.",
+  "pins": [
+    {
+      "label": "Caracas",
+      "lon": -66.9,
+      "lat": 10.5,
+      "href": "#venezuela"
+    },
+    {
+      "label": "Havana",
+      "lon": -82.4,
+      "lat": 23.1,
+      "href": "#cuba",
+      "flip": true
+    },
+    {
+      "label": "Kyiv",
+      "lon": 30.5,
+      "lat": 50.4,
+      "href": "#ukraine",
+      "flip": true
+    },
+    {
+      "label": "Strait of Hormuz",
+      "lon": 56.3,
+      "lat": 26.5,
+      "href": "#iran-war",
+      "flip": true
+    },
+    {
+      "label": "Eastern Congo",
+      "lon": 29.2,
+      "lat": -1.7,
+      "href": "#ebola"
+    },
+    {
+      "label": "India",
+      "lon": 77.2,
+      "lat": 28.6,
+      "href": "#india",
+      "india": true
+    }
+  ],
+  "numbers": [
+    {
+      "label": "Brent crude, high of the year",
+      "value": "≈ $118",
+      "note": "about 30 Oct · West Asia timeline"
+    },
+    {
+      "label": "Ebola cases in Congo",
+      "value": "14,001",
+      "note": "confirmed by 27 Dec (AP) · counts may change"
+    },
+    {
+      "label": "Nepal flood toll",
+      "value": "5,366",
+      "note": "official toll, 3 Dec (AFP); AP gives 4,027"
+    },
+    {
+      "label": "RBI repo rate",
+      "value": "6.00%",
+      "note": "after the 4 Dec hike"
+    },
+    {
+      "label": "S&P 500, full year",
+      "value": "",
+      "note": "after the 31 Dec close",
+      "pending": true
+    },
+    {
+      "label": "Nifty 50, full year",
+      "value": "",
+      "note": "after the 31 Dec close",
+      "pending": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "venezuela",
+      "story": "venezuela-2026",
+      "short": "Venezuela",
+      "kicker": "World · Jan – Dec",
+      "title": "US forces seize Maduro, and Venezuela starts over",
+      "big": "6,509",
+      "bigLabel": "Deaths in the 24 June twin earthquakes, in the government's 24 Aug update",
+      "why": "The US–Venezuela oil deal covers about 65 billion barrels, so who controls Venezuela's oil affects world supply and prices. Maduro's capture also led to the US squeeze on Cuba.",
+      "india": "Reliance and state-run ONGC Videsh signed on 16 Dec to develop a Venezuelan oil block with Spain's Repsol; Venezuela put the deal's value at $7.5 billion.",
+      "moments": [
+        {
+          "ref": "venezuela-2026#u-2026-01-03"
+        },
+        {
+          "ref": "venezuela-2026#u-2026-01-05"
+        },
+        {
+          "ref": "venezuela-2026#u-2026-06-24"
+        },
+        {
+          "ref": "venezuela-2026#u-2026-08-28"
+        },
+        {
+          "ref": "venezuela-2026#u-2026-12-14"
+        }
+      ],
+      "dark": true
+    },
+    {
+      "id": "ukraine",
+      "story": "ukraine-peace-talks-2026",
+      "short": "Russia–Ukraine",
+      "kicker": "World · Jan – Dec",
+      "title": "Russia and Ukraine: talks, a bridge strike and a Christmas truce",
+      "big": "2,004",
+      "bigLabel": "Prisoners of war freed in the first two stages of the Belarus swap, 15–16 Dec, per Russia's defence ministry",
+      "why": "It is Europe's largest war since 1945. Its course affects energy and food prices, sanctions on Russia and European security.",
+      "india": "The war affects global oil and grain prices, and US sanctions policy on Russian oil, which India buys in large amounts.",
+      "moments": [
+        {
+          "ref": "ukraine-peace-talks-2026#u-2026-01-24"
+        },
+        {
+          "ref": "ukraine-peace-talks-2026#u-2026-11-17"
+        },
+        {
+          "ref": "ukraine-peace-talks-2026#u-2026-12-15"
+        },
+        {
+          "ref": "ukraine-peace-talks-2026#u-2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": "cuba",
+      "story": "cuba-crisis-2026",
+      "short": "US and Cuba",
+      "kicker": "World · Jan – Dec",
+      "title": "The US squeezes Cuba, then strikes Havana",
+      "big": "−12%",
+      "bigLabel": "Cuba's GDP in 2026, according to its economy minister (18 Dec)",
+      "why": "About 11 million people live in Cuba, and the UN says the shortages are costing lives. US military action against Cuba affects migration, oil markets and US relations with Russia and China.",
+      "moments": [
+        {
+          "ref": "cuba-crisis-2026#u-2026-01-30"
+        },
+        {
+          "ref": "cuba-crisis-2026#u-2026-03-16"
+        },
+        {
+          "ref": "cuba-crisis-2026#u-2026-12-28"
+        },
+        {
+          "ref": "cuba-crisis-2026#u-2026-12-29"
+        }
+      ],
+      "dark": true,
+      "india": "Few Indians are directly affected: on 22 Dec, before the strike, India's foreign ministry said only 'a handful' of Indian nationals were in Cuba and that it was following events."
+    },
+    {
+      "id": "tariffs",
+      "story": "us-tariffs-2026",
+      "short": "US tariffs",
+      "kicker": "Trade · Feb – Dec",
+      "title": "US tariffs: struck down in court, then rebuilt",
+      "big": "17%",
+      "bigLabel": "US tariff on eligible Indian goods once the interim deal takes effect, per an Indian government briefing (14 Dec)",
+      "why": "Tariffs are taxes paid by US importers on foreign goods. Higher rates make exports dearer in the US and can raise prices for US shoppers.",
+      "india": "India and the US concluded talks on an interim trade deal at the G20 on 14 Dec. India says only about 30% of its exports to the US would face the 17% rate; the text is still to be signed.",
+      "moments": [
+        {
+          "ref": "us-tariffs-2026#u-2026-02-20"
+        },
+        {
+          "ref": "us-tariffs-2026#u-2026-07-24"
+        },
+        {
+          "ref": "us-tariffs-2026#u-2026-11-25"
+        },
+        {
+          "ref": "india-us-trade-deal#u-2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "iran-war",
+      "story": "west-asia-oil",
+      "short": "Iran war and oil",
+      "kicker": "World · Mar – Dec",
+      "title": "War with Iran closes the Strait of Hormuz",
+      "big": "$118",
+      "bigLabel": "Brent crude's peak, about 30 Oct, up from about $73 on 1 Mar",
+      "why": "Israel and the US attacked Iran on 28 February (AP), starting a war that disrupted oil shipping. Higher oil prices feed into petrol, diesel, cooking gas and airfares, and weaken the rupee.",
+      "india": "India imports most of its crude oil, and almost all its LPG has passed through Hormuz. The government says it absorbed ₹43 of a needed ₹50-a-litre diesel increase.",
+      "chart": {
+        "alt": "Brent crude price through 2026, from about 73 dollars in March to about 118 in late October and about 91 in late December",
+        "caption": "Brent crude, US$ a barrel. Points as reported on the West Asia timeline (some approximate). 29 Dec: $91.21 (Reuters).",
+        "unit": "$",
+        "min": 60,
+        "max": 125,
+        "grid": [
+          80,
+          100,
+          120
+        ],
+        "points": [
+          [
+            "2026-03-01",
+            73
+          ],
+          [
+            "2026-03-17",
+            100
+          ],
+          [
+            "2026-04-24",
+            102.4
+          ],
+          [
+            "2026-06-15",
+            84
+          ],
+          [
+            "2026-08-21",
+            90
+          ],
+          [
+            "2026-09-03",
+            100
+          ],
+          [
+            "2026-09-14",
+            107
+          ],
+          [
+            "2026-10-30",
+            118
+          ],
+          [
+            "2026-11-02",
+            104.77
+          ],
+          [
+            "2026-11-12",
+            95.82
+          ],
+          [
+            "2026-12-11",
+            84.77
+          ],
+          [
+            "2026-12-28",
+            91.21
+          ]
+        ]
+      },
+      "moments": [
+        {
+          "ref": "west-asia-oil#u-2026-03-01"
+        },
+        {
+          "ref": "west-asia-oil#u-2026-03-17"
+        },
+        {
+          "ref": "west-asia-oil#u-2026-10-30"
+        },
+        {
+          "ref": "west-asia-oil#u-2026-12-05-2",
+          "t": "Indian-flagged tanker Desh Viraat hit by a projectile off Fujairah"
+        }
+      ],
+      "dark": true
+    },
+    {
+      "id": "ai",
+      "story": "ai-model-tracker",
+      "short": "The AI race",
+      "kicker": "AI · Feb – Dec",
+      "title": "The AI race: new models every few weeks, and AI labs go public",
+      "big": "$83",
+      "bigLabel": "Anthropic's IPO price; its shares started trading on Nasdaq on 19 Nov",
+      "why": "Each release changes which AI tools are best and cheapest for writing, coding, search and work. Late in the year, four US states sued nine AI companies to pause 'high-risk' models.",
+      "moments": [
+        {
+          "ref": "ai-model-tracker#u-2026-04-23"
+        },
+        {
+          "ref": "ai-model-tracker#u-2026-06-09"
+        },
+        {
+          "ref": "ai-model-tracker#u-2026-09-30"
+        },
+        {
+          "ref": "anthropic-2026#u-2026-11-19"
+        },
+        {
+          "ref": "openai-2026#u-2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "story": "india-politics-2026",
+      "short": "India's year",
+      "kicker": "India · May – Dec",
+      "title": "India's year: upsets in the states, a cancelled exam and a youth movement",
+      "big": "22.79 lakh",
+      "bigLabel": "Students registered for NEET-UG, which was cancelled after a paper leak and held again on 21 June",
+      "why": "New parties took power in Bengal, Tamil Nadu and Kerala. The NEET leak and the protests that followed brought down the education minister, and Parliament later approved more seats and a women's quota.",
+      "india": "If you live in Bengal, Tamil Nadu or Kerala, a new state government now runs your schools, hospitals and police. Under the delimitation law, your state will also get more MPs, and one seat in three will be reserved for women.",
+      "moments": [
+        {
+          "ref": "india-politics-2026#u-2026-05-04"
+        },
+        {
+          "ref": "india-politics-2026#u-2026-05-10"
+        },
+        {
+          "ref": "india-politics-2026#u-2026-05-15"
+        },
+        {
+          "ref": "india-politics-2026#u-2026-07-25"
+        },
+        {
+          "ref": "delimitation-lok-sabha-bills#u-2026-12-12-2"
+        }
+      ],
+      "dark": true
+    },
+    {
+      "id": "ebola",
+      "story": "ebola-outbreak-2026",
+      "short": "Ebola in Congo",
+      "kicker": "World · May – Dec",
+      "title": "Ebola in Congo becomes a global health emergency",
+      "big": "14,001",
+      "bigLabel": "Confirmed cases in Congo by 27 Dec, with 7,066 deaths (health ministry, via AP). Counts may change.",
+      "why": "This strain has no approved vaccine or treatment. Fighting in eastern Congo is hampering health workers, and travellers have carried the virus to other countries.",
+      "india": "The risk to people in India is low. India screens arrivals from Congo, Uganda and South Sudan and advises against non-essential travel there.",
+      "moments": [
+        {
+          "ref": "ebola-outbreak-2026#u-2026-05-17"
+        },
+        {
+          "ref": "ebola-outbreak-2026#u-2026-10-20"
+        },
+        {
+          "ref": "ebola-outbreak-2026#u-2026-11-30"
+        },
+        {
+          "ref": "ebola-outbreak-2026#u-2026-12-27"
+        }
+      ]
+    }
+  ],
+  "markets": {
+    "title": "A war, an oil shock and a chip-maker's crisis",
+    "pendingNote": "Full-year figures for the S&P 500, Nifty, Sensex, the rupee, gold and Brent are added after the 31 Dec closes. Information only, not investment advice.",
+    "tilesNote": "Full-year change. Information only, not investment advice.",
+    "tiles": [],
+    "moments": [
+      {
+        "ref": "west-asia-oil#u-2026-03-17",
+        "t": "Brent crosses $100 as the Strait of Hormuz closes"
+      },
+      {
+        "ref": "nvidia-huang-investigation#u-2026-11-23-2",
+        "when": "12–23 Nov",
+        "t": "Jensen Huang resigns as Nvidia's CEO; the board reinstates him 11 days later"
+      },
+      {
+        "ref": "anthropic-2026#u-2026-11-19"
+      },
+      {
+        "ref": "rbi-rate-cycle#u-2026-12-04"
+      },
+      {
+        "ref": "rupee-slide-2026#u-2026-12-21"
+      }
+    ]
+  },
+  "sports": [
+    {
+      "icon": "cricket",
+      "feature": true,
+      "kicker": "Cricket · 8 Mar · Ahmedabad",
+      "title": "India win the men's T20 World Cup, beating New Zealand by 96 runs",
+      "line": "India made 255 for 5 and bowled New Zealand out for 159. It is India's third T20 title, and the first time any team has defended the trophy.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/3/8/t20-world-cup-final-india-defeat-new-zealand-by-96-runs-for-third-title"
+        },
+        {
+          "name": "AP via KSAT",
+          "url": "https://www.ksat.com/sports/2026/03/08/india-wins-crickets-twenty20-world-cup-with-96-run-victory-over-new-zealand/"
+        }
+      ]
+    },
+    {
+      "icon": "football",
+      "kicker": "Football · 19 Jul · New Jersey",
+      "title": "Spain win the football World Cup",
+      "line": "Substitute Ferran Torres scored in the 106th minute to beat 10-man Argentina 1–0 after extra time. It is Spain's second title, after 2010.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/7/19/spain-battle-past-10-man-argentina-1-0-in-extra-time-to-win-2026-world-cup"
+        },
+        {
+          "name": "AP via Boston.com",
+          "url": "https://www.boston.com/sports/world-cup/2026/07/19/spain-wins-the-world-cup-by-beating-argentina-1-0-on-ferran-torres-goal-in-extra-time/"
+        }
+      ]
+    },
+    {
+      "icon": "run",
+      "kicker": "Athletics · 26 Apr · London",
+      "title": "First marathon under two hours in a race",
+      "line": "Kenya's Sabastian Sawe won the London Marathon in 1:59:30, 65 seconds inside the old world record. World Athletics says the record is subject to ratification.",
+      "sources": [
+        {
+          "name": "World Athletics",
+          "url": "https://worldathletics.org/news/report/sawe-two-hour-assefa-world-record-london-marathon"
+        },
+        {
+          "name": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/marathon-milestone-shattered-as-sawe-breaks-2-hour-barrier-by-30-seconds"
+        }
+      ]
+    },
+    {
+      "icon": "ski",
+      "kicker": "Winter Olympics · Feb · Milan–Cortina",
+      "title": "Norway top the Winter Olympics medal table",
+      "line": "Norway won 18 golds and 41 medals in all; the US was second with 12 golds.",
+      "sources": [
+        {
+          "name": "theScore",
+          "url": "https://thescore.com/wolym/news/3483894"
+        },
+        {
+          "name": "The Star (Xinhua table)",
+          "url": "https://www.thestar.com.my/news/world/2026/02/23/final-medal-table-at-milan-cortina-winter-olympics"
+        }
+      ]
+    },
+    {
+      "icon": "medal",
+      "kicker": "Commonwealth Games · Jul – Aug · Glasgow",
+      "title": "India finish fourth with 39 medals",
+      "line": "13 gold, 17 silver and 9 bronze. The next Games, in 2030, are in Ahmedabad.",
+      "sources": [
+        {
+          "name": "Tribune India",
+          "url": "https://www.tribuneindia.com/news/sports/cwg-2026-india-sign-off-fourth-with-39-medals-jaismine-lamboria-to-lead-tricolour-before-ahmedabad-2030-handover/"
+        },
+        {
+          "name": "ThePrint",
+          "url": "https://theprint.in/sport/india-finish-fourth-on-medals-table-as-australia-top-chart-yet-again/3003744/"
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "story": "nepal-glacier-flood-2026",
+      "kicker": "World · Aug – Dec",
+      "title": "Nepal's glacier flood",
+      "big": "5,366",
+      "line": "Official toll after the missing were declared dead on 3 Dec (AFP). India pledged about $1.6 billion for recovery."
+    },
+    {
+      "story": "israel-coalition-talks-2026",
+      "kicker": "World · Oct – Dec",
+      "title": "Netanyahu leaves office as Eisenkot forms a government",
+      "big": "58–50",
+      "line": "Knesset vote approving the new government on 10 Dec."
+    },
+    {
+      "story": "hasina-return-bangladesh-2026",
+      "kicker": "World · Feb – Dec",
+      "title": "Sheikh Hasina tries to go home",
+      "line": "Turned back at the border on 28 Dec; she says she will try again next month."
+    },
+    {
+      "story": "el-nino-2026",
+      "kicker": "World · Jun – Dec",
+      "title": "The strongest El Niño on record",
+      "line": "The UN weather agency's verdict on 3 Dec. India's 2026 monsoon ended 12.6% below normal, its weakest since 2015."
+    },
+    {
+      "story": "us-midterms-2026",
+      "kicker": "World · Nov – Dec",
+      "title": "US midterms and a new Congress",
+      "line": "The new Congress sits from 3 Jan 2027."
+    },
+    {
+      "story": "rbi-rate-cycle",
+      "kicker": "India · Feb – Dec",
+      "title": "RBI turns from cuts to hikes",
+      "big": "6.00%",
+      "line": "Repo rate after the 4 Dec hike, with retail inflation above 6%."
+    }
+  ]
+}

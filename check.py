@@ -179,6 +179,68 @@ def check_glossary():
     return terms
 
 
+def check_year(path, y, stories_by_slug):
+    """data/year/<year>.json: every ref must name a real event; source-backed cards need web links."""
+    where = f"year/{path.name}"
+    aids = {}
+    for slug, st in stories_by_slug.items():
+        per_day, ids = {}, set()
+        for ev in sorted(st.get("events", []), key=lambda ev: ev.get("date", "")):
+            per_day[ev["date"]] = per_day.get(ev["date"], 0) + 1
+            ids.add(f'u-{ev["date"]}' + (f'-{per_day[ev["date"]]}' if per_day[ev["date"]] > 1 else ""))
+        aids[slug] = ids
+
+    def ref_ok(ref, ctx):
+        slug, _, aid = ref.partition("#")
+        if slug not in aids:
+            err(where, f"{ctx}: no story {slug!r}")
+        elif aid not in aids[slug]:
+            err(where, f"{ctx}: story {slug!r} has no event {aid!r}")
+
+    def sources_ok(xs, ctx):
+        if not xs:
+            err(where, f"{ctx}: needs at least one source")
+        for x in xs or []:
+            if not str(x.get("url", "")).startswith(("http://", "https://")):
+                err(where, f"{ctx}: source {x.get('name')!r} is not a web link")
+        if xs and len(xs) < 2:
+            warn(where, f"{ctx}: single source (two independent ones preferred)")
+
+    ids = set()
+    for i, sec in enumerate(y.get("sections", [])):
+        ctx = f"section {sec.get('id', i)}"
+        for k in ("id", "story", "short", "kicker", "title", "big", "bigLabel", "why", "moments"):
+            if not sec.get(k):
+                err(where, f"{ctx}: missing {k}")
+        if sec.get("story") not in aids:
+            err(where, f"{ctx}: no story {sec.get('story')!r}")
+        if sec.get("id") in ids:
+            err(where, f"{ctx}: duplicate id")
+        ids.add(sec.get("id"))
+        for m in sec.get("moments", []):
+            ref_ok(m.get("ref", ""), ctx)
+    for p in y.get("pins", []):
+        if p.get("href", "").startswith("#") and p["href"][1:] not in ids:
+            err(where, f"pin {p.get('label')!r} points at missing section {p['href']}")
+    mk = y.get("markets") or {}
+    for t in mk.get("tiles", []):
+        if not t.get("pending"):
+            sources_ok(t.get("sources"), f"market tile {t.get('label')!r}")
+    for c in mk.get("moments", []):
+        if c.get("pending"):
+            continue
+        if c.get("ref"):
+            ref_ok(c["ref"], "market moment")
+        else:
+            sources_ok(c.get("sources"), f"market moment {c.get('t')!r}")
+    for c in y.get("sports", []):
+        if not c.get("pending"):
+            sources_ok(c.get("sources"), f"sport {c.get('title')!r}")
+    for c in y.get("cards", []):
+        if c.get("story") not in aids:
+            err(where, f"card {c.get('title')!r}: no story {c.get('story')!r}")
+
+
 def main():
     try:
         site = json.loads((DATA / "site.json").read_text())
@@ -199,6 +261,12 @@ def main():
     terms = check_glossary()
     for p, s in stories.items():
         check_story(p, s, slugs, terms)
+    by_slug = {s.get("slug", p.stem): s for p, s in stories.items()}
+    for p in sorted((DATA / "year").glob("*.json")) if (DATA / "year").exists() else []:
+        try:
+            check_year(p, json.loads(p.read_text()), by_slug)
+        except json.JSONDecodeError as x:
+            err(f"year/{p.name}", f"does not parse: {x}")
 
     for w in warnings:
         print("warning  " + w)

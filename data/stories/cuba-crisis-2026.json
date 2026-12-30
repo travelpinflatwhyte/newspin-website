@@ -11,20 +11,20 @@
     "Marco Rubio"
   ],
   "title": "US and Cuba in 2026: oil blockade, blackouts and a US strike on Havana",
-  "dek": "After Maduro's capture, the US cut off Cuba's oil and blackouts followed. On 28 December the US bombed a military site in Havana, and Cuba cut ties.",
+  "dek": "After Maduro's capture, the US cut off Cuba's oil. On 28 December the US bombed a military site in Havana; Cuba cut ties and the UN met without acting.",
   "seoTitle": "US–Cuba crisis 2026: timeline",
   "importance": 4,
-  "status": "US strikes a military site in Havana; Cuba cuts ties; UN Security Council to meet",
+  "status": "UN Security Council meets on the US strike and takes no action; US narrows its Cuba flight ban",
   "tone": "hot",
   "big": "32",
   "delta": "bombs on a Havana shipyard, Trump says",
   "deltaTone": "neutral",
   "bigLabel": "Precision-guided bombs the US dropped on a military site at the Port of Havana on 28 December, according to Trump (via ABC News). Cuba says one person was injured.",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "glance": {
     "what": "A year-long US oil blockade has left Cuba with long daily blackouts, and its economy minister says GDP will shrink 12% this year. Through December the US built up forces near Cuba, and reports said it had offered Cuba's leaders exile. Early on 28 December the US struck what the White House calls a military facility and naval shipyard at the Port of Havana, saying Cuba was building attack drones. Trump said the US dropped 32 bombs and that \"we may go all the way\", but offered no evidence of a planned Cuban attack. Cuba denies having offensive weapons, says one person was injured, and has cut diplomatic ties with the US. Democratic leaders say Congress was not consulted and plan a war powers vote.",
     "why": "About 11 million people live in Cuba, and the UN says the shortages are costing lives. Any US military action against Cuba would be a major event for the Americas and could affect migration, oil markets and US relations with Russia and China.",
-    "next": "The UN Security Council meets on 29 December at the request of Russia and China. Trump warned of \"a much more powerful and severe attack\" if Cuba hits back, while US officials call the strike limited \"for now\". The new Congress sits from 3 January, and House Democrats plan a war powers resolution."
+    "next": "The new Congress sits from 3 January; House Democratic leader Hakeem Jeffries told colleagues a joint war powers resolution on Cuba would be brought forward (AP, citing a person familiar with the call). Trump has warned of \"a much more powerful and severe attack\" if Cuba hits back. Cuba has cut ties but not yet set a date for US diplomats to leave."
   },
   "keyNumbers": [
     {
@@ -58,17 +58,12 @@
   "forYou": "For most readers nothing changes directly. US military action in the Caribbean can move oil prices, and flights and travel to Cuba may be disrupted; Americans in Cuba have been told to shelter in place.",
   "upcoming": [
     {
-      "date": "2026-12-29",
-      "label": "29 Dec",
-      "text": "Emergency UN Security Council meeting on Cuba, 10 am New York time (8:30 pm IST)"
-    },
-    {
       "date": "2027-01-03",
       "label": "3 Jan",
       "text": "New US Congress sits; Democrats plan a war powers resolution on Cuba"
     }
   ],
-  "next": "The UN Security Council's emergency meeting on 29 December; whether the US strikes again (Trump says it will if Cuba retaliates); the war powers resolution Democrats plan when the new Congress sits from 3 January; when US diplomats must leave Havana.",
+  "next": "Whether the US strikes again; the war powers resolution Democrats plan when the new Congress sits from 3 January; when US diplomats must leave Havana; when flights to Havana resume.",
   "links": [
     "west-asia-oil",
     "us-tariffs-2026",
@@ -620,6 +615,47 @@
         }
       ],
       "added": "2026-12-29"
+    },
+    {
+      "date": "2026-12-29",
+      "dateLabel": "29 Dec 2026",
+      "phase": "world",
+      "key": true,
+      "title": "UN Security Council meets on the US strike on Cuba and ends without action",
+      "summary": "At an emergency meeting called by Russia and China, UN Secretary-General António Guterres said \"the force of law must prevail over the law of force\" (UN News). US Ambassador Mike Waltz said Cuba was building drone and missile technology \"90 miles off the coast of Florida\" with Iranian help, and that \"President Trump will not allow it\"; he showed maps and photos but, AP reports, the US has not made public evidence that backs the claim. Cuba's ambassador, Ernesto Soberón Guzmán, said Cuba \"has neither acquired nor developed offensive weapons\" and poses no threat to the US. Russia, China, France, Brazil and Denmark criticised the strike; Britain said it \"cannot support the attack\" without seeing evidence, and Colombia backed it (AP via PBS). The council took no action; the US has a veto as a permanent member (AP via PBS). Waltz said the strike was carried out to avoid casualties; Cuba has said one person was injured. What it means: the UN will not act against the US over the strike, so attention moves to whether more strikes follow and to the US Congress.",
+      "status": "Reported",
+      "sources": [
+        {
+          "name": "UN News",
+          "url": "https://news.un.org/en/story/2026/12/1169085",
+          "primary": true
+        },
+        {
+          "name": "PBS NewsHour (AP)",
+          "url": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"
+        }
+      ],
+      "added": "2026-12-30"
+    },
+    {
+      "date": "2026-12-29",
+      "dateLabel": "29 Dec 2026",
+      "phase": "market",
+      "title": "US narrows its Cuba flight ban to eastern Cuba; State Department tells Americans to reconsider travel",
+      "summary": "The US Federal Aviation Administration (FAA) replaced its wider ban around Havana with a narrower one over parts of eastern Cuba, including Santiago de Cuba and Guantánamo Bay, citing \"ongoing military activity\"; it runs until 2 pm US Eastern time on 30 December (AP via PBS). Earlier in the day the FAA had extended the ban on US airlines flying to Cuba until 2 pm on 29 December (ABC News). The State Department said Americans should \"reconsider travel to Cuba\", and said it was talking to Cuba about \"the orderly departure of our personnel if that is required\"; Cuba had not set a date for US diplomats to leave (AP via PBS). What it means: flights to Havana may resume sooner, but travellers should check with their airline.",
+      "status": "Reported",
+      "sources": [
+        {
+          "name": "PBS NewsHour (AP)",
+          "url": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba",
+          "primary": true
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
+        }
+      ],
+      "added": "2026-12-30"
     }
   ]
 }

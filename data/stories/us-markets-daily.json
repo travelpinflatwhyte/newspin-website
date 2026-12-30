@@ -10,53 +10,48 @@
   "dek": "How the S&P 500, Dow and Nasdaq opened and closed each trading day, the gap at the open, and the reasons reporters gave. Dates are US dates; the close comes at 2:30 am IST.",
   "seoTitle": "S&P 500, Dow and Nasdaq today: open, close and gap, day by day",
   "importance": 4,
-  "status": "S&P 500 dips 0.2% after a US strike on Cuba and the chip export bill",
+  "status": "S&P 500 falls 0.3% as Micron leads a tech sell-off; 10-year yield near 5.06%",
   "tone": "live",
-  "big": "7,418.97",
-  "delta": "▼ 0.2%",
-  "bigLabel": "S&P 500 close on Monday 28 Dec (US time), down 11.96 points (Motley Fool; TheStreet)",
-  "updated": "2026-12-29",
+  "big": "7,393.40",
+  "delta": "▼ 0.3%",
+  "bigLabel": "S&P 500 close on Tuesday 29 Dec (US time), down 25.57 points (Motley Fool; Yahoo Finance)",
+  "updated": "2026-12-30",
   "market": {
     "index": "S&P 500",
     "second": "Dow and Nasdaq",
     "tz": "US time; closes 2:30 am IST"
   },
   "glance": {
-    "what": "On Monday 28 December the S&P 500 fell 0.16% to 7,418.97, the Dow fell 0.1% to 50,481.92 and the Nasdaq fell 0.4% to 25,090.63 (Motley Fool market data). Reports linked the dip to a US strike on Cuba and to the AI chip export bill that becomes law on 1 January. Big tech shares fell; chip stocks recovered to close higher.",
+    "what": "On Tuesday 29 December the S&P 500 fell 0.34% to 7,393.40, the Dow fell 0.05% to 50,455.94 and the Nasdaq fell 0.61% to 24,936.33 (Motley Fool; Yahoo Finance market data). Tech shares led the fall, with Micron down 4.5%, and the 10-year Treasury yield rose to about 5.06%. It was the second small fall in a row, after a US strike on Cuba on 28 December.",
     "why": "Chip companies are among the biggest in the US market, so their moves sway the indexes. Big US moves often set the tone for Indian markets the next trading day.",
-    "next": "US markets trade on 29–31 December and are closed on New Year's Day, 1 January."
+    "next": "US markets trade on 30–31 December and are closed on New Year's Day, 1 January. Minutes of the Federal Reserve's December meeting are due on 30 December (Motley Fool)."
   },
   "keyNumbers": [
     {
-      "label": "S&P 500, 28 Dec",
-      "value": "7,418.97",
-      "note": "−0.16%",
+      "label": "S&P 500, 29 Dec",
+      "value": "7,393.40",
+      "note": "−0.34%",
       "hot": true
     },
     {
       "label": "Dow",
-      "value": "50,481.92",
-      "note": "−0.1%"
+      "value": "50,455.94",
+      "note": "−0.05%"
     },
     {
       "label": "Nasdaq",
-      "value": "25,090.63",
-      "note": "−0.4%"
+      "value": "24,936.33",
+      "note": "−0.61%"
     },
     {
       "label": "10-year yield",
-      "value": "5.03%",
-      "note": "little changed"
-    },
-    {
-      "label": "US crude (WTI)",
-      "value": "$80.81",
-      "note": "Babypips"
+      "value": "≈ 5.06%",
+      "note": "Motley Fool"
     }
   ],
   "forYou": "Indian IT companies earn much of their money in the US, and foreign investors move money between the two markets, so a sharp Wall Street fall often shows up in Indian shares the next morning. This is information, not investment advice.",
   "upcoming": [],
-  "next": "Trading continues 29–31 December; markets are closed on 1 January for New Year's Day.",
+  "next": "Trading continues 30–31 December; Fed meeting minutes due 30 December; markets are closed on 1 January for New Year's Day.",
   "links": [
     "india-markets-daily",
     "nvidia-huang-investigation",
@@ -1813,6 +1808,45 @@
       ],
       "differs": "Babypips puts the S&P 500 at about 7,419 but calls the day 'about flat' (−0.01%), while the Motley Fool and TheStreet give −0.16% to −0.2%. WTI's close: $80.81 (Babypips) against about $80.22 at 4 pm (TheStreet). Point changes for the Dow and Nasdaq come from one source.",
       "added": "2026-12-29"
+    },
+    {
+      "date": "2026-12-29",
+      "dateLabel": "29 Dec 2026",
+      "phase": "market",
+      "title": "S&P 500 falls 0.3% as Micron leads a tech sell-off and the 10-year yield rises to about 5.06%",
+      "summary": "On Tuesday the S&P 500 fell 25.57 points, or 0.34%, to 7,393.40, the Dow fell 25.98 points (0.05%) to 50,455.94 and the Nasdaq composite fell 154.30 points (0.61%) to 24,936.33 (Motley Fool; the same closes appear in Yahoo Finance's market data). The Motley Fool said markets \"finished lower Tuesday as technology shares weakened amid persistent trade and geopolitical tensions\". Memory-chip maker Micron fell 4.5% on worries about slowing memory prices, while Cisco rose 2.1% to a record high and Moderna rose 6.9% after an appeals court ruling on a patent payment. The 10-year Treasury yield rose to about 5.06%; the Motley Fool noted that with the yield above 5%, highly valued tech shares \"face additional pressure\". No report read gave the opening levels or an oil price. What it means: a second small fall in the year's last week, led by big tech; higher bond yields make borrowing dearer for companies and households.",
+      "status": "Market data · Motley Fool, Yahoo Finance",
+      "numbers": [
+        {
+          "k": "S&P 500",
+          "v": "7,393.40 (−25.57, −0.34%)"
+        },
+        {
+          "k": "Dow",
+          "v": "50,455.94 (−25.98, −0.05%)"
+        },
+        {
+          "k": "Nasdaq",
+          "v": "24,936.33 (−154.30, −0.61%)"
+        },
+        {
+          "k": "10-year yield",
+          "v": "≈ 5.06%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/",
+          "primary": true
+        },
+        {
+          "name": "Yahoo Finance (market data)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-29-092800861.html"
+        }
+      ],
+      "differs": "The Motley Fool's article text gives the S&P 500 fall as 0.35% and its own data bar as 0.34%; Yahoo Finance's data also shows 0.34%. Stock moves for Micron, Cisco and Moderna come from one source.",
+      "added": "2026-12-30"
     }
   ]
 }

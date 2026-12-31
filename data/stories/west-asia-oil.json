@@ -13,12 +13,12 @@
   "dek": "How the US–Iran conflict disrupted the world’s most important oil route, and why it matters so much to India.",
   "seoTitle": "Strait of Hormuz crisis 2026: oil and India",
   "importance": 4,
-  "status": "Two tankers struck near Oman in the Strait of Hormuz (UKMTO); Brent rises above $91",
+  "status": "Houthis say they attacked four Saudi sites; tanker struck at a Saudi refinery on the Red Sea; Brent rises",
   "tone": "live",
-  "big": "$91.21",
-  "delta": "▲ 1.2%",
-  "bigLabel": "Brent crude early on 29 Dec (about 05:00 GMT, Reuters), after two tankers were struck near Hormuz",
-  "updated": "2026-12-29",
+  "big": "$89.31",
+  "delta": "▲ 5.92%",
+  "bigLabel": "Brent crude on 31 Dec (Kotak Neo), after Houthi attacks on Saudi Arabia",
+  "updated": "2026-12-31",
   "glance": {
     "what": "Brent crude settled at about $90 a barrel on 18 December, up about 6.2% for the week, after a run of reported attacks on tankers in and near the Strait of Hormuz. Iran's navy said two more tankers hit mines and caught fire on 18 December (not independently verified), and Iran's strait authority told ships that crossed without its approval to take 'remedial action' by 31 December. Oil had touched a four-month low of $82.61 on 15 December. On 20–21 December the UK maritime agency UKMTO said a bulk carrier and a tanker were hit by projectiles in the strait and caught fire. On 20 December an attack on Saudi Arabia's Jazan port killed one worker; the Saudi-led coalition blamed the Houthis.",
     "why": "India imports most of its crude oil, and a large share of its oil, LNG and almost all its LPG has passed through Hormuz. The government says it absorbed ₹43 of a needed ₹50-a-litre diesel increase.",
@@ -26,9 +26,9 @@
   },
   "keyNumbers": [
     {
-      "label": "Brent, 23 Dec",
-      "value": "$91.48",
-      "note": "−2.6% at 08:53 GMT (Reuters)",
+      "label": "Brent, 31 Dec",
+      "value": "$89.31",
+      "note": "+5.92% (Kotak Neo)",
       "hot": true
     },
     {
@@ -2413,6 +2413,45 @@
       ],
       "differs": "Brent's rise on 29 December was 0.5% to $90.56 at 01:05 GMT (Iran International, citing Reuters) and 1.2% to $91.21 about four hours later (Arab News); the difference is timing. Brent's gain this year: 'more than 48%' (Iran International) or 'nearly 50 percent' (Arab News).",
       "added": "2026-12-29"
+    },
+    {
+      "added": "2026-12-31",
+      "date": "2026-12-30",
+      "dateLabel": "30–31 Dec 2026",
+      "phase": "conflict",
+      "title": "Houthis say they attacked four sites in Saudi Arabia; Riyadh issues a brief alert and oil rises",
+      "status": "Stated · Houthis; Reported · Reuters",
+      "summary": "The Houthis said they attacked four sites in Saudi Arabia late on Wednesday 30 December, and said they are stepping up attacks on energy sites in Najran and Jazan and an Aramco pumping station east of Yanbu, a Red Sea export hub (Reuters). These claims have not been independently verified. Hours earlier a British maritime agency reported that a tanker was struck by an unidentified projectile at a Saudi Aramco refinery on the Red Sea coast. Early on Thursday 31 December the Houthis told people to leave Al Majdoul Tower in Riyadh; Saudi authorities issued a danger alert and said about 10 minutes later that the danger had passed. No damage or injuries in Riyadh were reported. Brent crude, which had settled 3% lower on Wednesday, rose 2.4% to $86.33 a barrel at 01:15 GMT on Thursday (Reuters). Kotak Neo later put Brent at $89.31, up 5.92%, around the close of Indian trading.",
+      "numbers": [
+        {
+          "k": "Brent, 31 Dec 01:15 GMT",
+          "v": "$86.33 (+2.4%, Reuters)"
+        },
+        {
+          "k": "Brent, later on 31 Dec",
+          "v": "$89.31 (+5.92%, Kotak Neo)"
+        },
+        {
+          "k": "Saudi sites the Houthis say they hit",
+          "v": "4"
+        }
+      ],
+      "differs": "Brent's rise on 31 December: 2.4% at 01:15 GMT (Reuters) and 5.92% later in the day (Kotak Neo, March contract); the difference is timing. Reuters' headline speaks of 'strikes on Riyadh', but its report describes a Houthi evacuation warning and a Saudi alert, with no confirmed hit in Riyadh.",
+      "sources": [
+        {
+          "name": "Business Standard (Reuters)",
+          "primary": true,
+          "url": "https://www.business-standard.com/markets/commodities/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-126123100069_1.html"
+        },
+        {
+          "name": "The Star (Reuters)",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/31/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh"
+        },
+        {
+          "name": "Kotak Neo",
+          "url": "https://www.kotakneo.com/news/market-news/closing-bell-31-december-2026-sensex-jumps-703-points-and-nifty-50-crosses-25300-as-market-ends-2026-on-a-strong-note/"
+        }
+      ]
     }
   ],
   "deltaTone": "bad"

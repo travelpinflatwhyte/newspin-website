@@ -9,43 +9,43 @@
   "dek": "How the Nifty 50 and Sensex opened and closed each trading day, the overnight gap, and the reasons reporters gave.",
   "seoTitle": "Sensex and Nifty today: open, close and gap, day by day",
   "importance": 4,
-  "status": "Nifty falls 0.78% on 30 December after giving up early gains; second lower close in a row",
+  "status": "Nifty rises 0.92% on the last trading day of 2026 but ends the year about 3% lower, its first yearly fall in 11 years",
   "tone": "live",
-  "big": "25,078.65",
-  "delta": "▼ 196.20 (0.78%)",
-  "bigLabel": "Nifty 50 close on 30 Dec",
-  "updated": "2026-12-30",
+  "big": "25,309.90",
+  "delta": "▲ 231.25 (0.92%)",
+  "bigLabel": "Nifty 50 close on 31 Dec",
+  "updated": "2026-12-31",
   "market": {
     "index": "Nifty 50",
     "second": "Sensex",
     "tz": "IST, closes 3:30 pm"
   },
   "glance": {
-    "what": "The Nifty 50 closed at 25,078.65 on 30 December, down 0.78% (about 196 points). The Sensex fell 0.77% to 81,546.42. Both were up about 0.9% early in the day before selling took over.",
-    "why": "Reports linked the fall to selling in banks, finance companies and metal makers, worries about cybersecurity incidents at Indian financial firms, uncertainty about US interest rates and thin year-end trading. Lower oil prices did not lift the market. Small-company shares fell almost 2%.",
-    "next": "Next session: Thursday 31 December, the last trading day of 2026. Watch foreign investor flows, oil prices, the rupee and the dollar."
+    "what": "The Nifty 50 closed at 25,309.90 on 31 December, up 0.92% (about 231 points). The Sensex rose 0.86% to 82,249.19. For 2026 as a whole both fell about 3%, their first yearly fall in 11 years.",
+    "why": "Reports linked the day's rise to buying in large companies, metal makers and financial firms, helped by higher copper prices. Pharma and cement shares fell. Over the year, foreign investors sold about $11 billion of Indian shares (HDFC Sky) and the rupee hit record lows.",
+    "next": "Next session: Friday 1 January 2027. Watch foreign investor flows, oil prices after Houthi attacks on Saudi Arabia, the rupee and the dollar."
   },
   "keyNumbers": [
     {
-      "label": "Nifty 50, 30 Dec",
-      "value": "25,078.65",
-      "note": "−0.78%",
+      "label": "Nifty 50, 31 Dec",
+      "value": "25,309.90",
+      "note": "+0.92%",
       "hot": true
     },
     {
-      "label": "Sensex, 30 Dec",
-      "value": "81,546.42",
-      "note": "−0.77%"
+      "label": "Sensex, 31 Dec",
+      "value": "82,249.19",
+      "note": "+0.86%"
     },
     {
       "label": "Nifty in 2026",
-      "value": "about −4%",
-      "note": "so far this year (HDFC Sky)"
+      "value": "about −3%",
+      "note": "first yearly fall in 11 years (HDFC Sky)"
     },
     {
-      "label": "Rupee, 30 Dec",
-      "value": "about 93.6",
-      "note": "per dollar"
+      "label": "Rupee, 31 Dec",
+      "value": "93.46",
+      "note": "per dollar (Kotak Neo)"
     }
   ],
   "forYou": "If you own an index fund or ETF that tracks the Nifty 50 or Sensex, its value moves roughly in step with these numbers. A gap at the open usually reflects news that broke while Indian markets were shut, such as overnight moves on Wall Street. This is information, not investment advice.",
@@ -1983,7 +1983,62 @@
       ],
       "differs": "Rupee close: 93.67 (HDFC Sky), 93.60 (Univest). Smallcap 100: −1.94% (Kotak Neo), nearly −2% (HDFC Sky), −1.8% (Univest). The lists of top gainers and losers differ between all three reports (Kotak Neo lists Bajaj Finance as a gainer; HDFC Sky and Univest as a faller). Pharma: Kotak Neo names Sun Pharma among gainers, while HDFC Sky and Univest say pharma fell. Only Univest gives the opening level (25,322.30), so this day has no open-to-close chart. Year-to-date: HDFC Sky says the Nifty is down about 4%; an earlier HDFC Sky report (29 Dec) said about 3.3%.",
       "added": "2026-12-30"
+    },
+    {
+      "added": "2026-12-31",
+      "date": "2026-12-31",
+      "dateLabel": "31 Dec 2026",
+      "phase": "market",
+      "key": true,
+      "title": "Nifty rises 231 points to 25,309.90 on the last trading day of 2026, but ends the year down about 3%",
+      "status": "Market data · Kotak Neo, HDFC Sky, Business Standard, Business Today",
+      "summary": "The Nifty 50 closed at 25,309.90 on Thursday 31 December, up 231.25 points or 0.92%, and the Sensex rose 702.77 points or 0.86% to 82,249.19 (Kotak Neo, HDFC Sky, Business Standard, Business Today). It ended a two-day fall. Reports said buying in large companies, metal makers and financial firms led the rise; Business Today linked the metal gains to a rebound in copper prices. Pharma and cement shares fell. Hindalco, Bajaj Auto, BSE and TCS were among the gainers named by Kotak Neo and HDFC Sky; UltraTech Cement, Sun Pharma and Titan were among the fallers in both. Oil rose after Houthi attacks on Saudi Arabia; Kotak Neo put Brent at $89.31, up 5.92%, and the rupee at 93.46 per dollar. For the whole of 2026 both indices fell about 3%, their first yearly fall in 11 years (HDFC Sky; Business Standard says the fall ends a 10-year winning run). HDFC Sky said foreign investors sold about $11 billion of Indian shares during the year.",
+      "numbers": [
+        {
+          "k": "Nifty 50 close",
+          "v": "25,309.90 (+0.92%)"
+        },
+        {
+          "k": "Sensex close",
+          "v": "82,249.19 (+0.86%)"
+        },
+        {
+          "k": "Midcap 100 / Smallcap",
+          "v": "+0.75% / +0.33% (Business Standard, Business Today)"
+        },
+        {
+          "k": "Rupee",
+          "v": "93.46 per dollar (Kotak Neo)"
+        },
+        {
+          "k": "Brent crude",
+          "v": "$89.31, +5.92% (Kotak Neo)"
+        },
+        {
+          "k": "Nifty and Sensex in 2026",
+          "v": "about −3% each"
+        }
+      ],
+      "differs": "Midcap and smallcap: +0.6% and +0.2% (HDFC Sky) against +0.75% and +0.33% (Business Standard, Business Today). Pharma: −1.05% (Kotak Neo) or −1.2% (HDFC Sky). The lists of top gainers and losers differ between reports. Full-year fall: 'more than 3%' (Kotak Neo) or 'around 3 percent' (HDFC Sky). No report read gives the opening level, so this day has no open-to-close chart.",
+      "sources": [
+        {
+          "name": "Kotak Neo",
+          "primary": true,
+          "url": "https://www.kotakneo.com/news/market-news/closing-bell-31-december-2026-sensex-jumps-703-points-and-nifty-50-crosses-25300-as-market-ends-2026-on-a-strong-note/"
+        },
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/market-close-report-today-december-31-2026-d-street-ends-2026-on-a-high"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html"
+        },
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-end-2026-on-a-positive-note-can-earnings-growth-drive-markets-in-2027-576658-2026-12-31"
+        }
+      ]
     }
-  ],
-  "deltaTone": "neutral"
+  ]
 }

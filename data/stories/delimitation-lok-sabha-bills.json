@@ -14,23 +14,29 @@
   "dek": "A plan to enlarge the Lok Sabha and assemblies by half and add seats for women failed in April. A revised version passed both Houses in December.",
   "seoTitle": "Delimitation bill 2026: Lok Sabha seats explained",
   "importance": 4,
-  "status": "Law in force; two Supreme Court challenges, one to be heard 6 Jan 2027",
+  "status": "Delimitation Commission set up on 30 Dec; Supreme Court hears first challenge on 6 Jan 2027",
   "tone": "hot",
   "big": "Law",
-  "delta": "President's assent, 12 Dec",
+  "delta": "Commission set up, 30 Dec",
   "deltaTone": "neutral",
   "bigLabel": "President Droupadi Murmu signed the constitutional amendment and two linked bills on 12 December, after at least 19 of 28 states approved (14 were needed).",
-  "updated": "2026-12-17",
+  "updated": "2026-12-31",
   "glance": {
-    "what": "The delimitation laws became law on 12 December. A petition challenging the mandatory 50% rise in seats was filed on 14 December, and on 15 December the Supreme Court listed it for 6 January 2027. One judge said the court's review of constitutional amendments is very limited.",
+    "what": "The delimitation laws came into force on 12 December. On 30 December the government set up the Delimitation Commission, chaired by retired Supreme Court judge Satish Chandra Sharma, with two years to redraw constituencies. A petition challenging the mandatory 50% rise in seats will be heard by the Supreme Court on 6 January 2027.",
     "why": "Delimitation decides how many MPs and MLAs each state gets and where constituency lines fall. Since 1976 each state's share of Lok Sabha seats has been frozen on 1971 population figures. Southern states, whose populations grew more slowly, have feared losing seats to northern states if seats were redrawn by today's population. Raising every state's seats by the same proportion keeps each state's share as it is. The bills would also bring in the one-third quota for women passed in 2023.",
-    "next": "The Supreme Court hears the first challenge, to the 50% seat increase, on 6 January 2027. A second petition, filed on 16 December, alleges the laws were passed through defections and coercion; no hearing date has been given. The delimitation commission has not yet been set up."
+    "next": "The Supreme Court hears the first challenge, to the 50% seat increase, on 6 January 2027. A second petition, filed on 16 December, alleges the laws were passed through defections and coercion; no hearing date has been given. The new commission must publish draft proposals and hold public hearings before it finalises new boundaries."
   },
   "keyNumbers": [
     {
       "label": "President's assent",
       "value": "12 Dec",
       "note": "at least 19 states approved; 14 needed",
+      "hot": false
+    },
+    {
+      "label": "Delimitation Commission",
+      "value": "30 Dec",
+      "note": "set up; two-year term",
       "hot": true
     },
     {
@@ -64,7 +70,7 @@
       "note": "352 needed; failed"
     }
   ],
-  "forYou": "If the bills become law, your state would get more MPs and MLAs, and constituency boundaries would be redrawn, so your constituency may change. One in three seats would be reserved for women. Nothing changes for voters until a delimitation commission redraws the map.",
+  "forYou": "Your state will get more MPs and MLAs, and constituency boundaries will be redrawn, so your constituency may change. One in three seats will be reserved for women. Nothing changes for voters until the Delimitation Commission publishes its final orders; you will be able to comment on its draft proposals at public hearings.",
   "upcoming": [
     {
       "date": "2027-01-06",
@@ -72,7 +78,7 @@
       "text": "Supreme Court hears the challenge to the 50% seat increase"
     }
   ],
-  "next": "The Supreme Court hears the first challenge on 6 January 2027; whether the second petition is listed; setting up the delimitation commission.",
+  "next": "The Supreme Court hears the first challenge on 6 January 2027; whether the second petition is listed; the commission's first draft proposals.",
   "links": [],
   "events": [
     {
@@ -1061,6 +1067,42 @@
         }
       ],
       "added": "2026-12-17"
+    },
+    {
+      "date": "2026-12-30",
+      "dateLabel": "30 Dec 2026",
+      "phase": "law",
+      "key": true,
+      "title": "Government sets up the Delimitation Commission, chaired by retired Supreme Court judge Satish Chandra Sharma",
+      "summary": "The Law Ministry issued a notification on 30 December setting up the Delimitation Commission under the new Delimitation Act, 2026 (Law Trend; Free Press Journal). It is chaired by Justice Satish Chandra Sharma, who retired from the Supreme Court on 29 November (The News Minute). Chief Election Commissioner Gyanesh Kumar and the State Election Commissioner of each state concerned are members by virtue of their posts. The commission has two years from the notification. It will redraw Lok Sabha and assembly constituency boundaries and reserve one-third of seats for women, with each state's share of seats still based on 1971 population (Onmanorama). It is to publish draft proposals, take objections and hold public hearings before final orders. Law Minister Arjun Ram Meghwal called it \"another important step\" towards the women's reservation law. Critics including Prashant Bhushan and Yogendra Yadav objected on social media to the choice of Justice Sharma and Gyanesh Kumar, citing earlier cases involving them (The News Minute); the government has not responded to those points in the reports. What it means: constituency maps will not change at once. Current boundaries stay until the present Lok Sabha and assemblies are dissolved.",
+      "status": "Official data",
+      "numbers": [
+        {
+          "k": "Commission's term",
+          "v": "2 years"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Law Trend",
+          "url": "https://lawtrend.in/centre-constitutes-delimitation-commission-retired-supreme-court-judge-justice-satish-chandra-sharma-to-chair/",
+          "primary": true
+        },
+        {
+          "name": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/india/centre-forms-delimitation-commission-names-ex-sc-judge-satish-chandra-sharma-cec-gyanesh-kumar-in-panel"
+        },
+        {
+          "name": "The News Minute",
+          "url": "https://thenewsminute.com/news/delimitation-commission-justice-satish-chandra-sharma-appointed-chairperson-amid-propriety-row"
+        },
+        {
+          "name": "Onmanorama",
+          "url": "https://www.onmanorama.com/news/india/2026/12/31/delimitation-commission-constituted-for-lok-sabha-satish-chandra-gyanesh-kumar.html"
+        }
+      ],
+      "differs": "Onmanorama and Free Press Journal call the amendment the Constitution (132nd Amendment) Bill; The News Minute and earlier reports call the enacted law the Constitution (107th Amendment) Act. Onmanorama gives the current Lok Sabha strength as 543 (seats filled by election); others give 550 (the maximum).",
+      "added": "2026-12-31"
     }
   ]
 }

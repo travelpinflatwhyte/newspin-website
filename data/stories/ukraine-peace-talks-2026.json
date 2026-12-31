@@ -14,7 +14,7 @@
  "dek": "US-brokered talks resumed in November and agreed a prisoner swap. Since then Ukraine has hit the Crimean bridge and Russia has kept striking Kyiv and the grid.",
  "seoTitle": "Russia–Ukraine peace talks 2026: timeline",
  "importance": 4,
- "status": "Trump and Putin agree talks will resume in Abu Dhabi in January; New Year truce begins as the last prisoners are swapped",
+ "status": "New Year truce in effect after a heavy Russian barrage; Trump and Putin agree talks resume in Abu Dhabi in January",
  "tone": "live",
  "big": "1,400",
  "delta": "prisoners due to be freed 30–31 Dec",
@@ -1831,6 +1831,50 @@
     }
    ],
    "differs": "Trump's post gave the last swap as 1,404 prisoners, 702 a side; Axios says 700 a side. Axios describes the New Year truce as three days from 5 pm New York time on 30 December; Trump's earlier post (The Independent) gave 48 hours from 12:01 am Moscow time on 31 December.",
+   "added": "2026-12-31",
+   "numbers": []
+  },
+  {
+   "date": "2026-12-30",
+   "dateLabel": "30 Dec 2026",
+   "phase": "world",
+   "title": "New Year ceasefire takes effect after a Russian barrage cuts power to most of Kyiv",
+   "summary": "The 48-hour New Year ceasefire took effect at 11:01 pm Kyiv time on 30 December (Kyiv Post; Al Jazeera). Hours earlier Russia launched about 55 missiles and 350 drones, Zelenskyy said (CBS News/AP; Reuters). Energy company DTEK said seven of Kyiv's 10 districts lost power, and Zelenskyy said more than 420,000 households were without electricity. At least one person was killed in the Kyiv region. In Kryvyi Rih, 223 miners were trapped underground by a blackout and all were brought to the surface, officials said. Zelenskyy said the strikes deprive \"the results of diplomacy of any real meaning\". Russia's defence ministry said its forces would observe the truce and respond if Ukraine broke it. Reuters reported no immediate violations. A Russian regional governor said a Ukrainian attack on a town in Kursk region killed civilians before the truce. What it means: the truce began, but after one of the heaviest attacks on the power grid this winter.",
+   "status": "Reported",
+   "numbers": [
+    {
+     "k": "Missiles (Zelenskyy)",
+     "v": "about 55"
+    },
+    {
+     "k": "Drones (Zelenskyy)",
+     "v": "about 350"
+    },
+    {
+     "k": "Miners rescued",
+     "v": "223"
+    }
+   ],
+   "sources": [
+    {
+     "name": "CBS News (AP)",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
+     "primary": true
+    },
+    {
+     "name": "Reuters (via GMA News)",
+     "url": "https://www.gmanetwork.com/news/topstories/world/1014188/new-year-truce-goes-into-effect-after-kyiv-moscow-swap-pows/story/"
+    },
+    {
+     "name": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/94256"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground"
+    }
+   ],
+   "differs": "Deaths in the Kursk region attack: 10 killed (CBS/AP, citing the governor) or 18 killed (Reuters). Power cuts outside Kyiv: four other regions (CBS, citing Zelenskyy) or nine (Al Jazeera, citing Ukrenergo). The truce's end: 11:01 pm Kyiv time on 1 January (Kyiv Post) or 2 January (CBS).",
    "added": "2026-12-31"
   }
  ],

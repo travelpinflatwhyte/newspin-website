@@ -25,7 +25,7 @@
  "delta": "▼ from $1.33tn peak (16 Jun)",
  "deltaTone": "neutral",
  "bigLabel": "Musk's net worth on the Bloomberg Billionaires Index, as reported on 26 Nov 2026. About $650 billion of it is SpaceX stock.",
- "updated": "2026-12-18",
+ "updated": "2026-12-31",
  "glance": {
   "what": "Elon Musk is chief executive of Tesla and of SpaceX, which bought his AI company xAI (and with it X, formerly Twitter) in February and listed on Nasdaq in June. The listing briefly made him the first person worth $1 trillion. Tesla and SpaceX have set up committees of independent directors to study merging the two companies.",
   "why": "His companies build rockets, satellite internet, electric cars and AI. He was the biggest known donor in the 2026 US midterm elections, and his decisions on Starlink have affected Ukraine's front line and the satellite internet market in India.",
@@ -758,6 +758,31 @@
     }
    ],
    "added": "2026-12-18"
+  },
+  {
+   "date": "2026-12-30",
+   "dateLabel": "30 Dec 2026",
+   "title": "New York Times reports SpaceX engineers used Anthropic's Claude to train Grok; Musk says he cut off the access",
+   "summary": "The New York Times reported on 30 December, citing more than a dozen unnamed current and former SpaceX employees, that SpaceX engineers used Anthropic's Claude models to help train Grok, comparing answers and sometimes feeding Claude's answers into Grok as training material (Reuters; IBTimes UK). This practice, called \"distillation\", is barred by Anthropic's terms of service, Reuters said. According to the report, Anthropic restricted SpaceX's access in January, some engineers then used personal accounts and third-party services, and staff were later told access was \"disabled, effective immediately\" after complaints from senior Anthropic leaders. Anthropic declined to comment to the Times, and SpaceX did not respond (IBTimes UK). Musk wrote on X: \"To be clear, they did not cut us off, I cut them off\" (as quoted by CEO Economy). SpaceX shares fell more than 3% in morning trading (Reuters). What it means: the claims are unproven, but they touch the two companies' large business ties; Reuters notes Anthropic could pay SpaceX up to $120.5 billion for computing through 2029.",
+   "status": "Reported · New York Times",
+   "sources": [
+    {
+     "name": "Reuters (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html",
+     "primary": true
+    },
+    {
+     "name": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/spacex-used-claude-train-grok-report-1842020"
+    },
+    {
+     "name": "CEO Economy (Musk's response)",
+     "url": "https://ceoeconomy.com/article/spacex-accused-of-secretly-training-grok-on-anthropics-ai-shares-fall"
+    }
+   ],
+   "differs": "The report says Anthropic cut off SpaceX's access; Musk says SpaceX cut off Anthropic. Musk's quote comes via CEO Economy; we did not open his post. IBTimes UK says it has not independently verified the claims.",
+   "added": "2026-12-31",
+   "phase": "tech"
   }
  ]
 }

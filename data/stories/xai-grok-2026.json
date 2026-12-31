@@ -17,7 +17,7 @@
  "dek": "Elon Musk's AI company shipped Grok 3 to Grok 4.7, merged into SpaceX and bought Cursor. Grok 5 has slipped past every promised date.",
  "seoTitle": "xAI Grok timeline 2025–2026: Grok 4.7, SpaceX, Grok 5",
  "importance": 3,
- "status": "Among nine AI firms sued by four US states over high-risk models",
+ "status": "New York Times reports SpaceX engineers used Anthropic's Claude to train Grok; Musk disputes who cut off whom",
  "tone": "wait",
  "big": "Grok 4.7",
  "delta": "latest model",
@@ -25,7 +25,7 @@
  "glance": {
   "what": "xAI released Grok 3 in February 2025 and Grok 4 in July 2025, then a run of Grok 4.x models through 2026. SpaceX acquired xAI in February 2026, and the company now uses SpaceX branding.",
   "why": "Grok is built into X and Tesla products, and xAI's huge Colossus computers make it one of the few labs able to train the largest models.",
-  "next": "Grok 5: xAI said in January it was in training; SpaceX has pointed to before the end of 2026. The New York Times copyright suit and state lawsuits over Grok deepfakes are at an early stage. Tesla and SpaceX ended their merger talks on 7 December."
+  "next": "Grok 5: SpaceX had pointed to before the end of 2026, and no release date has been given. The New York Times copyright suit and state lawsuits over Grok are at an early stage. The Times reported on 30 December that SpaceX engineers had used Anthropic's Claude to train Grok."
  },
  "keyNumbers": [
   {
@@ -51,14 +51,8 @@
   }
  ],
  "forYou": "Grok is available in the X app and on its own app. New Grok versions usually reach paying X subscribers first.",
- "upcoming": [
-  {
-   "date": "2026-12-31",
-   "label": "By end-2026?",
-   "text": "Grok 5, per SpaceX's August target"
-  }
- ],
- "next": "Grok 5 release, targeted before the end of 2026.",
+ "upcoming": [],
+ "next": "Grok 5 had been targeted before the end of 2026 and has no confirmed date; the New York Times copyright suit and state lawsuits over Grok are at an early stage.",
  "links": [
   "ai-model-tracker",
   "ai-this-week",
@@ -573,7 +567,32 @@
    ],
    "differs": "Fortune says the states ask the court to call high-risk AI development an 'abnormally dangerous activity'; NBC16 says 'ultrahazardous activity'. ABC News lists a further demand, that companies spend at least 10% of their computing power on safety research, which is not among the eight requests Fortune lists.",
    "added": "2026-12-17"
+  },
+  {
+   "date": "2026-12-30",
+   "dateLabel": "30 Dec 2026",
+   "title": "New York Times reports SpaceX engineers used Anthropic's Claude to train Grok; Musk says he cut off the access",
+   "summary": "The New York Times reported on 30 December, citing more than a dozen unnamed current and former SpaceX employees, that SpaceX engineers used Anthropic's Claude models to help train Grok, comparing answers and sometimes feeding Claude's answers into Grok as training material (Reuters; IBTimes UK). This practice, called \"distillation\", is barred by Anthropic's terms of service, Reuters said. According to the report, Anthropic restricted SpaceX's access in January, some engineers then used personal accounts and third-party services, and staff were later told access was \"disabled, effective immediately\" after complaints from senior Anthropic leaders. Anthropic declined to comment to the Times, and SpaceX did not respond (IBTimes UK). Musk wrote on X: \"To be clear, they did not cut us off, I cut them off\" (as quoted by CEO Economy). SpaceX shares fell more than 3% in morning trading (Reuters). What it means: the claims are unproven, but they touch the two companies' large business ties; Reuters notes Anthropic could pay SpaceX up to $120.5 billion for computing through 2029.",
+   "status": "Reported · New York Times",
+   "sources": [
+    {
+     "name": "Reuters (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html",
+     "primary": true
+    },
+    {
+     "name": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/spacex-used-claude-train-grok-report-1842020"
+    },
+    {
+     "name": "CEO Economy (Musk's response)",
+     "url": "https://ceoeconomy.com/article/spacex-accused-of-secretly-training-grok-on-anthropics-ai-shares-fall"
+    }
+   ],
+   "differs": "The report says Anthropic cut off SpaceX's access; Musk says SpaceX cut off Anthropic. Musk's quote comes via CEO Economy; we did not open his post. IBTimes UK says it has not independently verified the claims.",
+   "added": "2026-12-31",
+   "phase": "ai"
   }
  ],
- "updated": "2026-12-17"
+ "updated": "2026-12-31"
 }

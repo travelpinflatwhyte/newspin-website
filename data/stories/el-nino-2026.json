@@ -16,7 +16,7 @@
  "delta": "chance it lasts to March 2027",
  "deltaTone": "neutral",
  "bigLabel": "The World Meteorological Organization's forecast, 3 Dec 2026, that El Niño conditions continue through March 2027",
- "updated": "2026-12-22",
+ "updated": "2026-12-31",
  "glance": {
   "what": "El Niño is a natural warming of the surface of the central and eastern Pacific Ocean that shifts rain and heat around the world. The US weather agency NOAA declared one in June 2026. On 3 December the World Meteorological Organization (WMO) said it is the strongest since modern records began in 1950, and that it will almost certainly last until at least March 2027.",
   "why": "El Niño years tend to bring drought to some regions and floods to others, and push up global temperatures. India's 2026 monsoon ended 12.6% below normal, its weakest since 2015. On 13 December Peru declared a 90-day national health emergency over dengue and Ecuador a 90-day national emergency over storm damage; in Ecuador 85 people had died in the rainy season by 20 December, per its national risk agency. A landslide after heavy rain killed at least 13 in Peru's Andes on 16 December. Fifteen Pacific island nations have declared El Niño-related emergencies as water runs short (Mongabay, 16 December).",
@@ -415,6 +415,31 @@
    ],
    "differs": "Teleamazonas says the 90-day national emergency started on 13 December; Al Jazeera reports a nationwide emergency declared on Sunday 20 December. Al Jazeera does not say where its December toll of 19 comes from.",
    "added": "2026-12-22"
+  },
+  {
+   "date": "2026-12-30",
+   "dateLabel": "30 Dec 2026",
+   "phase": "world",
+   "title": "Storms linked to El Niño bring flood warnings and up to 12 feet of snow to California",
+   "summary": "A run of Pacific storms began hitting California on 29–30 December. The US Weather Prediction Center forecast up to half a foot (15 cm) of rain through Saturday across a wide area including the biggest cities, and 3 to 5 inches in Los Angeles (Bloomberg via Claims Journal). The National Weather Service said some Sierra Nevada spots could get up to 12 feet of snow, and about 40 million people were under a flood watch, with a rare top-level (4 of 4) flood risk for greater Los Angeles on Friday (The Weather Channel). Flooding forced evacuations in Marin County, and Los Angeles fire officials told people near the 2025 Palisades burn area to be ready to leave (Claims Journal). Both reports tie the wet pattern to El Niño's warm Pacific water and a stronger jet stream. What it means: flooding, mudslides on burnt hillsides, road closures and power cuts are likely through New Year's weekend.",
+   "status": "Official data · US National Weather Service",
+   "sources": [
+    {
+     "name": "The Weather Channel",
+     "url": "https://weather.com/2026/12/30/forecast/regional/wet-new-year-california-pacific-storms-sierra-snow?tpcc=social_x",
+     "primary": true
+    },
+    {
+     "name": "Claims Journal (Bloomberg)",
+     "url": "https://www.claimsjournal.com/news/national/2026/12/30/342067.htm"
+    },
+    {
+     "name": "ABC30 Fresno",
+     "url": "https://abc30.com/post/national-weather-service-tracks-powerful-el-nio-fueled-heading-towards-california/20203584/"
+    }
+   ],
+   "differs": "Rain forecasts vary: The Weather Channel gives 3 to 8 inches for most lower areas and up to 16 inches on some Los Angeles slopes; Bloomberg quotes the Weather Prediction Center at up to half a foot. Neither report quotes a forecaster directly linking these storms to El Niño.",
+   "added": "2026-12-31"
   }
  ]
 }

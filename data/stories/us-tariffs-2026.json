@@ -1,793 +1,831 @@
 {
- "slug": "us-tariffs-2026",
- "short": "US tariffs",
- "category": "Trade",
- "regions": [
-  "World",
-  "US",
-  "India"
- ],
- "people": [
-  "Donald Trump"
- ],
- "flag": "us",
- "title": "US tariffs in 2026: struck down in court, rebuilt under new laws",
- "dek": "The Supreme Court threw out Trump's emergency tariffs in February. Washington has been rebuilding them, law by law, ever since. Here is where they stand.",
- "seoTitle": "US tariffs 2026: Supreme Court ruling, Section 122 and Section 301 explained",
- "importance": 4,
- "status": "US and China extend trade truce to 10 July 2027; Canada auto tariffs and tariff hearings pending",
- "tone": "hot",
- "big": "25%",
- "delta": "proposed for India",
- "deltaTone": "neutral",
- "bigLabel": "Highest proposed US tariff on Indian goods under the 25 Nov plan (now 10%)",
- "updated": "2026-12-24",
- "glance": {
-  "what": "The US has rebuilt its tariffs under new laws after a court struck down the earlier ones. At the G20 in Miami, Trump signed a deal with Vietnam and concluded talks with India. On 23 December the US and China agreed to extend their trade truce by six months, to 10 July 2027; China confirmed it the next day.",
-  "why": "Tariffs are taxes paid by US importers on foreign goods. Higher rates make exports such as Indian textiles, gems and engineering goods dearer in the US, and can raise prices for US shoppers.",
-  "next": "The US–China truce now runs to 10 July 2027. Trump has threatened to double tariffs on Canadian vehicles and parts to 50% on 1 January; his ambassador says that could be delayed if talks progress. Comments on the new tariff proposal are due by 5 January 2027 and hearings begin on 25 January. USTR Jamieson Greer said none of the new tariffs is likely to take effect for at least a couple of months. An appeal over the temporary 10% tariff is still pending."
- },
- "keyNumbers": [
-  {
-   "label": "India, proposed",
-   "value": "up to 25%",
-   "note": "17% under the deal concluded 14 Dec",
-   "hot": true
+  "slug": "us-tariffs-2026",
+  "short": "US tariffs",
+  "category": "Trade",
+  "regions": [
+    "World",
+    "US",
+    "India"
+  ],
+  "people": [
+    "Donald Trump"
+  ],
+  "flag": "us",
+  "title": "US tariffs in 2026: struck down in court, rebuilt under new laws",
+  "dek": "The Supreme Court threw out Trump's emergency tariffs in February. Washington has been rebuilding them, law by law, ever since. Here is where they stand.",
+  "seoTitle": "US tariffs 2026: Supreme Court ruling, Section 122 and Section 301 explained",
+  "importance": 4,
+  "status": "15% US tariff on refined copper starts 1 Jan; Canada auto tariff rise still without a signed order",
+  "tone": "hot",
+  "big": "25%",
+  "delta": "proposed for India",
+  "deltaTone": "neutral",
+  "bigLabel": "Highest proposed US tariff on Indian goods under the 25 Nov plan (now 10%)",
+  "updated": "2027-01-01",
+  "glance": {
+    "what": "The US has rebuilt its tariffs under new laws after a court struck down the earlier ones. At the G20 in Miami, Trump signed a deal with Vietnam and concluded talks with India. On 23 December the US and China agreed to extend their trade truce by six months, to 10 July 2027; China confirmed it the next day. On 30 December Trump set a 15% tariff on refined copper imports from 1 January 2027, rising to 30% in 2028 (White House).",
+    "why": "Tariffs are taxes paid by US importers on foreign goods. Higher rates make exports such as Indian textiles, gems and engineering goods dearer in the US, and can raise prices for US shoppers.",
+    "next": "The US–China truce now runs to 10 July 2027. Trump has threatened to double tariffs on Canadian vehicles and parts to 50% on 1 January; his ambassador says that could be delayed if talks progress. Comments on the new tariff proposal are due by 5 January 2027 and hearings begin on 25 January. USTR Jamieson Greer said none of the new tariffs is likely to take effect for at least a couple of months. An appeal over the temporary 10% tariff is still pending."
   },
-  {
-   "label": "India, today",
-   "value": "10%",
-   "note": "since 24 Jul"
-  },
-  {
-   "label": "Vietnam, proposed",
-   "value": "up to 35%",
-   "note": "deal signed 14 Dec; rate not given"
-  },
-  {
-   "label": "Refunds accepted",
-   "value": "≈ $134.7 bn",
-   "note": "by 11 Sep (CBP, via ExFreight)"
-  }
- ],
- "forYou": "If you work for an exporter or own shares in export-heavy companies, the final US rate matters more than the proposal. Nothing proposed on 25 November applies yet, and rates can change after hearings or trade deals.",
- "upcoming": [
-  {
-   "date": "2027-01-01",
-   "label": "1 Jan",
-   "text": "Threatened rise in US tariffs on Canadian cars, trucks and parts to 50%, unless delayed (no order signed yet)"
-  },
-  {
-   "date": "2027-01-05",
-   "label": "5 Jan",
-   "text": "Deadline for comments on the proposed tariffs"
-  },
-  {
-   "date": "2027-01-06",
-   "label": "6 Jan",
-   "text": "Comments due in the battery import investigation"
-  },
-  {
-   "date": "2027-01-14",
-   "label": "14 Jan",
-   "text": "USTR hearing on the proposed Brazil aircraft and sugar duties"
-  },
-  {
-   "date": "2027-01-25",
-   "label": "25 Jan",
-   "text": "USTR hearings on the proposed tariffs begin"
-  }
- ],
- "next": "Whether Trump goes ahead with 50% tariffs on Canadian vehicles on 1 January; public comments by 5 January, hearings from 25 January, the appeal over the temporary tariff, and details of the extended US–China truce.",
- "links": [
-  "india-us-trade-deal",
-  "us-markets-daily",
-  "rupee-slide-2026"
- ],
- "events": [
-  {
-   "date": "2026-02-20",
-   "dateLabel": "20 Feb 2026",
-   "phase": "law",
-   "key": true,
-   "title": "US Supreme Court rules the emergency-powers law does not allow tariffs",
-   "summary": "In Learning Resources v. Trump, the Supreme Court ruled 6–3 that the International Emergency Economic Powers Act (IEEPA), a law for national emergencies, does not give the President power to impose tariffs. That knocked out the 2025 'reciprocal' tariffs on most countries and the fentanyl-related tariffs on Canada, Mexico and China. Chief Justice Roberts wrote the majority opinion; Justices Thomas, Alito and Kavanaugh dissented, per ExFreight. Tariffs under other laws, such as the Section 232 duties on steel, aluminium and cars and the older Section 301 duties on China, were not affected. The court did not say how importers would get their money back. The President signed an order ending the IEEPA tariffs the same day.",
-   "status": "Confirmed · US Supreme Court",
-   "differs": "Estimates of the refunds owed varied widely after the ruling: Troutman Pepper Locke cites a dissent's view of 'tens of billions' of dollars, while Norton Rose Fulbright estimated 'hundreds of billions'.",
-   "numbers": [
+  "keyNumbers": [
     {
-     "k": "Vote",
-     "v": "6–3"
+      "label": "India, proposed",
+      "value": "up to 25%",
+      "note": "17% under the deal concluded 14 Dec",
+      "hot": true
+    },
+    {
+      "label": "India, today",
+      "value": "10%",
+      "note": "since 24 Jul"
+    },
+    {
+      "label": "Vietnam, proposed",
+      "value": "up to 35%",
+      "note": "deal signed 14 Dec; rate not given"
+    },
+    {
+      "label": "Refunds accepted",
+      "value": "≈ $134.7 bn",
+      "note": "by 11 Sep (CBP, via ExFreight)"
     }
-   ],
-   "sources": [
+  ],
+  "forYou": "If you work for an exporter or own shares in export-heavy companies, the final US rate matters more than the proposal. Nothing proposed on 25 November applies yet, and rates can change after hearings or trade deals.",
+  "upcoming": [
     {
-     "name": "Troutman Pepper Locke",
-     "url": "https://www.troutman.com/insights/supreme-court-strikes-down-ieepa-tariffs-trump-responds-with-section-122-global-surcharge/",
-     "primary": true
+      "date": "2027-01-01",
+      "label": "1 Jan",
+      "text": "Threatened rise in US tariffs on Canadian cars, trucks and parts to 50%, unless delayed (no order signed yet)"
     },
     {
-     "name": "Norton Rose Fulbright",
-     "url": "https://www.nortonrosefulbright.com/en/knowledge/publications/20f2de87/potential-refunds-us-supreme-court-overturns-ieepa-tariffs"
+      "date": "2027-01-05",
+      "label": "5 Jan",
+      "text": "Deadline for comments on the proposed tariffs"
     },
     {
-     "name": "ExFreight",
-     "url": "https://www.exfreight.com/ieepa-reciprocal-tariffs-2025-2026-country-rates-and-importer-guide/"
+      "date": "2027-01-06",
+      "label": "6 Jan",
+      "text": "Comments due in the battery import investigation"
+    },
+    {
+      "date": "2027-01-14",
+      "label": "14 Jan",
+      "text": "USTR hearing on the proposed Brazil aircraft and sugar duties"
+    },
+    {
+      "date": "2027-01-25",
+      "label": "25 Jan",
+      "text": "USTR hearings on the proposed tariffs begin"
     }
-   ],
-   "added": "2026-11-25"
-  },
-  {
-   "date": "2026-02-24",
-   "dateLabel": "24 Feb 2026",
-   "phase": "trade",
-   "key": true,
-   "title": "A temporary 10% tariff on almost all imports replaces the struck-down duties",
-   "summary": "A 10% surcharge on imports from all countries took effect at 12:01 am US Eastern time, under Section 122 of the Trade Act of 1974. That law lets a President add up to 15% for no more than 150 days unless Congress extends it. The order was signed on 20 February, the day of the court ruling. Many goods were exempt, including energy, some farm products, pharmaceuticals, some electronics, cars and goods already covered by Section 232 tariffs, per Troutman Pepper Locke. Collection of the old IEEPA tariffs stopped from the same moment.",
-   "status": "Confirmed · White House proclamation",
-   "differs": "The administration said it intended to raise the rate to 15%, Troutman Pepper Locke reported on 24 February, but the sources found no order doing so.",
-   "numbers": [
+  ],
+  "next": "The 15% copper tariff starts on 1 January and rises to 30% in 2028. Whether Trump goes ahead with 50% tariffs on Canadian vehicles (no signed order reported as of the latest reports read); public comments by 5 January, hearings from 25 January, the appeal over the temporary tariff, and details of the extended US–China truce.",
+  "links": [
+    "india-us-trade-deal",
+    "us-markets-daily",
+    "rupee-slide-2026"
+  ],
+  "events": [
     {
-     "k": "Surcharge",
-     "v": "10%"
+      "date": "2026-02-20",
+      "dateLabel": "20 Feb 2026",
+      "phase": "law",
+      "key": true,
+      "title": "US Supreme Court rules the emergency-powers law does not allow tariffs",
+      "summary": "In Learning Resources v. Trump, the Supreme Court ruled 6–3 that the International Emergency Economic Powers Act (IEEPA), a law for national emergencies, does not give the President power to impose tariffs. That knocked out the 2025 'reciprocal' tariffs on most countries and the fentanyl-related tariffs on Canada, Mexico and China. Chief Justice Roberts wrote the majority opinion; Justices Thomas, Alito and Kavanaugh dissented, per ExFreight. Tariffs under other laws, such as the Section 232 duties on steel, aluminium and cars and the older Section 301 duties on China, were not affected. The court did not say how importers would get their money back. The President signed an order ending the IEEPA tariffs the same day.",
+      "status": "Confirmed · US Supreme Court",
+      "differs": "Estimates of the refunds owed varied widely after the ruling: Troutman Pepper Locke cites a dissent's view of 'tens of billions' of dollars, while Norton Rose Fulbright estimated 'hundreds of billions'.",
+      "numbers": [
+        {
+          "k": "Vote",
+          "v": "6–3"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Troutman Pepper Locke",
+          "url": "https://www.troutman.com/insights/supreme-court-strikes-down-ieepa-tariffs-trump-responds-with-section-122-global-surcharge/",
+          "primary": true
+        },
+        {
+          "name": "Norton Rose Fulbright",
+          "url": "https://www.nortonrosefulbright.com/en/knowledge/publications/20f2de87/potential-refunds-us-supreme-court-overturns-ieepa-tariffs"
+        },
+        {
+          "name": "ExFreight",
+          "url": "https://www.exfreight.com/ieepa-reciprocal-tariffs-2025-2026-country-rates-and-importer-guide/"
+        }
+      ],
+      "added": "2026-11-25"
     },
     {
-     "k": "Legal limit",
-     "v": "150 days"
+      "date": "2026-02-24",
+      "dateLabel": "24 Feb 2026",
+      "phase": "trade",
+      "key": true,
+      "title": "A temporary 10% tariff on almost all imports replaces the struck-down duties",
+      "summary": "A 10% surcharge on imports from all countries took effect at 12:01 am US Eastern time, under Section 122 of the Trade Act of 1974. That law lets a President add up to 15% for no more than 150 days unless Congress extends it. The order was signed on 20 February, the day of the court ruling. Many goods were exempt, including energy, some farm products, pharmaceuticals, some electronics, cars and goods already covered by Section 232 tariffs, per Troutman Pepper Locke. Collection of the old IEEPA tariffs stopped from the same moment.",
+      "status": "Confirmed · White House proclamation",
+      "differs": "The administration said it intended to raise the rate to 15%, Troutman Pepper Locke reported on 24 February, but the sources found no order doing so.",
+      "numbers": [
+        {
+          "k": "Surcharge",
+          "v": "10%"
+        },
+        {
+          "k": "Legal limit",
+          "v": "150 days"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Troutman Pepper Locke",
+          "url": "https://www.troutman.com/insights/supreme-court-strikes-down-ieepa-tariffs-trump-responds-with-section-122-global-surcharge/",
+          "primary": true
+        },
+        {
+          "name": "Skadden",
+          "url": "https://www.skadden.com/insights/publications/2026/05/us-trade-court-strikes-down-section-122-tariffs"
+        },
+        {
+          "name": "ExFreight",
+          "url": "https://www.exfreight.com/ieepa-reciprocal-tariffs-2025-2026-country-rates-and-importer-guide/"
+        }
+      ],
+      "added": "2026-11-25"
+    },
+    {
+      "date": "2026-03-11",
+      "dateLabel": "11 Mar 2026",
+      "phase": "trade",
+      "title": "US opens 'excess capacity' investigations into 16 economies",
+      "summary": "The US Trade Representative (USTR) opened Section 301 investigations into whether 16 economies have built far more factory capacity than they can use, flooding world markets with cheap goods. They are China, the EU, India, Japan, South Korea, Taiwan, Vietnam, Singapore, Switzerland, Norway, Indonesia, Malaysia, Cambodia, Thailand, Bangladesh and Mexico. Section 301 lets the US respond to trade practices it finds unfair, and unlike Section 122 it has no time limit. Hearings ran from 5 to 8 May. USTR later said it heard from nearly 140 witnesses and received 1,070 comments.",
+      "status": "Official · USTR",
+      "numbers": [
+        {
+          "k": "Economies investigated",
+          "v": "16"
+        }
+      ],
+      "sources": [
+        {
+          "name": "USTR notice",
+          "url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/USTR%20301%20FRN%20Industrial%20Excess%20Capacity%203-11-26.pdf",
+          "primary": true
+        },
+        {
+          "name": "USTR (25 Nov release)",
+          "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
+        }
+      ],
+      "added": "2026-11-25"
+    },
+    {
+      "date": "2026-04-20",
+      "dateLabel": "20 Apr 2026",
+      "phase": "policy",
+      "title": "US customs opens a system to refund the struck-down tariffs",
+      "summary": "US Customs and Border Protection opened the first phase of CAPE, a system for importers to claim back IEEPA tariffs, after the Court of International Trade ordered it to recalculate duties without them. Only the company that imported the goods can claim, not shoppers who paid higher prices. CBP says valid refunds are generally paid 60 to 90 days after a claim is accepted. By 11 September, about $134.7 billion in refunds had been accepted and about $122 billion sent to the Treasury for payment, according to CBP figures cited by ExFreight.",
+      "status": "Reported · ExFreight, citing CBP",
+      "numbers": [
+        {
+          "k": "Refunds accepted (11 Sep)",
+          "v": "≈ $134.7 bn"
+        }
+      ],
+      "sources": [
+        {
+          "name": "ExFreight",
+          "url": "https://www.exfreight.com/ieepa-reciprocal-tariffs-2025-2026-country-rates-and-importer-guide/",
+          "primary": true
+        },
+        {
+          "name": "Norton Rose Fulbright (background)",
+          "url": "https://www.nortonrosefulbright.com/en/knowledge/publications/20f2de87/potential-refunds-us-supreme-court-overturns-ieepa-tariffs"
+        }
+      ],
+      "added": "2026-11-25"
+    },
+    {
+      "date": "2026-05-07",
+      "dateLabel": "7 May 2026",
+      "phase": "law",
+      "title": "Trade court rules the temporary 10% tariff unlawful, but most importers keep paying",
+      "summary": "The US Court of International Trade ruled 2–1 that the Section 122 surcharge went beyond what the law allows. The majority said the law is meant for specific balance-of-payments problems, not the trade deficits the order cited, per Skadden. Relief applied only to the three plaintiffs: Washington state and two small importers. Everyone else kept paying. The government appealed the next day, and the appeals court paused the ruling while it hears the case, per Skadden and ExFreight.",
+      "status": "Ruled · under appeal",
+      "differs": "Skadden reports a temporary stay on 12 May; ExFreight dates the appeals court's stay pending appeal to 11 June.",
+      "numbers": [
+        {
+          "k": "Vote",
+          "v": "2–1"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Skadden",
+          "url": "https://www.skadden.com/insights/publications/2026/05/us-trade-court-strikes-down-section-122-tariffs",
+          "primary": true
+        },
+        {
+          "name": "Ashurst Perkins Coie",
+          "url": "https://www.ashurstperkinscoie.com/en/insights/section-122-tariffs-ruled-unlawful/"
+        },
+        {
+          "name": "ExFreight",
+          "url": "https://www.exfreight.com/ieepa-reciprocal-tariffs-2025-2026-country-rates-and-importer-guide/"
+        }
+      ],
+      "added": "2026-11-25"
+    },
+    {
+      "date": "2026-07-24",
+      "dateLabel": "24 Jul 2026",
+      "phase": "trade",
+      "key": true,
+      "title": "New 10% or 12.5% 'forced labour' tariffs on 60 economies replace the temporary tariff",
+      "summary": "As the 150-day Section 122 tariff ended, new Section 301 tariffs took effect on imports from 60 economies. USTR based them on findings about forced labour. Nineteen economies, including India, Canada, Mexico, the UK, Bangladesh and Indonesia, face 10%. Forty-one, including China, Vietnam, Singapore, Thailand and Brazil, face 12.5%. For the EU and Taiwan the 10% is a combined cap that includes normal duties, and for Japan, South Korea and Switzerland the cap is 12.5%. Goods covered by Section 232 and qualifying goods from Canada and Mexico under their trade pact are exempt. USTR says the tariffs affect 99.4% of US imports, per Sandler, Travis & Rosenberg.",
+      "status": "Confirmed · USTR",
+      "differs": "Sandler, Travis & Rosenberg's headline says 86 countries, but its own lists match the 60 economies given by Baker McKenzie and EY.",
+      "numbers": [
+        {
+          "k": "India",
+          "v": "10%"
+        },
+        {
+          "k": "China",
+          "v": "12.5%"
+        },
+        {
+          "k": "Economies covered",
+          "v": "60"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Baker McKenzie",
+          "url": "https://globalimportblog.bakermckenzie.com/2026/07/24/united-states-new-10-to-12-5-section-301-forced-labor-tariffs-on-over-60-countries-take-effect-july-24-2026-replacing-current-10-section-122-duties/",
+          "primary": true
+        },
+        {
+          "name": "EY",
+          "url": "https://taxnews.ey.com/news/2026-1607-ustr-finalizes-section-301-forced-labor-tariffs-on-60-economies-additional-tariffs-of-10-percent-or-125-percent-take-effect-24-july-2026"
+        },
+        {
+          "name": "Sandler, Travis & Rosenberg",
+          "url": "https://www.strtrade.com/trade-news-resources/str-trade-report/july/forced-labor-tariffs-imposed-on-86-countries"
+        }
+      ],
+      "added": "2026-11-25"
+    },
+    {
+      "date": "2026-11-25",
+      "dateLabel": "25 Nov 2026",
+      "phase": "trade",
+      "key": true,
+      "title": "US proposes new tariffs on 14 economies: up to 25% for India, 35% for Vietnam",
+      "summary": "USTR Jamieson Greer found that 14 of the 16 economies investigated since March have unfair excess-capacity practices, and proposed new Section 301 tariffs. The proposed rates are up to 35% for Vietnam, 25% for India, 20% for China and Singapore, 18% for Bangladesh, Cambodia, Indonesia, Malaysia and Thailand, and 15% for the EU, Japan, South Korea, Taiwan and Switzerland. Several would be lower with a trade deal: India 17%, Vietnam 20%, Singapore 10%. The rates are 'net of' existing Section 301 tariffs, meaning they count the July duties rather than simply adding to them. Some goods would be exempt; it is not yet clear whether medicines are among them, per Becker's Hospital Review. No decision was made on Mexico or Norway. Nothing takes effect yet: comments are due by 5 January and hearings start on 25 January, and Greer said final regulatory steps must be completed first.",
+      "status": "Proposed · USTR",
+      "differs": "AFP, quoting a US official, reports a total tariff of 40% for China and 20% for the EU, Japan, Switzerland and Bangladesh, per Bombay Samachar. These may include other duties; USTR's release lists up to 20% for China and 15% for the EU, Japan and Switzerland.",
+      "numbers": [
+        {
+          "k": "India (proposed)",
+          "v": "up to 25%; 17% with a deal"
+        },
+        {
+          "k": "Vietnam",
+          "v": "up to 35%"
+        },
+        {
+          "k": "China",
+          "v": "up to 20%"
+        },
+        {
+          "k": "EU, Japan, Korea",
+          "v": "15%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "USTR",
+          "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+          "primary": true
+        },
+        {
+          "name": "Becker's Hospital Review",
+          "url": "https://www.beckershospitalreview.com/legal-regulatory-issues/trump-admin-proposes-new-tariffs-citing-pharma-and-medical-device-sectors-6-notes/"
+        },
+        {
+          "name": "Bombay Samachar (AFP)",
+          "url": "https://english.bombaysamachar.com/international/us-proposes-tariffs-india-china-section-301-excess-capacity/"
+        }
+      ],
+      "added": "2026-11-25"
+    },
+    {
+      "date": "2026-11-25",
+      "dateLabel": "25 Nov 2026",
+      "phase": "trade",
+      "title": "Greer says the proposed tariffs are unlikely to start for at least a couple of months",
+      "summary": "US Trade Representative Jamieson Greer told CNBC's Squawk Box: \"I don't think any of these would actually take effect earlier than a couple months from now.\" He said that for most of the 14 economies the new rates would \"top up a few percentage points\" once existing duties are counted. Stocktwits reports Greer said China is an exception: the roughly 25% first-term duties on about two-thirds of Chinese imports would stay, with the proposed 20% added on top, while about $30 billion of Chinese goods would be exempt. Greer also said the US is \"sticking to the deals\" it has, naming China, Thailand, India and the EU. India's commerce ministry said India \"does not have structural excess capacity in any sector.\"",
+      "status": "Stated · USTR Jamieson Greer (to CNBC)",
+      "numbers": [
+        {
+          "k": "Earliest start",
+          "v": "not before ≈ 2 months (Greer)"
+        },
+        {
+          "k": "China exemption",
+          "v": "≈ $30 bn of goods (Stocktwits)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "NationPress (IANS)",
+          "url": "https://www.nationpress.com/international/us-tariffs-on-india-months-away-says-greer",
+          "primary": true
+        },
+        {
+          "name": "Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/us-targets-china-eu-india-with-new-tariff-proposal-greer-says-china-s-20-rate-to-be-added-to-older-duties/cNbH1VHR9mS"
+        },
+        {
+          "name": "Morung Express (IANS)",
+          "url": "https://www.morungexpress.com/dont-think-proposed-tariffs-would-take-effect-earlier-than-couple-months-from-now-us-trade-representative"
+        }
+      ],
+      "added": "2026-11-26"
+    },
+    {
+      "date": "2026-11-25",
+      "dateLabel": "25 Nov 2026",
+      "phase": "trade",
+      "title": "US proposes a 10% tariff on Brazilian aircraft and higher duties on out-of-quota sugar",
+      "summary": "The US Trade Representative proposed changing its Section 301 action on Brazil, per a Federal Register notice described by EY and GHY. It would end the exemption for finished Brazilian aircraft and add a 10% duty. It would also replace the 25% duty on some Brazilian sugar with fixed duties of $0.44 a kilo for raw cane sugar and $0.60 a kilo for raw beet and refined sugar, applying to above-quota imports from all countries, not only Brazil. USTR said Brazil \"has made insufficient progress\". Written comments are due by 30 December and a public hearing is set for 14 January 2027.",
+      "status": "Confirmed · USTR (Federal Register notice)",
+      "sources": [
+        {
+          "name": "EY Tax News",
+          "url": "https://taxnews.ey.com/news/2026-2541-ustr-proposes-modifying-section-301-action-on-brazil-to-impose-additional-duties-on-out-of-quota-sugar-and-finished-aircraft-comment-period-and-hearing-announced",
+          "primary": true
+        },
+        {
+          "name": "GHY",
+          "url": "https://www.ghy.com/trade-compliance/us-proposes-10-tariff-on-brazilian-aircraft-and-higher-out-of-quota-sugar-tariff-under-section-301"
+        }
+      ],
+      "added": "2026-12-03"
+    },
+    {
+      "date": "2026-11-26",
+      "dateLabel": "26 Nov 2026",
+      "phase": "trade",
+      "title": "China, Japan, the EU and Singapore push back against the proposed tariffs",
+      "summary": "Several of the 14 economies named in the US proposal objected on 26 November, AP reports. China's foreign ministry spokesperson Guo Jiakun said \"tariff wars and trade wars serve no one's interests\" and that China would take \"necessary measures\" to defend its interests; China called the idea of its 'overcapacity' a false premise. Japan's Chief Cabinet Secretary Minoru Kihara said Japan has no \"structural excess production capacity\" and that the government had conveyed its position to the US. The EU rejected the premise that Europe is a source of structural overcapacity. Singapore's trade ministry said it was \"very disappointed\". Malaysia said it has no excess capacity that distorts markets and will keep talking to the US. Vietnam said it is working with the US on a trade deal, and Thailand said its proposed cap of 18% was better than expected. AP's report does not mention a response from India. Overcapacity means producing far more than a country uses at home, often with state support, and exporting the surplus.",
+      "status": "Stated · governments of China, Japan, the EU, Singapore, Malaysia, Vietnam and Thailand (via AP)",
+      "numbers": [
+        {
+          "k": "China, proposed",
+          "v": "20%"
+        },
+        {
+          "k": "Japan and EU, proposed",
+          "v": "up to 15%"
+        },
+        {
+          "k": "Thailand, proposed cap",
+          "v": "18%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "MPR News (AP)",
+          "url": "https://www.mprnews.org/story/2026/11/26/china-and-other-us-trading-partners-hit-back-at-trumps-new-tariff-plans",
+          "primary": true
+        }
+      ],
+      "added": "2026-11-28"
+    },
+    {
+      "date": "2026-12-02",
+      "dateLabel": "2 Dec 2026",
+      "phase": "trade",
+      "title": "Mexico seeks lower US car and metals tariffs in talks on an interim deal",
+      "summary": "Mexico's ambassador to Washington, Roberto Lazzeri, said an interim trade deal with the US could come by mid-December, per Reuters. He said it depends on the US cutting its Section 232 tariffs on cars and metals and exempting Mexico from any future Section 301 duties. Asked whether Presidents Trump and Sheinbaum could sign it at the G20 summit on 14–15 December, he said: \"It's always possible.\" Canada's chief trade negotiator with the US, Janice Charette, said Canada is also looking to the G20 for a similar deal.",
+      "status": "Stated · Mexico's ambassador; Reported · Reuters",
+      "sources": [
+        {
+          "name": "Reuters via WKZO",
+          "url": "https://wkzo.com/2026/12/02/mexico-wants-lower-us-autos-metals-tariffs-exemptions-from-future-duties-envoy-says",
+          "primary": true
+        }
+      ],
+      "added": "2026-12-03"
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "3 Dec 2026",
+      "phase": "law",
+      "title": "Class action seeks up to $31 billion in refunds of the struck-down temporary tariff",
+      "summary": "A legal nonprofit, the Liberty Justice Center, filed a class action on 3 December seeking refunds of up to $31 billion for businesses that paid the temporary Section 122 tariff, Reuters reports. The tariff was in force for about five months in 2026. In May the US Court of International Trade ruled it illegal but limited refunds to the three importers that had sued; the government has appealed. The new suit, filed for a food importer and a chemical company, asks the trade court to extend refunds to other importers if that appeal fails. A class action is a case brought on behalf of a whole group. The court has not ruled on it.",
+      "status": "Filed · not ruled on",
+      "numbers": [
+        {
+          "k": "Refunds sought",
+          "v": "up to $31 billion"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters (via 104.9 The Wolf)",
+          "url": "https://www.1049thewolf.com/2026/12/03/lawsuit-seeks-31-billion-in-refunds-from-us-for-expired-global-tariffs/",
+          "primary": true
+        },
+        {
+          "name": "piQ Markets",
+          "url": "https://piqmarkets.com/story/liberty-justice-center-sues-us-over-31-billion-in-expired-tariff-refunds"
+        }
+      ],
+      "added": "2026-12-04"
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 Dec 2026",
+      "phase": "trade",
+      "title": "New US tariffs and minimum import prices on solar panels and parts take effect",
+      "summary": "US tariffs on imported solar products took effect at 12:01 am US Eastern time on 4 December, under a proclamation Trump signed on 6 August using Section 232, a national-security trade law. They add a 15% tariff on polysilicon ingots, wafers, solar cells and solar modules, and set minimum import prices: $21 a kilogram for raw polysilicon, $100 a kilogram for ingots and wafers, 22 cents a watt for cells and 38 cents a watt for modules, per law firm Wiley. For Japan, South Korea, Taiwan, Switzerland, Liechtenstein and EU countries the total duty is generally 15%; for the UK the extra rate is 10%, per Wiley. Polysilicon is the material most solar panels are made from. The median panel price in the US rose 35% from July to October, to 38.5 cents a watt, according to data firm Anza cited by Canary Media. Pavel Molchanov of Raymond James said \"Americans will continue to pay higher costs for their solar equipment\", while US makers Qcells and T1 Energy welcomed the tariffs.",
+      "status": "Official data",
+      "numbers": [
+        {
+          "k": "Extra tariff",
+          "v": "15%"
+        },
+        {
+          "k": "Minimum price, modules",
+          "v": "$0.38 a watt"
+        },
+        {
+          "k": "Minimum price, cells",
+          "v": "$0.22 a watt"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Wiley (law firm alert)",
+          "url": "https://www.wiley.law/alert-Trump-Administration-Imposes-Section-232-Tariffs-and-Minimum-Import-Prices-on-Polysilicon-and-its-Derivatives",
+          "primary": true
+        },
+        {
+          "name": "Canary Media (via Now.Solar)",
+          "url": "https://now.solar/2026/12/04/how-americas-solar-industry-is-reacting-as-big-new-tariffs-set-in-canary-media/"
+        },
+        {
+          "name": "Hashtag Investing",
+          "url": "https://www.hashtaginvesting.com/blog/trumps-new-15-solar-product-tariff-takes-effect-against-canada-as-washington-imposes-minimum-import-prices"
+        }
+      ],
+      "added": "2026-12-05"
+    },
+    {
+      "date": "2026-12-09",
+      "dateLabel": "9 Dec 2026",
+      "phase": "trade",
+      "title": "Sheinbaum says a G20 meeting with Trump depends on an interim trade deal",
+      "summary": "Mexican President Claudia Sheinbaum said a meeting with President Trump at next week's G20 summit in Florida depends on reaching an interim trade agreement that would ease US tariffs on Mexican goods, per Reuters. \"We're very far along, but there are still some issues which we are not in agreement on,\" she said on 9 December. Mexico wants relief from US tariffs on cars, steel and aluminium. Sheinbaum said on 8 December that talks would continue if there is no deal at the summit. The deal is separate from the wider review of the USMCA, the North American trade pact. Mexico's carmakers' association, AMIA, said on 8 December it now seeks a cut in the US tariff on Mexican-made vehicles from 25% to 15%, rather than its removal, per Reuters and The Rio Times. Neither government has published terms.",
+      "status": "Stated · Claudia Sheinbaum; Reported · Reuters",
+      "sources": [
+        {
+          "name": "Reuters (via KRRO)",
+          "url": "https://krro.com/2026/12/09/us-mexico-meeting-at-g20-hinges-on-trade-deal-sheinbaum-says/",
+          "primary": true
+        },
+        {
+          "name": "The Rio Times",
+          "url": "https://riotimesonline.com/the-big-read-mexico-9-december-2026"
+        }
+      ],
+      "added": "2026-12-10"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "10 Dec 2026",
+      "phase": "trade",
+      "title": "Trump says the US–China trade truce due to end on 10 January will be extended",
+      "summary": "President Trump told reporters at the White House on Thursday that the US will extend its trade truce with China, which was due to expire on 10 January. \"We'll extend it, yeah, and we'll do better,\" he said, adding that China is \"going to buy a lot more soybeans and other things\" (AP, Al Jazeera). He did not say for how long. Under the truce, reached in Busan, South Korea, in 2025, the US cut tariffs on Chinese goods and eased some export limits, and China made it easier to get rare earths, per AP and Al Jazeera. Trump and Xi Jinping are due to meet at the G20 summit in Florida next week. The Chinese embassy did not immediately comment (AP).",
+      "status": "Stated · Donald Trump (via AP, Al Jazeera)",
+      "numbers": [
+        {
+          "k": "Truce was due to end",
+          "v": "10 Jan 2027"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AP (via ClickOnDetroit)",
+          "url": "https://www.clickondetroit.com/business/2026/12/10/trump-says-us-and-china-will-extend-a-trade-truce-set-to-expire-jan-10-as-he-prepares-to-meet-xi/",
+          "primary": true
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china"
+        }
+      ],
+      "added": "2026-12-11"
+    },
+    {
+      "date": "2026-12-11",
+      "dateLabel": "11 Dec 2026",
+      "phase": "trade",
+      "title": "US opens a national-security trade investigation into battery imports",
+      "summary": "The Commerce Department has been investigating imports of batteries and their parts since 3 November under Section 232, a law that lets the president limit imports that threaten national security; it became public after markets closed on 11 December. The probe covers battery cells, anodes, cathodes, electrolytes and storage systems for power grids, electric vehicles and defence. The notice asks whether \"additional measures, including tariffs or quotas, are necessary.\" Comments are due by 6 January 2027. What it means: new tariffs on batteries could raise prices of electric cars and home and grid storage in the US.",
+      "status": "Official (Commerce notice), reported",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "24/7 Wall St",
+          "url": "https://247wallst.com/investing/2026/12/12/commerce-is-probing-battery-imports-fluence-enphase-and-tesla-stock-are-in-the-line-of-fire/",
+          "primary": true
+        },
+        {
+          "name": "The Energy News Beat",
+          "url": "https://theenergynewsbeat.substack.com/p/commerce-opens-a-section-232-battery"
+        }
+      ],
+      "added": "2026-12-13"
+    },
+    {
+      "date": "2026-12-12",
+      "dateLabel": "12 Dec 2026",
+      "phase": "trade",
+      "title": "White House says Trump will sign a Vietnam trade deal and meet Xi at the G20",
+      "summary": "Trump will sign a trade agreement with Vietnam's President To Lam at the G20 summit at Trump National Doral, near Miami, the White House said on 12 December, per Reuters. No terms were given. Trump and Xi Jinping will hold a meeting and dinner on Tuesday, their fourth meeting this year; the White House does not expect an announcement from it. On the US–China truce, which caps US tariffs on Chinese goods at 20% and ends on 10 January, a US official said \"there's no reason not to extend the truce, and that's what we hope happens.\" An official also said there is a \"good chance\" of announcing \"substantial completion\" of a trade deal with India.",
+      "status": "Stated · White House (via Reuters)",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Reuters (via WTVB)",
+          "url": "https://wtvbam.com/2026/12/12/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says/",
+          "primary": true
+        }
+      ],
+      "link": "india-us-trade-deal",
+      "added": "2026-12-13"
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "14 Dec 2026",
+      "phase": "trade",
+      "title": "Trump signs a trade deal with Vietnam and announces one with India at the G20; no deal with Mexico",
+      "summary": "Trump and Vietnam's President To Lam signed a trade agreement on 14 December at the G20 summit at Trump National Doral, near Miami, per Reuters. Trump called it \"a gold standard trade deal\" and said Vietnam would remove tariffs on almost all US exports and other trade barriers. Vietnamese firms agreed to buy more than $2.6 billion of US farm goods, per Reuters, and more than 20 Boeing 777 planes would be sold to a Vietnamese airline, per AP (via Just the News). The US tariff rate on Vietnamese goods under the deal was not given; the US had proposed up to 35% on 25 November. The US and India also announced a \"substantial conclusion\" of talks on an interim deal. Mexico's President Claudia Sheinbaum said there would be no deal with the US at the summit: \"We agreed on Friday that we wouldn't sign it now, but that we would keep working,\" per AP. At the opening session Xi Jinping said: \"Protectionism cannot protect or nurture new industries or new jobs\"; Trump said: \"The tariffs are rewarding businesses because when you build in the United States, there's no tariff,\" per Reuters. The two are due to discuss extending their trade truce on 15 December.",
+      "status": "Confirmed · Reuters, AP",
+      "numbers": [
+        {
+          "k": "Vietnam farm purchases",
+          "v": "$2.6 bn+"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/economy/policy/articles/trump-vietnamese-president-lam-sign-205829807.html",
+          "primary": true
+        },
+        {
+          "name": "Just the News (AP)",
+          "url": "https://justthenews.com/nation/economy/us-vietnam-sign-trade-deal-g20-summit-including-boeing-planes-and-end-tariffs-us"
+        },
+        {
+          "name": "KRCG (AP)",
+          "url": "https://krcgtv.com/news/nation-world/mexico-us-fail-to-strike-a-trade-deal-as-g20-summit-kicks-off-mexican-president-says"
+        },
+        {
+          "name": "Reuters (via MarketScreener)",
+          "url": "https://www.marketscreener.com/news/xi-trump-split-on-tariffs-ahead-of-trade-talks-at-g20-summit-ce7850deda81f32c"
+        }
+      ],
+      "link": "india-us-trade-deal",
+      "added": "2026-12-15"
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "15 Dec 2026",
+      "phase": "trade",
+      "title": "US trade chief expects a short extension of the China truce as Trump hosts Xi on the G20's last day",
+      "summary": "On the last day of the G20 summit at Trump National Doral, near Miami, US Trade Representative Jamieson Greer told Reuters the US–China trade truce, which ends on 10 January, could be extended: \"I think we'll have an opportunity to extend it if we continue on this trajectory.\" He said he prefers short extensions: \"I think having short extensions keeps everyone a little more honest.\" Greer said China's shipments of rare earths, metals used in electronics and cars, have improved but are \"not in the value and the pace that we would want and expect.\" He described the Trump–Xi meeting as \"really about stock-taking\". Trump was due to host Xi Jinping for a private dinner after his closing press conference on 15 December; no outcome had been announced when Newspin checked. The summit ended with a US-issued text, the Doral Declaration, which Brazil did not sign; Brazil objected in part to trade wording it said could weaken World Trade Organization rules and legitimise one-sided measures such as US tariffs, per Roya News and Pollar (citing El País and other outlets). What it means: until both sides announce an extension, the truce that caps US tariffs on Chinese goods still ends on 10 January.",
+      "status": "Stated",
+      "numbers": [
+        {
+          "k": "US–China truce ends",
+          "v": "10 Jan 2027 (unless extended)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters (via ThePrint)",
+          "url": "https://theprint.in/world/us-trade-chief-eyes-short-term-china-truce-extension-ahead-of-trump-xi-dinner/3127739/",
+          "primary": true
+        },
+        {
+          "name": "World Today News (citing Reuters)",
+          "url": "https://www.world-today-news.com/trump-xi-meet-at-g20-to-extend-trade-truce-rare-earths-a-friction-point/"
+        },
+        {
+          "name": "The Hill (schedule)",
+          "url": "https://thehill.com/homenews/administration/6280536-live-updates-trump-g20-house-senate/amp/"
+        },
+        {
+          "name": "Roya News",
+          "url": "https://en.royanews.tv/news/77259"
+        },
+        {
+          "name": "Pollar",
+          "url": "https://pollar.news/en/event/brazil-skips-g20-doral-declaration"
+        }
+      ],
+      "added": "2026-12-16"
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "16 Dec 2026",
+      "phase": "trade",
+      "title": "China says Trump offered more chip exports at the Miami dinner; no truce extension announced",
+      "summary": "Trump hosted Chinese President Xi Jinping for dinner in Miami on 15 December after the G20 summit. Neither side announced an extension of the US–China trade truce, which ends on 10 January, per Bloomberg (via Yahoo Finance). China's state news agency Xinhua said on 16 December that Trump told Xi the US is willing to export more chips to China, without saying which, and that \"both sides agreed to cooperate in the chip sector\". Xinhua also said Trump told Xi that US policy on Taiwan \"has not changed\". The White House had not given its own account, per Bloomberg. What it means: tariffs on Chinese goods stay capped under the truce until 10 January, and it is still unclear what happens after that.",
+      "status": "Stated · Xinhua (China's account)",
+      "numbers": [],
+      "sources": [
+        {
+          "name": "Xinhua",
+          "url": "https://english.news.cn/20261216/fc1527e654f3471b8bb644a2cf528ecc/c.html",
+          "primary": true
+        },
+        {
+          "name": "Bloomberg (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/technology/articles/china-says-trump-vowed-cooperate-055940542.html"
+        }
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "date": "2026-12-17",
+      "dateLabel": "17 Dec 2026",
+      "phase": "trade",
+      "title": "US ambassador says Trump could delay the threatened 1 January rise in Canada auto tariffs if talks progress",
+      "summary": "US Ambassador to Canada Pete Hoekstra said Trump could put off his threatened doubling of tariffs on Canadian cars, trucks and auto parts to 50% on 1 January if the two sides make \"progress\" in trade talks, per The Canadian Press (via Global News). He also said Canada should take the threat \"very, very seriously\" and, per Money.ca, that there is a \"high probability\" the higher tariffs start on 1 January or shortly after. The current rate is 25%. Trump announced the rise on social media in August after talks broke down; he has not yet signed an order to put it in place, per The Canadian Press. Prime Minister Mark Carney did not hold a one-to-one meeting with Trump at the G20 near Miami, but the two sides' trade negotiators met on 15 December; Carney said Canada is \"not going to sign a bad deal\", per Money.ca. What it means: unless a deal or a delay comes first, Canadian-made vehicles and parts could cost US buyers more from the new year.",
+      "status": "Stated · US ambassador",
+      "numbers": [
+        {
+          "k": "Canada auto tariff now",
+          "v": "25%"
+        },
+        {
+          "k": "Threatened from 1 Jan",
+          "v": "50%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Canadian Press (via Global News)",
+          "url": "https://globalnews.ca/news/12196470/trump-jan-1-tariff-hike-hoekstra",
+          "primary": true
+        },
+        {
+          "name": "Money.ca",
+          "url": "https://money.ca/news/economy/trump-canada-auto-tariffs-jan-1-trade-deal"
+        }
+      ],
+      "added": "2026-12-18"
+    },
+    {
+      "date": "2026-12-17",
+      "dateLabel": "17 Dec 2026",
+      "phase": "trade",
+      "title": "China says it is working with the US on extending the trade truce that ends 10 January",
+      "summary": "China's commerce ministry said on Thursday 17 December that the two sides would \"continue to strengthen communication\" and \"implement the further extension\" of their trade arrangement, per Fortune. The truce, agreed in October 2025, holds US tariffs on Chinese goods at an agreed 20% and eases China's export controls on critical minerals. It has already been extended once by two months and now ends on 10 January 2027. President Trump had said on 10 December: \"We'll extend it, yeah, and we'll do better\" (Fortune, The Deep Dive). No length or start date has been announced. What it means: both governments say they want the truce to go on, but nothing is final yet.",
+      "status": "Stated · China's commerce ministry",
+      "numbers": [
+        {
+          "k": "Truce ends",
+          "v": "10 Jan 2027"
+        },
+        {
+          "k": "Agreed US tariff level",
+          "v": "20%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/12/18/china-confirms-its-working-with-the-u-s-to-extend-fragile-trade-truce-ahead-of-jan-10-deadline/",
+          "primary": true
+        },
+        {
+          "name": "The Deep Dive",
+          "url": "https://thedeepdive.ca/china-gets-trade-assurances-from-trump-while-canada-waits/"
+        }
+      ],
+      "added": "2026-12-21"
+    },
+    {
+      "date": "2026-12-18",
+      "dateLabel": "18 Dec 2026",
+      "phase": "law",
+      "title": "Trade court orders tariff refunds for importers that never sued",
+      "summary": "Judge Richard Eaton of the US Court of International Trade ruled on 18 December that refunds of the tariffs struck down by the Supreme Court must also go to importers that did not file their own lawsuits. The class covers importers that paid the emergency-law (IEEPA) duties between 1 February 2025 and 19 February 2026. Customs must update its refund system within 60 days to accept their claims, including on older entries that would otherwise be barred. Sourcing Journal and FreightWaves say this could unlock more than $30 billion in further refunds. The government has returned about $138 billion of the $166 billion it collected under those tariffs, Sourcing Journal reports. The government says it is considering an appeal. What it means: many more businesses could get tariff money back, probably from around March.",
+      "status": "Confirmed · Court of International Trade (appeal possible)",
+      "numbers": [
+        {
+          "k": "Possible further refunds",
+          "v": "more than $30 billion (Sourcing Journal, FreightWaves)"
+        },
+        {
+          "k": "Refunded so far",
+          "v": "≈ $138bn of $166bn (Sourcing Journal)"
+        },
+        {
+          "k": "Deadline for Customs",
+          "v": "60 days"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Sourcing Journal via Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/trade-court-rules-government-must-230203070.html",
+          "primary": true
+        },
+        {
+          "name": "FreightWaves",
+          "url": "https://www.freightwaves.com/news/trade-court-extends-ieepa-tariff-refunds-to-importers-who-never-sued-opening-door-to-30-billion"
+        }
+      ],
+      "added": "2026-12-22"
+    },
+    {
+      "date": "2026-12-23",
+      "dateLabel": "23 Dec 2026",
+      "phase": "trade",
+      "key": true,
+      "title": "US and China extend their trade truce by six months, to 10 July 2027",
+      "summary": "Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer said on Wednesday 23 December that the US and China had agreed to extend their trade truce by six months, to 10 July 2027, per AP (via PBS) and Al Jazeera. The truce had been due to end on 10 January. Their joint statement said the extension \"avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries.\" AP said both sides agreed to keep tariffs on each other low and to ease export limits, such as on China's rare-earth materials. President Trump said: \"Both sides will avoid further escalation. That means tariffs.\" China's commerce ministry confirmed the extension on Thursday, per Al Jazeera, saying it \"will bring greater certainty and stability\" and that details on putting it into effect would follow. The two countries still disagree over exports of advanced AI chips; AP said Congress has passed a bill tightening China's access to US chips that Trump has not yet signed. What it means: tariffs between the world's two biggest economies should stay where they are until July, which reduces the risk of sudden price rises on traded goods.",
+      "status": "Confirmed · US Treasury and USTR; China's commerce ministry",
+      "numbers": [
+        {
+          "k": "Truce now ends",
+          "v": "10 Jul 2027"
+        },
+        {
+          "k": "Previous end date",
+          "v": "10 Jan 2027"
+        }
+      ],
+      "sources": [
+        {
+          "name": "PBS NewsHour (AP)",
+          "url": "https://www.pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months",
+          "primary": true
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+        }
+      ],
+      "differs": "AP (via PBS) said the Chinese embassy had not yet commented; Al Jazeera, published later, reports the commerce ministry's confirmation on 24 December. Neither report gives the tariff rates that apply under the extension.",
+      "added": "2026-12-24"
+    },
+    {
+      "date": "2026-12-30",
+      "dateLabel": "30 Dec 2026",
+      "phase": "trade",
+      "title": "Trump sets a 15% tariff on refined copper imports from 1 January, rising to 30% in 2028",
+      "summary": "President Trump signed a proclamation on Wednesday 30 December putting a 15% tariff on imports of refined copper, including copper alloys, from 1 January 2027, the White House said. The rate rises to 30% on 1 January 2028. It uses Section 232 of a 1962 trade law, which lets the president set tariffs on national security grounds, after an investigation that began in February 2025 (Reuters, via Investing.com). Trump wrote: \"I determine that it is necessary and appropriate to impose an import duty on refined copper of 15 percent starting on January 1, 2027.\" The White House said the Commerce Department would propose more copper products for tariffs \"in the coming weeks\". Chile supplies 46% of US refined copper imports, followed by Canada, Congo, Peru and Mexico, according to the research firm CRU, cited by Reuters. US copper prices rose as much as 19% on 31 December before settling back to about 10% higher. What it means: copper is used in wiring, cars and electronics, so the tariff can raise costs for US manufacturers and builders.",
+      "status": "Confirmed · White House",
+      "numbers": [
+        {
+          "k": "Tariff from 1 Jan 2027",
+          "v": "15%"
+        },
+        {
+          "k": "From 1 Jan 2028",
+          "v": "30%"
+        },
+        {
+          "k": "Chile's share of US refined copper imports",
+          "v": "46% (CRU)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "White House fact sheet",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+          "primary": true
+        },
+        {
+          "name": "Reuters (via Investing.com)",
+          "url": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443"
+        },
+        {
+          "name": "Business Recorder (Reuters)",
+          "url": "https://www.brecorder.com/news/40456142/trump-imposes-15-tariff-on-refined-copper-imports-from-january-1"
+        }
+      ],
+      "added": "2027-01-01"
     }
-   ],
-   "sources": [
-    {
-     "name": "Troutman Pepper Locke",
-     "url": "https://www.troutman.com/insights/supreme-court-strikes-down-ieepa-tariffs-trump-responds-with-section-122-global-surcharge/",
-     "primary": true
-    },
-    {
-     "name": "Skadden",
-     "url": "https://www.skadden.com/insights/publications/2026/05/us-trade-court-strikes-down-section-122-tariffs"
-    },
-    {
-     "name": "ExFreight",
-     "url": "https://www.exfreight.com/ieepa-reciprocal-tariffs-2025-2026-country-rates-and-importer-guide/"
-    }
-   ],
-   "added": "2026-11-25"
-  },
-  {
-   "date": "2026-03-11",
-   "dateLabel": "11 Mar 2026",
-   "phase": "trade",
-   "title": "US opens 'excess capacity' investigations into 16 economies",
-   "summary": "The US Trade Representative (USTR) opened Section 301 investigations into whether 16 economies have built far more factory capacity than they can use, flooding world markets with cheap goods. They are China, the EU, India, Japan, South Korea, Taiwan, Vietnam, Singapore, Switzerland, Norway, Indonesia, Malaysia, Cambodia, Thailand, Bangladesh and Mexico. Section 301 lets the US respond to trade practices it finds unfair, and unlike Section 122 it has no time limit. Hearings ran from 5 to 8 May. USTR later said it heard from nearly 140 witnesses and received 1,070 comments.",
-   "status": "Official · USTR",
-   "numbers": [
-    {
-     "k": "Economies investigated",
-     "v": "16"
-    }
-   ],
-   "sources": [
-    {
-     "name": "USTR notice",
-     "url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/USTR%20301%20FRN%20Industrial%20Excess%20Capacity%203-11-26.pdf",
-     "primary": true
-    },
-    {
-     "name": "USTR (25 Nov release)",
-     "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
-    }
-   ],
-   "added": "2026-11-25"
-  },
-  {
-   "date": "2026-04-20",
-   "dateLabel": "20 Apr 2026",
-   "phase": "policy",
-   "title": "US customs opens a system to refund the struck-down tariffs",
-   "summary": "US Customs and Border Protection opened the first phase of CAPE, a system for importers to claim back IEEPA tariffs, after the Court of International Trade ordered it to recalculate duties without them. Only the company that imported the goods can claim, not shoppers who paid higher prices. CBP says valid refunds are generally paid 60 to 90 days after a claim is accepted. By 11 September, about $134.7 billion in refunds had been accepted and about $122 billion sent to the Treasury for payment, according to CBP figures cited by ExFreight.",
-   "status": "Reported · ExFreight, citing CBP",
-   "numbers": [
-    {
-     "k": "Refunds accepted (11 Sep)",
-     "v": "≈ $134.7 bn"
-    }
-   ],
-   "sources": [
-    {
-     "name": "ExFreight",
-     "url": "https://www.exfreight.com/ieepa-reciprocal-tariffs-2025-2026-country-rates-and-importer-guide/",
-     "primary": true
-    },
-    {
-     "name": "Norton Rose Fulbright (background)",
-     "url": "https://www.nortonrosefulbright.com/en/knowledge/publications/20f2de87/potential-refunds-us-supreme-court-overturns-ieepa-tariffs"
-    }
-   ],
-   "added": "2026-11-25"
-  },
-  {
-   "date": "2026-05-07",
-   "dateLabel": "7 May 2026",
-   "phase": "law",
-   "title": "Trade court rules the temporary 10% tariff unlawful, but most importers keep paying",
-   "summary": "The US Court of International Trade ruled 2–1 that the Section 122 surcharge went beyond what the law allows. The majority said the law is meant for specific balance-of-payments problems, not the trade deficits the order cited, per Skadden. Relief applied only to the three plaintiffs: Washington state and two small importers. Everyone else kept paying. The government appealed the next day, and the appeals court paused the ruling while it hears the case, per Skadden and ExFreight.",
-   "status": "Ruled · under appeal",
-   "differs": "Skadden reports a temporary stay on 12 May; ExFreight dates the appeals court's stay pending appeal to 11 June.",
-   "numbers": [
-    {
-     "k": "Vote",
-     "v": "2–1"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Skadden",
-     "url": "https://www.skadden.com/insights/publications/2026/05/us-trade-court-strikes-down-section-122-tariffs",
-     "primary": true
-    },
-    {
-     "name": "Ashurst Perkins Coie",
-     "url": "https://www.ashurstperkinscoie.com/en/insights/section-122-tariffs-ruled-unlawful/"
-    },
-    {
-     "name": "ExFreight",
-     "url": "https://www.exfreight.com/ieepa-reciprocal-tariffs-2025-2026-country-rates-and-importer-guide/"
-    }
-   ],
-   "added": "2026-11-25"
-  },
-  {
-   "date": "2026-07-24",
-   "dateLabel": "24 Jul 2026",
-   "phase": "trade",
-   "key": true,
-   "title": "New 10% or 12.5% 'forced labour' tariffs on 60 economies replace the temporary tariff",
-   "summary": "As the 150-day Section 122 tariff ended, new Section 301 tariffs took effect on imports from 60 economies. USTR based them on findings about forced labour. Nineteen economies, including India, Canada, Mexico, the UK, Bangladesh and Indonesia, face 10%. Forty-one, including China, Vietnam, Singapore, Thailand and Brazil, face 12.5%. For the EU and Taiwan the 10% is a combined cap that includes normal duties, and for Japan, South Korea and Switzerland the cap is 12.5%. Goods covered by Section 232 and qualifying goods from Canada and Mexico under their trade pact are exempt. USTR says the tariffs affect 99.4% of US imports, per Sandler, Travis & Rosenberg.",
-   "status": "Confirmed · USTR",
-   "differs": "Sandler, Travis & Rosenberg's headline says 86 countries, but its own lists match the 60 economies given by Baker McKenzie and EY.",
-   "numbers": [
-    {
-     "k": "India",
-     "v": "10%"
-    },
-    {
-     "k": "China",
-     "v": "12.5%"
-    },
-    {
-     "k": "Economies covered",
-     "v": "60"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Baker McKenzie",
-     "url": "https://globalimportblog.bakermckenzie.com/2026/07/24/united-states-new-10-to-12-5-section-301-forced-labor-tariffs-on-over-60-countries-take-effect-july-24-2026-replacing-current-10-section-122-duties/",
-     "primary": true
-    },
-    {
-     "name": "EY",
-     "url": "https://taxnews.ey.com/news/2026-1607-ustr-finalizes-section-301-forced-labor-tariffs-on-60-economies-additional-tariffs-of-10-percent-or-125-percent-take-effect-24-july-2026"
-    },
-    {
-     "name": "Sandler, Travis & Rosenberg",
-     "url": "https://www.strtrade.com/trade-news-resources/str-trade-report/july/forced-labor-tariffs-imposed-on-86-countries"
-    }
-   ],
-   "added": "2026-11-25"
-  },
-  {
-   "date": "2026-11-25",
-   "dateLabel": "25 Nov 2026",
-   "phase": "trade",
-   "key": true,
-   "title": "US proposes new tariffs on 14 economies: up to 25% for India, 35% for Vietnam",
-   "summary": "USTR Jamieson Greer found that 14 of the 16 economies investigated since March have unfair excess-capacity practices, and proposed new Section 301 tariffs. The proposed rates are up to 35% for Vietnam, 25% for India, 20% for China and Singapore, 18% for Bangladesh, Cambodia, Indonesia, Malaysia and Thailand, and 15% for the EU, Japan, South Korea, Taiwan and Switzerland. Several would be lower with a trade deal: India 17%, Vietnam 20%, Singapore 10%. The rates are 'net of' existing Section 301 tariffs, meaning they count the July duties rather than simply adding to them. Some goods would be exempt; it is not yet clear whether medicines are among them, per Becker's Hospital Review. No decision was made on Mexico or Norway. Nothing takes effect yet: comments are due by 5 January and hearings start on 25 January, and Greer said final regulatory steps must be completed first.",
-   "status": "Proposed · USTR",
-   "differs": "AFP, quoting a US official, reports a total tariff of 40% for China and 20% for the EU, Japan, Switzerland and Bangladesh, per Bombay Samachar. These may include other duties; USTR's release lists up to 20% for China and 15% for the EU, Japan and Switzerland.",
-   "numbers": [
-    {
-     "k": "India (proposed)",
-     "v": "up to 25%; 17% with a deal"
-    },
-    {
-     "k": "Vietnam",
-     "v": "up to 35%"
-    },
-    {
-     "k": "China",
-     "v": "up to 20%"
-    },
-    {
-     "k": "EU, Japan, Korea",
-     "v": "15%"
-    }
-   ],
-   "sources": [
-    {
-     "name": "USTR",
-     "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
-     "primary": true
-    },
-    {
-     "name": "Becker's Hospital Review",
-     "url": "https://www.beckershospitalreview.com/legal-regulatory-issues/trump-admin-proposes-new-tariffs-citing-pharma-and-medical-device-sectors-6-notes/"
-    },
-    {
-     "name": "Bombay Samachar (AFP)",
-     "url": "https://english.bombaysamachar.com/international/us-proposes-tariffs-india-china-section-301-excess-capacity/"
-    }
-   ],
-   "added": "2026-11-25"
-  },
-  {
-   "date": "2026-11-25",
-   "dateLabel": "25 Nov 2026",
-   "phase": "trade",
-   "title": "Greer says the proposed tariffs are unlikely to start for at least a couple of months",
-   "summary": "US Trade Representative Jamieson Greer told CNBC's Squawk Box: \"I don't think any of these would actually take effect earlier than a couple months from now.\" He said that for most of the 14 economies the new rates would \"top up a few percentage points\" once existing duties are counted. Stocktwits reports Greer said China is an exception: the roughly 25% first-term duties on about two-thirds of Chinese imports would stay, with the proposed 20% added on top, while about $30 billion of Chinese goods would be exempt. Greer also said the US is \"sticking to the deals\" it has, naming China, Thailand, India and the EU. India's commerce ministry said India \"does not have structural excess capacity in any sector.\"",
-   "status": "Stated · USTR Jamieson Greer (to CNBC)",
-   "numbers": [
-    {
-     "k": "Earliest start",
-     "v": "not before ≈ 2 months (Greer)"
-    },
-    {
-     "k": "China exemption",
-     "v": "≈ $30 bn of goods (Stocktwits)"
-    }
-   ],
-   "sources": [
-    {
-     "name": "NationPress (IANS)",
-     "url": "https://www.nationpress.com/international/us-tariffs-on-india-months-away-says-greer",
-     "primary": true
-    },
-    {
-     "name": "Stocktwits",
-     "url": "https://stocktwits.com/news-articles/markets/equity/us-targets-china-eu-india-with-new-tariff-proposal-greer-says-china-s-20-rate-to-be-added-to-older-duties/cNbH1VHR9mS"
-    },
-    {
-     "name": "Morung Express (IANS)",
-     "url": "https://www.morungexpress.com/dont-think-proposed-tariffs-would-take-effect-earlier-than-couple-months-from-now-us-trade-representative"
-    }
-   ],
-   "added": "2026-11-26"
-  },
-  {
-   "date": "2026-11-25",
-   "dateLabel": "25 Nov 2026",
-   "phase": "trade",
-   "title": "US proposes a 10% tariff on Brazilian aircraft and higher duties on out-of-quota sugar",
-   "summary": "The US Trade Representative proposed changing its Section 301 action on Brazil, per a Federal Register notice described by EY and GHY. It would end the exemption for finished Brazilian aircraft and add a 10% duty. It would also replace the 25% duty on some Brazilian sugar with fixed duties of $0.44 a kilo for raw cane sugar and $0.60 a kilo for raw beet and refined sugar, applying to above-quota imports from all countries, not only Brazil. USTR said Brazil \"has made insufficient progress\". Written comments are due by 30 December and a public hearing is set for 14 January 2027.",
-   "status": "Confirmed · USTR (Federal Register notice)",
-   "sources": [
-    {
-     "name": "EY Tax News",
-     "url": "https://taxnews.ey.com/news/2026-2541-ustr-proposes-modifying-section-301-action-on-brazil-to-impose-additional-duties-on-out-of-quota-sugar-and-finished-aircraft-comment-period-and-hearing-announced",
-     "primary": true
-    },
-    {
-     "name": "GHY",
-     "url": "https://www.ghy.com/trade-compliance/us-proposes-10-tariff-on-brazilian-aircraft-and-higher-out-of-quota-sugar-tariff-under-section-301"
-    }
-   ],
-   "added": "2026-12-03"
-  },
-  {
-   "date": "2026-11-26",
-   "dateLabel": "26 Nov 2026",
-   "phase": "trade",
-   "title": "China, Japan, the EU and Singapore push back against the proposed tariffs",
-   "summary": "Several of the 14 economies named in the US proposal objected on 26 November, AP reports. China's foreign ministry spokesperson Guo Jiakun said \"tariff wars and trade wars serve no one's interests\" and that China would take \"necessary measures\" to defend its interests; China called the idea of its 'overcapacity' a false premise. Japan's Chief Cabinet Secretary Minoru Kihara said Japan has no \"structural excess production capacity\" and that the government had conveyed its position to the US. The EU rejected the premise that Europe is a source of structural overcapacity. Singapore's trade ministry said it was \"very disappointed\". Malaysia said it has no excess capacity that distorts markets and will keep talking to the US. Vietnam said it is working with the US on a trade deal, and Thailand said its proposed cap of 18% was better than expected. AP's report does not mention a response from India. Overcapacity means producing far more than a country uses at home, often with state support, and exporting the surplus.",
-   "status": "Stated · governments of China, Japan, the EU, Singapore, Malaysia, Vietnam and Thailand (via AP)",
-   "numbers": [
-    {
-     "k": "China, proposed",
-     "v": "20%"
-    },
-    {
-     "k": "Japan and EU, proposed",
-     "v": "up to 15%"
-    },
-    {
-     "k": "Thailand, proposed cap",
-     "v": "18%"
-    }
-   ],
-   "sources": [
-    {
-     "name": "MPR News (AP)",
-     "url": "https://www.mprnews.org/story/2026/11/26/china-and-other-us-trading-partners-hit-back-at-trumps-new-tariff-plans",
-     "primary": true
-    }
-   ],
-   "added": "2026-11-28"
-  },
-  {
-   "date": "2026-12-02",
-   "dateLabel": "2 Dec 2026",
-   "phase": "trade",
-   "title": "Mexico seeks lower US car and metals tariffs in talks on an interim deal",
-   "summary": "Mexico's ambassador to Washington, Roberto Lazzeri, said an interim trade deal with the US could come by mid-December, per Reuters. He said it depends on the US cutting its Section 232 tariffs on cars and metals and exempting Mexico from any future Section 301 duties. Asked whether Presidents Trump and Sheinbaum could sign it at the G20 summit on 14–15 December, he said: \"It's always possible.\" Canada's chief trade negotiator with the US, Janice Charette, said Canada is also looking to the G20 for a similar deal.",
-   "status": "Stated · Mexico's ambassador; Reported · Reuters",
-   "sources": [
-    {
-     "name": "Reuters via WKZO",
-     "url": "https://wkzo.com/2026/12/02/mexico-wants-lower-us-autos-metals-tariffs-exemptions-from-future-duties-envoy-says",
-     "primary": true
-    }
-   ],
-   "added": "2026-12-03"
-  },
-  {
-   "date": "2026-12-03",
-   "dateLabel": "3 Dec 2026",
-   "phase": "law",
-   "title": "Class action seeks up to $31 billion in refunds of the struck-down temporary tariff",
-   "summary": "A legal nonprofit, the Liberty Justice Center, filed a class action on 3 December seeking refunds of up to $31 billion for businesses that paid the temporary Section 122 tariff, Reuters reports. The tariff was in force for about five months in 2026. In May the US Court of International Trade ruled it illegal but limited refunds to the three importers that had sued; the government has appealed. The new suit, filed for a food importer and a chemical company, asks the trade court to extend refunds to other importers if that appeal fails. A class action is a case brought on behalf of a whole group. The court has not ruled on it.",
-   "status": "Filed · not ruled on",
-   "numbers": [
-    {
-     "k": "Refunds sought",
-     "v": "up to $31 billion"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Reuters (via 104.9 The Wolf)",
-     "url": "https://www.1049thewolf.com/2026/12/03/lawsuit-seeks-31-billion-in-refunds-from-us-for-expired-global-tariffs/",
-     "primary": true
-    },
-    {
-     "name": "piQ Markets",
-     "url": "https://piqmarkets.com/story/liberty-justice-center-sues-us-over-31-billion-in-expired-tariff-refunds"
-    }
-   ],
-   "added": "2026-12-04"
-  },
-  {
-   "date": "2026-12-04",
-   "dateLabel": "4 Dec 2026",
-   "phase": "trade",
-   "title": "New US tariffs and minimum import prices on solar panels and parts take effect",
-   "summary": "US tariffs on imported solar products took effect at 12:01 am US Eastern time on 4 December, under a proclamation Trump signed on 6 August using Section 232, a national-security trade law. They add a 15% tariff on polysilicon ingots, wafers, solar cells and solar modules, and set minimum import prices: $21 a kilogram for raw polysilicon, $100 a kilogram for ingots and wafers, 22 cents a watt for cells and 38 cents a watt for modules, per law firm Wiley. For Japan, South Korea, Taiwan, Switzerland, Liechtenstein and EU countries the total duty is generally 15%; for the UK the extra rate is 10%, per Wiley. Polysilicon is the material most solar panels are made from. The median panel price in the US rose 35% from July to October, to 38.5 cents a watt, according to data firm Anza cited by Canary Media. Pavel Molchanov of Raymond James said \"Americans will continue to pay higher costs for their solar equipment\", while US makers Qcells and T1 Energy welcomed the tariffs.",
-   "status": "Official data",
-   "numbers": [
-    {
-     "k": "Extra tariff",
-     "v": "15%"
-    },
-    {
-     "k": "Minimum price, modules",
-     "v": "$0.38 a watt"
-    },
-    {
-     "k": "Minimum price, cells",
-     "v": "$0.22 a watt"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Wiley (law firm alert)",
-     "url": "https://www.wiley.law/alert-Trump-Administration-Imposes-Section-232-Tariffs-and-Minimum-Import-Prices-on-Polysilicon-and-its-Derivatives",
-     "primary": true
-    },
-    {
-     "name": "Canary Media (via Now.Solar)",
-     "url": "https://now.solar/2026/12/04/how-americas-solar-industry-is-reacting-as-big-new-tariffs-set-in-canary-media/"
-    },
-    {
-     "name": "Hashtag Investing",
-     "url": "https://www.hashtaginvesting.com/blog/trumps-new-15-solar-product-tariff-takes-effect-against-canada-as-washington-imposes-minimum-import-prices"
-    }
-   ],
-   "added": "2026-12-05"
-  },
-  {
-   "date": "2026-12-09",
-   "dateLabel": "9 Dec 2026",
-   "phase": "trade",
-   "title": "Sheinbaum says a G20 meeting with Trump depends on an interim trade deal",
-   "summary": "Mexican President Claudia Sheinbaum said a meeting with President Trump at next week's G20 summit in Florida depends on reaching an interim trade agreement that would ease US tariffs on Mexican goods, per Reuters. \"We're very far along, but there are still some issues which we are not in agreement on,\" she said on 9 December. Mexico wants relief from US tariffs on cars, steel and aluminium. Sheinbaum said on 8 December that talks would continue if there is no deal at the summit. The deal is separate from the wider review of the USMCA, the North American trade pact. Mexico's carmakers' association, AMIA, said on 8 December it now seeks a cut in the US tariff on Mexican-made vehicles from 25% to 15%, rather than its removal, per Reuters and The Rio Times. Neither government has published terms.",
-   "status": "Stated · Claudia Sheinbaum; Reported · Reuters",
-   "sources": [
-    {
-     "name": "Reuters (via KRRO)",
-     "url": "https://krro.com/2026/12/09/us-mexico-meeting-at-g20-hinges-on-trade-deal-sheinbaum-says/",
-     "primary": true
-    },
-    {
-     "name": "The Rio Times",
-     "url": "https://riotimesonline.com/the-big-read-mexico-9-december-2026"
-    }
-   ],
-   "added": "2026-12-10"
-  },
-  {
-   "date": "2026-12-10",
-   "dateLabel": "10 Dec 2026",
-   "phase": "trade",
-   "title": "Trump says the US–China trade truce due to end on 10 January will be extended",
-   "summary": "President Trump told reporters at the White House on Thursday that the US will extend its trade truce with China, which was due to expire on 10 January. \"We'll extend it, yeah, and we'll do better,\" he said, adding that China is \"going to buy a lot more soybeans and other things\" (AP, Al Jazeera). He did not say for how long. Under the truce, reached in Busan, South Korea, in 2025, the US cut tariffs on Chinese goods and eased some export limits, and China made it easier to get rare earths, per AP and Al Jazeera. Trump and Xi Jinping are due to meet at the G20 summit in Florida next week. The Chinese embassy did not immediately comment (AP).",
-   "status": "Stated · Donald Trump (via AP, Al Jazeera)",
-   "numbers": [
-    {
-     "k": "Truce was due to end",
-     "v": "10 Jan 2027"
-    }
-   ],
-   "sources": [
-    {
-     "name": "AP (via ClickOnDetroit)",
-     "url": "https://www.clickondetroit.com/business/2026/12/10/trump-says-us-and-china-will-extend-a-trade-truce-set-to-expire-jan-10-as-he-prepares-to-meet-xi/",
-     "primary": true
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china"
-    }
-   ],
-   "added": "2026-12-11"
-  },
-  {
-   "date": "2026-12-11",
-   "dateLabel": "11 Dec 2026",
-   "phase": "trade",
-   "title": "US opens a national-security trade investigation into battery imports",
-   "summary": "The Commerce Department has been investigating imports of batteries and their parts since 3 November under Section 232, a law that lets the president limit imports that threaten national security; it became public after markets closed on 11 December. The probe covers battery cells, anodes, cathodes, electrolytes and storage systems for power grids, electric vehicles and defence. The notice asks whether \"additional measures, including tariffs or quotas, are necessary.\" Comments are due by 6 January 2027. What it means: new tariffs on batteries could raise prices of electric cars and home and grid storage in the US.",
-   "status": "Official (Commerce notice), reported",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "24/7 Wall St",
-     "url": "https://247wallst.com/investing/2026/12/12/commerce-is-probing-battery-imports-fluence-enphase-and-tesla-stock-are-in-the-line-of-fire/",
-     "primary": true
-    },
-    {
-     "name": "The Energy News Beat",
-     "url": "https://theenergynewsbeat.substack.com/p/commerce-opens-a-section-232-battery"
-    }
-   ],
-   "added": "2026-12-13"
-  },
-  {
-   "date": "2026-12-12",
-   "dateLabel": "12 Dec 2026",
-   "phase": "trade",
-   "title": "White House says Trump will sign a Vietnam trade deal and meet Xi at the G20",
-   "summary": "Trump will sign a trade agreement with Vietnam's President To Lam at the G20 summit at Trump National Doral, near Miami, the White House said on 12 December, per Reuters. No terms were given. Trump and Xi Jinping will hold a meeting and dinner on Tuesday, their fourth meeting this year; the White House does not expect an announcement from it. On the US–China truce, which caps US tariffs on Chinese goods at 20% and ends on 10 January, a US official said \"there's no reason not to extend the truce, and that's what we hope happens.\" An official also said there is a \"good chance\" of announcing \"substantial completion\" of a trade deal with India.",
-   "status": "Stated · White House (via Reuters)",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "Reuters (via WTVB)",
-     "url": "https://wtvbam.com/2026/12/12/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says/",
-     "primary": true
-    }
-   ],
-   "link": "india-us-trade-deal",
-   "added": "2026-12-13"
-  },
-  {
-   "date": "2026-12-14",
-   "dateLabel": "14 Dec 2026",
-   "phase": "trade",
-   "title": "Trump signs a trade deal with Vietnam and announces one with India at the G20; no deal with Mexico",
-   "summary": "Trump and Vietnam's President To Lam signed a trade agreement on 14 December at the G20 summit at Trump National Doral, near Miami, per Reuters. Trump called it \"a gold standard trade deal\" and said Vietnam would remove tariffs on almost all US exports and other trade barriers. Vietnamese firms agreed to buy more than $2.6 billion of US farm goods, per Reuters, and more than 20 Boeing 777 planes would be sold to a Vietnamese airline, per AP (via Just the News). The US tariff rate on Vietnamese goods under the deal was not given; the US had proposed up to 35% on 25 November. The US and India also announced a \"substantial conclusion\" of talks on an interim deal. Mexico's President Claudia Sheinbaum said there would be no deal with the US at the summit: \"We agreed on Friday that we wouldn't sign it now, but that we would keep working,\" per AP. At the opening session Xi Jinping said: \"Protectionism cannot protect or nurture new industries or new jobs\"; Trump said: \"The tariffs are rewarding businesses because when you build in the United States, there's no tariff,\" per Reuters. The two are due to discuss extending their trade truce on 15 December.",
-   "status": "Confirmed · Reuters, AP",
-   "numbers": [
-    {
-     "k": "Vietnam farm purchases",
-     "v": "$2.6 bn+"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Reuters (via Yahoo Finance)",
-     "url": "https://finance.yahoo.com/economy/policy/articles/trump-vietnamese-president-lam-sign-205829807.html",
-     "primary": true
-    },
-    {
-     "name": "Just the News (AP)",
-     "url": "https://justthenews.com/nation/economy/us-vietnam-sign-trade-deal-g20-summit-including-boeing-planes-and-end-tariffs-us"
-    },
-    {
-     "name": "KRCG (AP)",
-     "url": "https://krcgtv.com/news/nation-world/mexico-us-fail-to-strike-a-trade-deal-as-g20-summit-kicks-off-mexican-president-says"
-    },
-    {
-     "name": "Reuters (via MarketScreener)",
-     "url": "https://www.marketscreener.com/news/xi-trump-split-on-tariffs-ahead-of-trade-talks-at-g20-summit-ce7850deda81f32c"
-    }
-   ],
-   "link": "india-us-trade-deal",
-   "added": "2026-12-15"
-  },
-  {
-   "date": "2026-12-15",
-   "dateLabel": "15 Dec 2026",
-   "phase": "trade",
-   "title": "US trade chief expects a short extension of the China truce as Trump hosts Xi on the G20's last day",
-   "summary": "On the last day of the G20 summit at Trump National Doral, near Miami, US Trade Representative Jamieson Greer told Reuters the US–China trade truce, which ends on 10 January, could be extended: \"I think we'll have an opportunity to extend it if we continue on this trajectory.\" He said he prefers short extensions: \"I think having short extensions keeps everyone a little more honest.\" Greer said China's shipments of rare earths, metals used in electronics and cars, have improved but are \"not in the value and the pace that we would want and expect.\" He described the Trump–Xi meeting as \"really about stock-taking\". Trump was due to host Xi Jinping for a private dinner after his closing press conference on 15 December; no outcome had been announced when Newspin checked. The summit ended with a US-issued text, the Doral Declaration, which Brazil did not sign; Brazil objected in part to trade wording it said could weaken World Trade Organization rules and legitimise one-sided measures such as US tariffs, per Roya News and Pollar (citing El País and other outlets). What it means: until both sides announce an extension, the truce that caps US tariffs on Chinese goods still ends on 10 January.",
-   "status": "Stated",
-   "numbers": [
-    {
-     "k": "US–China truce ends",
-     "v": "10 Jan 2027 (unless extended)"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Reuters (via ThePrint)",
-     "url": "https://theprint.in/world/us-trade-chief-eyes-short-term-china-truce-extension-ahead-of-trump-xi-dinner/3127739/",
-     "primary": true
-    },
-    {
-     "name": "World Today News (citing Reuters)",
-     "url": "https://www.world-today-news.com/trump-xi-meet-at-g20-to-extend-trade-truce-rare-earths-a-friction-point/"
-    },
-    {
-     "name": "The Hill (schedule)",
-     "url": "https://thehill.com/homenews/administration/6280536-live-updates-trump-g20-house-senate/amp/"
-    },
-    {
-     "name": "Roya News",
-     "url": "https://en.royanews.tv/news/77259"
-    },
-    {
-     "name": "Pollar",
-     "url": "https://pollar.news/en/event/brazil-skips-g20-doral-declaration"
-    }
-   ],
-   "added": "2026-12-16"
-  },
-  {
-   "date": "2026-12-16",
-   "dateLabel": "16 Dec 2026",
-   "phase": "trade",
-   "title": "China says Trump offered more chip exports at the Miami dinner; no truce extension announced",
-   "summary": "Trump hosted Chinese President Xi Jinping for dinner in Miami on 15 December after the G20 summit. Neither side announced an extension of the US–China trade truce, which ends on 10 January, per Bloomberg (via Yahoo Finance). China's state news agency Xinhua said on 16 December that Trump told Xi the US is willing to export more chips to China, without saying which, and that \"both sides agreed to cooperate in the chip sector\". Xinhua also said Trump told Xi that US policy on Taiwan \"has not changed\". The White House had not given its own account, per Bloomberg. What it means: tariffs on Chinese goods stay capped under the truce until 10 January, and it is still unclear what happens after that.",
-   "status": "Stated · Xinhua (China's account)",
-   "numbers": [],
-   "sources": [
-    {
-     "name": "Xinhua",
-     "url": "https://english.news.cn/20261216/fc1527e654f3471b8bb644a2cf528ecc/c.html",
-     "primary": true
-    },
-    {
-     "name": "Bloomberg (via Yahoo Finance)",
-     "url": "https://finance.yahoo.com/technology/articles/china-says-trump-vowed-cooperate-055940542.html"
-    }
-   ],
-   "added": "2026-12-17"
-  },
-  {
-   "date": "2026-12-17",
-   "dateLabel": "17 Dec 2026",
-   "phase": "trade",
-   "title": "US ambassador says Trump could delay the threatened 1 January rise in Canada auto tariffs if talks progress",
-   "summary": "US Ambassador to Canada Pete Hoekstra said Trump could put off his threatened doubling of tariffs on Canadian cars, trucks and auto parts to 50% on 1 January if the two sides make \"progress\" in trade talks, per The Canadian Press (via Global News). He also said Canada should take the threat \"very, very seriously\" and, per Money.ca, that there is a \"high probability\" the higher tariffs start on 1 January or shortly after. The current rate is 25%. Trump announced the rise on social media in August after talks broke down; he has not yet signed an order to put it in place, per The Canadian Press. Prime Minister Mark Carney did not hold a one-to-one meeting with Trump at the G20 near Miami, but the two sides' trade negotiators met on 15 December; Carney said Canada is \"not going to sign a bad deal\", per Money.ca. What it means: unless a deal or a delay comes first, Canadian-made vehicles and parts could cost US buyers more from the new year.",
-   "status": "Stated · US ambassador",
-   "numbers": [
-    {
-     "k": "Canada auto tariff now",
-     "v": "25%"
-    },
-    {
-     "k": "Threatened from 1 Jan",
-     "v": "50%"
-    }
-   ],
-   "sources": [
-    {
-     "name": "The Canadian Press (via Global News)",
-     "url": "https://globalnews.ca/news/12196470/trump-jan-1-tariff-hike-hoekstra",
-     "primary": true
-    },
-    {
-     "name": "Money.ca",
-     "url": "https://money.ca/news/economy/trump-canada-auto-tariffs-jan-1-trade-deal"
-    }
-   ],
-   "added": "2026-12-18"
-  },
-  {
-   "date": "2026-12-17",
-   "dateLabel": "17 Dec 2026",
-   "phase": "trade",
-   "title": "China says it is working with the US on extending the trade truce that ends 10 January",
-   "summary": "China's commerce ministry said on Thursday 17 December that the two sides would \"continue to strengthen communication\" and \"implement the further extension\" of their trade arrangement, per Fortune. The truce, agreed in October 2025, holds US tariffs on Chinese goods at an agreed 20% and eases China's export controls on critical minerals. It has already been extended once by two months and now ends on 10 January 2027. President Trump had said on 10 December: \"We'll extend it, yeah, and we'll do better\" (Fortune, The Deep Dive). No length or start date has been announced. What it means: both governments say they want the truce to go on, but nothing is final yet.",
-   "status": "Stated · China's commerce ministry",
-   "numbers": [
-    {
-     "k": "Truce ends",
-     "v": "10 Jan 2027"
-    },
-    {
-     "k": "Agreed US tariff level",
-     "v": "20%"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Fortune",
-     "url": "https://fortune.com/2026/12/18/china-confirms-its-working-with-the-u-s-to-extend-fragile-trade-truce-ahead-of-jan-10-deadline/",
-     "primary": true
-    },
-    {
-     "name": "The Deep Dive",
-     "url": "https://thedeepdive.ca/china-gets-trade-assurances-from-trump-while-canada-waits/"
-    }
-   ],
-   "added": "2026-12-21"
-  },
-  {
-   "date": "2026-12-18",
-   "dateLabel": "18 Dec 2026",
-   "phase": "law",
-   "title": "Trade court orders tariff refunds for importers that never sued",
-   "summary": "Judge Richard Eaton of the US Court of International Trade ruled on 18 December that refunds of the tariffs struck down by the Supreme Court must also go to importers that did not file their own lawsuits. The class covers importers that paid the emergency-law (IEEPA) duties between 1 February 2025 and 19 February 2026. Customs must update its refund system within 60 days to accept their claims, including on older entries that would otherwise be barred. Sourcing Journal and FreightWaves say this could unlock more than $30 billion in further refunds. The government has returned about $138 billion of the $166 billion it collected under those tariffs, Sourcing Journal reports. The government says it is considering an appeal. What it means: many more businesses could get tariff money back, probably from around March.",
-   "status": "Confirmed · Court of International Trade (appeal possible)",
-   "numbers": [
-    {
-     "k": "Possible further refunds",
-     "v": "more than $30 billion (Sourcing Journal, FreightWaves)"
-    },
-    {
-     "k": "Refunded so far",
-     "v": "≈ $138bn of $166bn (Sourcing Journal)"
-    },
-    {
-     "k": "Deadline for Customs",
-     "v": "60 days"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Sourcing Journal via Yahoo Finance",
-     "url": "https://finance.yahoo.com/economy/policy/articles/trade-court-rules-government-must-230203070.html",
-     "primary": true
-    },
-    {
-     "name": "FreightWaves",
-     "url": "https://www.freightwaves.com/news/trade-court-extends-ieepa-tariff-refunds-to-importers-who-never-sued-opening-door-to-30-billion"
-    }
-   ],
-   "added": "2026-12-22"
-  },
-  {
-   "date": "2026-12-23",
-   "dateLabel": "23 Dec 2026",
-   "phase": "trade",
-   "key": true,
-   "title": "US and China extend their trade truce by six months, to 10 July 2027",
-   "summary": "Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer said on Wednesday 23 December that the US and China had agreed to extend their trade truce by six months, to 10 July 2027, per AP (via PBS) and Al Jazeera. The truce had been due to end on 10 January. Their joint statement said the extension \"avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries.\" AP said both sides agreed to keep tariffs on each other low and to ease export limits, such as on China's rare-earth materials. President Trump said: \"Both sides will avoid further escalation. That means tariffs.\" China's commerce ministry confirmed the extension on Thursday, per Al Jazeera, saying it \"will bring greater certainty and stability\" and that details on putting it into effect would follow. The two countries still disagree over exports of advanced AI chips; AP said Congress has passed a bill tightening China's access to US chips that Trump has not yet signed. What it means: tariffs between the world's two biggest economies should stay where they are until July, which reduces the risk of sudden price rises on traded goods.",
-   "status": "Confirmed · US Treasury and USTR; China's commerce ministry",
-   "numbers": [
-    {
-     "k": "Truce now ends",
-     "v": "10 Jul 2027"
-    },
-    {
-     "k": "Previous end date",
-     "v": "10 Jan 2027"
-    }
-   ],
-   "sources": [
-    {
-     "name": "PBS NewsHour (AP)",
-     "url": "https://www.pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months",
-     "primary": true
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
-    }
-   ],
-   "differs": "AP (via PBS) said the Chinese embassy had not yet commented; Al Jazeera, published later, reports the commerce ministry's confirmation on 24 December. Neither report gives the tariff rates that apply under the extension.",
-   "added": "2026-12-24"
-  }
- ]
+  ]
 }

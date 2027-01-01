@@ -9,12 +9,12 @@
   "dek": "Smog and fog delays at Delhi, a six-hour shutdown at Mumbai on 19 November, and the refund rules every flyer should know.",
   "seoTitle": "Flying in India winter 2026: fog delays, Mumbai closure",
   "importance": 3,
-  "status": "Dense fog at Delhi: 33 flights cancelled, 17 Dec",
+  "status": "IndiGo Riyadh flights suspended to 15 Jan; Dammam restart set for 7 Jan",
   "tone": "live",
   "big": "33",
   "delta": "Delhi flights cancelled",
   "bigLabel": "Flights cancelled at Delhi airport on the morning of 17 December because of dense fog, per Flightradar24 data cited by Business Today; more than 100 were delayed.",
-  "updated": "2026-12-18",
+  "updated": "2027-01-01",
   "glance": {
     "what": "Winter is the hardest season for flying in north India. Smog and fog cut visibility, and airports switch to slower low-visibility procedures. On 17 December dense fog led to 33 cancellations and more than 100 delays at Delhi airport. Earlier, on 14 December, a Microsoft Azure outage forced IndiGo to cancel about 12% of its flights.",
     "why": "Delays at Delhi spread across the country because so many flights pass through it. Mumbai, India's second-busiest airport, will also stop all flights for six hours on 19 November for runway repairs after the monsoon.",
@@ -57,12 +57,22 @@
   "forYou": "Flying on 19 November via Mumbai? Check with your airline whether your flight has moved. In fog season, check flight status before leaving home, especially for early-morning flights in north India. Under DGCA rules in force since 26 March 2026, you can cancel or change a ticket within 48 hours of booking without a cancellation charge (conditions apply); after that, normal charges apply. If the airline cancels your flight, you can ask for a refund or another flight.",
   "upcoming": [
     {
-      "date": "2026-12-31",
-      "label": "31 Dec",
-      "text": "IndiGo Riyadh and Dammam suspension and Air India Saudi suspension due to end"
+      "date": "2027-01-07",
+      "label": "7 Jan",
+      "text": "IndiGo Dammam flights scheduled to resume"
+    },
+    {
+      "date": "2027-01-10",
+      "label": "10 Jan",
+      "text": "End of Akasa's Jeddah suspension"
+    },
+    {
+      "date": "2027-01-15",
+      "label": "15 Jan",
+      "text": "End of IndiGo's Riyadh suspension"
     }
   ],
-  "next": "IndiGo's Riyadh and Dammam suspension and Air India's Saudi suspension both run to 31 December; fog-season delays at Delhi usually peak in December and January.",
+  "next": "IndiGo's Dammam flights are due to resume on 7 January and its Riyadh suspension runs to 15 January; Akasa's Riyadh suspension runs to 31 January; Air India's Saudi flights were suspended to 31 December and no later update was found. Fog-season delays at Delhi usually peak in December and January.",
   "links": [
     "us-flights-ground-stop",
     "delhi-air-2026",
@@ -480,6 +490,44 @@
       ],
       "differs": "Delay counts differ because they were taken at different times of the morning (7 am, 8 am, 11 am).",
       "added": "2026-12-18"
+    },
+    {
+      "date": "2026-12-24",
+      "dateLabel": "24 Dec 2026",
+      "phase": "travel",
+      "title": "IndiGo extends its Riyadh suspension to 15 January and plans to restart Dammam flights on 7 January",
+      "summary": "IndiGo said its flights to and from Riyadh will stay suspended until 15 January 2027, inclusive, and that Dammam flights are scheduled to resume from 7 January, citing the \"prevailing situation in the Kingdom of Saudi Arabia\" (Deccan Herald; Gulf News). Saudi cities have come under attack from Yemen's Houthis. Selected IndiGo flights to Jeddah and Madinah continue. Akasa Air has suspended Jeddah flights until 10 January and Riyadh flights until 31 January (Gulf News; Times of Oman). Air India had said on 29 November that its Jeddah, Dammam and Riyadh flights would stay suspended until 31 December (Gulf News); no later update was found. What it means: travellers to Riyadh, including many Indian workers, still cannot fly IndiGo or Akasa there in early January.",
+      "status": "Confirmed · IndiGo",
+      "numbers": [
+        {
+          "k": "IndiGo Riyadh suspended until",
+          "v": "15 Jan 2027"
+        },
+        {
+          "k": "IndiGo Dammam restart",
+          "v": "7 Jan 2027"
+        },
+        {
+          "k": "Akasa Riyadh suspended until",
+          "v": "31 Jan 2027"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Deccan Herald",
+          "url": "https://deccanherald.com/india/indigo-extends-suspension-of-riyadh-flights-till-jan-15-next-year-4266470",
+          "primary": true
+        },
+        {
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/business/aviation/indigo-extends-riyadh-flight-suspension-until-january-15-latest-saudi-travel-updates-from-air-india-akasa-1.500795373"
+        },
+        {
+          "name": "Times of Oman",
+          "url": "https://timesofoman.com/article/180805-indigo-extends-riyadh-flight-suspension-till-january-15-services-for-dammam-to-resume-on-january-7"
+        }
+      ],
+      "added": "2027-01-01"
     }
   ],
   "deltaTone": "bad"

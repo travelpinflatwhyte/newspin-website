@@ -13,12 +13,12 @@
   "dek": "How the US–Iran conflict disrupted the world’s most important oil route, and why it matters so much to India.",
   "seoTitle": "Strait of Hormuz crisis 2026: oil and India",
   "importance": 4,
-  "status": "Houthis say they attacked four Saudi sites; tanker struck at a Saudi refinery on the Red Sea; Brent rises",
+  "status": "Oil jumps about 7% after a report that Trump is weighing new strikes on Iran",
   "tone": "live",
-  "big": "$89.31",
-  "delta": "▲ 5.92%",
-  "bigLabel": "Brent crude on 31 Dec (Kotak Neo), after Houthi attacks on Saudi Arabia",
-  "updated": "2026-12-31",
+  "big": "$90.33",
+  "delta": "▲ 7.1%",
+  "bigLabel": "Brent crude settlement on 31 Dec, after a New York Times report that Trump is weighing new Iran strikes (StockTitan; Reuters)",
+  "updated": "2027-01-01",
   "glance": {
     "what": "Brent crude settled at about $90 a barrel on 18 December, up about 6.2% for the week, after a run of reported attacks on tankers in and near the Strait of Hormuz. Iran's navy said two more tankers hit mines and caught fire on 18 December (not independently verified), and Iran's strait authority told ships that crossed without its approval to take 'remedial action' by 31 December. Oil had touched a four-month low of $82.61 on 15 December. On 20–21 December the UK maritime agency UKMTO said a bulk carrier and a tanker were hit by projectiles in the strait and caught fire. On 20 December an attack on Saudi Arabia's Jazan port killed one worker; the Saudi-led coalition blamed the Houthis.",
     "why": "India imports most of its crude oil, and a large share of its oil, LNG and almost all its LPG has passed through Hormuz. The government says it absorbed ₹43 of a needed ₹50-a-litre diesel increase.",
@@ -27,8 +27,8 @@
   "keyNumbers": [
     {
       "label": "Brent, 31 Dec",
-      "value": "$89.31",
-      "note": "+5.92% (Kotak Neo)",
+      "value": "$90.33",
+      "note": "+7.13% (settle, StockTitan)",
       "hot": true
     },
     {
@@ -48,14 +48,8 @@
     }
   ],
   "forYou": "Higher oil prices feed into petrol, diesel, cooking gas and airfares, and weaken the rupee.",
-  "upcoming": [
-    {
-      "date": "2026-12-31",
-      "label": "31 Dec",
-      "text": "Deadline set by Iran's Persian Gulf Strait Authority for ships that crossed without approval to take 'remedial action' (IANS)"
-    }
-  ],
-  "next": "Whether attacks on tankers keep rising; what Iran's strait authority does after its 31 December deadline for ships that crossed without approval; whether Qatar's contacts revive US–Iran talks.",
+  "upcoming": [],
+  "next": "Whether the US decides on new strikes on Iran; whether attacks on tankers and Houthi attacks on Saudi Arabia continue; what Iran's strait authority does now that its 31 December deadline for ships has passed (no action was reported in sources read).",
   "links": [
     "rupee-slide-2026",
     "russian-oil",
@@ -2452,6 +2446,45 @@
           "url": "https://www.kotakneo.com/news/market-news/closing-bell-31-december-2026-sensex-jumps-703-points-and-nifty-50-crosses-25300-as-market-ends-2026-on-a-strong-note/"
         }
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "dateLabel": "31 Dec 2026",
+      "phase": "market",
+      "title": "Oil jumps about 7% after a report that Trump is weighing new strikes on Iran",
+      "summary": "Oil rose sharply on Thursday 31 December after The New York Times reported that President Trump was weighing a fresh round of attacks on Iran, Reuters reported. The Times said the Pentagon \"has an array of options ready\" but that Trump had not made a final decision; the report cited US and Israeli officials, per Invezz. No White House or Iranian response was reported in the articles read. Brent for March delivery settled at $90.33 a barrel, up 7.13%, and US crude at $80.87, up 5.91%, per StockTitan. Reuters said thin holiday trading probably added to the rise, and an analyst it quoted said \"the biggest challenge remains the unresolved disruption to shipping through the Strait of Hormuz\". Brent ended 2026 up about 48%, per StockTitan. What it means: a new US–Iran escalation is only a possibility, but the price jump matters for India, which imports most of its oil.",
+      "status": "Reported · New York Times, via Reuters; Market data · StockTitan",
+      "numbers": [
+        {
+          "k": "Brent, settle",
+          "v": "$90.33 (+7.13%)"
+        },
+        {
+          "k": "US crude, settle",
+          "v": "$80.87 (+5.91%)"
+        },
+        {
+          "k": "Brent in 2026",
+          "v": "≈ +48%"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters (via Euronext)",
+          "url": "https://live.euronext.com/en/financial-news/oil-prices-6-after-report-us-weighing-new-iran-strikes",
+          "primary": true
+        },
+        {
+          "name": "Invezz",
+          "url": "https://invezz.com/news/2026/12/31/oil-prices-jump-6-after-report-says-trump-seriously-weighing-fresh-iran-strikes/"
+        },
+        {
+          "name": "StockTitan (settlement prices)",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+        }
+      ],
+      "differs": "Reuters put Brent up 6.1% at $89.46 during the day; the settlement figures come from StockTitan. Reuters gives Brent's gain for the year as 47%, StockTitan as 48%.",
+      "added": "2027-01-01"
     }
   ],
   "deltaTone": "bad"

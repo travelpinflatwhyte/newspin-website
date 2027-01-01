@@ -12,16 +12,16 @@
   "dek": "How one of India's oldest budget airlines came to cancel one in five flights, what it owes, and how it plans to raise up to ₹5,500 crore.",
   "seoTitle": "SpiceJet crisis 2026: cancellations, dues, fundraising",
   "importance": 3,
-  "status": "Grounded to 31 Dec; Cow Group sends a ₹29,400 crore offer, funding unconfirmed",
+  "status": "Flights suspended to 21 Jan; overdue results pushed to 30 Jan; no confirmed funding",
   "tone": "hot",
   "big": "Suspended",
   "delta": "BSE trading halted from 10 Dec",
   "bigLabel": "The BSE suspended trading in SpiceJet's shares from 10 December because its quarterly results were not filed on time (Business Standard, NewsBytes). On 15 December the Securities Appellate Tribunal dismissed SpiceJet's appeal (The Federal, LawChakra).",
-  "updated": "2026-12-22",
+  "updated": "2027-01-01",
   "glance": {
-    "what": "SpiceJet has run no scheduled flights since 5 December, and the government has confirmed the suspension runs to 31 December. A regulator audit from 7 to 10 December made 46 findings. A tribunal dismissed its appeal against the BSE's share-trading suspension. The government says it wants the airline to survive.",
+    "what": "SpiceJet has run no scheduled flights since 5 December. On 29 December it told the stock exchange the suspension would be extended, and flights are now expected to restart on 21 January (PTI, via Oneindia). It has also pushed its overdue June-quarter results to 30 January. A regulator audit from 7 to 10 December made 46 findings, and a tribunal dismissed its appeal against the BSE's share-trading suspension.",
     "why": "Passengers face last-minute cancellations, long delays and slow refunds. The aviation minister said in September that the regulator was reviewing SpiceJet's operations and finances.",
-    "next": "On 15 December the Securities Appellate Tribunal dismissed SpiceJet's appeal, so its shares stay suspended on the BSE until it files its overdue results. SpiceJet named a new auditor, SRGA & Co, from 13 December and has committed to file its June-quarter results by 31 December. Its scheduled flights are paused to 31 December, the government says. Staff protested over unpaid salaries on 21 December. A US-based firm, Cow Group, says it wants to buy the airline, but no funding is confirmed."
+    "next": "Scheduled flights are paused to 21 January (reported). SpiceJet says it will file its June-quarter results by 30 January after changing auditors; its shares stay suspended until it does. Staff say salaries are months overdue. A US-based firm, Cow Group, says it wants to buy the airline, but no funding is confirmed."
   },
   "keyNumbers": [
     {
@@ -69,17 +69,17 @@
   "forYou": "Booked on SpiceJet? Check your flight status on the day and keep proof of any cancellation or long delay. If SpiceJet cancels your flight, ask for a refund or a seat on another flight; DGCA rules set deadlines for airlines to pay refunds.",
   "upcoming": [
     {
-      "date": "2026-12-31",
-      "label": "31 Dec",
-      "text": "SpiceJet's deadline to file its overdue June-quarter results (its commitment, per Business Standard)"
+      "date": "2027-01-21",
+      "label": "21 Jan",
+      "text": "Planned restart of SpiceJet's scheduled flights (reported, PTI via Oneindia)"
     },
     {
-      "date": "2026-12-31",
-      "label": "31 Dec",
-      "text": "End of SpiceJet's suspension of scheduled flights (government reply to parliament, per The Tribune)"
+      "date": "2027-01-30",
+      "label": "30 Jan",
+      "text": "SpiceJet's new deadline to file its June-quarter results (exchange filing, per Whalesbook)"
     }
   ],
-  "next": "Whether scheduled flights restart after 31 December; whether SpiceJet appeals the tribunal ruling to the Supreme Court; the June-quarter results SpiceJet has committed to file by 31 December; fresh money, including whether Cow Group's stated offer has funding behind it.",
+  "next": "Whether scheduled flights restart on 21 January; the June-quarter results SpiceJet now says it will file by 30 January; whether SpiceJet appeals the tribunal ruling to the Supreme Court; fresh money, including whether Cow Group's stated offer has funding behind it.",
   "links": [
     "india-flying-winter-2026",
     "airfares-jet-fuel-2026"
@@ -1307,6 +1307,41 @@
         }
       ],
       "added": "2026-12-22"
+    },
+    {
+      "date": "2026-12-29",
+      "dateLabel": "29–31 Dec 2026",
+      "phase": "travel",
+      "title": "SpiceJet extends its flight suspension to 21 January and pushes its overdue June-quarter results to 30 January",
+      "summary": "SpiceJet told the Bombay Stock Exchange on 29 December that its suspension of scheduled flights, in place since 5 December, would be extended, Airways Magazine reported; Oneindia, citing sources quoted by PTI, said scheduled flights are now expected to restart on 21 January. It is the fourth extension. Oneindia reported that some staff have not been paid for more than six months and that chairman Ajay Singh gave no date for clearing salaries, though he said the airline \"will not shut down\". In a separate BSE filing reported on 31 December, SpiceJet said it would file its June-quarter results by 30 January 2027, missing the 31 December date it had committed to, because it changed auditors in December (Whalesbook). Its shares remain suspended from trading. What it means: SpiceJet passengers should not expect scheduled flights before late January, and there is still no confirmed new funding.",
+      "status": "Reported",
+      "numbers": [
+        {
+          "k": "Flights suspended until",
+          "v": "21 Jan 2027 (reported)"
+        },
+        {
+          "k": "New results deadline",
+          "v": "30 Jan 2027"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Airways Magazine",
+          "url": "https://www.airwaysmag.com/new-post/spicejet-audit-disclaimer-fy2026-loss",
+          "primary": true
+        },
+        {
+          "name": "Oneindia (PTI)",
+          "url": "https://www.oneindia.com/india/spicejet-pushes-flight-resumption-to-january-21-employees-await-pending-salaries-8303775.html"
+        },
+        {
+          "name": "Whalesbook",
+          "url": "https://www.whalesbook.com/corporate-news/English/transportation/SpiceJet-Delays-Q1-Results-to-Jan-2027-Sets-New-Audit-Timeline/6b367c19c6c6dccbb9335912"
+        }
+      ],
+      "differs": "The 30 January results date comes from one outlet's report of SpiceJet's exchange filing; the filing itself was not read.",
+      "added": "2027-01-01"
     }
   ],
   "deltaTone": "bad"

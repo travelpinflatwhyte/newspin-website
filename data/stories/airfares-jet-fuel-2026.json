@@ -12,27 +12,27 @@
  "dek": "Jet fuel rose four months in a row, then fell nearly 17% on 1 December. New rules let the government cap fares from January.",
  "seoTitle": "Airfares and jet fuel prices India 2026: timeline",
  "importance": 3,
- "status": "Jet fuel cut 17% in December",
+ "status": "Jet fuel cut again in January, by about 17%",
  "tone": "live",
- "big": "₹115.01",
- "delta": "▼ ≈ ₹23.5/litre",
- "bigLabel": "Price of jet fuel (ATF) for domestic airlines in Delhi from 1 December 2026, after a cut of nearly 17%, the first fall after four monthly rises",
- "updated": "2026-12-01",
+ "big": "₹95.33",
+ "delta": "▼ ≈ ₹19.7/litre",
+ "bigLabel": "Price of jet fuel (ATF) for domestic airlines in Delhi from 1 January 2027, after a second monthly cut in a row",
+ "updated": "2027-01-01",
  "glance": {
-  "what": "Jet fuel, also called aviation turbine fuel or ATF, makes up roughly 35–40% of an airline's costs. After the Strait of Hormuz closed, its price in India rose four months in a row and airlines added fuel surcharges to tickets. On 1 December it was cut by nearly 17%. On 2 November the government notified rules that let it cap fares in an \"extraordinary situation\".",
+  "what": "Jet fuel, also called aviation turbine fuel or ATF, makes up roughly 35–40% of an airline's costs. After the Strait of Hormuz closed, its price in India rose four months in a row and airlines added fuel surcharges to tickets. It was cut by nearly 17% on 1 December and by about 17% again on 1 January 2027, to ₹95.33 a litre in Delhi. On 2 November the government notified rules that let it cap fares in an \"extraordinary situation\".",
   "why": "Higher fuel costs mean higher fares and fewer flights. Airlines scheduled 2.6% fewer weekly flights in November than in October 2025, and domestic passenger numbers fell 6.5% year on year in September.",
-  "next": "Jet fuel prices are revised on the 1st of each month; whether airlines lower fuel surcharges after the December cut is not yet known. The new fare rules take effect on 1 January 2027. Newspin has not yet found a report of the Supreme Court's 16 November hearing on high fares."
+  "next": "Jet fuel prices are revised on the 1st of each month. New rules from 1 January require airlines to show the full fare and its break-up when tickets are booked (Daily Jagran); whether fares or fuel surcharges fall is up to the airlines."
  },
  "keyNumbers": [
   {
    "label": "Jet fuel, Delhi",
-   "value": "₹115.01/litre",
-   "note": "domestic airlines, from 1 Dec",
+   "value": "₹95.33/litre",
+   "note": "domestic airlines, from 1 Jan 2027",
    "hot": true
   },
   {
    "label": "Since April",
-   "value": "≈ +10%",
+   "value": "≈ −9%",
    "note": "from ₹104.93/litre on 1 Apr (our calculation)"
   },
   {
@@ -49,12 +49,13 @@
  "forYou": "Fuel surcharges are part of the ticket price, so compare the total fare, not the base fare. From 1 January 2027, airlines must show a full breakup: base fare, taxes, fees, cancellation charges and refund conditions. Booking early and avoiding festival dates is still the main way to pay less.",
  "upcoming": [
   {
-   "date": "2027-01-01",
-   "label": "1 Jan 2027",
-   "text": "New airfare rules take effect; monthly jet fuel price revision"
+   "date": "2027-02-01",
+   "label": "1 Feb",
+   "text": "Monthly jet fuel price revision",
+   "minor": true
   }
  ],
- "next": "New fare rules and the next jet fuel price revision, both on 1 January 2027.",
+ "next": "The next jet fuel price revision on 1 February; whether airlines lower fares or fuel surcharges.",
  "links": [
   "west-asia-oil",
   "rupee-slide-2026",
@@ -318,6 +319,50 @@
    ],
    "differs": "PSU Watch and Earth News give the November price as ₹138.50 a litre and the cut as about ₹23.50; Travel and Tour World gives ₹1,38,588.06 per kilolitre (about ₹138.59 a litre) and a cut of ₹23.58.",
    "added": "2026-12-01"
+  },
+  {
+   "added": "2027-01-01",
+   "date": "2027-01-01",
+   "dateLabel": "1 Jan 2027",
+   "phase": "travel",
+   "key": true,
+   "title": "Jet fuel cut by about ₹19.7 a litre, the second monthly fall in a row",
+   "status": "Official data · Oil companies (via PTI)",
+   "summary": "Oil companies cut the price of jet fuel for domestic airlines in Delhi to ₹95.327 a litre from 1 January, down from ₹115.008, a fall of about ₹19.68 a litre (Business Standard, citing PTI; Free Press Journal). DNA puts the cut at 17.11%. It is the second monthly cut in a row, after a cut of ₹23.5 a litre on 1 December. DNA says the price for international airlines falls to $860 per kilolitre (1,000 litres) from $1,030. Prices of cooking gas (LPG), commercial LPG, petrol and diesel did not change. Separately, new aviation rules under the Bharatiya Vayuyan Adhiniyam, 2024 were due to take effect on 1 January, requiring airlines to show the full fare and its break-up (base fare, taxes, fees, cancellation charges and refund terms) when tickets are booked, according to a Daily Jagran report. What it means: airlines' fuel costs are falling, but whether fares or fuel surcharges come down is up to the airlines; DNA notes the saving may not reach passengers straight away.",
+   "numbers": [
+    {
+     "k": "Delhi, domestic airlines",
+     "v": "₹95.327/litre"
+    },
+    {
+     "k": "Cut",
+     "v": "≈ ₹19.68/litre (17.11%, DNA)"
+    },
+    {
+     "k": "International airlines",
+     "v": "$860/kilolitre (DNA)"
+    }
+   ],
+   "differs": "Only DNA gives the percentage cut and the international airline price; Business Standard (PTI) and Free Press Journal give neither.",
+   "sources": [
+    {
+     "name": "Business Standard (PTI)",
+     "primary": true,
+     "url": "https://www.business-standard.com/economy/news/jet-fuel-prices-reduced-by-19-68-per-litre-lpg-rates-remain-unchanged-127010100069_1.html"
+    },
+    {
+     "name": "DNA",
+     "url": "https://www.dnaindia.com/india/report-will-air-travel-become-cheaper-in-2027-atf-prices-cut-by-rs-19-68-per-litre-from-january-1-3226256"
+    },
+    {
+     "name": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/business/atf-prices-slashed-by-1968-per-litre-from-january-1-lpg-rates-remain-unchanged"
+    },
+    {
+     "name": "Daily Jagran (fare rules)",
+     "url": "https://www.thedailyjagran.com/india/news/no-hidden-fees-on-air-tickets-from-january-1-new-bharatiya-vayuyan-niyam-rules-explained-10340778"
+    }
+   ]
   }
  ],
  "deltaTone": "good"

@@ -13,7 +13,7 @@
   "dek": "How the US–Iran conflict disrupted the world’s most important oil route, and why it matters so much to India.",
   "seoTitle": "Strait of Hormuz crisis 2026: oil and India",
   "importance": 4,
-  "status": "Oil jumps about 7% after a report that Trump is weighing new strikes on Iran",
+  "status": "Trump says new Iran strikes are 'nothing imminent' but no decision is announced; Iran says it is ready for war",
   "tone": "live",
   "big": "$90.33",
   "delta": "▲ 7.1%",
@@ -49,7 +49,7 @@
   ],
   "forYou": "Higher oil prices feed into petrol, diesel, cooking gas and airfares, and weaken the rupee.",
   "upcoming": [],
-  "next": "Whether the US decides on new strikes on Iran; whether attacks on tankers and Houthi attacks on Saudi Arabia continue; what Iran's strait authority does now that its 31 December deadline for ships has passed (no action was reported in sources read).",
+  "next": "Whether the US decides on new strikes on Iran; Iran's claims of mined tankers in the strait, which have not been verified; whether Houthi attacks on Saudi Arabia continue.",
   "links": [
     "rupee-slide-2026",
     "russian-oil",
@@ -2485,6 +2485,27 @@
       ],
       "differs": "Reuters put Brent up 6.1% at $89.46 during the day; the settlement figures come from StockTitan. Reuters gives Brent's gain for the year as 47%, StockTitan as 48%.",
       "added": "2027-01-01"
+    },
+    {
+      "added": "2027-01-01",
+      "date": "2027-01-01",
+      "dateLabel": "1 Jan 2027",
+      "phase": "conflict",
+      "title": "Trump says new Iran strikes are 'nothing imminent'; Iran says it is 'ready for war'",
+      "status": "Stated · Trump; Stated · Iran's foreign minister; Allegation · Iran's military (tankers)",
+      "summary": "Asked at Mar-a-Lago whether the US planned new strikes on Iran, President Trump said: \"I wouldn't tell you if we were going to be doing it – but they're misbehaving ... nothing imminent\" (The National). Earlier he told Axios: \"We haven't made a decision\" (Reuters). His security officials discussed options at Mar-a-Lago on Wednesday 30 December, Reuters reported. Iran's foreign minister, Abbas Araghchi, speaking at the site of a girls' school in Minab bombed in the US-Israeli strikes, said: \"Do not threaten us. We are ready for war, more ready than any time before\" (Reuters). Iran's military said nine tankers caught fire after hitting sea mines in the Strait of Hormuz; Reuters could not verify this and noted that US Central Command has disputed similar claims before. Qatar's emir spoke to Trump by phone about calming tensions and freedom of navigation, his office said. What it means: Trump's words suggest no immediate strike, but no decision has been announced, and oil prices stayed above $90 a barrel.",
+      "differs": "Thursday's oil rise: about 6% (The National) or more than 5% (Reuters); StockTitan gives 7.13% for the Brent settlement. The two outlets quote Araghchi's remarks in slightly different words.",
+      "sources": [
+        {
+          "name": "Reuters (via Hawaii Tribune-Herald)",
+          "primary": true,
+          "url": "https://www.hawaiitribune-herald.com/2027/01/01/nation-world-news/iran-says-it-is-ready-for-renewed-war-as-trump-weighs-resuming-strikes/"
+        },
+        {
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/news/mena/2027/01/01/nothing-imminent-trump-coy-about-renewed-strikes-on-misbehaving-iran/"
+        }
+      ]
     }
   ],
   "deltaTone": "bad"

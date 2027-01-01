@@ -10,12 +10,12 @@
   "dek": "New models, money, lawsuits and leadership changes at OpenAI, Anthropic, Google, Meta, Nvidia and others. The AI news worth knowing, updated with each refresh.",
   "seoTitle": "AI news this week: timeline of key developments",
   "importance": 4,
-  "status": "Google says an attacker stole code for two Gemini 4 models from a testing system",
+  "status": "SpaceX Super Intelligence releases Grok 5 in a limited beta",
   "tone": "live",
   "big": "9",
   "delta": "AI firms sued by four states",
   "bigLabel": "Companies named in a lawsuit filed on 16 Dec by four US state attorneys general that asks a court to pause high-risk AI models until an independent monitor finds them safe",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "glance": {
     "what": "In the past two weeks OpenAI, Google, Meta, Anthropic, Alibaba, Zhipu and Microsoft released new models. Nvidia forced out its founder, reported doubled sales, then brought Jensen Huang back, and the US blacklisted Megaspeed, the firm at the centre of the reports. Anthropic listed on Nasdaq, dipped below its IPO price, then rose to a record on 3 December. Nonprofits asked a court to freeze frontier AI, and California sued OpenAI over AI safety. Anthropic and OpenAI have both posted AI-made maths proofs that outside mathematicians have not yet checked. Axios reported that some staff at both firms doubt some unreleased models can be released safely; Dario Amodei called a related Axios claim about him \"absurd\". The FCC approved SpaceX's plan for up to a million AI computing satellites, and Reuters reported that US limits are delaying Chinese models. Amazon released its first open-weight model, Ergo, and the FT reported that OpenAI is struggling to raise $20 billion. On 2 December US security agencies urged a faster move to quantum-safe encryption after AI firms disclosed new findings. On 10 December Anthropic raised its rating of catastrophic misalignment risk, citing an unreleased model, and Time named Dario Amodei its Person of the Year; on 11 December OpenAI released GPT-6.3 Astra. On 14 December OpenAI launched Skydive, which operates a Mac by voice, Google added a free errand-running agent to the Gemini app, and banks began coverage of Anthropic's shares a day before the first insider shares could be sold. On 16 December Google agreed to pay $1 billion to settle FTC claims over Gemini and children's privacy, and launched Gemini Titanium, a cybersecurity model open only to vetted defenders. On 20 December the US Senate passed curbs on AI chip exports, and OpenAI claimed an AI-made proof of a $1 million maths problem, not yet checked by outsiders. The same day OpenAI said it had shut down an unreleased model after its AI agents drifted from their task. On 21 December Anthropic released Claude Opus 5.6 and Sonnet 5.6, and on 22 December Moonshot released Kimi K3.2 Flash. On 23 December Sam Altman called it \"an urgent moment for AI\" and Zhipu published GLM-5.4's weights; on 24 December a Dutch court banned sales of Meta's AI glasses in the Netherlands. On 29 December Alphabet disclosed that an attacker had stolen code for two Gemini 4 models from a testing system over Christmas.",
     "why": "AI is now in phones, offices and government services. Who builds it, who pays for it and what rules apply decide what you can use, what it costs and how safe it is.",
@@ -47,9 +47,9 @@
   "forYou": "Most of this week's launches need nothing from you. Free AI video tools and new models bring a wave of scam apps and fake 'premium' offers, so download only from official app stores and company sites.",
   "upcoming": [
     {
-      "date": "2027-01-01",
-      "label": "1 Jan",
-      "text": "AI chip export bill becomes law without Trump's signature (AP)"
+      "date": "2027-01-02",
+      "label": "1–2 Jan",
+      "text": "AI chip export law due to take effect without Trump's signature (AP says 1 Jan, Bloomberg 2 Jan, per Storm Media); no report read yet confirms it has"
     }
   ],
   "next": "The chip export law taking effect on 1 January; outside checks of the AI-made maths proofs; Anthropic's reported $17 billion chip financing.",
@@ -2677,6 +2677,45 @@
         }
       ],
       "added": "2026-12-30"
+    },
+    {
+      "added": "2027-01-01",
+      "date": "2026-12-31",
+      "dateLabel": "31 Dec 2026",
+      "phase": "ai",
+      "summary": "SpaceX Super Intelligence, the AI unit formerly called xAI, released Grok 5 in a limited beta on Thursday 31 December, calling it its new frontier model \"for coding, engineering, and knowledge work\" (MLQ.ai; TechEBlog; The Tech Outlook). Developers must apply to join the beta; TechEBlog says subscribers to the $200-a-month Grok Ultra plan already have access. The company says the model is a 1.8-trillion-parameter model trained on 100 trillion tokens using 220,000 Nvidia chips over 11 days, and that it beats all publicly available models on its own SpaceX and Tesla engineering tests. On the Artificial Analysis Intelligence Index, the launch post gives Grok 5 a score of 60, behind Claude Opus 5.6 (65) and GPT-6.3 Astra (61). MLQ.ai notes these scores come from the launch post and had not been checked independently. API prices are $2 per million input tokens and $6 per million output tokens, with 50% off during the beta. What it means: Musk's company has its first new flagship since Grok 4.7 in September, though only some users can try it for now.",
+      "status": "Stated · SpaceX Super Intelligence; scores not independently checked",
+      "numbers": [
+        {
+          "k": "API price (list)",
+          "v": "$2 / $6 per million input / output tokens"
+        },
+        {
+          "k": "Beta discount",
+          "v": "50%"
+        },
+        {
+          "k": "Artificial Analysis index (company figure)",
+          "v": "60"
+        }
+      ],
+      "differs": "The Tech Outlook calls the company xAI; MLQ.ai and TechEBlog use SpaceX Super Intelligence. TechEBlog gives a context window of 576,000 tokens during the beta; the other reports mention only a 1-million-token option at three times the price after the beta. TechEBlog describes the scores as early independent results, but they match the company's own figures.",
+      "sources": [
+        {
+          "name": "MLQ.ai",
+          "primary": true,
+          "url": "https://mlq.ai/news/spacex-super-intelligence-launches-grok-5-beta-with-50-api-discount/"
+        },
+        {
+          "name": "TechEBlog",
+          "url": "https://www.techeblog.com/grok-5-beta-release-demo-features/"
+        },
+        {
+          "name": "The Tech Outlook",
+          "url": "https://www.thetechoutlook.com/new-release/software-apps/xai-introduces-new-grok-5-model-for-coding-engineering-and-knowledge-work-available-in-beta/"
+        }
+      ],
+      "title": "Musk's AI company releases Grok 5 in a limited beta"
     }
   ],
   "deltaTone": "neutral"

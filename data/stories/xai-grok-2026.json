@@ -17,11 +17,11 @@
  "dek": "Elon Musk's AI company shipped Grok 3 to Grok 4.7, merged into SpaceX and bought Cursor. Grok 5 has slipped past every promised date.",
  "seoTitle": "xAI Grok timeline 2025–2026: Grok 4.7, SpaceX, Grok 5",
  "importance": 3,
- "status": "New York Times reports SpaceX engineers used Anthropic's Claude to train Grok; Musk disputes who cut off whom",
+ "status": "Grok 5 released in limited beta on 31 December",
  "tone": "wait",
- "big": "Grok 4.7",
- "delta": "latest model",
- "bigLabel": "xAI's current flagship, released 21 Sep 2026; Grok 5 has no release date",
+ "big": "Grok 5",
+ "delta": "limited beta",
+ "bigLabel": "SpaceX Super Intelligence's newest model, released in a limited beta on 31 Dec 2026; Grok 4.7 (Sep 2026) remains the generally available model",
  "glance": {
   "what": "xAI released Grok 3 in February 2025 and Grok 4 in July 2025, then a run of Grok 4.x models through 2026. SpaceX acquired xAI in February 2026, and the company now uses SpaceX branding.",
   "why": "Grok is built into X and Tesla products, and xAI's huge Colossus computers make it one of the few labs able to train the largest models.",
@@ -592,7 +592,47 @@
    "differs": "The report says Anthropic cut off SpaceX's access; Musk says SpaceX cut off Anthropic. Musk's quote comes via CEO Economy; we did not open his post. IBTimes UK says it has not independently verified the claims.",
    "added": "2026-12-31",
    "phase": "ai"
+  },
+  {
+   "added": "2027-01-01",
+   "date": "2026-12-31",
+   "dateLabel": "31 Dec 2026",
+   "phase": "ai",
+   "summary": "SpaceX Super Intelligence, the AI unit formerly called xAI, released Grok 5 in a limited beta on Thursday 31 December, calling it its new frontier model \"for coding, engineering, and knowledge work\" (MLQ.ai; TechEBlog; The Tech Outlook). Developers must apply to join the beta; TechEBlog says subscribers to the $200-a-month Grok Ultra plan already have access. The company says the model is a 1.8-trillion-parameter model trained on 100 trillion tokens using 220,000 Nvidia chips over 11 days, and that it beats all publicly available models on its own SpaceX and Tesla engineering tests. On the Artificial Analysis Intelligence Index, the launch post gives Grok 5 a score of 60, behind Claude Opus 5.6 (65) and GPT-6.3 Astra (61). MLQ.ai notes these scores come from the launch post and had not been checked independently. API prices are $2 per million input tokens and $6 per million output tokens, with 50% off during the beta. What it means: Musk's company has its first new flagship since Grok 4.7 in September, though only some users can try it for now.",
+   "status": "Stated · SpaceX Super Intelligence; scores not independently checked",
+   "numbers": [
+    {
+     "k": "API price (list)",
+     "v": "$2 / $6 per million input / output tokens"
+    },
+    {
+     "k": "Beta discount",
+     "v": "50%"
+    },
+    {
+     "k": "Artificial Analysis index (company figure)",
+     "v": "60"
+    }
+   ],
+   "differs": "The Tech Outlook calls the company xAI; MLQ.ai and TechEBlog use SpaceX Super Intelligence. TechEBlog gives a context window of 576,000 tokens during the beta; the other reports mention only a 1-million-token option at three times the price after the beta. TechEBlog describes the scores as early independent results, but they match the company's own figures.",
+   "sources": [
+    {
+     "name": "MLQ.ai",
+     "primary": true,
+     "url": "https://mlq.ai/news/spacex-super-intelligence-launches-grok-5-beta-with-50-api-discount/"
+    },
+    {
+     "name": "TechEBlog",
+     "url": "https://www.techeblog.com/grok-5-beta-release-demo-features/"
+    },
+    {
+     "name": "The Tech Outlook",
+     "url": "https://www.thetechoutlook.com/new-release/software-apps/xai-introduces-new-grok-5-model-for-coding-engineering-and-knowledge-work-available-in-beta/"
+    }
+   ],
+   "title": "Grok 5 enters a limited beta; the company says it leads on its own engineering tests",
+   "key": true
   }
  ],
- "updated": "2026-12-31"
+ "updated": "2027-01-01"
 }

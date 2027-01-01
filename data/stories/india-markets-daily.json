@@ -9,33 +9,33 @@
   "dek": "How the Nifty 50 and Sensex opened and closed each trading day, the overnight gap, and the reasons reporters gave.",
   "seoTitle": "Sensex and Nifty today: open, close and gap, day by day",
   "importance": 4,
-  "status": "Nifty rises 0.92% on the last trading day of 2026 but ends the year about 3% lower, its first yearly fall in 11 years",
+  "status": "Nifty edges 0.14% lower on the first trading day of 2027 as oil stays above $90 a barrel",
   "tone": "live",
-  "big": "25,309.90",
-  "delta": "▲ 231.25 (0.92%)",
-  "bigLabel": "Nifty 50 close on 31 Dec",
-  "updated": "2026-12-31",
+  "big": "25,275.50",
+  "delta": "▼ 34.40 (0.14%)",
+  "bigLabel": "Nifty 50 close on 1 Jan 2027",
+  "updated": "2027-01-01",
   "market": {
     "index": "Nifty 50",
     "second": "Sensex",
     "tz": "IST, closes 3:30 pm"
   },
   "glance": {
-    "what": "The Nifty 50 closed at 25,309.90 on 31 December, up 0.92% (about 231 points). The Sensex rose 0.86% to 82,249.19. For 2026 as a whole both fell about 3%, their first yearly fall in 11 years.",
-    "why": "Reports linked the day's rise to buying in large companies, metal makers and financial firms, helped by higher copper prices. Pharma and cement shares fell. Over the year, foreign investors sold about $11 billion of Indian shares (HDFC Sky) and the rupee hit record lows.",
-    "next": "Next session: Friday 1 January 2027. Watch foreign investor flows, oil prices after Houthi attacks on Saudi Arabia, the rupee and the dollar."
+    "what": "The Nifty 50 closed at 25,275.50 on 1 January 2027, down 0.14% (about 34 points). The Sensex fell 0.12% to 82,154.55. In 2026 both indices fell about 3%, their first yearly fall in 11 years.",
+    "why": "Reports linked the small fall to high oil prices and tension between the US and Iran; Brent crude jumped about 7% to above $90 a barrel on 31 December. Auto and consumer goods shares rose; realty, metal and IT shares fell.",
+    "next": "Next session: Monday 4 January. Watch oil prices and US–Iran news, the rupee, foreign investor flows and the reopening of global markets after New Year."
   },
   "keyNumbers": [
     {
-      "label": "Nifty 50, 31 Dec",
-      "value": "25,309.90",
-      "note": "+0.92%",
+      "label": "Nifty 50, 1 Jan",
+      "value": "25,275.50",
+      "note": "−0.14%",
       "hot": true
     },
     {
-      "label": "Sensex, 31 Dec",
-      "value": "82,249.19",
-      "note": "+0.86%"
+      "label": "Sensex, 1 Jan",
+      "value": "82,154.55",
+      "note": "−0.12%"
     },
     {
       "label": "Nifty in 2026",
@@ -43,9 +43,9 @@
       "note": "first yearly fall in 11 years (HDFC Sky)"
     },
     {
-      "label": "Rupee, 31 Dec",
-      "value": "93.46",
-      "note": "per dollar (Kotak Neo)"
+      "label": "Rupee, 1 Jan",
+      "value": "93.56",
+      "note": "per dollar, provisional (Trade Brains)"
     }
   ],
   "forYou": "If you own an index fund or ETF that tracks the Nifty 50 or Sensex, its value moves roughly in step with these numbers. A gap at the open usually reflects news that broke while Indian markets were shut, such as overnight moves on Wall Street. This is information, not investment advice.",
@@ -2037,6 +2037,53 @@
         {
           "name": "Business Today",
           "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-end-2026-on-a-positive-note-can-earnings-growth-drive-markets-in-2027-576658-2026-12-31"
+        }
+      ]
+    },
+    {
+      "added": "2027-01-01",
+      "date": "2027-01-01",
+      "dateLabel": "1 Jan 2027",
+      "phase": "market",
+      "title": "Nifty slips 34 points to 25,275.50 on the first trading day of 2027 as oil stays above $90",
+      "status": "Market data · HDFC Sky, Liquide, Trade Brains",
+      "summary": "The Nifty 50 closed at 25,275.50 on Friday 1 January, down 34.40 points or 0.14%, and the Sensex fell 94.64 points or 0.12% to 82,154.55 (HDFC Sky, Liquide, Trade Brains). HDFC Sky said the indices recovered from early losses, and that high oil prices and tension in West Asia kept investors cautious. Brent crude had jumped about 7% to $90.33 a barrel on 31 December after reports that President Trump was weighing new strikes on Iran (Liquide, Trade Brains). Realty, metal, IT and oil and gas shares fell; auto and FMCG (everyday consumer goods) shares rose. Eicher Motors, Nestle India and Axis Bank were the biggest Nifty gainers; SBI Life, Adani Ports and Cipla the biggest fallers, in all three reports. Trade Brains said the rupee closed at 93.56 per dollar (provisional), 10 paise weaker. Most Asian markets were closed for New Year.",
+      "numbers": [
+        {
+          "k": "Nifty 50 close",
+          "v": "25,275.50 (−0.14%)"
+        },
+        {
+          "k": "Sensex close",
+          "v": "82,154.55 (−0.12%)"
+        },
+        {
+          "k": "Bank Nifty",
+          "v": "62,838.00 (−0.19%, Liquide)"
+        },
+        {
+          "k": "Rupee",
+          "v": "93.56 per dollar, provisional (Trade Brains)"
+        },
+        {
+          "k": "Brent crude, 31 Dec settle",
+          "v": "$90.33 (+7.13%)"
+        }
+      ],
+      "differs": "Stock moves differ slightly between reports, probably because of different snapshot times: Eicher Motors +4.25% (Liquide, Trade Brains) or +4.71% (HDFC Sky); SBI Life −2.74% or −3.12%. HDFC Sky puts Brent at about $90.20. No report read gives the opening level, so this day has no open-to-close chart.",
+      "sources": [
+        {
+          "name": "HDFC Sky",
+          "primary": true,
+          "url": "https://hdfcsky.com/news/market-close-report-today-january-1-2027-sensex-nifty-edge-lower-on-first-trading-day-of-2027-as-oil-boils"
+        },
+        {
+          "name": "Liquide",
+          "url": "https://blog.liquide.life/share-market-today-nifty-falls-34-points-sensex-drops-95-points-as-realty-metal-and-it-stocks-drag-markets/"
+        },
+        {
+          "name": "Trade Brains",
+          "url": "https://tradebrains.in/indian-markets/sensex-nifty-50-stock-market-live-updates-today-1-january-12974423"
         }
       ]
     }

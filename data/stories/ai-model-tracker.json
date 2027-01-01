@@ -12,10 +12,10 @@
   "importance": 4,
   "status": "Updated with each release",
   "tone": "live",
-  "big": "61",
+  "big": "62",
   "delta": "releases tracked",
   "bigLabel": "Major model launches from the leading AI companies since January 2025",
-  "updated": "2026-12-24",
+  "updated": "2027-01-01",
   "glance": {
     "what": "Since January 2025, the leading labs have released a major model roughly every two weeks. OpenAI moved from GPT-4.5 to GPT-6.3 Astra, Anthropic from Claude 4 to Fable 5.2 and Opus 5.6, Google from Gemini 3 to Gemini 4, Meta from Llama to Muse, and Chinese labs closed much of the gap with open models.",
     "why": "Each release changes which AI tools are best and cheapest for writing, coding, search and work. Launches often land within days of each other as companies compete.",
@@ -1583,6 +1583,45 @@
       ],
       "differs": "TechNode and STAR Market Daily say all users get access within 24 hours; Let's Data Science says up to 12 hours. Let's Data Science names the Alibaba chip Zhenwu M890.",
       "added": "2026-12-22"
+    },
+    {
+      "added": "2027-01-01",
+      "date": "2026-12-31",
+      "dateLabel": "31 Dec 2026",
+      "phase": "ai",
+      "summary": "SpaceX Super Intelligence, the AI unit formerly called xAI, released Grok 5 in a limited beta on Thursday 31 December, calling it its new frontier model \"for coding, engineering, and knowledge work\" (MLQ.ai; TechEBlog; The Tech Outlook). Developers must apply to join the beta; TechEBlog says subscribers to the $200-a-month Grok Ultra plan already have access. The company says the model is a 1.8-trillion-parameter model trained on 100 trillion tokens using 220,000 Nvidia chips over 11 days, and that it beats all publicly available models on its own SpaceX and Tesla engineering tests. On the Artificial Analysis Intelligence Index, the launch post gives Grok 5 a score of 60, behind Claude Opus 5.6 (65) and GPT-6.3 Astra (61). MLQ.ai notes these scores come from the launch post and had not been checked independently. API prices are $2 per million input tokens and $6 per million output tokens, with 50% off during the beta. What it means: Musk's company has its first new flagship since Grok 4.7 in September, though only some users can try it for now.",
+      "status": "Stated · SpaceX Super Intelligence; scores not independently checked",
+      "numbers": [
+        {
+          "k": "API price (list)",
+          "v": "$2 / $6 per million input / output tokens"
+        },
+        {
+          "k": "Beta discount",
+          "v": "50%"
+        },
+        {
+          "k": "Artificial Analysis index (company figure)",
+          "v": "60"
+        }
+      ],
+      "differs": "The Tech Outlook calls the company xAI; MLQ.ai and TechEBlog use SpaceX Super Intelligence. TechEBlog gives a context window of 576,000 tokens during the beta; the other reports mention only a 1-million-token option at three times the price after the beta. TechEBlog describes the scores as early independent results, but they match the company's own figures.",
+      "sources": [
+        {
+          "name": "MLQ.ai",
+          "primary": true,
+          "url": "https://mlq.ai/news/spacex-super-intelligence-launches-grok-5-beta-with-50-api-discount/"
+        },
+        {
+          "name": "TechEBlog",
+          "url": "https://www.techeblog.com/grok-5-beta-release-demo-features/"
+        },
+        {
+          "name": "The Tech Outlook",
+          "url": "https://www.thetechoutlook.com/new-release/software-apps/xai-introduces-new-grok-5-model-for-coding-engineering-and-knowledge-work-available-in-beta/"
+        }
+      ],
+      "title": "SpaceX Super Intelligence (xAI): Grok 5 (limited beta)"
     }
   ],
   "order": "desc"

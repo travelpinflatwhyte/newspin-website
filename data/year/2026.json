@@ -69,15 +69,33 @@
     },
     {
       "label": "S&P 500, full year",
-      "value": "",
-      "note": "after the 31 Dec close",
-      "pending": true
+      "value": "+6.1%",
+      "note": "closed at 7,265.61 on 31 Dec",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html"
+        },
+        {
+          "name": "StockTitan",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+        }
+      ]
     },
     {
       "label": "Nifty 50, full year",
-      "value": "",
-      "note": "after the 31 Dec close",
-      "pending": true
+      "value": "−3.1%",
+      "note": "first yearly fall since 2015 (PTI); Business Today gives −3.33%",
+      "sources": [
+        {
+          "name": "Deccan Herald (PTI)",
+          "url": "https://www.deccanherald.com/business/markets/markets-wrap-up-last-trading-session-of-2026-on-bullish-note-sensex-nifty-down-over-3-annually-4273424"
+        },
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/stocks/story/nifty-sensex-end-decade-long-winning-streak-in-2026-what-went-wrong-whats-ahead-576620-2026-12-31"
+        }
+      ]
     }
   ],
   "sections": [
@@ -360,8 +378,89 @@
   "markets": {
     "title": "A war, an oil shock and a chip-maker's crisis",
     "pendingNote": "Full-year figures for the S&P 500, Nifty, Sensex, the rupee, gold and Brent are added after the 31 Dec closes. Information only, not investment advice.",
-    "tilesNote": "Full-year change. Information only, not investment advice.",
-    "tiles": [],
+    "tilesNote": "Change over 2026, using 31 Dec closes. The Nifty and Sensex had their first yearly fall since 2015; Business Today gives −3.33% and −3.60%, PTI −3.13% and −3.48%. Gold is a 31 Dec morning price (Fortune). Brent settled up 7% on 31 Dec after reports that Trump was weighing new strikes on Iran. Information only, not investment advice.",
+    "tiles": [
+      {
+        "label": "S&P 500 · 7,265.61",
+        "value": "+6.1%",
+        "sources": [
+          {
+            "name": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html"
+          },
+          {
+            "name": "StockTitan",
+            "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+          }
+        ]
+      },
+      {
+        "label": "Nifty 50 · 25,309.90",
+        "value": "−3.1%",
+        "sources": [
+          {
+            "name": "Deccan Herald (PTI)",
+            "url": "https://www.deccanherald.com/business/markets/markets-wrap-up-last-trading-session-of-2026-on-bullish-note-sensex-nifty-down-over-3-annually-4273424"
+          },
+          {
+            "name": "Business Today",
+            "url": "https://www.businesstoday.in/markets/stocks/story/nifty-sensex-end-decade-long-winning-streak-in-2026-what-went-wrong-whats-ahead-576620-2026-12-31"
+          }
+        ]
+      },
+      {
+        "label": "Sensex · 82,249.19",
+        "value": "−3.5%",
+        "sources": [
+          {
+            "name": "Deccan Herald (PTI)",
+            "url": "https://www.deccanherald.com/business/markets/markets-wrap-up-last-trading-session-of-2026-on-bullish-note-sensex-nifty-down-over-3-annually-4273424"
+          },
+          {
+            "name": "Business Today",
+            "url": "https://www.businesstoday.in/markets/stocks/story/nifty-sensex-end-decade-long-winning-streak-in-2026-what-went-wrong-whats-ahead-576620-2026-12-31"
+          }
+        ]
+      },
+      {
+        "label": "Rupee · ₹93.45 per $",
+        "value": "−3.9%",
+        "sources": [
+          {
+            "name": "The Hans India (PTI)",
+            "url": "https://www.thehansindia.com/business/rupee-ends-2026-at-9345us-dollar-registers-ninth-annual-drop-1157961"
+          }
+        ]
+      },
+      {
+        "label": "Gold · ≈ $3,573/oz",
+        "value": "≈ −17%",
+        "sources": [
+          {
+            "name": "Fortune",
+            "url": "https://fortune.com/article/current-price-of-gold-12-31-2026/"
+          },
+          {
+            "name": "Political.org",
+            "url": "https://political.org/2026/12/31/oil-is-2026s-top-commodity-gainer-as-precious-metals-slump/"
+          }
+        ]
+      },
+      {
+        "label": "Brent crude · $90.33",
+        "value": "≈ +48%",
+        "sources": [
+          {
+            "name": "StockTitan",
+            "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+          },
+          {
+            "name": "Forbes",
+            "url": "https://www.forbes.com/sites/gauravsharma/2026/12/31/oil-futures-end-2026-up-47-in-london-whats-in-store-for-2027/"
+          }
+        ]
+      }
+    ],
     "moments": [
       {
         "ref": "west-asia-oil#u-2026-03-17",

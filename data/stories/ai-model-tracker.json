@@ -45,13 +45,7 @@
     }
   ],
   "forYou": "You do not need the newest model for most everyday tasks. Free tiers of ChatGPT, Gemini, Claude and Meta AI usually get a smaller version of each new model within weeks.",
-  "upcoming": [
-    {
-      "date": "2026-12-31",
-      "label": "Undated",
-      "text": "Grok 5 and DeepSeek V4.1 Pro"
-    }
-  ],
+  "upcoming": [],
   "next": "Grok 5, DeepSeek V4.1 Pro and the downloadable MiniMax M4 weights, all undated.",
   "links": [
     "openai-2026",

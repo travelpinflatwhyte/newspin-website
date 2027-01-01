@@ -15,7 +15,7 @@
   "dek": "The Supreme Court threw out Trump's emergency tariffs in February. Washington has been rebuilding them, law by law, ever since. Here is where they stand.",
   "seoTitle": "US tariffs 2026: Supreme Court ruling, Section 122 and Section 301 explained",
   "importance": 4,
-  "status": "15% US tariff on refined copper starts 1 Jan; Canada auto tariff rise still without a signed order",
+  "status": "US raises tariffs on Canadian cars and core parts to 35%; 15% copper tariff starts 1 Jan",
   "tone": "hot",
   "big": "25%",
   "delta": "proposed for India",
@@ -25,7 +25,7 @@
   "glance": {
     "what": "The US has rebuilt its tariffs under new laws after a court struck down the earlier ones. At the G20 in Miami, Trump signed a deal with Vietnam and concluded talks with India. On 23 December the US and China agreed to extend their trade truce by six months, to 10 July 2027; China confirmed it the next day. On 30 December Trump set a 15% tariff on refined copper imports from 1 January 2027, rising to 30% in 2028 (White House).",
     "why": "Tariffs are taxes paid by US importers on foreign goods. Higher rates make exports such as Indian textiles, gems and engineering goods dearer in the US, and can raise prices for US shoppers.",
-    "next": "The US–China truce now runs to 10 July 2027. Trump has threatened to double tariffs on Canadian vehicles and parts to 50% on 1 January; his ambassador says that could be delayed if talks progress. Comments on the new tariff proposal are due by 5 January 2027 and hearings begin on 25 January. USTR Jamieson Greer said none of the new tariffs is likely to take effect for at least a couple of months. An appeal over the temporary 10% tariff is still pending."
+    "next": "Trump signed a proclamation on 31 December raising tariffs on Canadian cars and core auto parts to 35%, taking effect within a week of a Federal Register notice; Canada says it will respond if it is implemented. The 15% copper tariff starts on 1 January. Comments on the new tariff proposal are due by 5 January 2027 and hearings begin on 25 January. The US–China truce now runs to 10 July 2027. An appeal over the temporary 10% tariff is still pending."
   },
   "keyNumbers": [
     {
@@ -53,11 +53,6 @@
   "forYou": "If you work for an exporter or own shares in export-heavy companies, the final US rate matters more than the proposal. Nothing proposed on 25 November applies yet, and rates can change after hearings or trade deals.",
   "upcoming": [
     {
-      "date": "2027-01-01",
-      "label": "1 Jan",
-      "text": "Threatened rise in US tariffs on Canadian cars, trucks and parts to 50%, unless delayed (no order signed yet)"
-    },
-    {
       "date": "2027-01-05",
       "label": "5 Jan",
       "text": "Deadline for comments on the proposed tariffs"
@@ -78,7 +73,7 @@
       "text": "USTR hearings on the proposed tariffs begin"
     }
   ],
-  "next": "The 15% copper tariff starts on 1 January and rises to 30% in 2028. Whether Trump goes ahead with 50% tariffs on Canadian vehicles (no signed order reported as of the latest reports read); public comments by 5 January, hearings from 25 January, the appeal over the temporary tariff, and details of the extended US–China truce.",
+  "next": "The 35% tariff on Canadian cars and core parts starts within a week of a Federal Register notice; Canada's response; public comments on the proposed tariffs by 5 January, hearings from 25 January, the appeal over the temporary tariff, and the US–China truce, now to 10 July 2027.",
   "links": [
     "india-us-trade-deal",
     "us-markets-daily",
@@ -823,6 +818,45 @@
         {
           "name": "Business Recorder (Reuters)",
           "url": "https://www.brecorder.com/news/40456142/trump-imposes-15-tariff-on-refined-copper-imports-from-january-1"
+        }
+      ],
+      "added": "2027-01-01"
+    },
+    {
+      "date": "2026-12-31",
+      "dateLabel": "31 Dec 2026",
+      "phase": "trade",
+      "key": true,
+      "title": "Trump raises tariffs on Canadian cars and core auto parts to 35%, not the 50% he had threatened",
+      "summary": "President Trump signed a proclamation on Thursday 31 December raising the tariff on Canadian passenger vehicles from 25% to 35%, with core auto parts from Canada facing the same rate, according to a White House fact sheet (Fox Business, Clash Report). For vehicles and parts that qualify under the USMCA trade pact, the tariff applies only to their non-US content. It takes effect within a week after the Commerce Department publishes a notice in the Federal Register; no exact start date was given. It builds on the April 2025 auto tariffs under Section 232 of a 1962 trade law, which lets the president set tariffs on national security grounds. The White House said it was responding to Canada's retaliatory tariffs on the US auto industry. Prime Minister Mark Carney called the move \"entirely unjustified\" and said it breaks US obligations under the trade pact; if it is implemented, Canada \"will not hesitate to take appropriate actions to protect Canadian workers and businesses\" (Fox Business, News24). What it means: cars and parts cross the US–Canada border many times during production, so the tariff can raise costs for carmakers and car buyers on both sides.",
+      "status": "Confirmed · White House",
+      "differs": "Fox Business and Clash Report say Trump signed a proclamation; News24 describes the rise as announced in a White House fact sheet.",
+      "numbers": [
+        {
+          "k": "Canadian passenger vehicles",
+          "v": "25% → 35%"
+        },
+        {
+          "k": "Core auto parts",
+          "v": "35%"
+        },
+        {
+          "k": "Start",
+          "v": "within a week of the Federal Register notice"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Fox Business",
+          "url": "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa"
+        },
+        {
+          "name": "Clash Report",
+          "url": "https://clashreport.com/world/articles/trump-raises-tariffs-on-canadian-cars-and-core-auto-parts-to-35-fx0mqnz7r6"
+        },
+        {
+          "name": "News24",
+          "url": "https://news24online.com/world/trump-raises-tariffs-on-canadian-cars-to-35-mark-carney-calls-move-unjustified/967643"
         }
       ],
       "added": "2027-01-01"

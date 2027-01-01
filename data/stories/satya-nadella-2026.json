@@ -70,13 +70,7 @@
   "jensen-huang-2026"
  ],
  "next": "Buyout departures on 31 December; Roslansky's exit at the end of 2026; the UK CMA's decision by February 2027; the US FTC probe, where no case has been filed.",
- "upcoming": [
-  {
-   "date": "2026-12-31",
-   "label": "31 Dec",
-   "text": "Staff who accepted Microsoft's buyout leave (Fortune)"
-  }
- ],
+ "upcoming": [],
  "events": [
   {
    "date": "1992-01-01",

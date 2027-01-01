@@ -14,13 +14,13 @@
  "dek": "After Maduro's capture, the US cut off Cuba's oil. On 28 December the US bombed a military site in Havana; Cuba cut ties and the UN met without acting.",
  "seoTitle": "US–Cuba crisis 2026: timeline",
  "importance": 4,
- "status": "Díaz-Canel vows Cuba will not 'kneel'; Trump says US is in talks with Havana; FAA reopens most Cuban airspace",
+ "status": "Trump orders review of prosecuting Cuba's US supporters under a 1954 law; Díaz-Canel vows Cuba will not 'kneel'",
  "tone": "hot",
  "big": "32",
  "delta": "bombs on a Havana shipyard, Trump says",
  "deltaTone": "neutral",
  "bigLabel": "Precision-guided bombs the US dropped on a military site at the Port of Havana on 28 December, according to Trump (via ABC News). Cuba says one person was injured.",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "glance": {
   "what": "A year-long US oil blockade has left Cuba with long daily blackouts, and its economy minister says GDP will shrink 12% this year. Through December the US built up forces near Cuba, and reports said it had offered Cuba's leaders exile. Early on 28 December the US struck what the White House calls a military facility and naval shipyard at the Port of Havana, saying Cuba was building attack drones. Trump said the US dropped 32 bombs and that \"we may go all the way\", but offered no evidence of a planned Cuban attack. Cuba denies having offensive weapons, says one person was injured, and has cut diplomatic ties with the US. Democratic leaders say Congress was not consulted and plan a war powers vote.",
   "why": "About 11 million people live in Cuba, and the UN says the shortages are costing lives. Any US military action against Cuba would be a major event for the Americas and could affect migration, oil markets and US relations with Russia and China.",
@@ -697,6 +697,31 @@
    ],
    "differs": "Translations of Díaz-Canel's words differ slightly between outlets. Korea's SBS put the number of Americans stranded in Cuba at up to about 12,000 without saying whose estimate it was; we have left that figure out.",
    "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-31",
+   "dateLabel": "31 Dec 2026",
+   "phase": "law",
+   "title": "Trump orders a review of whether supporters of Cuba's government can be prosecuted under a 1954 anti-communist law",
+   "summary": "On Thursday 31 December Trump directed his administration to look at whether people or organisations whose support for the Cuban government could be prosecuted under the Communist Control Act of 1954 (AP, Fox News). The attorney general is to \"determine whether liability under the Communist Control Act may lie against persons and organizations\" involved with the Cuban government, AP reported. Trump wrote that he wanted \"to prevent extremist or seditious organizations operating inside the United States\" from conspiring with Cuba's government. The directive follows the US strikes on Cuba this week, which several left-wing groups in the US criticised. The law was signed by President Eisenhower during the Red Scare; AP says courts repeatedly limited it and it has rarely been used in about 70 years. Nico Perrino of the free-speech group FIRE wrote that \"the Act is unconstitutional on its face\" (AP). What it means: the order is about legal action inside the US; critics say it threatens free speech, while the White House presents it as a security measure.",
+   "status": "Confirmed · White House",
+   "numbers": [
+    {
+     "k": "Law",
+     "v": "Communist Control Act, 1954"
+    }
+   ],
+   "sources": [
+    {
+     "name": "AP (via ClickOnDetroit)",
+     "url": "https://www.clickondetroit.com/news/politics/2027/01/01/trump-administration-probes-supporters-of-cuban-government-citing-controversial-anti-communist-law/"
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/politics/trump-turns-sights-cuba-communist-allies-america-invoking-decades-old-cold-war-law"
+    }
+   ],
+   "added": "2027-01-01"
   }
  ]
 }

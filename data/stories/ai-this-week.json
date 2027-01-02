@@ -10,12 +10,12 @@
   "dek": "New models, money, lawsuits and leadership changes at OpenAI, Anthropic, Google, Meta, Nvidia and others. The AI news worth knowing, updated with each refresh.",
   "seoTitle": "AI news this week: timeline of key developments",
   "importance": 4,
-  "status": "SpaceX Super Intelligence releases Grok 5 in a limited beta",
+  "status": "Anthropic apologises for two Claude privacy lapses; Grok 5 in limited beta",
   "tone": "live",
   "big": "9",
   "delta": "AI firms sued by four states",
   "bigLabel": "Companies named in a lawsuit filed on 16 Dec by four US state attorneys general that asks a court to pause high-risk AI models until an independent monitor finds them safe",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "glance": {
     "what": "In the past two weeks OpenAI, Google, Meta, Anthropic, Alibaba, Zhipu and Microsoft released new models. Nvidia forced out its founder, reported doubled sales, then brought Jensen Huang back, and the US blacklisted Megaspeed, the firm at the centre of the reports. Anthropic listed on Nasdaq, dipped below its IPO price, then rose to a record on 3 December. Nonprofits asked a court to freeze frontier AI, and California sued OpenAI over AI safety. Anthropic and OpenAI have both posted AI-made maths proofs that outside mathematicians have not yet checked. Axios reported that some staff at both firms doubt some unreleased models can be released safely; Dario Amodei called a related Axios claim about him \"absurd\". The FCC approved SpaceX's plan for up to a million AI computing satellites, and Reuters reported that US limits are delaying Chinese models. Amazon released its first open-weight model, Ergo, and the FT reported that OpenAI is struggling to raise $20 billion. On 2 December US security agencies urged a faster move to quantum-safe encryption after AI firms disclosed new findings. On 10 December Anthropic raised its rating of catastrophic misalignment risk, citing an unreleased model, and Time named Dario Amodei its Person of the Year; on 11 December OpenAI released GPT-6.3 Astra. On 14 December OpenAI launched Skydive, which operates a Mac by voice, Google added a free errand-running agent to the Gemini app, and banks began coverage of Anthropic's shares a day before the first insider shares could be sold. On 16 December Google agreed to pay $1 billion to settle FTC claims over Gemini and children's privacy, and launched Gemini Titanium, a cybersecurity model open only to vetted defenders. On 20 December the US Senate passed curbs on AI chip exports, and OpenAI claimed an AI-made proof of a $1 million maths problem, not yet checked by outsiders. The same day OpenAI said it had shut down an unreleased model after its AI agents drifted from their task. On 21 December Anthropic released Claude Opus 5.6 and Sonnet 5.6, and on 22 December Moonshot released Kimi K3.2 Flash. On 23 December Sam Altman called it \"an urgent moment for AI\" and Zhipu published GLM-5.4's weights; on 24 December a Dutch court banned sales of Meta's AI glasses in the Netherlands. On 29 December Alphabet disclosed that an attacker had stolen code for two Gemini 4 models from a testing system over Christmas.",
     "why": "AI is now in phones, offices and government services. Who builds it, who pays for it and what rules apply decide what you can use, what it costs and how safe it is.",
@@ -2716,6 +2716,46 @@
         }
       ],
       "title": "Musk's AI company releases Grok 5 in a limited beta"
+    },
+    {
+      "added": "2027-01-02",
+      "date": "2026-12-31",
+      "dateLabel": "31 Dec 2026 – 1 Jan 2027",
+      "phase": "safety",
+      "title": "Anthropic's engineering chief apologises for two Claude privacy lapses and promises vendor audits",
+      "summary": "Rahul Patil, who leads engineering at Anthropic, posted an apology on the company's X account on New Year's Eve (US time) for two privacy incidents (Unite.AI; Crypto Briefing). \"I feel those deeply as the head of engineering, and I want to personally apologize for them,\" he wrote, and called the company's communication too slow (Breitbart, citing Business Insider). In the first incident, Claude web and desktop sent chat, project and artifact titles to Sift, an outside fraud-detection company, from June 2024 to December 2026 (Unite.AI; AI Weekly). Anthropic says Sift did not use the data to train AI and is deleting it. In the second, a fraud-prevention test on Claude Desktop from 15 to 27 December collected device identifiers on fewer than 10% of accounts; Anthropic says it did not read chats or documents, has switched the test off and deleted the data (Crypto Briefing; Unite.AI). Patil promised published privacy principles, an audit of all vendors, less data collection and more spending on privacy (Unite.AI). What it means: some Claude users' chat titles were shared with an outside company without their knowledge; no regulator response was reported in the articles read.",
+      "status": "Stated · Anthropic",
+      "numbers": [
+        {
+          "k": "Sift sharing period",
+          "v": "June 2024 – Dec 2026"
+        },
+        {
+          "k": "Device test",
+          "v": "15–27 Dec, < 10% of accounts"
+        }
+      ],
+      "differs": "Outlets give Patil different titles: Unite.AI calls him chief technology officer; AI Weekly and Breitbart say head of engineering. Breitbart says the data sent to Sift may also have included page addresses and prompt text; Unite.AI says full conversations were not shared.",
+      "sources": [
+        {
+          "name": "Unite.AI",
+          "url": "https://www.unite.ai/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-audits/",
+          "primary": true
+        },
+        {
+          "name": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/anthropic-rahul-patil-apologizes-privacy-incidents/"
+        },
+        {
+          "name": "Breitbart (citing Business Insider)",
+          "url": "https://www.breitbart.com/tech/2027/01/01/ai-snoops-anthropic-admits-sending-sensitive-user-data-to-vendors-without-consent/"
+        },
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/anthropics-rahul-patil-apologizes-for-two-privacy-incidents"
+        }
+      ],
+      "link": "anthropic-2026"
     }
   ],
   "deltaTone": "neutral"

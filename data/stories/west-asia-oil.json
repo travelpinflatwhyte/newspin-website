@@ -13,12 +13,12 @@
   "dek": "How the US–Iran conflict disrupted the world’s most important oil route, and why it matters so much to India.",
   "seoTitle": "Strait of Hormuz crisis 2026: oil and India",
   "importance": 4,
-  "status": "Trump says new Iran strikes are 'nothing imminent' but no decision is announced; Iran says it is ready for war",
+  "status": "US and Israel resume major strikes on Iran on 1 January; Iran fires missiles at Israel",
   "tone": "live",
   "big": "$90.33",
   "delta": "▲ 7.1%",
   "bigLabel": "Brent crude settlement on 31 Dec, after a New York Times report that Trump is weighing new Iran strikes (StockTitan; Reuters)",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "glance": {
     "what": "Brent crude settled at about $90 a barrel on 18 December, up about 6.2% for the week, after a run of reported attacks on tankers in and near the Strait of Hormuz. Iran's navy said two more tankers hit mines and caught fire on 18 December (not independently verified), and Iran's strait authority told ships that crossed without its approval to take 'remedial action' by 31 December. Oil had touched a four-month low of $82.61 on 15 December. On 20–21 December the UK maritime agency UKMTO said a bulk carrier and a tanker were hit by projectiles in the strait and caught fire. On 20 December an attack on Saudi Arabia's Jazan port killed one worker; the Saudi-led coalition blamed the Houthis.",
     "why": "India imports most of its crude oil, and a large share of its oil, LNG and almost all its LPG has passed through Hormuz. The government says it absorbed ₹43 of a needed ₹50-a-litre diesel increase.",
@@ -49,7 +49,7 @@
   ],
   "forYou": "Higher oil prices feed into petrol, diesel, cooking gas and airfares, and weaken the rupee.",
   "upcoming": [],
-  "next": "Whether the US decides on new strikes on Iran; Iran's claims of mined tankers in the strait, which have not been verified; whether Houthi attacks on Saudi Arabia continue.",
+  "next": "How oil prices react when markets reopen; whether Iran attacks Gulf energy sites or shipping, as Trump warned against; casualty figures; the search for three missing crew from MT Al Faya.",
   "links": [
     "rupee-slide-2026",
     "russian-oil",
@@ -2487,6 +2487,41 @@
       "added": "2027-01-01"
     },
     {
+      "added": "2027-01-02",
+      "date": "2026-12-31",
+      "dateLabel": "31 Dec 2026",
+      "phase": "conflict",
+      "title": "Projectile hits a Liberian-flagged supertanker near Hormuz; three crew missing, two of them Indian",
+      "summary": "A Liberian-flagged crude supertanker, MT Al Faya, was hit by a projectile on Thursday 31 December while heading towards Fujairah to pass through the Strait of Hormuz, India's shipping minister Sarbananda Sonowal said on X (PTI via Siasat; Arab News). There were 13 Indian seafarers on board. Sonowal said \"3 personnel remain unaccounted for, including 2 Indian seafarers\", that the rest of the crew are on board, and that search, rescue and firefighting are under way. India's consulate in Dubai said on 1 January it is in regular contact with UAE authorities and the ship's managers (The National). No one has been named as responsible for the attack in the reports read. What it means: Indian crews are among the most exposed to attacks on shipping in the strait.",
+      "status": "Stated · India's shipping minister; Reported · PTI",
+      "numbers": [
+        {
+          "k": "Indian crew on board",
+          "v": "13"
+        },
+        {
+          "k": "Missing",
+          "v": "3 (2 Indian)"
+        }
+      ],
+      "differs": "Sonowal first said two Indian crew were unaccounted for (The National); his later post said three people, two of them Indian.",
+      "sources": [
+        {
+          "name": "PTI (via Siasat)",
+          "url": "https://www.siasat.com/three-crew-members-missing-after-strike-on-vlcc-mt-al-faya-3611475/",
+          "primary": true
+        },
+        {
+          "name": "Arab News",
+          "url": "https://www.arabnews.pk/world/two-more-indian-crew-members-missing-after-tanker-struck-near-strait-of-hormuz-3011667"
+        },
+        {
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/news/uae/2027/01/01/indian-consulate-in-dubai-focuses-on-safety-of-sailors-after-tanker-attack-in-strait-of-hormuz/"
+        }
+      ]
+    },
+    {
       "added": "2027-01-01",
       "date": "2027-01-01",
       "dateLabel": "1 Jan 2027",
@@ -2504,6 +2539,36 @@
         {
           "name": "The National",
           "url": "https://www.thenationalnews.com/news/mena/2027/01/01/nothing-imminent-trump-coy-about-renewed-strikes-on-misbehaving-iran/"
+        }
+      ]
+    },
+    {
+      "added": "2027-01-02",
+      "date": "2027-01-01",
+      "dateLabel": "1–2 Jan 2027",
+      "phase": "conflict",
+      "key": true,
+      "title": "US and Israel launch major new strikes across Iran; Iran fires missiles at Israel",
+      "summary": "The US and Israeli militaries struck multiple targets across Iran on Friday 1 January, a day after President Trump said new strikes were \"nothing imminent\" (Axios; The Defense Post). Trump wrote on social media: \"This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack\" (The War Zone; Euronews). He warned that if Iran attacks regional energy sites, its own energy and other infrastructure \"will be simultaneously obliterated\" (Axios; Euronews). Israel's military called it a joint, \"multi-phase\" campaign and said it aims to \"degrade the nuclear program and disrupt efforts to rebuild it\" (Axios; The Defense Post). It said it hit military commanders, missile launch sites and air defences in central and western Iran. Iranian media reported explosions in Tehran, Mashhad, Isfahan, Qom, Karaj, Tabriz and other cities. Axios, citing three sources, reported that Israel tried to kill Supreme Leader Mojtaba Khamenei in Mashhad; Israel's military did not mention this and the outcome is not known. Iran's state broadcaster said Iran fired \"the first wave\" of missiles at Israel; sirens sounded across Israel, and Israel closed its airspace and halted passenger flights (Euronews; Axios). No casualty figures had been given in the reports read. Before the strikes, Iran's security council secretary Mohsen Rezaei warned the US would bear responsibility for \"an unprecedented global economic crisis\" (Axios). What it means: the US–Iran war has resumed. Oil markets were closed for New Year's Day, so the first price reaction will come when trading reopens; higher oil prices would feed into fuel costs in India.",
+      "status": "Stated · Trump, Israeli military; Reported · Axios, Iranian media",
+      "differs": "Reports differ on which cities were hit: Axios lists Tehran, Qom, Isfahan and Karaj; The Defense Post lists Tehran, Mashhad, Tabriz, Khorramabad, Hamedan and Isfahan; The War Zone adds Ilam, Marivan and Qazvin.",
+      "sources": [
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+          "primary": true
+        },
+        {
+          "name": "The Defense Post",
+          "url": "https://thedefensepost.com/2027/01/01/us-israel-resume-major-strikes-on-iran-in-joint-operation-true-alliance/"
+        },
+        {
+          "name": "Euronews (via Yahoo News)",
+          "url": "https://ca.news.yahoo.com/us-israel-launch-massive-strikes-235735067.html"
+        },
+        {
+          "name": "The War Zone",
+          "url": "https://www.twz.com/news-features/u-s-israel-launch-new-strikes-on-iran"
         }
       ]
     }

@@ -13,7 +13,7 @@
   "dek": "How the US–Iran conflict disrupted the world’s most important oil route, and why it matters so much to India.",
   "seoTitle": "Strait of Hormuz crisis 2026: oil and India",
   "importance": 4,
-  "status": "Iran fires missiles at Gulf states and Jordan after new US–Israeli strikes; an Indian national killed by debris in Dubai; Khamenei's fate unknown",
+  "status": "Israeli TV says Supreme Leader Khamenei and the IRGC chief were killed in a Mashhad strike; Iran reportedly says Khamenei is alive; Iranian missiles hit Gulf states",
   "tone": "live",
   "big": "$90.33",
   "delta": "▲ 7.1%",
@@ -49,7 +49,7 @@
   ],
   "forYou": "Higher oil prices feed into petrol, diesel, cooking gas and airfares, and weaken the rupee.",
   "upcoming": [],
-  "next": "How oil prices react when markets reopen on Monday; whether Iran hits Gulf energy sites or shipping, as Trump warned against; whether Iran confirms Supreme Leader Mojtaba Khamenei's fate; the search for three missing crew from MT Al Faya.",
+  "next": "Whether Iran or Israel confirms Supreme Leader Mojtaba Khamenei's fate; how oil prices react when markets reopen on Monday; whether Iran hits Gulf energy sites or shipping, as Trump warned against; the search for three missing crew from MT Al Faya.",
   "links": [
     "rupee-slide-2026",
     "russian-oil",
@@ -2625,6 +2625,31 @@
         {
           "name": "Al-Monitor",
           "url": "https://www.al-monitor.com/originals/2027/01/us-israel-launch-new-strikes-against-iran-explosions-heard-nationwide"
+        }
+      ]
+    },
+    {
+      "added": "2027-01-02",
+      "date": "2027-01-02",
+      "dateLabel": "2 Jan 2027",
+      "phase": "conflict",
+      "title": "Israeli TV says Khamenei and the Revolutionary Guards chief were killed; Iran tells regional leaders he is alive",
+      "summary": "Israel's Channel 12, citing Israeli sources, reported that Supreme Leader Mojtaba Khamenei was killed in an overnight airstrike, and that the commander of the Revolutionary Guards (IRGC), Ahmad Vahidi, is also said to have been killed; they were reportedly together in a bunker in Mashhad when it was struck (Times of Israel). Israel's military spokesman, Brig. Gen. Effie Defrin, confirmed that the military targeted Khamenei in its opening strikes but said the results were \"still under review\"; Israel has not officially confirmed his death (Times of Israel). Iran's foreign minister, Abbas Araghchi, told regional leaders that Khamenei is alive, The Guardian reported (Report.az; Seoul Economic Daily, both citing The Guardian). No independent confirmation either way had been published in the reports read. What it means: it is still not known who is leading Iran's government during the fighting.",
+      "status": "Reported · Channel 12, citing Israeli sources; Stated · IDF (results under review); Reported · The Guardian (Iran says he is alive)",
+      "differs": "Israeli sources quoted by Channel 12 say Khamenei was killed; Iran's foreign minister reportedly says he is alive; President Trump earlier put the chance he was killed at \"50-50, maybe 70-30\". Reports differ on whether the Mashhad strike was Israeli or joint US-Israeli.",
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/khamenei-irgc-chief-killed-in-overnight-airstrike-israeli-sources-say-iran-said-to-deny/",
+          "primary": true
+        },
+        {
+          "name": "Report.az (citing The Guardian)",
+          "url": "https://report.az/en/other-countries/araghchi-denies-reports-of-mojtaba-khamenei-s-death"
+        },
+        {
+          "name": "Seoul Economic Daily (citing The Guardian)",
+          "url": "https://en.sedaily.com/world/2027/01/02/iran-says-supreme-leader-mojtaba-khamenei-is-alive"
         }
       ]
     }

@@ -17,12 +17,12 @@
   "dek": "A report that Nvidia's founder was targeted by Chinese intelligence led to his resignation, a share slide, regulator inquiries and, 11 days later, his return.",
   "seoTitle": "Jensen Huang reinstated as Nvidia CEO: timeline",
   "importance": 4,
-  "status": "Trump says he won't sign the chip export bill but will let it become law on 1 Jan",
+  "status": "The AI chip export law has taken effect without Trump's signature; Senate Banking wants Nvidia's board and general counsel to appear by 29 January",
   "tone": "hot",
   "big": "≈ +12%",
   "delta": "▲ Nvidia shares, 17 Dec",
   "bigLabel": "Nvidia's rise on 17 Dec after Lutnick's Senate hearing, adding about $350 billion in market value (NBC News)",
-  "updated": "2026-12-28",
+  "updated": "2027-01-02",
   "glance": {
     "what": "Jensen Huang is back as Nvidia's chief executive, but Congress, the SEC and shareholders are pressing questions over how Nvidia chips reached China through Megaspeed. On 17 December Commerce Secretary Howard Lutnick told the Senate Banking Committee he expects a former Megaspeed executive to be indicted soon; the attorney general said he had not cleared that remark. Nvidia shares rose about 12% that day. On 20 December the Senate passed a package of AI chip export curbs without objection. On 21 December the House passed it 331–0, sending it to President Trump, and Huang apologised again to staff in an email. On 24 December Trump said he would sign it, but on 27 December he said he would not; AP reports it becomes law on 1 January without his signature.",
     "why": "Nvidia makes the chips behind most of the world's AI and is one of the most valuable companies on earth. The board says senior US officials told it Huang's return poses no national security risk, but it has not named them, and several investigations are still open.",
@@ -64,17 +64,12 @@
   "forYou": "If you hold Nvidia shares or tech funds, expect sharp swings while the investigations continue. No outlet has reported that Huang broke any law or that Nvidia secrets were lost; the espionage claims are allegations that China denies, and the board has not published findings. This is information, not investment advice.",
   "upcoming": [
     {
-      "date": "2027-01-02",
-      "label": "1–2 Jan",
-      "text": "AI chip export law due to take effect without Trump's signature (AP says 1 Jan, Bloomberg 2 Jan, per Storm Media); no report read yet confirms it has"
-    },
-    {
       "date": "2027-01-29",
       "label": "29 Jan",
       "text": "Deadline for Nvidia's general counsel, board members and Commerce's Jeffrey Kessler to appear before Senate Banking (ABC News)"
     }
   ],
-  "next": "The chip export law taking effect on 1 January without Trump's signature; how China responds; the SEC's reply to Rep. Waters; appearances asked of Nvidia's board, general counsel and Commerce's Jeffrey Kessler by 29 January; possible indictments that Lutnick says he expects; the board's investigation and the eight lawsuits.",
+  "next": "How China responds to the chip export law; the Commerce Department's rules under it; the SEC's reply to Rep. Waters; appearances asked of Nvidia's board, general counsel and Commerce's Jeffrey Kessler by 29 January; possible indictments that Lutnick says he expects; the board's investigation and the eight lawsuits.",
   "links": [
     "india-us-trade-deal",
     "apple-story"
@@ -2250,10 +2245,36 @@
       ],
       "added": "2026-12-28",
       "link": "ai-this-week"
+    },
+    {
+      "added": "2027-01-02",
+      "date": "2027-01-01",
+      "dateLabel": "1–2 Jan 2027",
+      "phase": "trade",
+      "title": "The AI chip export law takes effect without Trump's signature",
+      "summary": "The Export Controls Modernization Act became law without President Trump's signature after he neither signed nor vetoed it before the 1 January deadline (Chip Dispatch; Newsbytes). Congress had passed it unanimously in December. It tightens controls on exports of advanced chips to China, requires companies to track chips to stop smuggling, and pushes US allies to tighten their own exports of chipmaking equipment to China (Newsbytes; Chip Dispatch). Both outlets say chip firms such as AMD, Broadcom and the Dutch machine-maker ASML could see sales affected. China has warned the law would \"severely undermine bilateral relations\" and promised countermeasures (Chip Dispatch). No statement from Nvidia or the Commerce Department was reported. What it means: the curbs are now law even though the president opposed them; the Commerce Department has to write the detailed rules.",
+      "status": "Reported · Chip Dispatch, Newsbytes",
+      "differs": "Chip Dispatch says the law took effect on 2 January; AP and CBS News had said beforehand that it would become law on 1 January.",
+      "sources": [
+        {
+          "name": "Chip Dispatch",
+          "url": "https://chipdispatch.com/articles/us-chip-law-takes-effect-without-trump-s-signature-tightening-china-access",
+          "primary": true
+        },
+        {
+          "name": "Newsbytes",
+          "url": "https://www.newsbytesapp.com/news/science/trump-allows-major-anti-china-chip-law-to-come-into-effect/story"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/"
+        }
+      ],
+      "link": "ai-this-week"
     }
   ],
-  "heroTitle": "Trump won't sign the AI chip export curbs, but lets them become law on 1 January",
-  "heroDek": "Three days after saying he would sign the package Congress passed unanimously, Trump called it \"not necessary\" and said it damages ties with China. AP says it takes effect on 1 January anyway.",
-  "heroAsOf": "2026-12-28",
+  "heroTitle": "US chip export curbs become law without Trump's signature",
+  "heroDek": "The law Congress passed unanimously in December has taken effect, tightening chip exports to China. Senate Banking wants Nvidia's board and general counsel to appear by 29 January.",
+  "heroAsOf": "2027-01-02",
   "deltaTone": "neutral"
 }

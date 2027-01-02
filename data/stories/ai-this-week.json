@@ -45,14 +45,8 @@
     }
   ],
   "forYou": "Most of this week's launches need nothing from you. Free AI video tools and new models bring a wave of scam apps and fake 'premium' offers, so download only from official app stores and company sites.",
-  "upcoming": [
-    {
-      "date": "2027-01-02",
-      "label": "1–2 Jan",
-      "text": "AI chip export law due to take effect without Trump's signature (AP says 1 Jan, Bloomberg 2 Jan, per Storm Media); no report read yet confirms it has"
-    }
-  ],
-  "next": "The chip export law taking effect on 1 January; outside checks of the AI-made maths proofs; Anthropic's reported $17 billion chip financing.",
+  "upcoming": [],
+  "next": "How China responds to the chip export law; outside checks of the AI-made maths proofs; Anthropic's reported $17 billion chip financing.",
   "links": [
     "ai-model-tracker",
     "openai-2026",
@@ -2756,6 +2750,32 @@
         }
       ],
       "link": "anthropic-2026"
+    },
+    {
+      "added": "2027-01-02",
+      "date": "2027-01-01",
+      "dateLabel": "1–2 Jan 2027",
+      "phase": "trade",
+      "title": "The AI chip export law takes effect without Trump's signature",
+      "summary": "The Export Controls Modernization Act became law without President Trump's signature after he neither signed nor vetoed it before the 1 January deadline (Chip Dispatch; Newsbytes). Congress had passed it unanimously in December. It tightens controls on exports of advanced chips to China, requires companies to track chips to stop smuggling, and pushes US allies to tighten their own exports of chipmaking equipment to China (Newsbytes; Chip Dispatch). Both outlets say chip firms such as AMD, Broadcom and the Dutch machine-maker ASML could see sales affected. China has warned the law would \"severely undermine bilateral relations\" and promised countermeasures (Chip Dispatch). No statement from Nvidia or the Commerce Department was reported. What it means: the curbs are now law even though the president opposed them; the Commerce Department has to write the detailed rules.",
+      "status": "Reported · Chip Dispatch, Newsbytes",
+      "differs": "Chip Dispatch says the law took effect on 2 January; AP and CBS News had said beforehand that it would become law on 1 January.",
+      "sources": [
+        {
+          "name": "Chip Dispatch",
+          "url": "https://chipdispatch.com/articles/us-chip-law-takes-effect-without-trump-s-signature-tightening-china-access",
+          "primary": true
+        },
+        {
+          "name": "Newsbytes",
+          "url": "https://www.newsbytesapp.com/news/science/trump-allows-major-anti-china-chip-law-to-come-into-effect/story"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/"
+        }
+      ],
+      "link": "nvidia-huang-investigation"
     }
   ],
   "deltaTone": "neutral"

@@ -629,6 +629,32 @@
           "url": "https://ca.news.yahoo.com/us-israel-launch-massive-strikes-235735067.html"
         }
       ]
+    },
+    {
+      "added": "2027-01-02",
+      "date": "2027-01-02",
+      "dateLabel": "2 Jan 2027",
+      "phase": "world",
+      "title": "Israel tells the US it has 'strong indications' Iran's Supreme Leader was in a building it bombed in Mashhad",
+      "summary": "A senior Israeli official told Axios that Israel informed the US it has \"strong indications\" that Supreme Leader Mojtaba Khamenei was in the compound it struck in Mashhad; a senior US official said Israel thinks he was killed but has not confirmed it (Axios). The Jerusalem Post, citing Israeli sources, said the strikes were \"intended to target\" Khamenei and that the result was unknown. Iran had not commented on his status in the reports read. Iran kept firing missiles at Israel, and Israel's Home Front Command kept schools and most workplaces closed until Sunday evening; all civilian flights at Israeli airports were halted (Times of Israel).",
+      "status": "Reported · Axios, citing Israeli and US officials",
+      "differs": "Axios reports Israel believes Khamenei was killed; The Jerusalem Post says the outcome is unknown.",
+      "sources": [
+        {
+          "name": "Axios",
+          "url": "https://axios.com/2027/01/01/khameni-assassination-attempt-israel",
+          "primary": true
+        },
+        {
+          "name": "The Jerusalem Post (via Yahoo)",
+          "url": "https://www.yahoo.com/news/us/articles/joint-us-israeli-strikes-irans-235411297.html"
+        },
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog-january-2-2027/"
+        }
+      ],
+      "link": "west-asia-oil"
     }
   ]
 }

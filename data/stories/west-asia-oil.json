@@ -13,7 +13,7 @@
   "dek": "How the US–Iran conflict disrupted the world’s most important oil route, and why it matters so much to India.",
   "seoTitle": "Strait of Hormuz crisis 2026: oil and India",
   "importance": 4,
-  "status": "US and Israel resume major strikes on Iran on 1 January; Iran fires missiles at Israel",
+  "status": "Iran fires missiles at Gulf states and Jordan after new US–Israeli strikes; an Indian national killed by debris in Dubai; Khamenei's fate unknown",
   "tone": "live",
   "big": "$90.33",
   "delta": "▲ 7.1%",
@@ -49,7 +49,7 @@
   ],
   "forYou": "Higher oil prices feed into petrol, diesel, cooking gas and airfares, and weaken the rupee.",
   "upcoming": [],
-  "next": "How oil prices react when markets reopen; whether Iran attacks Gulf energy sites or shipping, as Trump warned against; casualty figures; the search for three missing crew from MT Al Faya.",
+  "next": "How oil prices react when markets reopen on Monday; whether Iran hits Gulf energy sites or shipping, as Trump warned against; whether Iran confirms Supreme Leader Mojtaba Khamenei's fate; the search for three missing crew from MT Al Faya.",
   "links": [
     "rupee-slide-2026",
     "russian-oil",
@@ -2569,6 +2569,62 @@
         {
           "name": "The War Zone",
           "url": "https://www.twz.com/news-features/u-s-israel-launch-new-strikes-on-iran"
+        }
+      ]
+    },
+    {
+      "added": "2027-01-02",
+      "date": "2027-01-02",
+      "dateLabel": "2 Jan 2027",
+      "phase": "conflict",
+      "key": true,
+      "title": "Iran fires missiles at Gulf states and Jordan; an Indian national is killed by falling debris in Dubai",
+      "summary": "Iran's Revolutionary Guards (IRGC) said they launched several waves of missile and drone attacks on US and Israeli targets after the new strikes (CBS News; Gulf News). Saudi Arabia's defence ministry said it intercepted and destroyed five ballistic missiles fired from Iran towards Al Kharj province, home to an air base used by US forces; its spokesman called the attack \"a flagrant violation of international law\" (Arab News; CBS News). Jordan's army said it destroyed seven ballistic missiles (Gulf News; Al-Quds). Kuwait, Bahrain, Qatar and the UAE also reported dealing with aerial threats. In Dubai, one Indian national was killed and two other people were injured when debris from an interception fell on a building in the Nad Al Sheba area (Gulf News; Al-Quds, citing sources). Dubai's airports reported delays and cancellations (Al-Quds). An IRGC spokesman threatened infrastructure in the UAE, Saudi Arabia, Kuwait, Bahrain, Qatar and Jordan (Al-Monitor). Iran's state broadcaster Press TV said Saeed Jalili, a former chief nuclear negotiator and the Supreme Leader's representative on Iran's top security council, was killed with his family (Ynet, citing Reuters; Axios). The fate of Supreme Leader Mojtaba Khamenei is not known: a senior US official told Axios that Israel thinks he was killed in a building it \"flattened\" in Mashhad but has not confirmed it, and President Trump told The New York Times there was a \"50-50, maybe 70-30\" chance he was killed (CBS News). Iran had not commented on his status in the reports read. The US State Department raised its advice for Bahrain, Jordan, Kuwait, Oman, Qatar, Saudi Arabia and the UAE to Level 4, \"Do Not Travel\" (Al-Monitor). What it means: the fighting now reaches Gulf countries where millions of Indians live and work, and through which much of India's oil and gas is shipped.",
+      "status": "Confirmed · Saudi and Jordanian militaries; Reported · Gulf News, Al-Quds (Dubai death); Stated · Iranian state media (Jalili)",
+      "differs": "Khamenei: Axios reports Israel believes he was killed; The Jerusalem Post and Al-Monitor say the outcome is unknown. Reports describe Jalili's role differently (former chief nuclear negotiator, Supreme Leader's representative on the security council, or its deputy secretary).",
+      "numbers": [
+        {
+          "k": "Missiles Saudi Arabia says it destroyed",
+          "v": "5"
+        },
+        {
+          "k": "Missiles Jordan says it destroyed",
+          "v": "7"
+        },
+        {
+          "k": "Killed in Dubai by debris",
+          "v": "1 (Indian national)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/world/gulf/iran-attacks-gulf-states-and-israel-as-jordan-shoots-down-seven-missiles-1.500802968",
+          "primary": true
+        },
+        {
+          "name": "Al-Quds",
+          "url": "https://alquds.com/en/posts/535471-airstrikes-and-security-alerts-in-six-arab-countries-and-a-death-in-dubai"
+        },
+        {
+          "name": "Arab News",
+          "url": "https://www.arabnews.pk/saudi-arabia/gulf-states-deal-with-missile-threats-after-us-and-israel-attack-iran-3011708"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+        },
+        {
+          "name": "Ynet (Reuters)",
+          "url": "https://www.ynetnews.com/article/t442qbcbl"
+        },
+        {
+          "name": "Axios",
+          "url": "https://axios.com/2027/01/01/khameni-assassination-attempt-israel"
+        },
+        {
+          "name": "Al-Monitor",
+          "url": "https://www.al-monitor.com/originals/2027/01/us-israel-launch-new-strikes-against-iran-explosions-heard-nationwide"
         }
       ]
     }

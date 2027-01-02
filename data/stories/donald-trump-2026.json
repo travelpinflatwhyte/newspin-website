@@ -613,6 +613,27 @@
           "url": "https://thedefensepost.com/2027/01/01/us-israel-resume-major-strikes-on-iran-in-joint-operation-true-alliance/"
         }
       ]
+    },
+    {
+      "added": "2027-01-02",
+      "date": "2027-01-02",
+      "dateLabel": "2 Jan 2027",
+      "phase": "world",
+      "title": "Trump says there is a '50-50' chance Iran's Supreme Leader was killed and that he is 'not really looking for negotiations'",
+      "summary": "After ordering new strikes on Iran, President Trump told The New York Times there was a \"50-50, maybe 70-30\" chance that Supreme Leader Mojtaba Khamenei and the head of the Revolutionary Guards were killed in a targeted strike, adding: \"We'll know maybe within 24 or 48 hours\" (CBS News). He also said: \"I'm not really looking for negotiations. We're not looking for a deal\" (CBS News). A senior US official told Axios that Israel thinks Khamenei was killed but has not confirmed it (Axios). Iran had not commented on Khamenei's status in the reports read. Trump said the strikes were \"not finished by a long shot\" (CBS News). Senate Democratic leader Chuck Schumer called it \"a disastrous war\" that \"must end immediately\"; Republican Senate leader John Thune said he supported Trump (CBS News).",
+      "status": "Stated · Trump",
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+          "primary": true
+        },
+        {
+          "name": "Axios",
+          "url": "https://axios.com/2027/01/01/khameni-assassination-attempt-israel"
+        }
+      ],
+      "link": "west-asia-oil"
     }
   ]
 }

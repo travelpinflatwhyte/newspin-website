@@ -9,12 +9,12 @@
   "dek": "Smog and fog delays at Delhi, a six-hour shutdown at Mumbai on 19 November, and the refund rules every flyer should know.",
   "seoTitle": "Flying in India winter 2026: fog delays, Mumbai closure",
   "importance": 3,
-  "status": "IndiGo Riyadh flights suspended to 15 Jan; Dammam restart set for 7 Jan",
+  "status": "New Iran strikes disrupt Gulf and Europe flights from India; IndiGo Riyadh flights suspended to 15 Jan",
   "tone": "live",
   "big": "33",
   "delta": "Delhi flights cancelled",
   "bigLabel": "Flights cancelled at Delhi airport on the morning of 17 December because of dense fog, per Flightradar24 data cited by Business Today; more than 100 were delayed.",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "glance": {
     "what": "Winter is the hardest season for flying in north India. Smog and fog cut visibility, and airports switch to slower low-visibility procedures. On 17 December dense fog led to 33 cancellations and more than 100 delays at Delhi airport. Earlier, on 14 December, a Microsoft Azure outage forced IndiGo to cancel about 12% of its flights.",
     "why": "Delays at Delhi spread across the country because so many flights pass through it. Mumbai, India's second-busiest airport, will also stop all flights for six hours on 19 November for runway repairs after the monsoon.",
@@ -72,7 +72,7 @@
       "text": "End of IndiGo's Riyadh suspension"
     }
   ],
-  "next": "IndiGo's Dammam flights are due to resume on 7 January and its Riyadh suspension runs to 15 January; Akasa's Riyadh suspension runs to 31 January; Air India's Saudi flights were suspended to 31 December and no later update was found. Fog-season delays at Delhi usually peak in December and January.",
+  "next": "How long West Asian airspace stays restricted and whether airlines suspend Gulf routes; IndiGo's Dammam flights are due to resume on 7 January and its Riyadh suspension runs to 15 January; Akasa's Riyadh suspension runs to 31 January. Fog-season delays at Delhi usually peak in December and January.",
   "links": [
     "us-flights-ground-stop",
     "delhi-air-2026",
@@ -528,6 +528,38 @@
         }
       ],
       "added": "2027-01-01"
+    },
+    {
+      "added": "2027-01-02",
+      "date": "2027-01-02",
+      "dateLabel": "2 Jan 2027",
+      "phase": "travel",
+      "key": true,
+      "title": "New Iran strikes disrupt Indian flights to the Gulf and Europe; at least five cancelled on Saturday",
+      "summary": "At least five flights were cancelled and several others were diverted or turned back on Saturday morning as airspace in West Asia closed after the new US–Israeli strikes on Iran and Iran's missile attacks on Gulf states, PTI reported (Business Standard; The Assam Tribune, both carrying PTI). At Delhi, three Air India flights (two to Dubai, one to London) and an Air India Express flight to Sharjah were cancelled. At Mumbai, an Air India Express flight to Sharjah and a flydubai flight to Dubai turned back, and an Air India flight to London was cancelled. Air India said: \"some of our international flights may be delayed, rerouted or cancelled\"; IndiGo said \"some of our international flight operations are being impacted\". Dubai's airports reported delays and cancellations (Al-Quds). The US State Department has told Americans not to travel to seven Gulf countries and Jordan (Al-Monitor). What it means: if you are flying to or through the Gulf, check your flight status with the airline before leaving for the airport.",
+      "status": "Reported · PTI; Stated · Air India, IndiGo",
+      "numbers": [
+        {
+          "k": "Flights cancelled (at least)",
+          "v": "5"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Business Standard (PTI)",
+          "url": "https://www.business-standard.com/amp/industry/aviation/west-asia-situation-disrupts-air-india-indigo-international-flights-127010200161_1.html",
+          "primary": true
+        },
+        {
+          "name": "The Assam Tribune (PTI)",
+          "url": "https://assamtribune.com/national/us-israels-fresh-strikes-on-iran-disrupt-indian-flight-operations-1624569"
+        },
+        {
+          "name": "Al-Quds",
+          "url": "https://alquds.com/en/posts/535471-airstrikes-and-security-alerts-in-six-arab-countries-and-a-death-in-dubai"
+        }
+      ],
+      "link": "west-asia-oil"
     }
   ],
   "deltaTone": "bad"
